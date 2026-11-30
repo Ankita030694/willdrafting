@@ -121,7 +121,7 @@ export default function Hero() {
             {/* CTA Buttons */}
             <div className="mb-5 flex flex-col sm:flex-row items-center justify-center gap-3 w-full max-w-[320px] sm:max-w-none">
               <Link
-                href="/contact"
+                href="/start"
                 className="w-full sm:w-auto inline-flex items-center justify-center gap-2 rounded-full bg-[#C65378] py-3.5 px-8 text-[15.5px] sm:text-[16.5px] font-medium text-[#FFFFFF] shadow-sm hover:bg-[#a13c5d] hover:shadow-md transition-all active:scale-95"
               >
                 <span>Create My Will</span>

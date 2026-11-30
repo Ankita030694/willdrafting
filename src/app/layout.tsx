@@ -5,6 +5,7 @@ import { Analytics } from "@vercel/analytics/next";
 import "./globals.css";
 import "./start/dashboard/bento.css";
 import GlobalPopup from "@/components/GlobalPopup";
+import FloatingContact from "@/components/ContactChannels";
 import StyledJsxRegistry from "./registry";
 import { LanguageProvider } from "@/context/LanguageContext";
 import AuthProvider from "@/components/providers/AuthProvider";
@@ -209,6 +210,7 @@ export default async function RootLayout({
             <LanguageProvider>
               {children}
               <GlobalPopup />
+              <FloatingContact />
               <SignupModalHost />
             </LanguageProvider>
           </AuthProvider>

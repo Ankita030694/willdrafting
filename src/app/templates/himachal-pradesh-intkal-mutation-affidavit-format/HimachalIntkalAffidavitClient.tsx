@@ -492,7 +492,7 @@ VERIFICATION: Verified at ${selectedDistrict.label} that Paragraphs 1 to 5 are t
               className="inline-flex items-center gap-2 px-6 py-3.5 rounded-full bg-white text-[#172228] font-bold text-sm hover:bg-slate-100 transition-all shadow-sm"
             >
               <Sparkles className="w-4 h-4 text-[#C65378]" />
-              <span>Start Free Online Will</span>
+              <span>Start My Will Online</span>
             </Link>
 
             <Link
@@ -1531,7 +1531,7 @@ VERIFICATION: Verified at ${selectedDistrict.label} that Paragraphs 1 to 5 are t
                 onClick={handleStartDraft}
                 className="w-full inline-flex items-center justify-center gap-2 py-2.5 px-4 rounded-xl bg-white text-[#172228] text-xs font-extrabold hover:bg-slate-100 transition-colors"
               >
-                <span>Start Free Will Online</span>
+                <span>Start My Will Online</span>
                 <ArrowRight className="w-3.5 h-3.5" />
               </Link>
             </div>

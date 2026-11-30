@@ -172,7 +172,7 @@ export default function EstateFolderSection() {
               onClick={(e) => e.stopPropagation()}
             >
               <Link
-                href="/contact"
+                href="/start"
                 className="inline-flex items-center gap-2 rounded-full bg-[#C65378] px-6 py-2.5 text-[13px] sm:text-[13.5px] font-medium text-white shadow-sm hover:bg-[#a13c5d] hover:shadow-md transition-all active:scale-95"
               >
                 <span>Start Your Estate Plan</span>

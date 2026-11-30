@@ -151,7 +151,7 @@ export default function EstateComparison() {
               <strong className="text-[#172228]">Don&apos;t leave your family&apos;s future to chance.</strong> Draft your lawyer-verified Will online in 15 mins.
             </p>
             <Link
-              href="/contact"
+              href="/start"
               className="w-full sm:w-auto shrink-0 inline-flex items-center justify-center gap-1.5 rounded-full bg-[#C65378] px-4 sm:px-5 py-2 text-[12px] sm:text-[13px] font-semibold text-white shadow-xs hover:bg-[#a13c5d] transition-all"
             >
               <span>Protect Your Family</span>

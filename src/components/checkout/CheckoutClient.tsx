@@ -7,6 +7,7 @@ import { useSession } from "next-auth/react";
 import { track } from "@vercel/analytics";
 import { Check, Lock } from "lucide-react";
 import EmailOtpAuth from "@/components/auth/EmailOtpAuth";
+import { InlineContact } from "@/components/ContactChannels";
 import type { PlanId } from "@/lib/authTypes";
 import { IS_TEST_PRICING, PLANS } from "@/lib/plans";
 import { postToPayu } from "@/lib/postToPayu";
@@ -277,6 +278,7 @@ export default function CheckoutClient({
           <Lock className="mt-0.5 h-3.5 w-3.5 shrink-0" aria-hidden="true" />
           <span>No GST or hidden charges. Secure payment via PayU (UPI, cards, net banking).</span>
         </p>
+        <InlineContact placement="checkout" className="mt-3" />
         {IS_TEST_PRICING && (
           <p className="mt-2 text-[0.72rem] font-semibold text-[#C65378]">
             Development mode: test prices (₹1 / ₹2 / ₹3) are being charged.

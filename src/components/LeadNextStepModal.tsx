@@ -16,6 +16,11 @@ interface LeadNextStepModalProps {
   lead: LeadDetails | null;
   /** Called when the user dismisses the verify step; the details are already saved as a lead. */
   onDismiss: () => void;
+  /**
+   * "contact" is shown after the contact page form: the visitor asked for help, so first confirm the
+   * request was received, then offer the Will as the optional next step.
+   */
+  variant?: "start" | "contact";
 }
 
 /**
@@ -23,7 +28,7 @@ interface LeadNextStepModalProps {
  *   1. confirm the email with a one-time code (this also signs the visitor in),
  *   2. go to the checkout: since pay-first (27 Nov 2026) the questionnaire opens only after payment.
  */
-export default function LeadNextStepModal({ lead, onDismiss }: LeadNextStepModalProps) {
+export default function LeadNextStepModal({ lead, onDismiss, variant = "start" }: LeadNextStepModalProps) {
   const router = useRouter();
   const { data: session, status } = useSession();
   const [verified, setVerified] = React.useState(false);
@@ -111,10 +116,13 @@ export default function LeadNextStepModal({ lead, onDismiss }: LeadNextStepModal
           ✕
         </button>
         <h2 style={{ margin: "0 0 0.3rem", paddingRight: "2rem", fontSize: "1.35rem", fontWeight: 600, color: "#172228" }}>
-          Thanks{lead.name ? `, ${lead.name.split(" ")[0]}` : ""}! One quick step
+          Thanks{lead.name ? `, ${lead.name.split(" ")[0]}` : ""}!{" "}
+          {variant === "contact" ? "We have your request" : "One quick step"}
         </h2>
         <p style={{ margin: "0 0 1.1rem", fontSize: "0.88rem", color: "#55636D", lineHeight: 1.45 }}>
-          Confirm your email, then choose your plan and pay securely to start your Will.
+          {variant === "contact"
+            ? "Our legal desk will reply within 24 hours on working days. Want to start your Will now? Confirm your email, then choose a plan."
+            : "Confirm your email, then choose your plan and pay securely to start your Will."}
         </p>
         <EmailOtpAuth
           mode="signup"

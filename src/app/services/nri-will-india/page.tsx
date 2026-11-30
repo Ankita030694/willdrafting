@@ -383,7 +383,7 @@ export default function NriWillIndiaPage() {
 
               <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3.5 mb-8">
                 <Link
-                  href="/contact"
+                  href="/start"
                   className="inline-flex items-center justify-center gap-2 rounded-full bg-[#C65378] hover:bg-[#a13c5d] text-white text-[15px] sm:text-[16px] font-semibold px-7 py-3.5 shadow-sm transition-all"
                 >
                   <span>Start My NRI Indian Will</span>

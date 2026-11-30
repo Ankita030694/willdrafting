@@ -221,7 +221,7 @@ export default function Pricing() {
           <div className="flex flex-col sm:flex-row items-center justify-center gap-1 sm:gap-1.5 text-[0.82rem] text-[#55636D]">
             <span>Not sure which plan is right for your estate?</span>
             <a
-              href="mailto:hello@willdrafting.com"
+              href="mailto:hello@willdrafting.in"
               className="inline-flex items-center gap-1 font-semibold text-[#C65378] hover:text-[#9F3B5C] transition-colors"
             >
               <span>Talk to our legal team</span>

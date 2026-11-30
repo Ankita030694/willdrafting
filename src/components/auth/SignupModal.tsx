@@ -113,7 +113,7 @@ export default function SignupModal({ isOpen, onClose, redirectTo }: SignupModal
         </h2>
         <p style={{ margin: "0 0 1.25rem", fontSize: "0.86rem", color: "#55636D", lineHeight: 1.5 }}>
           {mode === "signup"
-            ? "Create your free account to start drafting your Will."
+            ? "Create your account, then choose a plan to start your Will."
             : "Sign in with a one-time code sent to your email."}
         </p>
 

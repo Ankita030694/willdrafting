@@ -120,7 +120,7 @@ export default function ContactForm() {
 
   return (
     <div className="w-full">
-      <LeadNextStepModal lead={savedLead} onDismiss={() => setSavedLead(null)} />
+      <LeadNextStepModal lead={savedLead} variant="contact" onDismiss={() => setSavedLead(null)} />
       <form onSubmit={handleSubmit} className="flex flex-col space-y-7 sm:space-y-8">
         {/* Row 1: Name and Phone Number */}
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-7 sm:gap-8">
@@ -261,10 +261,10 @@ export default function ContactForm() {
             {isSubmitting ? (
               <>
                 <Loader2 className="w-4 h-4 mr-2 animate-spin" />
-                Starting...
+                Sending...
               </>
             ) : (
-              "Start now →"
+              "Send my request →"
             )}
           </button>
         </div>

@@ -4,6 +4,7 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import FAQ from "@/components/faq";
 import ContactForm from "@/components/ContactForm";
+import { InlineContact } from "@/components/ContactChannels";
 import { Mail, MapPin } from "lucide-react";
 
 export const metadata: Metadata = {
@@ -161,6 +162,7 @@ export default function ContactPage() {
                   <span className="text-xs text-[#718096] mt-0.5">
                     We reply within 24 hours on working days
                   </span>
+                  <InlineContact placement="contact_page" lead="Need a faster answer?" className="mt-2" />
                 </div>
               </div>
 
