@@ -38,7 +38,7 @@ export default function SignupModal({ isOpen, onClose, redirectTo }: SignupModal
 
   if (!isOpen) return null;
 
-  // Everyone lands on the dashboard; accounts without drafting access see the checkout there (StartGate).
+  // Everyone lands on the dashboard; if pay-first is switched on, StartGate shows the checkout there.
   const landing = redirectTo ?? "/start/dashboard";
 
   const handleGoogle = async () => {
@@ -113,7 +113,7 @@ export default function SignupModal({ isOpen, onClose, redirectTo }: SignupModal
         </h2>
         <p style={{ margin: "0 0 1.25rem", fontSize: "0.86rem", color: "#55636D", lineHeight: 1.5 }}>
           {mode === "signup"
-            ? "Create your account, then choose a plan to start your Will."
+            ? "Create your account to start your Will and save your progress."
             : "Sign in with a one-time code sent to your email."}
         </p>
 
