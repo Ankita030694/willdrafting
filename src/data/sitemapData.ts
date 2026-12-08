@@ -4283,6 +4283,14 @@ export const staticPages: SitemapPageItem[] = [
     changefreq: "weekly",
     priority: 0.8,
   },
+  {
+    title: "4 Bank Nominees Rule (Banking Laws Act 2025): Do You Need a Will?",
+    href: "/blogs/banking-laws-amendment-2025-four-nominees-bank-locker-will-india",
+    category: "Guides",
+    date: "2026-12-08",
+    changefreq: "weekly",
+    priority: 0.8,
+  },
 ];
 
 /**
