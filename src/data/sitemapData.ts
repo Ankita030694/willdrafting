@@ -4291,6 +4291,14 @@ export const staticPages: SitemapPageItem[] = [
     changefreq: "weekly",
     priority: 0.8,
   },
+  {
+    title: "RBI Deceased Depositor Claim Rules 2026: Claim Bank Money Fast",
+    href: "/blogs/rbi-deceased-depositor-claim-rules-2025-2026-simplified-settlement",
+    category: "Guides",
+    date: "2026-12-09",
+    changefreq: "weekly",
+    priority: 0.8,
+  },
 ];
 
 /**
