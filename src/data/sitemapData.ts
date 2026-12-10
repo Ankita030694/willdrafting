@@ -4299,6 +4299,14 @@ export const staticPages: SitemapPageItem[] = [
     changefreq: "weekly",
     priority: 0.8,
   },
+  {
+    title: "SEBI 2026 Demat & Mutual Fund Nomination Mandate: Complete Rules",
+    href: "/blogs/sebi-2026-nomination-mandate-10-nominees-demat-mutual-funds-will",
+    category: "Guides",
+    date: "2026-12-10",
+    changefreq: "weekly",
+    priority: 0.8,
+  },
 ];
 
 /**
