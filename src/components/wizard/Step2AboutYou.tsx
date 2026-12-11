@@ -1,6 +1,7 @@
 "use client";
 
-import React, { useState, useEffect } from "react";import WizardButton from "./button";
+import React, { useState, useEffect } from "react";
+import WizardButton from "./button";
 
 import { WillDraftingState, ReligionPersonalLaw, MaritalStatus } from "@/lib/willDraftingStore";
 import {
@@ -68,7 +69,8 @@ export default function Step2AboutYou({
         formData.aadhaar?.trim() ||
         formData.address?.trim() ||
         formData.pincode?.trim() ||
-        formData.workplace?.trim()
+        formData.workplace?.trim() ||
+        formData.hasForeignWill
     )
   );
 
@@ -1031,7 +1033,11 @@ export default function Step2AboutYou({
                     />
                   </div>
                   <div style={{ fontSize: "0.73rem", color: "#6B7280" }}>
-                    {isHi
+                    {formData.hasForeignWill
+                      ? isHi
+                        ? "यह वसीयत केवल भारत में स्थित संपत्ति से जुड़ी पुरानी वसीयतों को रद्द करेगी।"
+                        : "This Will revokes earlier Wills only as far as they deal with your assets in India."
+                      : isHi
                       ? "यह वसीयत आपके द्वारा पूर्व में बनाई गई सभी वसीयतों को कानूनी रूप से रद्द और प्रतिस्थापित कर देगी।"
                       : "This Will automatically revokes and supersedes any prior Wills or testamentary writings."}
                   </div>
@@ -1047,6 +1053,86 @@ export default function Step2AboutYou({
                         key={String(opt.val)}
                         type="button"
                         onClick={() => patchTestator({ hasPreviousWill: opt.val })}
+                        style={{
+                          padding: "0.35rem 0.75rem",
+                          borderRadius: "999px",
+                          fontSize: "0.75rem",
+                          fontWeight: 700,
+                          border: active ? "1.5px solid var(--color-gold)" : "1px solid #D1D5DB",
+                          backgroundColor: active ? "rgba(198, 83, 120, 0.1)" : "#FFFFFF",
+                          color: active ? "var(--color-gold)" : "#4B5563",
+                          cursor: "pointer",
+                        }}
+                      >
+                        {opt.label}
+                      </button>
+                    );
+                  })}
+                </div>
+              </div>
+
+              {/* Separate Will abroad (e.g. NRIs): limits this Will, and its revocation clause, to assets in India */}
+              <div
+                className="step2-revocation-box"
+                style={{
+                  display: "flex",
+                  flexWrap: "wrap",
+                  alignItems: "center",
+                  justifyContent: "space-between",
+                  gap: "0.75rem",
+                  padding: "0.75rem 1rem",
+                  marginTop: "0.6rem",
+                  borderRadius: "12px",
+                  backgroundColor: "rgba(23, 34, 40, 0.02)",
+                  border: "1px solid #E5E7EB",
+                }}
+              >
+                <div style={{ flex: "1 1 260px", minWidth: 0 }}>
+                  <div style={{ fontSize: "0.82rem", fontWeight: 700, color: "#111827" }} className="inline-flex items-center">
+                    <span>
+                      {isHi
+                        ? "क्या किसी दूसरे देश में आपकी कोई वसीयत है जो लागू रहनी चाहिए?"
+                        : "Do you have a Will in another country that must stay in force?"}
+                    </span>
+                    <InfoTooltip
+                      text="Choose Yes if you have, or are making, a separate Will abroad for your assets outside India. This Will then covers only your assets in India and cancels earlier Wills only for those Indian assets, so your foreign Will is not revoked."
+                      hindiText="यदि भारत के बाहर की संपत्ति के लिए आपकी कोई अलग विदेशी वसीयत है या आप बना रहे हैं तो 'हाँ' चुनें। तब यह वसीयत केवल भारत में स्थित संपत्ति पर लागू होगी और केवल उसी संपत्ति से जुड़ी पुरानी वसीयतों को रद्द करेगी, आपकी विदेशी वसीयत रद्द नहीं होगी।"
+                    />
+                  </div>
+                  <div style={{ fontSize: "0.73rem", color: "#6B7280" }}>
+                    {formData.hasForeignWill
+                      ? isHi
+                        ? "यह वसीयत केवल भारत में स्थित संपत्ति पर लागू होगी। आपकी विदेशी वसीयत लागू रहेगी।"
+                        : "This Will covers only your assets in India. Your foreign Will stays in force."
+                      : isHi
+                      ? "सामान्यतः NRI के लिए, जिनकी विदेश में अलग वसीयत है।"
+                      : "Usually for NRIs who keep a separate Will abroad."}
+                  </div>
+                  {formData.hasForeignWill && (
+                    <input
+                      type="text"
+                      name="foreignWillCountry"
+                      aria-label={isHi ? "दूसरी वसीयत का देश (वैकल्पिक)" : "Country of the other Will (optional)"}
+                      placeholder={isHi ? "देश (वैकल्पिक)" : "Country (optional), e.g. Australia"}
+                      value={formData.foreignWillCountry || ""}
+                      maxLength={60}
+                      onChange={(e) => patchTestator({ foreignWillCountry: e.target.value.replace(/[^A-Za-z .,'()-]/g, "") })}
+                      className="form-input"
+                      style={{ display: "block", width: "100%", maxWidth: "340px", marginTop: "0.5rem", fontSize: "0.8rem", padding: "0.4rem 0.65rem" }}
+                    />
+                  )}
+                </div>
+                <div className="step2-revocation-btns" style={{ display: "flex", gap: "0.45rem" }}>
+                  {[
+                    { val: false, label: isHi ? "नहीं" : "No" },
+                    { val: true, label: isHi ? "हाँ (विदेशी वसीयत लागू रखें)" : "Yes (Keep Foreign Will)" },
+                  ].map((opt) => {
+                    const active = Boolean(formData.hasForeignWill) === opt.val;
+                    return (
+                      <button
+                        key={String(opt.val)}
+                        type="button"
+                        onClick={() => patchTestator(opt.val ? { hasForeignWill: true } : { hasForeignWill: false, foreignWillCountry: "" })}
                         style={{
                           padding: "0.35rem 0.75rem",
                           borderRadius: "999px",

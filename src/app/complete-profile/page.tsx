@@ -7,6 +7,14 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import { WHATSAPP_CONSENT_TEXT } from "@/lib/whatsapp/consent";
 
+/** Reads ?next= and accepts only a same-site path, so the link cannot be used to redirect elsewhere. */
+function getReturnPath(): string {
+  if (typeof window === "undefined") return "/dashboard";
+  const next = new URLSearchParams(window.location.search).get("next") || "";
+  const isLocalPath = next.startsWith("/") && !next.startsWith("//") && !next.includes("\\");
+  return isLocalPath && !next.startsWith("/complete-profile") ? next : "/dashboard";
+}
+
 export default function CompleteProfilePage() {
   const router = useRouter();
   const { data: session, update } = useSession();
@@ -40,7 +48,9 @@ export default function CompleteProfilePage() {
       if (res.ok) {
         // Trigger session update to clear needsPhone flag
         await update();
-        router.push("/dashboard");
+        // Return to the page that sent the person here (usually the pay step), so adding a phone
+        // number does not silently drop the payment they had just started.
+        router.push(getReturnPath());
         router.refresh();
       } else {
         setErrorMessage(data.error || "Failed to update profile. Please try again.");

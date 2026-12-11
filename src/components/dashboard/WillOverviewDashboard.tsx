@@ -488,7 +488,11 @@ export default function WillOverviewDashboard({
               <div className="bento-info-tile" title={state.testator.hasPreviousWill ? "Revokes Earlier Will" : "First & Original Will"}>
                 <span className="bento-tile-label"><ScrollText size={11} style={{ color: "#C65378" }} /> Will Status:</span>
                 <span className="bento-tile-value">
-                  {state.testator.hasPreviousWill ? "Replaces Earlier Will" : "First & Original Will"}
+                  {state.testator.hasForeignWill
+                    ? "India Assets Only"
+                    : state.testator.hasPreviousWill
+                    ? "Replaces Earlier Will"
+                    : "First & Original Will"}
                 </span>
               </div>
             </div>
@@ -969,7 +973,12 @@ export default function WillOverviewDashboard({
                 </div>
                 <div className="bento-appoint-extra" title={state.executorAlternate?.name ? `Backup: ${state.executorAlternate.name}` : "No backup chosen"}>
                   {state.executorAlternate?.name ? (
-                    <span>Backup: <strong>{state.executorAlternate.name}</strong></span>
+                    <span>
+                      Backup: <strong>{state.executorAlternate.name}</strong>
+                      {state.executorSecondAlternate?.name?.trim() ? (
+                        <>, then <strong>{state.executorSecondAlternate.name}</strong></>
+                      ) : null}
+                    </span>
                   ) : (
                     <span style={{ color: "#7A8B94" }}>Backup: None</span>
                   )}
@@ -1215,7 +1224,9 @@ export default function WillOverviewDashboard({
                     <div className="bento-data-row" style={{ gridColumn: "span 2" }}>
                       <span className="bento-data-label">Previous Will Status:</span>
                       <strong className="bento-data-val">
-                        {state.testator.hasPreviousWill
+                        {state.testator.hasForeignWill
+                          ? "This Will covers your assets in India only. Your Will abroad stays in force."
+                          : state.testator.hasPreviousWill
                           ? "You had an earlier Will - this new Will officially cancels and replaces it."
                           : "No earlier Will. This is your first official Will."}
                       </strong>
@@ -1576,6 +1587,12 @@ export default function WillOverviewDashboard({
                       <p style={{ fontSize: "0.75rem", color: "#49585F", margin: "0.4rem 0 0" }}>
                         Steps in to manage your Will if your primary manager is unable or unavailable.
                       </p>
+                      {state.executorSecondAlternate?.name?.trim() && (
+                        <p style={{ fontSize: "0.78rem", color: "#49585F", margin: "0.4rem 0 0" }}>
+                          Second backup: <strong style={{ color: "#172228" }}>{state.executorSecondAlternate.name}</strong>
+                          {state.executorSecondAlternate.relationship ? ` (${state.executorSecondAlternate.relationship})` : ""}. Acts only if both of the above cannot.
+                        </p>
+                      )}
                     </div>
 
                     <div className="bento-modal-card-item" style={{ gridColumn: "span 2" }}>

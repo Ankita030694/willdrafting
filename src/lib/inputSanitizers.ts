@@ -270,7 +270,7 @@ export function normalizeWillState(state: WillDraftingState, final = false): Wil
     name
   );
 
-  const contactKeys = ["executorPrimary", "executorAlternate", "guardianPrimary", "guardianAlternate"] as const;
+  const contactKeys = ["executorPrimary", "executorAlternate", "executorSecondAlternate", "guardianPrimary", "guardianAlternate"] as const;
   for (const key of contactKeys) {
     const c = s[key];
     if (!c) continue;

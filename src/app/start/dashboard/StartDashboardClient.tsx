@@ -14,7 +14,7 @@ import { useTrackWizardStep } from "@/hooks/useTrackWizardStep";
 import { Menu } from "lucide-react";
 
 function StartDashboardContent() {
-  const { data: session } = useSession();
+  const { data: session, status: sessionStatus } = useSession();
   const userEmail = session?.user?.email;
   const router = useRouter();
   const { lang, setLang } = useLanguage();
@@ -25,8 +25,13 @@ function StartDashboardContent() {
   useTrackWizardStep(1, mounted && Boolean(session?.user));
 
   useEffect(() => {
+    // Same rule as the wizard: do not load or reconcile a draft until we know whose session this is.
+    if (sessionStatus === "loading") return;
     if (userEmail) {
       setActiveUser(userEmail);
+    } else if (sessionStatus === "unauthenticated") {
+      // Signed out: work on the guest draft, never on the last account's cached Will.
+      setActiveUser(null);
     }
     void useWillStore.getState().initSession(userEmail).then(() => {
       if (session?.user) {
@@ -60,7 +65,7 @@ function StartDashboardContent() {
     if (typeof window !== "undefined" && window.innerWidth <= 900) {
       setSidebarOpen(false);
     }
-  }, [userEmail, session?.user]);
+  }, [sessionStatus, userEmail, session?.user]);
 
   const handleStepJump = (step: number) => {
     setMobileDrawerOpen(false);

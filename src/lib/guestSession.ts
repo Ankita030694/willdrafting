@@ -14,6 +14,11 @@ export function generateGuestSessionId(): string {
   return `gst_${Date.now().toString(36)}_${Math.random().toString(36).substring(2, 12)}`;
 }
 
+/** Only ids this app generates are accepted, so the value is safe to use in queries and limit keys. */
+export function isValidGuestSessionId(id: string | null | undefined): id is string {
+  return typeof id === "string" && /^gst_[A-Za-z0-9_]{10,80}$/.test(id);
+}
+
 /**
  * Parses the raw cookie header string and extracts the guest session ID if present.
  */
@@ -30,12 +35,17 @@ export function getGuestSessionFromCookieHeader(cookieHeader: string | null | un
  */
 export function readGuestSessionFromRequest(request: NextRequest): string | null {
   const fromCookie = request.cookies.get(GUEST_SESSION_COOKIE)?.value?.trim();
-  if (fromCookie) return fromCookie;
+  if (isValidGuestSessionId(fromCookie)) return fromCookie;
 
   const fromHeader = request.headers.get("x-guest-session-id")?.trim();
-  if (fromHeader) return fromHeader;
+  if (isValidGuestSessionId(fromHeader)) return fromHeader;
 
   return null;
+}
+
+/** Ends the guest session on the response (used once its draft has been handed to an account). */
+export function clearGuestSessionCookie(response: NextResponse): void {
+  response.cookies.set(GUEST_SESSION_COOKIE, "", { maxAge: 0, path: "/" });
 }
 
 /**
@@ -87,4 +97,18 @@ export function getOrSetClientGuestSession(): string {
   }
 
   return sessionId;
+}
+
+/**
+ * Client-side: forgets the guest session id. Called after sign-in has handed the guest draft to
+ * the account, so the next signed-out visitor on this browser starts a fresh, empty guest draft.
+ */
+export function clearClientGuestSession(): void {
+  if (typeof window === "undefined") return;
+  try {
+    document.cookie = `${GUEST_SESSION_COOKIE}=; path=/; max-age=0; SameSite=Lax`;
+    localStorage.removeItem(GUEST_SESSION_STORAGE_KEY);
+  } catch {
+    // storage unavailable: nothing to clear
+  }
 }

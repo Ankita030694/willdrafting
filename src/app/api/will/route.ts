@@ -1,19 +1,21 @@
 import { NextRequest, NextResponse } from "next/server";
 import { auth } from "@/auth";
-import { jsonError } from "@/lib/http";
+import { getClientIp, jsonError } from "@/lib/http";
 import { checkRateLimit } from "@/lib/rateLimit";
 import {
   MAX_WILL_BYTES,
   claimGuestWill,
   deleteWill,
+  getGuestWill,
   getWill,
   publicWill,
   resolveSessionAccount,
   sanitizeIncomingState,
+  saveGuestWill,
   saveWill,
 } from "@/lib/wills";
-import { readGuestSessionFromRequest } from "@/lib/guestSession";
-import { hasStartAccess } from "@/lib/startAccess";
+import { clearGuestSessionCookie, readGuestSessionFromRequest } from "@/lib/guestSession";
+import { PAY_FIRST_ENABLED, hasStartAccess } from "@/lib/startAccess";
 
 export const dynamic = "force-dynamic";
 
@@ -31,30 +33,41 @@ function unauthorized() {
   return jsonError("Please log in to continue.", 401, { loginRequired: true });
 }
 
+const NO_STORE = { "Cache-Control": "no-store" };
+
+/** New guest drafts one address may start per day. Existing drafts keep saving past this. */
+const MAX_NEW_GUEST_DRAFTS_PER_IP = 15;
+
 /**
  * Loads the saved Will:
- * - If signed in: returns the user's account will (automatically claiming any guest session).
- * - If guest: returns the guest will tied to the anonymous guest session cookie/header.
+ * - Signed in: returns the account's Will. A guest draft from this browser session is handed to
+ *   the account first (see claimGuestWill), after which the guest session is ended.
+ * - Guest: returns the draft tied to the anonymous guest session cookie, if there is one.
  */
 export async function GET(request: NextRequest) {
   try {
     const me = await requireAccount();
+    const guestSession = readGuestSessionFromRequest(request);
 
     if (me) {
-      // 1. Registered User Flow
-      const guestSession = readGuestSessionFromRequest(request);
-      if (guestSession) {
-        // Handshake: Claim guest will if user doesn't already have one
-        await claimGuestWill(me.userId, me.email, guestSession);
-      }
+      const claimed = guestSession ? await claimGuestWill(me.userId, me.email, guestSession) : null;
+      const will = claimed ?? (await getWill(me.userId));
 
-      const will = await getWill(me.userId);
-      if (!will) return NextResponse.json({ exists: false, paid: me.paid, isGuest: false });
-      return NextResponse.json(publicWill(will, me.paid), { headers: { "Cache-Control": "no-store" } });
+      const body = will
+        ? { ...publicWill(will, me.paid), claimedGuest: Boolean(claimed) }
+        : { exists: false, paid: me.paid, isGuest: false, claimedGuest: false };
+      const res = NextResponse.json(body, { headers: NO_STORE });
+      // The draft now belongs to this account only: the guest session that held it is over.
+      if (claimed) clearGuestSessionCookie(res);
+      return res;
     }
 
-    // Guests are not allowed: login is required.
-    return unauthorized();
+    // Guests may draft only while the questionnaire is open to everyone.
+    if (PAY_FIRST_ENABLED) return unauthorized();
+
+    const guestWill = guestSession ? await getGuestWill(guestSession) : null;
+    if (!guestWill) return NextResponse.json({ exists: false, paid: false, isGuest: true }, { headers: NO_STORE });
+    return NextResponse.json({ ...publicWill(guestWill, false), isGuest: true }, { headers: NO_STORE });
   } catch (error) {
     console.error("GET /api/will error:", error);
     return jsonError("Could not load your Will.", 500);
@@ -63,8 +76,12 @@ export async function GET(request: NextRequest) {
 
 /**
  * Saves the questionnaire:
- * - Authenticated users save by userId to permanent records.
- * - Anonymous guests save by sessionId with a 30-day TTL.
+ * - Signed-in accounts save by userId to their permanent record.
+ * - Guests save by guest session id, kept for 30 days and handed to their account at sign-in.
+ *
+ * The browser says which of the two it believes it is (`asGuest`). When that disagrees with the
+ * session the server sees, nothing is saved: a guest's draft must never land in whichever account
+ * happens to be signed in, and an account's Will must never be stored as an anonymous draft.
  */
 export async function PUT(request: NextRequest) {
   try {
@@ -79,9 +96,13 @@ export async function PUT(request: NextRequest) {
     } catch {
       return jsonError("Invalid JSON.", 400);
     }
+    const asGuest = (body as { asGuest?: unknown })?.asGuest === true;
 
     // 1. Authenticated User Flow
     if (me) {
+      if (asGuest) {
+        return jsonError("You are signed in. Reloading your Will.", 409, { signedIn: true });
+      }
       // Pay-first: only paying customers and accounts that were drafting before it may save.
       if (!hasStartAccess(me.account)) {
         return jsonError("Please choose a plan to start your Will.", 402, { paymentRequired: true });
@@ -108,8 +129,35 @@ export async function PUT(request: NextRequest) {
       });
     }
 
-    // Guests are not allowed: login is required.
-    return unauthorized();
+    // 2. Guest Flow
+    const guestSession = readGuestSessionFromRequest(request);
+    if (PAY_FIRST_ENABLED || !asGuest || !guestSession) return unauthorized();
+
+    const limit = await checkRateLimit(`will_guest_save_${guestSession}`, 120, 60 * 1000);
+    if (!limit.allowed) {
+      return jsonError("Saving too frequently. Please slow down.", 429, { retryAfterSeconds: limit.retryAfterSeconds });
+    }
+
+    const state = sanitizeIncomingState((body as { state?: unknown })?.state, false);
+    if (!state) return jsonError("Invalid Will data.", 400);
+
+    // Anonymous writes: cap how many NEW drafts one address can create, so the endpoint cannot be
+    // used to fill the database. Saving an existing draft is not affected.
+    if (!(await getGuestWill(guestSession))) {
+      const perIp = await checkRateLimit(`will_guest_new_${getClientIp(request)}`, MAX_NEW_GUEST_DRAFTS_PER_IP, 24 * 60 * 60 * 1000);
+      if (!perIp.allowed) {
+        return jsonError("Please sign in to save your Will.", 429, { loginRequired: true });
+      }
+    }
+
+    const result = await saveGuestWill(guestSession, state);
+    return NextResponse.json({
+      success: true,
+      version: result.will.version,
+      updatedAt: result.will.updatedAt,
+      paid: false,
+      isGuest: true,
+    });
   } catch (error) {
     console.error("PUT /api/will error:", error);
     return jsonError("Could not save your Will.", 500);

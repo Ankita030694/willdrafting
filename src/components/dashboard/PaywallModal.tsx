@@ -79,7 +79,7 @@ export default function PaywallModal({ isOpen, onClose }: PaywallModalProps) {
         if (data.needsPhone) {
           setLoading(false);
           onClose();
-          router.push("/complete-profile");
+          router.push(`/complete-profile?next=${encodeURIComponent(window.location.pathname + window.location.search)}`);
           return;
         }
         throw new Error(data.error || "Could not start the payment.");

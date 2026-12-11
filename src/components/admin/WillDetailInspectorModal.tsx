@@ -415,7 +415,7 @@ export default function WillDetailInspectorModal({
                       <div><span style={{ color: "#55636D" }}>Phone in Will:</span> <strong style={{ color: "#172228" }}>{t?.phone || "-"}</strong></div>
                       <div><span style={{ color: "#55636D" }}>City / State / PIN:</span> <strong style={{ color: "#172228" }}>{[t?.city, t?.state, t?.pincode].filter(Boolean).join(", ") || "-"}</strong></div>
                       <div><span style={{ color: "#55636D" }}>Citizenship:</span> <strong style={{ color: "#172228" }}>{t?.citizenship || "-"}</strong></div>
-                      <div><span style={{ color: "#55636D" }}>Previous Will:</span> <strong style={{ color: "#172228" }}>{t?.hasPreviousWill ? (t?.revokePreviousWill ? "Yes (Revoked)" : "Yes") : "No"}</strong></div>
+                      <div><span style={{ color: "#55636D" }}>Previous Will:</span> <strong style={{ color: "#172228" }}>{t?.hasPreviousWill ? (t?.revokePreviousWill ? "Yes (Revoked)" : "Yes") : "No"}{t?.hasForeignWill ? ` • Keeps foreign Will${t?.foreignWillCountry?.trim() ? ` (${t.foreignWillCountry.trim()})` : ""}: India assets only` : ""}</strong></div>
                       <div style={{ gridColumn: "1 / -1" }}>
                         <span style={{ color: "#55636D" }}>Residential Address:</span> <strong style={{ color: "#172228" }}>{t?.address || "-"}</strong>
                       </div>
@@ -587,6 +587,13 @@ export default function WillDetailInspectorModal({
                           <div style={{ color: "#172228" }}><strong>{s.executorAlternate?.name || "Not appointed"}</strong> {s.executorAlternate?.relationship ? `(${s.executorAlternate.relationship})` : ""}</div>
                           <div style={{ color: "#49585F" }}>{[s.executorAlternate?.phone, s.executorAlternate?.email, s.executorAlternate?.address].filter(Boolean).join(" • ")}</div>
                         </div>
+                        {s.executorSecondAlternate?.name?.trim() && (
+                          <div style={{ borderTop: "1px solid rgba(23, 34, 40, 0.06)", paddingTop: "0.45rem" }}>
+                            <div style={{ color: "#55636D", fontWeight: 600 }}>Second Alternate Executor</div>
+                            <div style={{ color: "#172228" }}><strong>{s.executorSecondAlternate.name}</strong> {s.executorSecondAlternate.relationship ? `(${s.executorSecondAlternate.relationship})` : ""}</div>
+                            <div style={{ color: "#49585F" }}>{[s.executorSecondAlternate.phone, s.executorSecondAlternate.email, s.executorSecondAlternate.address].filter(Boolean).join(" • ")}</div>
+                          </div>
+                        )}
                       </div>
                     </div>
 

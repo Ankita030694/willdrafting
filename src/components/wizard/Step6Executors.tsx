@@ -1,6 +1,7 @@
 "use client";
 
-import React, { useState, useEffect } from "react";import WizardButton from "./button";
+import React, { useState, useEffect } from "react";
+import WizardButton from "./button";
 
 import {
   WillDraftingState,
@@ -78,11 +79,17 @@ export default function Step6Executors({
     }
   );
 
+  // Optional third in line (e.g. spouse, then son, then daughter). An empty name means "none".
+  // Read straight from the saved state, so it needs no local copy to keep in step.
+  const second: PersonContact = state.executorSecondAlternate || { name: "", relationship: "", phone: "", email: "", address: "" };
+
   useEffect(() => {
     if (state.executorPrimary) setPrimary(state.executorPrimary);
     if (state.executorAlternate) {
       setAlternate(state.executorAlternate);
-      setHasAlternate(Boolean(state.executorAlternate.name));
+      // Only ever switch the section ON from saved data. Switching it off here closed the section
+      // again the moment someone opened it, because the name is still empty at that point.
+      if (state.executorAlternate.name) setHasAlternate(true);
     }
   }, [state.executorPrimary, state.executorAlternate]);
 
@@ -110,12 +117,23 @@ export default function Step6Executors({
     });
   };
 
+  const patchSecond = (patch: Partial<PersonContact>) => {
+    onUpdate((statePrev) => ({
+      ...statePrev,
+      executorSecondAlternate: {
+        ...(statePrev.executorSecondAlternate || { name: "", relationship: "", phone: "", email: "", address: "" }),
+        ...patch,
+      },
+    }));
+  };
+
   const handleToggleAlternate = (checked: boolean) => {
     setHasAlternate(checked);
     if (!checked) {
       onUpdate((statePrev) => ({
         ...statePrev,
         executorAlternate: { name: "", relationship: "", phone: "", email: "", address: "" },
+        executorSecondAlternate: { name: "", relationship: "", phone: "", email: "", address: "" },
       }));
     } else {
       onUpdate((statePrev) => ({
@@ -159,6 +177,17 @@ export default function Step6Executors({
     });
   };
 
+  const handleSelectSecondFromFamily = (f: typeof state.familyMembers[0]) => {
+    const resolvedAddr = resolveFamilyAddress(f.address);
+    patchSecond({
+      name: f.name,
+      relationship: f.relationship === "other" && f.customRelationship ? f.customRelationship : f.relationship,
+      phone: f.phone || "",
+      email: f.email || "",
+      address: resolvedAddr || "",
+    });
+  };
+
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
 
@@ -185,10 +214,24 @@ export default function Step6Executors({
       return;
     }
 
+    const hasSecond = hasAlternate && Boolean(second.name.trim());
+    if (hasSecond) {
+      const secondName = second.name.trim().toLowerCase();
+      if (secondName === primary.name.trim().toLowerCase() || secondName === alternate.name.trim().toLowerCase()) {
+        setErrorMsg(
+          isHi
+            ? "दूसरा वैकल्पिक एग्जीक्यूटर ऊपर चुने गए दोनों व्यक्तियों से अलग होना चाहिए।"
+            : "The Second Alternate Executor must be a different person from the Primary and Alternate Executors."
+        );
+        return;
+      }
+    }
+
     onUpdate((prev: WillDraftingState) => ({
       ...prev,
       executorPrimary: primary,
       executorAlternate: hasAlternate ? alternate : { name: "", relationship: "", phone: "", email: "", address: "" },
+      executorSecondAlternate: hasSecond ? second : { name: "", relationship: "", phone: "", email: "", address: "" },
     }));
 
     onNext();
@@ -747,6 +790,129 @@ export default function Step6Executors({
                       backgroundColor: "transparent",
                     }}
                   />
+                </div>
+
+                {/* Optional third in line */}
+                <div className="md:col-span-2 w-full min-w-0" style={{ borderTop: "1px dashed #D1D5DB", paddingTop: "1.1rem" }}>
+                  <div className="flex flex-wrap items-center justify-between gap-2" style={{ marginBottom: "0.9rem" }}>
+                    <div>
+                      <div style={{ fontSize: "0.9rem", fontWeight: 700, color: "var(--color-navy)" }} className="inline-flex items-center">
+                        <span>{isHi ? "दूसरा वैकल्पिक एग्जीक्यूटर (ऐच्छिक)" : "Second Alternate Executor (Optional)"}</span>
+                        <InfoTooltip
+                          text="Optional third person in the order. They act only if both your Primary Executor and your Alternate Executor are unable or unwilling to act. Leave blank if you do not need one."
+                          hindiText="क्रम में तीसरा व्यक्ति (ऐच्छिक)। ये तभी कार्य करेंगे जब आपके प्राथमिक और वैकल्पिक, दोनों एग्जीक्यूटर कार्य करने में असमर्थ या अनिच्छुक हों। आवश्यकता न हो तो खाली छोड़ दें।"
+                        />
+                      </div>
+                      <span style={{ fontSize: "0.75rem", color: "var(--color-slate)", display: "block" }}>
+                        {isHi
+                          ? "तभी कार्य करेंगे जब ऊपर के दोनों व्यक्ति कार्य न कर सकें।"
+                          : "Acts only if both people above cannot. Leave blank if not needed."}
+                      </span>
+                    </div>
+                    {adultFamily.filter((f) => f.name !== primary.name && f.name !== alternate.name).length > 0 && (
+                      <div className="flex flex-wrap items-center gap-1.5">
+                        <span className="text-[11px] font-bold tracking-[0.12em] uppercase text-[#6B7280] mr-1">Quick Select:</span>
+                        {adultFamily
+                          .filter((f) => f.name !== primary.name && f.name !== alternate.name)
+                          .map((f) => {
+                            const isSel = second.name === f.name;
+                            return (
+                              <button
+                                type="button"
+                                key={f.id}
+                                onClick={() => handleSelectSecondFromFamily(f)}
+                                style={{
+                                  padding: "0.22rem 0.6rem",
+                                  borderRadius: "999px",
+                                  border: isSel ? "1.5px solid var(--color-gold)" : "1px solid #E5E7EB",
+                                  backgroundColor: isSel ? "rgba(198, 83, 120, 0.1)" : "rgba(23, 34, 40, 0.03)",
+                                  cursor: "pointer",
+                                  display: "inline-flex",
+                                  alignItems: "center",
+                                  gap: "0.3rem",
+                                  fontSize: "0.73rem",
+                                  fontWeight: isSel ? 700 : 500,
+                                  color: isSel ? "var(--color-gold)" : "var(--color-navy)",
+                                }}
+                              >
+                                <span>{f.name}</span>
+                                <span style={{ fontSize: "0.66rem", color: "var(--color-slate)" }}>({f.relationship})</span>
+                                {isSel && <CheckCircle2 size={12} color="var(--color-gold)" />}
+                              </button>
+                            );
+                          })}
+                      </div>
+                    )}
+                  </div>
+
+                  <div className="grid grid-cols-1 md:grid-cols-2 gap-x-8 gap-y-6 items-end w-full min-w-0">
+                    <div className="flex flex-col min-w-0 w-full">
+                      <label htmlFor="exec-second-name" className="text-[11px] font-bold tracking-[0.14em] uppercase text-[#6B7280] mb-1.5 inline-flex items-center">
+                        {isHi ? "पूर्ण कानूनी नाम" : "Full Legal Name"}
+                      </label>
+                      <input
+                        id="exec-second-name"
+                        type="text"
+                        value={second.name}
+                        onChange={(e) => patchSecond({ name: sanitizeNameInput(e.target.value) })}
+                        placeholder="e.g., Anita Sharma"
+                        className="w-full bg-transparent border-0 border-b border-[#D1D5DB] focus:border-[#111827] focus:ring-0 px-0 py-2 text-[15px] text-[#111827] placeholder:text-[#9CA3AF] placeholder:font-light outline-none transition-colors rounded-none shadow-none"
+                        style={{
+                          borderTop: "none",
+                          borderLeft: "none",
+                          borderRight: "none",
+                          borderRadius: 0,
+                          paddingLeft: 0,
+                          paddingRight: 0,
+                          backgroundColor: "transparent",
+                        }}
+                      />
+                    </div>
+                    <div className="flex flex-col min-w-0 w-full">
+                      <label htmlFor="exec-second-relationship" className="text-[11px] font-bold tracking-[0.14em] uppercase text-[#6B7280] mb-1.5 inline-flex items-center">
+                        {isHi ? "संबंध" : "Relationship"}
+                      </label>
+                      <input
+                        id="exec-second-relationship"
+                        type="text"
+                        value={second.relationship}
+                        onChange={(e) => patchSecond({ relationship: sanitizeNameInput(e.target.value) })}
+                        placeholder="e.g., Daughter"
+                        className="w-full bg-transparent border-0 border-b border-[#D1D5DB] focus:border-[#111827] focus:ring-0 px-0 py-2 text-[15px] text-[#111827] placeholder:text-[#9CA3AF] placeholder:font-light outline-none transition-colors rounded-none shadow-none"
+                        style={{
+                          borderTop: "none",
+                          borderLeft: "none",
+                          borderRight: "none",
+                          borderRadius: 0,
+                          paddingLeft: 0,
+                          paddingRight: 0,
+                          backgroundColor: "transparent",
+                        }}
+                      />
+                    </div>
+                    <div className="flex flex-col min-w-0 w-full md:col-span-2">
+                      <label htmlFor="exec-second-address" className="text-[11px] font-bold tracking-[0.14em] uppercase text-[#6B7280] mb-1.5 inline-flex items-center">
+                        {isHi ? "आवासीय पता (ऐच्छिक)" : "Residential Address (Optional)"}
+                      </label>
+                      <input
+                        id="exec-second-address"
+                        type="text"
+                        value={second.address || ""}
+                        onChange={(e) => patchSecond({ address: e.target.value })}
+                        placeholder="e.g., Delhi, NCR"
+                        className="w-full bg-transparent border-0 border-b border-[#D1D5DB] focus:border-[#111827] focus:ring-0 px-0 py-2 text-[15px] text-[#111827] placeholder:text-[#9CA3AF] placeholder:font-light outline-none transition-colors rounded-none shadow-none"
+                        style={{
+                          borderTop: "none",
+                          borderLeft: "none",
+                          borderRight: "none",
+                          borderRadius: 0,
+                          paddingLeft: 0,
+                          paddingRight: 0,
+                          backgroundColor: "transparent",
+                        }}
+                      />
+                    </div>
+                  </div>
                 </div>
               </div>
             )}

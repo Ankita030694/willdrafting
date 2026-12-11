@@ -75,13 +75,22 @@ export default function Step14FinalWill({ state: propState, onBack }: Step14Fina
   const [downloadError, setDownloadError] = useState("");
   const [showWatermark, setShowWatermark] = useState(false);
 
+  // The server takes several seconds to build the PDF. Without a busy state the button looks dead,
+  // people click it again and every click starts another render and uses up the download limit.
+  const [downloading, setDownloading] = useState(false);
+
   const printWithServerAuth = async () => {
+    if (downloading) return;
     setDownloadError("");
-    const auth = await downloadWillPdf();
-    if (!auth.ok) {
-      if (auth.status === 402) setPaywallOpen(true);
-      setDownloadError(auth.error || "Download is not available.");
-      return;
+    setDownloading(true);
+    try {
+      const auth = await downloadWillPdf();
+      if (!auth.ok) {
+        if (auth.status === 402) setPaywallOpen(true);
+        setDownloadError(auth.error || "Download is not available.");
+      }
+    } finally {
+      setDownloading(false);
     }
   };
 
@@ -201,6 +210,8 @@ export default function Step14FinalWill({ state: propState, onBack }: Step14Fina
 
           <button
             onClick={handlePrint}
+            disabled={downloading}
+            aria-busy={downloading}
             className="btn btn-gold"
             style={{
               padding: "0.55rem 1.15rem",
@@ -211,10 +222,15 @@ export default function Step14FinalWill({ state: propState, onBack }: Step14Fina
               gap: "0.45rem",
               fontWeight: 700,
               boxShadow: "0 2px 10px rgba(198, 83, 120, 0.25)",
-              cursor: "pointer",
+              cursor: downloading ? "wait" : "pointer",
+              opacity: downloading ? 0.7 : 1,
             }}
           >
-            {isPaid ? (
+            {downloading ? (
+              <>
+                <Download size={15} /> {isHi ? "PDF तैयार हो रहा है…" : "Preparing your PDF…"}
+              </>
+            ) : isPaid ? (
               isVerified ? (
                 <>
                   <Printer size={15} />{" "}

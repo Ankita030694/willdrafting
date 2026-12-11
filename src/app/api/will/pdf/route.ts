@@ -1,5 +1,6 @@
 import { NextRequest, NextResponse } from "next/server";
 import fs from "fs";
+import path from "path";
 import { auth } from "@/auth";
 import { logFunnelEvent } from "@/lib/accounts";
 import { jsonError } from "@/lib/http";
@@ -20,29 +21,41 @@ const LOCAL_CHROME_PATHS = [
   "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
 ].filter(Boolean) as string[];
 
-const BROWSER_ARGS = [
+/** Flags for a locally installed Chrome (development, or a server that sets CHROME_PATH). */
+const LOCAL_BROWSER_ARGS = [
   "--no-sandbox",
   "--disable-setuid-sandbox",
   "--disable-dev-shm-usage",
-  "--disable-accelerated-2d-canvas",
   "--disable-gpu",
   "--no-first-run",
 ];
+
+/**
+ * Where the packaged Chromium archives can sit inside the deployed function. The package's own
+ * default follows its real (pnpm) path; this second location covers a build that kept the files
+ * under the plain node_modules path instead. See outputFileTracingIncludes in next.config.ts.
+ */
+function findPackagedChromiumDir(): string | undefined {
+  const dir = path.join(process.cwd(), "node_modules", "@sparticuz", "chromium", "bin");
+  return fs.existsSync(path.join(dir, "chromium.br")) ? dir : undefined;
+}
 
 async function launchBrowser() {
   const puppeteer = (await import("puppeteer-core")).default;
   const local = process.env.NODE_ENV !== "production" ? LOCAL_CHROME_PATHS.find((p) => fs.existsSync(p)) : undefined;
   if (local) {
-    return puppeteer.launch({ executablePath: local, headless: true, args: BROWSER_ARGS });
+    return puppeteer.launch({ executablePath: local, headless: true, args: LOCAL_BROWSER_ARGS });
   }
   if (process.env.CHROME_PATH && fs.existsSync(process.env.CHROME_PATH)) {
-    return puppeteer.launch({ executablePath: process.env.CHROME_PATH, headless: true, args: BROWSER_ARGS });
+    return puppeteer.launch({ executablePath: process.env.CHROME_PATH, headless: true, args: LOCAL_BROWSER_ARGS });
   }
+  // Serverless (Vercel): the bundled binary is chrome-headless-shell, so it must be launched in
+  // "shell" mode with the package's own flag set and nothing that fights it (e.g. --disable-gpu).
   const chromium = (await import("@sparticuz/chromium")).default;
   return puppeteer.launch({
-    args: [...chromium.args, ...BROWSER_ARGS],
-    executablePath: await chromium.executablePath(),
-    headless: true,
+    args: await puppeteer.defaultArgs({ args: chromium.args, headless: "shell" }),
+    executablePath: await chromium.executablePath(findPackagedChromiumDir()),
+    headless: "shell",
   });
 }
 

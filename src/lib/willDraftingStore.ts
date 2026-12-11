@@ -28,6 +28,14 @@ export interface TestatorProfile {
   citizenship: string;
   hasPreviousWill: boolean;
   revokePreviousWill: boolean;
+  /**
+   * The testator has (or is making) a Will in another country that must stay in force. This Will
+   * is then limited to assets in India and revokes earlier Wills only as far as they deal with
+   * those assets (see the revocation and residuary clauses).
+   */
+  hasForeignWill?: boolean;
+  /** Optional: the country of that other Will, named in the revocation clause. */
+  foreignWillCountry?: string;
 }
 
 export interface FamilyMember {
@@ -170,6 +178,8 @@ export interface WillDraftingState {
   residuaryBackup02Name?: string;
   executorPrimary: PersonContact;
   executorAlternate: PersonContact;
+  /** Optional third in line: acts only if both the Executor and the Alternate Executor cannot. */
+  executorSecondAlternate?: PersonContact;
   guardianPrimary: PersonContact;
   guardianAlternate: PersonContact;
   guardianSpecialInstructions: string;
@@ -1224,6 +1234,7 @@ export function runLegalHealthCheck(rawState: WillDraftingState): LegalHealthChe
     const isExecutorOrGuardian =
       formatPersonDetails(state.executorPrimary.name) === fName ||
       formatPersonDetails(state.executorAlternate.name) === fName ||
+      formatPersonDetails(state.executorSecondAlternate?.name || "") === fName ||
       formatPersonDetails(state.guardianPrimary.name) === fName ||
       formatPersonDetails(state.guardianAlternate.name) === fName;
     return !hasAssetShare && !isResiduary && !isExecutorOrGuardian;
@@ -1382,8 +1393,14 @@ export function runLegalHealthCheck(rawState: WillDraftingState): LegalHealthChe
       severity: "warning",
       category: "assets",
       title: "Cross-Border Immovable Property Detected (Lex Situs Rule)",
-      explanation: `Immovable property ${foreignImmovableAssets.map((a) => `"${a.name}" (${a.addressOrInstitution})`).join(", ")} appears to be located outside India. Under Section 5(1) of the Indian Succession Act, 1925, succession to immovable property is governed by the local law of the country where the land is situated (lex situs), not Indian law.`,
-      actionRecommendation: "Verify local inheritance and foreign ownership laws in that jurisdiction or execute a separate mirror Will in that country.",
+      explanation: `Immovable property ${foreignImmovableAssets.map((a) => `"${a.name}" (${a.addressOrInstitution})`).join(", ")} appears to be located outside India. Under Section 5(1) of the Indian Succession Act, 1925, succession to immovable property is governed by the local law of the country where the land is situated (lex situs), not Indian law.${
+        t.hasForeignWill
+          ? " You have also chosen to limit this Will to your assets in India and keep a separate Will abroad, so listing this property here contradicts that choice."
+          : ""
+      }`,
+      actionRecommendation: t.hasForeignWill
+        ? "Remove this property from this Will and deal with it in your Will abroad, which stays in force."
+        : "Verify local inheritance and foreign ownership laws in that jurisdiction or execute a separate mirror Will in that country.",
       resolved: false,
     });
   }
@@ -1510,10 +1527,13 @@ export function runLegalHealthCheck(rawState: WillDraftingState): LegalHealthChe
   } else {
     const execPrimLower = formatPersonDetails(state.executorPrimary.name);
     const execAltLower = formatPersonDetails(state.executorAlternate.name);
+    const execSecondLower = formatPersonDetails(state.executorSecondAlternate?.name || "");
     const executorMinorMatch = state.familyMembers.find(
       (f) =>
         (f.isMinor || calculateIsMinor(f.dob)) &&
-        (formatPersonDetails(f.name) === execPrimLower || (execAltLower && formatPersonDetails(f.name) === execAltLower))
+        (formatPersonDetails(f.name) === execPrimLower ||
+          (execAltLower && formatPersonDetails(f.name) === execAltLower) ||
+          (execSecondLower && formatPersonDetails(f.name) === execSecondLower))
     );
 
     if (executorMinorMatch) {
@@ -1536,6 +1556,16 @@ export function runLegalHealthCheck(rawState: WillDraftingState): LegalHealthChe
         actionRecommendation: "Appoint a different adult as Alternate Executor in Step 5 (Executor).",
         resolved: false,
       });
+    } else if (execSecondLower && (execSecondLower === execPrimLower || execSecondLower === execAltLower)) {
+      issues.push({
+        id: "chk-executor-conflict",
+        severity: "critical",
+        category: "executor",
+        title: "Second Alternate Executor Is Already Named Above",
+        explanation: `You named "${state.executorSecondAlternate?.name}" as Second Alternate Executor, but the same person is already your Primary or Alternate Executor. Each person in the order must be different.`,
+        actionRecommendation: "Appoint a different adult as Second Alternate Executor in Step 5 (Executor), or leave it blank.",
+        resolved: false,
+      });
     }
 
     if (!state.executorPrimary.address?.trim() || !state.executorPrimary.phone?.trim()) {
@@ -1550,7 +1580,7 @@ export function runLegalHealthCheck(rawState: WillDraftingState): LegalHealthChe
       });
     }
 
-    if (!state.executorAlternate.name?.trim()) {
+    if (!state.executorAlternate.name?.trim() && !state.executorSecondAlternate?.name?.trim()) {
       issues.push({
         id: "chk-alt-executor-missing",
         severity: "advisory",
@@ -1626,7 +1656,13 @@ export function generateWillClauses(rawState: WillDraftingState): GeneratedClaus
   };
 
   // Clause 1: Revocation of Previous Wills
-  const revocationText = t.hasPreviousWill
+  // Territorial version: for a testator who keeps a separate Will abroad (typically an NRI). The
+  // default wording revokes every earlier Will anywhere, which would cancel that foreign Will too.
+  const keepsForeignWill = Boolean(t.hasForeignWill);
+  const foreignWillCountry = (t.foreignWillCountry || "").trim();
+  const revocationText = keepsForeignWill
+    ? `This Will is confined to, and disposes only of, my movable and immovable property, assets, rights, and interests situated in India (hereinafter "my Indian Estate"). I hereby revoke, cancel, and annul all former Wills, Codicils, and testamentary dispositions heretofore made by me only insofar as they relate to my Indian Estate. I expressly declare that this Will does not revoke, alter, or affect any Will or testamentary disposition made by me in respect of my property and assets situated outside India${foreignWillCountry ? `, including in ${foreignWillCountry}` : ""}, which shall remain in full force and effect and shall operate concurrently with this Will. I declare this instrument to be my sole and operative Last Will and Testament in respect of my Indian Estate.`
+    : t.hasPreviousWill
     ? `I declare that I had previously executed a Will / testamentary disposition, and I hereby expressly revoke, cancel, and annul all former Wills, Codicils, testamentary dispositions, and instruments of a testamentary nature heretofore made by me at any time, and declare this instrument to be my sole, exclusive, and operative Last Will and Testament.`
     : `I hereby revoke, cancel, and annul all former Wills, Codicils, testamentary dispositions, and instruments of a testamentary nature (if any) heretofore made by me at any time, and declare this instrument to be my sole, exclusive, and operative Last Will and Testament.`;
 
@@ -1634,7 +1670,9 @@ export function generateWillClauses(rawState: WillDraftingState): GeneratedClaus
     id: "cls-revocation",
     clauseNumber: 1,
     category: "Revocation",
-    title: "Revocation of All Prior Wills and Codicils",
+    title: keepsForeignWill
+      ? "Scope of this Will and Revocation of Prior Wills Relating to Assets in India"
+      : "Revocation of All Prior Wills and Codicils",
     standardText: revocationText,
     currentText: revocationText,
     isLawyerEdited: false,
@@ -1715,12 +1753,24 @@ export function generateWillClauses(rawState: WillDraftingState): GeneratedClaus
   const execPrimary = (state.executorPrimary.name || "").trim() || "[Primary Executor]";
   const execPrimaryRel = (state.executorPrimary.relationship || "").trim() || "trusted nominee";
   const execPrimaryDetails = formatContactSummary(state.executorPrimary);
-  const execAlternateName = (state.executorAlternate.name || "").trim();
-  const execAlternateRel = (state.executorAlternate.relationship || "").trim() || "Alternate";
-  const execAlternateDetails = formatContactSummary(state.executorAlternate);
-  const execAlternate = execAlternateName
-    ? ` In the event that the said ${execPrimary} predeceases me, is unwilling, unable, or renounces the executorship, I nominate and appoint ${execAlternateName} (${execAlternateRel})${execAlternateDetails} to be the sole Alternate Executor of this my Will.`
-    : "";
+  // Order of succession: Executor, then Alternate, then (optional) Second Alternate. If only the
+  // second slot is filled, that person simply becomes the Alternate.
+  const execBackups = [state.executorAlternate, state.executorSecondAlternate].filter(
+    (p): p is PersonContact => Boolean(p?.name?.trim())
+  );
+  const execAlternateName = (execBackups[0]?.name || "").trim();
+  const execAlternateRel = (execBackups[0]?.relationship || "").trim() || "Alternate";
+  const execAlternateDetails = formatContactSummary(execBackups[0]);
+  const execSecondName = (execBackups[1]?.name || "").trim();
+  const execSecondRel = (execBackups[1]?.relationship || "").trim() || "Second Alternate";
+  const execSecondDetails = formatContactSummary(execBackups[1]);
+  const execAlternate =
+    (execAlternateName
+      ? ` In the event that the said ${execPrimary} predeceases me, is unwilling, unable, or renounces the executorship, I nominate and appoint ${execAlternateName} (${execAlternateRel})${execAlternateDetails} to be the sole Alternate Executor of this my Will.`
+      : "") +
+    (execSecondName
+      ? ` In the event that the said ${execAlternateName} also predeceases me, is unwilling, unable, or renounces the executorship, I nominate and appoint ${execSecondName} (${execSecondRel})${execSecondDetails} to be the sole Second Alternate Executor of this my Will.`
+      : "");
 
   const executorClauseText = `I hereby appoint my ${execPrimaryRel}, ${execPrimary}${execPrimaryDetails}, to be the sole Executor of this my Last Will and Testament.${execAlternate} I direct that my Executor shall have full authority to undertake all acts, deeds, filings, transmissions, nominations, banking formalities, legal proceedings, and regulatory compliances necessary for effective implementation of this Will.`;
 
@@ -1859,13 +1909,22 @@ export function generateWillClauses(rawState: WillDraftingState): GeneratedClaus
     ? ` If the primary residuary legatee(s) do not survive me, said residue shall devolve upon ${residuaryBackupPhrase} absolutely and forever.`
     : "";
 
+  // A Will limited to India must not sweep up property abroad, which the foreign Will deals with.
+  const residueScope = state.testator.hasForeignWill
+    ? "my estate situated in India, of every nature and kind whatsoever"
+    : "my estate, of every nature and kind whatsoever and wheresoever situate";
+  const afterAcquired = state.testator.hasForeignWill
+    ? "any property situated in India acquired by me after the execution of this Will"
+    : "any property acquired by me after the execution of this Will";
+  const residuaryText = `I give, devise, and bequeath all the rest, residue, and remainder of ${residueScope}, whether movable or immovable, tangible or intangible, including any lapsed or failed bequests, debts owing to me, tax refunds, digital rights, and ${afterAcquired}, unto ${residuaryPrimaryPhrase} absolutely and forever.${residuaryAlt}`;
+
   clauses.push({
     id: "cls-residuary",
     clauseNumber: clauses.length + 1,
     category: "Residuary Estate",
     title: "Devise of Rest, Residue and Remainder of Estate",
-    standardText: `I give, devise, and bequeath all the rest, residue, and remainder of my estate, of every nature and kind whatsoever and wheresoever situate, whether movable or immovable, tangible or intangible, including any lapsed or failed bequests, debts owing to me, tax refunds, digital rights, and any property acquired by me after the execution of this Will, unto ${residuaryPrimaryPhrase} absolutely and forever.${residuaryAlt}`,
-    currentText: `I give, devise, and bequeath all the rest, residue, and remainder of my estate, of every nature and kind whatsoever and wheresoever situate, whether movable or immovable, tangible or intangible, including any lapsed or failed bequests, debts owing to me, tax refunds, digital rights, and any property acquired by me after the execution of this Will, unto ${residuaryPrimaryPhrase} absolutely and forever.${residuaryAlt}`,
+    standardText: residuaryText,
+    currentText: residuaryText,
     isLawyerEdited: false,
     clarificationRequested: false,
     riskLevel: primaryRes1 ? "low" : "high",
@@ -1999,6 +2058,26 @@ export function generateWillClauses(rawState: WillDraftingState): GeneratedClaus
 }
 
 export const generateDefaultClauses = generateWillClauses;
+
+/**
+ * True when a draft holds nothing the person typed themselves. Signing in pre-fills the name,
+ * email and phone, so those do not count. Used on the server and in the browser to decide whether
+ * a guest draft may become an account's Will.
+ */
+export function isEffectivelyEmptyWill(state: WillDraftingState | null | undefined): boolean {
+  if (!state) return true;
+  const t = state.testator;
+  return (
+    !state.familyMembers?.length &&
+    !state.assets?.length &&
+    !state.allocations?.length &&
+    !t?.dob &&
+    !t?.address &&
+    !t?.pan &&
+    !t?.aadhaar &&
+    !t?.fatherOrMotherName
+  );
+}
 
 export function createBlankState(userProfile?: {
   name?: string | null;

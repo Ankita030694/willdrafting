@@ -3,7 +3,7 @@ import { ObjectId } from "mongodb";
 import { funnelEventsCol, leadsCol, usersCol, willsCol } from "@/lib/db/collections";
 import type { WillDoc } from "@/lib/db/types";
 import { findAccountById, logFunnelEvent, type Account } from "@/lib/accounts";
-import { BLANK_STATE, runLegalHealthCheck, type WillDraftingState } from "@/lib/willDraftingStore";
+import { BLANK_STATE, isEffectivelyEmptyWill, runLegalHealthCheck, type WillDraftingState } from "@/lib/willDraftingStore";
 import { normalizeWillState } from "@/lib/inputSanitizers";
 
 /** Hard cap on a saved will (JSON bytes) so the endpoint cannot be used to store arbitrary blobs. */
@@ -38,7 +38,7 @@ export function hashWillState(state: unknown): string {
     return crypto.createHash("sha256").update(JSON.stringify(state)).digest("hex");
   }
   const s = state as Record<string, unknown>;
-  const canonical = {
+  const canonical: Record<string, unknown> = {
     testator: s.testator ?? null,
     familyMembers: s.familyMembers ?? [],
     assets: s.assets ?? [],
@@ -57,6 +57,10 @@ export function hashWillState(state: unknown): string {
     emotionalReason: s.emotionalReason ?? null,
     funeralWishes: s.funeralWishes ?? null,
   };
+  // Added later, so it is included only when filled in: Wills verified before this field existed
+  // (and Wills that leave it blank) must keep producing the same fingerprint.
+  const secondAlternate = s.executorSecondAlternate as { name?: string } | null | undefined;
+  if (secondAlternate?.name?.trim()) canonical.executorSecondAlternate = secondAlternate;
   return crypto.createHash("sha256").update(JSON.stringify(canonical)).digest("hex");
 }
 
@@ -285,40 +289,76 @@ export async function saveGuestWill(sessionId: string, state: WillDraftingState)
 }
 
 /**
- * Claims a guest draft when a user registers or logs in.
- * If the user already has a saved will, we keep the user's existing will.
- * Otherwise, the guest will is converted into the user's permanent will.
+ * Hands the guest draft of this browser session to the account that just signed in.
+ *
+ *  - Account has no Will yet: the guest document itself becomes the account's Will.
+ *  - Account has an empty, unlocked Will (sign-in pre-fills only name / email / phone): the guest
+ *    answers replace it and the guest document is removed.
+ *  - Account already has a Will with content, or a locked one: nothing changes and the guest
+ *    draft is left alone. It is never merged into, or written over, a real Will.
+ *
+ * Either way a draft ends up owned by at most one account: a claimed draft loses its session id
+ * (or is deleted), so the guest session can no longer read it and no second account can claim it.
+ * Returns the account's Will when a draft was claimed, otherwise null.
  */
 export async function claimGuestWill(userId: ObjectId, email: string, sessionId: string): Promise<WillDoc | null> {
   const col = await willsCol();
-  const guestWill = await col.findOne({ sessionId, isGuest: true });
-  if (!guestWill) return null;
 
-  const existingUserWill = await col.findOne({ userId });
-  if (existingUserWill) {
-    return existingUserWill;
+  for (let attempt = 0; attempt < 2; attempt++) {
+    const guestWill = await col.findOne({ sessionId, isGuest: true });
+    if (!guestWill) return null;
+
+    const existing = await col.findOne({ userId });
+    const now = new Date();
+
+    if (!existing) {
+      try {
+        const claimed = await col.findOneAndUpdate(
+          { _id: guestWill._id, isGuest: true },
+          {
+            $set: { userId, email, isGuest: false, updatedAt: now },
+            $unset: { sessionId: 1, expiresAt: 1 },
+            $inc: { version: 1 },
+          },
+          { returnDocument: "after" }
+        );
+        return claimed; // null when another request claimed it first
+      } catch (err) {
+        // The account's first save landed in parallel (unique userId): look again and decide afresh.
+        if ((err as { code?: number }).code === 11000) continue;
+        throw err;
+      }
+    }
+
+    if (existing.lockedAt || existing.detailsVerified) return null;
+    if (!isEffectivelyEmptyWill(existing.state) || isEffectivelyEmptyWill(guestWill.state)) return null;
+
+    // Take the guest document first: deleting it is the atomic step that lets only one caller win.
+    const taken = await col.findOneAndDelete({ _id: guestWill._id, isGuest: true });
+    if (!taken) return null;
+
+    const merged = await col.findOneAndUpdate(
+      { _id: existing._id, lockedAt: null as never },
+      {
+        $set: {
+          state: taken.state,
+          email,
+          updatedAt: now,
+          detailsVerified: false,
+          detailsVerifiedAt: null,
+          verifiedHash: null,
+        },
+        $inc: { version: 1 },
+      },
+      { returnDocument: "after" }
+    );
+    if (merged) return merged;
+
+    // The account's Will was locked in the meantime: put the guest draft back untouched.
+    await col.insertOne(taken).catch(() => undefined);
+    return null;
   }
-
-  const now = new Date();
-  const updated = await col.findOneAndUpdate(
-    { _id: guestWill._id, isGuest: true },
-    {
-      $set: {
-        userId,
-        email,
-        isGuest: false,
-        updatedAt: now,
-      },
-      $unset: {
-        sessionId: 1,
-        expiresAt: 1,
-      },
-      $inc: { version: 1 },
-    },
-    { returnDocument: "after" }
-  );
-
-  return updated;
+  return null;
 }
 
 export interface Completeness {

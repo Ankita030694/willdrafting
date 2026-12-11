@@ -37,6 +37,9 @@ export default function WillVerificationModal({
   const userName = state.testator.fullName || session?.user?.name || "";
   const userPhone = state.testator.phone || session?.user?.phone || "";
   const isAuthenticated = Boolean(session?.user?.id);
+  // The local cache is keyed by the ACCOUNT email. The email typed in Step 2 can differ (e.g. a
+  // Google sign-in), and syncing under that one saves nothing or, worse, a blank Will.
+  const accountEmail = session?.user?.email || null;
 
   // Check critical statutory issues
   const allIssues = runLegalHealthCheck(state);
@@ -82,8 +85,8 @@ export default function WillVerificationModal({
     setError("");
     setLoading(true);
     try {
-      await updateSession();
-      const targetEmail = state.testator.email || userEmail;
+      const freshSession = await updateSession();
+      const targetEmail = freshSession?.user?.email || accountEmail;
       // Claim guest draft into the newly authenticated account & sync latest state
       await hydrateWillFromServer(targetEmail);
       await syncWillNow(targetEmail);
@@ -127,7 +130,7 @@ export default function WillVerificationModal({
     setNeedsSignIn(false);
     setSendingOtp(true);
     try {
-      const sync = await syncWillNow(userEmail);
+      const sync = await syncWillNow(accountEmail);
       if (sync.unauthenticated) {
         setNeedsSignIn(true);
         return;
@@ -148,7 +151,7 @@ export default function WillVerificationModal({
         if (data.retryAfterSeconds) setCooldown(data.retryAfterSeconds);
         if (res.status === 409 && data.code === "ALREADY_VERIFIED") {
           useWillStore.getState().markVerifiedLocally();
-          await hydrateWillFromServer(userEmail);
+          await hydrateWillFromServer(accountEmail);
           onVerified();
           onClose();
           return;
@@ -198,7 +201,7 @@ export default function WillVerificationModal({
 
       // Immediately lock client state & pull server verified flags
       useWillStore.getState().markVerifiedLocally(data.verifiedAt);
-      await hydrateWillFromServer(userEmail);
+      await hydrateWillFromServer(accountEmail);
 
       setSuccess(true);
       setTimeout(() => {

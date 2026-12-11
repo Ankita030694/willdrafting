@@ -39,7 +39,7 @@ import {
 
 function WizardContent() {
   const router = useRouter();
-  const { data: session } = useSession();
+  const { data: session, status: sessionStatus } = useSession();
   const userEmail = session?.user?.email;
   const params = useParams<{ step?: string }>();
   const searchParams = useSearchParams();
@@ -64,8 +64,14 @@ function WizardContent() {
   }, [initialStep, rawStepParam, router]);
 
   useEffect(() => {
+    // Wait until we know whether this is a guest or a signed-in user, so the guest draft is never
+    // loaded (or reconciled with the server) on behalf of an account, or the other way round.
+    if (sessionStatus === "loading") return;
     if (userEmail) {
       setActiveUser(userEmail);
+    } else if (sessionStatus === "unauthenticated") {
+      // Signed out: work on the guest draft, never on the last account's cached Will.
+      setActiveUser(null);
     }
     // Initialize central store session (handles local read + server hydration for guests & users)
     void useWillStore.getState().initSession(userEmail).then(() => {
@@ -96,7 +102,7 @@ function WizardContent() {
       }
       setMounted(true);
     });
-  }, [userEmail, session?.user]);
+  }, [sessionStatus, userEmail, session?.user]);
 
   const handleChangeLang = (nextLang: "en" | "hi") => {
     setLang(nextLang);

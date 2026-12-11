@@ -5,6 +5,17 @@ const nextConfig: NextConfig = {
   reactCompiler: true,
   htmlLimitedBots: /.*/,
   serverExternalPackages: ["@sparticuz/chromium", "puppeteer-core"],
+  // The Will PDF route launches the Chromium that ships inside @sparticuz/chromium as Brotli
+  // archives (bin/*.br). The package finds them at runtime through import.meta.url, which file
+  // tracing cannot follow, so without this they are left out of the serverless function and
+  // every download fails with "The input directory .../chromium/bin does not exist".
+  // Both globs are needed: pnpm keeps the real files under node_modules/.pnpm.
+  outputFileTracingIncludes: {
+    "/api/will/pdf": [
+      "./node_modules/@sparticuz/chromium/bin/**/*",
+      "./node_modules/.pnpm/@sparticuz+chromium@*/node_modules/@sparticuz/chromium/bin/**/*",
+    ],
+  },
   images: {
     unoptimized: true,
     dangerouslyAllowSVG: true,

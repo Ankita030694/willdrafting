@@ -445,6 +445,7 @@ export function clearStepData(
     case 6:
       next.executorPrimary = { ...BLANK_STATE.executorPrimary };
       next.executorAlternate = { ...BLANK_STATE.executorAlternate };
+      next.executorSecondAlternate = undefined;
       break;
     case 7:
       next.guardianPrimary = { ...BLANK_STATE.guardianPrimary };

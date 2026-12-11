@@ -1163,7 +1163,9 @@ export default function Step10Review({
             <div className="bento-info-tile" title="Revocation of Prior Wills" style={{ gridColumn: "span 2", backgroundColor: "rgba(46, 125, 50, 0.05)" }}>
               <span className="bento-tile-label"><ScrollText size={11} style={{ color: "#2E7D32" }} /> Prior Will Status:</span>
               <span className="bento-tile-value" style={{ fontSize: "0.72rem", fontWeight: 600 }}>
-                {testator.hasPreviousWill
+                {testator.hasForeignWill
+                  ? `Covers assets in India only. Earlier Wills are revoked only for those assets; your Will abroad${testator.foreignWillCountry?.trim() ? ` (${testator.foreignWillCountry.trim()})` : ""} stays in force.`
+                  : testator.hasPreviousWill
                   ? "Previous Will declared and formally revoked under Section 62 of Indian Succession Act."
                   : "First & Original Will - Declaring full testamentary freedom under Section 59."}
               </span>
@@ -2523,6 +2525,12 @@ export default function Step10Review({
               <span style={{ fontSize: "0.7rem", color: "#5E717D" }}>
                 {state.executorAlternate?.relationship || "Backup Executor"} • Steps in with equal powers if primary executor predeceases or becomes unable/unwilling to act.
               </span>
+              {state.executorSecondAlternate?.name?.trim() && (
+                <span style={{ fontSize: "0.7rem", color: "#5E717D", display: "block", marginTop: "0.35rem" }}>
+                  Second Alternate: <strong style={{ color: "#172228" }}>{state.executorSecondAlternate.name}</strong>
+                  {state.executorSecondAlternate.relationship ? ` (${state.executorSecondAlternate.relationship})` : ""} • Acts only if both of the above cannot.
+                </span>
+              )}
             </div>
 
             <div

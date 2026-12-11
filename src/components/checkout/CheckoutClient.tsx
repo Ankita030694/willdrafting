@@ -102,7 +102,7 @@ export default function CheckoutClient({
       const data = await res.json().catch(() => ({}));
       if (!res.ok) {
         if (data.needsPhone) {
-          router.push("/complete-profile");
+          router.push(`/complete-profile?next=${encodeURIComponent(window.location.pathname + window.location.search)}`);
           return;
         }
         throw new Error(data.error || "Could not start the payment. Please try again.");
