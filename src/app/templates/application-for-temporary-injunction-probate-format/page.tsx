@@ -5,6 +5,9 @@ import Footer from "@/components/Footer";
 import ProbateInjunctionClient from "./ProbateInjunctionClient";
 
 // Strict SEO compliance: Title 50-60 chars, Meta Description 140-155 chars, 0 em-dashes
+// Public page, same for every visitor: build once and serve from the CDN.
+export const dynamic = "force-static";
+
 export const metadata: Metadata = {
   title: {
     absolute: "Probate Injunction Application Format | WillDrafting", // exactly 52 characters

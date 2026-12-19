@@ -5,6 +5,9 @@ import Footer from "@/components/Footer";
 import WillFormatIndiaClient from "./WillFormatIndiaClient";
 import { buildWalkthroughVideoSchema } from "@/lib/videoSchema";
 
+// Public page, same for every visitor: build once and serve from the CDN.
+export const dynamic = "force-static";
+
 export const metadata: Metadata = {
   title: {
     absolute: "Will Format in India: Free Legal Template | WillDrafting",

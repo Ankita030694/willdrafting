@@ -12,6 +12,9 @@ const PAGE_TITLE = "MP Varisan Panchnama Affidavit Format | WillDrafting";
 const PAGE_DESCRIPTION =
   "Download free MP Varisan Panchnama affidavit format for Khasra Namantaran on RCMS portal. Complete Hindi draft for Patwari and Tehsildar approval.";
 
+// Public page, same for every visitor: build once and serve from the CDN.
+export const dynamic = "force-static";
+
 export const metadata: Metadata = {
   title: {
     absolute: PAGE_TITLE,

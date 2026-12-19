@@ -5,6 +5,9 @@ import Footer from "@/components/Footer";
 import LLPPartnerTransmissionClient from "./LLPPartnerTransmissionClient";
 
 // Screaming Frog SEO Rules: Title strictly 50-60 chars, Meta Description strictly 140-155 chars, 0 em-dashes
+// Public page, same for every visitor: build once and serve from the CDN.
+export const dynamic = "force-static";
+
 export const metadata: Metadata = {
   title: {
     absolute: "LLP Partner Transmission Notice Format | WillDrafting", // exactly 53 characters

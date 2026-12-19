@@ -4,6 +4,9 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import LivingWillFormatIndiaClient from "./LivingWillFormatIndiaClient";
 
+// Public page, same for every visitor: build once and serve from the CDN.
+export const dynamic = "force-static";
+
 export const metadata: Metadata = {
   title: {
     absolute: "Living Will Format India: 2023 Guidelines | WillDrafting",

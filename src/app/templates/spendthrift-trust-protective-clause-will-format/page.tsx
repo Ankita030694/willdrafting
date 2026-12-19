@@ -5,6 +5,9 @@ import Footer from "@/components/Footer";
 import SpendthriftTrustClauseClient from "./SpendthriftTrustClauseClient";
 
 // Screaming Frog SEO Rules: Title 30-60 chars (52), Meta Description 70-154 chars (145), 0 em-dashes
+// Public page, same for every visitor: build once and serve from the CDN.
+export const dynamic = "force-static";
+
 export const metadata: Metadata = {
   title: {
     absolute: "Spendthrift Trust Clause Format India | WillDrafting", // 52 characters

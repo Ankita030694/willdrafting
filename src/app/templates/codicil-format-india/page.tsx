@@ -4,6 +4,9 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import CodicilFormatIndiaClient from "./CodicilFormatIndiaClient";
 
+// Public page, same for every visitor: build once and serve from the CDN.
+export const dynamic = "force-static";
+
 export const metadata: Metadata = {
   title: {
     absolute: "Codicil Format in India: Amend a Will | WillDrafting",

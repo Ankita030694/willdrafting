@@ -5,6 +5,9 @@ import Footer from "@/components/Footer";
 import MuslimWillClient from "./MuslimWillClient";
 
 // Screaming Frog Rules: Title strictly 50-60 chars, Meta Description strictly 140-155 chars, 0 em-dashes
+// Public page, same for every visitor: build once and serve from the CDN.
+export const dynamic = "force-static";
+
 export const metadata: Metadata = {
   title: {
     absolute: "Muslim Will Format in India: Wasiyat Guide | WillDrafting", // exactly 57 characters

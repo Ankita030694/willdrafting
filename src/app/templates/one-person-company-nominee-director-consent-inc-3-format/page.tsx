@@ -14,6 +14,9 @@ const META_DESC =
 const OG_ALT =
   "OPC Nominee Director Consent Form INC-3 Format Template and MCA Rules Guide";
 
+// Public page, same for every visitor: build once and serve from the CDN.
+export const dynamic = "force-static";
+
 export const metadata: Metadata = {
   title: {
     absolute: SEO_TITLE,

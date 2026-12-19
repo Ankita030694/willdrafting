@@ -11,6 +11,9 @@ const PAGE_TITLE = "HP Intkal Mutation Affidavit Format | WillDrafting";
 const PAGE_DESCRIPTION =
   "Download free Himachal Pradesh Intkal mutation affidavit format for Himbhoomi portal. Includes Section 118 agriculturist compliance declarations.";
 
+// Public page, same for every visitor: build once and serve from the CDN.
+export const dynamic = "force-static";
+
 export const metadata: Metadata = {
   title: {
     absolute: PAGE_TITLE,

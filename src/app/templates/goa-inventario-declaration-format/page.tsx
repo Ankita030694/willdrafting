@@ -5,6 +5,9 @@ import Footer from "@/components/Footer";
 import GoaInventarioClient from "./GoaInventarioClient";
 
 // Screaming Frog SEO Rules: Title 50-60 chars, Meta Description 140-154 chars, 0 em-dashes
+// Public page, same for every visitor: build once and serve from the CDN.
+export const dynamic = "force-static";
+
 export const metadata: Metadata = {
   title: {
     absolute: "Goa Inventario Legal Heir Format | WillDrafting.in", // 50 characters

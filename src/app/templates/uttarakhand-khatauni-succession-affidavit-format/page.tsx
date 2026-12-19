@@ -5,6 +5,9 @@ import Footer from "@/components/Footer";
 import UttarakhandKhatauniClient from "./UttarakhandKhatauniClient";
 
 // Screaming Frog SEO Rules: Title strictly 50-60 chars (54 chars), Meta Description strictly 140-155 chars (150 chars), 0 em-dashes
+// Public page, same for every visitor: build once and serve from the CDN.
+export const dynamic = "force-static";
+
 export const metadata: Metadata = {
   title: {
     absolute: "Uttarakhand Khatauni Mutation Affidavit | WillDrafting", // exactly 54 characters

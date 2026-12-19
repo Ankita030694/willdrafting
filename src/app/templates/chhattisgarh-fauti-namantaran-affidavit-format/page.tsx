@@ -12,6 +12,9 @@ const PAGE_TITLE = "Chhattisgarh Fauti Namantaran Affidavit | WillDrafting"; // 
 const PAGE_DESCRIPTION =
   "Download official Chhattisgarh Fauti Namantaran affidavit format for Bhuiyan portal. Complete Hindi draft for Khasra B1/P2 mutation in Tehsil office."; // 149 chars
 
+// Public page, same for every visitor: build once and serve from the CDN.
+export const dynamic = "force-static";
+
 export const metadata: Metadata = {
   title: {
     absolute: PAGE_TITLE,

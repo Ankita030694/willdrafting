@@ -12,6 +12,9 @@ const SEO_TITLE = "Healthcare Power of Attorney Format India | WillDrafting"; //
 const SEO_DESCRIPTION =
   "Download free Durable Power of Attorney for Healthcare format in India. Appoint medical surrogates under Powers of Attorney Act and Mental Healthcare Act."; // 154 chars
 
+// Public page, same for every visitor: build once and serve from the CDN.
+export const dynamic = "force-static";
+
 export const metadata: Metadata = {
   title: {
     absolute: SEO_TITLE,

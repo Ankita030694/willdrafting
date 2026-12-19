@@ -5,6 +5,9 @@ import Footer from "@/components/Footer";
 import IpRoyaltiesClient from "./IpRoyaltiesClient";
 
 // Screaming Frog SEO Rules: Title strictly 50-60 chars, Meta Description strictly 140-155 chars, 0 em-dashes
+// Public page, same for every visitor: build once and serve from the CDN.
+export const dynamic = "force-static";
+
 export const metadata: Metadata = {
   title: {
     absolute: "IP & Royalties Will Clause Format India | WillDrafting", // exactly 54 characters

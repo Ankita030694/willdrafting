@@ -13,6 +13,9 @@ const notoDevanagari = Noto_Sans_Devanagari({
 });
 
 // Screaming Frog SEO Rules: Title <= 60 chars (48 chars), Description <= 154 chars (146 chars), 0 em-dashes
+// Public page, same for every visitor: build once and serve from the CDN.
+export const dynamic = "force-static";
+
 export const metadata: Metadata = {
   title: {
     absolute: "Bihar Vanshavali Affidavit Format | WillDrafting",

@@ -14,6 +14,9 @@ const pageTitle = "Senior Citizen Gift Cancellation Format | WillDrafting";
 const pageDescription =
   "Download verified Section 23 Senior Citizens Act petition format to cancel gift deeds and evict abusive children before the Maintenance Tribunal.";
 
+// Public page, same for every visitor: build once and serve from the CDN.
+export const dynamic = "force-static";
+
 export const metadata: Metadata = {
   title: {
     absolute: pageTitle,
