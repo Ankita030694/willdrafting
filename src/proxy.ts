@@ -123,10 +123,17 @@ export default async function proxy(req: NextRequest, event: NextFetchEvent) {
   return withSecurityHeaders(response ?? NextResponse.next());
 }
 
+// The proxy runs as a function, so it is limited to the routes that need it:
+//   - the regional language templates, which need the x-lang request header so the
+//     root layout can set <html lang> (every key of TEMPLATE_LANG_MAP starts with
+//     /templates/will-format-; a language template added elsewhere needs a line here);
+//   - the signed-in areas below.
+// It used to match every request, including static files and cached pages. Nothing
+// is lost by narrowing it: next.config.ts already sends the same security headers
+// on every path and Content-Language on the language templates.
 export const config = {
   matcher: [
-    "/",
-    "/:path*",
+    "/templates/(will-format-.*)",
     "/dashboard/:path*",
     "/dashboard",
     "/authority/:path*",

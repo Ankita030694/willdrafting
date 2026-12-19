@@ -15,8 +15,6 @@ import {
   BLOG_DESCRIPTION_OVERRIDES,
 } from "@/lib/blogSlugs";
 
-export const dynamic = "force-dynamic";
-
 export const metadata: Metadata = {
   title: {
     absolute: "Indian Succession Law & Will Guides | WillDrafting.in",
@@ -264,7 +262,11 @@ export default async function BlogsPage() {
       });
     }
   } catch (error) {
-    console.warn("Could not load dynamic blogs from MongoDB on /blogs:", error);
+    // This page is cached. Rendering an empty list here would store an empty
+    // /blogs page until the next refresh, so fail instead: the build stops, or
+    // the last good cached copy keeps being served.
+    console.error("Could not load blogs from MongoDB on /blogs:", error);
+    throw error;
   }
 
   return (

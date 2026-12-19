@@ -1,6 +1,7 @@
 import { NextRequest, NextResponse } from "next/server";
 import { ObjectId } from "mongodb";
 import { blogImagesCol, blogsCol } from "@/lib/db/collections";
+import { revalidateBlogPages } from "@/lib/blogCache";
 import type { BlogFAQItem, BlogReferenceItem, BlogReviewItem } from "@/lib/db/types";
 
 export const dynamic = "force-dynamic";
@@ -198,6 +199,7 @@ export async function PUT(
     }
 
     await col.updateOne({ _id: new ObjectId(id) }, { $set: updateFields });
+    revalidateBlogPages();
     const updated = await col.findOne({ _id: new ObjectId(id) });
 
     return NextResponse.json({
@@ -235,6 +237,7 @@ export async function DELETE(
     }
 
     await col.deleteOne({ _id: new ObjectId(id) });
+    revalidateBlogPages();
 
     return NextResponse.json({
       success: true,

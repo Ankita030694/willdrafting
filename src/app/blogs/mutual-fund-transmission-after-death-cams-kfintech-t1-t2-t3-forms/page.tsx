@@ -1,7 +1,5 @@
 import BlogSlugPage, { generateMetadata as generateDynamicMetadata } from "../[slug]/page";
 
-export const dynamic = "force-dynamic";
-
 export async function generateMetadata() {
   return generateDynamicMetadata({
     params: Promise.resolve({ slug: "mutual-fund-transmission-after-death-cams-kfintech-t1-t2-t3-forms" }),

@@ -8,6 +8,9 @@ import FAQ from "@/components/faq";
 import CTA from "@/components/cta";
 import Footer from "@/components/Footer";
 
+// Public page, same for every visitor: build once and serve from the CDN.
+export const dynamic = "force-static";
+
 export const metadata: Metadata = {
   title: {
     absolute: "About Us | Estate Planning Advocates & AMA Legal Solutions",

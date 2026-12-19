@@ -27,6 +27,16 @@ Before creating or modifying any page, blog post, location guide, service page, 
 7. **Content Readability (Flesch Reading Ease ≥ 50.0):** Every indexable page must maintain a Flesch Reading Ease score **≥ 50.0** (aim for **≥ 55.0**, zero `Very Hard` or `Hard` pages) by using concise sentences and plain 1–2 syllable words alongside statutory terms.
 8. **Automated Verification:** Run `node scripts/seo-audit-check.mjs` before committing new or modified pages.
 
+# Page Caching Rules (Vercel cost)
+
+Public pages are built once and served from the CDN. A page that runs a function on every view costs money on each visitor and bot hit, so keep these rules:
+
+1. **Never add `export const dynamic = "force-dynamic"` to a public page** (home, about, pricing, contact, `/services`, `/locations`, `/tools`, `/templates`, `/blogs`). These sections are set to static in their `layout.tsx` or `page.tsx`; a page-level `force-dynamic` overrides that. The only exceptions are the nine regional language templates listed in `src/lib/templateLanguages.ts`, which need a per-request `<html lang>`.
+2. **Blog wrapper pages (`src/app/blogs/<slug>/page.tsx`) must not export `dynamic`.** Copy an existing wrapper: it only re-exports the `[slug]` page and its metadata.
+3. **Blog pages are cached** (`src/app/blogs/layout.tsx`): refreshed on every deploy, whenever the admin blog API writes (`revalidateBlogPages()` in `src/lib/blogCache.ts`), and once a day. Any new code that writes to the `blogs` collection inside the app must call `revalidateBlogPages()` after the write.
+4. **The build reads MongoDB** to prerender blog pages. If the database is unreachable the build fails on purpose, so a broken page is never cached.
+5. **`src/proxy.ts` runs only on the routes in its `matcher`.** Do not widen it to all paths; security headers come from `next.config.ts`.
+
 # Mandatory Blog Publish → Git → Live Deployment Workflow
 
 **Every blog that is generated and published to MongoDB MUST also be committed and pushed to GitHub.** The live site (https://www.willdrafting.in) is deployed via Vercel from the `main` branch of the GitHub repository. Changes to MongoDB alone are NOT sufficient — the static `page.tsx` route file and OG images must also be committed.

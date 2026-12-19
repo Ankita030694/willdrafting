@@ -13,6 +13,10 @@ import Footer from "@/components/Footer";
 import MapSection from "@/components/MapSection";
 import { buildWalkthroughVideoSchema } from "@/lib/videoSchema";
 
+// Public page, same for every visitor: build once and serve from the CDN.
+// (The root layout's header read returns nothing here, so <html lang> stays "en".)
+export const dynamic = "force-static";
+
 export const metadata: Metadata = {
   title: {
     absolute: "Online Will Drafting Platform India | WillDrafting.in",

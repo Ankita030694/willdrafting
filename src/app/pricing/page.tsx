@@ -20,6 +20,9 @@ import {
   Award,
 } from "lucide-react";
 
+// Public page, same for every visitor: build once and serve from the CDN.
+export const dynamic = "force-static";
+
 export const metadata: Metadata = {
   title: {
     absolute: "Will Drafting Charges in India | Online Will Fees",

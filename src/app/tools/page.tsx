@@ -5,8 +5,6 @@ import Footer from "@/components/Footer";
 import ToolsClient from "./ToolsClient";
 import { toolsData } from "@/data/toolsData";
 
-export const dynamic = "force-dynamic";
-
 // Strict SEO compliance: Title 50–60 chars, Meta Description 140–155 chars, 0 em-dashes
 export const metadata: Metadata = {
   title: {

@@ -1,6 +1,7 @@
 import { NextRequest, NextResponse } from "next/server";
 import { ObjectId } from "mongodb";
 import { blogsCol } from "@/lib/db/collections";
+import { revalidateBlogPages } from "@/lib/blogCache";
 import type { BlogDoc, BlogFAQItem, BlogReferenceItem, BlogReviewItem } from "@/lib/db/types";
 
 export const dynamic = "force-dynamic";
@@ -250,6 +251,7 @@ export async function POST(req: NextRequest) {
           },
         }
       );
+      revalidateBlogPages();
       const updated = await col.findOne({ _id: existing._id });
       return NextResponse.json({
         success: true,
@@ -288,6 +290,7 @@ export async function POST(req: NextRequest) {
     };
 
     await col.insertOne(newDoc);
+    revalidateBlogPages();
 
     return NextResponse.json({
       success: true,

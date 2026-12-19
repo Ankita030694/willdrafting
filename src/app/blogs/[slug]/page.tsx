@@ -1,4 +1,4 @@
-import React from "react";
+import React, { cache } from "react";
 import fs from "node:fs";
 import path from "node:path";
 import type { Metadata } from "next";
@@ -41,8 +41,15 @@ import {
   DELHI_MUTATION_FALLBACK_DOC,
 } from "@/data/delhiMutationBlogData";
 
-export const dynamic = "force-dynamic";
+// Caching for this page is set in ../layout.tsx (static, refreshed on publish and
+// once a day). Do not add `dynamic = "force-dynamic"` here.
 export const dynamicParams = true;
+
+// No posts are listed here on purpose: a slug without its own folder is built the
+// first time it is requested and then cached like the rest.
+export async function generateStaticParams(): Promise<{ slug: string }[]> {
+  return [];
+}
 
 interface PageProps {
   params: Promise<{
@@ -280,22 +287,22 @@ function normalizeBlogDateString(value: unknown, fallback?: unknown): string {
   return toSafeIsoDateString(value, fallback).split("T")[0];
 }
 
-async function findMongoBlogBySlug(slug: string): Promise<BlogDoc | null> {
-  try {
-    const col = await blogsCol();
-    const normalized = slug.toLowerCase().trim();
-    const candidateSlugs = getBlogSlugLookupCandidates(normalized);
-    const doc = await col.findOne({
-      $or: [
-        { slug: { $in: candidateSlugs } },
-        { aliases: { $in: candidateSlugs } as any },
-      ],
-    });
-    return doc || null;
-  } catch {
-    return null;
-  }
-}
+// A database error is thrown, not turned into "no such blog". These pages are
+// cached, so a swallowed error would store a 404 for a real post until the next
+// refresh. Throwing fails the build or keeps the last good cached copy instead.
+// `cache` shares the one lookup between generateMetadata and the page.
+const findMongoBlogBySlug = cache(async (slug: string): Promise<BlogDoc | null> => {
+  const col = await blogsCol();
+  const normalized = slug.toLowerCase().trim();
+  const candidateSlugs = getBlogSlugLookupCandidates(normalized);
+  const doc = await col.findOne({
+    $or: [
+      { slug: { $in: candidateSlugs } },
+      { aliases: { $in: candidateSlugs } as any },
+    ],
+  });
+  return doc || null;
+});
 
 async function findRelatedMongoBlogs(currentSlug: string, count = 3) {
   try {

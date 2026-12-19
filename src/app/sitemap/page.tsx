@@ -7,7 +7,11 @@ import { getAllSitemapLinks, sanitizeHref, SitemapPageItem } from "@/data/sitema
 import { blogsCol } from "@/lib/db/collections";
 import { canonicalizeBlogSlug, BLOG_TITLE_OVERRIDES } from "@/lib/blogSlugs";
 
-export const dynamic = "force-dynamic";
+// Cached and served from the CDN. It lists blogs from MongoDB, so it is refreshed
+// when a blog is published or edited (src/lib/blogCache.ts) and once a day as a
+// safety net.
+export const dynamic = "force-static";
+export const revalidate = 86400;
 
 // Strict SEO compliance: Title 50–60 chars, Meta Description 140–155 chars, 0 em-dashes
 export const metadata: Metadata = {
