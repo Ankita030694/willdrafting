@@ -45,6 +45,10 @@ async function isAdminSession() {
 
 export async function GET(req: NextRequest) {
   try {
+    if (!(await isAdminSession())) {
+      return NextResponse.json({ error: "Unauthorized" }, { status: 403 });
+    }
+
     const { searchParams } = new URL(req.url);
     const kind = searchParams.get("kind");
     const limit = Math.min(100, Math.max(1, Number(searchParams.get("limit") || 30)));
@@ -89,6 +93,10 @@ export async function GET(req: NextRequest) {
 
 export async function POST(req: NextRequest) {
   try {
+    if (!(await isAdminSession())) {
+      return NextResponse.json({ error: "Unauthorized" }, { status: 403 });
+    }
+
     const contentType = req.headers.get("content-type") || "";
     let rawBase64 = "";
     let mimeType = "image/png";

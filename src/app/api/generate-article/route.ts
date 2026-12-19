@@ -2,6 +2,20 @@ import { NextResponse } from "next/server";
 import { ObjectId } from "mongodb";
 import { blogsCol, promptsCol } from "@/lib/db/collections";
 import { DEFAULT_WILLDRAFTING_PROMPT } from "@/lib/defaultPrompts";
+import { auth } from "@/auth";
+
+// Admin-only API: every handler below refuses anyone who is not a signed-in superadmin.
+async function requireAdmin() {
+  try {
+    const session = await auth();
+    return session?.user?.role === "superadmin" ? session : null;
+  } catch {
+    return null;
+  }
+}
+
+const denied = () =>
+  NextResponse.json({ error: "Access denied. Administrator privileges required." }, { status: 403 });
 
 const MODEL_HEAVY = process.env.OPENAI_MODEL_HEAVY || "gpt-6-luna";
 const MODEL_LIGHT = process.env.OPENAI_MODEL_LIGHT || "gpt-6-luna";
@@ -523,6 +537,8 @@ Provide a laser-focused, non-generic technical legal briefing (~550 words) stric
 }
 
 export async function POST(request: Request) {
+  if (!(await requireAdmin())) return denied();
+
   try {
     const body = await request.json();
     const primaryKeyword =

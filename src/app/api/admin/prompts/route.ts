@@ -2,10 +2,26 @@ import { NextRequest, NextResponse } from "next/server";
 import { ObjectId } from "mongodb";
 import { promptsCol } from "@/lib/db/collections";
 import { WILLDRAFTING_PROMPT_PRESETS } from "@/lib/defaultPrompts";
+import { auth } from "@/auth";
+
+// Admin-only API: every handler below refuses anyone who is not a signed-in superadmin.
+async function requireAdmin() {
+  try {
+    const session = await auth();
+    return session?.user?.role === "superadmin" ? session : null;
+  } catch {
+    return null;
+  }
+}
+
+const denied = () =>
+  NextResponse.json({ error: "Access denied. Administrator privileges required." }, { status: 403 });
 
 export const dynamic = "force-dynamic";
 
 export async function GET() {
+  if (!(await requireAdmin())) return denied();
+
   try {
     const col = await promptsCol();
     let docs = await col.find({}).sort({ isDefault: -1, createdAt: -1 }).toArray();
@@ -88,6 +104,8 @@ export async function GET() {
 }
 
 export async function POST(req: NextRequest) {
+  if (!(await requireAdmin())) return denied();
+
   try {
     const body = await req.json();
     const col = await promptsCol();
@@ -180,6 +198,8 @@ export async function POST(req: NextRequest) {
 }
 
 export async function DELETE(req: NextRequest) {
+  if (!(await requireAdmin())) return denied();
+
   try {
     const { searchParams } = new URL(req.url);
     const id = searchParams.get("id")?.trim();

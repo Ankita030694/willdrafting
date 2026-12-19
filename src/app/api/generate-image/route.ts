@@ -2,6 +2,20 @@ import { NextRequest, NextResponse } from "next/server";
 import { ObjectId } from "mongodb";
 import sharp from "sharp";
 import { blogImagesCol } from "@/lib/db/collections";
+import { auth } from "@/auth";
+
+// Admin-only API: every handler below refuses anyone who is not a signed-in superadmin.
+async function requireAdmin() {
+  try {
+    const session = await auth();
+    return session?.user?.role === "superadmin" ? session : null;
+  } catch {
+    return null;
+  }
+}
+
+const denied = () =>
+  NextResponse.json({ error: "Access denied. Administrator privileges required." }, { status: 403 });
 
 export const maxDuration = 300;
 export const dynamic = "force-dynamic";
@@ -69,6 +83,8 @@ async function saveBase64ToMongo(params: {
 }
 
 export async function POST(request: NextRequest) {
+  if (!(await requireAdmin())) return denied();
+
   let parsedPrompt = "";
   let blogTitle = "";
   let kind: "cover" | "infographic" | "inline" = "cover";

@@ -3,6 +3,20 @@ import { ObjectId } from "mongodb";
 import { blogImagesCol, blogsCol } from "@/lib/db/collections";
 import { revalidateBlogPages } from "@/lib/blogCache";
 import type { BlogFAQItem, BlogReferenceItem, BlogReviewItem } from "@/lib/db/types";
+import { auth } from "@/auth";
+
+// Admin-only API: every handler below refuses anyone who is not a signed-in superadmin.
+async function requireAdmin() {
+  try {
+    const session = await auth();
+    return session?.user?.role === "superadmin" ? session : null;
+  } catch {
+    return null;
+  }
+}
+
+const denied = () =>
+  NextResponse.json({ error: "Access denied. Administrator privileges required." }, { status: 403 });
 
 export const dynamic = "force-dynamic";
 
@@ -38,6 +52,8 @@ export async function GET(
   _req: NextRequest,
   { params }: { params: Promise<{ id: string }> }
 ) {
+  if (!(await requireAdmin())) return denied();
+
   try {
     const { id } = await params;
     const col = await blogsCol();
@@ -67,6 +83,8 @@ export async function PUT(
   req: NextRequest,
   { params }: { params: Promise<{ id: string }> }
 ) {
+  if (!(await requireAdmin())) return denied();
+
   try {
     const { id } = await params;
     if (!ObjectId.isValid(id)) {
@@ -216,6 +234,8 @@ export async function DELETE(
   _req: NextRequest,
   { params }: { params: Promise<{ id: string }> }
 ) {
+  if (!(await requireAdmin())) return denied();
+
   try {
     const { id } = await params;
     if (!ObjectId.isValid(id)) {
