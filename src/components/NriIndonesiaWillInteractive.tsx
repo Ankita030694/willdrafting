@@ -59,7 +59,7 @@ const NRI_INDONESIA_SCENARIOS: NriIndonesiaScenario[] = [
       "Indian Will with Patta Survey Numbers & Agricultural Boundaries",
     checklist: [
       "List exact Survey Numbers, Patta entries, and four-side borders",
-      "Set undivided family shares to prevent court partition fights",
+      "Set undivided family shares to prevent court partition disputes",
       "Name trusted agents for local Tehsil land record filings",
     ],
   },
@@ -129,7 +129,7 @@ export default function NriIndonesiaWillInteractive() {
       "For flats and shops in Indian cities, your Indian Will should name local agents. They help with fast city tax and flat society updates.";
     actionPoints = [
       "List flat numbers, floor borders, and undivided land shares (UDS)",
-      "Set clear gift shares to prevent family inheritance fights",
+      "Set clear gift shares to prevent family inheritance disputes",
       "Sign your Will in Indonesia on plain paper with two witnesses",
     ];
   } else if (assetType === "ancestral_land") {

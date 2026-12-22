@@ -431,27 +431,27 @@ const FAQS = [
   {
     question: "Are there any recurring subscription fees or hidden platform charges?",
     answer:
-      "No. WillDrafting operates on a strictly transparent one-time pricing model. There are no recurring monthly or annual subscription fees, no per-revision charges, and no hidden lawyer retainers. You receive permanent access to your secure digital vault and can generate updated PDF revisions whenever your asset split or family circumstances change.",
+      "No. WillDrafting operates on a strictly transparent one-time pricing model. There are no recurring monthly or annual subscription fees, no per-revision charges, and no hidden lawyer retainers. You receive permanent access to your secure digital vault and can generate updated PDF revisions whenever your asset distribution or family circumstances change.",
   },
   {
     question: "Is an online-drafted Will legally enforceable in Indian courts?",
     answer:
-      "Yes, absolutely. Under Section 63 of the Indian Succession Act, 1925, any Will written in clear language, declaring Will intent, signed by an single of sound mind, and signed in the presence of two independent witnesses is completely valid and enforceable before any civil court in India.",
+      "Yes, absolutely. Under Section 63 of the Indian Succession Act, 1925, any Will written in clear language, declaring testamentary intent, signed by an individual of sound mind, and signed in the presence of two independent witnesses is completely valid and enforceable before any civil court in India.",
   },
   {
     question: "Do I need to purchase non-judicial stamp paper or have the Will notarized?",
     answer:
-      "No. Under Schedule I of the Indian Stamp Act, 1899, a Will is completely exempt from stamp duty across all Indian states and Union Territories. Printing on plain white A4 paper is legally standard. Notarization is also a choice and does not replace the needed rule of two independent witnesses.",
+      "No. Under Schedule I of the Indian Stamp Act, 1899, a Will is completely exempt from stamp duty across all Indian states and Union Territories. Printing on plain white A4 paper is legally standard. Notarization is also optional and does not replace the mandatory rule of two independent witnesses.",
   },
   {
-    question: "Is filing at the SRO office needed for a valid Will?",
+    question: "Is registration at the SRO office mandatory for a valid Will?",
     answer:
-      "Filing is purely a choice under Section 18(e) of the Filing Act, 1908. The Supreme Court of India has repeatedly affirmed that an plain Will signed in accordance with Section 63 holds equal legal validity in court. Filing provides a choice official record-keeping.",
+      "Registration is purely optional under Section 18(e) of the Registration Act, 1908. The Supreme Court of India has repeatedly affirmed that an unregistered Will signed in accordance with Section 63 holds equal legal validity in court. Registration provides optional official record-keeping.",
   },
   {
     question: "Can I edit and update my Will later if my assets change?",
     answer:
-      "Yes. Every WillDrafting account includes unlimited lifetime revisions. If you acquire new real estate, sell mutual funds, open new bank accounts, or wish to change heirs or executors, simply log in to your account, update your questionnaire, and generate an updated court-ready Will.",
+      "Yes. Every WillDrafting account includes unlimited lifetime revisions. If you acquire new real estate, sell mutual funds, open new bank accounts, or wish to change beneficiaries or executors, simply log in to your account, update your questionnaire, and generate an updated court-ready Will.",
   },
   {
     question: "Why choose WillDrafting instead of traditional law firm retainers?",
@@ -459,9 +459,9 @@ const FAQS = [
       "Traditional law firms charge ₹15,000 to ₹45,000+ due to manual drafting rounds and hourly billing. Powered by AMA Legal Solutions, WillDrafting combines automated legal assembly with High Court lawyer check, delivering law-firm accuracy at a transparent fixed fee.",
   },
   {
-    question: "Can I distribute family asset or only self-acquired assets?",
+    question: "Can I distribute ancestral property or only self-acquired assets?",
     answer:
-      "Under Indian succession law, you have Will power to bequeath 100% of your self-acquired assets, bank accounts, and investments. For undivided family joint asset (under Section 30 of the Hindu Succession Act, 1956), you can bequeath your specific undivided share.",
+      "Under Indian succession law, you have testamentary power to bequeath 100% of your self-acquired properties, bank accounts, and investments. For undivided ancestral coparcenary property (under Section 30 of the Hindu Succession Act, 1956), you can bequeath your specific undivided share.",
   },
   {
     question: "Which payment methods are accepted and how is financial security handled?",
@@ -790,7 +790,7 @@ export default function PricingPage() {
               Why Making a Will in India Costs Less Than You Think
             </h3>
             <p className="text-[0.98rem] sm:text-[1.05rem] text-[#49585F] leading-relaxed">
-              Many families overpay for stamp papers, needed filing brokers, or recurring codicil fees. Here is what Indian statutory law actually states:
+              Many families overpay for stamp papers, mandatory registration brokers, or recurring codicil fees. Here is what Indian statutory law actually states:
             </p>
           </div>
 
@@ -811,7 +811,7 @@ export default function PricingPage() {
                   No Stamp Paper Required
                 </h3>
                 <p className="text-sm text-white/85 leading-relaxed">
-                  Under Schedule I of the Indian Stamp Act, 1899, Will Wills are 100% exempt from stamp duty across all Indian states. A Will printed on plain white A4 paper carries full legal validity in court.
+                  Under Schedule I of the Indian Stamp Act, 1899, testamentary Wills are 100% exempt from stamp duty across all Indian states. A Will printed on plain white A4 paper carries full legal validity in court.
                 </p>
               </div>
             </div>
@@ -820,7 +820,7 @@ export default function PricingPage() {
             <div className="rounded-[28px] bg-white border border-[#172228]/10 p-8 sm:p-9 flex flex-col justify-between shadow-[0_4px_24px_rgba(0,0,0,0.03)]">
               <div className="flex items-center justify-between mb-6">
                 <span className="text-[11px] font-bold tracking-[0.18em] uppercase text-[#C65378]">
-                  Filing Act, 1908
+                  Registration Act, 1908
                 </span>
                 <Scale className="w-5 h-5 text-[#C65378]" />
               </div>
@@ -829,10 +829,10 @@ export default function PricingPage() {
                   Section 18(e)
                 </div>
                 <h3 className="text-lg font-semibold text-[#111827] mb-2">
-                  SRO Visit Is A Choice
+                  SRO Visit Is Optional
                 </h3>
                 <p className="text-sm text-[#49585F] leading-relaxed">
-                  The Supreme Court of India (<em>Ishwardeo Narain Singh v. Smt. Kamta Devi</em>) affirmed that an plain Will signed before two independent witnesses under Section 63 holds equal legal standing to a filed Will.
+                  The Supreme Court of India (<em>Ishwardeo Narain Singh v. Smt. Kamta Devi</em>) affirmed that an unregistered Will signed before two independent witnesses under Section 63 holds equal legal standing to a registered Will.
                 </p>
               </div>
             </div>
@@ -853,7 +853,7 @@ export default function PricingPage() {
                   Unlimited Lifetime Amendments
                 </h3>
                 <p className="text-sm text-[#172228]/80 leading-relaxed">
-                  Offline lawyers charge ₹5,000–₹15,000 every time you draft a Codicil or add a new bank account or asset. With WillDrafting.in, you can update your Will and generate a fresh PDF free for life.
+                  Offline lawyers charge ₹5,000–₹15,000 every time you draft a Codicil or add a new bank account or property. With WillDrafting.in, you can update your Will and generate a fresh PDF free for life.
                 </p>
               </div>
             </div>

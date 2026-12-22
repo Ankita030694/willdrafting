@@ -11,7 +11,7 @@ export const metadata: Metadata = {
     absolute: "Will Drafting in Dispur: Online Will Registration Guide",
   },
   description:
-    "Draft a legally binding Will in Dispur. Expert guidance on Assam Panjeeyan portal registration, GMDA property mutation, and inheritance law.",
+    "Draft a binding Will in Dispur. Expert guidance on Assam Panjeeyan portal registration, GMDA property mutation, and inheritance law.",
   keywords: [
     "will drafting in dispur",
     "will registration dispur kamrup",
@@ -46,7 +46,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Will Drafting in Dispur: Online Will Registration Guide",
     description:
-      "Draft a legally binding Will in Dispur. Expert guidance on Assam Panjeeyan portal registration, GMDA property mutation, and inheritance law.",
+      "Draft a binding Will in Dispur. Expert guidance on Assam Panjeeyan portal registration, GMDA property mutation, and inheritance law.",
     url: "https://www.willdrafting.in/locations/dispur",
     siteName: "WillDrafting.in",
     locale: "en_IN",
@@ -64,7 +64,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Will Drafting in Dispur: Online Will Registration Guide",
     description:
-      "Draft a legally binding Will in Dispur. Expert guidance on Assam Panjeeyan portal registration, GMDA property mutation, and inheritance law.",
+      "Draft a binding Will in Dispur. Expert guidance on Assam Panjeeyan portal registration, GMDA property mutation, and inheritance law.",
     images: ["https://www.willdrafting.in/images/will-drafting-in-dispur-og.jpg"],
   },
   robots: {
@@ -79,11 +79,11 @@ export const metadata: Metadata = {
 const DISPUR_FAQS = [
   {
     q: "Is Will registration mandatory in Dispur under Assam laws?",
-    a: "No. Under Section 18(e) of the Registration Act, 1908, registering a Will is optional in Dispur. A Will written on standard paper is legally valid if signed by the testator before two independent witnesses. However, registering your Will at the Dispur or Kamrup Metro Sub-Registrar Office places the document into permanent Book III government custody, preventing fraudulent challenges and ensuring swift property mutation with GMDA, GMC, and the Circle Office.",
+    a: "No. Under Section 18(e) of the Registration Act, 1908, registering a Will is optional in Dispur. A Will written on standard paper is valid if signed by the testator before two neutral witnesses. Still, registering your Will at the Dispur or Kamrup Metro Sub-Registrar Office places the document into permanent Book III government custody, preventing fraudulent challenges and ensuring swift property mutation with GMDA, GMC, and the Circle Office.",
   },
   {
     q: "Is probate required for a Will in Dispur under Gauhati High Court rules?",
-    a: "No. Under Section 213 read with Section 57 of the Indian Succession Act, 1925, probate is compulsory only within the historical presidency towns of Kolkata, Mumbai, and Chennai. Dispur falls under the jurisdiction of the Gauhati High Court, which has consistently held that court probate is non-mandatory for Hindu, Buddhist, Sikh, and Jain Wills in Assam. A registered Will allows direct title transfer and mutation without civil court probate delays.",
+    a: "No. Probate is no longer mandatory anywhere in India. The Repealing and Amending Act, 2025 removed Section 213, the old rule for Mumbai, Kolkata, and Chennai. Dispur falls under the jurisdiction of the Gauhati High Court, which has consistently held that court probate is non-mandatory for Hindu, Buddhist, Sikh, and Jain Wills in Assam. A registered Will allows direct title transfer and mutation without civil court probate delays.",
   },
   {
     q: "How are periodic Myadi Patta lands in Dispur transferred through a Will?",
@@ -94,32 +94,32 @@ const DISPUR_FAQS = [
     a: "No. Annual Patta (Eksona Patta) confers only a temporary leasehold right to cultivate or occupy land for one year and does not confer permanent transferable ownership. Under Assam revenue regulations, Eksona Patta cannot be bequeathed through a Will. Property owners must first convert Eksona land into periodic Myadi Patta through the Circle Office or Mission Basundhara before executing a testamentary bequest.",
   },
   {
-    q: "What is the official government fee to register a Will in Dispur?",
-    a: "In Assam, testamentary Wills are completely exempt from ad-valorem stamp duty. At the Dispur Sub-Registrar Office, testators pay only a nominal government registration fee and portal processing charges via an e-challan generated through the Assam Panjeeyan portal. There are no percentage-based property market value levies.",
+    q: "What is the government fee to register a Will in Dispur?",
+    a: "In Assam, testamentary Wills are fully exempt from ad-valorem stamp duty. At the Dispur Sub-Registrar Office, testators pay only a small government registration fee and portal processing charges via an e-challan generated through the Assam Panjeeyan portal. There are no percentage-based property market value levies.",
   },
   {
-    q: "How does a registered Will facilitate GMDA plot and apartment mutation?",
-    a: "The Guwahati Metropolitan Development Authority (GMDA) requires conclusive testamentary evidence to mutate residential plots, commercial properties, and multi-story apartments. A registered Will under Book III government custody provides indisputable proof of succession, enabling GMDA and the Guwahati Municipal Corporation (GMC) to update ownership records without demanding indemnity bonds or court succession certificates.",
+    q: "How does a registered Will facilitate GMDA plot and flat mutation?",
+    a: "The Guwahati Metropolitan Development Authority (GMDA) requires conclusive testamentary evidence to mutate residential plots, commercial properties, and multi-story flats. A registered Will under Book III government custody provides indisputable proof of succession, enabling GMDA and the Guwahati Municipal Corporation (GMC) to update ownership records without demanding indemnity bonds or court succession certificates.",
   },
   {
     q: "How do I book an appointment on the Assam Panjeeyan portal for Dispur?",
-    a: "Appointments are scheduled online through the official Assam Panjeeyan portal (panjeeyan.assam.gov.in) operated by the Revenue & Disaster Management Department. You select SRO Dispur or SRO Kamrup Metro, upload testator and witness KYC information, generate the nominal fee e-challan, and select a confirmed date and time slot for biometric execution.",
+    a: "Appointments are scheduled online through the official Assam Panjeeyan portal (panjeeyan.assam.gov.in) operated by the Revenue & Disaster Management Department. You select SRO Dispur or SRO Kamrup Metro, upload testator and witness KYC information, generate the small fee e-challan, and select a confirmed date and time slot for biometric execution.",
   },
   {
-    q: "Can senior citizens in Dispur register a Will at home under Section 31?",
-    a: "Yes. Under Section 31 of the Registration Act, 1908, senior citizens, bedridden individuals, or persons with mobility restrictions can request a doorstep home visit by the Sub-Registrar. An MBBS medical practitioner certifies physical inability to travel to the office. The Sub-Registrar attends your residence in Beltola, Hatigaon, GS Road, or Six Mile with portable biometric equipment to complete registration.",
+    q: "Can seniors in Dispur register a Will at home under Section 31?",
+    a: "Yes. Under Section 31 of the Registration Act, 1908, seniors, bedridden people, or persons with mobility restrictions can request a doorstep home visit by the Sub-Registrar. An MBBS medical practitioner certifies physical inability to travel to the office. The Sub-Registrar attends your home in Beltola, Hatigaon, GS Road, or Six Mile with portable biometric equipment to complete registration.",
   },
   {
     q: "How is GMC property tax assessment transferred using a Will?",
-    a: "The Guwahati Municipal Corporation (GMC) updates the property tax assessment register (holding number) upon receiving an application with a certified copy of the registered Will, death certificate, and previous municipal tax receipts. This ensures water connections, trade licenses, and municipal property records seamlessly reflect the lawful beneficiary.",
+    a: "The Guwahati Municipal Corporation (GMC) updates the property tax assessment register (holding number) upon receiving an application with a certified copy of the registered Will, death certificate, and previous municipal tax receipts. This ensures water connections, trade licenses, and municipal property records smoothly reflect the lawful beneficiary.",
   },
   {
     q: "Who can serve as valid attesting witnesses for a Will in Dispur?",
-    a: "Under Section 63 and Section 67 of the Indian Succession Act, 1925, any two adult individuals of sound mind with valid government photo IDs (such as Aadhaar or voter ID) can serve as witnesses. Crucially, witnesses must not be beneficiaries receiving any property or bequest under the Will, nor should their spouses receive any benefit. Independent neighbors, family friends, or doctors are optimal choices.",
+    a: "Under Section 63 and Section 67 of the Indian Succession Act, 1925, any two adult people of sound mind with valid government photo IDs (such as Aadhaar or voter ID) can serve as witnesses. Crucially, witnesses must not be beneficiaries receiving any property or bequest under the Will, nor should their spouses receive any benefit. Independent neighbors, family friends, or doctors are optimal choices.",
   },
   {
     q: "Can Non-Resident Indians (NRIs) or Assamese living abroad execute a Will for Dispur assets?",
-    a: "Yes. Non-Resident Indians and Assamese living abroad who own apartments, GMDA plots, or ancestral homesteads in Dispur can draft a comprehensive Will online. They can execute it abroad before two witnesses and have it attested by the Indian Consulate or notarized, or complete official Book III registration before the Dispur Sub-Registrar during their visit to Assam.",
+    a: "Yes. Non-Resident Indians and Assamese living abroad who own flats, GMDA plots, or ancestral homesteads in Dispur can draft a full Will online. They can execute it abroad before two witnesses and have it attested by the Indian Consulate or notarized, or complete official Book III registration before the Dispur Sub-Registrar during their visit to Assam.",
   },
 ];
 
@@ -148,7 +148,7 @@ export default function DispurLocationPage() {
         url: canonicalUrl,
         name: "Will Drafting in Dispur: Online Will Registration Guide",
         description:
-          "Draft a legally binding Will in Dispur. Expert guidance on Assam Panjeeyan portal filing, GMDA asset name change, and estate law.",
+          "Draft a binding Will in Dispur. Expert guidance on Assam Panjeeyan portal filing, GMDA property mutation, and inheritance law.",
         isPartOf: {
           "@type": "WebSite",
           "@id": "https://www.willdrafting.in/#website",
@@ -195,7 +195,7 @@ export default function DispurLocationPage() {
         "@id": `${canonicalUrl}#legalservice`,
         name: "WillDrafting Dispur - Estate Planning & SRO Registration",
         description:
-          "Professional Will drafting, lawyer check, Assam Panjeeyan portal appointment scheduling, GMDA plot transfer, and Section 31 doorstep.",
+          "Expert Will drafting, lawyer check, Assam Panjeeyan portal appointment booking, GMDA plot transfer, and Section 31 doorstep.",
         url: canonicalUrl,
         image: imageUrl,
         email: "hello@willdrafting.in",
@@ -221,14 +221,14 @@ export default function DispurLocationPage() {
           { "@type": "City", name: "Guwahati" },
           { "@type": "City", name: "Kamrup Metropolitan" },
         ],
-        priceRange: "₹1,990 - ₹9,990",
+        priceRange: "₹2,490 - ₹9,990",
         hasOfferCatalog: {
           "@type": "OfferCatalog",
           name: "Dispur Will Drafting & Registration Services",
           itemListElement: [
             {
               "@type": "Offer",
-              price: "1990",
+              price: "2490",
               priceCurrency: "INR",
               itemOffered: {
                 "@type": "Service",
@@ -268,7 +268,7 @@ export default function DispurLocationPage() {
             "@type": "HowToStep",
             position: 1,
             name: "Compile Asset Inventory and Successors",
-            text: "List your Dispur land assets including GMDA home plots, GMC city holdings, periodic Myadi Patta lands, bank deposits, and family enterprises. Designate heirs and an executor.",
+            text: "List your Dispur immovable properties including GMDA housing plots, GMC city holdings, periodic Myadi Patta lands, bank deposits, and family enterprises. Designate beneficiaries and an executor.",
           },
           {
             "@type": "HowToStep",
@@ -286,13 +286,13 @@ export default function DispurLocationPage() {
             "@type": "HowToStep",
             position: 4,
             name: "Book Assam Panjeeyan Portal Slot",
-            text: "Schedule your filing appointment on the Assam Panjeeyan portal (panjeeyan.assam.gov.in) for SRO Dispur or Kamrup Metro and generate the nominal filing fee e-challan.",
+            text: "Schedule your filing appointment on the Assam Panjeeyan portal (panjeeyan.assam.gov.in) for SRO Dispur or Kamrup Metro and generate the small filing fee e-challan.",
           },
           {
             "@type": "HowToStep",
             position: 5,
             name: "Complete Biometrics at Dispur SRO",
-            text: "Visit the SRO office with both witnesses for verbal witness signing, photo capture, and biometric thumbprinting to complete Book III filing.",
+            text: "Visit the SRO office with both witnesses for verbal attestation, photo capture, and biometric thumbprinting to complete Book III filing.",
           },
         ],
       },

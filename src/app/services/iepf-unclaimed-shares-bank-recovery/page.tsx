@@ -15,6 +15,7 @@ import {
 } from "lucide-react";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
+import ServiceEnquiry from "@/components/ServiceEnquiry";
 import CTA from "@/components/cta";
 import IepfRecoveryInteractive from "@/components/IepfRecoveryInteractive";
 import CopyableIepfClaimBox from "@/components/CopyableIepfClaimBox";
@@ -93,7 +94,7 @@ const IEPF_FAQS = [
   },
   {
     q: "When is a court Succession Certificate mandatory for IEPF claims?",
-    a: "Under SEBI and IEPF rules, a court Succession Certificate or Probate is needed if paper shares exceed ₹5 Lakh in value, or demat shares exceed ₹15 Lakh, or if family members dispute the claim.",
+    a: "For IEPF claims, a court Succession Certificate or Probate is usually needed if paper shares exceed ₹5 Lakh, demat shares exceed ₹15 Lakh, or family members dispute the claim. SEBI raised its own limits in 2026, to ₹10 Lakh and ₹30 Lakh, for shares still held by the company.",
   },
   {
     q: "Why do claims handled by non-lawyer recovery brokers often fail?",
@@ -438,13 +439,13 @@ export default function IepfUnclaimedSharesRecoveryPage() {
               </p>
 
               <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3.5 mb-8">
-                <Link
-                  href="/contact"
+                <a
+                  href="#enquiry"
                   className="inline-flex items-center justify-center gap-2 rounded-full bg-[#C65378] hover:bg-[#a13c5d] text-white text-[15px] sm:text-[16px] font-semibold px-7 py-3.5 shadow-sm transition-all"
                 >
                   <span>Consult Recovery Advocate</span>
                   <ArrowUpRight className="w-4 h-4" />
-                </Link>
+                </a>
                 <a
                   href="#broker-vs-advocate"
                   className="inline-flex items-center justify-center gap-2 rounded-full border-2 border-[#172228]/20 hover:border-[#C65378] text-[#172228] hover:text-[#C65378] text-[15px] font-semibold px-6 py-3.5 transition-all"
@@ -831,13 +832,13 @@ I/We, [Full Name of Claimant], son/daughter of [Late Father/Mother Name], residi
               </p>
             </div>
             <div className="lg:col-span-4 flex flex-col gap-3">
-              <Link
-                href="/contact"
+              <a
+                href="#enquiry"
                 className="w-full inline-flex items-center justify-center gap-2 rounded-full bg-[#172228] hover:bg-[#C65378] text-white text-sm font-semibold px-6 py-4 transition-colors"
               >
                 <span>Book Advocate Asset Consultation</span>
                 <ArrowUpRight className="w-4 h-4" />
-              </Link>
+              </a>
               <Link
                 href="/start"
                 className="w-full inline-flex items-center justify-center gap-2 rounded-full bg-white border border-[#172228]/15 hover:border-[#C65378] text-[#172228] text-xs font-bold uppercase tracking-[0.12em] px-5 py-3.5 transition-colors text-center"
@@ -969,6 +970,7 @@ I/We, [Full Name of Claimant], son/daughter of [Late Father/Mother Name], residi
         </section>
       </main>
 
+      <ServiceEnquiry topic="unclaimed shares and deposits" />
       <CTA />
       <Footer />
     </div>

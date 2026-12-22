@@ -354,7 +354,7 @@ const COMPARISON_ROWS = [
   {
     feature: "Court Probate Requirement",
     swissLaw: "Swiss District Court or Justice of the Peace handles local estate",
-    indianLaw: "Probate mandatory only in Mumbai, Kolkata, Chennai (Section 57/213)",
+    indianLaw: "Probate is optional across India since December 2025",
     ringFenced: "Parallel settlement in Switzerland and India without cross-border delay",
   },
 ];

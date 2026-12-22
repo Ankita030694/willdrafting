@@ -224,7 +224,7 @@ MOST RESPECTFULLY SHOWETH:
 (a) That the estate comprises valuable immovable property consisting of [Full Property Description, e.g., Land and Residential Bungalow situated at Plot No. XX, Sector YY, City], more particularly described in the SCHEDULE hereunder written.
 (b) That on [Date], the Applicant discovered that the Respondent, acting without any legal grant of probate or letters of administration, has engaged local property brokers and listed the Schedule Property for sale on online real estate portals for a sum of Rs. [Amount in Figures].
 (c) That on [Recent Date], prospective buyers and property dealers visited the Schedule Property at the instance of the Respondent, seeking to inspect title papers and execute an unregistered Agreement to Sell with intent to induct third parties into possession.
-(d) That under Section 211 and 213 of the Indian Succession Act, no right as an executor or legatee can be established in any court without a valid probate grant. An unprobated Will confers no transferable title to alienate ancestral or testamentary corpus.
+(d) That the alleged Will has not been proved before any court. The Plaintiff disputes its validity. Until the Will is proved, the Defendant should not be allowed to transfer or deal with the ancestral or testamentary corpus.
 (e) If the Respondent succeeds in creating third-party rights, alienating the property, or parting with possession, it will multiply litigation, introduce stranger purchasers, lead to demolition of structural portions, and cause grave, irreversible, and irreparable injury to the Applicant that cannot be compensated in monetary terms.
 
 5. BALANCE OF CONVENIENCE:
@@ -742,7 +742,7 @@ MOST RESPECTFULLY SHOWETH:
 (a) That the estate comprises valuable immovable property consisting of [Full Property Description, e.g., Land and Residential Bungalow situated at Plot No. XX, Sector YY, City], more particularly described in the SCHEDULE hereunder written.
 (b) That on [Date], the Applicant discovered that the Respondent, acting without any legal grant of probate or letters of administration, has engaged local property brokers and listed the Schedule Property for sale on online real estate portals for a sum of Rs. [Amount in Figures].
 (c) That on [Recent Date], prospective buyers and property dealers visited the Schedule Property at the instance of the Respondent, seeking to inspect title papers and execute an unregistered Agreement to Sell with intent to induct third parties into possession.
-(d) That under Section 211 and 213 of the Indian Succession Act, no right as an executor or legatee can be established in any court without a valid probate grant. An unprobated Will confers no transferable title to alienate ancestral or testamentary corpus.
+(d) That the alleged Will has not been proved before any court. The Plaintiff disputes its validity. Until the Will is proved, the Defendant should not be allowed to transfer or deal with the ancestral or testamentary corpus.
 (e) If the Respondent succeeds in creating third-party rights, alienating the property, or parting with possession, it will multiply litigation, introduce stranger purchasers, lead to demolition of structural portions, and cause grave, irreversible, and irreparable injury to the Applicant that cannot be compensated in monetary terms.
 
 5. BALANCE OF CONVENIENCE:
@@ -1092,7 +1092,7 @@ List the matter on [Next Hearing Date] for completion of service and written rep
                     <tr className="hover:bg-slate-50/80 transition-colors">
                       <td className="p-3.5 sm:p-4 font-bold text-slate-900">Executor Authority</td>
                       <td className="p-3.5 sm:p-4 text-slate-700">
-                        Executor has no right to alienate prior to probate (Section 211 &amp; 213 ISA).
+                        A disputed Will should be proved before the executor sells any asset.
                       </td>
                       <td className="p-3.5 sm:p-4 text-slate-700">
                         Transfer governed by Section 54 of Transfer of Property Act, 1882.

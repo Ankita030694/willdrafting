@@ -239,7 +239,7 @@ const FAQS = [
   },
   {
     q: "Can an NRI sell inherited property in Mumbai or Delhi directly with a US or UK probate?",
-    a: "No. Foreign probate orders have no direct power in India. Sub-Registrars and banks require an Indian court order. Under Section 213 and Section 228, you must get ancillary Letters of Administration from an Indian High Court first.",
+    a: "No. Foreign probate orders have no direct power in India. Sub-Registrars and banks require an Indian court order. Under Section 228, an Indian High Court can grant ancillary Letters of Administration on the foreign probate. Most offices ask for this first.",
   },
   {
     q: "Does an NRI executor need to travel to India for Section 228 High Court proceedings?",
@@ -621,7 +621,7 @@ Official Resource: https://www.willdrafting.in/services/foreign-will-resealing-a
                 This grant is valid in the US, UK, Canada, or Australia.
                 But Indian land registries and banks cannot act on foreign probate directly.
                 Indian law requires an Indian court seal.
-                Under Section 213, foreign orders hold no automatic power in India.
+                Foreign orders hold no automatic power in India.
                 You must have the foreign grant recognized by an Indian High Court.
               </p>
 
@@ -1286,7 +1286,7 @@ Official Resource: https://www.willdrafting.in/services/foreign-will-resealing-a
               <div className="space-y-3.5 text-xs text-slate-700">
                 <div className="p-3.5 rounded-lg bg-slate-50 border border-slate-200/80">
                   <strong className="text-[#172228] block mb-1">
-                    1. Indian Succession Act, 1925 (ss. 228, 273, 213 &amp; 241):
+                    1. Indian Succession Act, 1925 (ss. 228, 273 &amp; 241):
                   </strong>
                   Section 228 allows Letters of Administration with a foreign Will attached.
                   Section 273 gives the grant pan-India effect.

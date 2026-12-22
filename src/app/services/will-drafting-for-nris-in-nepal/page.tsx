@@ -272,7 +272,7 @@ const NRI_NEPAL_SCHEMA = {
         {
           "@type": "HowToStep",
           position: 4,
-          name: "Tehsil Land Mutation & SRO Filing",
+          name: "Tehsil Land Mutation & SRO Registration",
           text: "Present the Will for local Tehsil revenue mutation in UP or Bihar, or complete voluntary registration at the border SRO office.",
         },
       ],
@@ -729,7 +729,7 @@ export default function WillDraftingForNrisInNepalPage() {
               },
               {
                 step: "04",
-                title: "Revenue Mutation & SRO Filing",
+                title: "Revenue Mutation & SRO Registration",
                 desc: "We submit the executed Will for revenue mutation at the Tehsil office and assist with optional Sub-Registrar registration.",
               },
             ].map((item) => (

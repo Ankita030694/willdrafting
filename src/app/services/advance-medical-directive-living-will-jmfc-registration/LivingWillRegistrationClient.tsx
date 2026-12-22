@@ -205,14 +205,14 @@ export default function LivingWillRegistrationClient() {
           </p>
 
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-            <Link
-              href="/contact"
+            <a
+              href="#enquiry"
               className="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-8 py-3.5 rounded-full bg-[#C65378] hover:bg-[#a33b5c] text-white font-extrabold text-sm sm:text-base shadow-lg transition-transform hover:-translate-y-0.5"
             >
               <HeartPulse className="w-4 h-4" />
               <span>Book Living Will Lawyer</span>
               <ArrowRight className="w-4 h-4" />
-            </Link>
+            </a>
             <a
               href="#interactive-evaluator"
               className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-full bg-white text-[#172228] hover:bg-slate-100 font-extrabold text-sm sm:text-base transition-transform hover:-translate-y-0.5 shadow-md"
@@ -312,13 +312,13 @@ export default function LivingWillRegistrationClient() {
               <p className="text-[11px] text-slate-600 leading-relaxed">
                 Need our lawyers to draft, notarize, and file your living will? Connect with our team today.
               </p>
-              <Link
-                href="/contact"
+              <a
+                href="#enquiry"
                 className="w-full inline-flex items-center justify-center gap-1.5 py-2 px-3 rounded-lg bg-[#C65378] hover:bg-[#a33b5c] text-white font-bold text-[11px] transition-colors"
               >
                 <span>Book Legal Consultation</span>
                 <ArrowRight className="w-3 h-3" />
-              </Link>
+              </a>
             </div>
           </aside>
 
@@ -877,13 +877,13 @@ export default function LivingWillRegistrationClient() {
                   <div className="text-xs text-slate-600">
                     Retainer fee covers drafting, doctor papers, Notary seals, and city office filing.
                   </div>
-                  <Link
-                    href="/contact"
+                  <a
+                    href="#enquiry"
                     className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-2.5 rounded-full bg-[#C65378] hover:bg-[#a33b5c] text-white font-extrabold text-xs shadow-md transition-colors"
                   >
                     <span>Schedule Legal Retainer (₹25,000 - ₹75,000)</span>
                     <ArrowRight className="w-3.5 h-3.5" />
-                  </Link>
+                  </a>
                 </div>
               </div>
             </section>
@@ -1231,13 +1231,13 @@ export default function LivingWillRegistrationClient() {
                   Avoid ICU conflicts and unwanted machine suffering. Our advocates handle legal drafting, Notary seals,
                   and city office filing.
                 </p>
-                <Link
-                  href="/contact"
+                <a
+                  href="#enquiry"
                   className="w-full inline-flex items-center justify-center gap-2 px-5 py-3 rounded-full bg-[#C65378] hover:bg-[#a33b5c] text-white font-extrabold text-xs shadow-md transition-transform hover:-translate-y-0.5"
                 >
                   <Sparkles className="w-3.5 h-3.5" />
                   <span>Book Advocate Consultation</span>
-                </Link>
+                </a>
                 <div className="pt-1 text-[11px] text-white/70 flex items-center justify-center gap-1.5">
                   <ShieldCheck className="w-3.5 h-3.5 text-emerald-400" />
                   <span>Retainer ₹25,000 to ₹75,000 • Pan-India</span>
@@ -1317,13 +1317,13 @@ export default function LivingWillRegistrationClient() {
             draft, notarize, and file your directive with total legal safety.
           </p>
           <div className="pt-2 flex flex-col sm:flex-row items-center justify-center gap-4">
-            <Link
-              href="/contact"
+            <a
+              href="#enquiry"
               className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-8 py-3.5 rounded-full bg-[#C65378] hover:bg-[#a33b5c] text-white font-extrabold text-sm sm:text-base shadow-lg transition-transform hover:-translate-y-0.5"
             >
               <span>Schedule Advocate Consultation</span>
               <ArrowRight className="w-4 h-4" />
-            </Link>
+            </a>
             <Link
               href="/templates/two-tier-medical-board-living-will-execution-format"
               className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-full bg-white/10 hover:bg-white/20 text-white font-bold text-sm sm:text-base border border-white/20 transition-colors"

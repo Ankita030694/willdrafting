@@ -85,7 +85,7 @@ const JHARKHAND_FAQS = [
   },
   {
     q: "Is court probate required for a Will in Jharkhand under High Court rules?",
-    a: "No. Under Section 213 read with Section 57 of the Indian Succession Act, 1925, probate is compulsory only within the historical presidency towns of Mumbai, Kolkata, and Chennai. Jharkhand is a non-presidency state. The High Court of Jharkhand at Ranchi has settled that probate is non-mandatory for Hindu, Sikh, Jain, Buddhist, and Christian Wills, allowing direct asset transfer upon presenting a registered Will.",
+    a: "No. Probate is no longer mandatory anywhere in India. The Repealing and Amending Act, 2025 removed Section 213, the old rule for Mumbai, Kolkata, and Chennai. The High Court of Jharkhand at Ranchi has settled that probate is non-mandatory for Hindu, Sikh, Jain, Buddhist, and Christian Wills, allowing direct asset transfer upon presenting a registered Will.",
   },
   {
     q: "What is the official government fee to register a Will in Jharkhand?",
@@ -146,7 +146,7 @@ export default function JharkhandLocationPage() {
         url: canonicalUrl,
         name: "Will Drafting in Jharkhand: Online Will Registration Help",
         description:
-          "Draft your Will in Jharkhand with legal peace of mind. Complete NGDRS Jharkhand filing advice, CNT/SPT Act land compliance, and RMC.",
+          "Draft your Will in Jharkhand with legal peace of mind. Complete NGDRS Jharkhand registration advice, CNT/SPT Act land compliance, and RMC.",
         isPartOf: {
           "@type": "WebSite",
           "@id": "https://www.willdrafting.in/#website",
@@ -193,7 +193,7 @@ export default function JharkhandLocationPage() {
         "@id": `${canonicalUrl}#legalservice`,
         name: "WillDrafting Jharkhand - Estate Planning & SRO Registration",
         description:
-          "Professional Will drafting, lawyer check, NGDRS Jharkhand filing, and Section 31 doorstep signing support across Ranchi.",
+          "Professional Will drafting, lawyer check, NGDRS Jharkhand registration, and Section 31 doorstep signing support across Ranchi.",
         url: canonicalUrl,
         image: imageUrl,
         email: "hello@willdrafting.in",
@@ -216,14 +216,14 @@ export default function JharkhandLocationPage() {
           { "@type": "City", name: "Medininagar" },
           { "@type": "City", name: "Phusro" },
         ],
-        priceRange: "₹1,990 - ₹9,990",
+        priceRange: "₹2,490 - ₹9,990",
         hasOfferCatalog: {
           "@type": "OfferCatalog",
           name: "Jharkhand Will Drafting & Registration Services",
           itemListElement: [
             {
               "@type": "Offer",
-              price: "1990",
+              price: "2490",
               priceCurrency: "INR",
               itemOffered: {
                 "@type": "Service",
@@ -263,7 +263,7 @@ export default function JharkhandLocationPage() {
             "@type": "HowToStep",
             position: 1,
             name: "Compile Asset Inventory & Check Tenancy Classification",
-            text: "List your Jharkhand real estate including Ranchi city apartments, Tata Steel sub-leases in Jamshedpur, Dhanbad shop shops, and Jharbhoomi land parcels. Verify CNT/SPT tenancy compliance.",
+            text: "List your Jharkhand real estate including Ranchi city apartments, Tata Steel sub-leases in Jamshedpur, Dhanbad commercial shops, and Jharbhoomi land parcels. Verify CNT/SPT tenancy compliance.",
           },
           {
             "@type": "HowToStep",
@@ -275,19 +275,19 @@ export default function JharkhandLocationPage() {
             "@type": "HowToStep",
             position: 3,
             name: "Execute Before Two Independent Witnesses",
-            text: "Print the paper on standard A4 paper and sign each page in the physical presence of two adult witnesses who hold no beneficial interest under the Will.",
+            text: "Print the document on standard A4 paper and sign each page in the physical presence of two adult witnesses who hold no beneficial interest under the Will.",
           },
           {
             "@type": "HowToStep",
             position: 4,
             name: "Book NGDRS Jharkhand Appointment Slot",
-            text: "Schedule your filing appointment on the NGDRS Jharkhand portal (ngdrs.jharkhand.gov.in) for your relevant district SRO and remit the nominal ₹100 filing fee via e-Challan.",
+            text: "Schedule your registration appointment on the NGDRS Jharkhand portal (ngdrs.jharkhand.gov.in) for your relevant district SRO and remit the nominal ₹100 registration fee via e-Challan.",
           },
           {
             "@type": "HowToStep",
             position: 5,
             name: "Complete Biometrics at Jharkhand SRO",
-            text: "Visit the SRO office with both witnesses for verbal check, photo capture, and biometric thumbprinting to complete Book III government filing.",
+            text: "Visit the SRO office with both witnesses for verbal check, photo capture, and biometric thumbprinting to complete Book III government registration.",
           },
         ],
       },

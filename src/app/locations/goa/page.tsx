@@ -81,31 +81,31 @@ export const metadata: Metadata = {
 const GOA_FAQS = [
   {
     q: "How does the Portuguese Civil Code affect Will drafting in Goa?",
-    a: "Unlike the rest of India where the Indian Succession Act, 1925 permits complete testamentary freedom over self-acquired assets, Goa continues to be governed by the Portuguese Civil Code of 1867 and the Goa Succession, Special Notaries and Inventory Proceeding Act, 2012. Testators cannot freely bequeath their entire estate if they have forced heirs (descendants or ascendants). The law strictly mandates a 'Legitime' (reserved portion), limiting testamentary disposition solely to the 'Disposable Quota' (Quota Disponível).",
+    a: "Unlike the rest of India where the Indian Succession Act, 1925 permits complete testamentary freedom over self-acquired assets, Goa continues to be governed by the Portuguese Civil Code of 1867 and the Goa Succession, Special Notaries and Inventory Proceeding Act, 2012. Testators cannot freely leave their entire estate if they have forced heirs (descendants or ascendants). The law strictly mandates a 'Legitime' (reserved portion), limiting testamentary disposition solely to the 'Disposable Quota' (Quota Disponível).",
   },
   {
     q: "What is the Legitime and Disposable Quota under Goa succession law?",
-    a: "The 'Legitime' (Quota Indisponível) is the mandatory fraction of the estate legally reserved for compulsory forced heirs (children, grandchildren, or parents). If the testator has living children or descendants, 50% of the estate is legally reserved for them and cannot be willed away. The remaining 50% is the 'Disposable Quota' (Quota Disponível), which the testator may freely bequeath to any individual, charity, or trusted third party.",
+    a: "The 'Legitime' (Quota Indisponível) is the mandatory fraction of the estate legally reserved for compulsory forced heirs (children, grandchildren, or parents). If the testator has living children or descendants, 50% of the estate is legally reserved for them and cannot be willed away. The remaining 50% is the 'Disposable Quota' (Quota Disponível), which the testator may freely leave to any individual, charity, or trusted third party.",
   },
   {
     q: "How does Communion of Assets (Comunhão de Bens) impact a Goan Will?",
-    a: "Under Goan family law, marriages default to the 'Communion of Assets' (Comunhão de Bens) unless an Antenuptial Contract (Escritura de Convenção Antenupcial) was registered prior to solemnization. In a communion marriage, each spouse owns an undivided 50% half-share (meeação) in all family assets. Consequently, one spouse cannot write a Will disposing of the entire property; each spouse can execute a Will covering only their personal 50% undivided share.",
+    a: "Under Goan family law, marriages default to the 'Communion of Assets' (Comunhão de Bens) unless an Antenuptial Contract (Escritura de Convenção Antenupcial) was registered before solemnization. In a communion marriage, each spouse owns an undivided 50% half-share (meeação) in all family assets. So, one spouse cannot write a Will disposing of the entire property; each spouse can execute a Will covering only their personal 50% undivided share.",
   },
   {
     q: "What is the difference between a Public Will and a Sealed Will in Goa?",
-    a: "In Goa, testators have two primary statutory formats: A 'Public Will' (Testamento Público) is drafted and dictated before the Special Notary or Civil Registrar, inscribed directly in the official Book of Wills (Livro de Notas), and attested by witnesses. A 'Closed or Sealed Will' (Testamento Cerrado) is drafted privately by the testator or advocate, signed, enclosed in a sealed envelope, and presented to the Special Notary who affixes an official act of approval (Instrumento de Aprovação).",
+    a: "In Goa, testators have two primary statutory formats: A 'Public Will' (Testamento Público) is drafted and dictated before the Special Notary or Civil Registrar, inscribed straight in the official Book of Wills (Livro de Notas), and attested by witnesses. A 'Closed or Sealed Will' (Testamento Cerrado) is drafted privately by the testator or advocate, signed, enclosed in a sealed envelope, and presented to the Special Notary who affixes an official act of approval (Instrumento de Aprovação).",
   },
   {
     q: "Is court probate required in Goa, or do Inventory Proceedings take precedence?",
-    a: "In Goa, probate under Section 213 of the Indian Succession Act is not the standard procedure for estate transmission. Instead, estate distribution and partition among co-heirs are governed by 'Inventory Proceedings' (Processo de Inventário) under the Goa Succession, Special Notaries and Inventory Proceeding Act, 2012. Inventory proceedings are conducted before the Civil Court or Special Notary to officially inventory, evaluate, and apportion assets between forced heirs and testamentary legatees.",
+    a: "No. Probate is optional across India since December 2025, and it is not the usual route in Goa. Instead, estate distribution and partition among co-heirs are governed by 'Inventory Proceedings' (Processo de Inventário) under the Goa Succession, Special Notaries and Inventory Proceeding Act, 2012. Inventory proceedings are conducted before the Civil Court or Special Notary to officially inventory, evaluate, and apportion assets between forced heirs and testamentary legatees.",
   },
   {
-    q: "Can Comunidade lands and Gaunkari rights (Zon) be bequeathed through a Will?",
+    q: "Can Comunidade lands and Gaunkari rights (Zon) be left through a Will?",
     a: "Comunidade lands are governed by the Code of Comunidades (Código das Comunidades). While proprietary rights in personal structures or long-term leases on Comunidade plots can be passed via Will subject to Comunidade approval, traditional 'Gaunkar' rights and the right to receive annual dividends ('Zon') follow customary patriarchal lineage or specific Comunidade statutory rules and cannot be alienated through testamentary bequests.",
   },
   {
-    q: "What are the official government fees and stamp duty to register a Will in Goa?",
-    a: "Under the Goa Stamp Act and registration schedule, Wills are completely exempt from ad-valorem stamp duty based on property market value. At the Civil Registrar or Sub-Registrar Office, only nominal statutory fees are payable: standard registration and scanning fees typically range between ₹500 and ₹2,000 depending on the number of pages, whether executed as a Public Will or Sealed Will, and computerization charges.",
+    q: "What are the government fees and stamp duty to register a Will in Goa?",
+    a: "Under the Goa Stamp Act and registration schedule, Wills are fully exempt from ad-valorem stamp duty based on property market value. At the Civil Registrar or Sub-Registrar Office, only small statutory fees are payable: standard registration and scanning fees often range between ₹500 and ₹2,000 depending on the number of pages, whether executed as a Public Will or Sealed Will, and computerization charges.",
   },
   {
     q: "How does a registered Will facilitate mutation of Form I & XIV in Goa?",
@@ -116,8 +116,8 @@ const GOA_FAQS = [
     a: "Yes. Many Goan diaspora members and NRIs residing in the UK, UAE, USA, Canada, or Portugal own ancestral properties in Goa. NRIs can draft a Goa-compliant Will online through our legal portal. The instrument can be executed before the Indian Embassy or Consulate abroad and notarized, or registered in person before the Civil Registrar during a trip to Goa.",
   },
   {
-    q: "Can senior citizens in Goa register a Will from home under Section 31?",
-    a: "Yes. Under Section 31 of the Registration Act, 1908 and Goa registration regulations, senior citizens, bedridden persons, or medically incapacitated individuals can request an official home visit. Upon submitting a registered medical practitioner's fitness certificate, the Civil Registrar or Sub-Registrar attends the testator's residence anywhere in North or South Goa with biometric devices.",
+    q: "Can seniors in Goa register a Will from home under Section 31?",
+    a: "Yes. Under Section 31 of the Registration Act, 1908 and Goa registration regulations, seniors, bedridden persons, or medically incapacitated people can request an official home visit. Upon submitting a registered medical practitioner's fitness certificate, the Civil Registrar or Sub-Registrar attends the testator's home anywhere in North or South Goa with biometric devices.",
   },
 ];
 
@@ -193,7 +193,7 @@ export default function GoaLocationPage() {
         "@id": `${canonicalUrl}#legalservice`,
         name: "WillDrafting Goa - Portuguese Civil Code & Estate Succession",
         description:
-          "Professional Will drafting, Portuguese Civil Code talk, disposable quota allocation, Civil Registrar filing, and doorstep.",
+          "Expert Will drafting, Portuguese Civil Code talk, disposable quota allocation, Civil Registrar filing, and doorstep.",
         url: canonicalUrl,
         image: imageUrl,
         email: "hello@willdrafting.in",
@@ -223,14 +223,14 @@ export default function GoaLocationPage() {
           { "@type": "City", name: "Bicholim" },
           { "@type": "City", name: "Canacona" },
         ],
-        priceRange: "₹1,990 - ₹9,990",
+        priceRange: "₹2,490 - ₹9,990",
         hasOfferCatalog: {
           "@type": "OfferCatalog",
           name: "Goa Will Drafting & Estate Succession Services",
           itemListElement: [
             {
               "@type": "Offer",
-              price: "1990",
+              price: "2490",
               priceCurrency: "INR",
               itemOffered: {
                 "@type": "Service",
@@ -270,7 +270,7 @@ export default function GoaLocationPage() {
             "@type": "HowToStep",
             position: 1,
             name: "Audit Marital Regime and Asset Portfolio",
-            text: "Determine your matrimonial asset regime (Communion of Assets or Antenuptial Contract) and compile Form I & XIV extracts, Comunidade papers, and personal investment portfolios.",
+            text: "Determine your matrimonial asset regime (Communion of Assets or Antenuptial Contract) and compile Form I & XIV extracts, Comunidade papers, and personal investment holdings.",
           },
           {
             "@type": "HowToStep",
@@ -288,13 +288,13 @@ export default function GoaLocationPage() {
             "@type": "HowToStep",
             position: 4,
             name: "Select Will Format and Book Notary Slot",
-            text: "Choose between a Public Will (inscribed directly in the Notary Register) or a Sealed Will (Testamento Cerrado), and book an appointment with the Civil Registrar or Special Notary.",
+            text: "Choose between a Public Will (inscribed straight in the Notary Register) or a Sealed Will (Testamento Cerrado), and book an appointment with the Civil Registrar or Special Notary.",
           },
           {
             "@type": "HowToStep",
             position: 5,
             name: "Execute Before Registrar and Independent Witnesses",
-            text: "Appear before the Special Notary or Civil Registrar with two independent witnesses for formal witness signing, thumbprint recording, and official Book III government custody.",
+            text: "Appear before the Special Notary or Civil Registrar with two neutral witnesses for formal witness signing, thumbprint recording, and official Book III government custody.",
           },
         ],
       },

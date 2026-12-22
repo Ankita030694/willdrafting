@@ -347,7 +347,7 @@ const GUYANA_SUCCESSION_COMPARISON = [
   {
     parameter: "Probate in Indian Court",
     guyanaLaw: "Demerara High Court probate grant in Georgetown",
-    indianLaw: "Mandatory only in Mumbai, Kolkata, Chennai High Courts",
+    indianLaw: "Probate is optional across India since December 2025",
     crossBorderImpact: "An Indian Will avoids long probate resealing cases in India.",
   },
   {

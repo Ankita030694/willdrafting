@@ -1157,7 +1157,7 @@ My Trustees shall possess the following express powers in administering the Spen
                   <div>
                     <div className="font-bold text-slate-900 text-xs">Register in Book 3 &amp; Attach Doctor Note</div>
                     <p className="text-slate-600 mt-0.5">
-                      Register the Will in Book 3 at the Sub-Registrar Office with a doctor sound mind note. If your son
+                      Register the Will in Book 3 at the Sub-Registrar Office with a doctor&apos;s fitness certificate. If your son
                       has active recovery suits now, ask an advocate about a living irrevocable family trust too.
                     </p>
                   </div>

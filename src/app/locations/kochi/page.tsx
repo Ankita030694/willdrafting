@@ -11,7 +11,7 @@ export const metadata: Metadata = {
     absolute: "Will Drafting in Kochi: Online Will & NRI Estate Guide",
   },
   description:
-    "Draft a legally binding Will in Kochi. Comprehensive support for NRI property owners, Christian inheritance law, and Kerala SRO registration.",
+    "Draft a binding Will in Kochi. Full support for NRI property owners, Christian inheritance law, and Kerala SRO registration.",
   keywords: [
     "will drafting in kochi",
     "nri will kerala cochin",
@@ -48,7 +48,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Will Drafting in Kochi: Online Will & NRI Estate Guide",
     description:
-      "Draft a legally binding Will in Kochi. Comprehensive support for NRI property owners, Christian inheritance law, and Kerala SRO registration.",
+      "Draft a binding Will in Kochi. Full support for NRI property owners, Christian inheritance law, and Kerala SRO registration.",
     url: "https://www.willdrafting.in/locations/kochi",
     siteName: "WillDrafting.in",
     locale: "en_IN",
@@ -66,7 +66,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Will Drafting in Kochi: Online Will & NRI Estate Guide",
     description:
-      "Draft a legally binding Will in Kochi. Comprehensive support for NRI property owners, Christian inheritance law, and Kerala SRO registration.",
+      "Draft a binding Will in Kochi. Full support for NRI property owners, Christian inheritance law, and Kerala SRO registration.",
     images: ["https://www.willdrafting.in/images/will-drafting-in-kochi-og.jpg"],
   },
   robots: {
@@ -81,15 +81,15 @@ export const metadata: Metadata = {
 const KOCHI_FAQS = [
   {
     q: "Is Will registration mandatory in Kochi or Kerala?",
-    a: "No. Under Section 18(e) of the Registration Act, 1908, registering a Will is optional in Kerala. A Will written on plain paper and signed before two independent witnesses is legally valid. However, registering your Will at an Ernakulam Sub-Registrar Office provides undeniable legal proof, prevents forgery allegations, and ensures smooth Pokkuvaravu (property mutation) at local Village Offices.",
+    a: "No. Under Section 18(e) of the Registration Act, 1908, registering a Will is optional in Kerala. A Will written on plain paper and signed before two neutral witnesses is valid. Still, registering your Will at an Ernakulam Sub-Registrar Office provides undeniable legal proof, prevents forgery allegations, and ensures smooth Pokkuvaravu (property mutation) at local Village Offices.",
   },
   {
     q: "Is probate required for a Will in Kochi or Ernakulam?",
-    a: "No. Under Section 213 read with Section 57 of the Indian Succession Act, 1925, probate is mandatory only in the historical presidency towns of Mumbai, Kolkata, and Chennai. Kochi is a non-presidency town under the Kerala High Court. Probate is optional in Kerala for Christians, Hindus, Sikhs, Buddhists, and Jains, allowing direct property transfer with a registered Will unless disputed.",
+    a: "No. Probate is no longer mandatory anywhere in India. The Repealing and Amending Act, 2025 removed Section 213, the old rule for Mumbai, Kolkata, and Chennai. Probate is optional in Kerala for Christians, Hindus, Sikhs, Buddhists, and Jains, allowing direct property transfer with a registered Will unless disputed.",
   },
   {
     q: "How does Christian inheritance law apply to Wills in Kerala?",
-    a: "In Kerala, Christian succession is governed by Part V of the Indian Succession Act, 1925, following the landmark Supreme Court ruling in Mary Roy v. State of Kerala (1986). While intestate succession grants equal shares to sons and daughters, Section 59 gives every Christian testator complete freedom to bequeath their self-acquired and separate property through a Will to any chosen beneficiary.",
+    a: "In Kerala, Christian succession is governed by Part V of the Indian Succession Act, 1925, following the landmark Supreme Court ruling in Mary Roy v. State of Kerala (1986). While intestate succession grants equal shares to sons and daughters, Section 59 gives every Christian testator complete freedom to leave their self-acquired and separate property through a Will to any chosen beneficiary.",
   },
   {
     q: "Can Gulf NRIs draft and execute an Indian Will from abroad?",
@@ -97,15 +97,15 @@ const KOCHI_FAQS = [
   },
   {
     q: "How do I book an online appointment on Kerala PEARLS portal?",
-    a: "Appointments are booked through the Kerala Registration Department portal (PEARLS at keralaregistration.gov.in). You log in, enter testator and witness details, upload the Will draft, pay the nominal government fee online, and generate an e-token with a designated date and time slot for your local Ernakulam Sub-Registrar Office.",
+    a: "Appointments are booked through the Kerala Registration Department portal (PEARLS at keralaregistration.gov.in). You log in, enter testator and witness details, upload the Will draft, pay the small government fee online, and generate an e-token with a named date and time slot for your local Ernakulam Sub-Registrar Office.",
   },
   {
     q: "What are the government registration fees for a Will in Kerala?",
-    a: "Wills are 100% exempt from stamp duty across Kerala under the Kerala Stamp Act, 1959. At the Sub-Registrar Office, you pay only a nominal government registration fee of ₹1,000, plus computer scanning and archiving charges of approximately ₹100 to ₹200. There are no percentage-based property taxes or asset valuation charges.",
+    a: "Wills are 100% exempt from stamp duty across Kerala under the Kerala Stamp Act, 1959. At the Sub-Registrar Office, you pay only a small government registration fee of ₹1,000, plus computer scanning and archiving charges of about ₹100 to ₹200. There are no percentage-based property taxes or asset valuation charges.",
   },
   {
-    q: "Can a Kerala Sub-Registrar visit an elderly or bedridden testator at home?",
-    a: "Yes. Under Section 31 of the Registration Act, 1908, senior citizens or medically infirm individuals can request a home or hospital visit by the Sub-Registrar. You must submit a medical certificate from a registered MBBS doctor and pay the official government commission fee. Our Kochi legal team handles the complete documentation and scheduling.",
+    q: "Can a Kerala Sub-Registrar visit an older or bedridden testator at home?",
+    a: "Yes. Under Section 31 of the Registration Act, 1908, seniors or medically infirm people can request a home or hospital visit by the Sub-Registrar. You must submit a medical certificate from a registered MBBS doctor and pay the government commission fee. Our Kochi legal team handles the complete documentation and booking.",
   },
   {
     q: "How does a registered Will help in transferring GCDA flats and Kochi property?",
@@ -146,7 +146,7 @@ export default function KochiLocationPage() {
         url: canonicalUrl,
         name: "Will Drafting in Kochi: Online Will & NRI Estate Guide",
         description:
-          "Draft a legally binding Will in Kochi. Full support for NRI asset owners, Christian estate law, and Kerala SRO filing.",
+          "Draft a binding Will in Kochi. Full support for NRI property owners, Christian inheritance law, and Kerala SRO registration.",
         isPartOf: {
           "@type": "WebSite",
           "@id": "https://www.willdrafting.in/#website",
@@ -193,7 +193,7 @@ export default function KochiLocationPage() {
         "@id": `${canonicalUrl}#legalservice`,
         name: "WillDrafting Kochi - Estate Planning & Kerala SRO Registration",
         description:
-          "Professional Will drafting, lawyer check, Gulf NRI estate planning, and SRO office e-filing support across Ernakulam.",
+          "Expert Will drafting, lawyer check, Gulf NRI estate planning, and SRO office e-filing support across Ernakulam.",
         url: canonicalUrl,
         image: imageUrl,
         telephone: "+91-8700343611",
@@ -224,14 +224,14 @@ export default function KochiLocationPage() {
           { "@type": "City", name: "North Paravur" },
           { "@type": "City", name: "Perumbavoor" },
         ],
-        priceRange: "₹1,990 - ₹9,990",
+        priceRange: "₹2,490 - ₹9,990",
         hasOfferCatalog: {
           "@type": "OfferCatalog",
           name: "Kochi Will Drafting & Registration Services",
           itemListElement: [
             {
               "@type": "Offer",
-              price: "1990",
+              price: "2490",
               priceCurrency: "INR",
               itemOffered: {
                 "@type": "Service",
@@ -264,14 +264,14 @@ export default function KochiLocationPage() {
         "@id": `${canonicalUrl}#howto`,
         name: "How to Draft and Register a Will in Kochi Ernakulam",
         description:
-          "Five clear steps to create a legally binding Will and register it before the SRO in Kerala using PEARLS portal.",
+          "Five clear steps to create a binding Will and register it before the SRO in Kerala using PEARLS portal.",
         totalTime: "P3D",
         step: [
           {
             "@type": "HowToStep",
             position: 1,
             name: "Catalog Assets, Thandapper Records & Beneficiaries",
-            text: "List your Kochi real estate with Village Office survey numbers, Thandapper accounts, bank accounts, Gulf NRI investments, and name your heirs.",
+            text: "List your Kochi real estate with Village Office survey numbers, Thandapper accounts, bank accounts, Gulf NRI investments, and name your beneficiaries.",
           },
           {
             "@type": "HowToStep",
@@ -283,19 +283,19 @@ export default function KochiLocationPage() {
             "@type": "HowToStep",
             position: 3,
             name: "Execute Before Two Independent Witnesses",
-            text: "Print the Will on plain A4 paper and sign each page in the presence of two independent adult witnesses who are not heirs under the Will.",
+            text: "Print the Will on plain A4 paper and sign each page in the presence of two neutral adult witnesses who are not beneficiaries under the Will.",
           },
           {
             "@type": "HowToStep",
             position: 4,
             name: "Book Kerala SRO Appointment on PEARLS Portal",
-            text: "Book an e-token on the Kerala Filing Office PEARLS portal (keralaregistration.gov.in) for your Ernakulam SRO office and pay the nominal ₹1,000 fee.",
+            text: "Book an e-token on the Kerala Registration Department PEARLS portal (keralaregistration.gov.in) for your Ernakulam SRO office and pay the small ₹1,000 fee.",
           },
           {
             "@type": "HowToStep",
             position: 5,
             name: "Complete Biometric Verification at Sub-Registrar Office",
-            text: "Visit the SRO office with your two witnesses and original IDs for biometric fingerprinting, digital photo capture, and official Book III filing.",
+            text: "Visit the SRO office with your two witnesses and original IDs for biometric fingerprinting, digital photo capture, and official Book III registration.",
           },
         ],
       },

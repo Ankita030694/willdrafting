@@ -53,7 +53,7 @@ import {
 
 // Table of Contents Items (strictly <= 70 chars, 0 em-dashes, unique IDs)
 const TOC_ITEMS = [
-  { id: "legal-status-animals", label: "1. Pet Estate Law: Legal Status" },
+  { id: "legal-status-animals", label: "1. Pet Inheritance Law: Legal Status" },
   { id: "interactive-calculator", label: "2. Pet Care & Charity Allocation Tool" },
   { id: "direct-vs-trust-comparison", label: "3. Direct Bequest vs Caretaker Trust" },
   { id: "conditional-caretaker-bequest", label: "4. Conditional Caretaker Gift-Over" },
@@ -61,7 +61,7 @@ const TOC_ITEMS = [
   { id: "charitable-bequests-80g", label: "6. Charitable Bequests & Section 80G" },
   { id: "section-118-supreme-court", label: "7. Section 118: Supreme Court Ruling" },
   { id: "verifiable-clauses-templates", label: "8. Verifiable Pet & Charity Clauses" },
-  { id: "sro-witness-rules", label: "9. SRO Filing & Witness Rules" },
+  { id: "sro-witness-rules", label: "9. SRO Registration & Witness Rules" },
   { id: "practical-case-studies", label: "10. Real Case Studies: Delhi & Mumbai" },
   { id: "institutional-profile", label: "11. Institutional Profile: AMA Legal" },
   { id: "frequently-asked-questions", label: "12. Frequently Asked Questions" },
@@ -70,32 +70,32 @@ const TOC_ITEMS = [
 
 const FAQS = [
   {
-    q: "Can I leave money directly to my pet dog or cat in an Indian Will?",
-    a: "No. Under Section 112 of the Indian Succession Act, 1925, a bequest cannot be made to an entity that is not recognized as a legal person under Indian jurisprudence. Animals lack legal personhood, cannot maintain bank accounts, and cannot hold title to land or cash assets. A direct clause such as 'I bequeath ₹20 Lakhs to my dog Max' is void ab initio. The legally enforceable approach is structuring a Conditional Caretaker Bequest under Section 127 with a Gift-Over under Section 131, or a Will Pet Care Trust under the Indian Trusts Act, 1882.",
+    q: "Can I leave money straight to my pet dog or cat in an Indian Will?",
+    a: "No. Under Section 112 of the Indian Succession Act, 1925, a bequest cannot be made to an entity that is not recognized as a legal person under Indian jurisprudence. Animals lack legal personhood, cannot maintain bank accounts, and cannot hold title to immovable or movable assets. A direct clause such as 'I leave ₹20 Lakhs to my dog Max' is void ab initio. The valid approach is structuring a Conditional Caretaker Bequest under Section 127 with a Gift-Over under Section 131, or a Will Pet Care Trust under the Indian Trusts Act, 1882.",
   },
   {
     q: "How does a Conditional Caretaker Bequest with Gift-Over operate under Indian law?",
-    a: "Under Section 127 of the Indian Succession Act, 1925, a bequest can be made to a human heir (friend, relative, or caretaker) subject to the fulfillment of a condition subsequent, namely providing lifelong humane shelter, veterinary healthcare, food, and companionship to your pet. Crucially, under Section 131, the Will includes a 'gift-over' rule: if the caretaker neglects, abandons, or mistreats the animal, custody of the pet and the remaining financial corpus right away divest from them and transfer to a nominated animal welfare NGO or alternate guardian.",
+    a: "Under Section 127 of the Indian Succession Act, 1925, a bequest can be made to a human beneficiary (friend, relative, or caretaker) subject to the fulfillment of a condition subsequent, namely providing lifelong humane shelter, veterinary healthcare, food, and companionship to your pet. Crucially, under Section 131, the Will includes a 'gift-over' rule: if the caretaker neglects, abandons, or mistreats the animal, custody of the pet and the remaining financial corpus right away divest from them and transfer to a nominated animal welfare NGO or alternate guardian.",
   },
   {
     q: "Can a Christian, Parsi, or Hindu leave money to a charity or temple in a Will?",
-    a: "Yes, without any legal waiting period. In the landmark Constitution Bench ruling of John Vallamattom & Anr. v. Union of India (2003) 6 SCC 611, the Supreme Court of India struck down Section 118 of the Indian Succession Act, 1925 as unconstitutional and violative of Article 14. Section 118 had previously restricted Christians and others from bequeathing asset to religious or charitable causes unless signed 12 months prior to death and deposited in safe custody within 6 months. Following John Vallamattom, all Indian testators enjoy unrestricted Will freedom to donate to charitable trusts, temples, ashrams, churches, and NGOs.",
+    a: "Yes, without any legal waiting period. In the landmark Constitution Bench ruling of John Vallamattom & Anr. v. Union of India (2003) 6 SCC 611, the Supreme Court of India struck down Section 118 of the Indian Succession Act, 1925 as unconstitutional and violative of Article 14. Section 118 had previously restricted Christians and others from leaving property to religious or charitable causes unless signed 12 months before death and deposited in safe custody within 6 months. Following John Vallamattom, all Indian testators enjoy unrestricted Will freedom to donate to charitable trusts, temples, ashrams, churches, and NGOs.",
   },
   {
     q: "What is a Corpus Donation under Section 11(1)(d) of the Income Tax Act?",
-    a: "When bequeathing funds to a charitable trust or Section 8 company in a Will, it is vital to specify that the bequest is made as a 'Corpus Donation' under Section 11(1)(d) of the Income Tax Act, 1961. A corpus donation is credited directly to the capital fund of the NGO and is 100% exempt from the needed 85% annual form rule. If not specified as corpus, the NGO may be taxed on the unspent portion if it cannot deploy 85% of the bequest within the same financial year.",
+    a: "When leaving funds to a charitable trust or Section 8 company in a Will, it is vital to specify that the bequest is made as a 'Corpus Donation' under Section 11(1)(d) of the Income Tax Act, 1961. A corpus donation is credited straight to the capital fund of the NGO and is 100% exempt from the mandatory 85% annual application rule. If not specified as corpus, the NGO may be taxed on the unspent portion if it cannot deploy 85% of the bequest within the same financial year.",
   },
   {
-    q: "Can the designated pet caretaker or charity trustee act as an signing witness to the Will?",
-    a: "Strictly NO. Under Section 67 of the Indian Succession Act, 1925, any legacy, bequest, or interest given to an signing witness, or to the husband or wife of an signing witness, is entirely VOID. If the nominated caretaker signs as an signing witness, the Will remains valid but the caretaker forfeits the entire financial fund and honorarium. Always ensure two neutral, independent adult witnesses who have zero financial interest under the Will attest the paper.",
+    q: "Can the named pet caretaker or charity trustee act as an attesting witness to the Will?",
+    a: "Strictly NO. Under Section 67 of the Indian Succession Act, 1925, any legacy, bequest, or interest given to an attesting witness, or to the husband or wife of an attesting witness, is entirely VOID. If the nominated caretaker signs as an attesting witness, the Will remains valid but the caretaker forfeits the entire financial fund and honorarium. Always ensure two neutral, neutral adult witnesses who have zero financial interest under the Will attest the paper.",
   },
   {
     q: "What happens to the remaining pet care fund after the pet passes away?",
-    a: "An enforceable Will must always include a 'residuary bequest-over' clause. This instructs the executor or trustee that upon the pet's natural death (checked by a filed veterinary surgeon's paper of humane demise), any unspent principal amount and accrued interest shall transfer to a named charitable animal welfare organization (such as Blue Cross of India, Friendicoes SECA, or People For Animals) or return to the Will maker's residuary family estate.",
+    a: "An enforceable Will must always include a 'residuary bequest-over' clause. This instructs the executor or trustee that upon the pet's natural death (checked by a registered veterinary surgeon's certificate of humane demise), any unspent principal amount and accrued interest shall transfer to a named charitable animal welfare body (such as Blue Cross of India, Friendicoes SECA, or People For Animals) or return to the Will maker's residuary family estate.",
   },
   {
     q: "How can I prevent family members from challenging my charitable or pet care Will?",
-    a: "Disinherited family members often fight animal or charity bequests alleging 'undue influence' or 'insane delusion'. To insulate your testament: (1) state clear, objective reasons in the recital for prioritizing animal welfare or philanthropic causes, (2) obtain a contemporaneous medical paper from a filed MBBS or MD doctor confirming Will capacity on the date of signing, (3) register the Will at the SRO office under Book 3, and (4) record an unedited video of the Will signing and witness signing.",
+    a: "Disinherited family members often fight animal or charity bequests alleging 'undue influence' or 'insane delusion'. To insulate your testament: (1) state clear, objective reasons in the recital for prioritizing animal welfare or philanthropic causes, (2) obtain a contemporaneous medical certificate from a registered MBBS or MD doctor confirming Will capacity on the date of signing, (3) register the Will at the SRO office under Book 3, and (4) record an unedited video of the Will signing and witness signing.",
   },
   {
     q: "What is an Honorary Pet Trust and how is it structured under the Indian Trusts Act, 1882?",
@@ -353,7 +353,7 @@ I further bequeath INR ${charityCorpusAmount.toLocaleString(
               className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-full bg-white text-[#172228] hover:bg-slate-100 font-extrabold text-sm sm:text-base transition-transform hover:-translate-y-0.5 shadow-md"
             >
               <Sparkles className="w-4 h-4 text-[#C65378]" />
-              <span>Draft Fight-Proof Will</span>
+              <span>Draft Dispute-Proof Will</span>
             </button>
           </div>
         </div>
@@ -431,7 +431,7 @@ I further bequeath INR ${charityCorpusAmount.toLocaleString(
             <div className="bg-white rounded-2xl border border-slate-200/90 shadow-xs p-4 text-xs text-slate-600 space-y-2">
               <div className="flex items-center gap-2 font-bold text-[#172228]">
                 <ShieldCheck className="w-4 h-4 text-[#5F7E75]" />
-                <span>Legal Office</span>
+                <span>Legal Authority</span>
               </div>
               <p className="leading-relaxed text-[11px]">
                 Governed under Sections 67, 112, 114, 117, 127 &amp; 131 of Indian Succession Act,
@@ -495,18 +495,18 @@ I further bequeath INR ${charityCorpusAmount.toLocaleString(
                 <li className="flex items-start gap-2">
                   <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
                   <span>
-                    <strong>Animals Cannot Own Asset in India:</strong> Under Indian legal jurisprudence,
+                    <strong>Animals Cannot Own Property in India:</strong> Under Indian legal jurisprudence,
                     a dog, cat, or horse is not a juristic person capable of receiving funds or owning a bank
                     account. Direct Will gifts to animals are void under Section 112 of the Indian
-                    Estate Act, 1925.
+                    Succession Act, 1925.
                   </span>
                 </li>
                 <li className="flex items-start gap-2">
                   <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
                   <span>
                     <strong>Conditional Caretaker Bequests with Gift-Over:</strong> Under Sections 127 and
-                    131, Will makers bequeath funds to a designated human caregiver conditional on proper animal
-                    shelter and healthcare. If the caretaker defaults, funds and pet custody automatically
+                    131, Will makers leave funds to a named human caregiver conditional on proper animal
+                    shelter and healthcare. If the caretaker defaults, funds and pet custody by default
                     transfer to a secondary animal welfare charity.
                   </span>
                 </li>
@@ -524,7 +524,7 @@ I further bequeath INR ${charityCorpusAmount.toLocaleString(
                   <span>
                     <strong>Corpus Donation Directives Under Section 11(1)(d):</strong> Charitable bequests
                     must specify a 'Corpus Donation' direction to ensure the NGO permanently capitalizes the
-                    fund without attracting tax penalties under income tax form thresholds.
+                    fund without attracting tax penalties under income tax application thresholds.
                   </span>
                 </li>
               </ul>
@@ -535,11 +535,11 @@ I further bequeath INR ${charityCorpusAmount.toLocaleString(
                 =================================================================== */}
             <section id="legal-status-animals" className="space-y-4">
               <h2 className="text-xl sm:text-2xl font-black text-slate-900 tracking-tight">
-                1. Pet Estate Law: Legal Status of Animals in India
+                1. Pet Inheritance Law: Legal Status of Animals in India
               </h2>
               <p className="text-sm text-slate-700 leading-relaxed">
                 Animal lovers and single or childless testators frequently ask:{" "}
-                <em>"Can I leave ₹20 Lakhs or my home flat to my dog or cat in my Will?"</em> While
+                <em>"Can I leave ₹20 Lakhs or my flat to my dog or cat in my Will?"</em> While
                 the emotional bond between human guardians and their pets is profound, the legal reality
                 under Indian succession law is governed strictly by the Indian Succession Act, 1925.
               </p>
@@ -551,11 +551,11 @@ I further bequeath INR ${charityCorpusAmount.toLocaleString(
                     <span>The Fatal Pitfall: Direct Bequests are Void</span>
                   </div>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    Under Indian civil law, an animal is legally classified as cash asset (personal
+                    Under Indian civil law, an animal is legally classified as movable property (personal
                     chattel), not a <strong>juristic person</strong>. Section 112 of the Indian Succession
                     Act, 1925 specifies that a bequest cannot be made to a person who is not in existence at
                     the Will maker&apos;s death, and courts have consistently held that non-human entities
-                    cannot hold title to asset. A direct clause naming an animal as heir causes the
+                    cannot hold title to property. A direct clause naming an animal as beneficiary causes the
                     legacy to fail completely.
                   </p>
                 </div>
@@ -567,8 +567,8 @@ I further bequeath INR ${charityCorpusAmount.toLocaleString(
                   </div>
                   <p className="text-xs text-slate-600 leading-relaxed">
                     To guarantee lifelong quality of life for companion animals, Indian estate planners
-                    utilize two battle-tested legal structures:
-                    <strong> (1) Conditional Caretaker Bequest</strong> under Section 127 with a needed
+                    use two battle-tested legal structures:
+                    <strong> (1) Conditional Caretaker Bequest</strong> under Section 127 with a mandatory
                     Gift-Over under Section 131, or <strong>(2) A Will Honorary Pet Care Trust</strong>{" "}
                     under the Indian Trusts Act, 1882 with an independent Trust Protector.
                   </p>
@@ -581,7 +581,7 @@ I further bequeath INR ${charityCorpusAmount.toLocaleString(
                   <em>Animal Welfare Board of India v. A. Nagaraja (2014) 7 SCC 547</em> recognized animals
                   as having legal rights under the Prevention of Cruelty to Animals Act, 1960 and Article
                   21 of the Constitution, this has not been extended to encompass legal estate ownership or
-                  Will capacity. Asset must always vest in a human or juristic legal entity.
+                  Will capacity. Property must always vest in a human or juristic legal entity.
                 </p>
               </div>
             </section>
@@ -888,7 +888,7 @@ I further bequeath INR ${charityCorpusAmount.toLocaleString(
                 3. Direct Bequest vs Caretaker Trust: Legal Comparison
               </h3>
               <p className="text-sm text-slate-700 leading-relaxed">
-                Choosing the appropriate Will framework determines whether your intentions will
+                Choosing the appropriate Will rules determines whether your intentions will
                 stand in court or be struck down as invalid. The table below compares the legal mechanics,
                 enforceability, and tax consequences of four distinct structuring methods in India.
               </p>
@@ -928,13 +928,13 @@ I further bequeath INR ${charityCorpusAmount.toLocaleString(
                       <td className="p-3.5">
                         <span className="inline-flex items-center gap-1 text-emerald-700 font-bold">
                           <Check className="w-3.5 h-3.5" />
-                          <span>100% Legally Enforceable</span>
+                          <span>100% Valid</span>
                         </span>
                       </td>
                       <td className="p-3.5 font-semibold text-slate-900">
                         Immediate divestment; funds &amp; pet pass to secondary charity
                       </td>
-                      <td className="p-3.5 font-black text-emerald-700">IDEAL FOR INDIVIDUALS</td>
+                      <td className="p-3.5 font-black text-emerald-700">IDEAL FOR PEOPLE</td>
                     </tr>
                     <tr className="hover:bg-slate-50 transition-colors">
                       <td className="p-3.5 font-extrabold text-[#172228]">
@@ -960,7 +960,7 @@ I further bequeath INR ${charityCorpusAmount.toLocaleString(
                       <td className="p-3.5">
                         <span className="inline-flex items-center gap-1 text-emerald-700 font-bold">
                           <Check className="w-3.5 h-3.5" />
-                          <span>100% Legally Enforceable</span>
+                          <span>100% Valid</span>
                         </span>
                       </td>
                       <td className="p-3.5">Charity takes custody under lifelong sanctuary pledge</td>
@@ -981,7 +981,7 @@ I further bequeath INR ${charityCorpusAmount.toLocaleString(
               <p className="text-sm text-slate-700 leading-relaxed">
                 The most popular and legally robust solution for single Will makers is naming a human caregiver
                 (such as a domestic help, trusted sibling, or friend) and attaching strict conditions
-                subsequent. If not drafted precisely, however, the caretaker may pocket the funds and neglect
+                subsequent. If not drafted precisely, still, the caretaker may pocket the funds and neglect
                 the animal without consequences.
               </p>
 
@@ -995,22 +995,22 @@ I further bequeath INR ${charityCorpusAmount.toLocaleString(
                     <span className="font-bold text-slate-900 block mb-1">
                       1. Staggered Monthly Drawdown:
                     </span>
-                    Do not bequeath the entire corpus upfront. Instruct the executor to invest the funds in a
+                    Do not leave the entire corpus upfront. Instruct the executor to invest the funds in a
                     sweep fixed deposit, releasing only a fixed monthly maintenance allowance.
                   </div>
                   <div className="p-3 rounded-xl bg-slate-50 border border-slate-100">
                     <span className="font-bold text-slate-900 block mb-1">
-                      2. Needed Section 131 Gift-Over:
+                      2. Mandatory Section 131 Gift-Over:
                     </span>
                     Explicitly invoke Section 131 of the Indian Succession Act, providing that on neglect or
-                    abandonment, legal title right away terminates and vests in a designated secondary NGO.
+                    abandonment, legal title right away terminates and vests in a named secondary NGO.
                   </div>
                   <div className="p-3 rounded-xl bg-slate-50 border border-slate-100">
                     <span className="font-bold text-slate-900 block mb-1">
                       3. Periodic Veterinary Certification:
                     </span>
                     Condition the release of quarterly maintenance on the caretaker presenting a physical
-                    health and vaccination paper signed by a licensed filed veterinary surgeon.
+                    health and vaccination certificate signed by a licensed registered veterinary surgeon.
                   </div>
                   <div className="p-3 rounded-xl bg-slate-50 border border-slate-100">
                     <span className="font-bold text-slate-900 block mb-1">
@@ -1032,9 +1032,9 @@ I further bequeath INR ${charityCorpusAmount.toLocaleString(
               </h3>
               <p className="text-sm text-slate-700 leading-relaxed">
                 For High-Net-Worth People (HNIs) owning multiple companion animals, horses, or rare
-                species with extended life expectancies, a simple caretaker bequest may lack sufficient
+                species with extended life expectancies, a simple caretaker bequest may lack enough
                 institutional governance. Under Sections 5 and 6 of the Indian Trusts Act, 1882, a Will maker
-                can direct the creation of a private Will trust upon demise.
+                can direct the creation of a private testamentary trust upon demise.
               </p>
 
               <div className="p-5 rounded-2xl bg-[#FAF7F0] border border-slate-300 space-y-3 text-xs text-slate-700">
@@ -1051,11 +1051,11 @@ I further bequeath INR ${charityCorpusAmount.toLocaleString(
                   <div className="p-3 rounded-xl bg-white border border-slate-200">
                     <span className="font-bold text-slate-900 block mb-1 text-xs">The Caregiver / Guardian</span>
                     Provides day-to-day physical custody, housing, and emotional care at their home or the
-                    Will maker&apos;s dedicated estate asset.
+                    Will maker&apos;s dedicated estate property.
                   </div>
                   <div className="p-3 rounded-xl bg-white border border-slate-200">
                     <span className="font-bold text-slate-900 block mb-1 text-xs">The Trust Protector (Enforcer)</span>
-                    An independent third party (such as an lawyer or veterinary doctor) empowered to audit
+                    An independent third party (such as a lawyer or veterinary doctor) empowered to audit
                     accounts, inspect the premises, and remove the Trustee if fiduciary duty is breached.
                   </div>
                 </div>
@@ -1072,7 +1072,7 @@ I further bequeath INR ${charityCorpusAmount.toLocaleString(
               <p className="text-sm text-slate-700 leading-relaxed">
                 Leaving a legacy to charitable causes, such as animal sanctuaries, cancer research hospitals,
                 orphanages, or religious institutions, is one of the most noble acts of Will planning.
-                However, to protect the donation from being diluted by taxes, specific rules under the
+                Still, to protect the donation from being diluted by taxes, specific rules under the
                 Income Tax Act, 1961 must be strictly observed.
               </p>
 
@@ -1083,11 +1083,11 @@ I further bequeath INR ${charityCorpusAmount.toLocaleString(
                     <span>The Section 11(1)(d) Corpus Exemption</span>
                   </div>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    Under Indian tax law, charitable trusts are legally required to spend at least 85% of their
+                    Under Indian tax law, charitable trusts are required by law to spend at least 85% of their
                     annual income in the same financial year. If you leave ₹1 Crore without a specific
                     direction, the charity may face tax scrutiny if it cannot deploy ₹85 Lakhs right away.
                     By inserting a <strong>Corpus Donation Direction under Section 11(1)(d)</strong>, the funds
-                    are capitalized permanently, allowing the NGO to invest the principal and utilize only the
+                    are capitalized permanently, allowing the NGO to invest the principal and use only the
                     annual interest.
                   </p>
                 </div>
@@ -1095,13 +1095,13 @@ I further bequeath INR ${charityCorpusAmount.toLocaleString(
                 <div className="p-4 rounded-2xl bg-white border border-slate-200 space-y-2">
                   <div className="font-bold text-slate-900 text-sm flex items-center gap-2">
                     <CheckCircle2 className="w-4 h-4 text-[#C65378]" />
-                    <span>Needed NGO Check Checklist</span>
+                    <span>Mandatory NGO Checklist</span>
                   </div>
                   <ul className="text-xs text-slate-600 space-y-1.5 list-disc pl-4">
-                    <li>Valid filing under Section 12AB of the Income Tax Act.</li>
-                    <li>Active Section 80G approval paper number.</li>
-                    <li>Permanent Account Number (PAN) issued to the official filed trust name.</li>
-                    <li>Filed Darpan Unique ID issued by NITI Aayog for government compliance.</li>
+                    <li>Valid registration under Section 12AB of the Income Tax Act.</li>
+                    <li>Active Section 80G approval certificate number.</li>
+                    <li>Permanent Account Number (PAN) issued to the official registered trust name.</li>
+                    <li>Registered Darpan Unique ID issued by NITI Aayog for government compliance.</li>
                   </ul>
                 </div>
               </div>
@@ -1135,7 +1135,7 @@ I further bequeath INR ${charityCorpusAmount.toLocaleString(
                   <span className="font-bold text-slate-900 block">Supreme Court Holding:</span>
                   <em>
                     &quot;Section 118 of the Indian Succession Act imposes an unreasonable restriction on the
-                    right of a person to bequeath their self-acquired asset for religious or charitable
+                    right of a person to bequeath their self-acquired property for religious or charitable
                     purposes. A Will maker with near relatives was unfairly prevented from donating to charity
                     if death occurred within one year. Such discrimination between Christians and non-Christians
                     is wholly arbitrary and void.&quot;
@@ -1159,7 +1159,7 @@ I further bequeath INR ${charityCorpusAmount.toLocaleString(
                   <span>INHERITANCE TAX &amp; CAPITAL GAINS TOOLS</span>
                 </div>
                 <h3 className="text-lg sm:text-xl font-black text-white leading-snug">
-                  Selling Inherited Asset to Fund Your Pet Trust or Charity?
+                  Selling Inherited Property to Fund Your Pet Trust or Charity?
                 </h3>
                 <p className="text-xs text-slate-300 max-w-xl leading-relaxed">
                   Use our free Capital Gains Tax Tool for inherited real estate to compute
@@ -1258,13 +1258,13 @@ I further bequeath INR ${charityCorpusAmount.toLocaleString(
                 =================================================================== */}
             <section id="sro-witness-rules" className="space-y-4">
               <h3 className="text-xl sm:text-2xl font-black text-slate-900 tracking-tight">
-                9. SRO Filing &amp; Witness Selection Guidelines
+                9. SRO Registration &amp; Witness Selection Guidelines
               </h3>
               <p className="text-sm text-slate-700 leading-relaxed">
                 When drafting non-standard Will rules (such as conditioning bequests for animal
-                welfare or allocating substantial capital to public trusts), relatives are far more prone to
+                welfare or allocating large capital to public trusts), relatives are far more prone to
                 fight the Will. Rigorous signing compliance before the SRO office (SRO) is
-                needed.
+                mandatory.
               </p>
 
               <div className="p-5 rounded-2xl bg-white border border-rose-200 space-y-4">
@@ -1274,9 +1274,9 @@ I further bequeath INR ${charityCorpusAmount.toLocaleString(
                 </div>
                 <p className="text-xs text-slate-700 leading-relaxed">
                   Under <strong>Section 67 of the Indian Succession Act, 1925</strong>, any bequest, legacy,
-                  or beneficial appointment given to an signing witness (or to their husband or wife) is
-                  declared <strong>completely void</strong>. If you ask your nominated pet caretaker, or an
-                  official/trustee of the charitable NGO, to sign as an signing witness, the Will will be
+                  or beneficial appointment given to an attesting witness (or to their husband or wife) is
+                  declared <strong>fully void</strong>. If you ask your nominated pet caretaker, or an
+                  official/trustee of the charitable NGO, to sign as an attesting witness, the Will will be
                   admitted to probate, but the caretaker will forfeit 100% of their maintenance stipend and
                   honorarium!
                 </p>
@@ -1287,7 +1287,7 @@ I further bequeath INR ${charityCorpusAmount.toLocaleString(
                   </div>
                   <div className="p-3 bg-rose-50 rounded-xl border border-rose-100 text-rose-950 font-semibold">
                     ❌ Strictly Ineligible as Witnesses: Nominated caretaker, secondary animal shelter
-                    agents, charity founders, or executors who are also heirs.
+                    representatives, charity founders, or executors who are also beneficiaries.
                   </div>
                 </div>
               </div>
@@ -1299,8 +1299,8 @@ I further bequeath INR ${charityCorpusAmount.toLocaleString(
                 </h3>
                 <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 text-xs text-slate-600">
                   <div className="p-3 rounded-xl bg-slate-50 border border-slate-100">
-                    <span className="font-bold text-slate-900 block mb-1">Step 1: Medical Paper</span>
-                    Obtain a sound mental health paper on doctor&apos;s letterhead on the day of signing.
+                    <span className="font-bold text-slate-900 block mb-1">Step 1: Medical Certificate</span>
+                    Obtain a sound mental health certificate on doctor&apos;s letterhead on the day of signing.
                   </div>
                   <div className="p-3 rounded-xl bg-slate-50 border border-slate-100">
                     <span className="font-bold text-slate-900 block mb-1">Step 2: Two Witnesses</span>
@@ -1312,7 +1312,7 @@ I further bequeath INR ${charityCorpusAmount.toLocaleString(
                   </div>
                   <div className="p-3 rounded-xl bg-slate-50 border border-slate-100">
                     <span className="font-bold text-slate-900 block mb-1">Step 4: Microchip ID Records</span>
-                    Attach the pet&apos;s city licensing number and microchip veterinary paper.
+                    Attach the pet&apos;s city licensing number and microchip veterinary certificate.
                   </div>
                   <div className="p-3 rounded-xl bg-slate-50 border border-slate-100">
                     <span className="font-bold text-slate-900 block mb-1">Step 5: NGO Acceptance Letter</span>
@@ -1334,7 +1334,7 @@ I further bequeath INR ${charityCorpusAmount.toLocaleString(
                 10. Real Case Studies: Delhi, Mumbai &amp; Bengaluru
               </h3>
               <p className="text-sm text-slate-700 leading-relaxed">
-                Examining practical scenarios drafted by our estate attorneys illustrates how to balance
+                Examining practical scenarios drafted by our succession attorneys illustrates how to balance
                 compassion for companion animals with rock-solid legal protection against predatory family
                 fights.
               </p>
@@ -1352,7 +1352,7 @@ I further bequeath INR ${charityCorpusAmount.toLocaleString(
                     ₹35 Lakhs Caretaker Fund for Two Golden Retrievers with NGO Gift-Over
                   </h3>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    A retired senior executive in Vasant Vihar wished to ensure his two elderly dogs were cared
+                    A retired senior executive in Vasant Vihar wished to ensure his two older dogs were cared
                     for by his longtime domestic help. Our lawyers drafted a Section 127 conditional clause
                     granting ₹15,000/month stipend and direct hospital reimbursement. A Section 131 gift-over
                     named Friendicoes SECA as alternate guardian with unannounced bi-monthly inspections.
@@ -1373,7 +1373,7 @@ I further bequeath INR ${charityCorpusAmount.toLocaleString(
                   </h3>
                   <p className="text-xs text-slate-600 leading-relaxed">
                     A businesswoman in Bandra allocated 40% of her liquid mutual fund portfolio to an animal
-                    welfare trust in Karjat. The bequest explicitly designated the donation as permanent capital
+                    welfare trust in Karjat. The bequest explicitly named the donation as permanent capital
                     corpus under Section 11(1)(d) with income earmarked for a mobile animal ambulance. The
                     clause incorporated cy-près safeguards in case the NGO altered its charitable charter.
                   </p>
@@ -1398,16 +1398,16 @@ I further bequeath INR ${charityCorpusAmount.toLocaleString(
                       Lawyer Anuj Anand Malik
                     </h3>
                     <p className="text-xs font-bold text-[#C65378] uppercase tracking-wider">
-                      Senior Estate Counsel • AMA Legal Solutions
+                      Senior Succession Counsel • AMA Legal Solutions
                     </p>
                     <p className="text-xs text-slate-500 mt-0.5">
-                      Enrolled with Bar Council of Delhi • Specialization in Will Trusts &amp; Estate Planning
+                      Enrolled with Bar Council of Delhi • Specialization in Testamentary Trusts &amp; Estate Planning
                     </p>
                   </div>
                 </div>
 
                 <p className="text-xs sm:text-sm text-slate-700 leading-relaxed">
-                  AMA Legal Solutions is India&apos;s premier estate planning, estate court fights, and
+                  AMA Legal Solutions is India&apos;s premier estate planning, succession court cases, and
                   Will advisory chamber. Our team of senior lawyers and trust lawyers has drafted
                   hundreds of enforceable Wills for animal lovers, single guardians, and high-net-worth
                   philanthropists. We advise on cross-border estate transfers, SRO Book 3
@@ -1421,7 +1421,7 @@ I further bequeath INR ${charityCorpusAmount.toLocaleString(
                   </div>
                   <div className="p-3 rounded-xl bg-slate-50 border border-slate-100">
                     <span className="text-base font-extrabold text-slate-900">15+ Yrs</span>
-                    <span className="text-[10px] text-slate-500 block uppercase">Estate Experience</span>
+                    <span className="text-[10px] text-slate-500 block uppercase">Succession Experience</span>
                   </div>
                   <div className="p-3 rounded-xl bg-slate-50 border border-slate-100">
                     <span className="text-base font-extrabold text-slate-900">500+</span>
@@ -1429,19 +1429,19 @@ I further bequeath INR ${charityCorpusAmount.toLocaleString(
                   </div>
                   <div className="p-3 rounded-xl bg-slate-50 border border-slate-100">
                     <span className="text-base font-extrabold text-slate-900">Pan-India</span>
-                    <span className="text-[10px] text-slate-500 block uppercase">SRO Filing Desk</span>
+                    <span className="text-[10px] text-slate-500 block uppercase">SRO Registration Desk</span>
                   </div>
                 </div>
 
                 <div className="pt-2 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs">
                   <span className="text-slate-600">
-                    Need customized pet trust covenants or an irrevocable charitable foundation deed?
+                    Need custom pet trust covenants or an irrevocable charitable foundation deed?
                   </span>
                   <Link
                     href="/contact"
                     className="inline-flex items-center gap-1.5 px-5 py-2.5 rounded-full bg-slate-900 hover:bg-slate-800 text-white font-bold transition-colors"
                   >
-                    <span>Consult Estate Lawyer</span>
+                    <span>Consult Succession Lawyer</span>
                     <ArrowRight className="w-3.5 h-3.5" />
                   </Link>
                 </div>
@@ -1497,7 +1497,7 @@ I further bequeath INR ${charityCorpusAmount.toLocaleString(
                 =================================================================== */}
             <section id="statutory-citations" className="space-y-4">
               <h3 className="text-xl sm:text-2xl font-black text-slate-900 tracking-tight">
-                13. Legal Citations &amp; Official Legal Offices
+                13. Legal Citations &amp; Official Legal Authorities
               </h3>
               <div className="rounded-2xl bg-white border border-slate-200 p-5 space-y-3 text-xs text-slate-600">
                 <p className="leading-relaxed">
@@ -1506,7 +1506,7 @@ I further bequeath INR ${charityCorpusAmount.toLocaleString(
                 </p>
                 <ul className="space-y-2 list-disc pl-4 text-slate-700">
                   <li>
-                    <strong>Indian Succession Act, 1925:</strong> Section 67 (void gifts to signing
+                    <strong>Indian Succession Act, 1925:</strong> Section 67 (void gifts to attesting
                     witnesses), Section 112 (bequests to non-existent persons void), Section 114 (rule
                     against perpetuity), Section 117 (direction for accumulation), Section 127 (conditional
                     bequests), and Section 131 (gift-over upon breach).
@@ -1516,17 +1516,17 @@ I further bequeath INR ${charityCorpusAmount.toLocaleString(
                     (2003) 6 SCC 611 (declaring Section 118 ISA unconstitutional).
                   </li>
                   <li>
-                    <strong>Indian Trusts Act, 1882:</strong> Sections 5 and 6 (creation of Will
+                    <strong>Indian Trusts Act, 1882:</strong> Sections 5 and 6 (creation of testamentary
                     trusts), Section 11 (fiduciary obligations of trustees).
                   </li>
                   <li>
                     <strong>Income Tax Act, 1961:</strong> Section 11(1)(d) (corpus donations exempt from 85%
-                    form threshold), Section 12AB (filing of charitable institutions), and
+                    application threshold), Section 12AB (registration of charitable institutions), and
                     Section 80G (deduction for donations).
                   </li>
                   <li>
-                    <strong>Filing Act, 1908:</strong> Section 17 &amp; Section 18(e) (a choice Will
-                    filing before SRO under Book 3).
+                    <strong>Registration Act, 1908:</strong> Section 17 &amp; Section 18(e) (optional Will
+                    registration before SRO under Book 3).
                   </li>
                 </ul>
               </div>
@@ -1548,7 +1548,7 @@ I further bequeath INR ${charityCorpusAmount.toLocaleString(
               <p className="text-xs sm:text-sm text-slate-300 max-w-2xl mx-auto leading-relaxed">
                 Protect your loyal companion from abandonment and ensure your charitable donations reach
                 genuine animal welfare causes. Start our self-serve online Will drafting flow or consult
-                with a estate lawyer today.
+                with a succession lawyer today.
               </p>
 
               <div className="flex flex-col sm:flex-row items-center justify-center gap-4 pt-2">
@@ -1564,7 +1564,7 @@ I further bequeath INR ${charityCorpusAmount.toLocaleString(
                   className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-full bg-white text-[#172228] hover:bg-slate-100 font-extrabold text-sm transition-transform hover:-translate-y-0.5 shadow-md"
                 >
                   <PhoneCall className="w-4 h-4 text-[#C65378]" />
-                  <span>Consult Estate Lawyer</span>
+                  <span>Consult Succession Lawyer</span>
                 </Link>
               </div>
 
@@ -1620,7 +1620,7 @@ I further bequeath INR ${charityCorpusAmount.toLocaleString(
                 <div>
                   <div className="font-extrabold text-slate-900 text-sm">Lawyer Anuj Anand Malik</div>
                   <div className="text-[11px] font-bold text-[#C65378] uppercase tracking-wider">
-                    Senior Estate Counsel
+                    Senior Succession Counsel
                   </div>
                 </div>
               </div>
@@ -1649,7 +1649,7 @@ I further bequeath INR ${charityCorpusAmount.toLocaleString(
                   Protect Your Furry Child from Family Disregard
                 </h3>
                 <p className="text-xs text-white/80 leading-relaxed">
-                  Without a filed Will and Section 131 Gift-Over clause, pets are frequently given away
+                  Without a registered Will and Section 131 Gift-Over clause, pets are often given away
                   or abandoned by relatives after a Will maker passes away.
                 </p>
                 <button
@@ -1675,7 +1675,7 @@ I further bequeath INR ${charityCorpusAmount.toLocaleString(
                   Structuring Large Charitable Endowments or Complex Pet Trusts?
                 </h4>
                 <p className="text-xs text-slate-600 leading-relaxed">
-                  Our estate lawyers structure private honorary trusts, corporate Section 8 animal
+                  Our succession lawyers structure private honorary trusts, corporate Section 8 animal
                   foundations, and temple endowment covenants pan-India.
                 </p>
                 <Link
@@ -1683,7 +1683,7 @@ I further bequeath INR ${charityCorpusAmount.toLocaleString(
                   className="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-full bg-slate-900 hover:bg-slate-800 text-white font-bold text-xs transition-colors"
                 >
                   <PhoneCall className="w-3.5 h-3.5" />
-                  <span>Schedule Lawyer Talk</span>
+                  <span>Schedule Lawyer Consult</span>
                 </Link>
               </div>
 
@@ -1699,7 +1699,7 @@ I further bequeath INR ${charityCorpusAmount.toLocaleString(
                       href="/templates/testamentary-trust-clause-minor-child-will-format"
                       className="text-slate-600 hover:text-[#C65378] flex items-center justify-between group"
                     >
-                      <span>Will Trust Clause Format</span>
+                      <span>Testamentary Trust Clause Format</span>
                       <ArrowRight className="w-3 h-3 text-slate-400 group-hover:translate-x-0.5 transition-transform" />
                     </Link>
                   </li>
@@ -1717,7 +1717,7 @@ I further bequeath INR ${charityCorpusAmount.toLocaleString(
                       href="/services/will-registration"
                       className="text-slate-600 hover:text-[#C65378] flex items-center justify-between group"
                     >
-                      <span>SRO Will Filing Service</span>
+                      <span>SRO Will Registration Service</span>
                       <ArrowRight className="w-3 h-3 text-slate-400 group-hover:translate-x-0.5 transition-transform" />
                     </Link>
                   </li>
@@ -1726,7 +1726,7 @@ I further bequeath INR ${charityCorpusAmount.toLocaleString(
                       href="/tools/capital-gains-tax-calculator-inherited-property"
                       className="text-slate-600 hover:text-[#C65378] flex items-center justify-between group"
                     >
-                      <span>Inherited Asset Tax Tool</span>
+                      <span>Inherited Property Tax Tool</span>
                       <ArrowRight className="w-3 h-3 text-slate-400 group-hover:translate-x-0.5 transition-transform" />
                     </Link>
                   </li>

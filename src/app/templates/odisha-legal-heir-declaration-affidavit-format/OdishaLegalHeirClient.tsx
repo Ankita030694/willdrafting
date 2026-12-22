@@ -193,7 +193,7 @@ const FAQS = [
   },
   {
     q: "Is probate of a Will compulsory in Odisha for Bhulekh RoR mutation?",
-    a: "No. Under Section 213 and Section 57 of the Indian Succession Act, 1925, probate is not compulsory in Odisha. Heirs can present a valid registered Will and death certificate directly before the Tahasildar for RoR name transfer.",
+    a: "No. Probate is not compulsory in Odisha. Since December 2025, it is optional across India. Heirs can present a valid registered Will and death certificate directly before the Tahasildar for RoR name transfer.",
   },
 ];
 
@@ -660,8 +660,7 @@ We personally knew ${deceasedName} during their lifetime and confirm that the su
                 <li className="flex items-start gap-2">
                   <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
                   <span>
-                    <strong>No Probate Needed in Odisha:</strong> Under Section 213 of the Indian
-                    Succession Act, probate is not compulsory in Odisha. A valid registered Will
+                    <strong>No Probate Needed in Odisha:</strong> Probate is not compulsory in Odisha. A valid registered Will
                     supports direct Bhulekh RoR mutation.
                   </span>
                 </li>
@@ -1232,7 +1231,7 @@ We personally knew ${deceasedName} during their lifetime and confirm that the su
                   Most legal websites miss the single clause Odisha Tahasildars check first. Under
                   the <strong>Odisha Miscellaneous Certificates Rules, 2019</strong>, a Tahasildar
                   is an executive revenue officer, not a civil judge. They cannot decide contested
-                  shares or family property fights.
+                  shares or family property disputes.
                 </p>
                 <p>
                   If a partition suit or title suit is pending in a Civil Court, the Tahasildar must

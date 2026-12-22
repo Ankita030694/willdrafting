@@ -195,7 +195,7 @@ const FAQS = [
   },
   {
     q: "Is a registered Will cheaper than a Settlement Deed in Tamil Nadu?",
-    a: "Yes. A Will has zero stamp duty across India and only nominal Book 3 filing charges on TNREGINET if registered voluntarily under Section 18(e) of the Registration Act. You also keep full ownership during your life and can change it anytime. However, immovable property inside Chennai city limits requires probate under Section 213 of the Indian Succession Act.",
+    a: "Yes. A Will has zero stamp duty across India and only nominal Book 3 filing charges on TNREGINET if registered voluntarily under Section 18(e) of the Registration Act. You also keep full ownership during your life and can change it anytime. Probate is optional too, even in Chennai, since December 2025.",
   },
 ];
 
@@ -1033,8 +1033,8 @@ NOW THIS DEED OF SETTLEMENT WITNESSETH that out of natural love and affection an
                         </div>
                         <div className="text-[11px] text-slate-300">
                           {localBody === "chennai_corp"
-                            ? "Note: Chennai city limits require High Court Probate (Sec. 213 ISA)"
-                            : "No mandatory probate outside Chennai city limits"}
+                            ? "Probate is optional in Chennai since December 2025"
+                            : "No compulsory probate"}
                         </div>
                       </div>
                     </div>

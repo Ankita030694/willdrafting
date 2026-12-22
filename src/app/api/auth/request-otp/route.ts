@@ -1,5 +1,5 @@
 import { NextRequest, NextResponse } from "next/server";
-import { isValidEmail, normalizeEmail, normalizePhone, cleanName } from "@/lib/authValidation";
+import { isValidEmail, normalizeEmail, normalizeContactPhone, cleanName } from "@/lib/authValidation";
 import { PLAN_IDS, type PlanId } from "@/lib/authTypes";
 import { sendLoginOtpEmail } from "@/lib/emailService";
 import { getClientIp, jsonError, readJson } from "@/lib/http";
@@ -39,9 +39,9 @@ export async function POST(request: NextRequest) {
     const name = cleanName(body.name);
     let phone: string | undefined;
     if (body.phone !== undefined && String(body.phone).trim() !== "") {
-      const cleaned = normalizePhone(body.phone);
+      const cleaned = normalizeContactPhone(body.phone);
       if (!cleaned) {
-        return jsonError("Please enter a valid 10-digit Indian mobile number.", 400);
+        return jsonError("Please enter a valid mobile number.", 400);
       }
       phone = cleaned;
     }

@@ -82,7 +82,7 @@ const BIHAR_FAQS = [
   },
   {
     q: "Is probate compulsory for a Will in Bihar under Patna High Court rules?",
-    a: "No. Under Section 213 read with Section 57 of the Indian Succession Act, 1925, probate is compulsory only in the presidency towns of Mumbai, Kolkata, and Chennai. Bihar is outside these presidency jurisdictions. The Patna High Court has confirmed that court probate is optional for Hindu, Muslim, Sikh, Jain, and Buddhist Wills, allowing direct title transfer.",
+    a: "No. Probate is no longer mandatory anywhere in India. The Repealing and Amending Act, 2025 removed Section 213, the old rule for Mumbai, Kolkata, and Chennai. The Patna High Court has confirmed that court probate is optional for Hindu, Muslim, Sikh, Jain, and Buddhist Wills, allowing direct title transfer.",
   },
   {
     q: "How does a registered Will help in Bihar Bhumi Dakhil Kharij land mutation?",
@@ -143,7 +143,7 @@ export default function BiharLocationPage() {
         url: canonicalUrl,
         name: "Will Drafting in Bihar: Online Will Registration Guide",
         description:
-          "Create a valid Will in Bihar with lawyer help. Guidance on Bihar e-Nibandhan portal, Bihar Bhumi Dakhil Kharij name change, and family.",
+          "Create a valid Will in Bihar with lawyer help. Guidance on Bihar e-Nibandhan portal, Bihar Bhumi Dakhil Kharij mutation, and ancestral.",
         isPartOf: {
           "@type": "WebSite",
           "@id": "https://www.willdrafting.in/#website",
@@ -190,7 +190,7 @@ export default function BiharLocationPage() {
         "@id": `${canonicalUrl}#legalservice`,
         name: "WillDrafting Bihar - Land Succession & SRO Registration",
         description:
-          "Professional Will drafting, lawyer check, Bihar e-Nibandhan portal filing, and doorstep signing support across Patna, Gaya.",
+          "Professional Will drafting, lawyer check, Bihar e-Nibandhan portal registration, and doorstep signing support across Patna, Gaya.",
         url: canonicalUrl,
         image: imageUrl,
         email: "hello@willdrafting.in",
@@ -218,14 +218,14 @@ export default function BiharLocationPage() {
           { "@type": "City", name: "Bettiah" },
           { "@type": "City", name: "Saharsa" },
         ],
-        priceRange: "₹1,990 - ₹9,990",
+        priceRange: "₹2,490 - ₹9,990",
         hasOfferCatalog: {
           "@type": "OfferCatalog",
           name: "Bihar Will Drafting & Registration Services",
           itemListElement: [
             {
               "@type": "Offer",
-              price: "1990",
+              price: "2490",
               priceCurrency: "INR",
               itemOffered: {
                 "@type": "Service",
@@ -265,31 +265,31 @@ export default function BiharLocationPage() {
             "@type": "HowToStep",
             position: 1,
             name: "Compile Asset Inventory and Successors",
-            text: "List your Bihar real estate including urban apartments, family Khatiyani land, Jamabandi numbers, bank deposits, and family business assets. Designate heirs and an executor.",
+            text: "List your Bihar real estate including urban apartments, ancestral Khatiyani land, Jamabandi numbers, bank deposits, and family business assets. Designate beneficiaries and an executor.",
           },
           {
             "@type": "HowToStep",
             position: 2,
             name: "Draft Legally Enforceable Will Clauses",
-            text: "Draft your Will using checked legal clauses for clear asset split, survivorship, guardian appointments for minors, and revocation of prior instruments.",
+            text: "Draft your Will using checked legal clauses for clear asset distribution, survivorship, guardian appointments for minors, and revocation of prior instruments.",
           },
           {
             "@type": "HowToStep",
             position: 3,
             name: "Execute Before Two Independent Witnesses",
-            text: "Print the paper on standard A4 paper and sign each page in the presence of two adult witnesses who hold no beneficial interest under the Will.",
+            text: "Print the document on standard A4 paper and sign each page in the presence of two adult witnesses who hold no beneficial interest under the Will.",
           },
           {
             "@type": "HowToStep",
             position: 4,
             name: "Book Bihar e-Nibandhan Online Appointment",
-            text: "Schedule your filing appointment on the Bihar e-Nibandhan portal for your relevant district SRO and remit the nominal filing fee online.",
+            text: "Schedule your registration appointment on the Bihar e-Nibandhan portal for your relevant district SRO and remit the nominal registration fee online.",
           },
           {
             "@type": "HowToStep",
             position: 5,
             name: "Complete Biometrics at Sub-Registrar Office",
-            text: "Visit the SRO office with both witnesses for verbal witness signing, photo capture, and biometric thumbprinting to complete Book III filing.",
+            text: "Visit the SRO office with both witnesses for verbal attestation, photo capture, and biometric thumbprinting to complete Book III registration.",
           },
         ],
       },

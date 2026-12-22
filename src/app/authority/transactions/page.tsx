@@ -1,6 +1,7 @@
 "use client";
 
 import React, { useState, useEffect, useCallback } from "react";
+import { displayPhone } from "@/lib/authValidation";
 
 interface PaymentEventItem {
   eventId: string;
@@ -349,7 +350,7 @@ export default function AuthorityTransactionsPage() {
                       </span>
                     </div>
                     <div style={{ fontSize: "0.72rem", color: "#55636D" }}>
-                      {t.email} {t.phone ? `• +91 ${t.phone}` : ""}
+                      {t.email} {t.phone ? `• ${displayPhone(t.phone)}` : ""}
                     </div>
                   </td>
 
@@ -521,7 +522,7 @@ export default function AuthorityTransactionsPage() {
                 <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(200px, 1fr))", gap: "0.65rem", padding: "0.95rem", backgroundColor: "#FAF7F0", borderRadius: "12px", border: "1px solid rgba(23, 34, 40, 0.08)", flexShrink: 0 }}>
                   <div><span style={{ color: "#55636D" }}>Customer:</span> <strong style={{ color: "#172228" }}>{viewingTxn.customerName}</strong></div>
                   <div><span style={{ color: "#55636D" }}>Email:</span> <strong style={{ color: "#172228" }}>{viewingTxn.email}</strong></div>
-                  <div><span style={{ color: "#55636D" }}>Phone:</span> <strong style={{ color: "#172228" }}>{viewingTxn.phone ? `+91 ${viewingTxn.phone}` : "-"}</strong></div>
+                  <div><span style={{ color: "#55636D" }}>Phone:</span> <strong style={{ color: "#172228" }}>{viewingTxn.phone ? displayPhone(viewingTxn.phone) : "-"}</strong></div>
                   <div><span style={{ color: "#55636D" }}>Account ID:</span> <code style={{ fontSize: "0.75rem", color: "#172228" }}>{viewingTxn.accountId}</code></div>
                   <div><span style={{ color: "#55636D" }}>Plan:</span> <strong style={{ color: "#172228" }}>{viewingTxn.planName}</strong></div>
                   <div><span style={{ color: "#55636D" }}>Order Kind:</span> <strong style={{ textTransform: "capitalize", color: "#172228" }}>{viewingTxn.kind.replace(/_/g, " ")}</strong></div>

@@ -83,7 +83,7 @@ const PUNE_FAQS = [
   },
   {
     q: "Is probate required for a Will in Pune?",
-    a: "No. Under Section 213 read with Section 57 of the Indian Succession Act, 1925, probate is mandatory only in the historical presidency towns of Mumbai, Kolkata, and Chennai. Pune is not a presidency town. The Bombay High Court has consistently held that court probate is non-compulsory for Hindu, Sikh, Jain, and Buddhist Wills in Pune unless specifically contested or ordered by court.",
+    a: "No. Probate is no longer mandatory anywhere in India. The Repealing and Amending Act, 2025 removed Section 213, the old rule for Mumbai, Kolkata, and Chennai. The Bombay High Court has consistently held that court probate is non-compulsory for Hindu, Sikh, Jain, and Buddhist Wills in Pune unless specifically contested or ordered by court.",
   },
   {
     q: "What is the official government fee to register a Will in Pune?",
@@ -136,7 +136,7 @@ export default function PuneLocationPage() {
         url: canonicalUrl,
         name: "Will Drafting in Pune: Legal Online Will Making Guide",
         description:
-          "Draft a legally compliant Will in Pune. Expert lawyer help, IGR Maharashtra filing advice, and seamless family estate planning online.",
+          "Draft a legally compliant Will in Pune. Expert lawyer help, IGR Maharashtra registration advice, and seamless family estate planning online.",
         isPartOf: {
           "@type": "WebSite",
           "@id": "https://www.willdrafting.in/#website",
@@ -183,7 +183,7 @@ export default function PuneLocationPage() {
         "@id": `${canonicalUrl}#legalservice`,
         name: "WillDrafting Pune - Legal Estate Planning & SRO Registration",
         description:
-          "Professional Will drafting, lawyer check, IGR Maharashtra Sarita filing, and doorstep signing support across Pune, PCMC, and.",
+          "Professional Will drafting, lawyer check, IGR Maharashtra Sarita registration, and doorstep signing support across Pune, PCMC, and.",
         url: canonicalUrl,
         image: imageUrl,
         telephone: "+91-8700343611",
@@ -217,14 +217,14 @@ export default function PuneLocationPage() {
           { "@type": "City", name: "Nigdi" },
           { "@type": "City", name: "Akurdi" },
         ],
-        priceRange: "₹1,990 - ₹9,990",
+        priceRange: "₹2,490 - ₹9,990",
         hasOfferCatalog: {
           "@type": "OfferCatalog",
           name: "Pune Will Drafting & Registration Services",
           itemListElement: [
             {
               "@type": "Offer",
-              price: "1990",
+              price: "2490",
               priceCurrency: "INR",
               itemOffered: {
                 "@type": "Service",
@@ -264,7 +264,7 @@ export default function PuneLocationPage() {
             "@type": "HowToStep",
             position: 1,
             name: "List Your Assets and Beneficiaries",
-            text: "List your Pune assets including PMC/PCMC flats, plots, bank deposits, mutual funds, and demat shares. Name your heirs and an executor.",
+            text: "List your Pune properties including PMC/PCMC flats, plots, bank deposits, mutual funds, and demat shares. Name your beneficiaries and an executor.",
           },
           {
             "@type": "HowToStep",
@@ -276,19 +276,19 @@ export default function PuneLocationPage() {
             "@type": "HowToStep",
             position: 3,
             name: "Execute Before Two Witnesses",
-            text: "Print the Will on plain A4 paper and sign each page in the presence of two independent adult witnesses who are not heirs.",
+            text: "Print the Will on plain A4 paper and sign each page in the presence of two independent adult witnesses who are not beneficiaries.",
           },
           {
             "@type": "HowToStep",
             position: 4,
             name: "Book Pune SRO Appointment on IGR Portal",
-            text: "Book an e-appointment on the IGR Maharashtra Sarita portal for your local Haveli SRO office and pay the nominal ₹100 filing fee.",
+            text: "Book an e-appointment on the IGR Maharashtra Sarita portal for your local Haveli SRO office and pay the nominal ₹100 registration fee.",
           },
           {
             "@type": "HowToStep",
             position: 5,
             name: "Complete Biometric Verification at Pune SRO",
-            text: "Visit the SRO office with your two witnesses and original IDs for biometric fingerprinting, digital photo capture, and official Book III filing.",
+            text: "Visit the SRO office with your two witnesses and original IDs for biometric fingerprinting, digital photo capture, and official Book III registration.",
           },
         ],
       },

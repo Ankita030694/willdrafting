@@ -1848,7 +1848,7 @@ ${members
                     Need Help with Bihar Mutation or a Registered Will?
                   </h4>
                   <p className="text-xs sm:text-sm text-white/80 leading-relaxed">
-                    In Bihar, court probate is not needed for Hindu Wills outside presidency towns.
+                    In Bihar, court probate is not needed for a Will.
                     Write a clear Will today or book our legal team for Circle Officer and DCLR
                     mutation support.
                   </p>

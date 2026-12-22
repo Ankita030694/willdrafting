@@ -60,16 +60,16 @@ const TOC_ITEMS = [
 
 const FAQS = [
   {
-    q: "Can parents cancel a filed gift deed given to their child in India?",
-    a: "Yes. Under Section 23(1) of the Maintenance and Welfare of Parents and Senior Citizens Act, 2007, an elderly parent who transferred asset by gift deed can petition the Maintenance Tribunal to declare the transfer void. If the child fails or refuses to provide basic amenities and physical needs, the law treats the transfer as tainted by fraud, coercion, or undue influence.",
+    q: "Can parents cancel a registered gift deed given to their child in India?",
+    a: "Yes. Under Section 23(1) of the Maintenance and Welfare of Parents and Senior Citizens Act, 2007, an elderly parent who transferred property by gift deed can petition the Maintenance Tribunal to declare the transfer void. If the child fails or refuses to provide basic amenities and physical needs, the law treats the transfer as tainted by fraud, coercion, or undue influence.",
   },
   {
-    q: "What are the 4 needed conditions required under Section 23(1)?",
+    q: "What are the 4 mandatory conditions required under Section 23(1)?",
     a: "The 4 conditions are: (1) The parent was at least 60 years old when signing the transfer, (2) The deed was signed after the Act commenced (post-December 2007), (3) The transfer was subject to the condition that the child provide basic amenities and physical needs, and (4) The child neglected, refused, or failed to provide such maintenance.",
   },
   {
     q: "What did the Supreme Court hold in Urmila Dixit v. Sunil Sharan Dixit (2025)?",
-    a: "In Urmila Dixit (2025 INSC 20), the Supreme Court held that the Senior Citizens Act is beneficial social legislation that requires purposive interpretation. Even if the filed gift deed does not contain a specific maintenance clause, contemporaneous papers like a promissory note (vachan patra), sworn note, or mutual undertaking prove that the transfer was conditional upon care.",
+    a: "In Urmila Dixit (2025 INSC 20), the Supreme Court held that the Senior Citizens Act is beneficial social legislation that requires purposive interpretation. Even if the registered gift deed does not contain a specific maintenance clause, contemporaneous documents like a promissory note (vachan patra), affidavit, or mutual undertaking prove that the transfer was conditional upon care.",
   },
   {
     q: "How does the Sudesh Chhikara ruling affect gift deed cancellation?",
@@ -85,10 +85,10 @@ const FAQS = [
   },
   {
     q: "What happens if the child has already mortgaged or sold the house to an outsider?",
-    a: "Under Section 23(2), if a senior citizen has a right to maintenance out of an estate, that right is enforceable against a third-party purchaser if the purchaser had notice of the right, or if the transfer was gratuitous. However, against a bona fide purchaser for value without notice, recovery through the summary Tribunal is difficult and requires civil court court fights.",
+    a: "Under Section 23(2), if a senior citizen has a right to maintenance out of an estate, that right is enforceable against a third-party purchaser if the purchaser had notice of the right, or if the transfer was gratuitous. However, against a bona fide purchaser for value without notice, recovery through the summary Tribunal is difficult and requires civil court litigation.",
   },
   {
-    q: "Why is drafting a Will safer for elderly parents than gifting asset during life?",
+    q: "Why is drafting a Will safer for elderly parents than gifting property during life?",
     a: "A Will takes effect only after death and remains 100% revocable during your entire lifetime. You retain absolute ownership, rental income, and sale rights while alive. You can alter or revoke your Will at any time without asking for your children's permission. A gift deed right away surrenders title, leaving parents vulnerable.",
   },
 ];
@@ -392,7 +392,7 @@ AND WHEREAS it is mutually agreed and understood that in the event the Donee neg
             <div className="bg-white rounded-2xl border border-slate-200/90 shadow-xs p-4 text-xs text-slate-600 space-y-2">
               <div className="flex items-center gap-2 font-bold text-[#172228]">
                 <ShieldCheck className="w-4 h-4 text-[#5F7E75]" />
-                <span>Legal Office</span>
+                <span>Legal Authority</span>
               </div>
               <p className="leading-relaxed text-[11px]">
                 Governed under Sections 5, 7, 23 & 24 of the Maintenance and Welfare of Parents and
@@ -417,7 +417,7 @@ AND WHEREAS it is mutually agreed and understood that in the event the Donee neg
                   <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
                   <span>
                     <strong>Legal Deeming Fiction:</strong> Under Section 23(1), if a child neglects
-                    their maintenance obligations after receiving asset, the law deems the gift deed
+                    their maintenance obligations after receiving property, the law deems the gift deed
                     to have been signed through fraud, coercion, or undue influence.
                   </span>
                 </li>
@@ -425,7 +425,7 @@ AND WHEREAS it is mutually agreed and understood that in the event the Donee neg
                   <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
                   <span>
                     <strong>Urmila Dixit (2025) Benchmark:</strong> The Supreme Court clarified that
-                    separate undertakings, sworn notes, or promissory notes (<em>vachan patra</em>) signed
+                    separate undertakings, affidavits, or promissory notes (<em>vachan patra</em>) signed
                     around the time of the transfer are legally valid to prove that the gift was
                     conditional upon care.
                   </span>
@@ -442,7 +442,7 @@ AND WHEREAS it is mutually agreed and understood that in the event the Donee neg
                   <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
                   <span>
                     <strong>Eviction of Defaulting Children:</strong> Tribunals and High Courts have the
-                    inherent office to order the eviction of abusive children and restore peaceful
+                    inherent authority to order the eviction of abusive children and restore peaceful
                     possession to the elderly parent.
                   </span>
                 </li>
@@ -456,14 +456,14 @@ AND WHEREAS it is mutually agreed and understood that in the event the Donee neg
                 <span>STATUTORY FOUNDATION</span>
               </div>
               <h2 className="text-xl sm:text-2xl md:text-3xl font-extrabold text-slate-900 tracking-tight">
-                1. Section 23 Legal Ground: Voiding Asset Transfers
+                1. Section 23 Legal Ground: Voiding Property Transfers
               </h2>
               <div className="space-y-3 text-slate-700 leading-relaxed text-sm md:text-base">
                 <p>
-                  In Indian society, elderly parents frequently transfer home assets or
+                  In Indian society, elderly parents frequently transfer home properties or
                   farm land to their adult children during their lifetime. This is often done
-                  through filed gift deeds or release deeds under the emotional promise of care
-                  and medical support. However, once title deeds are filed, parents sometimes face
+                  through registered gift deeds or release deeds under the emotional promise of care
+                  and medical support. However, once title deeds are registered, parents sometimes face
                   neglect, physical mistreatment, or outright abandonment.
                 </p>
                 <p>
@@ -471,12 +471,12 @@ AND WHEREAS it is mutually agreed and understood that in the event the Donee neg
                   <strong>Maintenance and Welfare of Parents and Senior Citizens Act, 2007 (MWPSC Act)</strong>.
                   The most potent legal rule within this legislation is <strong>Section 23(1)</strong>.
                   This section creates an extraordinary legal remedy. It empowers senior citizens to
-                  approach a dedicated office tribunal rather than a lengthy civil court to have
+                  approach a dedicated administrative tribunal rather than a lengthy civil court to have
                   their gift deeds declared null and void.
                 </p>
                 <p>
                   Section 23(1) establishes a legal deeming fiction. Where a senior citizen transfers
-                  asset subject to the condition of receiving basic amenities and physical needs, and
+                  property subject to the condition of receiving basic amenities and physical needs, and
                   the transferee child then refuses or fails to provide them, the law presumes the
                   transfer was procured through <em>fraud, coercion, or undue influence</em>. The Maintenance
                   Tribunal can void the transfer and order the local SRO to cancel the deed.
@@ -494,7 +494,7 @@ AND WHEREAS it is mutually agreed and understood that in the event the Donee neg
                 2. Free Section 23 Gift Revocation Checker
               </h3>
               <p className="text-slate-700 leading-relaxed text-sm md:text-base">
-                Answer the 5 legal questions below to evaluate whether your asset transfer qualifies
+                Answer the 5 legal questions below to evaluate whether your property transfer qualifies
                 for cancellation under Section 23 and calculate your Tribunal recovery probability.
               </p>
 
@@ -597,7 +597,7 @@ AND WHEREAS it is mutually agreed and understood that in the event the Donee neg
                     {/* Instrument Type */}
                     <div className="space-y-1.5">
                       <label className="text-xs font-bold text-slate-800 uppercase tracking-wider">
-                        Transfer Paper Signed
+                        Transfer Document Signed
                       </label>
                       <select
                         value={instrumentType}
@@ -608,12 +608,12 @@ AND WHEREAS it is mutually agreed and understood that in the event the Donee neg
                         }
                         className="w-full bg-slate-50 border border-slate-200 rounded-xl px-3 py-2.5 text-xs sm:text-sm font-semibold text-slate-800 focus:outline-hidden focus:border-[#C65378] focus:ring-2 focus:ring-rose-100"
                       >
-                        <option value="gift_deed">Filed Gift Deed (Daanpatra / Hiba)</option>
+                        <option value="gift_deed">Registered Gift Deed (Daanpatra / Hiba)</option>
                         <option value="settlement_release">
-                          Deal Deed or Release / Release Deed
+                          Settlement Deed or Release / Relinquishment Deed
                         </option>
                         <option value="sale_nominal">
-                          Filed Sale Deed with Unpaid / Nominal Consideration
+                          Registered Sale Deed with Unpaid / Nominal Consideration
                         </option>
                       </select>
                     </div>
@@ -648,7 +648,7 @@ AND WHEREAS it is mutually agreed and understood that in the event the Donee neg
                     <span>STEP 3: MAINTENANCE OBLIGATION &amp; UNDERTAKING (SC TEST)</span>
                   </div>
                   <p className="text-xs text-slate-600">
-                    Did the asset transfer include an obligation to feed, house, or care for the parent?
+                    Did the property transfer include an obligation to feed, house, or care for the parent?
                   </p>
 
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
@@ -684,7 +684,7 @@ AND WHEREAS it is mutually agreed and understood that in the event the Donee neg
                         <Award className="w-4 h-4 text-[#C65378]" />
                       </div>
                       <div className="text-[11px] text-slate-600 mt-1 leading-snug">
-                        Separate contemporaneous promissory note, sworn note, or letter signed alongside
+                        Separate contemporaneous promissory note, affidavit, or letter signed alongside
                         the deed (Urmila Dixit 2025 rule).
                       </div>
                     </button>
@@ -763,7 +763,7 @@ AND WHEREAS it is mutually agreed and understood that in the event the Donee neg
                       {
                         id: "unauthorized_sale_attempt",
                         label: "Attempting to Sell or Mortgage",
-                        desc: "Negotiating with buyers or mortgaging asset without consent.",
+                        desc: "Negotiating with buyers or mortgaging property without consent.",
                       },
                     ].map((item) => {
                       const isSelected = selectedDefaults.includes(item.id);
@@ -812,7 +812,7 @@ AND WHEREAS it is mutually agreed and understood that in the event the Donee neg
                     >
                       <div className="font-extrabold text-slate-900">Parent in Possession</div>
                       <div className="text-[11px] text-slate-600 mt-0.5">
-                        Senior citizen still resides in or holds physical keys to asset.
+                        Senior citizen still resides in or holds physical keys to property.
                       </div>
                     </button>
                     <button
@@ -840,7 +840,7 @@ AND WHEREAS it is mutually agreed and understood that in the event the Donee neg
                     >
                       <div className="font-extrabold text-slate-900">Sold to Third Party</div>
                       <div className="text-[11px] text-slate-600 mt-0.5">
-                        Child signed filed deed to an outsider or bank mortgage.
+                        Child signed registered deed to an outsider or bank mortgage.
                       </div>
                     </button>
                   </div>
@@ -974,7 +974,7 @@ AND WHEREAS it is mutually agreed and understood that in the event the Donee neg
                         <p>
                           <strong>Action Plan:</strong> File a Section 23 petition relying directly on the
                           Supreme Court precedent in <em>Urmila Dixit v. Sunil Sharan Dixit (2025)</em>.
-                          Submit supporting sworn notes from family relatives, WhatsApp communications,
+                          Submit supporting affidavits from family relatives, WhatsApp communications,
                           and medical bills to establish that the gift was made on the condition of lifelong
                           support. Also pray for monthly maintenance under Section 5.
                         </p>
@@ -1042,7 +1042,7 @@ AND WHEREAS it is mutually agreed and understood that in the event the Donee neg
               </div>
               <p className="text-[11px] sm:text-xs text-slate-500 leading-relaxed italic">
                 Legal diagnostic roadmap illustrating parental gift deed revocation grounds under Section 23(1),
-                the 4 needed prerequisite conditions, and landmark Supreme Court benchmarks in Urmila Dixit (2025)
+                the 4 mandatory prerequisite conditions, and landmark Supreme Court benchmarks in Urmila Dixit (2025)
                 and Sudesh Chhikara.
               </p>
             </div>
@@ -1098,7 +1098,7 @@ AND WHEREAS it is mutually agreed and understood that in the event the Donee neg
                     <p className="text-xs text-slate-600 leading-relaxed">
                       A division bench of Justices C.T. Ravikumar and Sanjay Karol affirmed that the MWPSC
                       Act is beneficial social welfare legislation designed to protect elderly citizens.
-                      The Court ruled that even if the filed gift deed did not contain an express
+                      The Court ruled that even if the registered gift deed did not contain an express
                       condition on its face, contemporaneous instruments such as a <em>Vachan Patra</em>{" "}
                       (promissory undertaking) execute a binding conditional transfer that triggers
                       Section 23 revocation upon neglect.
@@ -1142,7 +1142,7 @@ AND WHEREAS it is mutually agreed and understood that in the event the Donee neg
                         Senior Citizen Status on Date of Signing (Age 60+)
                       </div>
                       <p className="text-xs text-slate-600 leading-relaxed">
-                        Under Section 2(h) of the Act, a senior citizen means any single who is a
+                        Under Section 2(h) of the Act, a senior citizen means any individual who is a
                         citizen of India and has attained the age of 60 years or above. The transferor
                         must have been at least 60 years old on the date the transfer deed was signed.
                       </p>
@@ -1160,7 +1160,7 @@ AND WHEREAS it is mutually agreed and understood that in the event the Donee neg
                       <p className="text-xs text-slate-600 leading-relaxed">
                         Section 23 explicitly applies to transfers made <em>"after the commencement of
                         this Act"</em>. Because the Central Act received Presidential assent on December
-                        29, 2007 and was notified across Indian states in 2008, asset transfers signed
+                        29, 2007 and was notified across Indian states in 2008, property transfers signed
                         prior to late 2007 cannot be voided under Section 23.
                       </p>
                     </div>
@@ -1210,12 +1210,12 @@ AND WHEREAS it is mutually agreed and understood that in the event the Donee neg
                 <span>SUCCESSION STRATEGY</span>
               </div>
               <h3 className="text-xl sm:text-2xl md:text-3xl font-extrabold text-slate-900 tracking-tight">
-                5. Asset Comparison: Why a Will Beats a Gift Deed
+                5. Property Comparison: Why a Will Beats a Gift Deed
               </h3>
               <div className="space-y-3 text-slate-700 leading-relaxed text-sm md:text-base">
                 <p>
-                  Most parents execute gift deeds because they wish to avoid future probate steps or
-                  family fights after death. However, signing a lifetime gift deed is legally dangerous.
+                  Most parents execute gift deeds because they wish to avoid future probate processes or
+                  family disputes after death. However, signing a lifetime gift deed is legally dangerous.
                   It right away alienates title, making the parent dependent upon the child&rsquo;s goodwill.
                 </p>
                 <p>
@@ -1229,7 +1229,7 @@ AND WHEREAS it is mutually agreed and understood that in the event the Donee neg
                     <thead>
                       <tr className="bg-slate-900 text-white font-extrabold border-b border-slate-800">
                         <th className="py-3.5 px-4">Legal Parameter</th>
-                        <th className="py-3.5 px-4 bg-[#C65378] text-white">Filed Will (Recommended)</th>
+                        <th className="py-3.5 px-4 bg-[#C65378] text-white">Registered Will (Recommended)</th>
                         <th className="py-3.5 px-4 bg-slate-800 text-slate-200">Lifetime Gift Deed (Risky)</th>
                       </tr>
                     </thead>
@@ -1240,7 +1240,7 @@ AND WHEREAS it is mutually agreed and understood that in the event the Donee neg
                           Takes effect ONLY after demise. Parent remains 100% absolute owner for life.
                         </td>
                         <td className="py-3 px-4 text-rose-800 font-semibold">
-                          Takes effect right away on filing. Parent ceases to own the house.
+                          Takes effect right away on registration. Parent ceases to own the house.
                         </td>
                       </tr>
                       <tr>
@@ -1253,9 +1253,9 @@ AND WHEREAS it is mutually agreed and understood that in the event the Donee neg
                         </td>
                       </tr>
                       <tr>
-                        <td className="py-3 px-4 font-bold text-slate-900">Stamp Duty &amp; Filing</td>
+                        <td className="py-3 px-4 font-bold text-slate-900">Stamp Duty &amp; Registration</td>
                         <td className="py-3 px-4 text-emerald-800 font-semibold bg-rose-50/20">
-                          Nominal filing fee (₹100 to ₹1,000 depending on state). ₹0 Stamp Duty.
+                          Nominal registration fee (₹100 to ₹1,000 depending on state). ₹0 Stamp Duty.
                         </td>
                         <td className="py-3 px-4 text-rose-800 font-semibold">
                           Heavy stamp duty (2% to 7% of market circle rate, costing lakhs in many states).
@@ -1264,7 +1264,7 @@ AND WHEREAS it is mutually agreed and understood that in the event the Donee neg
                       <tr>
                         <td className="py-3 px-4 font-bold text-slate-900">Rental Income &amp; Sale Rights</td>
                         <td className="py-3 px-4 text-emerald-800 font-semibold bg-rose-50/20">
-                          Parent keeps 100% rental income, right to mortgage, or right to sell asset anytime.
+                          Parent keeps 100% rental income, right to mortgage, or right to sell property anytime.
                         </td>
                         <td className="py-3 px-4 text-rose-800 font-semibold">
                           Child receives rents. Child can attempt to mortgage or sell house to third parties.
@@ -1287,7 +1287,7 @@ AND WHEREAS it is mutually agreed and understood that in the event the Donee neg
                   <div className="p-4 rounded-2xl bg-emerald-50/70 border border-emerald-200 text-xs text-emerald-900 flex items-center justify-between">
                     <div>
                       <strong>Need to Secure Your Assets Without Risking Neglect?</strong> Draft a customized,
-                      fight-proof Indian Will online in 15 minutes.
+                      dispute-proof Indian Will online in 15 minutes.
                     </div>
                     <button
                       onClick={handleStartDraft}
@@ -1307,14 +1307,14 @@ AND WHEREAS it is mutually agreed and understood that in the event the Donee neg
                 <span>PROCEDURAL ROADMAP</span>
               </div>
               <h3 className="text-xl sm:text-2xl md:text-3xl font-extrabold text-slate-900 tracking-tight">
-                6. Tribunal Filing SOP: Step Before the SDM Court
+                6. Tribunal Filing SOP: Process Before the SDM Court
               </h3>
               <div className="space-y-4 text-slate-700 leading-relaxed text-sm md:text-base">
                 <p>
                   A petition under Section 23 is not filed in a regular Civil Court. It is presented before
                   the <strong>Maintenance Tribunal</strong> headed by the Sub-Divisional Magistrate (SDM)
-                  or Revenue Divisional Officer (RDO) possessing territorial area where the senior
-                  citizen resides or where the asset is situated.
+                  or Revenue Divisional Officer (RDO) possessing territorial jurisdiction where the senior
+                  citizen resides or where the property is situated.
                 </p>
 
                 <div className="space-y-3">
@@ -1361,7 +1361,7 @@ AND WHEREAS it is mutually agreed and understood that in the event the Donee neg
                       <p className="text-xs text-slate-600 mt-0.5">
                         During pendency, the Tribunal can order monthly interim allowance (up to ₹10,000
                         or higher as per recent High Court directions) and restrain the child from creating
-                        third-party rights or mortgaging the asset.
+                        third-party rights or mortgaging the property.
                       </p>
                     </div>
                   </div>
@@ -1392,7 +1392,7 @@ AND WHEREAS it is mutually agreed and understood that in the event the Donee neg
                       </div>
                       <p className="text-xs text-slate-600 mt-0.5">
                         If the child refuses to vacate the premises, the SDM directs the local police
-                        offices to physically evict the child and hand over vacant keys to the parent
+                        authorities to physically evict the child and hand over vacant keys to the parent
                         pursuant to <em>S. Vanitha (SC 2020)</em>.
                       </p>
                     </div>
@@ -1408,12 +1408,12 @@ AND WHEREAS it is mutually agreed and understood that in the event the Donee neg
                 <span>THIRD PARTY ALIENATION</span>
               </div>
               <h3 className="text-xl sm:text-2xl md:text-3xl font-extrabold text-slate-900 tracking-tight">
-                7. Section 23(2) Rule: When Asset Is Sold to Third Party
+                7. Section 23(2) Rule: When Property Is Sold to Third Party
               </h3>
               <div className="space-y-3 text-slate-700 leading-relaxed text-sm md:text-base">
                 <p>
-                  A frequent fight arises when a child who received a gift deed rapidly sells or
-                  mortgages the asset to a third-party purchaser or shop bank before the parent can
+                  A frequent challenge arises when a child who received a gift deed rapidly sells or
+                  mortgages the property to a third-party purchaser or commercial bank before the parent can
                   approach the Maintenance Tribunal. Section 23(2) of the Act addresses this contingency:
                 </p>
                 <div className="p-4 rounded-2xl bg-rose-50/50 border border-rose-200 text-xs sm:text-sm text-slate-800 leading-relaxed">
@@ -1424,13 +1424,13 @@ AND WHEREAS it is mutually agreed and understood that in the event the Donee neg
                   consideration and without notice of right."</em>
                 </div>
                 <p>
-                  This means that if the child gifted the asset to their spouse (gratuitous transfer) or
-                  if the outside buyer purchased the asset knowing the elderly parent was being ousted
+                  This means that if the child gifted the property to their spouse (gratuitous transfer) or
+                  if the outside buyer purchased the property knowing the elderly parent was being ousted
                   (transfer with notice), the senior citizen can enforce their rights against that buyer.
                 </p>
                 <p>
-                  However, if an outsider bought the asset for fair market value in good faith without
-                  knowing of the family fight, the Maintenance Tribunal cannot unilaterally cancel the
+                  However, if an outsider bought the property for fair market value in good faith without
+                  knowing of the family dispute, the Maintenance Tribunal cannot unilaterally cancel the
                   third-party sale deed. In such cases, the senior citizen must file a declaration suit in
                   the Civil Court while pursuing monthly maintenance and compensation against the child
                   before the Tribunal.
@@ -1449,7 +1449,7 @@ AND WHEREAS it is mutually agreed and understood that in the event the Donee neg
               </h3>
               <div className="space-y-3 text-slate-700 leading-relaxed text-sm md:text-base">
                 <p>
-                  In addition to civil asset revocation under Section 23, the MWPSC Act imposes direct
+                  In addition to civil property revocation under Section 23, the MWPSC Act imposes direct
                   criminal liability on children who abandon their elderly parents.
                 </p>
                 <p>
@@ -1483,7 +1483,7 @@ AND WHEREAS it is mutually agreed and understood that in the event the Donee neg
                     <span className="text-slate-500">Deed Cancelled in 75 Days</span>
                   </div>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    A 72-year-old retired central government officer gifted his family floor in Vasant
+                    A 72-year-old retired central government officer gifted his ancestral floor in Vasant
                     Kunj to his elder son. The gift deed contained a recital that the son would care for the
                     father&rsquo;s medical needs. Within 8 months, the son cut electricity, locked the kitchen,
                     and stopped buying heart medication. Counsel filed a Section 23 petition before the SDM
@@ -1534,7 +1534,7 @@ AND WHEREAS it is mutually agreed and understood that in the event the Donee neg
               </h3>
               <div className="space-y-4 text-slate-700 leading-relaxed text-sm md:text-base">
                 <p>
-                  If you are currently contemplating gifting asset to a child, you must include a
+                  If you are currently contemplating gifting property to a child, you must include a
                   watertight protective recital in the gift deed. If you are already facing neglect, use our
                   filing checklist to assemble your Tribunal petition docket.
                 </p>
@@ -1626,7 +1626,7 @@ AND WHEREAS it is mutually agreed and understood that in the event the Donee neg
                       Lawyer Anuj Anand Malik
                     </h3>
                     <div className="text-xs font-bold text-[#C65378] uppercase tracking-wider">
-                      Senior Estate &amp; Elder Law Litigator • AMA Legal Solutions
+                      Senior Succession &amp; Elder Law Litigator • AMA Legal Solutions
                     </div>
                   </div>
                 </div>
@@ -1634,12 +1634,12 @@ AND WHEREAS it is mutually agreed and understood that in the event the Donee neg
                   Lawyer Anuj Anand Malik has represented hundreds of senior citizens before Maintenance
                   Tribunals, Appellate Tribunals (District Magistrates), and High Courts across India. His
                   practice focuses on Section 23 gift cancellations, senior citizen eviction petitions,
-                  Will probate, and fight-proof estate estate structuring.
+                  testamentary probate, and dispute-proof estate succession structuring.
                 </p>
                 <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 pt-2 text-center text-xs">
                   <div className="p-3 rounded-xl bg-slate-50 border border-slate-200">
                     <div className="font-extrabold text-slate-900 text-base">500+</div>
-                    <div className="text-slate-600 text-[11px] mt-0.5">Estate Fights Handled</div>
+                    <div className="text-slate-600 text-[11px] mt-0.5">Succession Disputes Handled</div>
                   </div>
                   <div className="p-3 rounded-xl bg-slate-50 border border-slate-200">
                     <div className="font-extrabold text-slate-900 text-base">Pan-India</div>
@@ -1779,13 +1779,13 @@ AND WHEREAS it is mutually agreed and understood that in the event the Donee neg
                 <div>
                   <div className="font-extrabold text-slate-900 text-sm">Lawyer Anuj Anand Malik</div>
                   <div className="text-[11px] font-bold text-[#C65378] uppercase tracking-wider">
-                    Senior Estate Counsel
+                    Senior Succession Counsel
                   </div>
                 </div>
               </div>
               <p className="text-xs text-slate-600 leading-relaxed">
-                Expert in Section 23 Tribunal petitions, elder asset restitution, High Court
-                probate court fights, and fight-proof Indian Will drafting.
+                Expert in Section 23 Tribunal petitions, elder property restitution, High Court
+                probate litigation, and dispute-proof Indian Will drafting.
               </p>
               <div className="pt-2 border-t border-slate-100 flex items-center justify-between text-[11px] font-bold text-slate-700">
                 <span>AMA Legal Solutions</span>
@@ -1808,7 +1808,7 @@ AND WHEREAS it is mutually agreed and understood that in the event the Donee neg
                   Retain 100% Ownership For Life With a Will
                 </h3>
                 <p className="text-xs text-white/80 leading-relaxed">
-                  Never surrender your title deeds to children during your lifetime. A filed Will keeps
+                  Never surrender your title deeds to children during your lifetime. A registered Will keeps
                   you in complete control of your home and rents until your demise.
                 </p>
                 <button
@@ -1831,7 +1831,7 @@ AND WHEREAS it is mutually agreed and understood that in the event the Donee neg
                   <span>SECTION 23 LITIGATION DESK</span>
                 </div>
                 <h4 className="font-black text-slate-900 text-sm leading-snug">
-                  Facing Neglect or Asset Ouster by Children?
+                  Facing Neglect or Property Ouster by Children?
                 </h4>
                 <p className="text-xs text-slate-600 leading-relaxed">
                   Our elder law litigators handle Section 23 Tribunal petitions, police protection orders,
@@ -1842,14 +1842,14 @@ AND WHEREAS it is mutually agreed and understood that in the event the Donee neg
                   className="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-full bg-slate-900 hover:bg-slate-800 text-white font-bold text-xs transition-colors"
                 >
                   <PhoneCall className="w-3.5 h-3.5" />
-                  <span>Schedule Lawyer Talk</span>
+                  <span>Schedule Lawyer Consultation</span>
                 </Link>
                 <div className="pt-1">
                   <Link
                     href="/services/will-dispute-contest-litigation-lawyer"
                     className="text-[11px] font-semibold text-[#C65378] hover:underline"
                   >
-                    View Will Fight &amp; Court Fights Services →
+                    View Will Dispute &amp; Litigation Services →
                   </Link>
                 </div>
               </div>

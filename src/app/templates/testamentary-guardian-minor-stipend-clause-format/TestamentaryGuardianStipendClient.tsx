@@ -467,7 +467,7 @@ Without prejudice to my sister's appointment as Guardian of the Person, I strict
                   court defenses.
                 </p>
                 <p>
-                  Two Indian laws govern child care after a parent dies. One is the Guardians and Wards Act, 1890
+                  Two Indian laws govern guardianship after a parent dies. One is the Guardians and Wards Act, 1890
                   (Sections 6, 7, 9, and 17). The next is the Hindu Minority and Guardianship Act, 1956 (Section 9) for
                   Hindus, Sikhs, Jains, and Buddhists.
                 </p>

@@ -710,7 +710,7 @@ RESOLVED FURTHER THAT the Director be and is hereby authorized to file Form INC-
                       <li className="flex items-start gap-1.5">
                         <ArrowRight className="w-3.5 h-3.5 text-amber-700 shrink-0 mt-0.5" />
                         <span>
-                          <strong>Take Papers to Bank:</strong> Show the death paper and director filing
+                          <strong>Take Papers to Bank:</strong> Show the death certificate and director filing
                           receipt to the bank branch. This unfreezes cash for staff pay.
                         </span>
                       </li>
@@ -775,7 +775,7 @@ RESOLVED FURTHER THAT the Director be and is hereby authorized to file Form INC-
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
                       The firm must tell the ROC within 30 days of the death. File Form INC-4 on the
-                      MCA site. Attach the death paper, Form INC-3, and the updated charter.
+                      MCA site. Attach the death certificate, Form INC-3, and the updated charter.
                     </p>
                   </div>
                 </div>
@@ -804,8 +804,8 @@ RESOLVED FURTHER THAT the Director be and is hereby authorized to file Form INC-
                 {[
                   {
                     step: "Step 1",
-                    title: "Get the Official Death Paper from Local Office",
-                    desc: "Get the death paper from the municipal office. The nominee writes a letter to the company to take over shares as named in the company charter.",
+                    title: "Get the Official Death Certificate from Local Office",
+                    desc: "Get the death certificate from the municipal office. The nominee writes a letter to the company to take over shares as named in the company charter.",
                   },
                   {
                     step: "Step 2",
@@ -825,7 +825,7 @@ RESOLVED FURTHER THAT the Director be and is hereby authorized to file Form INC-
                   {
                     step: "Step 5",
                     title: "File Form INC-4 and Form DIR-12 on MCA Site",
-                    desc: "Upload Form INC-4 with the death paper, Form INC-3, and updated charter. File Form DIR-12 for the director. Pay fees and save the receipts.",
+                    desc: "Upload Form INC-4 with the death certificate, Form INC-3, and updated charter. File Form DIR-12 for the director. Pay fees and save the receipts.",
                   },
                   {
                     step: "Step 6",
@@ -936,7 +936,7 @@ RESOLVED FURTHER THAT the Director be and is hereby authorized to file Form INC-
                   <div className="p-4 rounded-2xl bg-white/5 border border-white/10 space-y-2">
                     <div className="text-xs font-bold text-amber-300">Phase 1: Notify Bank</div>
                     <p className="text-xs text-white/80 leading-relaxed">
-                      Write to the bank branch. Show the death paper. Ask them to help protect active
+                      Write to the bank branch. Show the death certificate. Ask them to help protect active
                       tax dues and loan payments.
                     </p>
                   </div>
@@ -1419,7 +1419,7 @@ RESOLVED FURTHER THAT the Director be authorized to file Form INC-4 and Form DIR
                   className="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-full bg-slate-900 hover:bg-slate-800 text-white font-bold text-xs transition-colors"
                 >
                   <PhoneCall className="w-3.5 h-3.5" />
-                  <span>Schedule Lawyer Talk</span>
+                  <span>Schedule Lawyer Consultation</span>
                 </Link>
               </div>
 

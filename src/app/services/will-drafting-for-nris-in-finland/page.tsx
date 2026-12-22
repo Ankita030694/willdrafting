@@ -340,7 +340,7 @@ const COMPARISON_ROWS = [
   {
     feature: "Probate Procedure in India",
     finlandLaw: "Finnish estate inventory (perukirja) has no standing",
-    separateWill: "Direct probate only if property in Mumbai, Kolkata, Chennai",
+    separateWill: "No probate needed by law; optional across India",
     worldwideWill: "Mandatory ancillary probate under Section 228 of Act",
   },
   {

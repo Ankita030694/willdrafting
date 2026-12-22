@@ -51,7 +51,7 @@ const TOC_ITEMS = [
   { id: "akshaya-vs-village", label: "3. Akshaya Centre vs Village Office Filter" },
   { id: "tandapper-lookup", label: "4. Thandaper Number Lookup & BTR Guide" },
   { id: "portal-stepper", label: "5. Revenue e-Services Portal Step-by-Step SOP" },
-  { id: "section-213-kerala", label: "6. Section 213 ISA: Kerala Probate Exemption" },
+  { id: "section-213-kerala", label: "6. No Probate Needed in Kerala" },
   { id: "rejection-troubleshooting", label: "7. Rejection Troubleshooting & RDO Appeals" },
   { id: "comparison-table", label: "8. Legal Comparison: Testate vs Intestate" },
   { id: "step-by-step-sop", label: "9. Title Due Diligence & Succession Checklist" },
@@ -186,7 +186,7 @@ export default function KeralaPokkuvaravuClient() {
     },
     {
       title: "Death Certificate of Testator",
-      desc: "Original death paper issued by Local Self Government (Municipality/Panchayat).",
+      desc: "Original death certificate issued by Local Self Government (Municipality/Panchayat).",
       channel: "both",
     },
     {
@@ -312,7 +312,7 @@ export default function KeralaPokkuvaravuClient() {
       },
       {
         title: "Death Certificate of Original Landholder",
-        desc: "Original death paper issued by Municipal/Panchayat office.",
+        desc: "Original death certificate issued by Municipal/Panchayat office.",
         channel: "both",
       },
       {
@@ -444,7 +444,7 @@ PROPERTY: Re-survey No. [Re-survey No], Village: [Village Name], Existing Thanda
 REPLY TO REJECTION / QUERY CITING PROBATE REQUIREMENT UNDER SECTION 213 OF INDIAN SUCCESSION ACT:
 1. The applicant has submitted a validly executed and registered Will Deed No. [Deed No/Year] of SRO [SRO Name] executed by the late [Name of Testator].
 2. The Village Officer's objection requiring Probate is contrary to the settled law of the High Court of Kerala.
-3. In 'Kuruvila v. State of Kerala' (2007) and 'Babu P.C. v. State of Kerala' (2020 (3) KHC 696), the Hon'ble High Court held that Section 213 of the Indian Succession Act does not mandate probate for Wills executed in Kerala outside the original presidency towns.
+3. In 'Kuruvila v. State of Kerala' (2007) and 'Babu P.C. v. State of Kerala' (2020 (3) KHC 696), the Hon'ble High Court held that Section 213 of the Indian Succession Act does not mandate probate for Wills executed in Kerala outside the original presidency towns. Section 213 was also removed by the Repealing and Amending Act, 2025.
 4. Mutation in the Basic Tax Register (BTR) under the Transfer of Registry Rules, 1966 is purely for fiscal and revenue collection purposes and does not determine civil title.
 5. In the absence of an injunction order from a competent Civil Court, the Tahsildar is bound by statutory duty to effect Pokkuvaravu and issue the updated Thandaper receipt.
 
@@ -519,7 +519,7 @@ ADVOCATE FOR APPLICANT`;
             <div className="pt-2 md:pt-0">
               <div className="text-2xl sm:text-3xl font-extrabold text-[#172228]">No Probate</div>
               <div className="text-[11px] font-bold uppercase tracking-wider text-[#49585F] mt-0.5">
-                KERALA HC EXEMPTION (SEC 213)
+                NO PROBATE NEEDED
               </div>
             </div>
             <div className="pt-2 md:pt-0">
@@ -615,9 +615,7 @@ ADVOCATE FOR APPLICANT`;
                 <li className="flex items-start gap-2">
                   <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
                   <span>
-                    <strong>No Probate Rule in Kerala:</strong> Under Section 213(2) of the Indian
-                    Succession Act and Kerala High Court rulings, probate is not required for Kerala
-                    properties unless contested. Village Officers cannot reject applications on this ground.
+                    <strong>No Probate Rule in Kerala:</strong> Kerala High Court rulings say probate is not required for Kerala properties unless contested. Since December 2025, it is optional across India. Village Officers cannot reject applications on this ground.
                   </span>
                 </li>
                 <li className="flex items-start gap-2">
@@ -1240,7 +1238,7 @@ ADVOCATE FOR APPLICANT`;
                 <span>HIGH COURT PRECEDENTS</span>
               </div>
               <h3 className="text-xl sm:text-2xl md:text-3xl font-extrabold text-slate-900 tracking-tight">
-                6. Section 213 ISA: Kerala Probate Exemption
+                6. No Probate Needed in Kerala
               </h3>
               <div className="space-y-3 text-slate-700 leading-relaxed text-sm md:text-base">
                 <p>
@@ -1254,9 +1252,7 @@ ADVOCATE FOR APPLICANT`;
                     <span>Landmark Ruling: Kuruvila v. State of Kerala (2007)</span>
                   </div>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                    The High Court of Kerala held that Section 213 of the Indian Succession Act, 1925 applies
-                    only within the original civil jurisdictions of the High Courts of Calcutta, Madras, and
-                    Bombay. For properties situated in Kerala, probate is <strong>not mandatory</strong> to
+                    The High Court of Kerala held that the old Section 213 applied only in Kolkata, Chennai, and Mumbai. The Repealing and Amending Act, 2025 then removed it in December 2025. For properties situated in Kerala, probate is <strong>not mandatory</strong> to
                     establish rights under a Will or to effect transfer of registry in revenue records.
                   </p>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
@@ -1384,7 +1380,7 @@ ADVOCATE FOR APPLICANT`;
                     <tr className="hover:bg-slate-50/60">
                       <td className="p-3.5 sm:p-4 font-bold text-slate-900">Probate Requirement</td>
                       <td className="p-3.5 sm:p-4 text-emerald-800 font-bold">
-                        Not mandatory in Kerala (Sec 213 ISA exemption)
+                        Not mandatory in Kerala
                       </td>
                       <td className="p-3.5 sm:p-4">Not applicable (Heirship certificate suffices)</td>
                     </tr>
@@ -1522,8 +1518,7 @@ ADVOCATE FOR APPLICANT`;
                   </div>
                   <p className="text-slate-600 leading-relaxed">
                     <strong>Facts:</strong> A father in Kochi bequeathed his apartment to his daughter via a
-                    registered Will. The Kanayannur Taluk Village Officer refused Pokkuvaravu, citing lack
-                    of Probate under Section 213.
+                    registered Will. The Kanayannur Taluk Village Officer refused Pokkuvaravu, citing lack of Probate.
                   </p>
                   <p className="text-emerald-800 font-semibold leading-relaxed">
                     <strong>Verdict:</strong> Our counsel cited <em>Kuruvila v. State of Kerala</em>. The
@@ -1630,7 +1625,7 @@ Identified and verified at [Place] on this [Day] of [Month, Year].`}
               <div className="rounded-2xl border border-slate-200/90 bg-white p-5 space-y-3 shadow-xs">
                 <div className="flex items-center justify-between">
                   <div className="font-extrabold text-sm text-slate-900">
-                    Legal Reply to Tahsildar Notice (Citing Section 213 ISA Exemption)
+                    Legal Reply to Tahsildar Notice (Probate Not Required)
                   </div>
                   <button
                     type="button"
@@ -1656,7 +1651,7 @@ BEFORE THE TAHSILDAR / DEPUTY TAHSILDAR (LAND RECORDS), [TALUK NAME], KERALA
 
 REPLY TO REJECTION / QUERY CITING PROBATE REQUIREMENT UNDER SECTION 213 ISA:
 1. The applicant has submitted a validly executed Registered Will Deed No. [Deed No/Year] of SRO [SRO Name] executed by the late [Name of Testator].
-2. In 'Kuruvila v. State of Kerala' (2007) and 'Babu P.C. v. State of Kerala' (2020 (3) KHC 696), the Hon'ble High Court held that Section 213 of the Indian Succession Act does not mandate probate for Wills executed in Kerala.
+2. In 'Kuruvila v. State of Kerala' (2007) and 'Babu P.C. v. State of Kerala' (2020 (3) KHC 696), the Hon'ble High Court held that Section 213 of the Indian Succession Act does not mandate probate for Wills executed in Kerala. Section 213 was also removed by the Repealing and Amending Act, 2025.
 3. Mutation in the Basic Tax Register (BTR) under the Transfer of Registry Rules, 1966 is purely for fiscal and revenue collection purposes and does not determine civil title.
 4. In the absence of an injunction order from a competent Civil Court, the Tahsildar is bound by statutory duty to effect Pokkuvaravu and issue the updated Thandaper receipt.
 
@@ -1877,7 +1872,7 @@ PRAYER: It is respectfully prayed that the objection be dropped, Pokkuvaravu be 
                 <p className="text-xs font-bold text-slate-900 mb-1">Akshaya vs Village Office Tips</p>
                 <p className="text-xs text-slate-600 leading-relaxed">
                   Upload clear scanned copies at Akshaya. Keep files below 2 MB. Carry original deeds and
-                  death papers to the Village Office when the officer conducts field checks.
+                  death certificates to the Village Office when the officer conducts field checks.
                 </p>
               </div>
               <div className="p-4 rounded-xl bg-white/80 border border-slate-200">

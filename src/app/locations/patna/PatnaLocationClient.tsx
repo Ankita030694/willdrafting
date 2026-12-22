@@ -107,37 +107,37 @@ const INITIAL_CHECKLIST = [
   {
     id: "item-2",
     label: "Original Aadhaar Card & PAN of Will maker",
-    detail: "Needed for biometric fingerprinting, iris check, and digital photo capture at the SRO counter.",
+    detail: "Mandatory for biometric fingerprinting, iris check, and digital photo capture at the SRO counter.",
     checked: true,
   },
   {
     id: "item-3",
     label: "Two Independent Adult Witnesses with Original IDs",
-    detail: "Witnesses must not be heirs or spouse of heirs. They must bring original Aadhaar or Voter IDs.",
+    detail: "Witnesses must not be beneficiaries or spouse of beneficiaries. They must bring original Aadhaar or Voter IDs.",
     checked: true,
   },
   {
     id: "item-4",
-    label: "Doctor's Mental Fitness Paper (MBBS)",
-    detail: "Strongly recommended for senior Will makers aged 60+ to certify sound sound mind under Section 59.",
+    label: "Doctor's Mental Fitness Certificate (MBBS)",
+    detail: "Strongly recommended for senior Will makers aged 60+ to certify sound mind under Section 59.",
     checked: false,
   },
   {
     id: "item-5",
     label: "Bihar Bhumi Jamabandi & Khatiyan Records",
-    detail: "Survey Khata, Khesra, Thana number, and Jamabandi Register-II extracts for family or farm land parcels.",
+    detail: "Survey Khata, Khesra, Thana number, and Jamabandi Register-II extracts for ancestral or farm land parcels.",
     checked: false,
   },
   {
     id: "item-6",
-    label: "PRDA Allotment / PMC Asset Tax Receipt",
-    detail: "Patna City City Board Holding Tax receipt or PRDA/Housing Board allotment deed for urban flats and plots.",
+    label: "PRDA Allotment / PMC Property Tax Receipt",
+    detail: "Patna Municipal Corporation Holding Tax receipt or PRDA/Housing Board allotment deed for urban flats and plots.",
     checked: false,
   },
   {
     id: "item-7",
     label: "Bihar e-Nibandhan Token & e-Challan Receipt",
-    detail: "Official e-appointment confirmation slip and filing fee challan paid via biharregservices.gov.in.",
+    detail: "Official e-appointment confirmation slip and registration fee challan paid via biharregservices.gov.in.",
     checked: false,
   },
 ];
@@ -235,7 +235,7 @@ export default function PatnaLocationClient({ faqs }: Props) {
               </h1>
 
               <p className="text-base sm:text-lg text-slate-200 leading-relaxed font-normal max-w-2xl">
-                Draft a legally binding Will in Patna. Protect your family Khatiyan land, PMC houses, and modern apartments with senior lawyer drafting, Bihar e-Nibandhan portal filing, and doorstep signing support.
+                Draft a legally binding Will in Patna. Protect your ancestral Khatiyan land, PMC houses, and modern apartments with senior lawyer drafting, Bihar e-Nibandhan portal registration, and doorstep signing support.
               </p>
 
               <div className="pt-2 flex flex-col sm:flex-row items-stretch sm:items-center gap-4">
@@ -289,7 +289,7 @@ export default function PatnaLocationClient({ faqs }: Props) {
                 />
               </div>
               <p className="text-center text-[11px] text-slate-400 mt-2 font-medium">
-                Click image to inspect full visual estate roadmap
+                Click image to inspect full visual succession roadmap
               </p>
             </div>
 
@@ -326,10 +326,10 @@ export default function PatnaLocationClient({ faqs }: Props) {
             {/* Stat 3 */}
             <div className="bg-white/70 sm:bg-transparent rounded-xl sm:rounded-none p-2.5 sm:p-3 border border-[#172228]/10 sm:border-0 md:border-l md:border-[#172228]/10 shadow-2xs sm:shadow-none flex flex-col items-center justify-center">
               <span className="block text-sm min-[390px]:text-base sm:text-xl lg:text-2xl font-extrabold text-[#172228] tracking-tight leading-tight whitespace-nowrap">
-                A Choice Probate
+                Optional Probate
               </span>
               <span className="text-[9px] min-[390px]:text-[10px] sm:text-xs font-bold uppercase tracking-wider text-[#55636D] mt-1 leading-tight">
-                Non-Presidency Rules
+                Probate Now Optional
               </span>
             </div>
 
@@ -471,26 +471,26 @@ export default function PatnaLocationClient({ faqs }: Props) {
                   <span>PATNA ESTATE SUCCESSION BRIEF</span>
                 </div>
                 <h2 className="text-xl md:text-2xl font-extrabold text-slate-900 tracking-tight leading-snug mb-6">
-                  Key Highlights: Will Making &amp; Filing in Patna
+                  Key Highlights: Will Making &amp; Registration in Patna
                 </h2>
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                   <div className="p-4 rounded-2xl bg-slate-50/70 border border-slate-100 space-y-1.5">
                     <div className="flex items-center gap-2 font-bold text-sm text-slate-900">
                       <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0" />
-                      <span>A Choice Filing</span>
+                      <span>Optional Registration</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Will filing is a choice in Bihar under Section 18(e) of the Filing Act, 1908. An plain Will signed before two independent witnesses is valid, but filing gives official authenticity before government departments.
+                      Will registration is optional in Bihar under Section 18(e) of the Registration Act, 1908. An unregistered Will signed before two independent witnesses is valid, but registration gives official authenticity before government departments.
                     </p>
                   </div>
 
                   <div className="p-4 rounded-2xl bg-slate-50/70 border border-slate-100 space-y-1.5">
                     <div className="flex items-center gap-2 font-bold text-sm text-slate-900">
                       <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0" />
-                      <span>Probate Not Needed</span>
+                      <span>Probate Not Compulsory</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Patna is a non-presidency town. Unlike Mumbai, Kolkata, or Chennai, court probate is not needed under Section 213 of the Indian Succession Act for Hindu, Sikh, Jain, or Buddhist estates across Bihar.
+                      Court probate is not needed for Hindu, Sikh, Jain, or Buddhist estates across Bihar.
                     </p>
                   </div>
 
@@ -500,7 +500,7 @@ export default function PatnaLocationClient({ faqs }: Props) {
                       <span>Zero Bihar Stamp Duty</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Wills are 100% exempt from ad-valorem stamp duty across Bihar. Will makers only pay a nominal filing fee and portal scanning charge at the SRO office via the Bihar e-Nibandhan portal.
+                      Wills are 100% exempt from ad-valorem stamp duty across Bihar. Will makers only pay a nominal registration fee and portal scanning charge at the SRO office via the Bihar e-Nibandhan portal.
                     </p>
                   </div>
 
@@ -510,7 +510,7 @@ export default function PatnaLocationClient({ faqs }: Props) {
                       <span>Bihar Bhumi Dakhil Kharij</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      A filed Will directly links to the Bihar Bhumi portal, enabling smooth land name change (दाख़िल ख़ारिज) before the Circle Officer (CO) and protecting family Khatiyan land from fraudulent sales.
+                      A registered Will directly links to the Bihar Bhumi portal, enabling smooth land mutation (दाख़िल ख़ारिज) before the Circle Officer (CO) and protecting ancestral Khatiyan land from fraudulent sales.
                     </p>
                   </div>
                 </div>
@@ -528,10 +528,10 @@ export default function PatnaLocationClient({ faqs }: Props) {
                   1. Will Drafting &amp; Legal Framework in Patna Bihar
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Writing a legally enforceable Will in Patna is regulated by the <strong>Indian Succession Act, 1925</strong>, the <strong>Filing Act, 1908</strong>, and the <strong>Bihar Land Reforms (Fixation of Ceiling Area and Acquisition of Surplus Land) Act</strong> alongside the <strong>Bihar State Name Change Act</strong>. Any adult of sound mind can bequeath their self-acquired real estate, bank deposits, mutual funds, company equity, and jewelry.
+                  Writing a legally enforceable Will in Patna is regulated by the <strong>Indian Succession Act, 1925</strong>, the <strong>Registration Act, 1908</strong>, and the <strong>Bihar Land Reforms (Fixation of Ceiling Area and Acquisition of Surplus Land) Act</strong> alongside the <strong>Bihar State Mutation Act</strong>. Any adult of sound mind can bequeath their self-acquired real estate, bank deposits, mutual funds, company equity, and jewelry.
                 </p>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  In Patna and adjoining rural belts of Danapur, Phulwari Sharif, and Bihta, real estate asset tenures include family Khatiyan lands recorded in Survey Register-II (Jamabandi), Patna Regional Development Office (PRDA) plots, Patna City City Board (PMC) houses in Kankarbagh and Rajendra Nagar, and high-rise condominiums along Bailey Road. Given widespread asset boundary fights and estate friction in Bihar, signing a clear, lawyer-vetted Will is essential to shield surviving family members.
+                  In Patna and adjoining rural belts of Danapur, Phulwari Sharif, and Bihta, real estate property tenures include ancestral Khatiyan lands recorded in Survey Register-II (Jamabandi), Patna Regional Development Authority (PRDA) plots, Patna Municipal Corporation (PMC) houses in Kankarbagh and Rajendra Nagar, and high-rise condominiums along Bailey Road. Given widespread property boundary disputes and inheritance friction in Bihar, signing a clear, lawyer-vetted Will is essential to shield surviving family members.
                 </p>
               </div>
 
@@ -572,7 +572,7 @@ export default function PatnaLocationClient({ faqs }: Props) {
                   </span>
                   <h3 className="font-bold text-sm text-slate-900">Will Freedom</h3>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    Will makers have complete Will freedom to bequeath self-acquired assets, excluding forced heirship claims.
+                    Will makers have complete Will freedom to bequeath self-acquired properties, excluding forced heirship claims.
                   </p>
                 </div>
               </div>
@@ -586,10 +586,10 @@ export default function PatnaLocationClient({ faqs }: Props) {
                   <span>LEGAL VALIDITY &amp; PROOF</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  2. Is Will Filing Needed in Patna?
+                  2. Is Will Registration Mandatory in Patna?
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Under Section 18(e) of the Indian Registration Act, 1908, registering a Will is <strong>strictly a choice</strong> in Bihar. An plain Will signed by the Will maker in the presence of two witnesses is legally valid. However, in Bihar&apos;s land management context, an plain Will is highly vulnerable to objections and allegations of fabrication during revenue name change:
+                  Under Section 18(e) of the Indian Registration Act, 1908, registering a Will is <strong>strictly optional</strong> in Bihar. An unregistered Will signed by the Will maker in the presence of two witnesses is legally valid. However, in Bihar&apos;s land administration context, an unregistered Will is highly vulnerable to objections and allegations of fabrication during revenue mutation:
                 </p>
               </div>
 
@@ -598,8 +598,8 @@ export default function PatnaLocationClient({ faqs }: Props) {
                   <thead>
                     <tr className="bg-slate-100/80 border-b border-slate-200 text-slate-800">
                       <th className="p-4 font-bold">Parameter</th>
-                      <th className="p-4 font-bold">Plain Will in Patna</th>
-                      <th className="p-4 font-bold text-[#C65378]">Filed Will (Book III SRO)</th>
+                      <th className="p-4 font-bold">Unregistered Will in Patna</th>
+                      <th className="p-4 font-bold text-[#C65378]">Registered Will (Book III SRO)</th>
                     </tr>
                   </thead>
                   <tbody className="divide-y divide-slate-100 text-slate-700">
@@ -619,9 +619,9 @@ export default function PatnaLocationClient({ faqs }: Props) {
                       <td className="p-4 font-semibold text-emerald-700">Biometric fingerprint &amp; photo archived in SRO records</td>
                     </tr>
                     <tr>
-                      <td className="p-4 font-semibold text-slate-900">PMC City Name Change</td>
-                      <td className="p-4">Requires extensive sworn notes and indemnity bonds</td>
-                      <td className="p-4 font-semibold text-emerald-700">Expedited Holding Tax name change without fight</td>
+                      <td className="p-4 font-semibold text-slate-900">PMC City Mutation</td>
+                      <td className="p-4">Requires extensive affidavits and indemnity bonds</td>
+                      <td className="p-4 font-semibold text-emerald-700">Expedited Holding Tax mutation without fight</td>
                     </tr>
                     <tr>
                       <td className="p-4 font-semibold text-slate-900">Certified Copy Retrieval</td>
@@ -641,13 +641,13 @@ export default function PatnaLocationClient({ faqs }: Props) {
                   <span>HIGH COURT JURISPRUDENCE</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  3. Patna Probate Rules: Non-Presidency Law
+                  3. Patna Probate Rules: Now Optional Across India
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  A common question among asset owners in Bihar is whether a Will must be probated by a court before assets can be transferred. Under <strong>Section 213 read with Section 57 of the Indian Succession Act, 1925</strong>, probate is needed only within the historical presidential towns of Mumbai, Kolkata, and Chennai.
+                  A common question among property owners in Bihar is whether a Will must be probated by a court before assets can be transferred. Probate is no longer mandatory anywhere in India. The Repealing and Amending Act, 2025 removed Section 213, the old rule for Mumbai, Kolkata, and Chennai.
                 </p>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  <strong>Patna is a non-presidency town.</strong> The Patna High Court has settled in landmark rulings that getting a grant of probate or Letters of Care is <strong>not needed</strong> for Hindu, Sikh, Jain, or Buddhist Wills in Bihar. Financial institutions, the Patna City City Board, and revenue offices must recognize a valid Will without insisting on a court probate decree.
+                  <strong>Heirs in Patna do not need it to use a valid Will.</strong> The Patna High Court has settled in landmark rulings that getting a grant of probate or Letters of Administration is <strong>not mandatory</strong> for Hindu, Sikh, Jain, or Buddhist Wills in Bihar. Financial institutions, the Patna Municipal Corporation, and revenue offices must recognize a valid Will without insisting on a court probate decree.
                 </p>
               </div>
 
@@ -659,7 +659,7 @@ export default function PatnaLocationClient({ faqs }: Props) {
                       When is Court Action Required in Bihar?
                     </h3>
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Court proceedings become necessary only if disgruntled legal heirs lodge a formal civil title suit challenging the genuineness of the Will, alleging coercion, or disputing the Will maker&apos;s mental capacity. In such contested cases, the heir can petition the District Judge at Patna Civil Court or the Patna High Court for Letters of Care or Probate to confirm Will title.
+                      Court proceedings become necessary only if disgruntled legal heirs lodge a formal civil title suit challenging the genuineness of the Will, alleging coercion, or disputing the Will maker&apos;s mental capacity. In such contested cases, the beneficiary can petition the District Judge at Patna Civil Court or the Patna High Court for Letters of Administration or Probate to confirm title under the Will.
                     </p>
                   </div>
                 </div>
@@ -677,7 +677,7 @@ export default function PatnaLocationClient({ faqs }: Props) {
                   4. Patna SRO Offices: SRO Directory
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Patna district operates five key SRO Offices under the Bihar Filing, Excise &amp; Prohibition Office. Under Section 32 of the Filing Act, a Will can be filed at the SRO office having area over where the Will maker resides or where any land and flats is situated.
+                  Patna district operates five key SRO Offices under the Bihar Registration, Excise &amp; Prohibition Department. Under Section 32 of the Registration Act, a Will can be registered at the SRO office having jurisdiction over where the Will maker resides or where any immovable property is situated.
                 </p>
               </div>
 
@@ -781,7 +781,7 @@ export default function PatnaLocationClient({ faqs }: Props) {
                   5. Area-Wise Will Drafting Across Patna Localities
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Looking to draft a legally binding <strong>Will in Bailey Road, Boring Road, Kankarbagh, or Danapur</strong>? Real estate across Patna spans family Khatiyan holdings, PRDA planned plots, private developer high-rises, and prime shop shops along Fraser Road. Our legal team provides customized drafting, Bihar e-Nibandhan portal appointment scheduling, and SRO accompaniment across all key home and shop hubs:
+                  Looking to draft a legally binding <strong>Will in Bailey Road, Boring Road, Kankarbagh, or Danapur</strong>? Real estate across Patna spans ancestral Khatiyan holdings, PRDA planned plots, private developer high-rises, and prime commercial shops along Fraser Road. Our legal team provides customized drafting, Bihar e-Nibandhan portal appointment scheduling, and SRO accompaniment across all key home and commercial hubs:
                 </p>
               </div>
 
@@ -811,7 +811,7 @@ export default function PatnaLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Specialized <strong>Will drafting in Boring Road and Bailey Road</strong> for premium apartments, multi-story family bungalows, and shop office floors. Structuring precise legal clauses protects family wealth and ensures seamless PMC city name change.
+                      Specialized <strong>Will drafting in Boring Road and Bailey Road</strong> for premium apartments, multi-story family bungalows, and commercial office floors. Structuring precise legal clauses protects family wealth and ensures seamless PMC city mutation.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -864,7 +864,7 @@ export default function PatnaLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Expert <strong>Will drafting in Kankarbagh</strong> (one of Asia&apos;s largest home colonies) and Rajendra Nagar. Tailored for PRDA plotted houses, nursing homes, and home plots to guarantee direct city Holding Tax transfer.
+                      Expert <strong>Will drafting in Kankarbagh</strong> (one of Asia&apos;s largest housing colonies) and Rajendra Nagar. Tailored for PRDA plotted houses, nursing homes, and housing plots to guarantee direct city Holding Tax transfer.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -873,7 +873,7 @@ export default function PatnaLocationClient({ faqs }: Props) {
                         <span>SRO Hub: Patna Sadar (East Division)</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Help with PRDA allotment estate records and doorstep medical fitness witness signing.
+                        Help with PRDA allotment succession records and doorstep medical fitness witness signing.
                       </p>
                     </div>
                   </div>
@@ -917,7 +917,7 @@ export default function PatnaLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Customized <strong>Will drafting in Danapur and Saguna More</strong> for new high-rise home societies and farm land along the Bihta corridor. Incorporating precise Bihar Bhumi Khasra and Khata survey numbers prevents future title objections.
+                      Customized <strong>Will drafting in Danapur and Saguna More</strong> for new high-rise housing societies and farm land along the Bihta corridor. Incorporating precise Bihar Bhumi Khasra and Khata survey numbers prevents future title objections.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -926,7 +926,7 @@ export default function PatnaLocationClient({ faqs }: Props) {
                         <span>SRO Hub: SRO office Danapur</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Danapur court campus biometric filing, token slots, and revenue name change help.
+                        Danapur court campus biometric registration, token slots, and revenue mutation help.
                       </p>
                     </div>
                   </div>
@@ -970,7 +970,7 @@ export default function PatnaLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Specialized <strong>Will drafting in Anisabad and Phulwari Sharif</strong> covering independent houses, family land holdings, and suburban gated colonies. Drafting adheres to personal estate laws and Bihar revenue name change codes.
+                      Specialized <strong>Will drafting in Anisabad and Phulwari Sharif</strong> covering independent houses, ancestral land holdings, and suburban gated colonies. Drafting adheres to personal inheritance laws and Bihar revenue mutation codes.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1004,7 +1004,7 @@ export default function PatnaLocationClient({ faqs }: Props) {
                     <div className="flex items-center justify-between gap-2">
                       <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-rose-50 text-[#C65378] border border-rose-100">
                         <MapPin className="w-3.5 h-3.5" />
-                        Shop Heart &amp; CBD
+                        Commercial Heart &amp; CBD
                       </span>
                       <span className="text-[11px] font-semibold text-slate-500 bg-slate-100 px-2.5 py-1 rounded-lg">
                         SRO Patna Sadar
@@ -1016,14 +1016,14 @@ export default function PatnaLocationClient({ faqs }: Props) {
                     </h3>
 
                     <div className="flex flex-wrap gap-1.5 text-[11px] text-slate-600">
-                      <span className="px-2 py-0.5 rounded-md bg-slate-100 font-medium">Fraser Road Shop</span>
+                      <span className="px-2 py-0.5 rounded-md bg-slate-100 font-medium">Fraser Road Commercial</span>
                       <span className="px-2 py-0.5 rounded-md bg-slate-100 font-medium">Exhibition Road</span>
                       <span className="px-2 py-0.5 rounded-md bg-slate-100 font-medium">Dak Bungalow Crossing</span>
                       <span className="px-2 py-0.5 rounded-md bg-slate-100 font-medium">Gandhi Maidan Environs</span>
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Tailored <strong>Will drafting in Fraser Road and Exhibition Road</strong> for prime shop showrooms, family joint assets, corporate shares, and demat folios. Protects shop tenancy estate and partnership equity.
+                      Tailored <strong>Will drafting in Fraser Road and Exhibition Road</strong> for prime commercial showrooms, ancestral joint properties, corporate shares, and demat folios. Protects commercial tenancy succession and partnership equity.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1032,13 +1032,13 @@ export default function PatnaLocationClient({ faqs }: Props) {
                         <span>SRO Hub: Collectorate Campus, Near Gandhi Maidan</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Direct SRO Sadar counter signing, business estate structuring, and demat portfolio transfer.
+                        Direct SRO Sadar counter signing, business succession structuring, and demat portfolio transmission.
                       </p>
                     </div>
                   </div>
 
                   <div className="pt-4 mt-4 border-t border-slate-100 flex items-center justify-between">
-                    <span className="text-xs font-bold text-slate-500">Shop &amp; Demat Portfolios</span>
+                    <span className="text-xs font-bold text-slate-500">Commercial &amp; Demat Portfolios</span>
                     <Link
                       href="/start"
                       onClick={handleStartDraft}
@@ -1076,7 +1076,7 @@ export default function PatnaLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Traditional <strong>Will drafting in Patna City and Gulzarbagh</strong> for historic mercantile families, joint business establishments, wholesale godowns, and heritage family kothis. Clear division of undivided shares prevents multi-generation civil court fights.
+                      Traditional <strong>Will drafting in Patna City and Gulzarbagh</strong> for historic mercantile families, joint business establishments, wholesale godowns, and heritage ancestral kothis. Clear division of undivided shares prevents multi-generation civil court cases.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1085,7 +1085,7 @@ export default function PatnaLocationClient({ faqs }: Props) {
                         <span>SRO Hub: Government Printing Press Campus, Gulzarbagh</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        SRO Patna City counter facilitation, family joint family deal, and witness witness signing.
+                        SRO Patna City counter facilitation, family coparcenary settlement, and witness attestation.
                       </p>
                     </div>
                   </div>
@@ -1129,7 +1129,7 @@ export default function PatnaLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Reliable <strong>Will drafting in Ashiana Nagar and Digha</strong> for cooperative housing societies, independent duplexes, and riverfront assets. Clear Will clauses make sure swift city transfer with Patna City City Board.
+                      Reliable <strong>Will drafting in Ashiana Nagar and Digha</strong> for cooperative housing societies, independent duplexes, and riverfront properties. Clear Will clauses ensure swift city transfer with Patna Municipal Corporation.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1138,7 +1138,7 @@ export default function PatnaLocationClient({ faqs }: Props) {
                         <span>SRO Hub: SRO Patna Sadar (Revenue Wing)</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Online Bihar e-Nibandhan slot booking, home filing under Section 31, and doctor fitness paper coordination.
+                        Online Bihar e-Nibandhan slot booking, home registration under Section 31, and doctor fitness certificate coordination.
                       </p>
                     </div>
                   </div>
@@ -1163,7 +1163,7 @@ export default function PatnaLocationClient({ faqs }: Props) {
                     <div className="flex items-center justify-between gap-2">
                       <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-rose-50 text-[#C65378] border border-rose-100">
                         <MapPin className="w-3.5 h-3.5" />
-                        Emerging Plant Corridor
+                        Emerging Industrial Corridor
                       </span>
                       <span className="text-[11px] font-semibold text-slate-500 bg-slate-100 px-2.5 py-1 rounded-lg">
                         SRO Danapur / Bihta Link
@@ -1175,14 +1175,14 @@ export default function PatnaLocationClient({ faqs }: Props) {
                     </h3>
 
                     <div className="flex flex-wrap gap-1.5 text-[11px] text-slate-600">
-                      <span className="px-2 py-0.5 rounded-md bg-slate-100 font-medium">Bihta Plant Hub</span>
+                      <span className="px-2 py-0.5 rounded-md bg-slate-100 font-medium">Bihta Industrial Hub</span>
                       <span className="px-2 py-0.5 rounded-md bg-slate-100 font-medium">IIT Patna Environs</span>
                       <span className="px-2 py-0.5 rounded-md bg-slate-100 font-medium">Khagaul Railway Colony</span>
                       <span className="px-2 py-0.5 rounded-md bg-slate-100 font-medium">Neora &amp; Shivala</span>
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Future-ready <strong>Will drafting in Bihta and Khagaul</strong> for farm land parcels, newly acquired home plots, and institutional corridor assets. Includes exact Survey Khatiyan and Khesra numbers for Bihar Bhumi Dakhil Kharij name change.
+                      Future-ready <strong>Will drafting in Bihta and Khagaul</strong> for farm land parcels, newly acquired housing plots, and institutional corridor properties. Includes exact Survey Khatiyan and Khesra numbers for Bihar Bhumi Dakhil Kharij mutation.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1191,7 +1191,7 @@ export default function PatnaLocationClient({ faqs }: Props) {
                         <span>SRO Hub: Sub-Divisional Complex, Danapur / Bihta Link</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Danapur SRO deed filing, Jamabandi check, and Circle Officer name change help.
+                        Danapur SRO deed registration, Jamabandi check, and Circle Officer mutation help.
                       </p>
                     </div>
                   </div>
@@ -1223,7 +1223,7 @@ export default function PatnaLocationClient({ faqs }: Props) {
                   6. Bihar Bhumi Dakhil Kharij &amp; e-Nibandhan SOP
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Registering a Will in Patna and making sure future land name change follows a systematic five-stage standard operating step:
+                  Registering a Will in Patna and ensuring future land mutation follows a systematic five-stage standard operating process:
                 </p>
               </div>
 
@@ -1238,7 +1238,7 @@ export default function PatnaLocationClient({ faqs }: Props) {
                       Estate Audit &amp; Land Record Check
                     </h3>
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Compile a detailed schedule of all assets. For Patna land and flats, record the exact Survey Khata, Khesra, Thana number, and Jamabandi details from the Bihar Bhumi portal. Gather bank account details, demat statements, and jewelry lists.
+                      Compile a detailed schedule of all assets. For Patna immovable properties, record the exact Survey Khata, Khesra, Thana number, and Jamabandi details from the Bihar Bhumi portal. Gather bank account details, demat statements, and jewelry lists.
                     </p>
                   </div>
                 </div>
@@ -1250,7 +1250,7 @@ export default function PatnaLocationClient({ faqs }: Props) {
                   </div>
                   <div className="space-y-1">
                     <h3 className="font-extrabold text-base text-slate-900">
-                      Lawyer Drafting &amp; Custom Estate Clauses
+                      Lawyer Drafting &amp; Custom Succession Clauses
                     </h3>
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
                       Draft your Will through our platform or with a senior Patna estate lawyer. Essential clauses include clear revocation of past wills, specific bequest shares, appointment of a trusted executor, and survivorship arrangements.
@@ -1295,10 +1295,10 @@ export default function PatnaLocationClient({ faqs }: Props) {
                   </div>
                   <div className="space-y-1">
                     <h3 className="font-extrabold text-base text-slate-900">
-                      SRO Biometric Capture &amp; Book III Filing
+                      SRO Biometric Capture &amp; Book III Registration
                     </h3>
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Visit the SRO office with your two witnesses and original IDs. The SRO completes biometric check, captures digital photographs, and records the Will in the official Book III register, returning the endorsed filed deed.
+                      Visit the SRO office with your two witnesses and original IDs. The SRO completes biometric check, captures digital photographs, and records the Will in the official Book III register, returning the endorsed registered deed.
                     </p>
                   </div>
                 </div>
@@ -1313,10 +1313,10 @@ export default function PatnaLocationClient({ faqs }: Props) {
                   <span>DOORSTEP REGISTRATION</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  7. Section 31 Doorstep Filing for Seniors
+                  7. Section 31 Doorstep Registration for Seniors
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Senior citizens, hospitalized people, and bedridden Will makers residing in Patna are not required to travel to congested SRO offices. Under <strong>Section 31 of the Filing Act, 1908</strong>, the SRO has legal office to visit the Will maker&apos;s home or hospital room:
+                  Senior citizens, hospitalized people, and bedridden Will makers residing in Patna are not required to travel to congested SRO offices. Under <strong>Section 31 of the Registration Act, 1908</strong>, the SRO has legal power to visit the Will maker&apos;s home or hospital room:
                 </p>
               </div>
 
@@ -1325,7 +1325,7 @@ export default function PatnaLocationClient({ faqs }: Props) {
                   <span className="w-8 h-8 rounded-xl bg-rose-50 text-[#C65378] flex items-center justify-center font-bold text-sm">
                     1
                   </span>
-                  <h3 className="font-bold text-sm text-slate-900">Doctor&apos;s Mental Paper</h3>
+                  <h3 className="font-bold text-sm text-slate-900">Doctor&apos;s Mental Certificate</h3>
                   <p className="text-xs text-slate-600 leading-relaxed">
                     An MBBS doctor certifies that the senior citizen is of sound mind, fully understands Will consequences, and is medically unfit to travel to the SRO.
                   </p>
@@ -1347,7 +1347,7 @@ export default function PatnaLocationClient({ faqs }: Props) {
                   </span>
                   <h3 className="font-bold text-sm text-slate-900">Home Biometric Visit</h3>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    The filing officer visits the residence in Bailey Road, Boring Road, or Kankarbagh with mobile biometric equipment to complete thumb impression and photo capture.
+                    The registration officer visits the residence in Bailey Road, Boring Road, or Kankarbagh with mobile biometric equipment to complete thumb impression and photo capture.
                   </p>
                 </div>
               </div>
@@ -1371,7 +1371,7 @@ export default function PatnaLocationClient({ faqs }: Props) {
               <div className="bg-white rounded-3xl border border-slate-200/90 p-6 shadow-xs space-y-4">
                 <div className="flex items-center justify-between pb-3 border-b border-slate-100">
                   <span className="text-xs font-bold uppercase tracking-wider text-slate-500">
-                    Needed Dossier Checklist
+                    Mandatory Dossier Checklist
                   </span>
                   <span className="px-3 py-1 rounded-full bg-rose-50 text-[#C65378] text-xs font-extrabold">
                     {checkedCount} of {checklist.length} Completed
@@ -1418,10 +1418,10 @@ export default function PatnaLocationClient({ faqs }: Props) {
                   <span>ASSET SPECIFICS</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  9. Patna Asset Types: Khatiyan, PRDA &amp; PMC
+                  9. Patna Property Types: Khatiyan, PRDA &amp; PMC
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Estate steps in Patna depend directly on asset tenure and classification under Bihar revenue and city offices:
+                  Succession processes in Patna depend directly on property tenure and classification under Bihar revenue and city offices:
                 </p>
               </div>
 
@@ -1431,10 +1431,10 @@ export default function PatnaLocationClient({ faqs }: Props) {
                     <Landmark className="w-5 h-5" />
                   </div>
                   <h3 className="font-extrabold text-base text-slate-900">
-                    Family Khatiyan Land
+                    Ancestral Khatiyan Land
                   </h3>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    Family farm holdings across Patna district require precise reference to Cadastral/Revisional Survey Khatiyan records, Khesra numbers, and Jamabandi receipts to facilitate flawless Dakhil Kharij name change before the Circle Officer.
+                    Ancestral farm holdings across Patna district require precise reference to Cadastral/Revisional Survey Khatiyan records, Khesra numbers, and Jamabandi receipts to facilitate flawless Dakhil Kharij mutation before the Circle Officer.
                   </p>
                 </div>
 
@@ -1443,10 +1443,10 @@ export default function PatnaLocationClient({ faqs }: Props) {
                     <Home className="w-5 h-5" />
                   </div>
                   <h3 className="font-extrabold text-base text-slate-900">
-                    PRDA Plotted Assets
+                    PRDA Plotted Properties
                   </h3>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    Home plots allotted by the former Patna Regional Development Office (PRDA) in Kankarbagh, Lohia Nagar, and Hanuman Nagar can be transferred directly to heirs upon presenting a filed Will and death paper.
+                    Housing plots allotted by the former Patna Regional Development Authority (PRDA) in Kankarbagh, Lohia Nagar, and Hanuman Nagar can be transferred directly to beneficiaries upon presenting a registered Will and death certificate.
                   </p>
                 </div>
 
@@ -1458,7 +1458,7 @@ export default function PatnaLocationClient({ faqs }: Props) {
                     PMC Flats &amp; Holding Tax
                   </h3>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    Modern high-rise flats along Bailey Road and Boring Road require city assessment name change (Holding Tax Namantaran) under Patna City City Board rules. A filed Will prevents conflicting claims from distant heirs.
+                    Modern high-rise flats along Bailey Road and Boring Road require city assessment mutation (Holding Tax Namantaran) under Patna Municipal Corporation rules. A registered Will prevents conflicting claims from distant heirs.
                   </p>
                 </div>
               </div>
@@ -1475,7 +1475,7 @@ export default function PatnaLocationClient({ faqs }: Props) {
                   10. Official Bihar Government Fees &amp; Charges
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Unlike shop sale deeds or gift deeds that attract substantial ad-valorem stamp duty, Wills are 100% exempt from stamp duty across Bihar under the Indian Stamp Act, 1899:
+                  Unlike commercial sale deeds or gift deeds that attract substantial ad-valorem stamp duty, Wills are 100% exempt from stamp duty across Bihar under the Indian Stamp Act, 1899:
                 </p>
               </div>
 
@@ -1495,9 +1495,9 @@ export default function PatnaLocationClient({ faqs }: Props) {
                       <td className="p-4">Government of Bihar</td>
                     </tr>
                     <tr>
-                      <td className="p-4 font-semibold">e-Nibandhan Filing Fee</td>
+                      <td className="p-4 font-semibold">e-Nibandhan Registration Fee</td>
                       <td className="p-4 font-bold text-[#C65378]">₹500 – ₹1,000 (Flat Fee)</td>
-                      <td className="p-4">Filing &amp; Prohibition Dept Bihar</td>
+                      <td className="p-4">Registration &amp; Prohibition Dept Bihar</td>
                     </tr>
                     <tr>
                       <td className="p-4 font-semibold">Computer Scanning &amp; Service Charges</td>
@@ -1540,10 +1540,10 @@ export default function PatnaLocationClient({ faqs }: Props) {
                       Online Will Drafting
                     </h3>
                     <div className="text-3xl font-black text-slate-900">
-                      ₹1,990
+                      ₹2,490
                     </div>
                     <p className="text-xs text-slate-600">
-                      Ideal for nuclear families with home apartments, bank fixed deposits, and mutual funds.
+                      Ideal for nuclear families with apartments, bank fixed deposits, and mutual funds.
                     </p>
                     <ul className="space-y-2.5 text-xs text-slate-700 pt-3 border-t border-slate-100">
                       <li className="flex items-center gap-2">
@@ -1579,13 +1579,13 @@ export default function PatnaLocationClient({ faqs }: Props) {
                       Full
                     </span>
                     <h3 className="font-extrabold text-xl text-slate-900">
-                      Lawyer Talk
+                      Lawyer Consultation
                     </h3>
                     <div className="text-3xl font-black text-slate-900">
                       ₹4,990
                     </div>
                     <p className="text-xs text-slate-600">
-                      Senior estate lawyer review for family Khatiyan land, PRDA plots, and family estate clarity.
+                      Senior estate lawyer review for ancestral Khatiyan land, PRDA plots, and family succession clarity.
                     </p>
                     <ul className="space-y-2.5 text-xs text-slate-700 pt-3 border-t border-slate-100">
                       <li className="flex items-center gap-2">
@@ -1621,13 +1621,13 @@ export default function PatnaLocationClient({ faqs }: Props) {
                       Doorstep SRO
                     </span>
                     <h3 className="font-extrabold text-xl text-slate-900">
-                      Complete SRO Filing
+                      Complete SRO Registration
                     </h3>
                     <div className="text-3xl font-black text-slate-900">
                       ₹9,990
                     </div>
                     <p className="text-xs text-slate-600">
-                      Full end-to-end filing help across all 5 Patna SRO offices.
+                      Full end-to-end registration help across all 5 Patna SRO offices.
                     </p>
                     <ul className="space-y-2.5 text-xs text-slate-700 pt-3 border-t border-slate-100">
                       <li className="flex items-center gap-2">
@@ -1644,7 +1644,7 @@ export default function PatnaLocationClient({ faqs }: Props) {
                       </li>
                       <li className="flex items-center gap-2">
                         <Check className="w-4 h-4 text-emerald-600 shrink-0" />
-                        <span>Collection of filed Book III deed</span>
+                        <span>Collection of registered Book III deed</span>
                       </li>
                     </ul>
                   </div>
@@ -1724,16 +1724,16 @@ export default function PatnaLocationClient({ faqs }: Props) {
                     Indian Succession Act 1925
                   </span>
                   <p className="text-xs text-slate-600">
-                    Sections 59, 62, 63, and Section 213 (Non-Presidency Town Probate Rules).
+                    Sections 59, 62, and 63. Section 213, the old probate rule, was removed in December 2025.
                   </p>
                 </div>
 
                 <div className="bg-white rounded-2xl border border-slate-200/80 p-5 space-y-1.5 shadow-xs">
                   <span className="font-bold text-xs text-slate-900 block">
-                    Filing Act 1908
+                    Registration Act 1908
                   </span>
                   <p className="text-xs text-slate-600">
-                    Section 18(e) (A Choice Filing) and Section 31 (Doorstep Commission).
+                    Section 18(e) (Optional Registration) and Section 31 (Doorstep Commission).
                   </p>
                 </div>
 
@@ -1742,7 +1742,7 @@ export default function PatnaLocationClient({ faqs }: Props) {
                     Bihar e-Nibandhan
                   </span>
                   <p className="text-xs text-slate-600">
-                    Official Filing portal: <code>biharregservices.gov.in</code>.
+                    Official Registration portal: <code>biharregservices.gov.in</code>.
                   </p>
                 </div>
 
@@ -1763,7 +1763,7 @@ export default function PatnaLocationClient({ faqs }: Props) {
                 Protect Your Patna Assets &amp; Loved Ones Today
               </h3>
               <p className="text-sm sm:text-base text-slate-200 max-w-2xl mx-auto leading-relaxed">
-                Do not allow your family lands or hard-earned Patna assets to get trapped in prolonged family court fights. Draft a legally binding Will in minutes or consult our senior estate lawyers.
+                Do not allow your ancestral lands or hard-earned Patna properties to get trapped in prolonged family court fights. Draft a legally binding Will in minutes or consult our senior succession lawyers.
               </p>
               <div className="pt-3 flex flex-col sm:flex-row items-center justify-center gap-4">
                 <a
@@ -1777,7 +1777,7 @@ export default function PatnaLocationClient({ faqs }: Props) {
                   href="/contact"
                   className="w-full sm:w-auto px-6 py-3.5 rounded-full bg-white/10 text-white font-bold text-sm sm:text-base hover:bg-white/20 transition-all border border-white/20"
                 >
-                  Book Lawyer Talk
+                  Book Lawyer Consultation
                 </a>
               </div>
             </section>
@@ -1823,7 +1823,7 @@ export default function PatnaLocationClient({ faqs }: Props) {
           >
             <div className="flex items-center justify-between pb-3 border-b border-white/15">
               <span className="font-bold text-sm text-white">
-                Visual Blueprint: Patna Will Drafting &amp; Asset Estate
+                Visual Blueprint: Patna Will Drafting &amp; Property Succession
               </span>
               <button
                 onClick={() => setShowHighResModal(false)}

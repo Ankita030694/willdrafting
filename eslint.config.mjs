@@ -14,6 +14,8 @@ const eslintConfig = defineConfig([
     "next-env.d.ts",
     "*.js",
     "scratch/**",
+    // Remotion intro video: separate package with its own deps.
+    "video/**",
   ]),
 ]);
 

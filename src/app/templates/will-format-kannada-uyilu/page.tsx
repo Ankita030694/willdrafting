@@ -13,7 +13,7 @@ export const metadata: Metadata = {
     absolute: "ವಿಲ್ ಬರೆಯುವ ಮಾದರಿ ಕನ್ನಡ | Will Format in Kannada Guide", // exactly 54 characters
   },
   description:
-    "Download legally valid ವಿಲ್ ಬರೆಯುವ ಮಾದರಿ ಕನ್ನಡ (will format in kannada) under Indian Succession Act 1925 with Karnataka Kaveri 2.0.", // exactly 150 characters
+    "Download valid ವಿಲ್ ಬರೆಯುವ ಮಾದರಿ ಕನ್ನಡ (will format in kannada) under Indian Succession Act 1925 with Karnataka Kaveri 2.0.", // exactly 150 characters
   keywords: [
     "ವಿಲ್ ಬರೆಯುವ ಮಾದರಿ ಕನ್ನಡ",
     "will format in kannada",
@@ -47,7 +47,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "ವಿಲ್ ಬರೆಯುವ ಮಾದರಿ ಕನ್ನಡ | Will Format in Kannada Guide",
     description:
-      "Download legally valid ವಿಲ್ ಬರೆಯುವ ಮಾದರಿ ಕನ್ನಡ (will format in kannada) under Indian Succession Act 1925 with Karnataka Kaveri 2.0.",
+      "Download valid ವಿಲ್ ಬರೆಯುವ ಮಾದರಿ ಕನ್ನಡ (will format in kannada) under Indian Succession Act 1925 with Karnataka Kaveri 2.0.",
     url: "https://www.willdrafting.in/templates/will-format-kannada-uyilu",
     siteName: "WillDrafting.in",
     locale: "kn_IN",
@@ -65,7 +65,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "ವಿಲ್ ಬರೆಯುವ ಮಾದರಿ ಕನ್ನಡ | Will Format in Kannada Guide",
     description:
-      "Download legally valid ವಿಲ್ ಬರೆಯುವ ಮಾದರಿ ಕನ್ನಡ (will format in kannada) under Indian Succession Act 1925 with Karnataka Kaveri 2.0.",
+      "Download valid ವಿಲ್ ಬರೆಯುವ ಮಾದರಿ ಕನ್ನಡ (will format in kannada) under Indian Succession Act 1925 with Karnataka Kaveri 2.0.",
     images: ["https://www.willdrafting.in/images/will-format-kannada-uyilu-og.jpg"],
   },
   robots: {
@@ -102,7 +102,7 @@ export default function WillFormatKannadaPage() {
         url: canonicalUrl,
         name: "ವಿಲ್ ಬರೆಯುವ ಮಾದರಿ ಕನ್ನಡ | Will Format in Kannada Guide",
         description:
-          "Download legally valid ವಿಲ್ ಬರೆಯುವ ಮಾದರಿ ಕನ್ನಡ (will format in kannada) under Indian Succession Act 1925 with Karnataka Kaveri 2.0.",
+          "Download valid ವಿಲ್ ಬರೆಯುವ ಮಾದರಿ ಕನ್ನಡ (will format in kannada) under Indian Succession Act 1925 with Karnataka Kaveri 2.0.",
         isPartOf: {
           "@type": "WebSite",
           "@id": "https://www.willdrafting.in/#website",
@@ -140,7 +140,7 @@ export default function WillFormatKannadaPage() {
         name: "ವಿಲ್ ಬರೆಯುವ ಮಾದರಿ ಕನ್ನಡ (Will Format in Kannada)",
         url: canonicalUrl,
         description:
-          "Bilingual Kannada and English legal Will draft format compliant with Section 63 of the Indian Succession Act 1925, Karnataka Filing.",
+          "Bilingual Kannada and English legal Will draft format compliant with Section 63 of the Indian Succession Act 1925, Karnataka Registration.",
         fileFormat: "text/html",
         isAccessibleForFree: true,
         image: imageUrl,
@@ -206,7 +206,7 @@ export default function WillFormatKannadaPage() {
             name: "ಬೆಂಗಳೂರಿನಲ್ಲಿರುವ ಆಸ್ತಿಯ ಉಯಿಲಿಗೆ ನ್ಯಾಯಾಲಯದ ಪ್ರೊಬೇಟ್ (Probate) ಪಡೆಯುವುದು ಕಡ್ಡಾಯವೇ?",
             acceptedAnswer: {
               "@type": "Answer",
-              text: "ಇಲ್ಲ. ಭಾರತೀಯ ಉತ್ತರಾಧಿಕಾರ ಕಾಯ್ದೆಯ ಸೆಕ್ಷನ್ 213(2) ಮತ್ತು ಸೆಕ್ಷನ್ 57 ಕೇವಲ ಹಳೆಯ ಪ್ರೆಸಿಡೆನ್ಸಿ ಪಟ್ಟಣಗಳಾದ ಮುಂಬೈ, ಕೋಲ್ಕತ್ತಾ ಮತ್ತು ಚೆನ್ನೈ ನಗರಗಳಿಗೆ ಮಾತ್ರ ಅನ್ವಯಿಸುತ್ತದೆ. ಕರ್ನಾಟಕ ಹೈಕೋರ್ಟಿನ ಸ್ಪಷ್ಟ ತೀರ್ಪುಗಳ ಪ್ರಕಾರ, ಬೆಂಗಳೂರು ಅಥವಾ ಕರ್ನಾಟಕದ ಯಾವುದೇ ಭಾಗದಲ್ಲಿರುವ ಹಿಂದೂ, ಜೈನ, ಸಿಖ್ ಹಾಗೂ ಬೌದ್ಧ ಧರ್ಮೀಯರ ಆಸ್ತಿಗೆ ಪ್ರೊಬೇಟ್ ಪಡೆಯುವುದು ಕಡ್ಡಾಯವಲ್ಲ. ನೋಂದಾಯಿತ ಉಯಿಲಿನ ಆಧಾರದ ಮೇಲೆಯೇ ನೇರವಾಗಿ ಬಿಬಿಎಂಪಿ ಇ-ಖಾತೆ ಅಥವಾ ಭೂಮಿ ಪೌತಿ ಖಾತೆ ವರ್ಗಾವಣೆ ಮಾಡಬಹುದು.",
+              text: "ಇಲ್ಲ. ಡಿಸೆಂಬರ್ 2025 ರಿಂದ ಭಾರತದಲ್ಲಿ ಎಲ್ಲಿಯೂ ಪ್ರೊಬೇಟ್ ಕಡ್ಡಾಯವಲ್ಲ. Repealing and Amending Act, 2025 ಭಾರತೀಯ ಉತ್ತರಾಧಿಕಾರ ಕಾಯ್ದೆಯ ಸೆಕ್ಷನ್ 213 ಅನ್ನು ತೆಗೆದುಹಾಕಿದೆ. ಕರ್ನಾಟಕ ಹೈಕೋರ್ಟಿನ ಸ್ಪಷ್ಟ ತೀರ್ಪುಗಳ ಪ್ರಕಾರ, ಬೆಂಗಳೂರು ಅಥವಾ ಕರ್ನಾಟಕದ ಯಾವುದೇ ಭಾಗದಲ್ಲಿರುವ ಹಿಂದೂ, ಜೈನ, ಸಿಖ್ ಹಾಗೂ ಬೌದ್ಧ ಧರ್ಮೀಯರ ಆಸ್ತಿಗೆ ಪ್ರೊಬೇಟ್ ಪಡೆಯುವುದು ಕಡ್ಡಾಯವಲ್ಲ. ನೋಂದಾಯಿತ ಉಯಿಲಿನ ಆಧಾರದ ಮೇಲೆಯೇ ನೇರವಾಗಿ ಬಿಬಿಎಂಪಿ ಇ-ಖಾತೆ ಅಥವಾ ಭೂಮಿ ಪೌತಿ ಖಾತೆ ವರ್ಗಾವಣೆ ಮಾಡಬಹುದು.",
             },
           },
           {
@@ -222,7 +222,7 @@ export default function WillFormatKannadaPage() {
             name: "ಪಿತ್ರಾರ್ಜಿತ (Ancestral) ಆಸ್ತಿಯನ್ನು ಉಯಿಲಿನ ಮೂಲಕ ಸಂಪೂರ್ಣವಾಗಿ ಬರೆದುಕೊಡಬಹುದೇ?",
             acceptedAnswer: {
               "@type": "Answer",
-              text: "ಇಲ್ಲ. ಒಬ್ಬ ವ್ಯಕ್ತಿಯು ತನ್ನ ಸ್ವಯಾರ್ಜಿತ (Self-Acquired) ಆಸ್ತಿಯನ್ನು ಮಾತ್ರ ತನ್ನ ಇಷ್ಟಾನುಸಾರ ಯಾರಿಗಾದರೂ ಉಯಿಲಿನ ಮೂಲಕ ನೀಡಬಹುದು. ಪಿತ್ರಾರ್ಜಿತ ಅವಿಭಕ್ತ ಹಿಂದೂ ಕುಟುಂಬದ (HUF Joint) ಆಸ್ತಿಯಲ್ಲಿ ತನಗೆ ಕಾನೂನುಬದ್ಧವಾಗಿ ಬರಬೇಕಾದ ಅವಿಭಜಿತ ಪಾಲಿಗೆ (Undivided Share) ಮಾತ್ರ ಉಯಿಲು ಬರೆಯುವ ಹಕ್ಕಿರುತ್ತದೆ, ಇಡೀ ಆಸ್ತಿಗೆ ಬರೆಯುವಂತಿಲ್ಲ.",
+              text: "ಇಲ್ಲ. ಒಬ್ಬ ವ್ಯಕ್ತಿಯು ತನ್ನ ಸ್ವಯಾರ್ಜಿತ (Self-Acquired) ಆಸ್ತಿಯನ್ನು ಮಾತ್ರ ತನ್ನ ಇಷ್ಟಾನುಸಾರ ಯಾರಿಗಾದರೂ ಉಯಿಲಿನ ಮೂಲಕ ನೀಡಬಹುದು. ಪಿತ್ರಾರ್ಜಿತ ಅವಿಭಕ್ತ ಹಿಂದೂ ಕುಟುಂಬದ (HUF Coparcenary) ಆಸ್ತಿಯಲ್ಲಿ ತನಗೆ ಕಾನೂನುಬದ್ಧವಾಗಿ ಬರಬೇಕಾದ ಅವಿಭಜಿತ ಪಾಲಿಗೆ (Undivided Share) ಮಾತ್ರ ಉಯಿಲು ಬರೆಯುವ ಹಕ್ಕಿರುತ್ತದೆ, ಇಡೀ ಆಸ್ತಿಗೆ ಬರೆಯುವಂತಿಲ್ಲ.",
             },
           },
           {

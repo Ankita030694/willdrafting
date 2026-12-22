@@ -65,7 +65,7 @@ const FAQS = [
   },
   {
     q: "Is a Family Constitution legally binding in Indian courts?",
-    a: "A plain family constitution is a moral pact. But it becomes legally binding once you add its terms into the company AoA. You can also sign it as a filed family deal under the Registration Act.",
+    a: "A plain family constitution is a moral pact. But it becomes legally binding once you add its terms into the company AoA. You can also sign it as a filed family settlement under the Registration Act.",
   },
   {
     q: "How can promoters prevent NCLT deadlocks upon sudden death?",
@@ -290,14 +290,14 @@ Step 4: If a deadlock lasts 180 days, either branch can trigger a fair buyout of
 
           {/* Action CTAs in Hero */}
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-            <Link
-              href="/contact"
+            <a
+              href="#enquiry"
               className="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-8 py-3.5 rounded-full bg-[#C65378] hover:bg-[#a33b5c] text-white font-extrabold text-sm sm:text-base shadow-lg transition-transform hover:-translate-y-0.5"
             >
               <Briefcase className="w-4 h-4" />
               <span>Consult Succession Lawyer</span>
               <ArrowRight className="w-4 h-4" />
-            </Link>
+            </a>
             <button
               onClick={handleStartDraft}
               className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-full bg-white text-[#172228] hover:bg-slate-100 font-extrabold text-sm sm:text-base transition-transform hover:-translate-y-0.5 shadow-md"
@@ -407,13 +407,13 @@ Step 4: If a deadlock lasts 180 days, either branch can trigger a fair buyout of
                 Keep your company safe from next-gen disputes. Hire senior corporate advocates to review
                 your articles, draft your Family Charter, and sync your Will.
               </p>
-              <Link
-                href="/contact"
+              <a
+                href="#enquiry"
                 className="w-full inline-flex items-center justify-center gap-1.5 py-2 px-3 rounded-lg bg-[#C65378] hover:bg-[#a33b5c] text-white font-bold text-[11px] transition-colors"
               >
                 <span>Book Legal Talk</span>
                 <ArrowRight className="w-3 h-3" />
-              </Link>
+              </a>
             </div>
           </aside>
 
@@ -614,13 +614,13 @@ Step 4: If a deadlock lasts 180 days, either branch can trigger a fair buyout of
                   <div className="text-xs text-slate-500">
                     Need a full legal review of your company articles and agreements?
                   </div>
-                  <Link
-                    href="/contact"
+                  <a
+                    href="#enquiry"
                     className="inline-flex items-center gap-2 px-6 py-2.5 rounded-full bg-[#172228] hover:bg-slate-800 text-white font-bold text-xs transition-colors"
                   >
                     <span>Request Legal Audit</span>
                     <ArrowRight className="w-3.5 h-3.5" />
-                  </Link>
+                  </a>
                 </div>
               </div>
             </section>
@@ -682,7 +682,7 @@ Step 4: If a deadlock lasts 180 days, either branch can trigger a fair buyout of
                     <tr className="hover:bg-slate-50/80">
                       <td className="py-3.5 px-4 font-bold text-slate-900">Hindu Undivided Family (HUF)</td>
                       <td className="py-3.5 px-4">Hindu Succession Act s. 6</td>
-                      <td className="py-3.5 px-4">Next coparcener takes over as Karta. Coparceners can file court split suits.</td>
+                      <td className="py-3.5 px-4">Next coparcener takes over as Karta. Coparceners can file court partition suits.</td>
                       <td className="py-3.5 px-4 text-amber-700 font-bold">High (if heirs fight)</td>
                       <td className="py-3.5 px-4">Signed Family Settlement Deal with cash balancing.</td>
                     </tr>
@@ -974,7 +974,7 @@ Step 4: If a deadlock lasts 180 days, either branch can trigger a fair buyout of
                   </div>
                   <div className="flex items-start gap-2 p-3 rounded-xl bg-slate-50 border border-slate-100">
                     <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
-                    <span><strong>SRO Registration:</strong> Register your family deal with the Sub-Registrar.</span>
+                    <span><strong>SRO Registration:</strong> Register your family settlement with the Sub-Registrar.</span>
                   </div>
                 </div>
               </div>
@@ -1213,12 +1213,12 @@ Step 4: If a deadlock lasts 180 days, either branch can trigger a fair buyout of
                       </li>
                     </ul>
                   </div>
-                  <Link
-                    href="/contact"
+                  <a
+                    href="#enquiry"
                     className="w-full inline-flex items-center justify-center py-2.5 px-4 rounded-full bg-slate-900 hover:bg-slate-800 text-white font-bold text-xs transition-colors"
                   >
                     <span>Engage Counsel</span>
-                  </Link>
+                  </a>
                 </div>
 
                 {/* Package 2: Featured */}
@@ -1253,12 +1253,12 @@ Step 4: If a deadlock lasts 180 days, either branch can trigger a fair buyout of
                       </li>
                     </ul>
                   </div>
-                  <Link
-                    href="/contact"
+                  <a
+                    href="#enquiry"
                     className="w-full inline-flex items-center justify-center py-2.5 px-4 rounded-full bg-[#C65378] hover:bg-[#a33b5c] text-white font-bold text-xs shadow-md transition-colors"
                   >
                     <span>Book Strategy Session</span>
-                  </Link>
+                  </a>
                 </div>
 
                 {/* Package 3 */}
@@ -1286,12 +1286,12 @@ Step 4: If a deadlock lasts 180 days, either branch can trigger a fair buyout of
                       </li>
                     </ul>
                   </div>
-                  <Link
-                    href="/contact"
+                  <a
+                    href="#enquiry"
                     className="w-full inline-flex items-center justify-center py-2.5 px-4 rounded-full bg-slate-900 hover:bg-slate-800 text-white font-bold text-xs transition-colors"
                   >
                     <span>Request Custom Quote</span>
-                  </Link>
+                  </a>
                 </div>
               </div>
             </section>
@@ -1385,13 +1385,13 @@ Step 4: If a deadlock lasts 180 days, either branch can trigger a fair buyout of
                   A synchronized succession structure aligns company AoA, promoter Wills, and family governance,
                   guaranteeing uninterrupted business operations.
                 </p>
-                <Link
-                  href="/contact"
+                <a
+                  href="#enquiry"
                   className="w-full inline-flex items-center justify-center gap-2 px-5 py-3 rounded-full bg-[#C65378] hover:bg-[#a33b5c] text-white font-extrabold text-xs shadow-md transition-transform hover:-translate-y-0.5"
                 >
                   <Briefcase className="w-3.5 h-3.5" />
                   <span>Book Corporate Consultation</span>
-                </Link>
+                </a>
                 <div className="pt-1 text-[11px] text-white/70 flex items-center justify-center gap-1.5">
                   <ShieldCheck className="w-3.5 h-3.5 text-emerald-400" />
                   <span>NDA Protected &amp; High Court / NCLT Ready</span>
@@ -1453,13 +1453,13 @@ Step 4: If a deadlock lasts 180 days, either branch can trigger a fair buyout of
 
       {/* FLOATING MOBILE ACTION BAR */}
       <div className="lg:hidden fixed bottom-0 left-0 right-0 z-40 bg-white/95 backdrop-blur-md border-t border-slate-200 p-3 px-4 shadow-lg flex items-center justify-between gap-3">
-        <Link
-          href="/contact"
+        <a
+          href="#enquiry"
           className="flex-1 inline-flex items-center justify-center gap-1.5 py-2.5 rounded-full bg-slate-900 text-white text-xs font-bold shadow-sm"
         >
           <Briefcase className="w-3.5 h-3.5" />
           <span>Consult Lawyer</span>
-        </Link>
+        </a>
         <button
           onClick={handleStartDraft}
           className="flex-1 inline-flex items-center justify-center gap-1.5 py-2.5 rounded-full bg-[#C65378] text-white text-xs font-bold shadow-sm"

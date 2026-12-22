@@ -72,7 +72,7 @@ const FAQS = [
   },
   {
     q: "Is Probate needed to mutate a 7/12 or Property Card through a Will?",
-    a: "In Mumbai City and Suburban areas, Probate from the Bombay High Court is mandatory under Section 57 and Section 213 of the Indian Succession Act. Outside Mumbai, Probate is not legally compulsory for clean undisputed Wills. However, if any heir objects, the Circle Officer asks for a Civil Court decree.",
+    a: "No. Since December 2025, probate is optional across Maharashtra, and that includes Mumbai. The Repealing and Amending Act, 2025 removed Section 213 of the Indian Succession Act. However, if any heir objects, the Circle Officer asks for a Civil Court decree. If the person died before 20 December 2025, ask a lawyer first, as the old rule may still matter.",
   },
   {
     q: "Does a certified Ferfar or 7/12 extract prove legal ownership of land?",
@@ -201,7 +201,7 @@ export default function MaharashtraFerfarCheckerClient() {
       ? "7/12 Satbara & 8A • Talathi & Circle Officer"
       : landZone === "urban_property_card"
         ? "Property Card (CTS) • City Survey Officer"
-        : "Mumbai Property Card / 7/12 • CTS & Bombay HC";
+        : "Mumbai Property Card / 7/12 • City Survey Office";
 
   // Dynamic Diagnostic Rules Engine
   let resultHeadline = "Eligible for Online e-Hakk Varas Nond (30-Day RTS Track)";
@@ -221,33 +221,12 @@ export default function MaharashtraFerfarCheckerClient() {
     "Aadhaar & PAN cards of all surviving legal heirs",
   ];
 
-  // 1. Check Mumbai Mandatory Probate Gate first (Highest Legal Precedence)
-  if (
-    mutationType === "mrutyupatra_will" &&
-    landZone === "mumbai_presidency" &&
-    docStatus !== "registered_complete"
-  ) {
-    resultHeadline = "Bombay High Court Probate Mandatory Before Mutation";
-    resultBadge = "Section 213 ISA Gate";
-    rtsTimeline = "6-12 Months (HC Probate) + 30 Days";
-    govtFeeText = "HC Court Fee (Max Rs 75K) + Rs 0 Ferfar";
-    legalSectionRef = "ISA 1925 Sec. 57 & 213 + MLRC Sec. 150";
-    readinessScore = 30;
-    legalRationale =
-      "For property located in Mumbai City or Mumbai Suburban, an unprobated Will cannot prove ownership rights under Section 213 of the Indian Succession Act. The City Survey Officer or Talathi will reject direct mutation until the Bombay High Court grants Probate or Letters of Administration.";
-    recommendedAction =
-      "File a Testamentary Petition for Probate in the Bombay High Court first. Once the grant is issued, submit the certified Probate order for smooth Property Card or 7/12 mutation.";
-    requiredDocs = [
-      "Original Signed Will (Mrutyupatra) & Death Certificate",
-      "Bombay High Court Probate or Letters of Administration Grant",
-      "Schedule of Assets & Maharashtra Court-Fees GRAS Receipt",
-      "Latest Property Card (CTS) or 7/12 Extract & Heir KYC",
-    ];
-  } else if (disputeStatus === "disputed_takrari") {
+  // 1. Disputed heirs come first: the entry moves to the Takrari register
+  if (disputeStatus === "disputed_takrari") {
     resultHeadline = "Contested Mutation: Shifted to Takrari (Disputed) Register";
     resultBadge = "Section 150(3) Takrari";
     rtsTimeline = "Up to 365 Days (RTS Disputed Track)";
-    govtFeeText = "Govt Fee: Rs 0 (Civil Suit Fee if Title Fight)";
+    govtFeeText = "Govt Fee: Rs 0 (Civil Suit Fee if Title Dispute)";
     legalSectionRef = "MLRC Sec. 150(3)-(4) & Jitendra Singh (2021 SC)";
     readinessScore = 38;
     legalRationale =
@@ -320,11 +299,11 @@ export default function MaharashtraFerfarCheckerClient() {
       legalSectionRef = "MLRC Sec. 149-150 & ISA 1925";
       readinessScore = 88;
       legalRationale =
-        "With a registered Will (or Probated Will in Mumbai) and full family consent, the Talathi logs a Mrutyupatra Nond in Village Form 6. After the 15-day Aapli Chawdi notice passes without objection, the Circle Officer certifies the mutation onto the 7/12 extract.";
+        "With a registered Will and full family consent, the Talathi logs a Mrutyupatra Nond in Village Form 6. After the 15-day Aapli Chawdi notice passes without objection, the Circle Officer certifies the mutation onto the 7/12 extract.";
       recommendedAction =
         "Submit the e-Hakk application under Mrutyupatra Nond with the registered Will, Death Certificate, and beneficiary KYC. Track the 15-day notice period on Aapli Chawdi.";
       requiredDocs = [
-        "Registered Will / Probated Grant (mandatory for Mumbai)",
+        "Registered Will, or Probate Grant if you have one",
         "Death Certificate of the Will maker (Testator)",
         "Family Tree Affidavit & Heir Consent / No Objection letters",
         "Current 7/12 Satbara or Property Card & Beneficiary Aadhaar",
@@ -403,7 +382,7 @@ Deponent Signature | Date | Verified before Executive Magistrate / Notary Public
 2. Notarized Family Tree (Vanshavali) & Legal Heir Affidavit naming ALL Class I heirs.
 3. Latest 7/12 Satbara Utara & 8A Khata (or Property Card for urban CTS plots).
 4. Registered Deed with Index II (Sale Deed, Gift Deed, Vatnipatra, or Hakka Sod Patra).
-5. Original Will + Bombay High Court Probate (mandatory for Mumbai properties).
+5. Original Will (add the Probate order if you have one).
 6. Aadhaar Card & PAN Card of applicant and all legal heirs.
 7. Bank Loan Closure / No Dues Letter (for removing Boja from Other Rights column).
 8. e-Hakk Acknowledgement Receipt (Poch Pavti) to track 15-day Aapli Chawdi notice.`;
@@ -705,7 +684,7 @@ Deponent Signature | Date | Verified before Executive Magistrate / Notary Public
                       {
                         id: "mumbai_presidency",
                         label: "Mumbai City / Suburban",
-                        desc: "Presidency town jurisdiction (Bombay HC Probate rules apply)",
+                        desc: "Property Card areas in Greater Mumbai (probate now optional)",
                       },
                     ].map((opt) => (
                       <button
@@ -777,7 +756,7 @@ Deponent Signature | Date | Verified before Executive Magistrate / Notary Public
                       {
                         id: "death_cert_pedigree_only",
                         label: "Death Cert + Vanshavali",
-                        desc: "Death paper and family tree affidavit for Varas Nond",
+                        desc: "Death certificate and family tree affidavit for Varas Nond",
                       },
                       {
                         id: "registered_complete",
@@ -1057,14 +1036,14 @@ Deponent Signature | Date | Verified before Executive Magistrate / Notary Public
                     daughter makes the Ferfar open to cancellation.
                   </li>
                   <li>
-                    <strong>Will Mutation Outside Mumbai:</strong> In Pune, Nashik, Satara, Nagpur,
+                    <strong>Will Mutation Across the State:</strong> In Pune, Nashik, Satara, Nagpur,
                     and rural districts, Probate is not compulsory for clean Wills. Still, the
                     Talathi serves Section 150(2) notices on all natural heirs before certification.
                   </li>
                   <li>
-                    <strong>Mumbai City &amp; Suburban Rule:</strong> Under Section 57 and Section
-                    213 of the Indian Succession Act, 1925, Probate from the Bombay High Court is
-                    mandatory for Wills covering Mumbai properties.
+                    <strong>Mumbai City &amp; Suburban Rule:</strong> Probate was compulsory here
+                    until December 2025. The Repealing and Amending Act, 2025 removed that rule, so
+                    Mumbai now follows the rest of the state.
                   </li>
                 </ul>
                 <div className="rounded-2xl bg-amber-50/60 border border-amber-200 p-4 text-xs text-amber-950 space-y-2">
@@ -1411,8 +1390,8 @@ Deponent Signature | Date | Verified before Executive Magistrate / Notary Public
                     Probate.
                   </p>
                   <p className="text-emerald-800 font-semibold leading-relaxed">
-                    <strong>Outcome:</strong> Under Section 213 of the Indian Succession Act, the
-                    CTS office rejected direct transfer. After securing Probate from the Bombay High
+                    <strong>Outcome:</strong> This was before December 2025, when Section 213 still
+                    applied. The CTS office rejected direct transfer. After securing Probate from the Bombay High
                     Court, her Property Card updated in 25 days.
                   </p>
                 </div>
@@ -1525,7 +1504,7 @@ I, [Applicant Full Name], aged [Age] years, residing at [Address], solemnly affi
                   </div>
                   <div className="flex items-start gap-2 p-2 bg-slate-50 rounded-lg">
                     <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
-                    <span>Registered Deed + Index II (or Bombay HC Probate for Mumbai)</span>
+                    <span>Registered Deed + Index II (or Probate, if you have it)</span>
                   </div>
                   <div className="flex items-start gap-2 p-2 bg-slate-50 rounded-lg">
                     <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
@@ -1876,7 +1855,7 @@ I, [Applicant Full Name], aged [Age] years, residing at [Address], solemnly affi
                   <li className="flex items-start gap-2">
                     <Check className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
                     <span>
-                      <strong>Mumbai Probate Aware:</strong> Flags Section 213 Bombay HC rules
+                      <strong>Mumbai Probate Aware:</strong> Reflects the December 2025 probate change
                       before you waste months at CTS offices.
                     </span>
                   </li>

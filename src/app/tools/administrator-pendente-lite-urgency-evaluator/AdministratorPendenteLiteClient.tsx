@@ -1560,7 +1560,7 @@ THE APPLICANT STATES AS FOLLOWS:
                   <li className="flex items-start gap-2">
                     <span className="font-bold text-slate-900">•</span>
                     <span>
-                      <strong>Indian Succession Act, 1925 (Act No. 39 of 1925):</strong> Sections 213, 214, 218, 247 (Administration pendente lite), 263 (Revocation), 269 (Protection of property), 284 (Caveats), and 291 (Administration bond) via{" "}
+                      <strong>Indian Succession Act, 1925 (Act No. 39 of 1925):</strong> Sections 214, 218, 247 (Administration pendente lite), 263 (Revocation), 269 (Protection of property), 284 (Caveats), and 291 (Administration bond) via{" "}
                       <a
                         href="https://www.indiacode.nic.in/"
                         target="_blank"

@@ -82,43 +82,43 @@ export const metadata: Metadata = {
 const NASHIK_FAQS = [
   {
     q: "Is Will registration mandatory in Nashik?",
-    a: "No. Under Section 18(e) of the Registration Act, 1908, registering a Will is optional in Nashik. A Will written on plain white paper is legally valid if signed before two independent witnesses. However, registering your Will at a Nashik Sub-Registrar Office enters it into permanent Book III government custody. This prevents fraudulent challenges and ensures fast mutation with Nashik Municipal Corporation and cooperative societies.",
+    a: "No. Under Section 18(e) of the Registration Act, 1908, registering a Will is optional in Nashik. A Will written on plain white paper is valid if signed before two neutral witnesses. Still, registering your Will at a Nashik Sub-Registrar Office enters it into permanent Book III government custody. This prevents fraudulent challenges and ensures fast mutation with Nashik Municipal Corporation and cooperative societies.",
   },
   {
     q: "Is probate required for a Will in Nashik under Bombay High Court rules?",
-    a: "No. Under Section 213 read with Section 57 of the Indian Succession Act, 1925, probate is compulsory only within the historical presidency towns of Mumbai, Kolkata, and Chennai. Nashik lies outside Greater Mumbai. The Bombay High Court has repeatedly held that court probate is non-compulsory for Hindu, Sikh, Jain, and Buddhist Wills in Nashik, allowing direct property transfer with a registered Will.",
+    a: "No. Probate is no longer mandatory anywhere in India. The Repealing and Amending Act, 2025 removed Section 213, the old rule for Mumbai, Kolkata, and Chennai. Nashik lies outside Greater Mumbai. The Bombay High Court has repeatedly held that court probate is non-compulsory for Hindu, Sikh, Jain, and Buddhist Wills in Nashik, allowing direct property transfer with a registered Will.",
   },
   {
-    q: "What is the official government fee to register a Will in Nashik?",
-    a: "Wills are 100% exempt from stamp duty across Maharashtra under Article 64 of Schedule I of the Maharashtra Stamp Act. At Nashik Sub-Registrar offices, you only pay a flat ₹100 registration fee plus nominal government scanning and data charges of approximately ₹100 to ₹300. There are no percentage-based property market value charges.",
+    q: "What is the government fee to register a Will in Nashik?",
+    a: "Wills are 100% exempt from stamp duty across Maharashtra under Article 64 of Schedule I of the Maharashtra Stamp Act. At Nashik Sub-Registrar offices, you only pay a flat ₹100 registration fee plus small government scanning and data charges of about ₹100 to ₹300. There are no percentage-based property market value charges.",
   },
   {
-    q: "Does a nominee automatically own a cooperative housing society flat in Nashik?",
-    a: "No. Under Section 30 of the Maharashtra Co-operative Societies Act, 1960 and Supreme Court precedents, a nominee acts merely as a trustee to manage society records. True beneficial ownership does not pass to a nominee. Only a legally valid Will or intestate succession determines lawful ownership of the flat and share certificate.",
+    q: "Does a nominee by default own a cooperative housing society flat in Nashik?",
+    a: "No. Under Section 30 of the Maharashtra Co-operative Societies Act, 1960 and Supreme Court precedents, a nominee acts merely as a trustee to manage society records. True beneficial ownership does not pass to a nominee. Only a valid Will or intestate succession determines lawful ownership of the flat and share certificate.",
   },
   {
     q: "How are agricultural lands, vineyards, and orchards in Nashik transferred via Will?",
-    a: "Farmland, grape orchards, and vineyards in Dindori, Niphad, or Sinnar can be bequeathed through a Will. Upon the testator's demise, the beneficiary submits the registered Will and death certificate to the Talathi. A Ferfar entry is posted under Section 149 of the Maharashtra Land Revenue Code, 1966, updating the 7/12 extract (Satbara Utara) smoothly.",
+    a: "Farmland, grape orchards, and vineyards in Dindori, Niphad, or Sinnar can be left through a Will. Upon the testator's demise, the beneficiary submits the registered Will and death certificate to the Talathi. A Ferfar entry is posted under Section 149 of the Maharashtra Land Revenue Code, 1966, updating the 7/12 extract (Satbara Utara) smoothly.",
   },
   {
     q: "How do I book an IGR Maharashtra e-Stepin appointment in Nashik?",
     a: "Appointments are scheduled online through the Inspector General of Registration Maharashtra portal (igrmaharashtra.gov.in) using the e-Stepin facility. You select your local Nashik Sub-Registrar Office, enter testator and witness KYC details, generate the e-Challan for the ₹100 fee on GRAS, and secure a confirmed time slot.",
   },
   {
-    q: "Can senior citizens in Nashik register a Will from home under Section 31?",
-    a: "Yes. Under Section 31 of the Registration Act, 1908, senior citizens, bedridden individuals, or persons with medical mobility restrictions can request a doorstep visit. An MBBS doctor certifies physical inability to travel. The Sub-Registrar attends your residence in Gangapur Road, Indira Nagar, or Mahatma Nagar with portable biometric devices.",
+    q: "Can seniors in Nashik register a Will from home under Section 31?",
+    a: "Yes. Under Section 31 of the Registration Act, 1908, seniors, bedridden people, or persons with medical mobility restrictions can request a doorstep visit. An MBBS doctor certifies physical inability to travel. The Sub-Registrar attends your home in Gangapur Road, Indira Nagar, or Mahatma Nagar with portable biometric devices.",
   },
   {
     q: "How does a registered Will help with Nashik Municipal Corporation (NMC) mutation?",
-    a: "Nashik Municipal Corporation requires clear documentary evidence of succession before substituting ownership on the property tax assessment register (Varasdar Nond). A registered Will provides conclusive proof of the deceased testator's intentions, eliminating the need for expensive civil court succession certificates or disputed legal heir affidavits.",
+    a: "Nashik Municipal Corporation requires clear documentary evidence of succession before substituting ownership on the property tax assessment register (Varasdar Nond). A registered Will provides conclusive proof of the deceased testator's intentions, ending the need for expensive civil court succession certificates or disputed legal heir affidavits.",
   },
   {
     q: "Who can serve as valid attesting witnesses at Nashik Sub-Registrar offices?",
-    a: "Any two adult individuals of sound mind holding valid Aadhaar cards or government photo IDs can act as witnesses. Crucially, under Section 67 of the Indian Succession Act, witnesses must not be beneficiaries receiving any property or bequest under the Will. Family doctors, trusted neighbors, or family friends are ideal.",
+    a: "Any two adult people of sound mind holding valid Aadhaar cards or government photo IDs can act as witnesses. Crucially, under Section 67 of the Indian Succession Act, witnesses must not be beneficiaries receiving any property or bequest under the Will. Family doctors, trusted neighbors, or family friends are ideal.",
   },
   {
     q: "Can Non-Resident Indians (NRIs) make a Will for properties located in Nashik?",
-    a: "Yes. Many NRIs residing in the Gulf, USA, UK, or Canada own apartments or plots in Nashik. NRIs can draft a customized Will online. They can execute it before two witnesses abroad and have it notarized or apostilled, or complete formal Book III registration before a Nashik Sub-Registrar during their visit to India.",
+    a: "Yes. Many NRIs residing in the Gulf, USA, UK, or Canada own flats or plots in Nashik. NRIs can draft a custom Will online. They can execute it before two witnesses abroad and have it notarized or apostilled, or complete formal Book III registration before a Nashik Sub-Registrar during their visit to India.",
   },
 ];
 
@@ -147,7 +147,7 @@ export default function NashikLocationPage() {
         url: canonicalUrl,
         name: "Will Drafting in Nashik: Legal Online Will Making Guide",
         description:
-          "Create a valid Will in Nashik with legal talk. Clear guidance on agro-plant assets, IGR Maharashtra filing, and NMC flat.",
+          "Create a valid Will in Nashik with legal talk. Clear guidance on agro-industrial assets, IGR Maharashtra registration, and NMC flat.",
         isPartOf: {
           "@type": "WebSite",
           "@id": "https://www.willdrafting.in/#website",
@@ -194,7 +194,7 @@ export default function NashikLocationPage() {
         "@id": `${canonicalUrl}#legalservice`,
         name: "WillDrafting Nashik - Estate Planning & SRO Registration",
         description:
-          "Professional Will drafting, lawyer check, IGR Maharashtra e-Stepin filing, and doorstep signing support across Nashik.",
+          "Expert Will drafting, lawyer check, IGR Maharashtra e-Stepin registration, and doorstep signing support across Nashik.",
         url: canonicalUrl,
         image: imageUrl,
         telephone: "+91-8700343611",
@@ -223,14 +223,14 @@ export default function NashikLocationPage() {
           { "@type": "City", name: "Sinnar" },
           { "@type": "City", name: "Trimbakeshwar" },
         ],
-        priceRange: "₹1,990 - ₹9,990",
+        priceRange: "₹2,490 - ₹9,990",
         hasOfferCatalog: {
           "@type": "OfferCatalog",
           name: "Nashik Will Drafting & Registration Services",
           itemListElement: [
             {
               "@type": "Offer",
-              price: "1990",
+              price: "2490",
               priceCurrency: "INR",
               itemOffered: {
                 "@type": "Service",
@@ -270,7 +270,7 @@ export default function NashikLocationPage() {
             "@type": "HowToStep",
             position: 1,
             name: "Compile Asset Inventory and Successors",
-            text: "List your Nashik real estate including NMC apartments, cooperative society flats, Dindori or Niphad farm land, and financial investments. Designate heirs and an executor.",
+            text: "List your Nashik real estate including NMC flats, cooperative society flats, Dindori or Niphad farm land, and financial investments. Designate beneficiaries and an executor.",
           },
           {
             "@type": "HowToStep",
@@ -288,13 +288,13 @@ export default function NashikLocationPage() {
             "@type": "HowToStep",
             position: 4,
             name: "Book IGR Maharashtra e-Stepin Slot",
-            text: "Schedule your filing appointment on the IGR Maharashtra portal for your relevant Nashik SRO and remit the flat ₹100 filing fee via GRAS.",
+            text: "Book your registration appointment on the IGR Maharashtra portal for your relevant Nashik SRO and remit the flat ₹100 registration fee via GRAS.",
           },
           {
             "@type": "HowToStep",
             position: 5,
             name: "Complete Biometrics at Nashik SRO",
-            text: "Visit the SRO office with both witnesses for verbal witness signing, photo capture, and biometric thumbprinting to complete Book III filing.",
+            text: "Visit the SRO office with both witnesses for verbal attestation, photo capture, and biometric thumbprinting to complete Book III registration.",
           },
         ],
       },

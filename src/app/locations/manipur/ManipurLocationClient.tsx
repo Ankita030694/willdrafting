@@ -134,18 +134,18 @@ const INITIAL_CHECKLIST = [
   {
     id: "item-2",
     label: "Original Aadhaar Card & PAN of the Will maker",
-    detail: "Needed for identity check, photograph capture, and thumbprint impression before the SRO.",
+    detail: "Mandatory for identity check, photo capture, and thumbprint impression before the SRO.",
     checked: true,
   },
   {
     id: "item-3",
     label: "Two Independent Adult Witnesses with Photo IDs",
-    detail: "Must carry original Aadhaar cards and must not be heirs receiving any asset under the Will.",
+    detail: "Must carry original Aadhaar cards and must not be beneficiaries receiving any property under the Will.",
     checked: true,
   },
   {
     id: "item-4",
-    label: "Doctor Sound Mind Note (MBBS / MD)",
+    label: "Doctor Mental Fitness Certificate (MBBS / MD)",
     detail: "Recommended for elderly Will makers. Confirms Will mental clarity, memory, and sound gift.",
     checked: false,
   },
@@ -157,7 +157,7 @@ const INITIAL_CHECKLIST = [
   },
   {
     id: "item-6",
-    label: "Passport Size Photographs of Will maker & Witnesses",
+    label: "Passport Size Photos of Will maker & Witnesses",
     detail: "Recent passport-sized color photos for official Book III registry registers and SRO records.",
     checked: true,
   },
@@ -245,11 +245,11 @@ export default function ManipurLocationClient({ faqs }: Props) {
 
               {/* Strictly 1 H1 Tag: Starts with requested heading, Length 54 characters */}
               <h1 className="text-3xl sm:text-4xl md:text-5xl font-extrabold tracking-tight leading-tight text-white drop-shadow-xs">
-                Will Drafting Services in Manipur: Asset Estate
+                Will Drafting Services in Manipur: Property Succession
               </h1>
 
               <p className="text-base sm:text-lg text-slate-200 leading-relaxed font-normal max-w-2xl">
-                Draft a legally sound Will for your Imphal valley Patta land, home homesteads (Ingkhol), urban shop assets, and hill district self-acquired holdings. Get checked lawyer drafting, Section 158 MLR &amp; LR Act compliance, and SRO filing help.
+                Draft a legally sound Will for your Imphal valley Patta land, homesteads (Ingkhol), urban commercial assets, and hill district self-acquired holdings. Get checked lawyer drafting, Section 158 MLR &amp; LR Act compliance, and SRO registration help.
               </p>
 
               <div className="pt-2 flex flex-col sm:flex-row items-stretch sm:items-center gap-4">
@@ -266,7 +266,7 @@ export default function ManipurLocationClient({ faqs }: Props) {
                   className="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-full bg-white/10 text-white font-bold text-sm sm:text-base hover:bg-white/15 transition-all border border-white/20 text-center"
                 >
                   <MapPin className="w-4 h-4 text-rose-300" />
-                  <span>Manipur SRO Directory</span>
+                  <span>Manipur SRO List</span>
                 </a>
               </div>
 
@@ -305,7 +305,7 @@ export default function ManipurLocationClient({ faqs }: Props) {
               <div className="mt-3 flex items-center justify-between px-2 text-xs text-slate-300">
                 <span className="flex items-center gap-1.5 font-medium text-slate-300">
                   <Sparkles className="w-3.5 h-3.5 text-[#C65378]" />
-                  Manipur Valley &amp; Hill Estate Blueprint
+                  Manipur Valley &amp; Hill Succession Blueprint
                 </span>
                 <button
                   onClick={() => setShowHighResModal(true)}
@@ -350,10 +350,10 @@ export default function ManipurLocationClient({ faqs }: Props) {
             {/* Stat 3 */}
             <div className="bg-white/70 sm:bg-transparent rounded-xl sm:rounded-none p-2.5 sm:p-3 border border-[#172228]/10 sm:border-0 md:border-l md:border-[#172228]/10 shadow-2xs sm:shadow-none flex flex-col items-center justify-center">
               <span className="block text-sm min-[390px]:text-base sm:text-xl lg:text-2xl font-extrabold text-[#172228] tracking-tight leading-tight whitespace-nowrap">
-                A Choice Probate
+                Optional Probate
               </span>
               <span className="text-[9px] min-[390px]:text-[10px] sm:text-xs font-bold uppercase tracking-wider text-[#55636D] mt-1 leading-tight">
-                Non-Presidency Exemption
+                Probate Now Optional
               </span>
             </div>
 
@@ -452,7 +452,7 @@ export default function ManipurLocationClient({ faqs }: Props) {
                 Need Help with Valley Pattas or Hill Land Wills?
               </div>
               <p className="text-xs text-slate-300 leading-relaxed">
-                Connect with our senior estate lawyers for personalized guidance under Manipur land and estate laws.
+                Connect with our senior estate lawyers for personalized guidance under Manipur land and succession laws.
               </p>
               <a
                 href="/contact"
@@ -475,26 +475,26 @@ export default function ManipurLocationClient({ faqs }: Props) {
                   <span>MANIPUR ESTATE SUCCESSION BRIEF</span>
                 </div>
                 <h2 className="text-xl md:text-2xl font-extrabold text-slate-900 tracking-tight leading-snug mb-6">
-                  Key Highlights: Will Making &amp; Filing in Manipur
+                  Key Highlights: Will Making &amp; Registration in Manipur
                 </h2>
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                   <div className="p-4 rounded-2xl bg-slate-50/70 border border-slate-100 space-y-1.5">
                     <div className="flex items-center gap-2 font-bold text-sm text-slate-900">
                       <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0" />
-                      <span>A Choice Filing</span>
+                      <span>Optional Registration</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Will filing is a choice under Section 18(e) of the Filing Act, 1908. While an plain Will signed before two witnesses is legally valid, formal Book III SRO filing provides indisputable public proof against estate fights.
+                      Will registration is optional under Section 18(e) of the Registration Act, 1908. While an unregistered Will signed before two witnesses is valid, formal Book III SRO registration provides indisputable public proof against succession disputes.
                     </p>
                   </div>
 
                   <div className="p-4 rounded-2xl bg-slate-50/70 border border-slate-100 space-y-1.5">
                     <div className="flex items-center gap-2 font-bold text-sm text-slate-900">
                       <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0" />
-                      <span>Probate Non-Needed</span>
+                      <span>Probate Non-Compulsory</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Under Section 213 of the Indian Succession Act, probate is needed solely in presidency towns. Manipur lies outside presidency limits. The High Court of Manipur confirms that court probate is non-needed for direct title name change.
+                      Probate is no longer mandatory anywhere in India. The Repealing and Amending Act, 2025 removed Section 213, the old rule for Mumbai, Kolkata, and Chennai. The High Court of Manipur confirms that court probate is non-mandatory for direct title mutation.
                     </p>
                   </div>
 
@@ -504,17 +504,17 @@ export default function ManipurLocationClient({ faqs }: Props) {
                       <span>Zero Ad-Valorem Stamp Duty</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Wills in Manipur do not attract percentage-based stamp duty on market asset valuations. Will makers only pay nominal SRO filing and computerized scanning fees of ₹200 to ₹500 at the registry office.
+                      Wills in Manipur do not attract percentage-based stamp duty on market property valuations. Will makers only pay small SRO registration and digital scanning fees of ₹200 to ₹500 at the registry office.
                     </p>
                   </div>
 
                   <div className="p-4 rounded-2xl bg-slate-50/70 border border-slate-100 space-y-1.5">
                     <div className="flex items-center gap-2 font-bold text-sm text-slate-900">
                       <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0" />
-                      <span>Loucha Pathap Land Name Change</span>
+                      <span>Loucha Pathap Land Mutation</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      A filed Will expedites Record of Rights (Jamabandi) name change with Sub-Deputy Collectors (SDCs) and updates Dag/Patta records seamlessly on the official Loucha Pathap portal across Imphal, Thoubal, and Bishnupur.
+                      A registered Will speeds up Record of Rights (Jamabandi) mutation with Sub-Deputy Collectors (SDCs) and updates Dag/Patta records smoothly on the official Loucha Pathap portal across Imphal, Thoubal, and Bishnupur.
                     </p>
                   </div>
                 </div>
@@ -532,10 +532,10 @@ export default function ManipurLocationClient({ faqs }: Props) {
                   1. Will Drafting &amp; Legal Framework in Manipur
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Estate planning and Will in Manipur are guided by the <strong>Indian Succession Act, 1925</strong>, the <strong>Filing Act, 1908</strong>, and the <strong>Manipur Land Revenue and Land Reforms Act, 1960</strong>. Any adult of sound mind can legally bequeath self-acquired home asset, farm fields (Lou), homestead land (Ingkhol), and financial savings.
+                  Succession planning and Will in Manipur are guided by the <strong>Indian Succession Act, 1925</strong>, the <strong>Registration Act, 1908</strong>, and the <strong>Manipur Land Revenue and Land Reforms Act, 1960</strong>. Any adult of sound mind can legally bequeath self-acquired home property, farm fields (Lou), homestead land (Ingkhol), and financial savings.
                 </p>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Estate planning in Manipur requires careful balance between codified revenue statutes in the valley districts and customary tribal traditions in the hill regions. Without an lawyer-drafted Will, surviving family members often face prolonged office delay before revenue offices, civil courts, and local city desks.
+                  Estate planning in Manipur requires careful balance between codified revenue statutes in the valley districts and customary tribal traditions in the hill regions. Without a lawyer-drafted Will, surviving family members often face prolonged office delay before revenue offices, civil courts, and local municipal desks.
                 </p>
               </div>
 
@@ -556,7 +556,7 @@ export default function ManipurLocationClient({ faqs }: Props) {
                   </span>
                   <h3 className="font-bold text-sm text-slate-900">Free Consent</h3>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    Signed voluntarily without undue influence, coercion, fraudulent representations, or duress (Section 61).
+                    Signed by choice without undue influence, coercion, fraudulent representations, or duress (Section 61).
                   </p>
                 </div>
 
@@ -574,9 +574,9 @@ export default function ManipurLocationClient({ faqs }: Props) {
                   <span className="w-8 h-8 rounded-xl bg-rose-50 text-[#C65378] flex items-center justify-center font-bold text-sm">
                     <ShieldCheck className="w-4 h-4" />
                   </span>
-                  <h3 className="font-bold text-sm text-slate-900">Non-Heir</h3>
+                  <h3 className="font-bold text-sm text-slate-900">Non-Beneficiary</h3>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    Witnesses and their spouses must not receive any legacy or asset under the Will (Section 67).
+                    Witnesses and their spouses must not receive any legacy or property under the Will (Section 67).
                   </p>
                 </div>
               </div>
@@ -590,10 +590,10 @@ export default function ManipurLocationClient({ faqs }: Props) {
                   <span>JURISDICTIONAL DUALITY</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  2. Valley Land Deeds &amp; Hill Customary Estate
+                  2. Valley Land Deeds &amp; Hill Customary Succession
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Manipur has a distinct legal duality in land tenure and asset estate between its central valley districts and autonomous hill districts. Understanding this distinction is vital to make sure your Will remains legally enforceable.
+                  Manipur has a distinct legal duality in land tenure and property succession between its central valley districts and autonomous hill districts. Understanding this distinction is vital to ensure your Will remains valid.
                 </p>
               </div>
 
@@ -606,11 +606,11 @@ export default function ManipurLocationClient({ faqs }: Props) {
                     Imphal West, Imphal East, Thoubal, Kakching, Bishnupur
                   </h3>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                    Governed by the Manipur Land Revenue and Land Reforms Act, 1960. Landholders hold single Patta rights recorded in the Jamabandi. Self-acquired Patta plots, home homesteads (Ingkhol), and farm fields (Lou) can be bequeathed freely via a Will. However, under Section 158 of the Act, land belonging to a Scheduled Tribe person cannot be bequeathed to a non-tribal person.
+                    Governed by the Manipur Land Revenue and Land Reforms Act, 1960. Landholders hold individual Patta rights recorded in the Jamabandi. Self-acquired Patta plots, homesteads (Ingkhol), and farm fields (Lou) can be bequeathed freely via a Will. Still, under Section 158 of the Act, land belonging to a Scheduled Tribe person cannot be bequeathed to a non-tribal person.
                   </p>
                   <div className="pt-2 text-xs text-slate-500 flex items-center gap-1.5">
                     <Check className="w-3.5 h-3.5 text-emerald-600" />
-                    <span>Enables smooth digital name change on the state Loucha Pathap portal</span>
+                    <span>Enables smooth digital mutation on the state Loucha Pathap portal</span>
                   </div>
                 </div>
 
@@ -622,7 +622,7 @@ export default function ManipurLocationClient({ faqs }: Props) {
                     Churachandpur, Ukhrul, Senapati, Tamenglong, Chandel
                   </h3>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                    Family village lands are administered under customary tribal practices and Village Offices. While family clan lands often follow customary patrilineal rules, an single possesses clear Will freedom under the Indian Succession Act to bequeath self-acquired town assets, home buildings in district headquarters, bank accounts, and transport assets.
+                    Ancestral village lands are administered under customary tribal practices and Village Authorities. While ancestral clan lands often follow customary patrilineal rules, an individual possesses clear Will freedom under the Indian Succession Act to bequeath self-acquired town properties, housing buildings in district headquarters, bank accounts, and transport assets.
                   </p>
                   <div className="pt-2 text-xs text-slate-500 flex items-center gap-1.5">
                     <Check className="w-3.5 h-3.5 text-emerald-600" />
@@ -640,13 +640,13 @@ export default function ManipurLocationClient({ faqs }: Props) {
                   <span>REGISTRATION STATUS</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  3. Is Will Filing Needed in Manipur?
+                  3. Is Will Registration Mandatory in Manipur?
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Under Section 18(e) of the Filing Act, 1908, the filing of a Will is strictly <strong>a choice</strong>. A Will signed on standard white paper and signed in the presence of two witnesses is legally valid and admissible before judicial offices in Manipur.
+                  Under Section 18(e) of the Registration Act, 1908, the registration of a Will is strictly <strong>optional</strong>. A Will signed on standard white paper and signed in the presence of two witnesses is valid and admissible before judicial offices in Manipur.
                 </p>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  However, with rising land values across Imphal, Porompat, and Greater Imphal corridors, legal professionals strongly recommend formal filing. An official Book III filing at your local SRO office establishes high legal credibility and prevents claims of forged signatures or post-demise tampering.
+                  Still, with rising land values across Imphal, Porompat, and Greater Imphal belts, legal professionals strongly recommend formal registration. An official Book III registration at your jurisdictional SRO office establishes high legal credibility and prevents claims of forged signatures or post-demise tampering.
                 </p>
               </div>
 
@@ -655,9 +655,9 @@ export default function ManipurLocationClient({ faqs }: Props) {
                 <table className="w-full text-left border-collapse text-xs sm:text-sm">
                   <thead>
                     <tr className="bg-slate-100/80 border-b border-slate-200 text-slate-800">
-                      <th className="p-4 font-bold">Estate Parameter</th>
-                      <th className="p-4 font-bold text-rose-900 bg-rose-50/60">Filed Will (Manipur SRO)</th>
-                      <th className="p-4 font-bold text-slate-800 bg-slate-50/60">Plain Will (Plain Paper)</th>
+                      <th className="p-4 font-bold">Succession Parameter</th>
+                      <th className="p-4 font-bold text-rose-900 bg-rose-50/60">Registered Will (Manipur SRO)</th>
+                      <th className="p-4 font-bold text-slate-800 bg-slate-50/60">Unregistered Will (Plain Paper)</th>
                     </tr>
                   </thead>
                   <tbody className="divide-y divide-slate-100 text-slate-700">
@@ -667,28 +667,28 @@ export default function ManipurLocationClient({ faqs }: Props) {
                       <td className="p-4 bg-slate-50/20">Retained privately; susceptible to loss, destruction, or concealment</td>
                     </tr>
                     <tr>
-                      <td className="p-4 font-semibold">Protection from Fight</td>
+                      <td className="p-4 font-semibold">Protection from Challenges</td>
                       <td className="p-4 bg-rose-50/20">Strong legal presumption of valid Will signing</td>
                       <td className="p-4 bg-slate-50/20">Prone to allegations of forgery, coercion, or undue pressure</td>
                     </tr>
                     <tr>
-                      <td className="p-4 font-semibold">Loucha Pathap Land Name Change</td>
-                      <td className="p-4 bg-rose-50/20">SDC and SDO process name change swiftly on presenting certified copy</td>
-                      <td className="p-4 bg-slate-50/20">Revenue officers may insist on estate papers or NOCs</td>
+                      <td className="p-4 font-semibold">Loucha Pathap Land Mutation</td>
+                      <td className="p-4 bg-rose-50/20">SDC and SDO process mutation swiftly on presenting certified copy</td>
+                      <td className="p-4 bg-slate-50/20">Revenue officers may insist on succession certificates or NOCs</td>
                     </tr>
                     <tr>
-                      <td className="p-4 font-semibold">Imphal City City Board</td>
-                      <td className="p-4 bg-rose-50/20">Direct asset tax assessment update for home homes</td>
+                      <td className="p-4 font-semibold">Imphal Municipal Corporation</td>
+                      <td className="p-4 bg-rose-50/20">Direct property tax assessment update for homes</td>
                       <td className="p-4 bg-slate-50/20">Heirs often referred to civil court for legal heir check</td>
                     </tr>
                     <tr>
-                      <td className="p-4 font-semibold">Bank &amp; Demat Transfer</td>
-                      <td className="p-4 bg-rose-50/20">Swift asset transfer without demanding indemnity bonds</td>
-                      <td className="p-4 bg-slate-50/20">Lengthy legal scrutiny and co-heir disclaimer sworn notes required</td>
+                      <td className="p-4 font-semibold">Bank &amp; Demat Transmission</td>
+                      <td className="p-4 bg-rose-50/20">Swift asset transmission without demanding indemnity bonds</td>
+                      <td className="p-4 bg-slate-50/20">Lengthy legal scrutiny and co-heir disclaimer affidavits required</td>
                     </tr>
                     <tr>
-                      <td className="p-4 font-semibold">Government Filing Fee</td>
-                      <td className="p-4 bg-rose-50/20 font-bold text-[#C65378]">Nominal fee (₹200 to ₹500 total)</td>
+                      <td className="p-4 font-semibold">Government Registration Fee</td>
+                      <td className="p-4 bg-rose-50/20 font-bold text-[#C65378]">Small fee (₹200 to ₹500 total)</td>
                       <td className="p-4 bg-slate-50/20 font-bold text-slate-700">₹0 cost</td>
                     </tr>
                   </tbody>
@@ -707,27 +707,27 @@ export default function ManipurLocationClient({ faqs }: Props) {
                   4. Manipur Probate Law: High Court Exemption Rules
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  A common point of confusion among asset owners in Manipur is whether an executor must get court probate before distributing real estate. Under prevailing law, the answer is <strong>no</strong>.
+                  A common point of confusion among property owners in Manipur is whether an executor must get court probate before distributing real estate. Under prevailing law, the answer is <strong>no</strong>.
                 </p>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Under Section 213 read with Section 57(a) and 57(b) of the Indian Succession Act, 1925, getting probate is needed only for Wills signed in or covering assets situated in the historical presidency towns of Mumbai, Kolkata, and Chennai. The territorial area of Manipur has never formed part of a presidency town. The High Court of Manipur in Imphal consistently follows this settled legal principle.
+                  Probate is no longer mandatory anywhere in India. The Repealing and Amending Act, 2025 removed Section 213, the old rule for Mumbai, Kolkata, and Chennai. The High Court of Manipur in Imphal consistently follows this settled legal principle.
                 </p>
               </div>
 
               <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                 <div className="bg-white rounded-3xl border border-slate-200/90 p-6 shadow-xs space-y-3">
                   <span className="px-3 py-1 rounded-full bg-emerald-100 text-emerald-800 text-xs font-extrabold uppercase">
-                    Settled Law: Non-Needed
+                    Settled Law: Non-Compulsory
                   </span>
                   <h3 className="font-bold text-base text-slate-900">
                     High Court of Manipur Position
                   </h3>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                    Probate is not a legal prerequisite for establishing rights under a Will in Manipur for Hindus, Christians, Sikhs, Buddhists, or Jains. A legally filed Will, supported by the Will maker&apos;s death paper and legal heir papers, is completely sufficient for revenue offices to effect name change in the Jamabandi.
+                    Probate is not a legal prerequisite for establishing rights under a Will in Manipur for Hindus, Christians, Sikhs, Buddhists, or Jains. A legally registered Will, supported by the Will maker&apos;s death certificate and legal heir papers, is completely sufficient for revenue offices to effect mutation in the Jamabandi.
                   </p>
                   <div className="pt-2 text-xs text-slate-500 flex items-center gap-1.5">
                     <Check className="w-3.5 h-3.5 text-emerald-600" />
-                    <span>Enables immediate asset transfer without lengthy civil court court fights</span>
+                    <span>Enables immediate asset transmission without lengthy civil court cases</span>
                   </div>
                 </div>
 
@@ -739,7 +739,7 @@ export default function ManipurLocationClient({ faqs }: Props) {
                     When is Probate Filed in Manipur District Courts?
                   </h3>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                    An executor may voluntarily petition for probate or letters of management before the District Judge (e.g., at Lamphelpat Court Complex for Imphal West) if disgruntled legal heirs initiate split suits, allege suspicious circumstances, or fight the Will maker&apos;s mental soundness. A grant of probate conclusively binds all parties as a judgment <em>in rem</em>.
+                    An executor may voluntarily petition for probate or letters of administration before the District Judge (e.g., at Lamphelpat Court Complex for Imphal West) if disgruntled legal heirs initiate partition suits, allege suspicious circumstances, or fight the Will maker&apos;s mental soundness. A grant of probate conclusively binds all parties as a judgment <em>in rem</em>.
                   </p>
                   <div className="pt-2 text-xs text-slate-500 flex items-center gap-1.5">
                     <AlertTriangle className="w-3.5 h-3.5 text-[#C65378]" />
@@ -754,13 +754,13 @@ export default function ManipurLocationClient({ faqs }: Props) {
               <div className="space-y-2">
                 <div className="flex items-center gap-2 text-xs font-black uppercase tracking-wider text-[#C65378]">
                   <MapPin className="w-4 h-4 text-[#C65378]" />
-                  <span>SRO JURISDICTION DIRECTORY</span>
+                  <span>SRO JURISDICTION LIST</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  5. Manipur SRO Offices: District Directory
+                  5. Manipur SRO Offices: District List
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Manipur operates SRO Offices under the Office of Taxes &amp; Filing, Government of Manipur. Under Section 32 of the Filing Act, your Will can be filed at the SRO office having area over your place of residence or where your land and flats is located.
+                  Manipur operates SRO Offices under the Office of Taxes &amp; Registration, Government of Manipur. Under Section 32 of the Registration Act, your Will can be registered at the SRO office having jurisdiction over your place of residence or where your immovable property is located.
                 </p>
               </div>
 
@@ -826,14 +826,14 @@ export default function ManipurLocationClient({ faqs }: Props) {
                     </div>
 
                     <div className="md:col-span-2 space-y-1">
-                      <span className="font-bold text-slate-700 block">Coverage Localities:</span>
+                      <span className="font-bold text-slate-700 block">Coverage Areas:</span>
                       <p className="text-slate-600 leading-relaxed">{activeHubData.areas}</p>
                     </div>
                   </div>
 
                   <div className="pt-2 flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-3 border-t border-slate-200/60">
                     <span className="text-xs text-slate-500">
-                      Standard filing timeline: 1 to 2 business days upon submission.
+                      Standard registration timeline: 1 to 2 business days upon submission.
                     </span>
                     <a
                       href="/contact"
@@ -858,7 +858,7 @@ export default function ManipurLocationClient({ faqs }: Props) {
                   6. Regional Cities: Area-Wise Will Drafting in Manipur
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Estate holdings in Manipur span prime shop markets and home colonies in Greater Imphal, fertile farm valley belts in Thoubal and Kakching, lake basin fishery holdings in Bishnupur, and autonomous hill district assets in Churachandpur and Ukhrul. Our legal experts deliver tailored drafting and SRO filing support across all key regional cities:
+                  Estate holdings in Manipur span prime commercial markets and housing colonies in Greater Imphal, fertile farm valley belts in Thoubal and Kakching, lake basin fishery holdings in Bishnupur, and autonomous hill district properties in Churachandpur and Ukhrul. Our legal experts deliver tailored drafting and SRO registration support across all key regional cities:
                 </p>
               </div>
 
@@ -890,7 +890,7 @@ export default function ManipurLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Specialized <strong>Will drafting services in Imphal West</strong> for high-value home homesteads (Ingkhol), shop showroom spaces, and multi-story apartments along RIMS Road and Singjamei. Formulates clear clauses for Dag/Patta estate, Imphal City City Board asset tax name change, and bank deposit bequests.
+                      Expert <strong>Will drafting services in Imphal West</strong> for high-value homesteads (Ingkhol), commercial showroom spaces, and multi-story flats along RIMS Road and Singjamei. Formulates clear clauses for Dag/Patta succession, Imphal Municipal Corporation property tax mutation, and bank deposit bequests.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -899,13 +899,13 @@ export default function ManipurLocationClient({ faqs }: Props) {
                         <span>SRO Hub: Lamphelpat DC Office Complex</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Book III filing at Lamphelpat, lawyer legal check, and Section 31 doorstep signing for senior citizens.
+                        Book III registration at Lamphelpat, lawyer legal check, and Section 31 doorstep signing for seniors.
                       </p>
                     </div>
                   </div>
 
                   <div className="pt-4 mt-4 border-t border-slate-100 flex items-center justify-between">
-                    <span className="text-xs font-bold text-slate-500">₹0 Stamp Duty · Nominal SRO Fee</span>
+                    <span className="text-xs font-bold text-slate-500">₹0 Stamp Duty · Small SRO Fee</span>
                     <Link
                       href="/start"
                       onClick={handleStartDraft}
@@ -945,7 +945,7 @@ export default function ManipurLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Customized <strong>Will drafting services in Imphal East</strong> for family homesteads, family home compounds around Palace Compound, and shop plots near Lamlong Bazar. Incorporates life-interest protection for surviving spouses and clear Jamabandi division among legal successors.
+                      Custom <strong>Will drafting services in Imphal East</strong> for family homesteads, ancestral home compounds around Palace Compound, and commercial plots near Lamlong Bazar. Incorporates life-interest protection for surviving spouses and clear Jamabandi division among legal successors.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -954,7 +954,7 @@ export default function ManipurLocationClient({ faqs }: Props) {
                         <span>SRO Hub: Porompat DC Office Complex</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Loucha Pathap title mapping, Sub-Deputy Collector name change facilitation, and expedited SRO filing.
+                        Loucha Pathap title mapping, Sub-Deputy Collector mutation facilitation, and faster SRO registration.
                       </p>
                     </div>
                   </div>
@@ -1000,7 +1000,7 @@ export default function ManipurLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Expert <strong>Will drafting services in Thoubal and Kakching</strong> focusing on farm paddy land (Lou), private fish farming ponds (Pukhri), and shop market shops. Prevents land fragmentation and complies with MLR &amp; LR Act ceiling and split guidelines.
+                      Expert <strong>Will drafting services in Thoubal and Kakching</strong> focusing on farm paddy land (Lou), private fish farming ponds (Pukhri), and commercial market shops. Prevents land fragmentation and complies with MLR &amp; LR Act ceiling and partition guidelines.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1009,13 +1009,13 @@ export default function ManipurLocationClient({ faqs }: Props) {
                         <span>SRO Hub: Mini Secretariat Thoubal &amp; Kakching</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Paddy land estate clauses, SDC Thoubal revenue name change, and SRO Book III filing.
+                        Paddy land succession clauses, SDC Thoubal revenue mutation, and SRO Book III registration.
                       </p>
                     </div>
                   </div>
 
                   <div className="pt-4 mt-4 border-t border-slate-100 flex items-center justify-between">
-                    <span className="text-xs font-bold text-slate-500">Paddy Land &amp; Shop Shops</span>
+                    <span className="text-xs font-bold text-slate-500">Paddy Land &amp; Commercial Shops</span>
                     <Link
                       href="/start"
                       onClick={handleStartDraft}
@@ -1055,7 +1055,7 @@ export default function ManipurLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Dedicated <strong>Will drafting services in Bishnupur and Moirang</strong> for home land, fishery leases, tourism shop ventures near Loktak Lake, and traditional homestead plots. Ensures seamless ownership transfer without family fights or revenue court objections.
+                      Dedicated <strong>Will drafting services in Bishnupur and Moirang</strong> for home land, fishery leases, tourism commercial ventures near Loktak Lake, and traditional homestead plots. Ensures smooth ownership transfer without family fights or revenue court objections.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1064,7 +1064,7 @@ export default function ManipurLocationClient({ faqs }: Props) {
                         <span>SRO Hub: Mini Secretariat Bishnupur</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Patta land check, Loktak shop asset bequeathals, and SRO Book III filing.
+                        Patta land check, Loktak commercial asset bequeathals, and SRO Book III registration.
                       </p>
                     </div>
                   </div>
@@ -1089,7 +1089,7 @@ export default function ManipurLocationClient({ faqs }: Props) {
                     <div className="flex items-center justify-between gap-2">
                       <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-rose-50 text-[#C65378] border border-rose-100">
                         <MapPin className="w-3.5 h-3.5" />
-                        Southern Hill Shop Center
+                        Southern Hill Commercial Center
                       </span>
                       <span className="text-[11px] font-semibold text-slate-500 bg-slate-100 px-2.5 py-1 rounded-lg">
                         SRO Churachandpur (Tuibong)
@@ -1110,7 +1110,7 @@ export default function ManipurLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Full <strong>Will drafting services in Churachandpur</strong> for self-acquired urban assets, town buildings, shop establishments along Tedim Road, and banking portfolios. Balances local customary estate practices with written Will protections for daughters, surviving spouses, and younger sons.
+                      Full <strong>Will drafting services in Churachandpur</strong> for self-acquired urban properties, town buildings, commercial establishments along Tedim Road, and banking portfolios. Balances local customary succession practices with written Will protections for daughters, surviving spouses, and younger sons.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1119,7 +1119,7 @@ export default function ManipurLocationClient({ faqs }: Props) {
                         <span>SRO Hub: DC Office Tuibong, Churachandpur</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Customary law harmonization, self-acquired urban asset bequeathals, and SRO filing.
+                        Customary law harmonization, self-acquired urban asset bequeathals, and SRO registration.
                       </p>
                     </div>
                   </div>
@@ -1165,7 +1165,7 @@ export default function ManipurLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Authoritative <strong>Will drafting services in Ukhrul and Senapati</strong> for self-acquired home homes in town centers, shop fleets, retail stores, and financial savings. Clarifies single asset ownership alongside customary village office principles to secure harmonious family estate.
+                      Trusted <strong>Will drafting services in Ukhrul and Senapati</strong> for self-acquired homes in town centers, commercial fleets, retail stores, and financial savings. Clarifies individual property ownership alongside customary village office principles to secure harmonious family succession.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1174,7 +1174,7 @@ export default function ManipurLocationClient({ faqs }: Props) {
                         <span>SRO Hub: Mini Secretariats Ukhrul &amp; Senapati</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Single asset inventories, Village Office customary alignment, and SRO Book III filing.
+                        Individual asset inventories, Village Authority customary alignment, and SRO Book III registration.
                       </p>
                     </div>
                   </div>
@@ -1203,10 +1203,10 @@ export default function ManipurLocationClient({ faqs }: Props) {
                   <span>PROCEDURAL ROADMAP</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  7. Step-by-Step SOP: Drafting to Filing in Manipur
+                  7. Step-by-Step SOP: Drafting to Registration in Manipur
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Follow this checked 5-stage legal operating step to draft, execute, and register your Will before the SRO in Manipur:
+                  Follow this checked 5-stage legal operating process to draft, execute, and register your Will before the SRO in Manipur:
                 </p>
               </div>
 
@@ -1234,7 +1234,7 @@ export default function ManipurLocationClient({ faqs }: Props) {
                       Lawyer Drafting
                     </h3>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Draft customized legal clauses covering revocation of prior wills, survivorship, executor powers, and minor guardianships.
+                      Draft custom legal clauses covering revocation of prior wills, survivorship, executor powers, and minor guardianships.
                     </p>
                   </div>
                 </div>
@@ -1248,7 +1248,7 @@ export default function ManipurLocationClient({ faqs }: Props) {
                       Valid Signing
                     </h3>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Print on clean white paper and sign each page in the physical presence of two independent non-heir adult witnesses.
+                      Print on clean white paper and sign each page in the physical presence of two independent non-beneficiary adult witnesses.
                     </p>
                   </div>
                 </div>
@@ -1259,10 +1259,10 @@ export default function ManipurLocationClient({ faqs }: Props) {
                       4
                     </span>
                     <h3 className="font-bold text-sm text-slate-900">
-                      SRO Scheduling
+                      SRO Booking
                     </h3>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Schedule your presentation slot with your local Manipur SRO office and pay the nominal legal filing fees.
+                      Schedule your presentation slot with your local Manipur SRO office and pay the small legal registration fees.
                     </p>
                   </div>
                 </div>
@@ -1291,38 +1291,38 @@ export default function ManipurLocationClient({ faqs }: Props) {
                   <span>DOORSTEP REGISTRATION FOR SENIORS</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  8. Section 31 Doorstep SRO Filing for Seniors
+                  8. Section 31 Doorstep SRO Registration for Seniors
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  For elderly, unwell, or bedridden citizens residing in Imphal West, Imphal East, or other districts of Manipur, visiting the registry office in person can be medically difficult. Under <strong>Section 31 of the Filing Act, 1908</strong>, the SRO has legal office to attend a private home or hospital to register a Will.
+                  For elderly, unwell, or bedridden citizens residing in Imphal West, Imphal East, or other districts of Manipur, visiting the registry office in person can be medically difficult. Under <strong>Section 31 of the Registration Act, 1908</strong>, the SRO has legal power to attend a private home or hospital to register a Will.
                 </p>
               </div>
 
               <div className="bg-white rounded-3xl border border-slate-200/90 p-6 md:p-8 shadow-xs space-y-4">
                 <h3 className="font-bold text-base text-slate-900">
-                  How Doorstep SRO Filing Operates in Manipur:
+                  How Doorstep SRO Registration Operates in Manipur:
                 </h3>
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs sm:text-sm text-slate-700">
                   <div className="flex items-start gap-3 p-4 rounded-2xl bg-slate-50 border border-slate-100">
                     <CheckCircle2 className="w-5 h-5 text-emerald-600 shrink-0 mt-0.5" />
                     <div>
-                      <strong className="text-slate-900 block">Doctor Sound Mind Note</strong>
-                      <span className="text-slate-600">A filed MBBS doctor certifies that the senior citizen is of sound Will mind but physically advised against traveling.</span>
+                      <strong className="text-slate-900 block">Doctor Mental Fitness Certificate</strong>
+                      <span className="text-slate-600">A registered MBBS doctor certifies that the senior citizen is of sound Will mind but physically advised against traveling.</span>
                     </div>
                   </div>
 
                   <div className="flex items-start gap-3 p-4 rounded-2xl bg-slate-50 border border-slate-100">
                     <CheckCircle2 className="w-5 h-5 text-emerald-600 shrink-0 mt-0.5" />
                     <div>
-                      <strong className="text-slate-900 block">Commission Form</strong>
-                      <span className="text-slate-600">Our estate legal team prepares and submits the formal Section 31 home visit commission petition before the local SRO.</span>
+                      <strong className="text-slate-900 block">Commission Application</strong>
+                      <span className="text-slate-600">Our estate legal team prepares and submits the formal Section 31 home visit commission petition before the jurisdictional SRO.</span>
                     </div>
                   </div>
 
                   <div className="flex items-start gap-3 p-4 rounded-2xl bg-slate-50 border border-slate-100">
                     <CheckCircle2 className="w-5 h-5 text-emerald-600 shrink-0 mt-0.5" />
                     <div>
-                      <strong className="text-slate-900 block">Nominal Commission Fee</strong>
+                      <strong className="text-slate-900 block">Small Commission Fee</strong>
                       <span className="text-slate-600">The legal government commission fee is paid through the designated treasury challan to schedule the officer visit.</span>
                     </div>
                   </div>
@@ -1331,7 +1331,7 @@ export default function ManipurLocationClient({ faqs }: Props) {
                     <CheckCircle2 className="w-5 h-5 text-emerald-600 shrink-0 mt-0.5" />
                     <div>
                       <strong className="text-slate-900 block">Official Officer Attendance</strong>
-                      <span className="text-slate-600">The SRO visits your residence, verifies the Will maker and witnesses in person, captures signatures, and logs Book III records.</span>
+                      <span className="text-slate-600">The SRO visits your home, verifies the Will maker and witnesses in person, captures signatures, and logs Book III records.</span>
                     </div>
                   </div>
                 </div>
@@ -1349,7 +1349,7 @@ export default function ManipurLocationClient({ faqs }: Props) {
                   9. Paper Checklist for Manipur SRO Offices
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Prepare your papers before scheduling your SRO appointment. You have organized <strong>{checkedCount} of {checklist.length}</strong> required papers:
+                  Prepare your papers before booking your SRO slot. You have organized <strong>{checkedCount} of {checklist.length}</strong> required papers:
                 </p>
               </div>
 
@@ -1394,10 +1394,10 @@ export default function ManipurLocationClient({ faqs }: Props) {
                   <span>PROPERTY DYNAMICS</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  10. Manipur Asset Assets: Valley Pattas &amp; Hill Lands
+                  10. Manipur Property Assets: Valley Pattas &amp; Hill Lands
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Estate steps in Manipur vary significantly depending on whether the asset is valley revenue land, urban shop asset, or hill district holdings:
+                  Succession processes in Manipur vary greatly depending on whether the asset is valley revenue land, urban commercial property, or hill district holdings:
                 </p>
               </div>
 
@@ -1410,7 +1410,7 @@ export default function ManipurLocationClient({ faqs }: Props) {
                     Patta Lands &amp; Ingkhol Plots
                   </h3>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                    Under the MLR &amp; LR Act 1960, single landholders hold Patta rights recorded in the Jamabandi. The Will must accurately state the Dag and Patta numbers. A filed Will enables the SDC to process name change directly on the Loucha Pathap portal.
+                    Under the MLR &amp; LR Act 1960, individual landholders hold Patta rights recorded in the Jamabandi. The Will must accurately state the Dag and Patta numbers. A registered Will enables the SDC to process mutation directly on the Loucha Pathap portal.
                   </p>
                 </div>
 
@@ -1422,19 +1422,19 @@ export default function ManipurLocationClient({ faqs }: Props) {
                     Customary Lands &amp; Town Homes
                   </h3>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                    Family tribal land is governed by customary traditions. For self-acquired town buildings, home plots, and shops in Churachandpur, Ukhrul, or Senapati, a written Will ensures clear transfer to intended heirs without clan fights.
+                    Ancestral tribal land is governed by customary traditions. For self-acquired town buildings, housing plots, and shops in Churachandpur, Ukhrul, or Senapati, a written Will ensures clear transmission to intended heirs without clan fights.
                   </p>
                 </div>
 
                 <div className="bg-white rounded-3xl border border-slate-200/90 p-6 shadow-xs space-y-3">
                   <span className="px-3 py-1 rounded-full bg-emerald-100 text-emerald-800 text-xs font-bold uppercase">
-                    Cash &amp; Digital Assets
+                    Movable &amp; Digital Assets
                   </span>
                   <h3 className="font-bold text-base text-slate-900">
-                    Banks, Demat &amp; Shop Units
+                    Banks, Demat &amp; Commercial Units
                   </h3>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                    Bank accounts with SBI, Punjab National Bank, or Manipur Rural Bank, shop vehicles, gold ornaments, and demat shares require explicit executor powers and residuary clauses to enable swift transfer.
+                    Bank accounts with SBI, Punjab National Bank, or Manipur Rural Bank, commercial vehicles, gold ornaments, and demat shares require explicit executor powers and residuary clauses to enable swift transmission.
                   </p>
                 </div>
               </div>
@@ -1448,10 +1448,10 @@ export default function ManipurLocationClient({ faqs }: Props) {
                   <span>STATUTORY CHARGES</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  11. Manipur SRO Filing Fees &amp; Stamp Duty Schedule
+                  11. Manipur SRO Registration Fees &amp; Stamp Duty Schedule
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Unlike shop sale deeds or gift transfers that incur substantial stamp duties in Manipur, Will Wills are completely exempt from ad-valorem stamp duty. Legal registry fees in Manipur are purely nominal:
+                  Unlike commercial sale deeds or gift transfers that incur large stamp duties in Manipur, Wills are fully exempt from ad-valorem stamp duty. Legal registry fees in Manipur are small:
                 </p>
               </div>
 
@@ -1461,19 +1461,19 @@ export default function ManipurLocationClient({ faqs }: Props) {
                     <tr className="bg-slate-100/80 border-b border-slate-200 text-slate-800">
                       <th className="p-4 font-bold">Fee Component</th>
                       <th className="p-4 font-bold">Legal Amount</th>
-                      <th className="p-4 font-bold">Remittance Office</th>
+                      <th className="p-4 font-bold">Remittance Authority</th>
                     </tr>
                   </thead>
                   <tbody className="divide-y divide-slate-100 text-slate-700">
                     <tr>
                       <td className="p-4 font-semibold">Manipur Stamp Duty on Will</td>
-                      <td className="p-4 text-emerald-700 font-bold">₹0 (Completely Exempt from Ad-Valorem Duty)</td>
+                      <td className="p-4 text-emerald-700 font-bold">₹0 (Fully Exempt from Ad-Valorem Duty)</td>
                       <td className="p-4">Government of Manipur</td>
                     </tr>
                     <tr>
-                      <td className="p-4 font-semibold">SRO Book III Filing Fee</td>
-                      <td className="p-4 font-bold text-[#C65378]">₹100 – ₹200 (Nominal Legal Fee)</td>
-                      <td className="p-4">Manipur Filing Office</td>
+                      <td className="p-4 font-semibold">SRO Book III Registration Fee</td>
+                      <td className="p-4 font-bold text-[#C65378]">₹100 – ₹200 (Small Legal Fee)</td>
+                      <td className="p-4">Manipur Registration Department</td>
                     </tr>
                     <tr>
                       <td className="p-4 font-semibold">Computerized Scanning &amp; Archive Charges</td>
@@ -1495,13 +1495,13 @@ export default function ManipurLocationClient({ faqs }: Props) {
               <div className="space-y-2">
                 <div className="flex items-center gap-2 text-xs font-black uppercase tracking-wider text-[#C65378]">
                   <Award className="w-4 h-4 text-[#C65378]" />
-                  <span>TRANSPARENT PLANS</span>
+                  <span>CLEAR PLANS</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
                   12. Transparent Will Packages &amp; Legal Fees in Manipur
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Choose the legal help package tailored to your family&apos;s estate planning and asset portfolio in Manipur:
+                  Choose the legal help package tailored to your family&apos;s estate planning and property portfolio in Manipur:
                 </p>
               </div>
 
@@ -1516,10 +1516,10 @@ export default function ManipurLocationClient({ faqs }: Props) {
                       Online Will Drafting
                     </h3>
                     <div className="text-3xl font-black text-slate-900">
-                      ₹1,990
+                      ₹2,490
                     </div>
                     <p className="text-xs text-slate-600">
-                      Ideal for single homeowners with Imphal valley Patta land, bank accounts, and vehicles.
+                      Ideal for individual homeowners with Imphal valley Patta land, bank accounts, and vehicles.
                     </p>
                     <ul className="space-y-2.5 text-xs text-slate-700 pt-3 border-t border-slate-100">
                       <li className="flex items-center gap-2">
@@ -1555,7 +1555,7 @@ export default function ManipurLocationClient({ faqs }: Props) {
                       Full
                     </span>
                     <h3 className="font-extrabold text-xl text-slate-900">
-                      Lawyer Talk
+                      Lawyer Consultation
                     </h3>
                     <div className="text-3xl font-black text-slate-900">
                       ₹4,990
@@ -1566,7 +1566,7 @@ export default function ManipurLocationClient({ faqs }: Props) {
                     <ul className="space-y-2.5 text-xs text-slate-700 pt-3 border-t border-slate-100">
                       <li className="flex items-center gap-2">
                         <Check className="w-4 h-4 text-emerald-600 shrink-0" />
-                        <span>Everything in Standard</span>
+                        <span>All of it in Standard</span>
                       </li>
                       <li className="flex items-center gap-2">
                         <Check className="w-4 h-4 text-emerald-600 shrink-0" />
@@ -1597,18 +1597,18 @@ export default function ManipurLocationClient({ faqs }: Props) {
                       Doorstep SRO
                     </span>
                     <h3 className="font-extrabold text-xl text-slate-900">
-                      Complete SRO Filing
+                      Complete SRO Registration
                     </h3>
                     <div className="text-3xl font-black text-slate-900">
                       ₹9,990
                     </div>
                     <p className="text-xs text-slate-600">
-                      End-to-end filing coordination across any Manipur SRO office or home visit.
+                      End-to-end registration support across any Manipur SRO office or home visit.
                     </p>
                     <ul className="space-y-2.5 text-xs text-slate-700 pt-3 border-t border-slate-100">
                       <li className="flex items-center gap-2">
                         <Check className="w-4 h-4 text-emerald-600 shrink-0" />
-                        <span>SRO appointment slot scheduling</span>
+                        <span>SRO slot booking</span>
                       </li>
                       <li className="flex items-center gap-2">
                         <Check className="w-4 h-4 text-emerald-600 shrink-0" />
@@ -1616,7 +1616,7 @@ export default function ManipurLocationClient({ faqs }: Props) {
                       </li>
                       <li className="flex items-center gap-2">
                         <Check className="w-4 h-4 text-emerald-600 shrink-0" />
-                        <span>Section 31 doorstep visit coordination</span>
+                        <span>Section 31 doorstep visit support</span>
                       </li>
                       <li className="flex items-center gap-2">
                         <Check className="w-4 h-4 text-emerald-600 shrink-0" />
@@ -1639,13 +1639,13 @@ export default function ManipurLocationClient({ faqs }: Props) {
               <div className="space-y-2">
                 <div className="flex items-center gap-2 text-xs font-black uppercase tracking-wider text-[#C65378]">
                   <HelpCircle className="w-4 h-4 text-[#C65378]" />
-                  <span>FREQUENTLY ASKED QUESTIONS</span>
+                  <span>OFTEN ASKED QUESTIONS</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
                   13. Frequently Asked Questions: Will Drafting in Manipur
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Clear, authoritative answers to common legal questions regarding Will drafting and asset filing in Manipur:
+                  Clear, trusted answers to common legal questions about Will drafting and property registration in Manipur:
                 </p>
               </div>
 
@@ -1689,7 +1689,7 @@ export default function ManipurLocationClient({ faqs }: Props) {
                   14. Legal References &amp; Manipur Legal Portals
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Our drafting protocols comply strictly with codified Indian statutes and Manipur state land filing frameworks:
+                  Our drafting steps comply strictly with codified Indian statutes and Manipur state land registration rules:
                 </p>
               </div>
 
@@ -1699,16 +1699,16 @@ export default function ManipurLocationClient({ faqs }: Props) {
                     Indian Succession Act 1925
                   </span>
                   <p className="text-xs text-slate-600">
-                    Sections 59, 61, 63, and Section 213 (Non-Presidency Town Probate Exemption).
+                    Sections 59, 61, and 63. Section 213, the old probate rule, was removed in December 2025.
                   </p>
                 </div>
 
                 <div className="bg-white rounded-2xl border border-slate-200/80 p-5 space-y-1.5 shadow-xs">
                   <span className="font-bold text-xs text-slate-900 block">
-                    Filing Act 1908
+                    Registration Act 1908
                   </span>
                   <p className="text-xs text-slate-600">
-                    Section 18(e) (A Choice Filing) and Section 31 (Special Commission Home Visit).
+                    Section 18(e) (Optional Registration) and Section 31 (Special Commission Home Visit).
                   </p>
                 </div>
 
@@ -1717,7 +1717,7 @@ export default function ManipurLocationClient({ faqs }: Props) {
                     MLR &amp; LR Act 1960
                   </span>
                   <p className="text-xs text-slate-600">
-                    Section 158 (Tribal land transfer restrictions) and Sub-Deputy Collector Jamabandi name change.
+                    Section 158 (Tribal land transfer restrictions) and Sub-Deputy Collector Jamabandi mutation.
                   </p>
                 </div>
 
@@ -1735,10 +1735,10 @@ export default function ManipurLocationClient({ faqs }: Props) {
             {/* BOTTOM CONVERSION CTA BANNER */}
             <section className="rounded-3xl bg-gradient-to-br from-[#172228] to-[#212F35] text-white p-8 sm:p-12 text-center space-y-5 shadow-xl">
               <h3 className="text-2xl sm:text-3xl md:text-4xl font-extrabold text-white">
-                Protect Your Manipur Assets &amp; Family Legacy
+                Protect Your Manipur Properties &amp; Family Legacy
               </h3>
               <p className="text-sm sm:text-base text-slate-200 max-w-2xl mx-auto leading-relaxed">
-                Do not leave your hard-earned Manipur Patta land, family homesteads, or shop savings to office confusion. Draft a legally binding Will online today or consult our senior lawyers.
+                Do not leave your hard-earned Manipur Patta land, family homesteads, or commercial savings to office confusion. Draft a binding Will online today or consult our senior lawyers.
               </p>
               <div className="pt-3 flex flex-col sm:flex-row items-center justify-center gap-4">
                 <a
@@ -1752,7 +1752,7 @@ export default function ManipurLocationClient({ faqs }: Props) {
                   href="/contact"
                   className="w-full sm:w-auto px-6 py-3.5 rounded-full bg-white/10 text-white font-bold text-sm sm:text-base hover:bg-white/20 transition-all border border-white/20"
                 >
-                  Book Lawyer Talk
+                  Book Lawyer Consultation
                 </a>
               </div>
             </section>
@@ -1798,7 +1798,7 @@ export default function ManipurLocationClient({ faqs }: Props) {
           >
             <div className="flex items-center justify-between pb-3 border-b border-slate-200">
               <span className="font-bold text-sm text-slate-900">
-                Visual Blueprint: Manipur Will Drafting &amp; Asset Estate Framework
+                Visual Blueprint: Manipur Will Drafting &amp; Property Succession Framework
               </span>
               <button
                 onClick={() => setShowHighResModal(false)}
@@ -1817,7 +1817,7 @@ export default function ManipurLocationClient({ faqs }: Props) {
               />
             </div>
             <div className="pt-3 flex items-center justify-between text-xs text-slate-500">
-              <span>Manipur SRO Filed &amp; Loucha Pathap Name Change Compliant</span>
+              <span>Manipur SRO Registered &amp; Loucha Pathap Mutation Compliant</span>
               <a
                 href="/start"
                 onClick={(e) => {

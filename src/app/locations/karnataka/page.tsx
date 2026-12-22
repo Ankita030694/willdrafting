@@ -11,7 +11,7 @@ export const metadata: Metadata = {
     absolute: "Will Drafting in Karnataka: Expert Online Will Services",
   },
   description:
-    "Create a legally binding Will in Karnataka. Get Kaveri 2.0 registration guidance, tech estate planning, and agricultural land succession.",
+    "Create a binding Will in Karnataka. Get Kaveri 2.0 registration guidance, tech estate planning, and agricultural land succession.",
   keywords: [
     "will drafting in karnataka",
     "will registration kaveri 2.0",
@@ -43,7 +43,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Will Drafting in Karnataka: Expert Online Will Services",
     description:
-      "Create a legally binding Will in Karnataka. Get Kaveri 2.0 registration guidance, tech estate planning, and agricultural land succession.",
+      "Create a binding Will in Karnataka. Get Kaveri 2.0 registration guidance, tech estate planning, and agricultural land succession.",
     url: "https://www.willdrafting.in/locations/karnataka",
     siteName: "WillDrafting.in",
     locale: "en_IN",
@@ -61,7 +61,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Will Drafting in Karnataka: Expert Online Will Services",
     description:
-      "Create a legally binding Will in Karnataka. Get Kaveri 2.0 registration guidance, tech estate planning, and agricultural land succession.",
+      "Create a binding Will in Karnataka. Get Kaveri 2.0 registration guidance, tech estate planning, and agricultural land succession.",
     images: ["https://www.willdrafting.in/images/will-drafting-in-karnataka-og.jpg"],
   },
   robots: {
@@ -76,19 +76,19 @@ export const metadata: Metadata = {
 const KARNATAKA_FAQS = [
   {
     q: "Is Will registration mandatory in Karnataka?",
-    a: "No. Under Section 18(e) of the Registration Act, 1908, registering a Will is optional in Karnataka. An unregistered Will executed on plain paper and signed before two independent witnesses is legally valid. However, registering your Will at a Karnataka Sub-Registrar Office via the Kaveri 2.0 portal places the document into permanent Book III government custody. This provides conclusive proof of genuine execution and prevents property disputes during BBMP e-Khata or Bhoomi land transfers.",
+    a: "No. Under Section 18(e) of the Registration Act, 1908, registering a Will is optional in Karnataka. An unregistered Will executed on plain paper and signed before two neutral witnesses is valid. Still, registering your Will at a Karnataka Sub-Registrar Office via the Kaveri 2.0 portal places the document into permanent Book III government custody. This provides conclusive proof of genuine execution and prevents property disputes during BBMP e-Khata or Bhoomi land transfers.",
   },
   {
     q: "Is court probate required for a Will in Karnataka under High Court rules?",
-    a: "No. Under Section 213 read with Section 57 of the Indian Succession Act, 1925, probate is mandatory solely in the historical presidency towns of Mumbai, Kolkata, and Chennai. Karnataka is a non-presidency jurisdiction. The High Court of Karnataka has settled that probate is non-mandatory for Indian citizens (including Hindus, Sikhs, Jains, Buddhists, Christians, and Muslims), allowing direct property transfer with a registered Will.",
+    a: "No. Probate is no longer mandatory anywhere in India. The Repealing and Amending Act, 2025 removed Section 213, the old rule for Mumbai, Kolkata, and Chennai. The High Court of Karnataka has settled that probate is non-mandatory for Indian citizens (including Hindus, Sikhs, Jains, Buddhists, Christians, and Muslims), allowing direct property transfer with a registered Will.",
   },
   {
-    q: "What is the official government fee to register a Will in Karnataka?",
-    a: "Wills are 100% exempt from stamp duty across Karnataka under the Karnataka Stamp Act, 1957. At Karnataka Sub-Registrar offices, testators pay only a flat statutory registration fee of ₹200 plus nominal scanning charges of approximately ₹200 generated through KII-challan on Kaveri 2.0. There is zero percentage-based property market value duty.",
+    q: "What is the government fee to register a Will in Karnataka?",
+    a: "Wills are 100% exempt from stamp duty across Karnataka under the Karnataka Stamp Act, 1957. At Karnataka Sub-Registrar offices, testators pay only a flat statutory registration fee of ₹200 plus small scanning charges of about ₹200 generated through KII-challan on Kaveri 2.0. There is zero percentage-based property market value duty.",
   },
   {
-    q: "How do IT professionals and founders bequeath tech equity and ESOPs in Karnataka?",
-    a: "Karnataka is India's tech hub where estates frequently feature unvested and vested ESOPs, US tech stocks (RSUs via global brokerage portals), demat equity portfolios, startup equity, and crypto wallets. Our estate lawyers draft precise testamentary succession clauses that address corporate vesting schedules, power-of-attorney protocols, and nominee harmonization.",
+    q: "How do IT professionals and founders leave tech equity and ESOPs in Karnataka?",
+    a: "Karnataka is India's tech hub where estates often feature unvested and vested ESOPs, US tech stocks (RSUs via global brokerage portals), demat equity holdings, startup equity, and crypto wallets. Our estate lawyers draft precise testamentary succession clauses that address corporate vesting schedules, power-of-attorney steps, and nominee harmonization.",
   },
   {
     q: "How does a registered Will help with BBMP e-Khata ('A' Khata and 'B' Khata) mutation?",
@@ -99,20 +99,20 @@ const KARNATAKA_FAQS = [
     a: "Agricultural farmland across Karnataka is governed by the Karnataka Land Revenue Act, 1964 and Karnataka Land Reforms Act, 1961. Following the testator's demise, the beneficiary submits the registered Will and death certificate to the jurisdictional Village Accountant and Revenue Inspector to update RTC / Pahani records via the online Bhoomi portal (bhoomi.karnataka.gov.in).",
   },
   {
-    q: "How do I book an SRO appointment on the Kaveri 2.0 portal in Karnataka?",
+    q: "How do I book an SRO slot on the Kaveri 2.0 portal in Karnataka?",
     a: "Appointments are scheduled online through the Department of Stamps and Registration Karnataka portal (kaveri.karnataka.gov.in). Users log in, enter testator and witness KYC details, generate the KII-challan for the ₹200 registration fee, upload the draft Will copy, and select their preferred date and time slot at the relevant Sub-Registrar Office.",
   },
   {
-    q: "Can senior citizens in Karnataka register a Will from home under Section 31?",
-    a: "Yes. Under Section 31 of the Registration Act, 1908, senior citizens, bedridden individuals, or persons with medical mobility restrictions can request a doorstep commissioner visit. A registered MBBS doctor certifies inability to travel to the registry, and the Sub-Registrar visits your home with portable biometric hardware.",
+    q: "Can seniors in Karnataka register a Will from home under Section 31?",
+    a: "Yes. Under Section 31 of the Registration Act, 1908, seniors, bedridden people, or persons with medical mobility restrictions can request a doorstep commissioner visit. A registered MBBS doctor certifies inability to travel to the registry, and the Sub-Registrar visits your home with portable biometric hardware.",
   },
   {
     q: "Who can serve as valid attesting witnesses at Karnataka Sub-Registrar offices?",
-    a: "Any two adult individuals of sound mind holding valid Aadhaar cards or government photo IDs can act as witnesses. Under Section 67 of the Indian Succession Act, witnesses must not be beneficiaries receiving any property or bequest under the Will. Family doctors, trusted colleagues, or family friends are ideal.",
+    a: "Any two adult people of sound mind holding valid Aadhaar cards or government photo IDs can act as witnesses. Under Section 67 of the Indian Succession Act, witnesses must not be beneficiaries receiving any property or bequest under the Will. Family doctors, trusted colleagues, or family friends are ideal.",
   },
   {
     q: "Can Non-Resident Indians (NRIs) make a Will for properties located across Karnataka?",
-    a: "Yes. Many NRIs residing across the USA, UK, UAE, Singapore, and Europe own residential flats and plots in Bengaluru, Mysuru, and Mangaluru. NRIs can draft a comprehensive Will online, execute it before two witnesses abroad, and have it notarized or apostilled, or complete Book III SRO registration during an India visit.",
+    a: "Yes. Many NRIs residing across the USA, UK, UAE, Singapore, and Europe own residential flats and plots in Bengaluru, Mysuru, and Mangaluru. NRIs can draft a full Will online, execute it before two witnesses abroad, and have it notarized or apostilled, or complete Book III SRO registration during an India visit.",
   },
 ];
 
@@ -141,7 +141,7 @@ export default function KarnatakaLocationPage() {
         url: canonicalUrl,
         name: "Will Drafting in Karnataka: Expert Online Will Services",
         description:
-          "Create a legally binding Will in Karnataka. Get Kaveri 2.0 filing guidance, tech estate planning, and farm land estate.",
+          "Create a binding Will in Karnataka. Get Kaveri 2.0 filing guidance, tech estate planning, and farm land succession.",
         isPartOf: {
           "@type": "WebSite",
           "@id": "https://www.willdrafting.in/#website",
@@ -188,7 +188,7 @@ export default function KarnatakaLocationPage() {
         "@id": `${canonicalUrl}#legalservice`,
         name: "WillDrafting Karnataka - Estate Planning & Kaveri 2.0 Registration",
         description:
-          "Professional Will drafting, lawyer check, Kaveri 2.0 online slot booking, and doorstep signing support across Bengaluru, Mysuru.",
+          "Expert Will drafting, lawyer check, Kaveri 2.0 online slot booking, and doorstep signing support across Bengaluru, Mysuru.",
         url: canonicalUrl,
         image: imageUrl,
         email: "hello@willdrafting.in",
@@ -213,14 +213,14 @@ export default function KarnatakaLocationPage() {
           { "@type": "City", name: "Shivamogga" },
           { "@type": "City", name: "Davanagere" },
         ],
-        priceRange: "₹1,990 - ₹9,990",
+        priceRange: "₹2,490 - ₹9,990",
         hasOfferCatalog: {
           "@type": "OfferCatalog",
           name: "Karnataka Will Drafting & Registration Services",
           itemListElement: [
             {
               "@type": "Offer",
-              price: "1990",
+              price: "2490",
               priceCurrency: "INR",
               itemOffered: {
                 "@type": "Service",
@@ -260,13 +260,13 @@ export default function KarnatakaLocationPage() {
             "@type": "HowToStep",
             position: 1,
             name: "Compile Asset Inventory and Successors",
-            text: "List your Karnataka real estate including BBMP flats, BDA plots, tech company ESOPs, and Bhoomi farm lands. Designate heirs and an executor.",
+            text: "List your Karnataka real estate including BBMP flats, BDA plots, tech company ESOPs, and Bhoomi farm lands. Designate beneficiaries and an executor.",
           },
           {
             "@type": "HowToStep",
             position: 2,
             name: "Draft Customized Legal Clauses",
-            text: "Draft your Will using checked legal clauses for clear asset split, tech equity estate, survivorship, guardian appointments, and revocation of prior wills.",
+            text: "Draft your Will using checked legal clauses for clear asset split, tech equity inheritance, survivorship, guardian appointments, and revocation of prior wills.",
           },
           {
             "@type": "HowToStep",
@@ -278,7 +278,7 @@ export default function KarnatakaLocationPage() {
             "@type": "HowToStep",
             position: 4,
             name: "Book Kaveri 2.0 SRO Slot Online",
-            text: "Schedule your filing appointment on the Kaveri 2.0 portal for your relevant Karnataka SRO and pay the nominal ₹200 filing fee via KII-challan.",
+            text: "Book your filing appointment on the Kaveri 2.0 portal for your relevant Karnataka SRO and pay the small ₹200 filing fee via KII-challan.",
           },
           {
             "@type": "HowToStep",

@@ -162,13 +162,13 @@ const INITIAL_CHECKLIST = [
   {
     id: "item-3",
     label: "Two Independent Adult Witnesses with Aadhaar",
-    detail: "Witnesses must carry original photo IDs and must not be heirs receiving asset in the Will.",
+    detail: "Witnesses must carry original photo IDs and must not be beneficiaries receiving property in the Will.",
     checked: true,
   },
   {
     id: "item-4",
-    label: "Doctor Sound Mind Note (For Seniors)",
-    detail: "Signed by an MBBS doctor. Confirms sound mental capacity and protects against future probate fights.",
+    label: "Doctor Mental Fitness Certificate (For Seniors)",
+    detail: "Signed by an MBBS doctor. Confirms sound mental capacity and protects against future probate challenges.",
     checked: false,
   },
   {
@@ -179,8 +179,8 @@ const INITIAL_CHECKLIST = [
   },
   {
     id: "item-6",
-    label: "Chennai Asset Papers (Patta / GCC Tax / Deeds)",
-    detail: "Copies of filed parent deeds, Patta/Chitta, and latest Greater Chennai City Board asset tax receipts.",
+    label: "Chennai Property Documents (Patta / GCC Tax / Deeds)",
+    detail: "Copies of registered parent deeds, Patta/Chitta, and latest Greater Chennai Corporation property tax receipts.",
     checked: false,
   },
   {
@@ -284,7 +284,7 @@ export default function ChennaiLocationClient({ faqs }: Props) {
 
               <p className="text-base sm:text-lg text-slate-200 leading-relaxed font-normal max-w-2xl">
                 Draft a legally valid Will for your Chennai flats, CMDA plots, and bank investments.
-                Get expert Madras High Court probate guidance, TNREGINET online filing help, and doorstep signing for senior citizens.
+                Get expert Madras High Court probate guidance, TNREGINET online registration help, and doorstep signing for senior citizens.
               </p>
 
               <div className="pt-2 flex flex-col sm:flex-row items-stretch sm:items-center gap-4">
@@ -372,7 +372,7 @@ export default function ChennaiLocationClient({ faqs }: Props) {
             {/* Stat 3 */}
             <div className="bg-white/70 sm:bg-transparent rounded-xl sm:rounded-none p-2.5 sm:p-3 border border-[#172228]/10 sm:border-0 md:border-l md:border-[#172228]/10 shadow-2xs sm:shadow-none flex flex-col items-center justify-center">
               <span className="block text-sm min-[390px]:text-base sm:text-xl lg:text-2xl font-extrabold text-[#172228] tracking-tight leading-tight whitespace-nowrap">
-                Section 213 ISA
+                Probate Now Optional
               </span>
               <span className="text-[9px] min-[390px]:text-[10px] sm:text-xs font-bold uppercase tracking-wider text-[#55636D] mt-1 leading-tight">
                 Madras HC Probate Guidance
@@ -527,7 +527,7 @@ export default function ChennaiLocationClient({ faqs }: Props) {
                       <span>Madras HC Probate Rule</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Chennai is a presidency town. Under Section 213 of the Indian Succession Act, probate is needed for Wills signed within Chennai or covering Chennai land and flats.
+                      Probate is no longer mandatory in Chennai. Parliament removed Section 213 in December 2025. Heirs may still seek probate when a Will is disputed, or when a bank or buyer asks for it.
                     </p>
                   </div>
 
@@ -544,10 +544,10 @@ export default function ChennaiLocationClient({ faqs }: Props) {
                   <div className="p-4 rounded-2xl bg-slate-50/70 border border-slate-100 space-y-1.5">
                     <div className="flex items-center gap-2 font-bold text-sm text-slate-900">
                       <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0" />
-                      <span>Greater Chennai City Board Name Change</span>
+                      <span>Greater Chennai Corporation Mutation</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      A filed Will accelerates asset tax name change with Greater Chennai City Board (GCC) and Patta transfer through Tamil Nadu e-Sevai centers.
+                      A registered Will accelerates property tax name change with Greater Chennai Corporation (GCC) and Patta transfer through Tamil Nadu e-Sevai centers.
                     </p>
                   </div>
 
@@ -557,7 +557,7 @@ export default function ChennaiLocationClient({ faqs }: Props) {
                       <span>Section 31 Doorstep Service</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Senior citizens in Mylapore, Adyar, and Anna Nagar can request a SRO home visit with an MBBS doctor fitness paper under Section 31.
+                      Senior citizens in Mylapore, Adyar, and Anna Nagar can request a SRO home visit with an MBBS doctor fitness certificate under Section 31.
                     </p>
                   </div>
                 </div>
@@ -573,11 +573,11 @@ export default function ChennaiLocationClient({ faqs }: Props) {
                 </div>
                 {/* H2: Exactly 50 characters */}
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  1. Legal Framework: Chennai Estate &amp; ISA Rules
+                  1. Legal Framework: Chennai Succession &amp; ISA Rules
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Estate planning in Chennai operates under central and state statutes.
-                  Every Will paper must satisfy the Indian Succession Act, 1925 and Tamil Nadu Filing Rules.
+                  Succession planning in Chennai operates under central and state statutes.
+                  Every testamentary document must satisfy the Indian Succession Act, 1925 and Tamil Nadu Registration Rules.
                 </p>
               </div>
 
@@ -590,7 +590,7 @@ export default function ChennaiLocationClient({ faqs }: Props) {
                     Sound Mind &amp; Capacity
                   </h3>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    Under Section 59 of the Indian Succession Act, any person of sound mind who is not a minor may dispose of asset by Will. For senior citizens, getting a medical fitness paper from an MBBS practitioner validates sound mind against future fights.
+                    Under Section 59 of the Indian Succession Act, any person of sound mind who is not a minor may dispose of property by Will. For senior citizens, getting a medical fitness certificate from an MBBS practitioner validates sound mind against future challenges.
                   </p>
                 </div>
 
@@ -602,7 +602,7 @@ export default function ChennaiLocationClient({ faqs }: Props) {
                     Two Independent Witnesses
                   </h3>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    Section 63(c) requires the Will maker to sign in the presence of at least two adult witnesses. Under Section 67, heirs and their spouses cannot be witnesses. Choosing independent friends, doctors, or neighbours ensures complete legal validity.
+                    Section 63(c) requires the Will maker to sign in the presence of at least two adult witnesses. Under Section 67, beneficiaries and their spouses cannot be witnesses. Choosing independent friends, doctors, or neighbours ensures complete legal validity.
                   </p>
                 </div>
 
@@ -614,7 +614,7 @@ export default function ChennaiLocationClient({ faqs }: Props) {
                     Executor Appointment
                   </h3>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    Appointing an executor is essential in Chennai because probate is needed under Section 213. The executor petitions the Madras High Court or City Civil Court to secure probate and oversee the legal split of your assets.
+                    Appoint an executor in your Chennai Will. The executor collects your assets, pays dues, and hands over each gift. If anyone disputes the Will, the executor can still seek probate from the Madras High Court or City Civil Court.
                   </p>
                 </div>
               </div>
@@ -629,11 +629,11 @@ export default function ChennaiLocationClient({ faqs }: Props) {
                 </div>
                 {/* H2: Exactly 51 characters */}
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  2. Filing Rules: A Choice vs SRO Filing
+                  2. Registration Rules: Optional vs SRO Registration
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Under Section 18(e) of the Filing Act, 1908, registering a Will is a choice in Tamil Nadu.
-                  However, filing before the SRO offers decisive proof advantages in Chennai courts and city bodies.
+                  Under Section 18(e) of the Registration Act, 1908, registering a Will is optional in Tamil Nadu.
+                  However, registration before the SRO offers decisive legal advantages in Chennai courts and municipal bodies.
                 </p>
               </div>
 
@@ -642,15 +642,15 @@ export default function ChennaiLocationClient({ faqs }: Props) {
                   <thead>
                     <tr className="bg-slate-100/80 border-b border-slate-200 text-slate-800">
                       <th className="p-4 font-bold">Key Legal Parameter</th>
-                      <th className="p-4 font-bold">Plain Will</th>
-                      <th className="p-4 font-bold text-[#C65378]">Filed Will (TNREGINET Book III)</th>
+                      <th className="p-4 font-bold">Unregistered Will</th>
+                      <th className="p-4 font-bold text-[#C65378]">Registered Will (TNREGINET Book III)</th>
                     </tr>
                   </thead>
                   <tbody className="divide-y divide-slate-100 text-slate-700">
                     <tr>
                       <td className="p-4 font-semibold text-slate-900">Legal Validity</td>
                       <td className="p-4">Legally valid if signed before 2 witnesses</td>
-                      <td className="p-4 text-emerald-700 font-bold">Valid with high proof presumption</td>
+                      <td className="p-4 text-emerald-700 font-bold">Valid with high legal presumption</td>
                     </tr>
                     <tr>
                       <td className="p-4 font-semibold text-slate-900">Tampering &amp; Loss Risk</td>
@@ -658,9 +658,9 @@ export default function ChennaiLocationClient({ faqs }: Props) {
                       <td className="p-4 text-emerald-700 font-bold">Zero: Safely archived in SRO Book III records</td>
                     </tr>
                     <tr>
-                      <td className="p-4 font-semibold text-slate-900">Patta &amp; GCC Name Change</td>
+                      <td className="p-4 font-semibold text-slate-900">Patta &amp; GCC Mutation</td>
                       <td className="p-4">Requires detailed inquiry and survivor consents</td>
-                      <td className="p-4 text-emerald-700 font-bold">Fast-track name name change with GCC and e-Sevai</td>
+                      <td className="p-4 text-emerald-700 font-bold">Fast-track name mutation with GCC and e-Sevai</td>
                     </tr>
                     <tr>
                       <td className="p-4 font-semibold text-slate-900">Madras HC Probate</td>
@@ -668,7 +668,7 @@ export default function ChennaiLocationClient({ faqs }: Props) {
                       <td className="p-4 text-emerald-700 font-bold">Biometrics and officer check simplify probate</td>
                     </tr>
                     <tr>
-                      <td className="p-4 font-semibold text-slate-900">Bank &amp; Demat Transfer</td>
+                      <td className="p-4 font-semibold text-slate-900">Bank &amp; Demat Transmission</td>
                       <td className="p-4">Banks often demand indemnity bonds or court orders</td>
                       <td className="p-4 text-emerald-700 font-bold">Accepted smoothly by Chennai bank branches</td>
                     </tr>
@@ -682,15 +682,15 @@ export default function ChennaiLocationClient({ faqs }: Props) {
               <div className="space-y-2">
                 <div className="flex items-center gap-2 text-xs font-black uppercase tracking-wider text-[#C65378]">
                   <Landmark className="w-4 h-4 text-[#C65378]" />
-                  <span>SECTION 213 COMPLIANCE</span>
+                  <span>Probate Now Optional</span>
                 </div>
                 {/* H2: Exactly 52 characters */}
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  3. Madras High Court: Needed Probate Area
+                  3. Madras High Court: Is Probate Still Needed?
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Chennai holds a distinct legal status in Indian succession law.
-                  Along with Mumbai and Kolkata, Chennai was one of the historical presidency towns established by Royal Charter.
+                  The law on this changed in December 2025.
+                  Until then, Chennai was one of three cities, with Mumbai and Kolkata, where most Wills needed probate.
                 </p>
               </div>
 
@@ -699,13 +699,13 @@ export default function ChennaiLocationClient({ faqs }: Props) {
                   <div className="p-4 rounded-2xl bg-amber-50 border border-amber-200 text-amber-900 text-xs leading-relaxed space-y-2 md:w-1/2">
                     <div className="flex items-center gap-2 font-bold text-sm text-amber-900">
                       <AlertTriangle className="w-4 h-4 text-amber-600 shrink-0" />
-                      <span>Section 213 Indian Succession Act Applies</span>
+                      <span>Section 213 Was Removed in December 2025</span>
                     </div>
                     <p>
-                      Section 213(1) establishes that no right as executor or legatee can be established in any court unless probate or letters of management have been granted.
+                      The Repealing and Amending Act, 2025 removed Section 213 of the Indian Succession Act. An heir or executor can now rely on a valid Will without getting probate first.
                     </p>
                     <p>
-                      By virtue of Section 57(a) and 57(b), this rule compulsorily applies to Hindu, Buddhist, Sikh, and Jain Wills made within the Ordinary Original Civil Area of the Madras High Court, or involving land and flats situated within Chennai city limits.
+                      You can still apply for probate by choice. It helps when heirs disagree, or when a bank or buyer wants a court order. If the person died before 20 December 2025, ask a lawyer first, as the old rule may still matter.
                     </p>
                   </div>
 
@@ -715,17 +715,17 @@ export default function ChennaiLocationClient({ faqs }: Props) {
                       <span>Chennai vs Rest of Tamil Nadu</span>
                     </div>
                     <p>
-                      For Wills made outside Chennai concerning assets outside Chennai limits (such as Coimbatore, Madurai, Trichy, or Salem), probate is <strong>not needed</strong> unless contested.
+                      The same rule now applies to assets in Chennai, Coimbatore, Madurai, Trichy, and Salem. Probate is <strong>not mandatory</strong> unless the Will is contested.
                     </p>
                     <p>
-                      However, if a resident in Coimbatore executes a Will bequeathing an apartment in Mylapore or Anna Nagar, that Will <strong>must be probated</strong> in Chennai courts to set up clean title.
+                      A Coimbatore resident can leave an apartment in Mylapore or Anna Nagar by Will. The heir no longer <strong>has to get probate</strong> in Chennai courts first.
                     </p>
                   </div>
                 </div>
 
                 <div className="pt-4 border-t border-slate-100 flex flex-col sm:flex-row items-center justify-between gap-4">
                   <p className="text-xs text-slate-600">
-                    Need to verify whether your asset falls under needed Madras High Court probate area?
+                    Not sure if probate would help with your Madras High Court area assets?
                   </p>
                   <div className="flex items-center gap-3">
                     <Link
@@ -759,8 +759,8 @@ export default function ChennaiLocationClient({ faqs }: Props) {
                   4. Chennai SRO Offices: SRO Directory
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Chennai filing is administered across Chennai Central, Chennai South, and Chennai North zones.
-                  Under Section 32 of the Filing Act, your Will can be filed at the SRO office where the Will maker resides, or where any real estate is situated.
+                  Chennai registration is administered across Chennai Central, Chennai South, and Chennai North zones.
+                  Under Section 32 of the Registration Act, your Will can be registered at the SRO office where the Will maker resides, or where any real estate is situated.
                 </p>
               </div>
 
@@ -865,7 +865,7 @@ export default function ChennaiLocationClient({ faqs }: Props) {
                   5. Area-Wise Will Drafting Services Across Chennai GCC
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Looking for legally checked <strong>Will drafting services in Mylapore, Anna Nagar, Adyar, or OMR</strong>? Our network of High Court lawyers and estate experts provides home visits and SRO support throughout the Greater Chennai City Board area:
+                  Looking for legally checked <strong>Will drafting services in Mylapore, Anna Nagar, Adyar, or OMR</strong>? Our network of High Court lawyers and succession experts provides home visits and SRO support throughout the Greater Chennai Corporation area:
                 </p>
               </div>
 
@@ -895,7 +895,7 @@ export default function ChennaiLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Looking for professional <strong>Will drafting services in Mylapore &amp; Mandaveli</strong>? Family family homes, traditional agraharams, and undivided family assets in Mylapore and Mandaveli require meticulous boundary definitions, life interest bequests for surviving spouses, and Madras High Court probate structuring.
+                      Looking for professional <strong>Will drafting services in Mylapore &amp; Mandaveli</strong>? Ancestral family homes, traditional agraharams, and undivided family properties in Mylapore and Mandaveli require meticulous boundary definitions, life interest bequests for surviving spouses, and Madras High Court probate structuring.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -910,7 +910,7 @@ export default function ChennaiLocationClient({ faqs }: Props) {
                   </div>
 
                   <div className="pt-4 mt-4 border-t border-slate-100 flex items-center justify-between">
-                    <span className="text-xs font-bold text-slate-500">Needed Probate · ₹0 Stamp Duty</span>
+                    <span className="text-xs font-bold text-slate-500">Probate Optional · ₹0 Stamp Duty</span>
                     <Link
                       href="/start"
                       onClick={handleStartDraft}
@@ -929,7 +929,7 @@ export default function ChennaiLocationClient({ faqs }: Props) {
                     <div className="flex items-center justify-between gap-2">
                       <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-rose-50 text-[#C65378] border border-rose-100">
                         <MapPin className="w-3.5 h-3.5" />
-                        Elite Suburbs &amp; Shop Hubs
+                        Elite Suburbs &amp; Commercial Hubs
                       </span>
                       <span className="text-[11px] font-semibold text-slate-500 bg-slate-100 px-2.5 py-1 rounded-lg">
                         SRO Central / Triplicane
@@ -948,7 +948,7 @@ export default function ChennaiLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Get specialized <strong>Will drafting services in Alwarpet &amp; George Town</strong>. Covers wholesale shop trading units and family godowns in George Town alongside elite home apartments in Alwarpet. Precision drafting handles shop lease rentals, business estate, and joint family split records.
+                      Get specialized <strong>Will drafting services in Alwarpet &amp; George Town</strong>. Covers wholesale commercial trading units and ancestral godowns in George Town alongside elite apartments in Alwarpet. Precision drafting handles commercial lease rentals, business succession, and coparcenary partition records.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -957,13 +957,13 @@ export default function ChennaiLocationClient({ faqs }: Props) {
                         <span>SRO Hub: 182 Bharathi Salai, Royapettah (SRO Central Chennai)</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Full help for high-value business estate wills, bank locker inventory bequests, and TNREGINET Book-III filing.
+                        Full help for high-value business succession wills, bank locker inventory bequests, and TNREGINET Book-III registration.
                       </p>
                     </div>
                   </div>
 
                   <div className="pt-4 mt-4 border-t border-slate-100 flex items-center justify-between">
-                    <span className="text-xs font-bold text-slate-500">Shop Assets · High Court Probate</span>
+                    <span className="text-xs font-bold text-slate-500">Commercial Assets · High Court Probate</span>
                     <Link
                       href="/start"
                       onClick={handleStartDraft}
@@ -1001,7 +1001,7 @@ export default function ChennaiLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Opt for premier <strong>Will drafting services in Anna Nagar &amp; Kilpauk</strong>. Prime home plots, multi-floor builder homes, and shop establishments in Anna Nagar and Kilpauk require precise asset allocation, CMDA layout specifications, and legal child care clauses for minor children.
+                      Opt for premier <strong>Will drafting services in Anna Nagar &amp; Kilpauk</strong>. Prime housing plots, multi-floor builder homes, and commercial establishments in Anna Nagar and Kilpauk require precise asset allocation, CMDA layout specifications, and legal guardianship clauses for minor children.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1010,13 +1010,13 @@ export default function ChennaiLocationClient({ faqs }: Props) {
                         <span>SRO Hub: W-Block, 3rd Main Road, Anna Nagar West (SRO Anna Nagar)</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Lawyer talk, token scheduling on tnreginet.gov.in, and Greater Chennai City Board (GCC) asset tax name change guidance.
+                        Lawyer consultation, token scheduling on tnreginet.gov.in, and Greater Chennai Corporation (GCC) property tax mutation guidance.
                       </p>
                     </div>
                   </div>
 
                   <div className="pt-4 mt-4 border-t border-slate-100 flex items-center justify-between">
-                    <span className="text-xs font-bold text-slate-500">CMDA Plots · Minor Child Care</span>
+                    <span className="text-xs font-bold text-slate-500">CMDA Plots · Minor Guardianship</span>
                     <Link
                       href="/start"
                       onClick={handleStartDraft}
@@ -1063,7 +1063,7 @@ export default function ChennaiLocationClient({ faqs }: Props) {
                         <span>SRO Hub: 4th Cross Street, Gandhi Nagar (SRO Adyar)</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Doorstep lawyer talk for elderly residents, dual-witness coordination, and coastal asset estate planning.
+                        Doorstep lawyer consultation for elderly residents, dual-witness coordination, and coastal property succession planning.
                       </p>
                     </div>
                   </div>
@@ -1116,7 +1116,7 @@ export default function ChennaiLocationClient({ faqs }: Props) {
                         <span>SRO Hub: Rajiv Gandhi Salai (OMR), Sholinganallur</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Online talk, remote witness scheduling, and cross-border tech asset estate planning for software professionals.
+                        Online consultation, remote witness scheduling, and cross-border tech asset succession planning for software professionals.
                       </p>
                     </div>
                   </div>
@@ -1160,16 +1160,16 @@ export default function ChennaiLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Protect your family assets with <strong>Will drafting services in T. Nagar &amp; Nungambakkam</strong>. Traditional family estates, shop showrooms near Panagal Park, and multi-generational family flats in T. Nagar and Nungambakkam. Clear Will shares among siblings to prevent costly family title fights.
+                      Protect your family assets with <strong>Will drafting services in T. Nagar &amp; Nungambakkam</strong>. Traditional family estates, commercial showrooms near Panagal Park, and multi-generational family flats in T. Nagar and Nungambakkam. Clear testamentary shares among siblings to prevent costly family title disputes.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
                       <div className="flex items-center gap-2 font-bold text-slate-900">
                         <Building className="w-3.5 h-3.5 text-[#C65378]" />
-                        <span>SRO Hub: Integrated Filing Complex, 571 Anna Salai (Saidapet)</span>
+                        <span>SRO Hub: Integrated Registration Complex, 571 Anna Salai (Saidapet)</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Experienced High Court lawyer drafting, fast-track SRO appointment booking, and GCC asset tax title transfer support.
+                        Experienced High Court lawyer drafting, fast-track SRO appointment booking, and GCC property tax title transfer support.
                       </p>
                     </div>
                   </div>
@@ -1199,10 +1199,10 @@ export default function ChennaiLocationClient({ faqs }: Props) {
                 </div>
                 {/* H2: Exactly 51 characters */}
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  6. Step-by-Step SOP: Chennai Will Filing Flow
+                  6. Step-by-Step SOP: Chennai Will Registration Flow
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Registering a Will in Chennai is straightforward when following this 5-step standard operating step:
+                  Registering a Will in Chennai is straightforward when following this 5-step standard operating process:
                 </p>
               </div>
 
@@ -1217,7 +1217,7 @@ export default function ChennaiLocationClient({ faqs }: Props) {
                       Inventory Assets &amp; Designate an Executor
                     </h3>
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      List all Chennai land and flats (GCC survey numbers, Patta numbers, flat details), bank accounts, demat holdings, and life insurance policies. Appoint a trustworthy executor who will administer the estate under Madras High Court probate proceedings.
+                      List all Chennai immovable properties (GCC survey numbers, Patta numbers, flat details), bank accounts, demat holdings, and life insurance policies. Appoint a trustworthy executor who will administer the estate under Madras High Court probate proceedings.
                     </p>
                   </div>
                 </div>
@@ -1232,7 +1232,7 @@ export default function ChennaiLocationClient({ faqs }: Props) {
                       Draft Will with Custom Legal Clauses
                     </h3>
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Use our online drafting platform or consult a senior estate lawyer. Ensure the Will contains express revocation of prior testaments, clear division of shares, alternate bequests, and residuary estate split clauses.
+                      Use our online drafting platform or consult a senior estate lawyer. Ensure the Will contains express revocation of prior testaments, clear division of shares, alternate bequests, and residuary estate distribution clauses.
                     </p>
                   </div>
                 </div>
@@ -1247,7 +1247,7 @@ export default function ChennaiLocationClient({ faqs }: Props) {
                       Execute Before Two Independent Witnesses
                     </h3>
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Print the Will on plain A4 sheets. The Will maker must sign or place a thumb impression on each page in the presence of two independent adult witnesses. Under Section 67 ISA, witnesses must not be heirs under the Will.
+                      Print the Will on plain A4 sheets. The Will maker must sign or place a thumb impression on each page in the presence of two independent adult witnesses. Under Section 67 ISA, witnesses must not be beneficiaries under the Will.
                     </p>
                   </div>
                 </div>
@@ -1262,7 +1262,7 @@ export default function ChennaiLocationClient({ faqs }: Props) {
                       Book Online Token on TNREGINET Portal
                     </h3>
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Log into <code>tnreginet.gov.in</code>. Enter party details for Book III filing, select your local Chennai SRO (e.g. Mylapore, Saidapet, Anna Nagar), and pay the nominal ₹100 filing fee online. Download the appointment token receipt.
+                      Log into <code>tnreginet.gov.in</code>. Enter party details for Book III registration, select your jurisdictional Chennai SRO (e.g. Mylapore, Saidapet, Anna Nagar), and pay the nominal ₹100 registration fee online. Download the appointment token receipt.
                     </p>
                   </div>
                 </div>
@@ -1274,10 +1274,10 @@ export default function ChennaiLocationClient({ faqs }: Props) {
                   </div>
                   <div className="space-y-1">
                     <h3 className="font-extrabold text-slate-900 text-sm sm:text-base">
-                      Biometric Check &amp; Official Book III Filing
+                      Biometric Check &amp; Official Book III Registration
                     </h3>
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Visit the SRO office at the appointed slot with your two witnesses. The SRO captures biometric thumbprints and digital photographs, examines the Will maker, and records the paper permanently in official Book III registers.
+                      Visit the SRO office at the appointed slot with your two witnesses. The SRO captures biometric thumbprints and digital photographs, examines the Will maker, and records the document permanently in official Book III registers.
                     </p>
                   </div>
                 </div>
@@ -1296,7 +1296,7 @@ export default function ChennaiLocationClient({ faqs }: Props) {
                   7. Section 31: Doorstep Home Visits for Seniors
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Under Section 31 of the Filing Act, 1908, senior citizens, bedridden persons, or hospitalised Will makers can register their Will without visiting the SRO office in person.
+                  Under Section 31 of the Registration Act, 1908, senior citizens, bedridden persons, or hospitalised Will makers can register their Will without visiting the SRO office in person.
                 </p>
               </div>
 
@@ -1304,20 +1304,20 @@ export default function ChennaiLocationClient({ faqs }: Props) {
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                   <div className="space-y-2">
                     <h3 className="font-extrabold text-slate-900 text-base">
-                      Doorstep Step in Chennai
+                      Doorstep Process in Chennai
                     </h3>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      An form is submitted to the local SRO citing medical grounds under Section 31.
+                      An application is submitted to the jurisdictional SRO citing medical grounds under Section 31.
                       Upon paying the prescribed government commission and travel fee, the SRO personally visits the Will maker&apos;s residence or hospital room with official recording equipment.
                     </p>
                   </div>
 
                   <div className="space-y-2">
                     <h3 className="font-extrabold text-slate-900 text-base">
-                      Doctor Fitness Paper Required
+                      Doctor Fitness Certificate Required
                     </h3>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      A filed medical practitioner (MBBS or higher) must examine the Will maker on the day of filing and issue a paper of mental soundness. This confirms the Will maker acted freely without coercion or dementia.
+                      A registered medical practitioner (MBBS or higher) must examine the Will maker on the day of registration and issue a certificate of mental soundness. This confirms the Will maker acted freely without coercion or dementia.
                     </p>
                   </div>
                 </div>
@@ -1330,7 +1330,7 @@ export default function ChennaiLocationClient({ faqs }: Props) {
                     href="/contact"
                     className="inline-flex items-center gap-1.5 font-bold text-[#C65378] hover:underline"
                   >
-                    <span>Request Doorstep Filing Support</span>
+                    <span>Request Doorstep Registration Support</span>
                     <ArrowRight className="w-3.5 h-3.5" />
                   </a>
                 </div>
@@ -1346,7 +1346,7 @@ export default function ChennaiLocationClient({ faqs }: Props) {
                 </div>
                 {/* H2: Exactly 53 characters */}
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  8. Required Papers: Chennai Filing Checklist
+                  8. Required Documents: Chennai Registration Checklist
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
                   Free checklist for registering your Will in Chennai. Click each item to track your progress before visiting the SRO:
@@ -1421,23 +1421,23 @@ export default function ChennaiLocationClient({ faqs }: Props) {
                 </div>
                 {/* H2: Exactly 52 characters */}
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  9. Chennai Asset Types: GCC, Patta &amp; CMDA Layouts
+                  9. Chennai Property Types: GCC, Patta &amp; CMDA Layouts
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Drafting a Will in Chennai requires specific clauses tailored to local real estate tenure and papers systems:
+                  Drafting a Will in Chennai requires specific clauses tailored to local real estate tenure and documentation systems:
                 </p>
               </div>
 
               <div className="grid grid-cols-1 md:grid-cols-3 gap-5">
                 <div className="bg-white rounded-3xl border border-slate-200/90 p-6 shadow-xs space-y-3">
                   <span className="px-3 py-1 rounded-full bg-rose-50 text-[#C65378] text-xs font-bold uppercase">
-                    City
+                    Municipal
                   </span>
                   <h3 className="font-extrabold text-slate-900 text-base">
                     GCC Home Apartments
                   </h3>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    Multistory flats in Besant Nagar, Alwarpet, and Kilpauk require specific mentions of Undivided Share of Land (UDS), car park allocations, and Greater Chennai City Board asset tax assessment numbers.
+                    Multistory flats in Besant Nagar, Alwarpet, and Kilpauk require specific mentions of Undivided Share of Land (UDS), car park allocations, and Greater Chennai Corporation property tax assessment numbers.
                   </p>
                 </div>
 
@@ -1449,7 +1449,7 @@ export default function ChennaiLocationClient({ faqs }: Props) {
                     CMDA Layout Plots &amp; Patta
                   </h3>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    Independent home plots approved by Chennai Metropolitan Development Office (CMDA) must cite town survey numbers, Patta passbook numbers, and filed parent title deeds for seamless e-Sevai transfer.
+                    Independent housing plots approved by Chennai Metropolitan Development Authority (CMDA) must cite town survey numbers, Patta passbook numbers, and registered parent title deeds for seamless e-Sevai transfer.
                   </p>
                 </div>
 
@@ -1461,7 +1461,7 @@ export default function ChennaiLocationClient({ faqs }: Props) {
                     TNHB Housing Board Allotments
                   </h3>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    Tamil Nadu Housing Board (TNHB) flats and plots in Anna Nagar, KK Nagar, and Mogappair require sale deed copies and clearance papers from the Executive Engineer before signing estate transfers.
+                    Tamil Nadu Housing Board (TNHB) flats and plots in Anna Nagar, KK Nagar, and Mogappair require sale deed copies and clearance certificates from the Executive Engineer before signing succession transfers.
                   </p>
                 </div>
               </div>
@@ -1476,10 +1476,10 @@ export default function ChennaiLocationClient({ faqs }: Props) {
                 </div>
                 {/* H2: Exactly 49 characters */}
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  10. Government Fees: TNREGINET Filing Costs
+                  10. Government Fees: TNREGINET Registration Costs
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Unlike asset sale deeds that incur high stamp duty in Tamil Nadu, Wills are 100% exempt from stamp duty across India under the Indian Stamp Act, 1899.
+                  Unlike property sale deeds that incur high stamp duty in Tamil Nadu, Wills are 100% exempt from stamp duty across India under the Indian Stamp Act, 1899.
                   Government fees for registering a Will on TNREGINET are completely nominal:
                 </p>
               </div>
@@ -1500,7 +1500,7 @@ export default function ChennaiLocationClient({ faqs }: Props) {
                       <td className="p-4">Government of Tamil Nadu</td>
                     </tr>
                     <tr>
-                      <td className="p-4 font-semibold">SRO Filing Fee</td>
+                      <td className="p-4 font-semibold">SRO Registration Fee</td>
                       <td className="p-4 font-bold text-[#C65378]">₹100 (Flat Fee)</td>
                       <td className="p-4">TNREGINET / SRO</td>
                     </tr>
@@ -1546,10 +1546,10 @@ export default function ChennaiLocationClient({ faqs }: Props) {
                       Online Will Drafting
                     </h3>
                     <div className="text-3xl font-black text-slate-900">
-                      ₹1,990
+                      ₹2,490
                     </div>
                     <p className="text-xs text-slate-600">
-                      Ideal for simple estates with bank accounts, mutual funds, and home flats.
+                      Ideal for simple estates with bank accounts, mutual funds, and flats.
                     </p>
                     <ul className="space-y-2.5 text-xs text-slate-700 pt-3 border-t border-slate-100">
                       <li className="flex items-center gap-2">
@@ -1585,7 +1585,7 @@ export default function ChennaiLocationClient({ faqs }: Props) {
                       Full
                     </span>
                     <h3 className="font-extrabold text-xl text-slate-900">
-                      Lawyer Talk
+                      Lawyer Consultation
                     </h3>
                     <div className="text-3xl font-black text-slate-900">
                       ₹4,990
@@ -1600,7 +1600,7 @@ export default function ChennaiLocationClient({ faqs }: Props) {
                       </li>
                       <li className="flex items-center gap-2">
                         <Check className="w-4 h-4 text-emerald-600 shrink-0" />
-                        <span>1-on-1 talk with senior lawyer</span>
+                        <span>1-on-1 consultation with senior lawyer</span>
                       </li>
                       <li className="flex items-center gap-2">
                         <Check className="w-4 h-4 text-emerald-600 shrink-0" />
@@ -1627,13 +1627,13 @@ export default function ChennaiLocationClient({ faqs }: Props) {
                       Doorstep SRO
                     </span>
                     <h3 className="font-extrabold text-xl text-slate-900">
-                      Complete SRO Filing
+                      Complete SRO Registration
                     </h3>
                     <div className="text-3xl font-black text-slate-900">
                       ₹9,990
                     </div>
                     <p className="text-xs text-slate-600">
-                      End-to-end filing help at any Chennai SRO office.
+                      End-to-end registration help at any Chennai SRO office.
                     </p>
                     <ul className="space-y-2.5 text-xs text-slate-700 pt-3 border-t border-slate-100">
                       <li className="flex items-center gap-2">
@@ -1650,7 +1650,7 @@ export default function ChennaiLocationClient({ faqs }: Props) {
                       </li>
                       <li className="flex items-center gap-2">
                         <Check className="w-4 h-4 text-emerald-600 shrink-0" />
-                        <span>Collection of filed Book III deed</span>
+                        <span>Collection of registered Book III deed</span>
                       </li>
                     </ul>
                   </div>
@@ -1722,7 +1722,7 @@ export default function ChennaiLocationClient({ faqs }: Props) {
                   12. Legal Citations: Indian Succession Law
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Our drafting protocols strictly follow codified Indian statutes and official Tamil Nadu filing portals:
+                  Our drafting protocols strictly follow codified Indian statutes and official Tamil Nadu registration portals:
                 </p>
               </div>
 
@@ -1732,16 +1732,16 @@ export default function ChennaiLocationClient({ faqs }: Props) {
                     Indian Succession Act 1925
                   </span>
                   <p className="text-xs text-slate-600">
-                    Sections 59, 63, 67, and Section 213 read with Section 57 (Presidency Town Probate Rules).
+                    Sections 59, 63, and 67. Section 213, the old probate rule, was removed in December 2025.
                   </p>
                 </div>
 
                 <div className="bg-white rounded-2xl border border-slate-200/80 p-5 space-y-1.5 shadow-xs">
                   <span className="font-bold text-xs text-slate-900 block">
-                    Filing Act 1908
+                    Registration Act 1908
                   </span>
                   <p className="text-xs text-slate-600">
-                    Section 18(e) (A Choice Filing), Section 31 (Doorstep Commission), and Section 51 (Book III).
+                    Section 18(e) (Optional Registration), Section 31 (Doorstep Commission), and Section 51 (Book III).
                   </p>
                 </div>
 
@@ -1750,7 +1750,7 @@ export default function ChennaiLocationClient({ faqs }: Props) {
                     TNREGINET Portal
                   </span>
                   <p className="text-xs text-slate-600">
-                    Official Filing Office portal: <code>tnreginet.gov.in</code>.
+                    Official Registration Department portal: <code>tnreginet.gov.in</code>.
                   </p>
                 </div>
 
@@ -1759,7 +1759,7 @@ export default function ChennaiLocationClient({ faqs }: Props) {
                     Madras High Court Rules
                   </span>
                   <p className="text-xs text-slate-600">
-                    Original Side Rules governing Will and Without a Will Area for probate grant.
+                    Original Side Rules governing Testamentary and Intestate Jurisdiction for probate grant.
                   </p>
                 </div>
               </div>
@@ -1768,10 +1768,10 @@ export default function ChennaiLocationClient({ faqs }: Props) {
             {/* BOTTOM CONVERSION CTA BANNER */}
             <section className="rounded-3xl bg-gradient-to-br from-[#172228] to-[#212F35] text-white p-8 sm:p-12 text-center space-y-5 shadow-xl">
               <h3 className="text-2xl sm:text-3xl md:text-4xl font-extrabold text-white">
-                Protect Your Chennai Assets &amp; Family Today
+                Protect Your Chennai Properties &amp; Family Today
               </h3>
               <p className="text-sm sm:text-base text-slate-200 max-w-2xl mx-auto leading-relaxed">
-                Do not leave your hard-earned Chennai assets to lengthy split court fights.
+                Do not leave your hard-earned Chennai assets to lengthy partition litigation.
                 Draft a legally binding Will in minutes or consult our senior estate lawyers.
               </p>
               <div className="pt-3 flex flex-col sm:flex-row items-center justify-center gap-4">
@@ -1786,7 +1786,7 @@ export default function ChennaiLocationClient({ faqs }: Props) {
                   href="/contact"
                   className="w-full sm:w-auto px-6 py-3.5 rounded-full bg-white/10 text-white font-bold text-sm sm:text-base hover:bg-white/20 transition-all border border-white/20"
                 >
-                  Book Lawyer Talk
+                  Book Lawyer Consultation
                 </a>
               </div>
             </section>

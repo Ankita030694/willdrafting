@@ -130,37 +130,37 @@ const INITIAL_CHECKLIST = [
   {
     id: "item-2",
     label: "Original Aadhaar Card & PAN of the Will maker",
-    detail: "Needed for digital biometric fingerprinting, iris scanning, and photo capture on the NGDRS Punjab portal.",
+    detail: "Mandatory for digital biometric fingerprinting, iris scanning, and photo capture on the NGDRS Punjab portal.",
     checked: true,
   },
   {
     id: "item-3",
     label: "Two Independent Adult Witnesses with Aadhaar",
-    detail: "Witnesses must carry original photo ID proof and must not be heirs receiving asset under the Will.",
+    detail: "Witnesses must carry original photo ID proof and must not be beneficiaries receiving property under the Will.",
     checked: true,
   },
   {
     id: "item-4",
-    label: "Doctor's Mental Fitness Paper (MBBS Practitioner)",
-    detail: "Strongly advised for senior citizens and NRI Will makers. Confirms sound mind and memory at the time of signing.",
+    label: "Doctor's Mental Fitness Certificate (MBBS Practitioner)",
+    detail: "Strongly advised for seniors and NRI Will makers. Confirms sound mind and memory at the time of signing.",
     checked: false,
   },
   {
     id: "item-5",
     label: "GLADA Allotment Letter / Conveyance Deed",
-    detail: "Required for urban estates in Dugri, Sector 32A, or Chandigarh Road to make sure exact asset schedule accuracy.",
+    detail: "Required for urban estates in Dugri, Sector 32A, or Chandigarh Road to ensure exact property schedule accuracy.",
     checked: false,
   },
   {
     id: "item-6",
     label: "Jamabandi / Fard Copy for Rural & Farmland Parcels",
-    detail: "Recent computerized record of rights from Punjab Land Records portal (Web-HALRIS) showing khasra numbers.",
+    detail: "Recent digital record of rights from Punjab Land Records portal (Web-HALRIS) showing khasra numbers.",
     checked: false,
   },
   {
     id: "item-7",
-    label: "Plant Firm & Factory Ownership Papers",
-    detail: "Partnership deed, MSME Udyam filing, or ROC share papers for Focal Point manufacturing entities.",
+    label: "Industrial Firm & Factory Ownership Papers",
+    detail: "Partnership deed, MSME Udyam filing, or ROC share certificates for Focal Point manufacturing entities.",
     checked: false,
   },
   {
@@ -262,7 +262,7 @@ export default function LudhianaLocationClient({ faqs }: Props) {
               </h1>
 
               <p className="text-base sm:text-lg text-slate-200 leading-relaxed font-normal max-w-2xl">
-                Protect your plant enterprises, GLADA urban estates, and NRI family farmland in Ludhiana.
+                Protect your plant enterprises, GLADA urban estates, and NRI ancestral farmland in Ludhiana.
                 Receive senior lawyer legal drafting, NGDRS Punjab e-appointment help, and doorstep filing support across Punjab.
               </p>
 
@@ -280,7 +280,7 @@ export default function LudhianaLocationClient({ faqs }: Props) {
                   className="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-full bg-white/10 text-white font-bold text-sm sm:text-base hover:bg-white/15 transition-all border border-white/20 text-center"
                 >
                   <MapPin className="w-4 h-4 text-rose-300" />
-                  <span>Ludhiana SRO Directory</span>
+                  <span>Ludhiana SRO List</span>
                 </a>
               </div>
 
@@ -319,7 +319,7 @@ export default function LudhianaLocationClient({ faqs }: Props) {
               <div className="mt-3 flex items-center justify-between px-2 text-xs text-slate-300">
                 <span className="flex items-center gap-1.5 font-medium text-slate-300">
                   <Sparkles className="w-3.5 h-3.5 text-[#C65378]" />
-                  Ludhiana NRI &amp; Plant Estate Architecture
+                  Ludhiana NRI &amp; Industrial Estate Architecture
                 </span>
                 <button
                   onClick={() => setShowHighResModal(true)}
@@ -362,10 +362,10 @@ export default function LudhianaLocationClient({ faqs }: Props) {
             {/* Stat 3 */}
             <div className="bg-white/70 sm:bg-transparent rounded-xl sm:rounded-none p-2.5 sm:p-3 border border-[#172228]/10 sm:border-0 md:border-l md:border-[#172228]/10 shadow-2xs sm:shadow-none flex flex-col items-center justify-center">
               <span className="block text-sm min-[390px]:text-base sm:text-xl lg:text-2xl font-extrabold text-[#172228] tracking-tight leading-tight whitespace-nowrap">
-                A Choice Probate
+                Optional Probate
               </span>
               <span className="text-[9px] min-[390px]:text-[10px] sm:text-xs font-bold uppercase tracking-wider text-[#55636D] mt-1 leading-tight">
-                Sec 213 ISA Punjab Exemption
+                Probate Now Optional
               </span>
             </div>
 
@@ -510,25 +510,25 @@ export default function LudhianaLocationClient({ faqs }: Props) {
                 <span>Section 1</span>
               </div>
               <h2 className="text-2xl sm:text-3xl font-extrabold text-[#172228] tracking-tight">
-                1. Estate Planning in Ludhiana: Plant &amp; NRI Realities
+                1. Estate Planning in Ludhiana: Industrial &amp; NRI Realities
               </h2>
 
               <p className="text-base text-slate-700 leading-relaxed">
                 Ludhiana is the shop capital of Punjab and the thriving plant heartbeat of Northern India.
-                From premier manufacturing operations in Focal Point and Plant Area to upscale home sectors in Sarabha Nagar and Model Town, estates in Ludhiana encompass dynamic assets that require meticulous estate planning.
+                From premier factory operations in Focal Point and Industrial Area to upscale housing sectors in Sarabha Nagar and Model Town, estates in Ludhiana encompass dynamic assets that require meticulous succession planning.
               </p>
 
               <p className="text-base text-slate-700 leading-relaxed">
                 Also, Ludhiana has one of India&apos;s highest densities of Non-Resident Indian (NRI) families.
-                NRIs living in Canada, the United Kingdom, the United States, and Australia retain valuable family farmland, shop showrooms, and GLADA urban plots across Ludhiana district.
-                Without a clearly filed Will, these cross-border assets face serious threats of unlawful tenant encroachment, fraudulent revenue record falsification, and protracted split court fights among extended cousins.
+                NRIs living in Canada, the United Kingdom, the United States, and Australia retain valuable ancestral farmland, shop showrooms, and GLADA urban plots across Ludhiana district.
+                Without a clearly registered Will, these cross-border assets face serious threats of unlawful tenant encroachment, fraudulent revenue record falsification, and protracted partition court cases among extended cousins.
               </p>
 
               <div className="grid grid-cols-1 md:grid-cols-3 gap-4 pt-2">
                 <div className="p-4 rounded-xl bg-white border border-[#172228]/10 shadow-2xs">
                   <Factory className="w-5 h-5 text-[#C65378] mb-2" />
                   <h3 className="font-extrabold text-sm text-[#172228]">
-                    Plant Estate
+                    Industrial Succession
                   </h3>
                   <p className="text-xs text-slate-600 mt-1 leading-relaxed">
                     Protect hosiery, bicycle components, and textile units from corporate freeze upon the patriarch&apos;s demise.
@@ -541,17 +541,17 @@ export default function LudhianaLocationClient({ faqs }: Props) {
                     NRI Asset Security
                   </h3>
                   <p className="text-xs text-slate-600 mt-1 leading-relaxed">
-                    Safeguard family land in Sahnewal, Gill, and Jagraon against fraudulent mutations and power-of-attorney misuse.
+                    Safeguard ancestral land in Sahnewal, Gill, and Jagraon against fraudulent mutations and power-of-attorney misuse.
                   </p>
                 </div>
 
                 <div className="p-4 rounded-xl bg-white border border-[#172228]/10 shadow-2xs">
                   <Building className="w-5 h-5 text-indigo-600 mb-2" />
                   <h3 className="font-extrabold text-sm text-[#172228]">
-                    GLADA &amp; City Name Change
+                    GLADA &amp; Municipal Name Change
                   </h3>
                   <p className="text-xs text-slate-600 mt-1 leading-relaxed">
-                    Facilitate seamless title substitution for freehold and leasehold plots under GLADA and Ludhiana City City Board.
+                    Facilitate smooth title substitution for freehold and leasehold plots under GLADA and Ludhiana Municipal Corporation.
                   </p>
                 </div>
               </div>
@@ -563,12 +563,12 @@ export default function LudhianaLocationClient({ faqs }: Props) {
                 <span>Section 2</span>
               </div>
               <h3 className="text-2xl sm:text-3xl font-extrabold text-[#172228] tracking-tight">
-                2. Punjab Legal Framework: Why Probate Is A Choice
+                2. Punjab Legal Rules: Why Probate Is Optional
               </h3>
 
               <p className="text-base text-slate-700 leading-relaxed">
                 Many families in Ludhiana harbor the misconception that a Will cannot be enforced without an expensive and time-consuming court probate decree.
-                Under the Indian Succession Act, 1925, probate is needed strictly within the historical presidency towns of Mumbai, Kolkata, and Chennai.
+                Probate is no longer mandatory anywhere in India. The Repealing and Amending Act, 2025 removed Section 213, the old rule for Mumbai, Kolkata, and Chennai.
               </p>
 
               <div className="p-5 rounded-2xl bg-amber-50/60 border border-amber-200 space-y-3">
@@ -577,14 +577,14 @@ export default function LudhianaLocationClient({ faqs }: Props) {
                   <span>Punjab &amp; Haryana High Court Legal Precedents</span>
                 </div>
                 <p className="text-xs sm:text-sm text-amber-800 leading-relaxed">
-                  In seminal judgments including <span className="font-semibold italic">Ram Chand v. Sardara Singh (AIR 1962 P&amp;H 382)</span> and <span className="font-semibold italic">Madan Lal v. Dev Raj</span>, the Punjab &amp; Haryana High Court conclusively ruled that Section 213 of the Indian Succession Act, 1925 does not apply to Wills signed by Hindus, Sikhs, Jains, or Buddhists in Punjab, Haryana, and Chandigarh.
-                  Heirs are <strong>not legally obligated</strong> to get a probate paper before exercising asset rights or seeking revenue name change.
+                  In seminal judgments including <span className="font-semibold italic">Ram Chand v. Sardara Singh (AIR 1962 P&amp;H 382)</span> and <span className="font-semibold italic">Madan Lal v. Dev Raj</span>, the Punjab &amp; Haryana High Court conclusively ruled that Wills signed by Hindus, Sikhs, Jains, or Buddhists in Punjab, Haryana, and Chandigarh do not need probate.
+                  Beneficiaries are <strong>not legally obligated</strong> to get a probate certificate before exercising property rights or seeking revenue name change.
                 </p>
               </div>
 
               <p className="text-base text-slate-700 leading-relaxed">
-                Because probate is a choice, registering your Will at the Ludhiana SRO office assumes heightened proof importance.
-                An official filing record under Book III of the Filing Act, 1908 satisfies GLADA officials, Punjab revenue patwaris, and shop banks that the paper is genuine, avoiding years of court scrutiny.
+                Because probate is optional, registering your Will at the Ludhiana SRO office assumes heightened proof importance.
+                An official filing record under Book III of the Registration Act, 1908 satisfies GLADA officials, Punjab revenue patwaris, and commercial banks that the paper is genuine, avoiding years of court scrutiny.
               </p>
             </section>
 
@@ -594,13 +594,13 @@ export default function LudhianaLocationClient({ faqs }: Props) {
                 <span>Section 3</span>
               </div>
               <h3 className="text-2xl sm:text-3xl font-extrabold text-[#172228] tracking-tight">
-                3. Filed vs Plain Wills: GLADA &amp; Land Name Change
+                3. Registered vs Unregistered Wills: GLADA &amp; Land Name Change
               </h3>
 
               <p className="text-base text-slate-700 leading-relaxed">
-                Under Section 18(e) of the Filing Act, 1908, Will filing is a choice.
-                A handwritten or typed Will signed before two competent witnesses on plain paper is legally valid in the eyes of the law.
-                However, for high-value assets in Punjab, the practical difference during asset transfer is substantial:
+                Under Section 18(e) of the Registration Act, 1908, Will registration is optional.
+                A handwritten or typed Will signed before two competent witnesses on plain paper is valid in the eyes of the law.
+                Still, for high-value properties in Punjab, the practical difference during asset transmission is large:
               </p>
 
               {/* COMPARISON TABLE */}
@@ -608,9 +608,9 @@ export default function LudhianaLocationClient({ faqs }: Props) {
                 <table className="w-full text-left text-xs sm:text-sm">
                   <thead className="bg-[#172228] text-white">
                     <tr>
-                      <th className="p-3 sm:p-4 font-bold">Estate Parameter</th>
-                      <th className="p-3 sm:p-4 font-bold">Plain Will</th>
-                      <th className="p-3 sm:p-4 font-bold bg-[#C65378]">NGDRS Filed Will</th>
+                      <th className="p-3 sm:p-4 font-bold">Succession Parameter</th>
+                      <th className="p-3 sm:p-4 font-bold">Unregistered Will</th>
+                      <th className="p-3 sm:p-4 font-bold bg-[#C65378]">NGDRS Registered Will</th>
                     </tr>
                   </thead>
                   <tbody className="divide-y divide-slate-100 text-slate-700">
@@ -636,13 +636,13 @@ export default function LudhianaLocationClient({ faqs }: Props) {
                         Revenue Patwari may refer case to Tehsildar as contested name change
                       </td>
                       <td className="p-3 sm:p-4 font-semibold text-emerald-800 bg-emerald-50/50">
-                        Sanctioned smoothly in Web-HALRIS computerized portal
+                        Sanctioned smoothly in Web-HALRIS digital portal
                       </td>
                     </tr>
                     <tr className="hover:bg-slate-50">
                       <td className="p-3 sm:p-4 font-bold text-slate-900">Bank Locker &amp; Accounts</td>
                       <td className="p-3 sm:p-4">
-                        Bank legal desk often demands legal heir sworn notes from all relatives
+                        Bank legal desk often demands legal heir affidavits from all relatives
                       </td>
                       <td className="p-3 sm:p-4 font-semibold text-emerald-800 bg-emerald-50/50">
                         Rapid clearance under RBI model operational guidelines
@@ -651,7 +651,7 @@ export default function LudhianaLocationClient({ faqs }: Props) {
                     <tr className="hover:bg-slate-50">
                       <td className="p-3 sm:p-4 font-bold text-slate-900">Protection for NRI Heirs</td>
                       <td className="p-3 sm:p-4">
-                        High risk to fabricated wills and split suits
+                        High risk to fabricated wills and partition suits
                       </td>
                       <td className="p-3 sm:p-4 font-semibold text-emerald-800 bg-emerald-50/50">
                         Official biometric &amp; photo archives defeat fraudulent claims
@@ -661,7 +661,7 @@ export default function LudhianaLocationClient({ faqs }: Props) {
                       <td className="p-3 sm:p-4 font-bold text-slate-900">Government Stamp Duty</td>
                       <td className="p-3 sm:p-4">₹0 (Exempt)</td>
                       <td className="p-3 sm:p-4 font-semibold text-emerald-800 bg-emerald-50/50">
-                        ₹0 Stamp Duty + Nominal ₹100 filing fee
+                        ₹0 Stamp Duty + Small ₹100 filing fee
                       </td>
                     </tr>
                   </tbody>
@@ -675,12 +675,12 @@ export default function LudhianaLocationClient({ faqs }: Props) {
                 <span>Section 4</span>
               </div>
               <h3 className="text-2xl sm:text-3xl font-extrabold text-[#172228] tracking-tight">
-                4. Estate Planning for Focal Point &amp; Plant Units
+                4. Succession Planning for Focal Point &amp; Industrial Units
               </h3>
 
               <p className="text-base text-slate-700 leading-relaxed">
                 Ludhiana produces roughly 90% of India&apos;s winter knitwear, over 70% of bicycles and bicycle parts, and massive quantities of precision engineering tools.
-                Much of this plant wealth is concentrated in family-owned proprietary concerns, Hindu Undivided Families (HUFs), partnership firms, and closely held private limited entities across Focal Point (Phases 1 to 8), Plant Area A, and Plant Area B.
+                Much of this plant wealth is concentrated in family-owned proprietary concerns, Hindu Undivided Families (HUFs), partnership firms, and closely held private limited entities across Focal Point (Phases 1 to 8), Industrial Area A, and Industrial Area B.
               </p>
 
               <div className="grid grid-cols-1 md:grid-cols-2 gap-5 pt-2">
@@ -698,11 +698,11 @@ export default function LudhianaLocationClient({ faqs }: Props) {
                 <div className="p-5 rounded-2xl bg-white border border-[#172228]/10 shadow-2xs space-y-3">
                   <div className="flex items-center gap-2 font-bold text-[#172228] text-sm">
                     <Layers className="w-4 h-4 text-[#5F7E75]" />
-                    <span>PSIEC Plant Plots &amp; Leases</span>
+                    <span>PSIEC Industrial Plots &amp; Leases</span>
                   </div>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    Punjab Small Industries &amp; Export City Board (PSIEC) and GLADA plant plots carry strict leasehold and utilization covenants.
-                    A tailored Will ensures seamless plant lease transfer and uninterrupted continuity for factory power sanctions, GST credentials, and MSME registrations.
+                    Punjab Small Industries &amp; Export Corporation (PSIEC) and GLADA industrial plots carry strict leasehold and utilization covenants.
+                    A tailored Will ensures seamless industrial lease transfer and uninterrupted continuity for factory power sanctions, GST credentials, and MSME registrations.
                   </p>
                 </div>
               </div>
@@ -714,31 +714,31 @@ export default function LudhianaLocationClient({ faqs }: Props) {
                 <span>Section 5</span>
               </div>
               <h3 className="text-2xl sm:text-3xl font-extrabold text-[#172228] tracking-tight">
-                5. Protecting NRI Family Farm Farmland
+                5. Protecting NRI Ancestral Farm Farmland
               </h3>
 
               <p className="text-base text-slate-700 leading-relaxed">
-                For the diaspora settled in Surrey, Brampton, Southall, Birmingham, or Melbourne, their strongest emotional and financial roots remain family land in Punjab.
+                For the diaspora settled in Surrey, Brampton, Southall, Birmingham, or Melbourne, their strongest emotional and financial roots remain ancestral land in Punjab.
                 Surrounding tehsils of Ludhiana—including Sahnewal, Gill, Jagraon, Khanna, and Samrala—contain multi-crore farm parcels prone to unlawful encroachment when the rightful owners reside thousands of miles away.
               </p>
 
               <div className="p-5 rounded-2xl bg-white border border-[#172228]/10 shadow-2xs space-y-3">
                 <h3 className="font-extrabold text-sm text-[#172228] flex items-center gap-2">
                   <ShieldCheck className="w-4 h-4 text-emerald-600" />
-                  Key Precautions for NRI Land Estate
+                  Key Precautions for NRI Land Succession
                 </h3>
                 <ul className="text-xs text-slate-600 space-y-2 list-disc list-inside leading-relaxed">
                   <li>
                     <strong>Exact Khasra &amp; Khatauni ID:</strong> The Will must precisely record revenue entries matching the latest Jamabandi fard on the Punjab Web-HALRIS portal.
                   </li>
                   <li>
-                    <strong>Designation of an Independent Executor:</strong> Appoint a dependable resident executor or professional legal agent empowered to coordinate with the Halqa Patwari and Tehsildar.
+                    <strong>Designation of an Independent Executor:</strong> Appoint a dependable resident executor or expert legal representative empowered to coordinate with the Halqa Patwari and Tehsildar.
                   </li>
                   <li>
                     <strong>Elimination of Ambiguous oral bequests:</strong> Unrecorded oral promises are the primary catalyst for adverse possession claims by tenant cultivators or distant relatives.
                   </li>
                   <li>
-                    <strong>Multi-Country Harmonization:</strong> If you maintain assets abroad (such as home asset in Canada or pensions in the UK), your Indian Will should clearly operate as a concurrent paper covering Indian assets without accidentally revoking your overseas Will.
+                    <strong>Multi-Country Harmonization:</strong> If you maintain assets abroad (such as home property in Canada or pensions in the UK), your Indian Will should clearly operate as a concurrent paper covering Indian assets without accidentally revoking your overseas Will.
                   </li>
                 </ul>
               </div>
@@ -754,8 +754,8 @@ export default function LudhianaLocationClient({ faqs }: Props) {
               </h3>
 
               <p className="text-base text-slate-700 leading-relaxed">
-                Will filing in Punjab is administered by the Office of Revenue, Rehabilitation and Disaster Management via the <strong>National Generic Paper Filing System (NGDRS Punjab)</strong>.
-                Ludhiana district is divided into specialized office SRO areas:
+                Will registration in Punjab is administered by the Office of Revenue, Rehabilitation and Disaster Management via the <strong>National Generic Paper Filing System (NGDRS Punjab)</strong>.
+                Ludhiana district is divided into expert office SRO jurisdictions:
               </p>
 
               {/* SEARCH FILTER */}
@@ -839,7 +839,7 @@ export default function LudhianaLocationClient({ faqs }: Props) {
                     <div className="flex items-start gap-2.5">
                       <Building className="w-4 h-4 text-indigo-600 shrink-0 mt-0.5" />
                       <div>
-                        <span className="font-bold text-slate-900 block">Local Areas:</span>
+                        <span className="font-bold text-slate-900 block">Jurisdictional Areas:</span>
                         <span className="text-slate-600 leading-relaxed">
                           {activeDistrictData.areas}
                         </span>
@@ -873,8 +873,8 @@ export default function LudhianaLocationClient({ faqs }: Props) {
                   7. Local Neighborhood Coverage Across Ludhiana District
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Looking for legally checked <strong>Will drafting services in Sarabha Nagar, Model Town, BRS Nagar, Focal Point, or Sahnewal</strong>? Assets across Ludhiana district range from established heritage kothis and GLADA planned plots to high-output plant manufacturing complexes in Focal Point and sprawling NRI family farmland in Malwa tehsils.
-                  Our senior lawyers provide checked legal drafting, NGDRS Punjab slot booking, and SRO accompaniment across all key home and plant clusters:
+                  Looking for legally checked <strong>Will drafting services in Sarabha Nagar, Model Town, BRS Nagar, Focal Point, or Sahnewal</strong>? Properties across Ludhiana district range from established heritage kothis and GLADA planned plots to high-output factory complexes in Focal Point and sprawling NRI ancestral farmland in Malwa tehsils.
+                  Our senior lawyers provide checked legal drafting, NGDRS Punjab slot booking, and SRO support across all key home and plant clusters:
                 </p>
               </div>
 
@@ -904,7 +904,7 @@ export default function LudhianaLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Looking for premier <strong>Will drafting services in Sarabha Nagar &amp; Gurdev Nagar</strong>? Sarabha Nagar and Gurdev Nagar represent Ludhiana&apos;s most prestigious heritage residences and bungalows, with substantial senior citizen residency. Our legal team drafts meticulous estate structures, lifepath covenants, and Section 31 doorstep home visit petitions for elderly Will makers.
+                      Looking for premier <strong>Will drafting services in Sarabha Nagar &amp; Gurdev Nagar</strong>? Sarabha Nagar and Gurdev Nagar represent Ludhiana&apos;s most prestigious heritage residences and bungalows, with substantial senior citizen residency. Our legal team drafts meticulous succession structures, lifepath covenants, and Section 31 doorstep home visit petitions for elderly Will makers.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -913,7 +913,7 @@ export default function LudhianaLocationClient({ faqs }: Props) {
                         <span>SRO Hub: Mini Secretariat (DAC), Ferozepur Road</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Doctor medical fitness papers, heritage kothi estate, and doorstep biometric filing.
+                        Doctor medical fitness certificates, heritage kothi succession, and doorstep biometric filing.
                       </p>
                     </div>
                   </div>
@@ -957,7 +957,7 @@ export default function LudhianaLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Secure expert <strong>Will drafting services in Model Town &amp; Dugri</strong>. Assets in these planned GLADA urban estates require precise conveyance deed tracking and clear allotment schedule descriptions. We structure single-window GLADA substitution clauses and city asset tax name change safeguards to prevent joint tenancy gridlocks.
+                      Secure expert <strong>Will drafting services in Model Town &amp; Dugri</strong>. Properties in these planned GLADA urban estates require precise conveyance deed tracking and clear allotment schedule descriptions. We structure single-window GLADA substitution clauses and municipal property tax name change safeguards to prevent joint tenancy gridlocks.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -966,7 +966,7 @@ export default function LudhianaLocationClient({ faqs }: Props) {
                         <span>SRO Hub: Tehsil Complex Gill &amp; Mini Secretariat</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        GLADA allotment deed check, single-window city name change, and Book III filing.
+                        GLADA allotment deed check, single-window municipal name change, and Book III filing.
                       </p>
                     </div>
                   </div>
@@ -1010,7 +1010,7 @@ export default function LudhianaLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Opt for premier <strong>Will drafting services in BRS Nagar, Aggar Nagar &amp; South City</strong>. The Ferozepur Road and South City corridor features upscale designer villas, NRI residences, and luxury multi-storey condominiums. Our senior lawyers formulate multi-heir bequest structures, survivor benefit clauses, and NRI asset estate frameworks.
+                      Opt for premier <strong>Will drafting services in BRS Nagar, Aggar Nagar &amp; South City</strong>. The Ferozepur Road and South City belt features upscale designer villas, NRI homes, and luxury multi-storey condominiums. Our senior lawyers formulate multi-heir bequest structures, survivor benefit clauses, and NRI asset succession rules.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1044,7 +1044,7 @@ export default function LudhianaLocationClient({ faqs }: Props) {
                     <div className="flex items-center justify-between gap-2">
                       <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-rose-50 text-[#C65378] border border-rose-100">
                         <MapPin className="w-3.5 h-3.5" />
-                        Focal Point Plant Belt
+                        Focal Point Industrial Belt
                       </span>
                       <span className="text-[11px] font-semibold text-slate-500 bg-slate-100 px-2.5 py-1 rounded-lg">
                         SRO Ludhiana East
@@ -1052,18 +1052,18 @@ export default function LudhianaLocationClient({ faqs }: Props) {
                     </div>
 
                     <h3 className="font-extrabold text-lg text-slate-900 group-hover:text-[#C65378] transition-colors">
-                      Will Drafting Services in Focal Point &amp; Plant Areas A &amp; B
+                      Will Drafting Services in Focal Point &amp; Industrial Areas A &amp; B
                     </h3>
 
                     <div className="flex flex-wrap gap-1.5 text-[11px] text-slate-600">
                       <span className="px-2 py-0.5 rounded-md bg-slate-100 font-medium">Focal Point (Phases 1 to 8)</span>
-                      <span className="px-2 py-0.5 rounded-md bg-slate-100 font-medium">Plant Area A &amp; B</span>
+                      <span className="px-2 py-0.5 rounded-md bg-slate-100 font-medium">Industrial Area A &amp; B</span>
                       <span className="px-2 py-0.5 rounded-md bg-slate-100 font-medium">Cheema Chowk</span>
                       <span className="px-2 py-0.5 rounded-md bg-slate-100 font-medium">Transport Nagar</span>
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Get authoritative <strong>Will drafting services in Focal Point &amp; Plant Areas A &amp; B</strong>. Ludhiana&apos;s manufacturing hub powers textile, knitwear, bicycle components, and precision engineering enterprises. We draft specialized corporate estate clauses for proprietary firms, PSIEC plant plot transfers, and partnership equity transmissions.
+                      Get trusted <strong>Will drafting services in Focal Point &amp; Industrial Areas A &amp; B</strong>. Ludhiana&apos;s manufacturing hub powers textile, knitwear, bicycle components, and precision engineering enterprises. We draft specialized corporate succession clauses for proprietary firms, PSIEC industrial plot transfers, and partnership equity transmissions.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1072,20 +1072,20 @@ export default function LudhianaLocationClient({ faqs }: Props) {
                         <span>SRO Hub: Sub-Tehsil East, Near Samrala Chowk</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        PSIEC plant lease transfer, factory machinery bequests, and partnership deed harmonization.
+                        PSIEC industrial lease transfer, factory machinery bequests, and partnership deed harmonization.
                       </p>
                     </div>
                   </div>
 
                   <div className="pt-4 mt-4 border-t border-slate-100 flex items-center justify-between">
-                    <span className="text-xs font-bold text-slate-500">Plant Capital Hub</span>
+                    <span className="text-xs font-bold text-slate-500">Industrial Capital Hub</span>
                     <Link
                       href="/start"
                       onClick={handleStartDraft}
                       aria-label="Will Drafting Services in Focal Point"
                       className="inline-flex items-center gap-1.5 text-xs font-bold text-[#C65378] hover:text-[#a13c5d] group-hover:translate-x-0.5 transition-all"
                     >
-                      <span>Draft Plant Will</span>
+                      <span>Draft Industrial Will</span>
                       <ArrowRight className="w-3.5 h-3.5" />
                     </Link>
                   </div>
@@ -1116,7 +1116,7 @@ export default function LudhianaLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Looking for dedicated <strong>Will drafting services in Chandigarh Road &amp; Sector 32A</strong>? This dynamic eastern growth corridor combines planned GLADA home sectors with high-density shop complexes and multi-storey apartments. Our lawyers draft clear title estate clauses, shop shop bequests, and builder pact transfers.
+                      Looking for dedicated <strong>Will drafting services in Chandigarh Road &amp; Sector 32A</strong>? This dynamic eastern growth belt combines planned GLADA housing sectors with high-density commercial complexes and multi-storey flats. Our lawyers draft clear title succession clauses, commercial shop bequests, and builder agreement transfers.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1125,7 +1125,7 @@ export default function LudhianaLocationClient({ faqs }: Props) {
                         <span>SRO Hub: Samrala Chowk Tehsil Office</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        GLADA shop plot name change, apartment estate clauses, and e-appointment token scheduling.
+                        GLADA shop plot name change, flat succession clauses, and e-appointment token booking.
                       </p>
                     </div>
                   </div>
@@ -1169,7 +1169,7 @@ export default function LudhianaLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Protect valuable farm holdings with expert <strong>Will drafting services for NRI farmland in Sahnewal, Jagraon &amp; Khanna</strong>. Our lawyers integrate checked revenue khasra and khatauni records from the Punjab Web-HALRIS portal, designate trustworthy local executors, and shield family land against fraudulent name change and unlawful possession.
+                      Protect valuable farm holdings with expert <strong>Will drafting services for NRI farmland in Sahnewal, Jagraon &amp; Khanna</strong>. Our lawyers integrate checked revenue khasra and khatauni records from the Punjab Web-HALRIS portal, designate trustworthy local executors, and shield ancestral land against fraudulent name change and unlawful possession.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1184,7 +1184,7 @@ export default function LudhianaLocationClient({ faqs }: Props) {
                   </div>
 
                   <div className="pt-4 mt-4 border-t border-slate-100 flex items-center justify-between">
-                    <span className="text-xs font-bold text-slate-500">Agro-Plant &amp; NRI Belt</span>
+                    <span className="text-xs font-bold text-slate-500">Agro-Industrial &amp; NRI Belt</span>
                     <Link
                       href="/start"
                       onClick={handleStartDraft}
@@ -1209,7 +1209,7 @@ export default function LudhianaLocationClient({ faqs }: Props) {
               </h3>
 
               <p className="text-base text-slate-700 leading-relaxed">
-                Follow our streamlined standard operating step (SOP) to draft and officially register your Will in Ludhiana without procedural hassle:
+                Follow our streamlined standard operating process (SOP) to draft and officially register your Will in Ludhiana without procedural hassle:
               </p>
 
               <div className="space-y-4">
@@ -1217,27 +1217,27 @@ export default function LudhianaLocationClient({ faqs }: Props) {
                   {
                     step: "01",
                     title: "Catalog Assets, Farmland, and Business Holdings",
-                    desc: "Compile an itemized schedule of assets: GLADA home plots, Focal Point manufacturing units, bank deposits, demat portfolios, and family farmland with khasra numbers.",
+                    desc: "Compile an itemized schedule of properties: GLADA housing plots, Focal Point factory units, bank deposits, demat portfolios, and ancestral farmland with khasra numbers.",
                   },
                   {
                     step: "02",
                     title: "Draft Customized Legal Will with Estate Clauses",
-                    desc: "Collaborate with our senior estate lawyers to incorporate plant estate rules, multi-area NRI clauses, and specific survivorship directions.",
+                    desc: "Collaborate with our senior estate lawyers to incorporate industrial succession rules, multi-area NRI clauses, and specific survivorship directions.",
                   },
                   {
                     step: "03",
                     title: "Physical Signing Before Two Independent Witnesses",
-                    desc: "Print the finalized paper on clean A4 paper. Sign or thumb-impression each page in the physical presence of two independent adult witnesses who are not heirs.",
+                    desc: "Print the finalized paper on clean A4 paper. Sign or thumb-impression each page in the physical presence of two independent adult witnesses who are not beneficiaries.",
                   },
                   {
                     step: "04",
                     title: "Book Ludhiana SRO Appointment on NGDRS Punjab",
-                    desc: "Log onto igr.punjab.gov.in. Upload paper details, enter party and witness data, remit the nominal ₹100 fee, and secure a confirmed appointment slot.",
+                    desc: "Log onto igr.punjab.gov.in. Upload paper details, enter party and witness data, remit the small ₹100 fee, and secure a confirmed appointment slot.",
                   },
                   {
                     step: "05",
                     title: "Biometric Registration at the SRO office",
-                    desc: "Visit the Mini Secretariat or your local Sub-Tehsil with both witnesses. Complete digital photography, biometric fingerprinting, and receive the filed Book III endorsement.",
+                    desc: "Visit the Mini Secretariat or your local Sub-Tehsil with both witnesses. Complete digital photography, biometric fingerprinting, and receive the registered Book III endorsement.",
                   },
                 ].map((item) => (
                   <div
@@ -1269,7 +1269,7 @@ export default function LudhianaLocationClient({ faqs }: Props) {
 
               <p className="text-base text-slate-700 leading-relaxed">
                 For many elderly, bedridden, or medically unwell residents in Model Town, Sarabha Nagar, or Civil Lines, traveling to the bustling Mini Secretariat is a painful physical ordeal.
-                Section 31 of the Filing Act, 1908 provides a compassionate and completely legal solution:
+                Section 31 of the Registration Act, 1908 provides a compassionate and fully legal solution:
               </p>
 
               <div className="p-5 rounded-2xl bg-white border border-[#172228]/10 shadow-2xs space-y-4">
@@ -1278,7 +1278,7 @@ export default function LudhianaLocationClient({ faqs }: Props) {
                   <span>Doorstep Commission by the SRO</span>
                 </div>
                 <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                  Under Section 31, an form can be presented to the SRO citing medical grounds accompanied by a paper issued by a filed MBBS physician.
+                  Under Section 31, an application can be presented to the SRO citing medical grounds accompanied by a certificate issued by a registered MBBS physician.
                   Upon payment of the official government travel commission fee, the SRO personally visits the Will maker&apos;s residence or hospital room with the mobile biometric kit.
                   The filing is finalized at the bedside in full compliance with Punjab filing manual guidelines.
                 </p>
@@ -1290,8 +1290,8 @@ export default function LudhianaLocationClient({ faqs }: Props) {
                   <ul className="list-disc list-inside space-y-1 text-slate-600">
                     <li>Drafting the formal Section 31 commission petition to the SRO</li>
                     <li>Liaising with the SRO office to schedule the official home visit</li>
-                    <li>Assisting with filed MBBS doctor paper formatting</li>
-                    <li>On-site legal supervision to make sure flawless witness signing</li>
+                    <li>Assisting with registered MBBS doctor certificate formatting</li>
+                    <li>On-site legal supervision to ensure flawless witness signing</li>
                   </ul>
                 </div>
               </div>
@@ -1303,7 +1303,7 @@ export default function LudhianaLocationClient({ faqs }: Props) {
                 <span>Section 10</span>
               </div>
               <h3 className="text-2xl sm:text-3xl font-extrabold text-[#172228] tracking-tight">
-                10. Paper Checklist for Ludhiana Will Filing
+                10. Paper Checklist for Ludhiana Will Registration
               </h3>
 
               <p className="text-base text-slate-700 leading-relaxed">
@@ -1372,7 +1372,7 @@ export default function LudhianaLocationClient({ faqs }: Props) {
               </h3>
 
               <p className="text-base text-slate-700 leading-relaxed">
-                A common reason residents hesitate to make a Will is the fear of paying high stamp duty equivalent to asset sale deeds.
+                A common reason residents hesitate to make a Will is the fear of paying high stamp duty equivalent to property sale deeds.
                 In Punjab, the law provides complete relief:
               </p>
 
@@ -1409,11 +1409,11 @@ export default function LudhianaLocationClient({ faqs }: Props) {
                 <span>Section 12</span>
               </div>
               <h3 className="text-2xl sm:text-3xl font-extrabold text-[#172228] tracking-tight">
-                12. Transparent Pricing Plans for Ludhiana Residents
+                12. Clear Pricing Plans for Ludhiana Residents
               </h3>
 
               <p className="text-base text-slate-700 leading-relaxed">
-                Choose the service package that aligns with your estate complexity, whether you require a straightforward personal Will or full plant estate planning:
+                Choose the service package that aligns with your estate complexity, whether you require a straightforward personal Will or full industrial succession planning:
               </p>
 
               <div className="grid grid-cols-1 md:grid-cols-3 gap-6 pt-2">
@@ -1427,11 +1427,11 @@ export default function LudhianaLocationClient({ faqs }: Props) {
                       Online Lawyer-Drafted Will
                     </h3>
                     <div className="pt-2 pb-1">
-                      <span className="text-3xl font-extrabold text-[#172228]">₹1,990</span>
+                      <span className="text-3xl font-extrabold text-[#172228]">₹2,490</span>
                       <span className="text-xs text-slate-500 ml-1">all-inclusive</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Ideal for single flats, single houses, bank accounts, and demat holdings.
+                      Ideal for individual flats, single houses, bank accounts, and demat holdings.
                     </p>
                     <ul className="text-xs text-slate-600 space-y-2 pt-3 border-t border-slate-100">
                       <li className="flex items-center gap-2">
@@ -1457,7 +1457,7 @@ export default function LudhianaLocationClient({ faqs }: Props) {
                     onClick={handleStartDraft}
                     className="w-full inline-flex items-center justify-center py-2.5 px-4 rounded-xl bg-slate-900 text-white font-extrabold text-xs hover:bg-slate-800 transition-colors text-center cursor-pointer"
                   >
-                    Select Basic ₹1,990
+                    Select Basic ₹2,490
                   </a>
                 </div>
 
@@ -1468,10 +1468,10 @@ export default function LudhianaLocationClient({ faqs }: Props) {
                   </span>
                   <div className="space-y-2">
                     <span className="text-xs font-extrabold text-rose-300 uppercase tracking-wider block">
-                      Talk Tier
+                      Consultation Tier
                     </span>
                     <h3 className="font-extrabold text-lg text-white">
-                      Lawyer Talk &amp; Review
+                      Lawyer Consultation &amp; Review
                     </h3>
                     <div className="pt-2 pb-1">
                       <span className="text-3xl font-extrabold text-white">₹4,990</span>
@@ -1515,14 +1515,14 @@ export default function LudhianaLocationClient({ faqs }: Props) {
                       Full Service
                     </span>
                     <h3 className="font-extrabold text-lg text-[#172228]">
-                      Complete Ludhiana SRO Filing
+                      Complete Ludhiana SRO Registration
                     </h3>
                     <div className="pt-2 pb-1">
                       <span className="text-3xl font-extrabold text-[#172228]">₹9,990</span>
                       <span className="text-xs text-slate-500 ml-1">+ govt charges</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Turnkey support with NGDRS portal booking, SRO accompaniment, and doorstep visits.
+                      Turnkey support with NGDRS portal booking, SRO support, and doorstep visits.
                     </p>
                     <ul className="text-xs text-slate-600 space-y-2 pt-3 border-t border-slate-100">
                       <li className="flex items-center gap-2">
@@ -1535,7 +1535,7 @@ export default function LudhianaLocationClient({ faqs }: Props) {
                       </li>
                       <li className="flex items-center gap-2">
                         <Check className="w-3.5 h-3.5 text-emerald-500 shrink-0" />
-                        <span>Physical lawyer accompaniment at Ludhiana SRO</span>
+                        <span>Physical lawyer support at Ludhiana SRO</span>
                       </li>
                       <li className="flex items-center gap-2">
                         <Check className="w-3.5 h-3.5 text-emerald-500 shrink-0" />
@@ -1563,7 +1563,7 @@ export default function LudhianaLocationClient({ faqs }: Props) {
               </h3>
 
               <p className="text-base text-slate-700 leading-relaxed">
-                Find answers to common legal and procedural questions regarding drafting and registering a Will in Ludhiana and Punjab:
+                Find answers to common legal and procedural questions about drafting and registering a Will in Ludhiana and Punjab:
               </p>
 
               <div className="space-y-3">
@@ -1602,20 +1602,20 @@ export default function LudhianaLocationClient({ faqs }: Props) {
                 <span>Section 14</span>
               </div>
               <h3 className="text-2xl sm:text-3xl font-extrabold text-[#172228] tracking-tight">
-                14. Legal Citations: Estate &amp; Filing Laws
+                14. Legal Citations: Succession &amp; Filing Laws
               </h3>
 
               <p className="text-base text-slate-700 leading-relaxed">
-                All Will drafting, witnessing, and filing protocols signed by WillDrafting in Ludhiana strictly comply with Indian statutory legislation and Punjab revenue directions:
+                All Will drafting, witnessing, and filing steps signed by WillDrafting in Ludhiana strictly comply with Indian statutory legislation and Punjab revenue directions:
               </p>
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 text-xs">
                 <div className="p-4 rounded-xl bg-white border border-[#172228]/10 shadow-2xs space-y-1.5">
                   <span className="font-bold text-slate-900 block">
-                    Section 18(e), Filing Act, 1908
+                    Section 18(e), Registration Act, 1908
                   </span>
                   <p className="text-slate-600 leading-relaxed">
-                    Classifies the filing of a Will as a choice across India, confirming that an plain Will is legally binding if properly signed.
+                    Classifies the registration of a Will as optional across India, confirming that an unregistered Will is binding if properly signed.
                   </p>
                 </div>
 
@@ -1630,19 +1630,19 @@ export default function LudhianaLocationClient({ faqs }: Props) {
 
                 <div className="p-4 rounded-xl bg-white border border-[#172228]/10 shadow-2xs space-y-1.5">
                   <span className="font-bold text-slate-900 block">
-                    Section 213 Read with Section 57, ISA 1925
+                    Repealing and Amending Act, 2025
                   </span>
                   <p className="text-slate-600 leading-relaxed">
-                    Exempts non-presidency states including Punjab from needed court probate proceedings, as upheld in Ram Chand v. Sardara Singh.
+                    Removed Section 213 of the Indian Succession Act, so probate is optional across India. Punjab already followed this rule after Ram Chand v. Sardara Singh.
                   </p>
                 </div>
 
                 <div className="p-4 rounded-xl bg-white border border-[#172228]/10 shadow-2xs space-y-1.5">
                   <span className="font-bold text-slate-900 block">
-                    Section 31, Filing Act, 1908
+                    Section 31, Registration Act, 1908
                   </span>
                   <p className="text-slate-600 leading-relaxed">
-                    Authorizes Sub-Registrars to attend private residences or hospital rooms to register papers for medically infirm or elderly citizens.
+                    Authorizes Sub-Registrars to attend private homes or hospital rooms to register papers for medically infirm or older people.
                   </p>
                 </div>
 
@@ -1657,10 +1657,10 @@ export default function LudhianaLocationClient({ faqs }: Props) {
 
                 <div className="p-4 rounded-xl bg-white border border-[#172228]/10 shadow-2xs space-y-1.5">
                   <span className="font-bold text-slate-900 block">
-                    Greater Ludhiana Area Development Office Act
+                    Greater Ludhiana Area Development Authority Act
                   </span>
                   <p className="text-slate-600 leading-relaxed">
-                    Governs asset substitution and estate transfer steps for urban estate sectors in Ludhiana.
+                    Governs property substitution and inheritance transfer processes for urban estate sectors in Ludhiana.
                   </p>
                 </div>
               </div>
@@ -1724,7 +1724,7 @@ export default function LudhianaLocationClient({ faqs }: Props) {
           >
             <div className="flex items-center justify-between pb-3 border-b border-slate-200">
               <span className="font-bold text-sm text-slate-900">
-                Visual Blueprint: Ludhiana NRI &amp; Plant Estate Architecture
+                Visual Blueprint: Ludhiana NRI &amp; Industrial Estate Architecture
               </span>
               <button
                 onClick={() => setShowHighResModal(false)}

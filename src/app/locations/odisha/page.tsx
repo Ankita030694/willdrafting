@@ -77,23 +77,23 @@ export const metadata: Metadata = {
 const ODISHA_FAQS = [
   {
     q: "Is Will registration mandatory in Odisha?",
-    a: "No. Under Section 18(e) of the Registration Act, 1908, registering a Will is optional across Odisha. A Will written on standard paper is legally valid if executed voluntarily before two independent witnesses. However, registering your Will at an Odisha Sub-Registrar Office enters it into permanent Book III government custody. This prevents fraudulent succession claims and ensures swift mutation with Bhulekh Odisha, GA Department, BDA, and CDA.",
+    a: "No. Under Section 18(e) of the Registration Act, 1908, registering a Will is optional across Odisha. A Will written on standard paper is valid if executed by choice before two neutral witnesses. Still, registering your Will at an Odisha Sub-Registrar Office enters it into permanent Book III government custody. This prevents fraudulent succession claims and ensures swift mutation with Bhulekh Odisha, GA Department, BDA, and CDA.",
   },
   {
     q: "Is probate compulsory for a Will in Odisha under Orissa High Court rules?",
-    a: "No. Under Section 213 read with Section 57 of the Indian Succession Act, 1925, probate is compulsory only within the historical presidency towns of Mumbai, Kolkata, and Chennai. Odisha lies completely outside these presidency jurisdictions. The High Court of Orissa in Cuttack has repeatedly confirmed that court probate is non-compulsory for Hindu, Jain, Sikh, Buddhist, and Muslim Wills, allowing direct title succession with a registered Will.",
+    a: "No. Probate is no longer mandatory anywhere in India. The Repealing and Amending Act, 2025 removed Section 213, the old rule for Mumbai, Kolkata, and Chennai. The High Court of Orissa in Cuttack has repeatedly confirmed that court probate is non-compulsory for Hindu, Jain, Sikh, Buddhist, and Muslim Wills, allowing direct title succession with a registered Will.",
   },
   {
     q: "How are General Administration (GA) department leasehold properties in Bhubaneswar transferred through a Will?",
-    a: "Bhubaneswar has many 99-year residential leasehold plots granted by the General Administration & Public Grievance (GA & PG) Department. To transfer leasehold rights, the named beneficiary submits the registered Will, death certificate, legal heir details, and an affidavit to the GA Department. Upon scrutiny and payment of nominal administrative mutation charges, the GA Department executes a fresh leasehold substitution deed.",
+    a: "Bhubaneswar has many 99-year residential leasehold plots granted by the General Administration & Public Grievance (GA & PG) Department. To transfer leasehold rights, the named beneficiary submits the registered Will, death certificate, legal heir details, and an affidavit to the GA Department. Upon scrutiny and payment of small administrative mutation charges, the GA Department executes a fresh leasehold substitution deed.",
   },
   {
     q: "How does a registered Will help in Bhulekh Odisha land mutation (RoR / Patta)?",
     a: "Under the Odisha Mutation Manual, local Tahasildars require documentary proof of title before issuing a corrected Record of Rights (RoR / Patta). When an unregistered Will is produced, co-heirs often submit disputes during the 30-day proclamation period. A registered Will provides a statutory presumption of validity, enabling the Tahasildar to approve the mutation case smoothly on the Bhulekh Odisha portal.",
   },
   {
-    q: "What is the official government fee to register a Will in Odisha?",
-    a: "Testamentary Wills are completely exempt from ad-valorem stamp duty across Odisha under the Indian Stamp Act. You do not need expensive non-judicial stamp papers. At Odisha Sub-Registrar offices, citizens only pay a flat standard registration fee of approximately ₹100 under Book III plus nominal computer user and document scanning fees of ₹100 to ₹250. There are no percentage-based property market value charges.",
+    q: "What is the government fee to register a Will in Odisha?",
+    a: "Testamentary Wills are fully exempt from ad-valorem stamp duty across Odisha under the Indian Stamp Act. You do not need expensive non-judicial stamp papers. At Odisha Sub-Registrar offices, citizens only pay a flat standard registration fee of about ₹100 under Book III plus small computer user and document scanning fees of ₹100 to ₹250. There are no percentage-based property market value charges.",
   },
   {
     q: "Can BDA and CDA allotted plots or flats be bequeathed via a Will in Odisha?",
@@ -101,19 +101,19 @@ const ODISHA_FAQS = [
   },
   {
     q: "How do I book an appointment on the Odisha e-Registration portal (igrodisha.gov.in)?",
-    a: "Appointments are scheduled online through the Directorate of Registration Odisha portal (igrodisha.gov.in). You generate an e-Registration citizen token, select your local District Sub-Registrar or Sub-Registrar office, upload property schedule and party details, pay the nominal government fee online via Odisha Treasury Portal, and download your confirmed appointment time slot.",
+    a: "Appointments are scheduled online through the Directorate of Registration Odisha portal (igrodisha.gov.in). You generate an e-Registration citizen token, select your local District Sub-Registrar or Sub-Registrar office, upload property schedule and party details, pay the small government fee online via Odisha Treasury Portal, and download your confirmed appointment time slot.",
   },
   {
-    q: "Can senior citizens in Odisha register a Will from home under Section 31?",
-    a: "Yes. Under Section 31 of the Registration Act, 1908, elderly, bedridden, or medically unwell individuals can request a doorstep SRO visit. A registered medical practitioner issues a medical fitness certificate stating the testator is of sound mind but cannot travel. The Sub-Registrar attends your residence in Bhubaneswar, Cuttack, Puri, or any Odisha district with mobile biometric registration tools.",
+    q: "Can seniors in Odisha register a Will from home under Section 31?",
+    a: "Yes. Under Section 31 of the Registration Act, 1908, elderly, bedridden, or medically unwell people can request a doorstep SRO visit. A registered medical practitioner issues a medical fitness certificate stating the testator is of sound mind but cannot travel. The Sub-Registrar attends your home in Bhubaneswar, Cuttack, Puri, or any Odisha district with mobile biometric registration tools.",
   },
   {
     q: "Who can serve as valid attesting witnesses at Odisha Sub-Registrar offices?",
-    a: "Any two adult individuals of sound mind holding valid Aadhaar cards or government photo IDs can act as witnesses. Under Section 67 of the Indian Succession Act, witnesses must not be beneficiaries receiving any asset or bequest under the Will. Family doctors, trusted neighbors, or lifelong friends who can testify to the testator's sound mind are recommended.",
+    a: "Any two adult people of sound mind holding valid Aadhaar cards or government photo IDs can act as witnesses. Under Section 67 of the Indian Succession Act, witnesses must not be beneficiaries receiving any asset or bequest under the Will. Family doctors, trusted neighbors, or lifelong friends who can testify to the testator's sound mind are recommended.",
   },
   {
     q: "Are there restrictions on bequeathing agricultural land under the Odisha Land Reforms Act?",
-    a: "A person can bequeath agricultural land up to the ceiling limits established under the Odisha Land Reforms Act, 1960. However, special statutory restrictions apply under Sections 22 and 23 of the OLR Act regarding land transfers involving members of Scheduled Castes and Scheduled Tribes. Our estate advocates structure your bequests to ensure complete compliance with state revenue regulations.",
+    a: "A person can bequeath agricultural land up to the ceiling limits established under the Odisha Land Reforms Act, 1960. Still, special statutory restrictions apply under Sections 22 and 23 of the OLR Act about land transfers involving members of Scheduled Castes and Scheduled Tribes. Our estate advocates structure your bequests to ensure complete compliance with state revenue regulations.",
   },
 ];
 
@@ -142,7 +142,7 @@ export default function OdishaLocationPage() {
         url: canonicalUrl,
         name: "Will Drafting in Odisha: Legal Online Will Making Guide",
         description:
-          "Create a valid Will in Odisha. Expert lawyer drafting, Odisha e-Filing help, Bhulekh land name change, and family wealth protection.",
+          "Create a valid Will in Odisha. Expert lawyer drafting, Odisha e-Filing help, Bhulekh land mutation, and family wealth protection.",
         isPartOf: {
           "@type": "WebSite",
           "@id": "https://www.willdrafting.in/#website",
@@ -189,7 +189,7 @@ export default function OdishaLocationPage() {
         "@id": `${canonicalUrl}#legalservice`,
         name: "WillDrafting Odisha - Estate Planning & SRO Registration Desk",
         description:
-          "Professional Will drafting, lawyer check, Odisha e-Filing help, Bhulekh land record guidance, and Section 31 doorstep.",
+          "Expert Will drafting, lawyer check, Odisha e-Filing help, Bhulekh land record guidance, and Section 31 doorstep.",
         url: canonicalUrl,
         image: imageUrl,
         email: "hello@willdrafting.in",
@@ -213,14 +213,14 @@ export default function OdishaLocationPage() {
           { "@type": "City", name: "Jajpur" },
           { "@type": "City", name: "Bhadrak" },
         ],
-        priceRange: "₹1,990 - ₹9,990",
+        priceRange: "₹2,490 - ₹9,990",
         hasOfferCatalog: {
           "@type": "OfferCatalog",
           name: "Odisha Will Drafting & Registration Services",
           itemListElement: [
             {
               "@type": "Offer",
-              price: "1990",
+              price: "2490",
               priceCurrency: "INR",
               itemOffered: {
                 "@type": "Service",
@@ -260,7 +260,7 @@ export default function OdishaLocationPage() {
             "@type": "HowToStep",
             position: 1,
             name: "Audit Assets and Verify Leasehold Titles",
-            text: "List your cash and land assets across Odisha, including GA leaseholds in Bhubaneswar, BDA or CDA allotments, Bhulekh farm land, and banking investments.",
+            text: "List your movable and immovable properties across Odisha, including GA leaseholds in Bhubaneswar, BDA or CDA allotments, Bhulekh farm land, and banking investments.",
           },
           {
             "@type": "HowToStep",
@@ -278,13 +278,13 @@ export default function OdishaLocationPage() {
             "@type": "HowToStep",
             position: 4,
             name: "Book Odisha e-Registration Slot",
-            text: "Schedule an appointment on the Directorate of Filing Odisha portal (igrodisha.gov.in) and pay the nominal Book III filing fee online.",
+            text: "Schedule an appointment on the Directorate of Registration Odisha portal (igrodisha.gov.in) and pay the small Book III registration fee online.",
           },
           {
             "@type": "HowToStep",
             position: 5,
             name: "Complete Biometrics at Odisha SRO",
-            text: "Attend the SRO office with both signing witnesses for personal appearance, photo capture, and biometric thumbprinting to complete Book III filing.",
+            text: "Attend the SRO office with both attesting witnesses for personal appearance, photo capture, and biometric thumbprinting to complete Book III registration.",
           },
         ],
       },

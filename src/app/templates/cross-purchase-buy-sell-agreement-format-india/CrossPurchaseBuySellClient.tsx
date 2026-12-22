@@ -1639,7 +1639,7 @@ WITNESSES:
                 </div>
                 <p className="text-xs text-white/80 leading-relaxed">
                   Pair your Cross-Purchase Agreement with a valid Will so your family receives
-                  escrow cash smoothly without probate fights.
+                  escrow cash smoothly without probate disputes.
                 </p>
                 <button
                   onClick={handleStartDraft}

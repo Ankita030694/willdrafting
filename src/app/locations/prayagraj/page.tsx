@@ -85,7 +85,7 @@ export const PRAYAGRAJ_FAQS = [
   },
   {
     q: "Is probate required for immovable properties in Prayagraj?",
-    a: "No. Under Section 213 read with Section 57 of the Indian Succession Act, 1925, probate is mandatory only in the historical presidency towns of Mumbai, Kolkata, and Chennai. Prayagraj is a non-presidency city. The Allahabad High Court has consistently affirmed that court probate or letters of administration is not compulsory to establish inheritance rights over properties in Uttar Pradesh.",
+    a: "No. Probate is no longer mandatory anywhere in India. The Repealing and Amending Act, 2025 removed Section 213, the old rule for Mumbai, Kolkata, and Chennai. The Allahabad High Court has consistently affirmed that court probate or letters of administration is not compulsory to establish inheritance rights over properties in Uttar Pradesh.",
   },
   {
     q: "Why is a registered Will crucial for Prayagraj Development Authority (PDA) mutation?",
@@ -146,7 +146,7 @@ export default function PrayagrajLocationPage() {
         url: canonicalUrl,
         name: "Will Drafting in Prayagraj: Legal Online Will Guide",
         description:
-          "Draft your Will in Prayagraj with High Court lawyer review. Reliable UP IGRS filing guidance, PDA asset name change, and family wealth.",
+          "Draft your Will in Prayagraj with High Court lawyer review. Reliable UP IGRS registration guidance, PDA property mutation, and family wealth.",
         isPartOf: {
           "@type": "WebSite",
           "@id": "https://www.willdrafting.in/#website",
@@ -193,7 +193,7 @@ export default function PrayagrajLocationPage() {
         "@id": `${canonicalUrl}#legalservice`,
         name: "WillDrafting Prayagraj - Estate Planning & SRO Registration",
         description:
-          "Professional Will drafting, High Court lawyer review, UP IGRS portal filing, and doorstep signing support across Prayagraj, Civil.",
+          "Professional Will drafting, High Court lawyer review, UP IGRS portal registration, and doorstep signing support across Prayagraj, Civil.",
         url: canonicalUrl,
         image: imageUrl,
         telephone: "+91-8700343611",
@@ -222,14 +222,14 @@ export default function PrayagrajLocationPage() {
           { "@type": "City", name: "Kydganj" },
           { "@type": "City", name: "Shantipuram" },
         ],
-        priceRange: "₹1,990 - ₹9,990",
+        priceRange: "₹2,490 - ₹9,990",
         hasOfferCatalog: {
           "@type": "OfferCatalog",
           name: "Prayagraj Will Drafting & Registration Services",
           itemListElement: [
             {
               "@type": "Offer",
-              price: "1990",
+              price: "2490",
               priceCurrency: "INR",
               itemOffered: {
                 "@type": "Service",
@@ -269,19 +269,19 @@ export default function PrayagrajLocationPage() {
             "@type": "HowToStep",
             position: 1,
             name: "List Your Assets and Beneficiaries",
-            text: "List your Prayagraj assets including PDA plots, family houses, farm land, bank accounts, and investments. Nominate your heirs and choose an executor.",
+            text: "List your Prayagraj properties including PDA plots, ancestral houses, farm land, bank accounts, and investments. Nominate your beneficiaries and choose an executor.",
           },
           {
             "@type": "HowToStep",
             position: 2,
             name: "Draft Will with High Court Advocate Oversight",
-            text: "Draft your Will using our online legal platform or consult our experienced estate lawyers to add specific bequests, survivorship, and fight-prevention clauses.",
+            text: "Draft your Will using our online legal platform or consult our experienced succession lawyers to add specific bequests, survivorship, and fight-prevention clauses.",
           },
           {
             "@type": "HowToStep",
             position: 3,
             name: "Execute Before Two Independent Witnesses",
-            text: "Print the Will on plain A4 sheets and sign each page in the physical presence of two independent adult witnesses who are not heirs under the paper.",
+            text: "Print the Will on plain A4 sheets and sign each page in the physical presence of two independent adult witnesses who are not beneficiaries under the paper.",
           },
           {
             "@type": "HowToStep",
@@ -293,7 +293,7 @@ export default function PrayagrajLocationPage() {
             "@type": "HowToStep",
             position: 5,
             name: "Complete Biometric Verification at SRO",
-            text: "Visit the SRO office with your two witnesses and original IDs for digital biometric check, webcam photo capture, and official Book III filing.",
+            text: "Visit the SRO office with your two witnesses and original IDs for digital biometric check, webcam photo capture, and official Book III registration.",
           },
         ],
       },

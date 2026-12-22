@@ -346,7 +346,7 @@ const COMPARISON_ROWS = [
   {
     feature: "Probate & Court Validation",
     japanLaw: "Family Court probate (Ken'nin) mandatory for holographic wills",
-    indianLaw: "Probate needed only for wills in Mumbai, Kolkata, or Chennai",
+    indianLaw: "Probate is optional across India since December 2025",
     ringFenced: "Direct revenue mutation without waiting for foreign court decrees",
   },
   {

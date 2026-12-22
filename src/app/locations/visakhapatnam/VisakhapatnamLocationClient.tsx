@@ -128,32 +128,32 @@ const CHECKLIST_ITEMS = [
   {
     id: "item-1",
     title: "Aadhaar Card and PAN of Testator",
-    desc: "Primary government identity proof showing full legal name, date of birth, and permanent Visakhapatnam residence address.",
+    desc: "Primary government identity proof showing full legal name, date of birth, and permanent Visakhapatnam home address.",
   },
   {
     id: "item-2",
     title: "VMRDA Allotment Letters & GVMC Property Tax Receipts",
-    desc: "VMRDA plot allotment orders, GVMC asset tax assessment receipts, sale deeds, or apartment link papers in Vizag.",
+    desc: "VMRDA plot allotment orders, GVMC property tax assessment receipts, sale deeds, or flat link papers in Vizag.",
   },
   {
     id: "item-3",
     title: "Naval, Defense Pension & Financial Asset Records",
-    desc: "Eastern Naval Command pension books, AWHO or AFNHB society allotment papers, bank account statements, and demat holding sheets.",
+    desc: "Eastern Naval Command pension books, AWHO or AFNHB society allotment certificates, bank account statements, and demat holding sheets.",
   },
   {
     id: "item-4",
     title: "Details of Two Non-Beneficiary Witnesses",
-    desc: "Names, permanent addresses, phone numbers, and Aadhaar cards of two adult witnesses who will not receive any asset under the Will.",
+    desc: "Names, permanent addresses, phone numbers, and Aadhaar cards of two adult witnesses who will not receive any property under the Will.",
   },
   {
     id: "item-5",
     title: "MBBS Doctor Fitness Certificate (For Seniors)",
-    desc: "Medical fitness paper from a filed physician verifying mental soundness and lucid Will disposing capacity.",
+    desc: "Medical fitness certificate from a registered physician verifying mental soundness and lucid Will disposing capacity.",
   },
   {
     id: "item-6",
     title: "Executor and Guardian Appointment Details",
-    desc: "Identity and contact details of a trustworthy executor to administer the estate, and guardian for minor heirs.",
+    desc: "Identity and contact details of a trustworthy executor to administer the estate, and guardian for minor beneficiaries.",
   },
 ];
 
@@ -255,7 +255,7 @@ export default function VisakhapatnamLocationClient({ faqs }: Props) {
               </h1>
 
               <p className="text-base sm:text-lg text-slate-200 leading-relaxed font-normal max-w-2xl">
-                Protect family home assets, VMRDA plots, port shop assets, and Eastern Naval Command retirement estates across Visakhapatnam.
+                Protect family home properties, VMRDA plots, port commercial assets, and Eastern Naval Command retirement estates across Visakhapatnam.
                 Get experienced lawyer drafting, AP IGRS slot booking, and Section 31 doorstep home visits for senior Will makers.
               </p>
 
@@ -273,7 +273,7 @@ export default function VisakhapatnamLocationClient({ faqs }: Props) {
                   className="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-full bg-white/10 text-white font-bold text-sm sm:text-base hover:bg-white/15 transition-all border border-white/20 text-center"
                 >
                   <MapPin className="w-4 h-4 text-rose-300" />
-                  <span>Visakhapatnam SRO Directory</span>
+                  <span>Visakhapatnam SRO List</span>
                 </a>
               </div>
 
@@ -289,7 +289,7 @@ export default function VisakhapatnamLocationClient({ faqs }: Props) {
                 </div>
                 <div className="flex items-center gap-2">
                   <Check className="w-4 h-4 text-emerald-400 shrink-0" />
-                  <span>Non-Needed Probate</span>
+                  <span>Non-Mandatory Probate</span>
                 </div>
               </div>
             </div>
@@ -344,10 +344,10 @@ export default function VisakhapatnamLocationClient({ faqs }: Props) {
             {/* Stat 3 */}
             <div className="bg-white/70 sm:bg-transparent rounded-xl sm:rounded-none p-2.5 sm:p-3 border border-[#172228]/10 sm:border-0 md:border-l md:border-[#172228]/10 shadow-2xs sm:shadow-none flex flex-col items-center justify-center">
               <span className="block text-sm min-[390px]:text-base sm:text-xl lg:text-2xl font-extrabold text-[#172228] tracking-tight leading-tight whitespace-nowrap">
-                A Choice Probate
+                Optional Probate
               </span>
               <span className="text-[9px] min-[390px]:text-[10px] sm:text-xs font-bold uppercase tracking-wider text-[#55636D] mt-1 leading-tight">
-                Non-Presidency Town Rules
+                Probate Now Optional
               </span>
             </div>
 
@@ -494,10 +494,10 @@ export default function VisakhapatnamLocationClient({ faqs }: Props) {
                   <div className="p-4 rounded-2xl bg-slate-50/70 border border-slate-100 space-y-1.5">
                     <div className="flex items-center gap-2 font-bold text-sm text-slate-900">
                       <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0" />
-                      <span>Probate Not Needed</span>
+                      <span>Probate Not Compulsory</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Visakhapatnam is a non-presidency town governed under Andhra Pradesh High Court. Under Section 213 of the Indian Succession Act, court probate is strictly a choice.
+                      Court probate is strictly optional.
                     </p>
                   </div>
 
@@ -507,7 +507,7 @@ export default function VisakhapatnamLocationClient({ faqs }: Props) {
                       <span>Naval &amp; Coastal Asset Planning</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Vizag houses Eastern Naval Command veterans and port logistics operators. Clear Wills protect service pensions, housing scheme flats, and plant assets.
+                      Vizag houses Eastern Naval Command veterans and port logistics operators. Clear Wills protect service pensions, housing scheme flats, and industrial assets.
                     </p>
                   </div>
 
@@ -517,17 +517,17 @@ export default function VisakhapatnamLocationClient({ faqs }: Props) {
                       <span>Zero Andhra Pradesh Stamp Duty</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Wills attract ₹0 stamp duty in Andhra Pradesh. AP IGRS filing costs a flat legal fee of ₹1,000 plus nominal user charges.
+                      Wills attract ₹0 stamp duty in Andhra Pradesh. AP IGRS filing costs a flat legal fee of ₹1,000 plus small user charges.
                     </p>
                   </div>
 
                   <div className="p-4 rounded-2xl bg-slate-50/70 border border-slate-100 space-y-1.5">
                     <div className="flex items-center gap-2 font-bold text-sm text-slate-900">
                       <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0" />
-                      <span>VMRDA &amp; GVMC Asset Name Change</span>
+                      <span>VMRDA &amp; GVMC Property Mutation</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      A filed Will facilitates swift plot transfer at VMRDA and direct asset tax name name change across Greater Visakhapatnam City City Board wards.
+                      A registered Will facilitates swift plot transfer at VMRDA and direct property tax name mutation across Greater Visakhapatnam Municipal Corporation wards.
                     </p>
                   </div>
                 </div>
@@ -545,11 +545,11 @@ export default function VisakhapatnamLocationClient({ faqs }: Props) {
                   1. Will Drafting &amp; Legal Framework in Visakhapatnam
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Making a Will in Visakhapatnam follows the <strong>Indian Succession Act, 1925</strong> and the <strong>Filing Act, 1908</strong>.
+                  Making a Will in Visakhapatnam follows the <strong>Indian Succession Act, 1925</strong> and the <strong>Registration Act, 1908</strong>.
                   Any adult of sound mind can make a Will. It lets you pass on flats, plots, bank deposits, and shares to the people you choose.
                 </p>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Visakhapatnam is a major port and plant city. Many families own flats in MVP Colony, plots in Madhurawada, or shops in Gajuwaka.
+                  Visakhapatnam is a major port and industrial city. Many families own flats in MVP Colony, plots in Madhurawada, or shops in Gajuwaka.
                   A clear Will helps your family inherit these assets smoothly and avoids fights among relatives.
                 </p>
               </div>
@@ -571,7 +571,7 @@ export default function VisakhapatnamLocationClient({ faqs }: Props) {
                   </span>
                   <h3 className="font-bold text-sm text-slate-900">Free Consent</h3>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    Signed voluntarily without undue influence, coercion, family tension, or misrepresentation (Section 61).
+                    Signed by choice without undue influence, coercion, family tension, or misrepresentation (Section 61).
                   </p>
                 </div>
 
@@ -581,7 +581,7 @@ export default function VisakhapatnamLocationClient({ faqs }: Props) {
                   </span>
                   <h3 className="font-bold text-sm text-slate-900">Two Witnesses</h3>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    Must be signed in the physical presence of at least two independent adult witnesses (Section 63).
+                    Must be signed in front of at least two neutral adult witnesses (Section 63).
                   </p>
                 </div>
 
@@ -591,7 +591,7 @@ export default function VisakhapatnamLocationClient({ faqs }: Props) {
                   </span>
                   <h3 className="font-bold text-sm text-slate-900">Revocable Deed</h3>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    A Will can be amended, altered, or completely revoked by the Will maker anytime during their lifetime (Section 62).
+                    A Will can be amended, altered, or fully revoked by the Will maker anytime during their lifetime (Section 62).
                   </p>
                 </div>
               </div>
@@ -605,14 +605,14 @@ export default function VisakhapatnamLocationClient({ faqs }: Props) {
                   <span>REGISTRATION ACT PROVISIONS</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  2. Is Will Filing Needed in Andhra Pradesh?
+                  2. Is Will Registration Mandatory in Andhra Pradesh?
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Under <strong>Section 18(e) of the Filing Act, 1908</strong>, registering a Will is a choice in Andhra Pradesh.
-                  An plain Will written on plain paper and signed before two witnesses is legally valid.
+                  Under <strong>Section 18(e) of the Registration Act, 1908</strong>, registering a Will is optional in Andhra Pradesh.
+                  An unregistered Will written on plain paper and signed before two witnesses is valid.
                 </p>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  However, registering your Will at the Visakhapatnam SRO office gives strong legal proof.
+                  Still, registering your Will at the Visakhapatnam SRO office gives strong legal proof.
                   The office records your thumbprint, photo, and identity in Book III. This protects the Will from false fights.
                 </p>
               </div>
@@ -621,7 +621,7 @@ export default function VisakhapatnamLocationClient({ faqs }: Props) {
                 <div className="rounded-2xl border border-emerald-200 bg-emerald-50/50 p-6 space-y-3">
                   <div className="flex items-center gap-2 font-bold text-base text-emerald-950">
                     <ShieldCheck className="w-5 h-5 text-emerald-700" />
-                    <span>Filed Will (AP IGRS Book III)</span>
+                    <span>Registered Will (AP IGRS Book III)</span>
                   </div>
                   <ul className="space-y-2 text-xs text-emerald-900">
                     <li className="flex items-start gap-2">
@@ -634,7 +634,7 @@ export default function VisakhapatnamLocationClient({ faqs }: Props) {
                     </li>
                     <li className="flex items-start gap-2">
                       <Check className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
-                      <span>Accepted right away by GVMC, VMRDA, and nationalized banks without requiring a estate paper.</span>
+                      <span>Accepted right away by GVMC, VMRDA, and nationalized banks without requiring a succession certificate.</span>
                     </li>
                   </ul>
                 </div>
@@ -642,7 +642,7 @@ export default function VisakhapatnamLocationClient({ faqs }: Props) {
                 <div className="rounded-2xl border border-amber-200 bg-amber-50/50 p-6 space-y-3">
                   <div className="flex items-center gap-2 font-bold text-base text-amber-950">
                     <AlertTriangle className="w-5 h-5 text-amber-700" />
-                    <span>Plain Will Risks</span>
+                    <span>Unregistered Will Risks</span>
                   </div>
                   <ul className="space-y-2 text-xs text-amber-900">
                     <li className="flex items-start gap-2">
@@ -651,7 +651,7 @@ export default function VisakhapatnamLocationClient({ faqs }: Props) {
                     </li>
                     <li className="flex items-start gap-2">
                       <AlertTriangle className="w-4 h-4 text-amber-600 shrink-0 mt-0.5" />
-                      <span>No official government backup if the single physical original copy is lost, damaged, or hidden.</span>
+                      <span>No government backup if the single physical original copy is lost, damaged, or hidden.</span>
                     </li>
                     <li className="flex items-start gap-2">
                       <AlertTriangle className="w-4 h-4 text-amber-600 shrink-0 mt-0.5" />
@@ -670,39 +670,39 @@ export default function VisakhapatnamLocationClient({ faqs }: Props) {
                   <span>JUDICIAL PRECEDENT</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  3. Visakhapatnam Probate Rules: Non-Presidency Exemption
+                  3. Visakhapatnam Probate Rules: Now Optional Across India
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Under <strong>Section 213 of the Indian Succession Act, 1925</strong>, court probate is needed only in Mumbai, Kolkata, and Chennai.
+                  Probate is no longer mandatory anywhere in India. The Repealing and Amending Act, 2025 removed Section 213, the old rule for Mumbai, Kolkata, and Chennai.
                   Probate is a court order that certifies a Will is genuine.
                 </p>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Visakhapatnam is outside these old presidency towns. The Supreme Court of India in <em>Clarence Pais v. Union of India</em> confirmed that probate is a choice in Andhra Pradesh.
-                  Your family can transfer house titles, land, and bank funds directly using a filed Will.
+                  The Supreme Court of India in <em>Clarence Pais v. Union of India</em> confirmed that probate is optional in Andhra Pradesh.
+                  Your family can transfer house titles, land, and bank funds straight using a registered Will.
                 </p>
               </div>
 
               <div className="bg-white rounded-3xl border border-slate-200/90 p-6 md:p-8 shadow-xs space-y-4">
                 <h3 className="font-extrabold text-lg text-slate-900">
-                  Practical Impact for Vizag Asset Owners
+                  Practical Impact for Vizag Property Owners
                 </h3>
                 <div className="grid grid-cols-1 md:grid-cols-3 gap-4 text-xs">
                   <div className="p-4 rounded-xl bg-slate-50 border border-slate-200/60 space-y-2">
                     <span className="font-bold text-slate-900 block text-sm">No High Court Delay</span>
                     <p className="text-slate-600 leading-relaxed">
-                      Probate proceedings in civil courts can take 2 to 4 years. In Visakhapatnam, heirs can mutate titles right away without court probate.
+                      Probate proceedings in civil courts can take 2 to 4 years. In Visakhapatnam, beneficiaries can mutate titles right away without court probate.
                     </p>
                   </div>
                   <div className="p-4 rounded-xl bg-slate-50 border border-slate-200/60 space-y-2">
                     <span className="font-bold text-slate-900 block text-sm">Save High Court Fees</span>
                     <p className="text-slate-600 leading-relaxed">
-                      Probate in presidency towns incurs heavy court price check fees of up to 3% to 5%. Vizag residents save this entire court fee expenditure.
+                      Probate can cost up to 3% to 5% of the estate in court fees in some states. Vizag residents save this entire court fee expenditure.
                     </p>
                   </div>
                   <div className="p-4 rounded-xl bg-slate-50 border border-slate-200/60 space-y-2">
-                    <span className="font-bold text-slate-900 block text-sm">Direct Bank Transfer</span>
+                    <span className="font-bold text-slate-900 block text-sm">Direct Bank Transmission</span>
                     <p className="text-slate-600 leading-relaxed">
-                      Banks and mutual fund depositories in Vizag accept filed Wills with death papers for direct transfer without probate decrees.
+                      Banks and mutual fund depositories in Vizag accept registered Wills with death certificates for direct transmission without probate decrees.
                     </p>
                   </div>
                 </div>
@@ -717,11 +717,11 @@ export default function VisakhapatnamLocationClient({ faqs }: Props) {
                   <span>URBAN REVENUE MUTATION</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  4. VMRDA Plots &amp; GVMC Asset Name Change by Will
+                  4. VMRDA Plots &amp; GVMC Property Mutation by Will
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  In Visakhapatnam, asset records are updated by two main bodies:
-                  the <strong>VMRDA</strong> for planned layouts, and the <strong>GVMC</strong> for city asset tax records.
+                  In Visakhapatnam, property records are updated by two main bodies:
+                  the <strong>VMRDA</strong> for planned layouts, and the <strong>GVMC</strong> for city property tax records.
                 </p>
               </div>
 
@@ -729,19 +729,19 @@ export default function VisakhapatnamLocationClient({ faqs }: Props) {
                 <div className="bg-white rounded-2xl border border-slate-200/90 p-6 space-y-4 shadow-xs">
                   <div className="flex items-center gap-2 font-bold text-base text-slate-900">
                     <Landmark className="w-5 h-5 text-[#C65378]" />
-                    <span>VMRDA Layout Plot Estate</span>
+                    <span>VMRDA Layout Plot Succession</span>
                   </div>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    VMRDA develops and regulates home layouts across Madhurawada, Rushikonda, Pendurthi, and Anandapuram. When an allottee passes away:
+                    VMRDA develops and regulates housing layouts across Madhurawada, Rushikonda, Pendurthi, and Anandapuram. When an allottee passes away:
                   </p>
                   <ul className="space-y-2 text-xs text-slate-700">
                     <li className="flex items-center gap-2">
                       <Check className="w-4 h-4 text-emerald-600 shrink-0" />
-                      <span>Submit filed Will and certified death paper to VMRDA.</span>
+                      <span>Submit registered Will and certified death certificate to VMRDA.</span>
                     </li>
                     <li className="flex items-center gap-2">
                       <Check className="w-4 h-4 text-emerald-600 shrink-0" />
-                      <span>Provide legal heir paper or family member paper from Tahsildar.</span>
+                      <span>Provide legal heir certificate or family member certificate from Tahsildar.</span>
                     </li>
                     <li className="flex items-center gap-2">
                       <Check className="w-4 h-4 text-emerald-600 shrink-0" />
@@ -753,10 +753,10 @@ export default function VisakhapatnamLocationClient({ faqs }: Props) {
                 <div className="bg-white rounded-2xl border border-slate-200/90 p-6 space-y-4 shadow-xs">
                   <div className="flex items-center gap-2 font-bold text-base text-slate-900">
                     <Home className="w-5 h-5 text-[#5F7E75]" />
-                    <span>GVMC Asset Tax Name Name Change</span>
+                    <span>GVMC Property Tax Name Mutation</span>
                   </div>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    GVMC manages 98 city wards divided into 8 office zones. For apartments and houses in MVP Colony, Seethammadhara, or Gajuwaka:
+                    GVMC manages 98 city wards divided into 8 office zones. For flats and houses in MVP Colony, Seethammadhara, or Gajuwaka:
                   </p>
                   <ul className="space-y-2 text-xs text-slate-700">
                     <li className="flex items-center gap-2">
@@ -765,11 +765,11 @@ export default function VisakhapatnamLocationClient({ faqs }: Props) {
                     </li>
                     <li className="flex items-center gap-2">
                       <Check className="w-4 h-4 text-emerald-600 shrink-0" />
-                      <span>Attach filed Will copy, prior tax receipts, and death paper.</span>
+                      <span>Attach registered Will copy, prior tax receipts, and death certificate.</span>
                     </li>
                     <li className="flex items-center gap-2">
                       <Check className="w-4 h-4 text-emerald-600 shrink-0" />
-                      <span>Ward Revenue Secretary verifies files and updates GVMC asset tax records.</span>
+                      <span>Ward Revenue Secretary verifies files and updates GVMC property tax records.</span>
                     </li>
                   </ul>
                 </div>
@@ -784,10 +784,10 @@ export default function VisakhapatnamLocationClient({ faqs }: Props) {
                   <span>REGISTRATION OFFICES</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  5. Visakhapatnam SRO Directory: SRO Hubs
+                  5. Visakhapatnam SRO List: SRO Hubs
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Under the Filing and Stamps Office of Andhra Pradesh (AP IGRS), Visakhapatnam district has designated SRO Offices.
+                  Under the Registration and Stamps Department of Andhra Pradesh (AP IGRS), Visakhapatnam district has named SRO Offices.
                   Search or select an SRO below to inspect its operational address, area, and official timings:
                 </p>
               </div>
@@ -880,7 +880,7 @@ export default function VisakhapatnamLocationClient({ faqs }: Props) {
                   6. Locality Coverage: MVP Colony, Gajuwaka &amp; Beyond
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Our online Will drafting platform and senior lawyer help cater to all prime home, defense, and shop sectors across the Greater Visakhapatnam region:
+                  Our online Will drafting platform and senior lawyer help cater to all prime home, defense, and commercial sectors across the Greater Visakhapatnam region:
                 </p>
               </div>
 
@@ -911,7 +911,7 @@ export default function VisakhapatnamLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Specialized <strong>Will drafting services in MVP Colony</strong> and Seethammadhara for defense veterans, retired naval officers, and senior civil servants. Tailored for independent duplex houses, AWHO/AFNHB defense apartments, and smooth GVMC asset tax name change without requiring civil court probate decrees.
+                      Expert <strong>Will drafting services in MVP Colony</strong> and Seethammadhara for defense veterans, retired naval officers, and senior civil servants. Tailored for independent duplex houses, AWHO/AFNHB defense flats, and smooth GVMC property tax mutation without requiring civil court probate decrees.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -920,7 +920,7 @@ export default function VisakhapatnamLocationClient({ faqs }: Props) {
                         <span>SRO Hub: District Registrar Office, Dwarakanagar</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        AP IGRS Book III filing, lawyer attendance at Dwarakanagar SRO, and Section 31 doorstep visits for elderly naval veterans.
+                        AP IGRS Book III filing, lawyer attendance at Dwarakanagar SRO, and Section 31 doorstep visits for older naval veterans.
                       </p>
                     </div>
                   </div>
@@ -965,7 +965,7 @@ export default function VisakhapatnamLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Dedicated <strong>Will drafting services in Madhurawada</strong> and Rushikonda for tech entrepreneurs, NRI investors, and gated community villa owners. Protects VMRDA layout plots, sea-facing luxury apartments, startup equity shares, and mutual fund portfolios with clear executor powers.
+                      Dedicated <strong>Will drafting services in Madhurawada</strong> and Rushikonda for tech entrepreneurs, NRI investors, and gated community villa owners. Protects VMRDA layout plots, sea-facing high-end flats, startup equity shares, and mutual fund holdings with clear executor powers.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -974,7 +974,7 @@ export default function VisakhapatnamLocationClient({ faqs }: Props) {
                         <span>SRO Hub: Car Shed Junction, Madhurawada</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Fast-track AP IGRS slot scheduling, VMRDA plot title transfer clauses, and remote online drafting coordination for overseas Non-Resident Indians.
+                        Fast-track AP IGRS slot booking, VMRDA plot title transfer clauses, and remote online drafting support for overseas Non-Resident Indians.
                       </p>
                     </div>
                   </div>
@@ -999,7 +999,7 @@ export default function VisakhapatnamLocationClient({ faqs }: Props) {
                     <div className="flex items-center justify-between gap-2">
                       <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-rose-50 text-[#C65378] border border-rose-100">
                         <MapPin className="w-3.5 h-3.5" />
-                        Plant Core &amp; Port
+                        Industrial Core &amp; Port
                       </span>
                       <span className="text-[11px] font-semibold text-slate-500 bg-slate-100 px-2.5 py-1 rounded-lg">
                         SRO Gajuwaka
@@ -1013,13 +1013,13 @@ export default function VisakhapatnamLocationClient({ faqs }: Props) {
                     <div className="flex flex-wrap gap-1.5 text-[11px] text-slate-600">
                       <span className="px-2 py-0.5 rounded-md bg-slate-100 font-medium">Old Gajuwaka &amp; High School Road</span>
                       <span className="px-2 py-0.5 rounded-md bg-slate-100 font-medium">New Gajuwaka &amp; Srinagar</span>
-                      <span className="px-2 py-0.5 rounded-md bg-slate-100 font-medium">Auto Nagar Plant Complex</span>
+                      <span className="px-2 py-0.5 rounded-md bg-slate-100 font-medium">Auto Nagar Industrial Complex</span>
                       <span className="px-2 py-0.5 rounded-md bg-slate-100 font-medium">Kanithi &amp; Vadlapudi Railway Area</span>
-                      <span className="px-2 py-0.5 rounded-md bg-slate-100 font-medium">Tunglam &amp; Shop Corridors</span>
+                      <span className="px-2 py-0.5 rounded-md bg-slate-100 font-medium">Tunglam &amp; Commercial Corridors</span>
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Full <strong>Will drafting services in Gajuwaka</strong> and Auto Nagar for MSME manufacturing unit owners, shop fleet operators, and logistics contractors. Guarantees smooth transfer of shop sheds, APIIC plots, partnership shares, and equipment without business interruption.
+                      Full <strong>Will drafting services in Gajuwaka</strong> and Auto Nagar for MSME factory unit owners, commercial fleet operators, and logistics contractors. Guarantees smooth transfer of commercial sheds, APIIC plots, partnership shares, and equipment without business interruption.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1028,13 +1028,13 @@ export default function VisakhapatnamLocationClient({ faqs }: Props) {
                         <span>SRO Hub: High School Road, Gajuwaka</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Lawyer help at Gajuwaka SRO, business estate clauses for partnership firms, and multi-heir capital allocation protocols.
+                        Lawyer help at Gajuwaka SRO, business succession clauses for partnership firms, and multi-heir capital allocation steps.
                       </p>
                     </div>
                   </div>
 
                   <div className="pt-4 mt-4 border-t border-slate-100 flex items-center justify-between">
-                    <span className="text-xs font-bold text-slate-500">MSME &amp; Plant Estate</span>
+                    <span className="text-xs font-bold text-slate-500">MSME &amp; Industrial Succession</span>
                     <Link
                       href="/start"
                       onClick={handleStartDraft}
@@ -1053,7 +1053,7 @@ export default function VisakhapatnamLocationClient({ faqs }: Props) {
                     <div className="flex items-center justify-between gap-2">
                       <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-rose-50 text-[#C65378] border border-rose-100">
                         <MapPin className="w-3.5 h-3.5" />
-                        Steel Plant &amp; Duvvada Belt
+                        Steel Industrial &amp; Duvvada Belt
                       </span>
                       <span className="text-[11px] font-semibold text-slate-500 bg-slate-100 px-2.5 py-1 rounded-lg">
                         SRO Pedagantyada
@@ -1073,7 +1073,7 @@ export default function VisakhapatnamLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Professional <strong>Will drafting services in Kurmannapalem</strong> and Ukkunagaram for RINL steel plant retirees, Duvvada VSEZ executives, and port logistics personnel. Covers housing colony homes, terminal pension gratuity nominations, and private port transport assets.
+                      Expert <strong>Will drafting services in Kurmannapalem</strong> and Ukkunagaram for RINL steel plant retirees, Duvvada VSEZ executives, and port logistics personnel. Covers housing colony homes, terminal pension gratuity nominations, and private port transport assets.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1082,13 +1082,13 @@ export default function VisakhapatnamLocationClient({ faqs }: Props) {
                         <span>SRO Hub: Pedagantyada BC Road SRO</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Doorstep home visits for steel plant pensioners, CFMS fee challan processing, and Ward Sachivalayam name change support.
+                        Doorstep home visits for steel plant pensioners, CFMS fee challan processing, and Ward Sachivalayam mutation support.
                       </p>
                     </div>
                   </div>
 
                   <div className="pt-4 mt-4 border-t border-slate-100 flex items-center justify-between">
-                    <span className="text-xs font-bold text-slate-500">Steel Plant Retiree Estate</span>
+                    <span className="text-xs font-bold text-slate-500">Steel Plant Retiree Succession</span>
                     <Link
                       href="/start"
                       onClick={handleStartDraft}
@@ -1127,7 +1127,7 @@ export default function VisakhapatnamLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Reliable <strong>Will drafting services in Gopalapatnam</strong> and NAD Junction for multi-generation family homes, airport corridor shop shops, and NSTL defense research personnel. Preempts split lawsuits among joint family coparceners and secures undisputed title.
+                      Reliable <strong>Will drafting services in Gopalapatnam</strong> and NAD Junction for multi-generation family homes, airport belt commercial shops, and NSTL defense research personnel. Preempts partition lawsuits among joint family coparceners and secures undisputed title.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1136,13 +1136,13 @@ export default function VisakhapatnamLocationClient({ faqs }: Props) {
                         <span>SRO Hub: Main Road, Gopalapatnam</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Complete SRO token booking, senior citizen medical sanity check, and GVMC zone-wise asset tax record transfer.
+                        Complete SRO token booking, senior citizen medical sanity check, and GVMC zone-wise property tax record transmission.
                       </p>
                     </div>
                   </div>
 
                   <div className="pt-4 mt-4 border-t border-slate-100 flex items-center justify-between">
-                    <span className="text-xs font-bold text-slate-500">Shop &amp; Joint Family Homes</span>
+                    <span className="text-xs font-bold text-slate-500">Commercial &amp; Joint Family Homes</span>
                     <Link
                       href="/start"
                       onClick={handleStartDraft}
@@ -1181,7 +1181,7 @@ export default function VisakhapatnamLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Strategic <strong>Will drafting services in Pendurthi</strong> and Bheemili for farmhouses, family land parcels, highway shop plots, and historic coastal real estate. Formulated with clear boundary schedules and revenue survey numbers for smooth Pattadar Passbook estate.
+                      Strategic <strong>Will drafting services in Pendurthi</strong> and Bheemili for farmhouses, ancestral land parcels, highway commercial plots, and historic coastal real estate. Formulated with clear boundary schedules and revenue survey numbers for smooth Pattadar Passbook succession.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1190,7 +1190,7 @@ export default function VisakhapatnamLocationClient({ faqs }: Props) {
                         <span>SRO Hub: Pendurthi / Bheemili SRO Offices</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Farmland demarcation under AP Land Revenue rules, family asset split clarity, and Book III deed papers.
+                        Farmland demarcation under AP Land Revenue rules, ancestral property partition clarity, and Book III deed papers.
                       </p>
                     </div>
                   </div>
@@ -1216,13 +1216,13 @@ export default function VisakhapatnamLocationClient({ faqs }: Props) {
               <div className="space-y-2">
                 <div className="flex items-center gap-2 text-xs font-black uppercase tracking-wider text-[#C65378]">
                   <FileCheck className="w-4 h-4 text-[#C65378]" />
-                  <span>STEP-BY-STEP PROTOCOL</span>
+                  <span>STEP-BY-STEP PROCESS</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  7. Step-by-Step AP IGRS Will Filing Protocol
+                  7. Step-by-Step AP IGRS Will Registration Steps
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Registering a Will in Visakhapatnam is done via the AP IGRS portal (<code>filing.ap.gov.in</code>).
+                  Registering a Will in Visakhapatnam is done via the AP IGRS portal (<code>registration.ap.gov.in</code>).
                   Here are the 5 easy steps to register your Will:
                 </p>
               </div>
@@ -1239,7 +1239,7 @@ export default function VisakhapatnamLocationClient({ faqs }: Props) {
                     </h3>
                     <p className="text-xs text-slate-600 leading-relaxed">
                       Prepare your Will using our online legal platform or consult with our senior estate lawyers.
-                      Ensure full enumeration of all land and flats (VMRDA plots, GVMC houses) and cash assets (defense pensions, bank accounts, demat portfolios), with precise revocable declarations and executor appointments.
+                      Ensure full enumeration of all immovable properties (VMRDA plots, GVMC houses) and movable assets (defense pensions, bank accounts, demat holdings), with precise revocable declarations and executor appointments.
                     </p>
                   </div>
                 </div>
@@ -1251,11 +1251,11 @@ export default function VisakhapatnamLocationClient({ faqs }: Props) {
                   </div>
                   <div className="space-y-1.5 flex-1">
                     <h3 className="text-base font-extrabold text-slate-900">
-                      Sign Before Two Independent Witnesses
+                      Sign Before Two Neutral Witnesses
                     </h3>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Print the Will on clean A4 paper. The Will maker signs every page in the physical presence of two independent adult witnesses.
-                      Witnesses must not be heirs receiving assets under the Will. For elderly or medically frail Will makers, attach a medical fitness paper from an MBBS doctor.
+                      Print the Will on clean A4 paper. The Will maker signs every page in front of two neutral adult witnesses.
+                      Witnesses must not be beneficiaries receiving assets under the Will. For older or medically frail Will makers, attach a medical fitness certificate from an MBBS doctor.
                     </p>
                   </div>
                 </div>
@@ -1267,10 +1267,10 @@ export default function VisakhapatnamLocationClient({ faqs }: Props) {
                   </div>
                   <div className="space-y-1.5 flex-1">
                     <h3 className="text-base font-extrabold text-slate-900">
-                      Book SRO Appointment on AP IGRS Portal
+                      Book SRO Slot on AP IGRS Portal
                     </h3>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Log in to <code>filing.ap.gov.in</code>. Navigate to Public Data Entry and Book III (Will).
+                      Log in to <code>registration.ap.gov.in</code>. Navigate to Public Data Entry and Book III (Will).
                       Enter Will maker and witness details, choose your local Visakhapatnam SRO (e.g. Dwarakanagar or Madhurawada), generate the CFMS challan for the ₹1,000 legal fee, and download your confirmed appointment slot slip.
                     </p>
                   </div>
@@ -1287,7 +1287,7 @@ export default function VisakhapatnamLocationClient({ faqs }: Props) {
                     </h3>
                     <p className="text-xs text-slate-600 leading-relaxed">
                       On the appointment date, the Will maker and both witnesses appear before the SRO.
-                      The SRO officer conducts biometric thumb scanning, digital photograph capture, and verifies original Aadhaar cards. Our local lawyer physically accompanies you to facilitate quick token processing.
+                      The SRO officer conducts biometric thumb scanning, digital photo capture, and verifies Aadhaar cards. Our local lawyer physically accompanies you to facilitate quick token processing.
                     </p>
                   </div>
                 </div>
@@ -1302,7 +1302,7 @@ export default function VisakhapatnamLocationClient({ faqs }: Props) {
                       Official Filing in Book III Registry
                     </h3>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      The SRO enters the Will into the confidential Book III register. The filed deed is stamped with a unique paper number, scanned into the AP IGRS central database, and handed over to the Will maker or retained as an official sealed deposit.
+                      The SRO enters the Will into the confidential Book III register. The registered deed is stamped with a unique paper number, scanned into the AP IGRS central database, and handed over to the Will maker or retained as an official sealed deposit.
                     </p>
                   </div>
                 </div>
@@ -1320,8 +1320,8 @@ export default function VisakhapatnamLocationClient({ faqs }: Props) {
                   8. Section 31 Doorstep Filing for Seniors
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Under <strong>Section 31 of the Filing Act, 1908</strong>, the SRO can visit your home or hospital bed.
-                  This service helps senior citizens and unwell people who cannot travel to the filing office.
+                  Under <strong>Section 31 of the Registration Act, 1908</strong>, the SRO can visit your home or hospital bed.
+                  This service helps seniors and unwell people who cannot travel to the filing office.
                 </p>
               </div>
 
@@ -1331,13 +1331,13 @@ export default function VisakhapatnamLocationClient({ faqs }: Props) {
                 </h3>
                 <div className="grid grid-cols-1 md:grid-cols-3 gap-4 text-xs">
                   <div className="p-4 rounded-xl bg-slate-50 border border-slate-200/60 space-y-2">
-                    <span className="font-bold text-slate-900 block text-sm">Doctor Paper</span>
+                    <span className="font-bold text-slate-900 block text-sm">Doctor Certificate</span>
                     <p className="text-slate-600 leading-relaxed">
-                      An MBBS filed doctor must issue a formal paper confirming that the Will maker is medically unable to travel but is in a lucid, sound mental disposing state.
+                      An MBBS registered doctor must issue a formal certificate confirming that the Will maker is medically unable to travel but is in a lucid, sound mental disposing state.
                     </p>
                   </div>
                   <div className="p-4 rounded-xl bg-slate-50 border border-slate-200/60 space-y-2">
-                    <span className="font-bold text-slate-900 block text-sm">SRO Commission Form</span>
+                    <span className="font-bold text-slate-900 block text-sm">SRO Commission Application</span>
                     <p className="text-slate-600 leading-relaxed">
                       A formal Section 31 requisition letter is submitted to the local Visakhapatnam SRO along with the prescribed government commission travel fee.
                     </p>
@@ -1345,7 +1345,7 @@ export default function VisakhapatnamLocationClient({ faqs }: Props) {
                   <div className="p-4 rounded-xl bg-slate-50 border border-slate-200/60 space-y-2">
                     <span className="font-bold text-slate-900 block text-sm">Doorstep Biometrics</span>
                     <p className="text-slate-600 leading-relaxed">
-                      The SRO visits the residence in MVP Colony, Seethammadhara, or Gajuwaka with portable biometric equipment to capture fingerprints and complete filing.
+                      The SRO visits the home in MVP Colony, Seethammadhara, or Gajuwaka with portable biometric equipment to capture fingerprints and complete filing.
                     </p>
                   </div>
                 </div>
@@ -1420,10 +1420,10 @@ export default function VisakhapatnamLocationClient({ faqs }: Props) {
                   <span>ASSET CLASSIFICATIONS</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  10. Vizag Asset Types: Port, Naval &amp; Urban Estates
+                  10. Vizag Property Types: Port, Naval &amp; Urban Estates
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Visakhapatnam&apos;s diverse economic landscape includes home developments, defense housing societies, shop logistics setups, and plant manufacturing units:
+                  Visakhapatnam&apos;s diverse economic landscape includes home developments, defense housing societies, commercial logistics setups, and industrial manufacturing units:
                 </p>
               </div>
 
@@ -1434,7 +1434,7 @@ export default function VisakhapatnamLocationClient({ faqs }: Props) {
                   </span>
                   <h3 className="font-bold text-sm text-slate-900">Defense &amp; Naval Housing</h3>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    AWHO and AFNHB home societies, naval cooperative flats, and defense pension benefits across MVP Colony and Lawsons Bay.
+                    AWHO and AFNHB housing societies, naval cooperative flats, and defense pension benefits across MVP Colony and Lawsons Bay.
                   </p>
                 </div>
 
@@ -1444,7 +1444,7 @@ export default function VisakhapatnamLocationClient({ faqs }: Props) {
                   </span>
                   <h3 className="font-bold text-sm text-slate-900">VMRDA Approved Plots</h3>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    Freehold and leasehold home layout plots across Madhurawada, Rushikonda, Pendurthi, and Anandapuram corridors.
+                    Freehold and leasehold housing layout plots across Madhurawada, Rushikonda, Pendurthi, and Anandapuram belts.
                   </p>
                 </div>
 
@@ -1454,7 +1454,7 @@ export default function VisakhapatnamLocationClient({ faqs }: Props) {
                   </span>
                   <h3 className="font-bold text-sm text-slate-900">Port &amp; Logistics Assets</h3>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    Shop godowns, container freight logistics shares, and transport fleet assets connected with Visakhapatnam Port and Gangavaram.
+                    Commercial godowns, container freight logistics shares, and transport fleet assets connected with Visakhapatnam Port and Gangavaram.
                   </p>
                 </div>
 
@@ -1464,7 +1464,7 @@ export default function VisakhapatnamLocationClient({ faqs }: Props) {
                   </span>
                   <h3 className="font-bold text-sm text-slate-900">GVMC Home Homes</h3>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    Independent houses and multi-storey apartments in Waltair Uplands, Seethammadhara, Siripuram, and Dwarakanagar.
+                    Houses and multi-storey flats in Waltair Uplands, Seethammadhara, Siripuram, and Dwarakanagar.
                   </p>
                 </div>
 
@@ -1472,9 +1472,9 @@ export default function VisakhapatnamLocationClient({ faqs }: Props) {
                   <span className="w-8 h-8 rounded-xl bg-purple-50 text-purple-700 flex items-center justify-center font-bold text-sm">
                     <Scale className="w-4 h-4" />
                   </span>
-                  <h3 className="font-bold text-sm text-slate-900">Plant &amp; Auto Nagar Units</h3>
+                  <h3 className="font-bold text-sm text-slate-900">Industrial &amp; Auto Nagar Units</h3>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    MSME engineering sheds, APIIC plant plots, partnership shares, and fabrication workshops in Auto Nagar and Parawada.
+                    MSME engineering sheds, APIIC industrial plots, partnership shares, and fabrication workshops in Auto Nagar and Parawada.
                   </p>
                 </div>
 
@@ -1484,7 +1484,7 @@ export default function VisakhapatnamLocationClient({ faqs }: Props) {
                   </span>
                   <h3 className="font-bold text-sm text-slate-900">Bank Deposits &amp; Demat Portfolios</h3>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    Nationalized bank fixed deposits, mutual funds, demat equity portfolios, PPF accounts, and locker operation instructions.
+                    Nationalized bank fixed deposits, mutual funds, demat equity holdings, PPF accounts, and locker operation instructions.
                   </p>
                 </div>
               </div>
@@ -1502,7 +1502,7 @@ export default function VisakhapatnamLocationClient({ faqs }: Props) {
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
                   Unlike sale deeds or gift deeds, signing a Will does not require payment of ad-valorem stamp duty in Andhra Pradesh.
-                  Here is the official breakdown of fees payable for Will filing in Visakhapatnam:
+                  Here is the official breakdown of fees payable for Will registration in Visakhapatnam:
                 </p>
               </div>
 
@@ -1518,11 +1518,11 @@ export default function VisakhapatnamLocationClient({ faqs }: Props) {
                   <tbody className="divide-y divide-slate-100 text-slate-700">
                     <tr>
                       <td className="p-4 font-semibold">Andhra Pradesh Stamp Duty on Will</td>
-                      <td className="p-4 text-emerald-700 font-bold">₹0 (Completely Exempt)</td>
-                      <td className="p-4">Filing &amp; Stamps Dept AP</td>
+                      <td className="p-4 text-emerald-700 font-bold">₹0 (Fully Exempt)</td>
+                      <td className="p-4">Registration &amp; Stamps Dept AP</td>
                     </tr>
                     <tr>
-                      <td className="p-4 font-semibold">AP IGRS SRO Filing Fee</td>
+                      <td className="p-4 font-semibold">AP IGRS SRO Registration Fee</td>
                       <td className="p-4 font-bold text-[#C65378]">₹1,000 (Flat Legal Fee)</td>
                       <td className="p-4">SRO office Book III Account</td>
                     </tr>
@@ -1567,10 +1567,10 @@ export default function VisakhapatnamLocationClient({ faqs }: Props) {
                       Online Will Drafting
                     </h3>
                     <div className="text-3xl font-black text-slate-900">
-                      ₹1,990
+                      ₹2,490
                     </div>
                     <p className="text-xs text-slate-600">
-                      Ideal for people with home assets, bank savings, and demat accounts.
+                      Ideal for people with home properties, bank savings, and demat accounts.
                     </p>
                     <ul className="space-y-2.5 text-xs text-slate-700 pt-3 border-t border-slate-100">
                       <li className="flex items-center gap-2">
@@ -1606,18 +1606,18 @@ export default function VisakhapatnamLocationClient({ faqs }: Props) {
                       Full
                     </span>
                     <h3 className="font-extrabold text-xl text-slate-900">
-                      Lawyer Talk
+                      Lawyer Consult
                     </h3>
                     <div className="text-3xl font-black text-slate-900">
                       ₹4,990
                     </div>
                     <p className="text-xs text-slate-600">
-                      Senior estate lawyer review for naval veterans, VMRDA plots, port shop assets, and multiple heirs.
+                      Senior estate lawyer review for naval veterans, VMRDA plots, port commercial assets, and multiple heirs.
                     </p>
                     <ul className="space-y-2.5 text-xs text-slate-700 pt-3 border-t border-slate-100">
                       <li className="flex items-center gap-2">
                         <Check className="w-4 h-4 text-emerald-600 shrink-0" />
-                        <span>Everything in Standard</span>
+                        <span>All of it in Standard</span>
                       </li>
                       <li className="flex items-center gap-2">
                         <Check className="w-4 h-4 text-emerald-600 shrink-0" />
@@ -1648,7 +1648,7 @@ export default function VisakhapatnamLocationClient({ faqs }: Props) {
                       Doorstep SRO
                     </span>
                     <h3 className="font-extrabold text-xl text-slate-900">
-                      Complete SRO Filing
+                      Complete SRO Registration
                     </h3>
                     <div className="text-3xl font-black text-slate-900">
                       ₹9,990
@@ -1667,11 +1667,11 @@ export default function VisakhapatnamLocationClient({ faqs }: Props) {
                       </li>
                       <li className="flex items-center gap-2">
                         <Check className="w-4 h-4 text-emerald-600 shrink-0" />
-                        <span>Section 31 home visit coordination</span>
+                        <span>Section 31 home visit support</span>
                       </li>
                       <li className="flex items-center gap-2">
                         <Check className="w-4 h-4 text-emerald-600 shrink-0" />
-                        <span>Collection of filed Book III deed</span>
+                        <span>Collection of registered Book III deed</span>
                       </li>
                     </ul>
                   </div>
@@ -1690,13 +1690,13 @@ export default function VisakhapatnamLocationClient({ faqs }: Props) {
               <div className="space-y-2">
                 <div className="flex items-center gap-2 text-xs font-black uppercase tracking-wider text-[#C65378]">
                   <HelpCircle className="w-4 h-4 text-[#C65378]" />
-                  <span>FREQUENTLY ASKED QUESTIONS</span>
+                  <span>OFTEN ASKED QUESTIONS</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
                   13. Frequently Asked Questions: Visakhapatnam Wills
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Authoritative legal answers to common questions about signing and registering a Will in Visakhapatnam:
+                  Trusted legal answers to common questions about signing and registering a Will in Visakhapatnam:
                 </p>
               </div>
 
@@ -1741,7 +1741,7 @@ export default function VisakhapatnamLocationClient({ faqs }: Props) {
                   14. Legal References &amp; Andhra Pradesh Rules
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Our Will drafting protocols comply strictly with central estate statutes and Andhra Pradesh government regulations:
+                  Our Will drafting steps comply strictly with central succession statutes and Andhra Pradesh government regulations:
                 </p>
               </div>
 
@@ -1751,16 +1751,16 @@ export default function VisakhapatnamLocationClient({ faqs }: Props) {
                     Indian Succession Act 1925
                   </span>
                   <p className="text-xs text-slate-600">
-                    Sections 59, 62, 63, and Section 213 (Non-Presidency Town Probate Exemption).
+                    Sections 59, 62, and 63. Section 213, the old probate rule, was removed in December 2025.
                   </p>
                 </div>
 
                 <div className="bg-white rounded-2xl border border-slate-200/80 p-5 space-y-1.5 shadow-xs">
                   <span className="font-bold text-xs text-slate-900 block">
-                    Filing Act 1908
+                    Registration Act 1908
                   </span>
                   <p className="text-xs text-slate-600">
-                    Section 18(e) (A Choice Filing) and Section 31 (Doorstep Home Commission).
+                    Section 18(e) (Optional Filing) and Section 31 (Doorstep Home Commission).
                   </p>
                 </div>
 
@@ -1769,7 +1769,7 @@ export default function VisakhapatnamLocationClient({ faqs }: Props) {
                     AP IGRS Portal
                   </span>
                   <p className="text-xs text-slate-600">
-                    Filing &amp; Stamps Dept, Government of Andhra Pradesh: <code>filing.ap.gov.in</code>.
+                    Registration &amp; Stamps Dept, Government of Andhra Pradesh: <code>registration.ap.gov.in</code>.
                   </p>
                 </div>
 
@@ -1778,7 +1778,7 @@ export default function VisakhapatnamLocationClient({ faqs }: Props) {
                     Andhra High Court Precedents
                   </span>
                   <p className="text-xs text-slate-600">
-                    <em>Clarence Pais v. Union of India</em> &amp; AP High Court rulings on non-needed probate.
+                    <em>Clarence Pais v. Union of India</em> &amp; AP High Court rulings on non-mandatory probate.
                   </p>
                 </div>
               </div>
@@ -1787,11 +1787,11 @@ export default function VisakhapatnamLocationClient({ faqs }: Props) {
             {/* BOTTOM CONVERSION CTA BANNER */}
             <section className="rounded-3xl bg-gradient-to-br from-[#172228] to-[#212F35] text-white p-8 sm:p-12 text-center space-y-5 shadow-xl">
               <h3 className="text-2xl sm:text-3xl md:text-4xl font-extrabold text-white">
-                Protect Your Visakhapatnam Assets &amp; Family Legacy
+                Protect Your Visakhapatnam Properties &amp; Family Legacy
               </h3>
               <p className="text-sm sm:text-base text-slate-200 max-w-2xl mx-auto leading-relaxed">
-                Do not leave your VMRDA plots, GVMC apartments, or naval retirement savings to bitter court fights.
-                Draft a legally valid Will in minutes or consult our senior estate lawyers.
+                Do not leave your VMRDA plots, GVMC flats, or naval retirement savings to bitter court fights.
+                Draft a valid Will in minutes or consult our senior estate lawyers.
               </p>
               <div className="pt-3 flex flex-col sm:flex-row items-center justify-center gap-4">
                 <a
@@ -1799,7 +1799,7 @@ export default function VisakhapatnamLocationClient({ faqs }: Props) {
                   onClick={handleStartDraft}
                   className="w-full sm:w-auto px-8 py-3.5 rounded-full bg-[#C65378] text-white font-extrabold text-sm sm:text-base hover:bg-[#a13c5d] transition-all cursor-pointer shadow-lg shadow-[#C65378]/25"
                 >
-                  Start Your Will Online (₹1,990)
+                  Start Your Will Online (₹2,490)
                 </a>
                 <Link
                   href="/contact"

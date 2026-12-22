@@ -60,36 +60,36 @@ const TOC_ITEMS = [
 
 const FAQS = [
   {
-    q: "Does a filed nominee become the absolute owner of the society flat?",
-    a: "No. Under the Supreme Court landmark ruling in Indrani Wahi v. Registrar of Co-operative Societies (2016) and Sarbati Devi (1984), a nominee is only an agent or trustee for the rightful legal heirs. Under Section 154B-13 of the Maharashtra Co-operative Societies Act, the nominee is admitted only as a Provisional Member until the estate rights are decided among lawful heirs.",
+    q: "Does a registered nominee become the absolute owner of the society flat?",
+    a: "No. Under the Supreme Court landmark ruling in Indrani Wahi v. Registrar of Co-operative Societies (2016) and Sarbati Devi (1984), a nominee is only an agent or trustee for the rightful legal heirs. Under Section 154B-13 of the Maharashtra Co-operative Societies Act, the nominee is admitted only as a Provisional Member until the succession rights are decided among lawful heirs.",
   },
   {
     q: "Can the Society Managing Committee demand a Probate before transferring the flat?",
-    a: "No, a society cannot insist on Probate if all legal heirs are united and execute an Indemnity Bond (Appendix 17) and Consent Affidavits (Appendix 19) along with a 15-day newspaper public notice (Appendix 16). Under Maharashtra Model Bye-Laws 35 and 36, and the Bombay High Court ruling in Ramdas Shivram Sattur, probate is needed only if rival family claimants file formal fights in court.",
+    a: "No, a society cannot insist on Probate if all legal heirs are united and execute an Indemnity Bond (Appendix 17) and Consent Affidavits (Appendix 19) along with a 15-day newspaper public notice (Appendix 16). Under Maharashtra Model Bye-Laws 35 and 36, and the Bombay High Court ruling in Ramdas Shivram Sattur, probate is mandatory only if rival family claimants file formal fights in court.",
   },
   {
     q: "What is the maximum transfer fee a housing society can charge upon death?",
-    a: "Under the Maharashtra Government Notification under Section 79A of the MCS Act, the maximum transfer fee of Rs. 25,000 applies strictly to regular open-market sales. For transfer upon death to legal heirs or nominees, the transfer fee is strictly Rs. 0. The society can only collect a nominal Entrance Fee of Rs. 100 and a share transfer fee of Rs. 500.",
+    a: "Under the Maharashtra Government Notification under Section 79A of the MCS Act, the maximum transfer fee of Rs. 25,000 applies strictly to regular open-market sales. For transmission upon death to legal heirs or nominees, the transfer fee is strictly Rs. 0. The society can only collect a small Entrance Fee of Rs. 100 and a share transfer fee of Rs. 500.",
   },
   {
     q: "What happens if the housing society fails to respond within 90 days?",
-    a: "Under Section 154B-13(3) and Section 22(2) of the Maharashtra Co-operative Societies Act, the Managing Committee must decide on the membership transfer form within 90 days. If the society fails to communicate any decision within 90 days, the applicant is deemed to have been admitted as a member, and an immediate appeal lies to the Deputy Registrar under Section 23.",
+    a: "Under Section 154B-13(3) and Section 22(2) of the Maharashtra Co-operative Societies Act, the Managing Committee must decide on the membership transmission application within 90 days. If the society fails to communicate any decision within 90 days, the applicant is deemed to have been admitted as a member, and an immediate appeal lies to the Deputy Registrar under Section 23.",
   },
   {
-    q: "What are the essential Appendix Forms required under Maharashtra Model Bye-Laws?",
-    a: "The primary forms are: Appendix 14 (membership form by nominee), Appendix 15 (membership form by legal heirs when no nomination exists), Appendix 16 (15-day newspaper notice inviting objections), Appendix 17 (filed indemnity bond to protect society), and Appendix 19 (consent and no-objection deed from other legal heirs).",
+    q: "What are the key Appendix Forms required under Maharashtra Model Bye-Laws?",
+    a: "The primary forms are: Appendix 14 (membership application by nominee), Appendix 15 (membership application by legal heirs when no nomination exists), Appendix 16 (15-day newspaper notice inviting objections), Appendix 17 (registered indemnity bond to protect society), and Appendix 19 (consent and no-objection deed from other legal heirs).",
   },
   {
     q: "What is the difference between an Associate Member and a Nominee?",
-    a: "An Associate Member holds joint ownership of shares on the share paper during the lifetime of the member under Section 154B-1(18)(b). A Nominee is merely named in the society register to receive shares in trust upon death. An associate member who is also a co-owner in the filed sale deed has direct survivorship claims.",
+    a: "An Associate Member holds joint ownership of shares on the share certificate during the lifetime of the member under Section 154B-1(18)(b). A Nominee is merely named in the society register to receive shares in trust upon death. An associate member who is also a co-owner in the registered sale deed has direct survivorship claims.",
   },
   {
-    q: "Is public notice in two newspapers needed for flat transfer?",
-    a: "Yes. When transferring flat shares without a court probate or estate paper, Bye-Laws 35 and 36 require the society to publish a 15-day public notice in two local newspapers (one in English and one in the vernacular language, such as Marathi or Hindi) inviting objections at the applicant's expense.",
+    q: "Is public notice in two newspapers compulsory for flat transmission?",
+    a: "Yes. When transferring flat shares without a court probate or succession certificate, Bye-Laws 35 and 36 require the society to publish a 15-day public notice in two local newspapers (one in English and one in the vernacular language, such as Marathi or Hindi) inviting objections at the applicant's expense.",
   },
   {
-    q: "Can legal heirs sell the flat before transferring the society share paper?",
-    a: "No. Prospective buyers and home loan banks require a clear chain of title. The share paper must first be formally endorsed with the names of the legal heirs, and city asset tax records must be mutated before signing a filed sale deed.",
+    q: "Can legal heirs sell the flat before transferring the society share certificate?",
+    a: "No. Prospective buyers and home loan banks require a clear chain of title. The share certificate must first be formally endorsed with the names of the legal heirs, and municipal property tax records must be mutated before signing a registered sale deed.",
   },
 ];
 
@@ -173,7 +173,7 @@ export default function HousingSocietyDocumentCheckerClient() {
         },
         {
           name: "Certified Death Certificate",
-          desc: "Issued by the City City Board / local registrar of births & deaths.",
+          desc: "Issued by the Municipal Corporation / local registrar of births & deaths.",
           mandatory: true,
         },
         {
@@ -207,12 +207,12 @@ export default function HousingSocietyDocumentCheckerClient() {
       formsList = [
         {
           name: "Appendix 15 (Heir Membership Form)",
-          desc: "Legal form under Section 154B-13 supported by filed Will.",
+          desc: "Legal application under Section 154B-13 supported by registered Will.",
           mandatory: true,
         },
         {
           name: "Certified Copy of Registered Will",
-          desc: "Photocopy with filing seal from SRO office alongside original for check.",
+          desc: "Photocopy with registration seal from SRO office alongside original for check.",
           mandatory: true,
         },
         {
@@ -222,7 +222,7 @@ export default function HousingSocietyDocumentCheckerClient() {
         },
         {
           name: "Appendix 19 (Consent / NOC from Co-Heirs)",
-          desc: "Sworn Note by other surviving family members affirming no objection to transfer.",
+          desc: "Affidavit by other surviving family members affirming no objection to transmission.",
           mandatory: coHeirStatus === "amicable",
         },
         {
@@ -241,12 +241,12 @@ export default function HousingSocietyDocumentCheckerClient() {
       formsList = [
         {
           name: "Appendix 14 (Nominee Membership Form)",
-          desc: "Form for membership by filed nominee with nomination reference number.",
+          desc: "Application for membership by registered nominee with nomination reference number.",
           mandatory: true,
         },
         {
           name: "Certified Death Certificate",
-          desc: "Original or notarized copy issued by City City Board.",
+          desc: "Original or notarized copy issued by Municipal Corporation.",
           mandatory: true,
         },
         {
@@ -278,12 +278,12 @@ export default function HousingSocietyDocumentCheckerClient() {
       formsList = [
         {
           name: "Appendix 15 (Heir Membership Application)",
-          desc: "Form by Will heir under plain Will.",
+          desc: "Application by Will heir under unregistered Will.",
           mandatory: true,
         },
         {
           name: "Original Unregistered Will",
-          desc: "Original paper signed by Will maker and two signing witnesses.",
+          desc: "Original paper signed by Will maker and two attesting witnesses.",
           mandatory: true,
         },
         {
@@ -293,12 +293,12 @@ export default function HousingSocietyDocumentCheckerClient() {
         },
         {
           name: "Appendix 19 (Consent Affidavits from All Class-I Heirs)",
-          desc: "Needed signed consent from spouse, children, and mother of deceased.",
+          desc: "Mandatory signed consent from spouse, children, and mother of deceased.",
           mandatory: true,
         },
         {
           name: "Appendix 16 (15-Day Public Notice in 2 Newspapers)",
-          desc: "Needed public objection window in English and local language newspapers.",
+          desc: "Compulsory public objection window in English and local language newspapers.",
           mandatory: true,
         },
       ];
@@ -312,7 +312,7 @@ export default function HousingSocietyDocumentCheckerClient() {
       formsList = [
         {
           name: "Appendix 15 (Legal Heir Membership Application)",
-          desc: "Form submitted jointly or by the designated family agent.",
+          desc: "Application submitted jointly or by the designated family representative.",
           mandatory: true,
         },
         {
@@ -322,7 +322,7 @@ export default function HousingSocietyDocumentCheckerClient() {
         },
         {
           name: "Appendix 19 (Registered Release Deed or Consent NOC)",
-          desc: "Release deed or notarized NOC from siblings and mother.",
+          desc: "Relinquishment deed or notarized NOC from siblings and mother.",
           mandatory: true,
         },
         {
@@ -347,12 +347,12 @@ export default function HousingSocietyDocumentCheckerClient() {
       formsList = [
         {
           name: "Appendix 15 (Sole Heir Membership Application)",
-          desc: "Standard form form for transfer of deceased member shares.",
+          desc: "Standard application form for transmission of deceased member shares.",
           mandatory: true,
         },
         {
           name: "Sole Heir Certificate / Family Pedigree Affidavit",
-          desc: "Sworn Note affirmed before Executive Magistrate confirming no other Class-I heirs exist.",
+          desc: "Affidavit affirmed before Executive Magistrate confirming no other Class-I heirs exist.",
           mandatory: true,
         },
         {
@@ -371,7 +371,7 @@ export default function HousingSocietyDocumentCheckerClient() {
     if (shareCertificateStatus === "lost") {
       formsList.push({
         name: "Police Lost Document FIR & Form 39 Indemnity",
-        desc: "Police Non-Cognizable report (NCR/FIR) and indemnity bond on Rs. 500 stamp paper for issuance of duplicate share paper.",
+        desc: "Police Non-Cognizable report (NCR/FIR) and indemnity bond on Rs. 500 stamp paper for issuance of duplicate share certificate.",
         mandatory: true,
       });
     }
@@ -379,7 +379,7 @@ export default function HousingSocietyDocumentCheckerClient() {
     if (saleDeedStatus === "old_unregistered") {
       formsList.push({
         name: "Stamp Duty Adjudication & Regularization Petition",
-        desc: "Old allotment agreements or plain deeds must be regularized at the Collector of Stamps before clean conveyance.",
+        desc: "Old allotment agreements or unregistered deeds must be regularized at the Collector of Stamps before clean conveyance.",
         mandatory: true,
       });
     }
@@ -551,7 +551,7 @@ ATTESTED & IDENTIFIED BY ADVOCATE / NOTARY PUBLIC`;
               className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-full bg-white text-[#172228] hover:bg-slate-100 font-extrabold text-sm sm:text-base transition-transform hover:-translate-y-0.5 shadow-md"
             >
               <Sparkles className="w-4 h-4 text-[#C65378]" />
-              <span>Draft Fight-Proof Will</span>
+              <span>Draft Dispute-Proof Will</span>
             </button>
           </div>
         </div>
@@ -629,7 +629,7 @@ ATTESTED & IDENTIFIED BY ADVOCATE / NOTARY PUBLIC`;
             <div className="bg-white rounded-2xl border border-slate-200/90 shadow-xs p-4 text-xs text-slate-600 space-y-2">
               <div className="flex items-center gap-2 font-bold text-[#172228]">
                 <ShieldCheck className="w-4 h-4 text-[#5F7E75]" />
-                <span>Legal Office</span>
+                <span>Legal Authority</span>
               </div>
               <p className="leading-relaxed text-[11px]">
                 Governed by Sections 30, 79A, and 154B-13 of the MCS Act 1960, Model Bye-Laws 34-39, Delhi DCS Act 2003, and Supreme Court rulings in Indrani Wahi &amp; Sarbati Devi.
@@ -654,15 +654,15 @@ ATTESTED & IDENTIFIED BY ADVOCATE / NOTARY PUBLIC`;
                     <strong>Nominee is Trustee, Not Absolute Owner:</strong> Under the landmark Supreme
                     Court ruling in <em>Indrani Wahi v. Registrar</em>, the cooperative society is bound to
                     transfer shares to the nominee, but the nominee holds title solely as a trustee for the
-                    lawful legal heirs under estate law.
+                    lawful legal heirs under succession law.
                   </span>
                 </li>
                 <li className="flex items-start gap-2">
                   <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
                   <span>
                     <strong>Section 154B-13 Legal Hierarchy:</strong> In Maharashtra, Section 154B-13
-                    establishes that transfer takes place first via filed Will, followed by
-                    Heirship Paper, Estate Paper, Family Arrangement, or Nomination.
+                    establishes that transmission takes place first via registered Will, followed by
+                    Heirship Certificate, Succession Certificate, Family Arrangement, or Nomination.
                   </span>
                 </li>
                 <li className="flex items-start gap-2">
@@ -670,7 +670,7 @@ ATTESTED & IDENTIFIED BY ADVOCATE / NOTARY PUBLIC`;
                   <span>
                     <strong>Zero Transfer Premium on Demise:</strong> Demanding Rs. 25,000 or lakhs as
                     transfer fee or voluntary donation upon death is illegal under Section 79A. Societies
-                    can only charge a nominal Rs. 100 entrance fee and Rs. 500 share transfer fee.
+                    can only charge a small Rs. 100 entrance fee and Rs. 500 share transfer fee.
                   </span>
                 </li>
                 <li className="flex items-start gap-2">
@@ -691,13 +691,13 @@ ATTESTED & IDENTIFIED BY ADVOCATE / NOTARY PUBLIC`;
                 <span>STATUTORY FOUNDATION</span>
               </div>
               <h2 className="text-xl sm:text-2xl md:text-3xl font-extrabold text-slate-900 tracking-tight">
-                1. Legal Rules: Flat Transfer under MCS Act 1960
+                1. Legal Rules: Flat Transmission under MCS Act 1960
               </h2>
               <div className="space-y-3 text-slate-700 leading-relaxed text-sm md:text-base">
                 <p>
                   In cities like Mumbai, Pune, Thane, and Delhi, cooperative housing societies (CHS)
-                  manage most apartment buildings. When a flat owner dies, the family must transfer the
-                  share paper. In legal terms, this is called <strong>transfer</strong>. It is
+                  manage most flat buildings. When a flat owner dies, the family must transfer the
+                  share certificate. In legal terms, this is called <strong>transmission</strong>. It is
                   different from a regular flat sale.
                 </p>
                 <p>
@@ -707,7 +707,7 @@ ATTESTED & IDENTIFIED BY ADVOCATE / NOTARY PUBLIC`;
                 </p>
                 <p>
                   Under <strong>Section 154B-13</strong>, housing societies must follow a clear priority
-                  order. The society must transfer the flat using a filed Will, a heir paper, a
+                  order. The society must transfer the flat using a registered Will, an heir certificate, a
                   court order, a family deed, or a nomination. A nominee who gets the flat without heir
                   consent is only a <strong>Provisional Member</strong>. The nominee holds the flat in trust
                   for the true legal heirs.
@@ -734,7 +734,7 @@ ATTESTED & IDENTIFIED BY ADVOCATE / NOTARY PUBLIC`;
                 <div className="space-y-2">
                   <label className="text-xs font-bold text-slate-800 uppercase tracking-wider flex items-center gap-1.5">
                     <Building className="w-3.5 h-3.5 text-[#C65378]" />
-                    <span>Step 1: Select State / City Area</span>
+                    <span>Step 1: Select State / City Jurisdiction</span>
                   </label>
                   <div className="grid grid-cols-2 sm:grid-cols-4 gap-2.5">
                     {[
@@ -779,17 +779,17 @@ ATTESTED & IDENTIFIED BY ADVOCATE / NOTARY PUBLIC`;
                       {
                         id: "associate_joint",
                         title: "Associate / Joint Owner",
-                        desc: "Name already entered on share paper as joint owner.",
+                        desc: "Name already entered on share certificate as joint owner.",
                       },
                       {
                         id: "registered_will",
                         title: "Legal Heir with Registered Will",
-                        desc: "Named legatee in filed Last Will & Testament.",
+                        desc: "Named legatee in registered Last Will & Testament.",
                       },
                       {
                         id: "unregistered_will",
                         title: "Heir with Unregistered Will",
-                        desc: "Testament signed by deceased with 2 witnesses, not filed.",
+                        desc: "Testament signed by deceased with 2 witnesses, not registered.",
                       },
                       {
                         id: "intestate_heir",
@@ -890,7 +890,7 @@ ATTESTED & IDENTIFIED BY ADVOCATE / NOTARY PUBLIC`;
                     <div className="space-y-3">
                       <div>
                         <div className="text-[11px] font-semibold text-slate-600 mb-1">
-                          Original Society Share Paper:
+                          Original Society Share Certificate:
                         </div>
                         <div className="grid grid-cols-2 gap-2">
                           <button
@@ -920,7 +920,7 @@ ATTESTED & IDENTIFIED BY ADVOCATE / NOTARY PUBLIC`;
 
                       <div>
                         <div className="text-[11px] font-semibold text-slate-600 mb-1">
-                          Flat Sale / Allotment Pact:
+                          Flat Sale / Allotment Agreement:
                         </div>
                         <div className="grid grid-cols-2 gap-2">
                           <button
@@ -932,7 +932,7 @@ ATTESTED & IDENTIFIED BY ADVOCATE / NOTARY PUBLIC`;
                                 : "bg-slate-100 text-slate-700 hover:bg-slate-200"
                             }`}
                           >
-                            Filed Sale Deed
+                            Registered Sale Deed
                           </button>
                           <button
                             type="button"
@@ -943,7 +943,7 @@ ATTESTED & IDENTIFIED BY ADVOCATE / NOTARY PUBLIC`;
                                 : "bg-slate-100 text-slate-700 hover:bg-slate-200"
                             }`}
                           >
-                            Old Plain Allotment
+                            Old Unregistered Allotment
                           </button>
                         </div>
                       </div>
@@ -1046,7 +1046,7 @@ ATTESTED & IDENTIFIED BY ADVOCATE / NOTARY PUBLIC`;
                   <div className="space-y-3 pt-2">
                     <div className="text-xs font-bold text-rose-200 uppercase tracking-wider flex items-center gap-2">
                       <FileCheck className="w-4 h-4 text-[#C65378]" />
-                      <span>Needed Form Papers &amp; Appendix Forms:</span>
+                      <span>Mandatory Application Papers &amp; Appendix Forms:</span>
                     </div>
                     <div className="space-y-2">
                       {results.formsList.map((form, idx) => (
@@ -1066,7 +1066,7 @@ ATTESTED & IDENTIFIED BY ADVOCATE / NOTARY PUBLIC`;
                               <span>{form.name}</span>
                               {form.mandatory && (
                                 <span className="text-[9px] px-1.5 py-0.5 rounded bg-rose-500/30 text-rose-200 font-bold uppercase">
-                                  Needed
+                                  Mandatory
                                 </span>
                               )}
                             </div>
@@ -1085,7 +1085,7 @@ ATTESTED & IDENTIFIED BY ADVOCATE / NOTARY PUBLIC`;
                     <span>
                       <strong>Section 154B-13(3) Deemed Membership Clause:</strong> If the Society
                       Managing Committee fails to communicate its decision within 90 days of receiving your
-                      complete form, you are legally deemed admitted as a member. If the committee
+                      complete application, you are legally deemed admitted as a member. If the committee
                       illegally stalls or demands unauthorized donations, you can file an appeal before the
                       Deputy Registrar under Section 23 of the MCS Act.
                     </span>
@@ -1145,8 +1145,8 @@ ATTESTED & IDENTIFIED BY ADVOCATE / NOTARY PUBLIC`;
                         1
                       </span>
                       <div>
-                        <strong>Filed Will:</strong> The highest priority instrument. If the deceased
-                        signed a filed Will, the society must transfer flat interest to the named
+                        <strong>Registered Will:</strong> The highest priority instrument. If the deceased
+                        signed a registered Will, the society must transfer flat interest to the named
                         legatee, provided no court injunction exists.
                       </div>
                     </div>
@@ -1156,9 +1156,9 @@ ATTESTED & IDENTIFIED BY ADVOCATE / NOTARY PUBLIC`;
                         2
                       </span>
                       <div>
-                        <strong>Heirship Paper or Estate Paper:</strong> Where no Will
-                        exists, transfer proceeds upon production of a Legal Heir Paper from the
-                        competent revenue office or a court Estate Paper.
+                        <strong>Heirship Certificate or Succession Certificate:</strong> Where no Will
+                        exists, transmission proceeds upon production of a Legal Heir Certificate from the
+                        competent revenue office or a court Succession Certificate.
                       </div>
                     </div>
 
@@ -1167,7 +1167,7 @@ ATTESTED & IDENTIFIED BY ADVOCATE / NOTARY PUBLIC`;
                         3
                       </span>
                       <div>
-                        <strong>Family Arrangement / Split Deed:</strong> A filed family deal
+                        <strong>Family Arrangement / Partition Deed:</strong> A registered family settlement
                         signed and signed by all surviving legal heirs designating the recipient member.
                       </div>
                     </div>
@@ -1180,7 +1180,7 @@ ATTESTED & IDENTIFIED BY ADVOCATE / NOTARY PUBLIC`;
                         <strong>Nomination (Provisional Membership Only):</strong> Where no documents under (1)
                         to (3) are submitted, the society transfers shares to the registered nominee as a{" "}
                         <strong>Provisional Member</strong> under Section 154B-13(2). The nominee holds the flat
-                        as a trustee and cannot sell or mortgage the asset.
+                        as a trustee and cannot sell or mortgage the property.
                       </div>
                     </div>
                   </div>
@@ -1199,9 +1199,9 @@ ATTESTED & IDENTIFIED BY ADVOCATE / NOTARY PUBLIC`;
               </h3>
               <div className="space-y-3 text-slate-700 leading-relaxed text-sm md:text-base">
                 <p>
-                  Managing committees frequently misunderstand the legal consequences of nomination. Two
+                  Managing committees often misunderstand the legal consequences of nomination. Two
                   pivotal Supreme Court judgments delineate the precise legal boundaries between society
-                  record updates and true asset ownership.
+                  record updates and true property ownership.
                 </p>
 
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-4 pt-1">
@@ -1213,7 +1213,7 @@ ATTESTED & IDENTIFIED BY ADVOCATE / NOTARY PUBLIC`;
                     <p className="text-xs text-slate-600 leading-relaxed">
                       The Supreme Court held that a society cannot reject a valid nominee. But this transfer
                       is only on paper. The nominee holds the flat in trust. The nominee must share the flat
-                      with all lawful legal heirs under estate law.
+                      with all lawful legal heirs under succession law.
                     </p>
                   </div>
 
@@ -1225,7 +1225,7 @@ ATTESTED & IDENTIFIED BY ADVOCATE / NOTARY PUBLIC`;
                     <p className="text-xs text-slate-600 leading-relaxed">
                       This is the key Supreme Court ruling on nominee rights. The Court held that a nomination
                       is not a Will. A nomination gives no ownership title. The nominee is only a caretaker
-                      until legal heirs divide the asset.
+                      until legal heirs divide the property.
                     </p>
                   </div>
                 </div>
@@ -1237,7 +1237,7 @@ ATTESTED & IDENTIFIED BY ADVOCATE / NOTARY PUBLIC`;
                   </div>
                   <p className="leading-relaxed">
                     The Bombay High Court held that a society cannot force united families into costly probate
-                    court. If all legal heirs sign an indemnity bond (Appendix 17) and consent sworn notes
+                    court. If all legal heirs sign an indemnity bond (Appendix 17) and consent affidavits
                     (Appendix 19), the society must transfer the flat.
                   </p>
                 </div>
@@ -1256,7 +1256,7 @@ ATTESTED & IDENTIFIED BY ADVOCATE / NOTARY PUBLIC`;
               <div className="space-y-3 text-slate-700 leading-relaxed text-sm md:text-base">
                 <p>
                   In Maharashtra, the Commissioner for Co-operation and Registrar of Co-operative Societies
-                  notifies standard Model Bye-Laws. Transfer forms must strictly follow these
+                  notifies standard Model Bye-Laws. Transmission applications must strictly follow these
                   numbered legal appendix forms:
                 </p>
 
@@ -1266,10 +1266,10 @@ ATTESTED & IDENTIFIED BY ADVOCATE / NOTARY PUBLIC`;
                       <span className="px-2 py-0.5 rounded bg-rose-100 text-[#C65378] font-black text-xs">
                         Form 14
                       </span>
-                      <span>Nominee Membership Form</span>
+                      <span>Nominee Membership Application</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Submitted under Bye-Law 35 by a filed nominee. Includes details of deceased member,
+                      Submitted under Bye-Law 35 by a registered nominee. Includes details of deceased member,
                       flat number, distinctive share numbers, and undertaking to hold shares in trust.
                     </p>
                   </div>
@@ -1279,11 +1279,11 @@ ATTESTED & IDENTIFIED BY ADVOCATE / NOTARY PUBLIC`;
                       <span className="px-2 py-0.5 rounded bg-rose-100 text-[#C65378] font-black text-xs">
                         Form 15
                       </span>
-                      <span>Legal Heir Membership Form</span>
+                      <span>Legal Heir Membership Application</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
                       Used when the deceased left no nomination. Submitted by the designated family heir along
-                      with heirship papers or Will papers.
+                      with heirship certificates or Will papers.
                     </p>
                   </div>
 
@@ -1308,7 +1308,7 @@ ATTESTED & IDENTIFIED BY ADVOCATE / NOTARY PUBLIC`;
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
                       Signed on Rs. 500 stamp paper and notarized. The applicant indemnifies the society, its
-                      committee members, and successors against any future adverse estate claims.
+                      committee members, and successors against any future adverse inheritance claims.
                     </p>
                   </div>
 
@@ -1317,7 +1317,7 @@ ATTESTED & IDENTIFIED BY ADVOCATE / NOTARY PUBLIC`;
                       <span className="px-2 py-0.5 rounded bg-rose-100 text-[#C65378] font-black text-xs">
                         Form 19
                       </span>
-                      <span>Consent NOC Sworn Note from Co-Heirs</span>
+                      <span>Consent NOC Affidavit from Co-Heirs</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
                       Signed on Rs. 100 stamp paper by each surviving co-heir (e.g. siblings, surviving spouse),
@@ -1352,13 +1352,13 @@ ATTESTED & IDENTIFIED BY ADVOCATE / NOTARY PUBLIC`;
                   </p>
                   <ul className="list-disc pl-5 space-y-1">
                     <li>
-                      <strong>For Shop / Open-Market Sale:</strong> The maximum transfer premium a
+                      <strong>For Commercial / Open-Market Sale:</strong> The maximum transfer premium a
                       society can charge is strictly capped at <strong>Rs. 25,000</strong>.
                     </li>
                     <li>
-                      <strong>For Transfer to Family / Legal Heirs on Death:</strong> The transfer premium
+                      <strong>For Transmission to Family / Legal Heirs on Death:</strong> The transfer premium
                       is strictly <strong>Rs. 0 (ZERO)</strong>. Coercing any donation or premium upon
-                      transfer is a punishable violation of law.
+                      transmission is a punishable violation of law.
                     </li>
                     <li>
                       <strong>Lawful Charges Payable:</strong> The applicant only pays a nominal{" "}
@@ -1377,10 +1377,10 @@ ATTESTED & IDENTIFIED BY ADVOCATE / NOTARY PUBLIC`;
             <section id="newspaper-notice-protocol" className="scroll-target scroll-mt-28 space-y-4">
               <div className="flex items-center gap-2 text-xs font-black uppercase tracking-wider text-[#C65378]">
                 <Newspaper className="w-4 h-4" />
-                <span>PUBLIC NOTICE PROTOCOL</span>
+                <span>PUBLIC NOTICE STEPS</span>
               </div>
               <h3 className="text-xl sm:text-2xl md:text-3xl font-extrabold text-slate-900 tracking-tight">
-                7. Newspaper Public Notice: 15-Day Objection Period Protocol
+                7. Newspaper Public Notice: 15-Day Objection Period Steps
               </h3>
               <div className="space-y-3 text-slate-700 leading-relaxed text-sm md:text-base">
                 <p>
@@ -1391,7 +1391,7 @@ ATTESTED & IDENTIFIED BY ADVOCATE / NOTARY PUBLIC`;
 
                 <div className="bg-white rounded-2xl border border-slate-200/90 p-5 space-y-3 shadow-xs">
                   <h3 className="font-extrabold text-slate-900 text-sm">
-                    Needed Steps for Publishing Appendix 16 Notice:
+                    Mandatory Steps for Publishing Appendix 16 Notice:
                   </h3>
                   <ol className="list-decimal pl-5 space-y-2 text-xs sm:text-sm text-slate-700">
                     <li>
@@ -1404,7 +1404,7 @@ ATTESTED & IDENTIFIED BY ADVOCATE / NOTARY PUBLIC`;
                       publication to lodge written claims or objections with documentary proof.
                     </li>
                     <li>
-                      <strong>Notice Board Display:</strong> A copy of the notice must simultaneously be
+                      <strong>Notice Board Display:</strong> A copy of the notice must at the same time be
                       displayed on the society main notice board.
                     </li>
                     <li>
@@ -1413,7 +1413,7 @@ ATTESTED & IDENTIFIED BY ADVOCATE / NOTARY PUBLIC`;
                     </li>
                     <li>
                       <strong>Absence of Claims:</strong> If no valid legal objections are filed within 15 days,
-                      the society is legally mandated to proceed with flat transfer.
+                      the society is legally mandated to proceed with flat transmission.
                     </li>
                   </ol>
                 </div>
@@ -1471,7 +1471,7 @@ ATTESTED & IDENTIFIED BY ADVOCATE / NOTARY PUBLIC`;
                         <span className="font-bold text-emerald-700">Rs. 0 Premium</span> (Rs. 100 entry)
                       </td>
                       <td className="p-3.5">Capped under DCS Rules</td>
-                      <td className="p-3.5">Nominal entry fee only</td>
+                      <td className="p-3.5">Small entry fee only</td>
                     </tr>
                     <tr className="hover:bg-slate-50">
                       <td className="p-3.5 font-bold text-slate-900">Public Notice Period</td>
@@ -1480,7 +1480,7 @@ ATTESTED & IDENTIFIED BY ADVOCATE / NOTARY PUBLIC`;
                       <td className="p-3.5">15-30 Days based on bye-laws</td>
                     </tr>
                     <tr className="hover:bg-slate-50">
-                      <td className="p-3.5 font-bold text-slate-900">Appellate Office</td>
+                      <td className="p-3.5 font-bold text-slate-900">Appellate Authority</td>
                       <td className="p-3.5">Deputy Registrar of Co-op Societies</td>
                       <td className="p-3.5">Registrar Co-operative Societies (RCS)</td>
                       <td className="p-3.5">Joint Registrar of Co-op Societies</td>
@@ -1515,12 +1515,12 @@ ATTESTED & IDENTIFIED BY ADVOCATE / NOTARY PUBLIC`;
                 <span>PRACTICAL EXECUTION ROADMAP</span>
               </div>
               <h3 className="text-xl sm:text-2xl md:text-3xl font-extrabold text-slate-900 tracking-tight">
-                9. Step-by-Step SOP: Flat Transfer Protocol for Heirs
+                9. Step-by-Step SOP: Flat Transmission Steps for Heirs
               </h3>
               <div className="space-y-3 text-slate-700 leading-relaxed text-sm md:text-base">
                 <p>
                   To secure an orderly transfer without court fights or bureaucratic rejection, follow this
-                  standard 7-step operating step:
+                  standard 7-step operating process:
                 </p>
 
                 <div className="space-y-3">
@@ -1528,17 +1528,17 @@ ATTESTED & IDENTIFIED BY ADVOCATE / NOTARY PUBLIC`;
                     {
                       step: "1",
                       title: "Procure Municipal Death Certificate",
-                      text: "Obtain at least 5 certified copies from the local city birth and death registrar.",
+                      text: "Obtain at least 5 certified copies from the local municipal birth and death registrar.",
                     },
                     {
                       step: "2",
                       title: "Locate Original Share Certificate & Registered Deed",
-                      text: "Verify that the distinctive share numbers match the flat filed conveyance deed and society records.",
+                      text: "Verify that the distinctive share numbers match the flat registered conveyance deed and society records.",
                     },
                     {
                       step: "3",
                       title: "Execute Appendix 17 Indemnity & Appendix 19 NOC",
-                      text: "Purchase Rs. 500 stamp paper for Indemnity Bond and Rs. 100 stamp papers for each co-heir NOC sworn note; attest before a Notary Public.",
+                      text: "Purchase Rs. 500 stamp paper for Indemnity Bond and Rs. 100 stamp papers for each co-heir NOC affidavit; attest before a Notary Public.",
                     },
                     {
                       step: "4",
@@ -1553,12 +1553,12 @@ ATTESTED & IDENTIFIED BY ADVOCATE / NOTARY PUBLIC`;
                     {
                       step: "6",
                       title: "Managing Committee Resolution (within 90 Days)",
-                      text: "The committee approves membership in its monthly meeting and records the transfer in the J and I Membership Registers.",
+                      text: "The committee approves membership in its monthly meeting and records the transmission in the J and I Membership Registers.",
                     },
                     {
                       step: "7",
                       title: "Endorsement on Original Share Certificate",
-                      text: "The Chairman and Secretary endorse the applicant name on the reverse of the original share paper with the society official seal.",
+                      text: "The Chairman and Secretary endorse the applicant name on the reverse of the original share certificate with the society official seal.",
                     },
                   ].map((s) => (
                     <div
@@ -1597,13 +1597,13 @@ ATTESTED & IDENTIFIED BY ADVOCATE / NOTARY PUBLIC`;
                   </div>
                   <p className="text-xs text-slate-600 leading-relaxed">
                     <strong>Facts:</strong> Father nominated his elder daughter in society records. Upon his
-                    death, his two sons residing in the United States claimed their 1/3rd estate share
+                    death, his two sons residing in the United States claimed their 1/3rd inheritance share
                     under the Hindu Succession Act. The society refused to transfer without a probate.
                   </p>
                   <p className="text-xs text-slate-600 leading-relaxed">
                     <strong>Resolution:</strong> Under Section 154B-13, the daughter was admitted as a{" "}
                     <strong>Provisional Member</strong> using Appendix 14 and Appendix 17. Later, the
-                    siblings signed a filed Family Deal Deed in the US (authenticated by the
+                    siblings signed a registered Family Settlement Deed in the US (authenticated by the
                     Indian Consulate), enabling permanent title transfer without expensive probate.
                   </p>
                 </div>
@@ -1621,9 +1621,9 @@ ATTESTED & IDENTIFIED BY ADVOCATE / NOTARY PUBLIC`;
                     to a deceased owner widow.
                   </p>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    <strong>Resolution:</strong> The widow issued a legal legal notice citing Section 79A
+                    <strong>Resolution:</strong> The widow issued a legal notice citing Section 79A
                     and the August 2001 Government Notification. The Deputy Registrar directed the society
-                    to effect transfer upon payment of only Rs. 100 entrance fee and Rs. 500 share transfer
+                    to effect transmission upon payment of only Rs. 100 entrance fee and Rs. 500 share transfer
                     fee, warning the managing committee of supersession.
                   </p>
                 </div>
@@ -1637,10 +1637,10 @@ ATTESTED & IDENTIFIED BY ADVOCATE / NOTARY PUBLIC`;
                 <span>COPY-PASTEABLE STATUTORY FORMATS</span>
               </div>
               <h3 className="text-xl sm:text-2xl md:text-3xl font-extrabold text-slate-900 tracking-tight">
-                11. Appendix 17 Indemnity Bond &amp; Heir NOC Sworn Note Formats
+                11. Appendix 17 Indemnity Bond &amp; Heir NOC Affidavit Formats
               </h3>
               <p className="text-slate-700 leading-relaxed text-sm md:text-base">
-                Use these legal formats for your indemnity bond and co-heir NOC sworn notes. Click copy to paste the text onto stamp paper.
+                Use these legal formats for your indemnity bond and co-heir NOC affidavits. Click copy to paste the text onto stamp paper.
               </p>
 
               {/* Template Tabs & Copy Boxes */}
@@ -1686,7 +1686,7 @@ I, [Full Name of Applicant], residing at Flat No. [Flat No.], [Society Name]...
                   <div className="flex items-center justify-between pb-2 border-b border-slate-100">
                     <div className="font-extrabold text-xs text-slate-900 flex items-center gap-2">
                       <FileCheck className="w-4 h-4 text-emerald-600" />
-                      <span>Appendix 19: Co-Heir Consent NOC Sworn Note (Rs. 100 Stamp Paper)</span>
+                      <span>Appendix 19: Co-Heir Consent NOC Affidavit (Rs. 100 Stamp Paper)</span>
                     </div>
                     <button
                       type="button"
@@ -1743,7 +1743,7 @@ We, the undersigned co-heirs of Late [Name of Deceased]...
                     </button>
                   </div>
                   <p className="text-xs text-slate-600">
-                    Complete 12-item checklist covering Death Paper, Share Paper, Appendix forms,
+                    Complete 12-item checklist covering Death Certificate, Share Certificate, Appendix forms,
                     newspaper tear-sheets, and legal fee payments.
                   </p>
                 </div>
@@ -1769,7 +1769,7 @@ We, the undersigned co-heirs of Late [Name of Deceased]...
                       Lawyer Anuj Anand Malik
                     </div>
                     <div className="text-xs font-bold text-[#C65378] uppercase tracking-wider">
-                      Senior Estate &amp; Real Estate Counsel • AMA Legal Solutions
+                      Senior Succession &amp; Real Estate Counsel • AMA Legal Solutions
                     </div>
                     <div className="text-xs text-slate-600">
                       Bar Council of Maharashtra &amp; Goa • Supreme Court Bar Association
@@ -1778,7 +1778,7 @@ We, the undersigned co-heirs of Late [Name of Deceased]...
                 </div>
                 <p className="text-xs sm:text-sm text-slate-700 leading-relaxed">
                   Specializing in complex cooperative housing society court fights, Maharashtra MCS Act Section
-                  154B-13 transfer petitions, High Court Will probate proceedings, and protection
+                  154B-13 transmission petitions, High Court Will probate proceedings, and protection
                   of legal heirs against coercive society transfer premiums.
                 </p>
                 <div className="pt-2 border-t border-slate-100 flex flex-wrap items-center justify-between gap-2 text-xs font-semibold text-slate-600">
@@ -1890,7 +1890,7 @@ We, the undersigned co-heirs of Late [Name of Deceased]...
                       href="/tools/ancestral-vs-self-acquired-property-classifier"
                       className="px-3 py-1.5 rounded-lg bg-slate-100 text-slate-800 hover:bg-rose-50 hover:text-rose-800 font-bold"
                     >
-                      Family Asset Classifier
+                      Ancestral Property Classifier
                     </Link>
                     <Link
                       href="/tools/bank-deceased-claim-document-checklist-generator"
@@ -1902,7 +1902,7 @@ We, the undersigned co-heirs of Late [Name of Deceased]...
                       href="/tools/capital-gains-tax-calculator-inherited-property"
                       className="px-3 py-1.5 rounded-lg bg-slate-100 text-slate-800 hover:bg-rose-50 hover:text-rose-800 font-bold"
                     >
-                      Inherited Asset Tax Tool
+                      Inherited Property Tax Tool
                     </Link>
                     <Link
                       href="/templates/will-format-india"
@@ -1951,12 +1951,12 @@ We, the undersigned co-heirs of Late [Name of Deceased]...
                 <div>
                   <div className="font-extrabold text-slate-900 text-sm">Lawyer Anuj Anand Malik</div>
                   <div className="text-[11px] font-bold text-[#C65378] uppercase tracking-wider">
-                    Senior Estate Counsel
+                    Senior Succession Counsel
                   </div>
                 </div>
               </div>
               <p className="text-xs text-slate-600 leading-relaxed">
-                Expert in Maharashtra Co-operative Societies Act, Section 154B-13 flat transfer,
+                Expert in Maharashtra Co-operative Societies Act, Section 154B-13 flat transmission,
                 Model Bye-Laws Appendix compliance, and High Court probate defense.
               </p>
               <div className="pt-2 border-t border-slate-100 flex items-center justify-between text-[11px] font-bold text-slate-700">
@@ -1977,10 +1977,10 @@ We, the undersigned co-heirs of Late [Name of Deceased]...
                   <span>PREVENT FUTURE SOCIETY FLAT DISPUTES</span>
                 </div>
                 <h3 className="text-lg sm:text-xl font-extrabold text-white leading-snug">
-                  Protect Your Family from Society Transfer Hurdles
+                  Protect Your Family from Society Transmission Hurdles
                 </h3>
                 <p className="text-xs text-white/80 leading-relaxed">
-                  A filed Will with explicit society flat bequests eliminates ambiguity between nominees
+                  A registered Will with explicit society flat bequests ends ambiguity between nominees
                   and legal heirs, safeguarding your children from probate expenses.
                 </p>
                 <button
@@ -2007,14 +2007,14 @@ We, the undersigned co-heirs of Late [Name of Deceased]...
                 </h4>
                 <p className="text-xs text-slate-600 leading-relaxed">
                   Our real estate litigators handle Section 23 appeals before the Deputy Registrar, fight
-                  unlawful donation demands, and draft full transfer indemnities.
+                  unlawful donation demands, and draft full transmission indemnities.
                 </p>
                 <Link
                   href="/contact"
                   className="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-full bg-slate-900 hover:bg-slate-800 text-white font-bold text-xs transition-colors"
                 >
                   <Scale className="w-3.5 h-3.5" />
-                  <span>Schedule Lawyer Talk</span>
+                  <span>Schedule Lawyer Consultation</span>
                 </Link>
               </div>
             </div>

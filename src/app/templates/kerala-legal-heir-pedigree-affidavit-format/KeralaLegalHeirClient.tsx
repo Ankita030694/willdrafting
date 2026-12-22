@@ -673,7 +673,7 @@ ${heirs
                 <li className="flex items-start gap-2">
                   <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
                   <span>
-                    <strong>Fast Land Transfer:</strong> A signed and filed Will skips the 45-day
+                    <strong>Fast Land Transfer:</strong> A signed and registered Will skips the 45-day
                     wait for clear land name changes in most Taluks.
                   </span>
                 </li>

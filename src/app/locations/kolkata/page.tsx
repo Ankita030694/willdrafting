@@ -78,7 +78,7 @@ export const metadata: Metadata = {
 const KOLKATA_FAQS = [
   {
     q: "Is probate mandatory for a Will in Kolkata?",
-    a: "Yes. Under Section 213 read with Section 57(a) and 57(b) of the Indian Succession Act, 1925, probate is statutorily compulsory for Hindu, Buddhist, Sikh, and Jain Wills executed within the Ordinary Original Civil Jurisdiction of the Calcutta High Court, or where the Will bequeaths immovable property situated within Kolkata city limits. An executor must secure probate from the Calcutta High Court or the competent District Court (such as Alipore) before establishing legal title or selling the property.",
+    a: "No, not since December 2025. The Repealing and Amending Act, 2025 removed Section 213 of the Indian Succession Act, which had made probate compulsory for most Wills in Kolkata. Heirs can now rely on a valid Will without probate. You may still apply to the Calcutta High Court or the District Court at Alipore by choice, for example if the Will is disputed or a bank or buyer asks for a court order. If the person died before 20 December 2025, ask a lawyer first, as the old rule may still matter.",
   },
   {
     q: "Is Will registration mandatory in Kolkata and West Bengal?",
@@ -98,11 +98,11 @@ const KOLKATA_FAQS = [
   },
   {
     q: "How does a probated Will help in mutating Kolkata Municipal Corporation (KMC) property?",
-    a: "A probated Will serves as conclusive testamentary proof before the Kolkata Municipal Corporation (KMC) Revenue Department. It allows the executor or beneficiaries to update the KMC Assessee Number, obtain fresh property tax bills in their name, and avoid lengthy partition disputes among joint heirs.",
+    a: "Probate is optional since December 2025, but a probated Will is still the strongest proof before the Kolkata Municipal Corporation (KMC) Revenue Department. It allows the executor or beneficiaries to update the KMC Assessee Number, obtain fresh property tax bills in their name, and avoid lengthy partition disputes among coparceners.",
   },
   {
     q: "Can a 999-year leasehold property in Salt Lake (Bidhannagar) be bequeathed in a Will?",
-    a: "Yes. Salt Lake properties held under 999-year residential leases from the Urban Development Department (UDD), Government of West Bengal, can be bequeathed to legal heirs. The Will must specifically reference the original lease deed terms. Following probate, beneficiaries apply for leasehold mutation at Nagarayan Bhavan, Salt Lake.",
+    a: "Yes. Salt Lake properties held under 999-year residential leases from the Urban Development Department (UDD), Government of West Bengal, can be bequeathed to legal heirs. The Will must specifically reference the original lease deed terms. After the owner's death, beneficiaries apply for leasehold mutation at Nagarayan Bhavan, Salt Lake.",
   },
   {
     q: "Where are the primary Sub-Registrar offices located in the Kolkata metropolitan area?",
@@ -110,7 +110,7 @@ const KOLKATA_FAQS = [
   },
   {
     q: "Do I need an MBBS doctor certificate to execute a Will in Kolkata?",
-    a: "While not compulsory for younger testators, an MBBS practitioner medical fitness certificate is strongly recommended, especially for testators aged 60 and above. The certificate certifies that the testator was of sound mind, memory, and understanding, protecting the Will against allegations of dementia or undue influence during mandatory Calcutta High Court probate.",
+    a: "While not compulsory for younger testators, an MBBS practitioner medical fitness certificate is strongly recommended, especially for testators aged 60 and above. The certificate certifies that the testator was of sound mind, memory, and understanding, protecting the Will against allegations of dementia or undue influence if the Will is ever disputed in court.",
   },
   {
     q: "Can Non-Resident Indians (NRIs) make a Will for Kolkata properties?",
@@ -143,7 +143,7 @@ export default function KolkataLocationPage() {
         url: canonicalUrl,
         name: "Will Drafting in Kolkata: Registration & Probate Rules",
         description:
-          "Protect family and self-acquired assets in Kolkata. Learn Calcutta High Court probate rules, Will drafting, and filing across West.",
+          "Protect ancestral and self-acquired assets in Kolkata. Learn Calcutta High Court probate rules, Will drafting, and registration across West.",
         isPartOf: {
           "@type": "WebSite",
           "@id": "https://www.willdrafting.in/#website",
@@ -190,7 +190,7 @@ export default function KolkataLocationPage() {
         "@id": `${canonicalUrl}#legalservice`,
         name: "WillDrafting Kolkata - Estate Planning, SRO Registration & Calcutta HC Probate",
         description:
-          "Professional Will drafting, Dayabhaga family asset guidance, Calcutta High Court probate compliance, and SRO filing across.",
+          "Professional Will drafting, Dayabhaga ancestral asset guidance, Calcutta High Court probate compliance, and SRO registration across.",
         url: canonicalUrl,
         image: imageUrl,
         email: "hello@willdrafting.in",
@@ -216,14 +216,14 @@ export default function KolkataLocationPage() {
           { "@type": "City", name: "Howrah" },
           { "@type": "City", name: "Dum Dum" },
         ],
-        priceRange: "₹1,990 - ₹9,990",
+        priceRange: "₹2,490 - ₹9,990",
         hasOfferCatalog: {
           "@type": "OfferCatalog",
           name: "Kolkata Will Drafting & Probate Services",
           itemListElement: [
             {
               "@type": "Offer",
-              price: "1990",
+              price: "2490",
               priceCurrency: "INR",
               itemOffered: {
                 "@type": "Service",
@@ -263,7 +263,7 @@ export default function KolkataLocationPage() {
             "@type": "HowToStep",
             position: 1,
             name: "Catalog Assets Under Dayabhaga Rules",
-            text: "List your Kolkata assets including KMC flats, family paras, Salt Lake leaseholds, bank accounts, and demat portfolios. Confirm sole ownership under Dayabhaga law.",
+            text: "List your Kolkata properties including KMC flats, ancestral paras, Salt Lake leaseholds, bank accounts, and demat portfolios. Confirm sole ownership under Dayabhaga law.",
           },
           {
             "@type": "HowToStep",
@@ -275,13 +275,13 @@ export default function KolkataLocationPage() {
             "@type": "HowToStep",
             position: 3,
             name: "Execute Before Two Witnesses",
-            text: "Print the Will on plain A4 paper and sign each page in the presence of two adult independent witnesses who are not heirs under the Will.",
+            text: "Print the Will on plain A4 paper and sign each page in the presence of two adult independent witnesses who are not beneficiaries under the Will.",
           },
           {
             "@type": "HowToStep",
             position: 4,
             name: "Book e-District West Bengal Appointment",
-            text: "Book an online appointment on the West Bengal Filing portal (wbregistration.gov.in) for the Registrar of Assurances or your district SRO.",
+            text: "Book an online appointment on the West Bengal Registration portal (wbregistration.gov.in) for the Registrar of Assurances or your district SRO.",
           },
           {
             "@type": "HowToStep",

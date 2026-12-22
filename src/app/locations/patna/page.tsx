@@ -89,7 +89,7 @@ const PATNA_FAQS = [
   },
   {
     q: "Is court probate required for a Will in Patna under Bihar law?",
-    a: "No. Under Section 213 read with Section 57 of the Indian Succession Act, 1925, probate is compulsory only within the historical presidency towns of Mumbai, Kolkata, and Chennai. Patna is a non-presidency town. The Patna High Court has repeatedly held that obtaining probate is not mandatory for Hindu, Sikh, Jain, or Buddhist Wills to transfer properties, mutate municipal records, or claim bank balances.",
+    a: "No. Probate is no longer mandatory anywhere in India. The Repealing and Amending Act, 2025 removed Section 213, the old rule for Mumbai, Kolkata, and Chennai. The Patna High Court has repeatedly held that obtaining probate is not mandatory for Hindu, Sikh, Jain, or Buddhist Wills to transfer properties, mutate municipal records, or claim bank balances.",
   },
   {
     q: "How does a registered Will help in Bihar Bhumi Dakhil Kharij (online mutation)?",
@@ -150,7 +150,7 @@ export default function PatnaLocationPage() {
         url: canonicalUrl,
         name: "Will Drafting in Patna: Online Will Registration Guide",
         description:
-          "Draft a legally binding Will in Patna. Clear guidance on Bihar land records, SRO filing, and family asset estate rules.",
+          "Draft a legally binding Will in Patna. Clear guidance on Bihar land records, SRO registration, and ancestral property succession rules.",
         isPartOf: {
           "@type": "WebSite",
           "@id": "https://www.willdrafting.in/#website",
@@ -227,14 +227,14 @@ export default function PatnaLocationPage() {
           { "@type": "City", name: "Khagaul" },
           { "@type": "City", name: "Bihta" },
         ],
-        priceRange: "₹1,990 - ₹9,990",
+        priceRange: "₹2,490 - ₹9,990",
         hasOfferCatalog: {
           "@type": "OfferCatalog",
           name: "Patna Will Drafting & Registration Services",
           itemListElement: [
             {
               "@type": "Offer",
-              price: "1990",
+              price: "2490",
               priceCurrency: "INR",
               itemOffered: {
                 "@type": "Service",
@@ -274,19 +274,19 @@ export default function PatnaLocationPage() {
             "@type": "HowToStep",
             position: 1,
             name: "Catalog Assets, Khatiyan Details & Beneficiaries",
-            text: "List your Patna assets including PMC houses, PRDA plots, family Khatiyan shares, bank accounts, and demat folios. Nominate your heirs and executor.",
+            text: "List your Patna properties including PMC houses, PRDA plots, ancestral Khatiyan shares, bank accounts, and demat folios. Nominate your beneficiaries and executor.",
           },
           {
             "@type": "HowToStep",
             position: 2,
             name: "Draft Will with Bihar Specific Legal Clauses",
-            text: "Draft your Will using our online legal platform or with a senior estate lawyer to include clear revocation, survivorship, and specific asset split clauses.",
+            text: "Draft your Will using our online legal platform or with a senior succession lawyer to include clear revocation, survivorship, and specific asset split clauses.",
           },
           {
             "@type": "HowToStep",
             position: 3,
             name: "Execute Before Two Independent Witnesses",
-            text: "Print the Will on plain white A4 paper and sign each page in the presence of two independent adult witnesses who are not heirs under the Will.",
+            text: "Print the Will on plain white A4 paper and sign each page in the presence of two independent adult witnesses who are not beneficiaries under the Will.",
           },
           {
             "@type": "HowToStep",
@@ -298,7 +298,7 @@ export default function PatnaLocationPage() {
             "@type": "HowToStep",
             position: 5,
             name: "Complete Biometric Verification at Sub-Registrar Office",
-            text: "Visit the SRO office with your two witnesses and original IDs for biometric fingerprinting, digital photo capture, and official Book III filing.",
+            text: "Visit the SRO office with your two witnesses and original IDs for biometric fingerprinting, digital photo capture, and official Book III registration.",
           },
         ],
       },

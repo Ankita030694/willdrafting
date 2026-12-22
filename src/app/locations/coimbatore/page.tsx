@@ -11,7 +11,7 @@ export const metadata: Metadata = {
     absolute: "Will Drafting in Coimbatore: Online Will Making Guide",
   },
   description:
-    "Draft a legally valid Will in Coimbatore. Expert guidance on industrial assets, Tamil Nadu SRO registration, and smooth family wealth.",
+    "Draft a valid Will in Coimbatore. Expert guidance on industrial assets, Tamil Nadu SRO registration, and smooth family wealth.",
   keywords: [
     "will drafting in coimbatore",
     "will registration tnreginet coimbatore",
@@ -48,7 +48,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Will Drafting in Coimbatore: Online Will Making Guide",
     description:
-      "Draft a legally valid Will in Coimbatore. Expert guidance on industrial assets, Tamil Nadu SRO registration, and smooth family wealth.",
+      "Draft a valid Will in Coimbatore. Expert guidance on industrial assets, Tamil Nadu SRO registration, and smooth family wealth.",
     url: "https://www.willdrafting.in/locations/coimbatore",
     siteName: "WillDrafting.in",
     locale: "en_IN",
@@ -66,7 +66,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Will Drafting in Coimbatore: Online Will Making Guide",
     description:
-      "Draft a legally valid Will in Coimbatore. Expert guidance on industrial assets, Tamil Nadu SRO registration, and smooth family wealth.",
+      "Draft a valid Will in Coimbatore. Expert guidance on industrial assets, Tamil Nadu SRO registration, and smooth family wealth.",
     images: ["https://www.willdrafting.in/images/will-drafting-in-coimbatore-og.jpg"],
   },
   robots: {
@@ -81,27 +81,27 @@ export const metadata: Metadata = {
 const COIMBATORE_FAQS = [
   {
     q: "Is court probate mandatory for a Will in Coimbatore?",
-    a: "No. Under Section 213 read with Section 57 of the Indian Succession Act, 1925, probate is mandatory only within the historical presidency towns of Mumbai, Kolkata, and Chennai. Coimbatore is outside Chennai municipal limits. The Madras High Court and Supreme Court have clarified that probate is not compulsory for Hindu, Sikh, Jain, and Buddhist Wills in Coimbatore. A registered Will provides full authority for direct property and bank transmission.",
+    a: "No. Probate is no longer mandatory anywhere in India. The Repealing and Amending Act, 2025 removed Section 213, the old rule for Mumbai, Kolkata, and Chennai. Coimbatore is outside Chennai municipal limits. The Madras High Court and Supreme Court have clarified that probate is not compulsory for Hindu, Sikh, Jain, and Buddhist Wills in Coimbatore. A registered Will provides full authority for direct property and bank transmission.",
   },
   {
     q: "Is Will registration mandatory under Tamil Nadu Registration Department rules?",
-    a: "No. Under Section 18(e) of the Registration Act, 1908, registering a Will is optional in Coimbatore and across Tamil Nadu. A Will executed on plain white paper before two witnesses is legally binding. However, registering your Will at the local Sub-Registrar Office via TNREGINET creates an official government record in Book III, protects against false forgery claims, and ensures swift CCMC property tax mutation.",
+    a: "No. Under Section 18(e) of the Registration Act, 1908, registering a Will is optional in Coimbatore and across Tamil Nadu. A Will executed on plain white paper before two witnesses is binding. Still, registering your Will at the local Sub-Registrar Office via TNREGINET creates a government record in Book III, protects against false forgery claims, and ensures swift CCMC property tax mutation.",
   },
   {
-    q: "How do I distribute shares in textile mills, foundries, or pump manufacturing units in Coimbatore?",
-    a: "Family-owned textile mills, precision engineering foundries, and motor pump manufacturing firms require precise bequest clauses. Your Will can specify the exact transfer of private limited equity shares, partnership capital balances, commercial sheds, and operational machinery to named successors. This prevents factory lockouts, operational disruptions, and multi-branch family litigation.",
+    q: "How do I distribute shares in textile mills, foundries, or pump factory units in Coimbatore?",
+    a: "Family-owned textile mills, precision engineering foundries, and motor pump factory firms require precise bequest clauses. Your Will can specify the exact transfer of private limited equity shares, partnership capital balances, commercial sheds, and operational machinery to named successors. This prevents factory lockouts, operational disruptions, and multi-branch family litigation.",
   },
   {
-    q: "What is the official government fee to register a Will in Coimbatore?",
-    a: "Wills are 100% exempt from stamp duty across India under the Indian Stamp Act, 1899. At Coimbatore Sub-Registrar offices via TNREGINET, you only pay a flat government registration fee of ₹100, plus nominal computer scanning and user charges of approximately ₹100 to ₹150. You do not have to pay any percentage-based property tax to register a Will.",
+    q: "What is the government fee to register a Will in Coimbatore?",
+    a: "Wills are 100% exempt from stamp duty across India under the Indian Stamp Act, 1899. At Coimbatore Sub-Registrar offices via TNREGINET, you only pay a flat government registration fee of ₹100, plus small computer scanning and user charges of about ₹100 to ₹150. You do not have to pay any percentage-based property tax to register a Will.",
   },
   {
     q: "How does a registered Will help in transferring Patta on the Tamil Nilam portal?",
     a: "A registered Will serves as authentic legal evidence of succession before Coimbatore Revenue Authorities. Beneficiaries can submit the certified registered Will copy and death certificate online through the Tamil Nilam portal (eservices.tn.gov.in) or local e-Sevai centers to obtain a direct Patta name transfer without waiting for expensive court succession certificates.",
   },
   {
-    q: "Can a Coimbatore Sub-Registrar visit home for senior citizens under Section 31?",
-    a: "Yes. Under Section 31 of the Registration Act, 1908, elderly, bedridden, or medically unwell testators residing in RS Puram, Race Course, Peelamedu, or other Coimbatore localities can request a doorstep home visit by the Sub-Registrar. You must submit an MBBS doctor medical fitness certificate and pay a prescribed government commission fee. Our legal team manages the complete paperwork.",
+    q: "Can a Coimbatore Sub-Registrar visit home for seniors under Section 31?",
+    a: "Yes. Under Section 31 of the Registration Act, 1908, elderly, bedridden, or medically unwell testators residing in RS Puram, Race Course, Peelamedu, or other Coimbatore areas can request a doorstep home visit by the Sub-Registrar. You must submit an MBBS doctor medical fitness certificate and pay a prescribed government commission fee. Our legal team manages the complete paperwork.",
   },
   {
     q: "How do I book an appointment on TNREGINET for Will registration in Coimbatore?",
@@ -109,7 +109,7 @@ const COIMBATORE_FAQS = [
   },
   {
     q: "Who can be witnesses to a Will in Coimbatore, and must they visit the SRO?",
-    a: "Under Section 63 of the Indian Succession Act, your Will must be attested by at least two adult witnesses of sound mind. Crucially, witnesses must not be beneficiaries receiving assets under the Will, nor should they be spouses of beneficiaries (Section 67). Both witnesses must physically accompany the testator to the Coimbatore Sub-Registrar Office with original Aadhaar cards and photographs.",
+    a: "Under Section 63 of the Indian Succession Act, your Will must be attested by at least two adult witnesses of sound mind. Crucially, witnesses must not be beneficiaries receiving assets under the Will, nor should they be spouses of beneficiaries (Section 67). Both witnesses must physically accompany the testator to the Coimbatore Sub-Registrar Office with original Aadhaar cards and photos.",
   },
   {
     q: "How does Coimbatore City Municipal Corporation (CCMC) update property tax name with a Will?",
@@ -117,7 +117,7 @@ const COIMBATORE_FAQS = [
   },
   {
     q: "Can Non-Resident Indians (NRIs) from Coimbatore create a Will for Kongu region properties?",
-    a: "Yes. NRIs residing in the USA, Singapore, the UK, or the Gulf who own commercial buildings, agricultural groves, or flats in Coimbatore can draft their Will online. They can execute it abroad before two independent witnesses, get it notarized or attested by the Indian Consulate, or complete formal SRO registration during an India trip. We also offer local estate administration support.",
+    a: "Yes. NRIs residing in the USA, Singapore, the UK, or the Gulf who own commercial buildings, agricultural groves, or flats in Coimbatore can draft their Will online. They can execute it abroad before two neutral witnesses, get it notarized or attested by the Indian Consulate, or complete formal SRO registration during an India trip. We also offer local estate administration support.",
   },
 ];
 
@@ -146,7 +146,7 @@ export default function CoimbatoreLocationPage() {
         url: canonicalUrl,
         name: "Will Drafting in Coimbatore: Online Will Making Guide",
         description:
-          "Draft a legally valid Will in Coimbatore. Expert guidance on plant assets, Tamil Nadu SRO filing, and smooth family wealth.",
+          "Draft a valid Will in Coimbatore. Expert guidance on industrial assets, Tamil Nadu SRO registration, and smooth family wealth.",
         isPartOf: {
           "@type": "WebSite",
           "@id": "https://www.willdrafting.in/#website",
@@ -193,7 +193,7 @@ export default function CoimbatoreLocationPage() {
         "@id": `${canonicalUrl}#legalservice`,
         name: "WillDrafting Coimbatore - Estate Planning, Industrial Succession & SRO Registration",
         description:
-          "Professional Will drafting, plant family enterprise estate advisory, and TNREGINET SRO office filing support across.",
+          "Expert Will drafting, plant family enterprise succession advisory, and TNREGINET SRO office filing support across.",
         url: canonicalUrl,
         image: imageUrl,
         telephone: "+91-8700343611",
@@ -225,14 +225,14 @@ export default function CoimbatoreLocationPage() {
           { "@type": "City", name: "Pollachi" },
           { "@type": "City", name: "Mettupalayam" },
         ],
-        priceRange: "₹1,990 - ₹9,990",
+        priceRange: "₹2,490 - ₹9,990",
         hasOfferCatalog: {
           "@type": "OfferCatalog",
           name: "Coimbatore Will Drafting, Industrial Succession & Registration Services",
           itemListElement: [
             {
               "@type": "Offer",
-              price: "1990",
+              price: "2490",
               priceCurrency: "INR",
               itemOffered: {
                 "@type": "Service",
@@ -265,32 +265,32 @@ export default function CoimbatoreLocationPage() {
         "@id": `${canonicalUrl}#howto`,
         name: "How to Draft and Register a Will in Coimbatore Tamil Nadu",
         description:
-          "Five straightforward steps to create a legally binding Will and register it before the SRO in Coimbatore.",
+          "Five straightforward steps to create a binding Will and register it before the SRO in Coimbatore.",
         totalTime: "P3D",
         step: [
           {
             "@type": "HowToStep",
             position: 1,
             name: "List Your Properties, Industrial Holdings, and Heirs",
-            text: "Compile your Coimbatore home assets, textile or foundry equity shares, bank accounts, and farm groves. Designate your heirs and an executor.",
+            text: "Compile your Coimbatore home properties, textile or foundry equity shares, bank accounts, and farm groves. Designate your beneficiaries and an executor.",
           },
           {
             "@type": "HowToStep",
             position: 2,
             name: "Draft Will with Exact Legal Clauses",
-            text: "Draft your Will using our legally checked platform or with a senior estate lawyer to include non-presidency probate clarity, business survivorship, and specific asset bequests.",
+            text: "Draft your Will using our legally checked platform or with a senior estate lawyer to include probate clarity, business survivorship, and specific asset bequests.",
           },
           {
             "@type": "HowToStep",
             position: 3,
             name: "Execute Before Two Independent Witnesses",
-            text: "Print the Will on plain A4 sheets and sign every page in the presence of two independent adult witnesses who are not heirs under the Will.",
+            text: "Print the Will on plain A4 sheets and sign every page in the presence of two independent adult witnesses who are not beneficiaries under the Will.",
           },
           {
             "@type": "HowToStep",
             position: 4,
             name: "Book Coimbatore SRO Token on TNREGINET",
-            text: "Schedule an appointment token on tnreginet.gov.in for your local Coimbatore SRO and pay the nominal ₹100 filing fee online.",
+            text: "Schedule an appointment token on tnreginet.gov.in for your local Coimbatore SRO and pay the small ₹100 filing fee online.",
           },
           {
             "@type": "HowToStep",

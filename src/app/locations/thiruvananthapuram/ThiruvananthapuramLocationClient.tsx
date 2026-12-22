@@ -153,7 +153,7 @@ const INITIAL_CHECKLIST = [
   {
     id: "item-5",
     label: "Kerala PEARLS e-Token & Fee Slip",
-    detail: "Booking slip printed from keralasigning.gov.in with your chosen Trivandrum SRO time slot.",
+    detail: "Booking slip printed from keralaregistration.gov.in with your chosen Trivandrum SRO time slot.",
     checked: false,
   },
   {
@@ -262,8 +262,8 @@ export default function ThiruvananthapuramLocationClient({ faqs }: Props) {
               </h1>
 
               <p className="text-base sm:text-lg text-slate-200 leading-relaxed font-normal max-w-2xl">
-                Draft a legally binding Will for your Thiruvananthapuram home assets, Technopark tech equity, mutual funds, and family family estates.
-                Get High Court lawyer drafting, Kerala PEARLS portal signing guidance, and Section 31 doorstep signing across Trivandrum.
+                Draft a legally binding Will for your Thiruvananthapuram home properties, Technopark tech equity, mutual funds, and ancestral family estates.
+                Get High Court lawyer drafting, Kerala PEARLS portal registration guidance, and Section 31 doorstep signing across Trivandrum.
               </p>
 
               <div className="pt-2 flex flex-col sm:flex-row items-stretch sm:items-center gap-4">
@@ -351,10 +351,10 @@ export default function ThiruvananthapuramLocationClient({ faqs }: Props) {
             {/* Stat 3 */}
             <div className="bg-white/70 sm:bg-transparent rounded-xl sm:rounded-none p-2.5 sm:p-3 border border-[#172228]/10 sm:border-0 md:border-l md:border-[#172228]/10 shadow-2xs sm:shadow-none flex flex-col items-center justify-center">
               <span className="block text-sm min-[390px]:text-base sm:text-xl lg:text-2xl font-extrabold text-[#172228] tracking-tight leading-tight whitespace-nowrap">
-                Non-Needed
+                Non-Compulsory
               </span>
               <span className="text-[9px] min-[390px]:text-[10px] sm:text-xs font-bold uppercase tracking-wider text-[#55636D] mt-1 leading-tight">
-                Probate Outside Presidency
+                Probate Now Optional
               </span>
             </div>
 
@@ -462,7 +462,7 @@ export default function ThiruvananthapuramLocationClient({ faqs }: Props) {
               <div>
                 <div className="font-extrabold text-base text-white">Need Kerala Legal Support?</div>
                 <p className="text-xs text-slate-300 mt-1 leading-relaxed">
-                  Speak directly with a senior estate planning lawyer in Thiruvananthapuram for customized Will drafting and PEARLS signing help.
+                  Speak directly with a senior estate planning lawyer in Thiruvananthapuram for customized Will drafting and PEARLS registration help.
                 </p>
               </div>
               <div className="pt-2">
@@ -490,16 +490,16 @@ export default function ThiruvananthapuramLocationClient({ faqs }: Props) {
                 </div>
                 {/* H2 <= 70 chars: 56 chars */}
                 <h2 className="text-xl md:text-2xl font-extrabold text-slate-900 tracking-tight leading-snug mb-6">
-                  Key Highlights: Will Making &amp; Filing in Trivandrum
+                  Key Highlights: Will Making &amp; Registration in Trivandrum
                 </h2>
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                   <div className="p-4 rounded-2xl bg-slate-50/70 border border-slate-100 space-y-1.5">
                     <div className="flex items-center gap-2 font-bold text-sm text-slate-900">
                       <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0" />
-                      <span>A Choice SRO Filing</span>
+                      <span>Optional SRO Registration</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Filing a Will at the SRO is a choice under Section 18(e) of the Filing Act, 1908. A Will written or typed on plain white paper is valid if you sign it in front of two adult witnesses.
+                      Registering a Will at the SRO is optional under Section 18(e) of the Registration Act, 1908. A Will written or typed on plain white paper is valid if you sign it in front of two adult witnesses.
                     </p>
                   </div>
 
@@ -509,7 +509,7 @@ export default function ThiruvananthapuramLocationClient({ faqs }: Props) {
                       <span>No Court Probate Needed</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Unlike old presidency cities, court probate is not required in Trivandrum under Section 213 of the Indian Succession Act. Heirs can claim assets directly without a court case.
+                      Court probate is not required in Trivandrum. Heirs can claim assets directly without a court case.
                     </p>
                   </div>
 
@@ -529,7 +529,7 @@ export default function ThiruvananthapuramLocationClient({ faqs }: Props) {
                       <span>Fast TMC &amp; Pokkuvaravu Transfer</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      A filed Will speeds up house tax name transfers at the Trivandrum city office (TMC) and land record updates (Thandapper) in local Village Offices.
+                      A registered Will speeds up house tax name transfers at the Trivandrum city office (TMC) and land record updates (Thandapper) in local Village Offices.
                     </p>
                   </div>
                 </div>
@@ -561,13 +561,13 @@ export default function ThiruvananthapuramLocationClient({ faqs }: Props) {
                 </div>
                 {/* H2 <= 70 chars: 56 chars */}
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  1. Will Drafting &amp; Estate Laws in Thiruvananthapuram
+                  1. Will Drafting &amp; Succession Laws in Thiruvananthapuram
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Writing a Will in Trivandrum follows the <strong>Indian Succession Act, 1925</strong>, the <strong>Filing Act, 1908</strong>, and the <strong>Kerala Land Tax Act</strong>. Any adult aged 18 or older with a sound mind can sign a Will to pass self-earned homes, bank savings, mutual funds, and company shares.
+                  Writing a Will in Trivandrum follows the <strong>Indian Succession Act, 1925</strong>, the <strong>Registration Act, 1908</strong>, and the <strong>Kerala Land Tax Act</strong>. Any adult aged 18 or older with a sound mind can sign a Will to pass self-earned homes, bank savings, mutual funds, and company shares.
                 </p>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Trivandrum has a distinct mix of family wealth. The capital city blends old Tharavadu homes in East Fort, calm villas of retired officers in Kowdiar and Sasthamangalam, tech stock options and RSUs in Technopark, and beach plots near Kovalam. A clear, lawyer-checked Will make sures your assets pass smoothly to your chosen heirs without long court fights at Vanchiyoor.
+                  Trivandrum has a distinct mix of family wealth. The capital city blends old Tharavadu homes in East Fort, calm villas of retired officers in Kowdiar and Sasthamangalam, tech stock options and RSUs in Technopark, and beach plots near Kovalam. A clear, lawyer-checked Will ensures your assets pass smoothly to your chosen heirs without long court fights at Vanchiyoor.
                 </p>
               </div>
 
@@ -623,13 +623,13 @@ export default function ThiruvananthapuramLocationClient({ faqs }: Props) {
                 </div>
                 {/* H2 <= 70 chars: 51 chars */}
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  2. Will Filing in Kerala: PEARLS Portal Rules
+                  2. Will Registration in Kerala: PEARLS Portal Rules
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Under <strong>Section 18(e) of the Filing Act, 1908</strong>, filing a Will at the SRO is a choice across Kerala. An plain Will signed on plain paper is just as legal as a filed one if it meets the signing rules in Section 63 of the Indian Succession Act.
+                  Under <strong>Section 18(e) of the Registration Act, 1908</strong>, registering a Will at the SRO is a choice across Kerala. An unregistered Will signed on plain paper is just as legal as a registered one if it meets the signing rules in Section 63 of the Indian Succession Act.
                 </p>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Still, asset lawyers in Trivandrum strongly advise booking a slot on the state <strong>PEARLS portal</strong> to register your Will. Filing your Will at the SRO stops fake claims, locks a sealed copy in Book III state records, and helps your family transfer titles without delay.
+                  Still, asset lawyers in Trivandrum strongly advise booking a slot on the state <strong>PEARLS portal</strong> to register your Will. Registering your Will at the SRO stops fake claims, locks a sealed copy in Book III state records, and helps your family transfer titles without delay.
                 </p>
               </div>
 
@@ -640,8 +640,8 @@ export default function ThiruvananthapuramLocationClient({ faqs }: Props) {
                     <thead className="bg-slate-50 border-b border-slate-200 text-slate-800 font-extrabold">
                       <tr>
                         <th className="py-3.5 px-4 md:px-6">Feature</th>
-                        <th className="py-3.5 px-4 md:px-6">Plain Will (Kerala)</th>
-                        <th className="py-3.5 px-4 md:px-6 text-[#C65378]">Filed Will (PEARLS Portal)</th>
+                        <th className="py-3.5 px-4 md:px-6">Unregistered Will (Kerala)</th>
+                        <th className="py-3.5 px-4 md:px-6 text-[#C65378]">Registered Will (PEARLS Portal)</th>
                       </tr>
                     </thead>
                     <tbody className="divide-y divide-slate-100 text-slate-600">
@@ -653,7 +653,7 @@ export default function ThiruvananthapuramLocationClient({ faqs }: Props) {
                       <tr>
                         <td className="py-3 px-4 md:px-6 font-bold text-slate-800">Stamp Duty &amp; Paper</td>
                         <td className="py-3 px-4 md:px-6">₹0 Stamp Duty (Plain A4 paper)</td>
-                        <td className="py-3 px-4 md:px-6">₹0 Stamp Duty (Filed on plain paper)</td>
+                        <td className="py-3 px-4 md:px-6">₹0 Stamp Duty (Registered on plain paper)</td>
                       </tr>
                       <tr>
                         <td className="py-3 px-4 md:px-6 font-bold text-slate-800">State Record</td>
@@ -685,13 +685,13 @@ export default function ThiruvananthapuramLocationClient({ faqs }: Props) {
                 </div>
                 {/* H2 <= 70 chars: 52 chars */}
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  3. Is Probate Needed for Assets in Trivandrum?
+                  3. Is Probate Mandatory for Properties in Trivandrum?
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
                   <strong>No. Court probate is NOT required for homes or land in Trivandrum or anywhere in Kerala.</strong>
                 </p>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Under <strong>Section 213 and Section 57 of the Indian Succession Act, 1925</strong>, court probate is required only when a Will is signed inside or covers asset in the old presidency cities of Mumbai, Kolkata, and Chennai. Because Trivandrum was part of old Travancore and falls under the Kerala High Court, Section 213 does not force your family to go to court.
+                  Probate is no longer mandatory anywhere in India. The Repealing and Amending Act, 2025 removed Section 213, the old rule for Mumbai, Kolkata, and Chennai. Because Trivandrum was part of old Travancore and falls under the Kerala High Court, Section 213 does not force your family to go to court.
                 </p>
               </div>
 
@@ -705,10 +705,10 @@ export default function ThiruvananthapuramLocationClient({ faqs }: Props) {
                   </h3>
                 </div>
                 <p className="text-xs sm:text-sm text-slate-300 leading-relaxed">
-                  The Kerala High Court has ruled clearly that Christian, Hindu, Jain, Buddhist, and Sikh heirs do not need court probate before claiming asset under a Will in Kerala. Heirs can show the filed Will directly to the Trivandrum city office (TMC), local Village Offices for Pokkuvaravu (Thandapper update), and banks.
+                  The Kerala High Court has ruled clearly that Christian, Hindu, Jain, Buddhist, and Sikh heirs do not need court probate before claiming asset under a Will in Kerala. Beneficiaries can show the registered Will directly to the Trivandrum city office (TMC), local Village Offices for Pokkuvaravu (Thandapper update), and banks.
                 </p>
                 <div className="pt-2 flex flex-wrap gap-2 text-[11px] font-semibold text-rose-200">
-                  <span className="px-3 py-1 rounded-full bg-white/10">Section 213 ISA Exemption</span>
+                  <span className="px-3 py-1 rounded-full bg-white/10">Probate Now Optional</span>
                   <span className="px-3 py-1 rounded-full bg-white/10">Kerala High Court Rule</span>
                   <span className="px-3 py-1 rounded-full bg-white/10">Zero Court Probate Fees</span>
                 </div>
@@ -724,10 +724,10 @@ export default function ThiruvananthapuramLocationClient({ faqs }: Props) {
                 </div>
                 {/* H2 <= 70 chars: 58 chars */}
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  4. Thiruvananthapuram SRO Offices &amp; Filing Directory
+                  4. Thiruvananthapuram SRO Offices &amp; Registration Directory
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Under <strong>Section 32 of the Filing Act, 1908</strong>, a Will can be filed at the SRO office having area over your home domicile, or where your primary land and flats is situated, or before any SRO within the district.
+                  Under <strong>Section 32 of the Registration Act, 1908</strong>, a Will can be registered at the SRO office having jurisdiction over your home domicile, or where your primary immovable property is situated, or before any SRO within the district.
                   Find your nearest Thiruvananthapuram SRO below:
                 </p>
               </div>
@@ -778,7 +778,7 @@ export default function ThiruvananthapuramLocationClient({ faqs }: Props) {
                         {district.address}
                       </p>
                       <div className="pt-1 text-[11px] text-slate-600">
-                        <span className="font-bold text-slate-700">Area Localities: </span>
+                        <span className="font-bold text-slate-700">Jurisdiction Localities: </span>
                         {district.areas}
                       </div>
                     </div>
@@ -793,7 +793,7 @@ export default function ThiruvananthapuramLocationClient({ faqs }: Props) {
                   <span>ONLINE SRO APPOINTMENT INSTRUCTIONS: {activeDistrictData.sro.toUpperCase()}</span>
                 </div>
                 <p className="text-xs md:text-sm text-slate-700 leading-relaxed">
-                  Before visiting <strong>{activeDistrictData.sro}</strong>, complete your data entry and slot booking on <strong>keralasigning.gov.in</strong>.
+                  Before visiting <strong>{activeDistrictData.sro}</strong>, complete your data entry and slot booking on <strong>keralaregistration.gov.in</strong>.
                   Carry two physical copies of your Will, original Aadhaar card, PAN card, two independent witnesses with photo IDs, and passport-size photographs.
                 </p>
               </div>
@@ -811,7 +811,7 @@ export default function ThiruvananthapuramLocationClient({ faqs }: Props) {
                   5. Area-Wise Will Drafting Across Thiruvananthapuram Localities
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Estate planning rules in Thiruvananthapuram vary greatly depending on neighborhood asset characteristics and resident profiles:
+                  Succession planning rules in Thiruvananthapuram vary greatly depending on neighborhood property characteristics and resident profiles:
                 </p>
               </div>
 
@@ -842,8 +842,8 @@ export default function ThiruvananthapuramLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Looking for professional <strong>Will drafting services in Kowdiar &amp; Jawahar Nagar</strong>? Home to retired Chief Secretaries, IAS/IPS officers, royal lineage families, and prominent jurists, this elite enclave features sprawling heritage bungalows and prime family assets.
-                      Our lawyers structure airtight Will bequests covering family split settlements, high-value bank deposits, family trusts, and clear home transfers to protect generational wealth against court fights.
+                      Looking for professional <strong>Will drafting services in Kowdiar &amp; Jawahar Nagar</strong>? Home to retired Chief Secretaries, IAS/IPS officers, royal lineage families, and prominent jurists, this elite enclave features sprawling heritage bungalows and prime ancestral properties.
+                      Our lawyers structure airtight testamentary bequests covering family partition settlements, high-value bank deposits, family trusts, and clear home transfers to protect generational wealth against litigation.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -897,8 +897,8 @@ export default function ThiruvananthapuramLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Get specialized <strong>Will drafting services in Technopark &amp; Kazhakoottam</strong>. With over 70,000 IT professionals, startup founders, and senior software executives, this tech corridor requires modern digital estate planning.
-                      Our legal team creates robust clauses for corporate stock options (ESOPs, RSUs), US brokerage investments (Vested, INDmoney), crypto wallets, and modern gated community villas, making sure seamless transfer to your designated heirs without court hurdles.
+                      Get specialized <strong>Will drafting services in Technopark &amp; Kazhakoottam</strong>. With over 70,000 IT professionals, startup founders, and senior software executives, this tech corridor requires modern digital succession planning.
+                      Our legal team creates robust clauses for corporate stock options (ESOPs, RSUs), US brokerage investments (Vested, INDmoney), crypto wallets, and modern gated community villas, ensuring seamless transmission to your designated beneficiaries without court hurdles.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -913,7 +913,7 @@ export default function ThiruvananthapuramLocationClient({ faqs }: Props) {
                   </div>
 
                   <div className="pt-4 mt-4 border-t border-slate-100 flex items-center justify-between">
-                    <span className="text-xs font-bold text-slate-500">Technopark IT Estate</span>
+                    <span className="text-xs font-bold text-slate-500">Technopark IT Succession</span>
                     <Link
                       href="/start"
                       onClick={handleStartDraft}
@@ -952,8 +952,8 @@ export default function ThiruvananthapuramLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Seeking trusted <strong>Will drafting services in Sasthamangalam &amp; Vazhuthacaud</strong>? This set uped home heartland is favored by senior bank executives, university professors, and retired bureaucrats.
-                      Many families own multi-storey apartments and premium urban villas with non-resident children in the Gulf or Western nations. We draft clear survivorship clauses, cross-border NRI asset bequests, and seamless Thiruvananthapuram City City Board name change mandates.
+                      Seeking trusted <strong>Will drafting services in Sasthamangalam &amp; Vazhuthacaud</strong>? This established home heartland is favored by senior bank executives, university professors, and retired bureaucrats.
+                      Many families own multi-storey apartments and premium urban villas with non-resident children in the Gulf or Western nations. We draft clear survivorship clauses, cross-border NRI asset bequests, and seamless Thiruvananthapuram Municipal Corporation mutation mandates.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -962,13 +962,13 @@ export default function ThiruvananthapuramLocationClient({ faqs }: Props) {
                         <span>SRO Hub: SRO Pattom &amp; Central Trivandrum SRO</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Complete guidance on TMC asset tax name changes, Village Pokkuvaravu (Thandapper) transfers, and SRO appointment processing.
+                        Complete guidance on TMC property tax name changes, Village Pokkuvaravu (Thandapper) transfers, and SRO appointment processing.
                       </p>
                     </div>
                   </div>
 
                   <div className="pt-4 mt-4 border-t border-slate-100 flex items-center justify-between">
-                    <span className="text-xs font-bold text-slate-500">TMC Urban Area</span>
+                    <span className="text-xs font-bold text-slate-500">TMC Urban Jurisdiction</span>
                     <Link
                       href="/start"
                       onClick={handleStartDraft}
@@ -1007,8 +1007,8 @@ export default function ThiruvananthapuramLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      In need of expert <strong>Will drafting services in Pattom &amp; Medical College</strong>? Located along MC Road, this area is populated by prominent doctors, medical experts, hospital directors, and shop asset owners.
-                      Our Kerala High Court lawyers structure full estate plans for shop retail units, private clinic assets, healthcare practice goodwill, and family homes, preventing protracted probate fights.
+                      In need of expert <strong>Will drafting services in Pattom &amp; Medical College</strong>? Located along MC Road, this area is populated by prominent doctors, medical experts, hospital directors, and commercial property owners.
+                      Our Kerala High Court lawyers structure full succession plans for commercial retail units, private clinic assets, healthcare practice goodwill, and family homes, preventing protracted probate disputes.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1017,7 +1017,7 @@ export default function ThiruvananthapuramLocationClient({ faqs }: Props) {
                         <span>SRO Hub: Mini Civil Station, Pattom</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Effortless PEARLS e-token booking, filed MBBS doctor mental fitness paper coordination for seniors, and Book III signing support.
+                        Effortless PEARLS e-token booking, registered MBBS doctor mental fitness certificate coordination for seniors, and Book III registration support.
                       </p>
                     </div>
                   </div>
@@ -1042,7 +1042,7 @@ export default function ThiruvananthapuramLocationClient({ faqs }: Props) {
                     <div className="flex items-center justify-between gap-2">
                       <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-rose-50 text-[#C65378] border border-rose-100">
                         <MapPin className="w-3.5 h-3.5" />
-                        Heritage &amp; Shop District
+                        Heritage &amp; Commercial District
                       </span>
                       <span className="text-[11px] font-semibold text-slate-500 bg-slate-100 px-2.5 py-1 rounded-lg">
                         SRO Chalai
@@ -1063,7 +1063,7 @@ export default function ThiruvananthapuramLocationClient({ faqs }: Props) {
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
                       Looking for dedicated <strong>Will drafting services in Chalai &amp; East Fort</strong>? Encircling the historic Sree Padmanabhaswamy Temple, this bustling trading district is home to multi-generational merchant families, gold traders, and wholesale business owners.
-                      We specialize in structuring business estate, partnership share transfers, shop shop leasehold tenancies, and undivided family asset bequests to make sure uninterrupted shop continuity.
+                      We specialize in structuring business succession, partnership share transfers, commercial leasehold tenancies, and undivided family property bequests to ensure uninterrupted commercial continuity.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1072,13 +1072,13 @@ export default function ThiruvananthapuramLocationClient({ faqs }: Props) {
                         <span>SRO Hub: Killipalam Annex, Chalai</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Chalai SRO papers help, family title deed check, and rapid revenue name change for shop and home estates across East Fort and Karamana.
+                        Chalai SRO documentation help, ancestral title deed check, and rapid revenue mutation for commercial and housing estates across East Fort and Karamana.
                       </p>
                     </div>
                   </div>
 
                   <div className="pt-4 mt-4 border-t border-slate-100 flex items-center justify-between">
-                    <span className="text-xs font-bold text-slate-500">Chalai Shop Estate</span>
+                    <span className="text-xs font-bold text-slate-500">Chalai Commercial Succession</span>
                     <Link
                       href="/start"
                       onClick={handleStartDraft}
@@ -1118,7 +1118,7 @@ export default function ThiruvananthapuramLocationClient({ faqs }: Props) {
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
                       Need experienced <strong>Will drafting services in Thiruvallam &amp; Vizhinjam</strong>? Propelled by the Vizhinjam International Seaport project and Kovalam&apos;s world-class tourism, real estate values in this coastal belt have surged.
-                      We assist families in structuring Will devolutions for seaside resorts, homestays, shop logistics plots, and family coastal land, making sure smooth Village Pokkuvaravu without estate court fights.
+                      We assist families in structuring testamentary devolutions for seaside resorts, homestays, commercial logistics plots, and ancestral coastal land, ensuring smooth Village Pokkuvaravu without inheritance litigation.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1127,7 +1127,7 @@ export default function ThiruvananthapuramLocationClient({ faqs }: Props) {
                         <span>SRO Hub: SRO Thiruvallam (Near Parasurama Temple)</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Village Revenue Office title check, coastal CRZ plot papers, and PEARLS portal signing coordination for coastal asset owners.
+                        Village Revenue Office title check, coastal CRZ plot documentation, and PEARLS portal registration coordination for coastal property owners.
                       </p>
                     </div>
                   </div>
@@ -1157,7 +1157,7 @@ export default function ThiruvananthapuramLocationClient({ faqs }: Props) {
                 </div>
                 {/* H2 <= 70 chars: 49 chars */}
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  6. Step-by-Step SOP: Will Drafting to Filing
+                  6. Step-by-Step SOP: Will Drafting to Registration
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
                   Follow this clear five-step process to write, sign, and record your Will in Trivandrum:
@@ -1208,7 +1208,7 @@ export default function ThiruvananthapuramLocationClient({ faqs }: Props) {
                   <div className="space-y-1">
                     <h3 className="font-bold text-sm text-slate-900">Kerala PEARLS Portal &amp; E-Token Booking</h3>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Log in to <strong>keralasigning.gov.in</strong>, enter owner and witness details, and pay the flat ₹1,000 state fee online. Pick your SRO time slot in Vanchiyoor, Pattom, Kazhakoottam, or Chalai.
+                      Log in to <strong>keralaregistration.gov.in</strong>, enter owner and witness details, and pay the flat ₹1,000 state fee online. Pick your SRO time slot in Vanchiyoor, Pattom, Kazhakoottam, or Chalai.
                     </p>
                   </div>
                 </div>
@@ -1236,10 +1236,10 @@ export default function ThiruvananthapuramLocationClient({ faqs }: Props) {
                 </div>
                 {/* H2 <= 70 chars: 52 chars */}
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  7. Section 31 Doorstep SRO Filing in Trivandrum
+                  7. Section 31 Doorstep SRO Registration in Trivandrum
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  For senior citizens, retired officers, army veterans, or unwell owners who cannot travel to an SRO, <strong>Section 31 of the Filing Act, 1908</strong> lets the SRO officer visit your home or hospital room.
+                  For senior citizens, retired officers, army veterans, or unwell owners who cannot travel to an SRO, <strong>Section 31 of the Registration Act, 1908</strong> lets the SRO officer visit your home or hospital room.
                 </p>
               </div>
 
@@ -1285,7 +1285,7 @@ export default function ThiruvananthapuramLocationClient({ faqs }: Props) {
                 </div>
                 {/* H2 <= 70 chars: 51 chars */}
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  8. Needed Paper Checklist for Trivandrum Wills
+                  8. Mandatory Document Checklist for Trivandrum Wills
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
                   Check off these items before you sign your Will or visit your local Trivandrum SRO desk:
@@ -1340,7 +1340,7 @@ export default function ThiruvananthapuramLocationClient({ faqs }: Props) {
                 </div>
                 {/* H2 <= 70 chars: 55 chars */}
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  9. Estate Asset Split: Tech Equity &amp; Real Estate
+                  9. Estate Asset Distribution: Tech Equity &amp; Real Estate
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
                   A complete Will covers every type of land, home, and fund you own in Kerala or abroad:
@@ -1371,7 +1371,7 @@ export default function ThiruvananthapuramLocationClient({ faqs }: Props) {
                 <div className="p-5 rounded-2xl bg-white border border-slate-200/90 shadow-xs space-y-2">
                   <div className="flex items-center gap-2 font-bold text-sm text-slate-900">
                     <Home className="w-4 h-4 text-[#C65378]" />
-                    <span>Family Land &amp; Pokkuvaravu Titles</span>
+                    <span>Ancestral Land &amp; Pokkuvaravu Titles</span>
                   </div>
                   <p className="text-xs text-slate-600 leading-relaxed">
                     Family land, split Tharavadu plots, and coastal land in Thiruvallam and Kovalam. List survey numbers, Resurvey block numbers, and Thandapper numbers with care.
@@ -1399,7 +1399,7 @@ export default function ThiruvananthapuramLocationClient({ faqs }: Props) {
                 </div>
                 {/* H2 <= 70 chars: 51 chars */}
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  10. Filing Charges &amp; Zero Stamp Duty in Kerala
+                  10. Registration Charges &amp; Zero Stamp Duty in Kerala
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
                   Unlike gift deeds or sale deeds that charge high stamp duty in Kerala, a Will pays zero stamp duty:
@@ -1415,7 +1415,7 @@ export default function ThiruvananthapuramLocationClient({ faqs }: Props) {
 
                 <div className="p-5 rounded-2xl bg-white border border-slate-200/90 shadow-xs space-y-1.5 text-center">
                   <span className="block text-2xl font-black text-[#C65378]">₹1,000</span>
-                  <span className="font-bold text-xs text-slate-800">SRO Filing Fee</span>
+                  <span className="font-bold text-xs text-slate-800">SRO Registration Fee</span>
                   <p className="text-[11px] text-slate-500">Flat state filing charge paid via e-Treasury slip.</p>
                 </div>
 
@@ -1452,7 +1452,7 @@ export default function ThiruvananthapuramLocationClient({ faqs }: Props) {
                     </span>
                     <h3 className="font-extrabold text-lg text-slate-900">Online Lawyer-Drafted Will</h3>
                     <div className="flex items-baseline gap-1">
-                      <span className="text-3xl font-black text-slate-900">₹1,990</span>
+                      <span className="text-3xl font-black text-slate-900">₹2,490</span>
                       <span className="text-xs text-slate-500 font-semibold">one-time</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
@@ -1491,7 +1491,7 @@ export default function ThiruvananthapuramLocationClient({ faqs }: Props) {
                     <span className="text-[10px] font-black uppercase tracking-wider px-2.5 py-1 rounded-full bg-rose-50 text-[#C65378]">
                       COMPLETE PLAN
                     </span>
-                    <h3 className="font-extrabold text-lg text-slate-900">Senior Lawyer Talk</h3>
+                    <h3 className="font-extrabold text-lg text-slate-900">Senior Lawyer Consultation</h3>
                     <div className="flex items-baseline gap-1">
                       <span className="text-3xl font-black text-slate-900">₹4,990</span>
                       <span className="text-xs text-slate-500 font-semibold">one-time</span>
@@ -1533,7 +1533,7 @@ export default function ThiruvananthapuramLocationClient({ faqs }: Props) {
                     <span className="text-[10px] font-black uppercase tracking-wider px-2.5 py-1 rounded-full bg-slate-100 text-slate-600">
                       FULL SUPPORT
                     </span>
-                    <h3 className="font-extrabold text-lg text-slate-900">PEARLS Filing &amp; SRO Visit</h3>
+                    <h3 className="font-extrabold text-lg text-slate-900">PEARLS Registration &amp; SRO Visit</h3>
                     <div className="flex items-baseline gap-1">
                       <span className="text-3xl font-black text-slate-900">₹9,990</span>
                       <span className="text-xs text-slate-500 font-semibold">one-time</span>
@@ -1638,23 +1638,23 @@ export default function ThiruvananthapuramLocationClient({ faqs }: Props) {
                 <div className="space-y-3 text-xs md:text-sm text-slate-600 leading-relaxed">
                   <div className="p-3.5 rounded-xl bg-slate-50 border border-slate-100">
                     <span className="font-bold text-slate-800">Section 59, Indian Succession Act, 1925: </span>
-                    Confirms the right of every adult of sound mind to pass their asset by Will.
+                    Confirms the right of every adult of sound mind to pass their property by Will.
                   </div>
                   <div className="p-3.5 rounded-xl bg-slate-50 border border-slate-100">
                     <span className="font-bold text-slate-800">Section 63, Indian Succession Act, 1925: </span>
                     Requires the owner&apos;s signature or mark and witnessing by two neutral adults.
                   </div>
                   <div className="p-3.5 rounded-xl bg-slate-50 border border-slate-100">
-                    <span className="font-bold text-slate-800">Section 213(2) read with Section 57, ISA 1925: </span>
-                    Exempts non-presidency cities like Trivandrum from needed court probate.
+                    <span className="font-bold text-slate-800">Repealing and Amending Act, 2025: </span>
+                    Removed Section 213, so probate is optional across India.
                   </div>
                   <div className="p-3.5 rounded-xl bg-slate-50 border border-slate-100">
                     <span className="font-bold text-slate-800">Mary Roy v. State of Kerala (1986 AIR 1011 SC): </span>
                     Supreme Court ruling that placed Kerala Christians under the Indian Succession Act and gave equal shares to daughters.
                   </div>
                   <div className="p-3.5 rounded-xl bg-slate-50 border border-slate-100">
-                    <span className="font-bold text-slate-800">Section 18(e) &amp; Section 31, Filing Act, 1908: </span>
-                    Covers a choice filing of Wills and home visits by the SRO officer for unwell seniors.
+                    <span className="font-bold text-slate-800">Section 18(e) &amp; Section 31, Registration Act, 1908: </span>
+                    Covers optional registration of Wills and home visits by the SRO officer for unwell seniors.
                   </div>
                 </div>
               </div>
@@ -1701,7 +1701,7 @@ export default function ThiruvananthapuramLocationClient({ faqs }: Props) {
           >
             <div className="flex items-center justify-between pb-3 border-b border-slate-200">
               <span className="font-bold text-sm text-slate-900">
-                Visual Blueprint: Thiruvananthapuram Will Drafting &amp; SRO Filing
+                Visual Blueprint: Thiruvananthapuram Will Drafting &amp; SRO Registration
               </span>
               <button
                 type="button"

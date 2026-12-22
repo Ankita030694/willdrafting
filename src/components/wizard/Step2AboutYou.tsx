@@ -859,8 +859,8 @@ export default function Step2AboutYou({
                   <label className="text-[11px] font-bold tracking-[0.14em] uppercase text-[#6B7280] mb-1.5 inline-flex items-center">
                     <span>{isHi ? "शहर / जिला" : "City"}</span>
                     <InfoTooltip
-                      text="Your city or district of residence. Note: Properties or Wills executed within the presidency jurisdictions of Mumbai, Chennai, or Kolkata have specific probate requirements under Section 213 of the Indian Succession Act."
-                      hindiText="आपका निवास शहर या जिला। नोट: मुंबई, चेन्नई या कोलकाता के न्यायिक क्षेत्र में निष्पादित वसीयतों या संपत्तियों के लिए भारतीय उत्तराधिकार अधिनियम की धारा 213 के तहत विशेष प्रोबेट नियम लागू होते हैं।"
+                      text="Your city or district of residence.  Note: Since December 2025, probate is optional in every Indian city, including Mumbai, Chennai, and Kolkata."
+                      hindiText="आपका निवास शहर या जिला। नोट: दिसंबर 2025 से भारत के किसी भी शहर में प्रोबेट अनिवार्य नहीं है। इसमें मुंबई, चेन्नई और कोलकाता भी शामिल हैं।"
                     />
                   </label>
                   <input

@@ -248,7 +248,7 @@ export const SCENARIO_1_STANDARD_MARRIED: WillDraftingState = {
     fullName: "Dr. Rohit Srivastava",
     fatherOrMotherName: "Manju Srivastava",
     pan: "BAZPS9068N",
-    aadhaar: "3546 XXXX XXXX",
+    aadhaar: "3546 XXXX",
     workplace: "Room 505, Department of Biosciences and Bioengineering, Indian Institute of Technology Bombay, Powai, Mumbai – 400076",
     dob: "1976-05-14",
     gender: "male",

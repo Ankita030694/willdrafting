@@ -128,7 +128,7 @@ const INITIAL_CHECKLIST = [
   {
     id: "item-1",
     label: "Aadhaar Card / Indian Passport of Will maker",
-    detail: "Primary identity and address paper. Crucial for NGDRS biometric check and NRI Will makers.",
+    detail: "Primary identity and address document. Crucial for NGDRS biometric check and NRI Will makers.",
     checked: false,
   },
   {
@@ -139,31 +139,31 @@ const INITIAL_CHECKLIST = [
   },
   {
     id: "item-3",
-    label: "Medical Paper of Mental Fitness (MBBS Doctor)",
-    detail: "Current medical paper certifying the Will maker's sound Will mental capacity, vital for senior citizens.",
+    label: "Medical Certificate of Mental Fitness (MBBS Doctor)",
+    detail: "Current medical certificate certifying the Will maker's sound Will mental capacity, vital for seniors.",
     checked: false,
   },
   {
     id: "item-4",
     label: "Jamabandi Fard & Khasra Records (PLRS Portal)",
-    detail: "Recent computerized Jamabandi Nakal fard from plrs.org.in or jamabandi.punjab.gov.in for farm farmland.",
+    detail: "Recent digital Jamabandi Nakal fard from plrs.org.in or jamabandi.punjab.gov.in for farmland.",
     checked: false,
   },
   {
     id: "item-5",
-    label: "PUDA, GMADA, GLADA or PDA Asset Allotment Letters",
-    detail: "Conveyance deed, allotment letter, or transfer permission for home plots, SCOs, and apartments.",
+    label: "PUDA, GMADA, GLADA or PDA Property Allotment Letters",
+    detail: "Conveyance deed, allotment letter, or transfer permission for housing plots, SCOs, and apartments.",
     checked: false,
   },
   {
     id: "item-6",
-    label: "City City Board Asset Tax Assessment Records",
-    detail: "Latest asset tax receipts from MC Ludhiana, Amritsar, Jalandhar, Patiala, or SAS Nagar Mohali.",
+    label: "Municipal Corporation Property Tax Assessment Records",
+    detail: "Latest property tax receipts from MC Ludhiana, Amritsar, Jalandhar, Patiala, or SAS Nagar Mohali.",
     checked: false,
   },
   {
     id: "item-7",
-    label: "Banking, Demat Portfolios & Shop Share Papers",
+    label: "Banking, Demat Portfolios & Shop Share Certificates",
     detail: "Bank account passbooks, locker numbers, demat folio numbers, or partnership / factory ownership papers.",
     checked: false,
   },
@@ -261,7 +261,7 @@ export default function PunjabLocationClient({ faqs }: Props) {
               </h1>
 
               <p className="text-base sm:text-lg text-slate-200 leading-relaxed font-normal max-w-2xl">
-                Safeguard your family farm land, GMADA &amp; GLADA urban plots, shop plant units, and NRI assets across Punjab. Get senior lawyer drafting, NGDRS Punjab portal filing, and fight-free Jamabandi name change.
+                Safeguard your ancestral farm land, GMADA &amp; GLADA urban plots, shop industrial units, and NRI properties across Punjab. Get senior lawyer drafting, NGDRS Punjab portal filing, and dispute-free Jamabandi mutation.
               </p>
 
               <div className="pt-2 flex flex-col sm:flex-row items-stretch sm:items-center gap-4">
@@ -294,7 +294,7 @@ export default function PunjabLocationClient({ faqs }: Props) {
                 </div>
                 <div className="flex items-center gap-2">
                   <Check className="w-4 h-4 text-emerald-400 shrink-0" />
-                  <span>NRI Family Land Protection</span>
+                  <span>NRI Ancestral Land Protection</span>
                 </div>
               </div>
             </div>
@@ -362,7 +362,7 @@ export default function PunjabLocationClient({ faqs }: Props) {
             {/* Stat 3 */}
             <div className="bg-white/70 sm:bg-transparent rounded-xl sm:rounded-none p-2.5 sm:p-3 border border-[#172228]/10 sm:border-0 md:border-l md:border-[#172228]/10 shadow-2xs sm:shadow-none flex flex-col items-center justify-center">
               <span className="block text-sm min-[390px]:text-base sm:text-xl lg:text-2xl font-extrabold text-[#172228] tracking-tight leading-tight whitespace-nowrap">
-                A Choice Probate
+                Optional Probate
               </span>
               <span className="text-[9px] min-[390px]:text-[10px] sm:text-xs font-bold uppercase tracking-wider text-[#55636D] mt-1 leading-tight">
                 P&amp;H High Court Rule
@@ -509,20 +509,20 @@ export default function PunjabLocationClient({ faqs }: Props) {
                   <div className="p-4 rounded-2xl bg-slate-50/70 border border-slate-100 space-y-1.5">
                     <div className="flex items-center gap-2 font-bold text-sm text-slate-900">
                       <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0" />
-                      <span>A Choice Filing</span>
+                      <span>Optional Filing</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Will filing is a choice under Section 18(e) of the Filing Act, 1908. While an plain Will signed before two witnesses is legally valid, official Book III filing on NGDRS Punjab creates permanent government custody, protecting NRI farmland from illegal transfers.
+                      Will registration is optional under Section 18(e) of the Registration Act, 1908. While an unregistered Will signed before two witnesses is legally valid, official Book III filing on NGDRS Punjab creates permanent government custody, protecting NRI farmland from illegal transfers.
                     </p>
                   </div>
 
                   <div className="p-4 rounded-2xl bg-slate-50/70 border border-slate-100 space-y-1.5">
                     <div className="flex items-center gap-2 font-bold text-sm text-slate-900">
                       <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0" />
-                      <span>Probate Non-Needed</span>
+                      <span>Probate Non-Mandatory</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Under Section 213 of the Indian Succession Act and landmark Punjab &amp; Haryana High Court rulings, court probate is strictly non-needed in Punjab. Heirs can directly execute asset mutations with a filed Will.
+                      Court probate is strictly non-compulsory in Punjab. Beneficiaries can directly execute property mutations with a registered Will.
                     </p>
                   </div>
 
@@ -532,17 +532,17 @@ export default function PunjabLocationClient({ faqs }: Props) {
                       <span>Zero Punjab Stamp Duty</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Will Wills are completely exempt from ad valorem stamp duty across Punjab under the Indian Stamp Act, 1899. Will makers remit only a flat ₹500 filing fee plus nominal scanning charges at the SRO office.
+                      Wills are fully exempt from ad valorem stamp duty across Punjab under the Indian Stamp Act, 1899. Will makers remit only a flat ₹500 filing fee plus nominal scanning charges at the SRO office.
                     </p>
                   </div>
 
                   <div className="p-4 rounded-2xl bg-slate-50/70 border border-slate-100 space-y-1.5">
                     <div className="flex items-center gap-2 font-bold text-sm text-slate-900">
                       <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0" />
-                      <span>PLRS Jamabandi &amp; Urban Name Change</span>
+                      <span>PLRS Jamabandi &amp; Urban Mutation</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      A filed Will provides unimpeachable evidence to Halqa Patwaris for sanctioning Inteqal (name change) in the Jamabandi fard on the PLRS portal, and guarantees smooth title transfer with GMADA, GLADA, and city corporations.
+                      A registered Will provides unimpeachable evidence to Halqa Patwaris for sanctioning Inteqal (mutation) in the Jamabandi fard on the PLRS portal, and guarantees smooth title transmission with GMADA, GLADA, and municipal corporations.
                     </p>
                   </div>
                 </div>
@@ -557,13 +557,13 @@ export default function PunjabLocationClient({ faqs }: Props) {
                   <span>STATUTORY PROVISIONS</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  1. Legal Framework: Estate Estate Laws in Punjab
+                  1. Legal Framework: Estate Succession Laws in Punjab
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Estate planning and Will signing across Punjab are codified under the <strong>Indian Succession Act, 1925</strong>, the <strong>Filing Act, 1908</strong>, the <strong>Punjab Land Revenue Act, 1887</strong>, and the <strong>Punjab Regional and Town Planning and Development Act, 1995</strong>. Any adult single of sound mind possesses the unconditional legal right to bequeath self-acquired home asset, farm acreage, business equity, and financial investments.
+                  Succession planning and Will signing across Punjab are codified under the <strong>Indian Succession Act, 1925</strong>, the <strong>Registration Act, 1908</strong>, the <strong>Punjab Land Revenue Act, 1887</strong>, and the <strong>Punjab Regional and Town Planning and Development Act, 1995</strong>. Any adult individual of sound mind possesses the unconditional legal right to bequeath self-acquired home property, farm acreage, business equity, and financial investments.
                 </p>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Punjab features a complex confluence of estate dynamics. Thousands of families possess substantial farm acreage in Doaba and Malwa, shop manufacturing units or hosiery enterprises in Ludhiana and Jalandhar, GMADA plots in SAS Nagar Mohali, and family assets vulnerable to fraudulent power-of-attorney transactions while family members reside overseas in Canada, the UK, or the United States. Without an clear, lawyer-drafted Will, legal heirs often endure protracted split court fights across revenue tehsildar courts and civil benches.
+                  Punjab features a complex confluence of estate dynamics. Thousands of families possess large farm acreage in Doaba and Malwa, shop factory units or hosiery enterprises in Ludhiana and Jalandhar, GMADA plots in SAS Nagar Mohali, and ancestral assets vulnerable to fraudulent power-of-attorney transactions while family members reside overseas in Canada, the UK, or the United States. Without a clear, lawyer-drafted Will, legal heirs often endure protracted partition court cases across revenue tehsildar courts and civil benches.
                 </p>
               </div>
 
@@ -584,7 +584,7 @@ export default function PunjabLocationClient({ faqs }: Props) {
                   </span>
                   <h3 className="font-bold text-sm text-slate-900">Free Consent</h3>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    Signed voluntarily without fraud, undue family pressure, coercion, or misrepresentation (Section 61).
+                    Signed by choice without fraud, undue family pressure, coercion, or misrepresentation (Section 61).
                   </p>
                 </div>
 
@@ -602,9 +602,9 @@ export default function PunjabLocationClient({ faqs }: Props) {
                   <span className="w-8 h-8 rounded-xl bg-rose-50 text-[#C65378] flex items-center justify-center font-bold text-sm">
                     <ShieldCheck className="w-4 h-4" />
                   </span>
-                  <h3 className="font-bold text-sm text-slate-900">Non-Heir</h3>
+                  <h3 className="font-bold text-sm text-slate-900">Non-Beneficiary</h3>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    Witnesses and their spouses must not be heirs receiving any asset under the Will (Section 67).
+                    Witnesses and their spouses must not be beneficiaries receiving any property under the Will (Section 67).
                   </p>
                 </div>
               </div>
@@ -618,13 +618,13 @@ export default function PunjabLocationClient({ faqs }: Props) {
                   <span>REGISTRATION STATUS</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  2. Filing Rules: A Choice vs Needed Status
+                  2. Registration Rules: Optional vs Mandatory Status
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Under Section 18(e) of the Filing Act, 1908, the filing of a Will Will is strictly <strong>a choice</strong> across Punjab. A Will written on standard paper, dated, and signed before two witnesses is legally valid and legally enforceable.
+                  Under Section 18(e) of the Registration Act, 1908, the registration of a Will is strictly <strong>optional</strong> across Punjab. A Will written on standard paper, dated, and signed before two witnesses is legally valid and legally enforceable.
                 </p>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  However, due to aggressive asset value appreciation and widespread NRI absentee ownership across Punjab, estate lawyers strongly recommend registering your Will on the National Generic Paper Filing System (NGDRS Punjab). Formal filing places the original instrument into permanent Book III government custody, establishing high legal presumption of genuine signing.
+                  However, due to aggressive property value appreciation and widespread NRI absentee ownership across Punjab, estate lawyers strongly recommend registering your Will on the National Generic Document Filing System (NGDRS Punjab). Formal filing places the original instrument into permanent Book III government custody, establishing high legal presumption of genuine signing.
                 </p>
               </div>
 
@@ -633,9 +633,9 @@ export default function PunjabLocationClient({ faqs }: Props) {
                 <table className="w-full text-left border-collapse text-xs sm:text-sm">
                   <thead>
                     <tr className="bg-slate-100/80 border-b border-slate-200 text-slate-800">
-                      <th className="p-4 font-bold">Estate Parameter</th>
-                      <th className="p-4 font-bold text-rose-900 bg-rose-50/60">Filed Will (Punjab SRO / NGDRS)</th>
-                      <th className="p-4 font-bold text-slate-800 bg-slate-50/60">Plain Will (Plain Paper)</th>
+                      <th className="p-4 font-bold">Succession Parameter</th>
+                      <th className="p-4 font-bold text-rose-900 bg-rose-50/60">Registered Will (Punjab SRO / NGDRS)</th>
+                      <th className="p-4 font-bold text-slate-800 bg-slate-50/60">Unregistered Will (Plain Paper)</th>
                     </tr>
                   </thead>
                   <tbody className="divide-y divide-slate-100 text-slate-700">
@@ -650,12 +650,12 @@ export default function PunjabLocationClient({ faqs }: Props) {
                       <td className="p-4 bg-slate-50/20">Burden of proving genuineness rests entirely on the propounder</td>
                     </tr>
                     <tr>
-                      <td className="p-4 font-semibold">Jamabandi Fard Name Change (Inteqal)</td>
-                      <td className="p-4 bg-rose-50/20">Halqa Patwari and Revenue Tehsildar sanction name change swiftly</td>
+                      <td className="p-4 font-semibold">Jamabandi Fard Mutation (Inteqal)</td>
+                      <td className="p-4 bg-rose-50/20">Halqa Patwari and Revenue Tehsildar sanction mutation swiftly</td>
                       <td className="p-4 bg-slate-50/20">Tehsildars often demand indemnity bonds or contested inquiry notices</td>
                     </tr>
                     <tr>
-                      <td className="p-4 font-semibold">Urban Office Transfer (GMADA/GLADA)</td>
+                      <td className="p-4 font-semibold">Urban Authority Transfer (GMADA/GLADA)</td>
                       <td className="p-4 bg-rose-50/20">Direct ownership substitution on presenting certified Book III copy</td>
                       <td className="p-4 bg-slate-50/20">Urban development offices routinely direct heirs to civil court</td>
                     </tr>
@@ -685,27 +685,27 @@ export default function PunjabLocationClient({ faqs }: Props) {
                   3. Probate Rules: Punjab &amp; Haryana High Court Exemption
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  One of the most persistent misconceptions encountered by asset owners and NRI families in Punjab is whether getting a probate decree from a civil court is needed before transmitting land and flats. The definitive legal position is <strong>no</strong>.
+                  One of the most persistent misconceptions encountered by property owners and NRI families in Punjab is whether getting a probate decree from a civil court is compulsory before transmitting immovable property. The definitive legal position is <strong>no</strong>.
                 </p>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Under Section 213 read in conjunction with Section 57(a) and 57(b) of the Indian Succession Act, 1925, getting court probate is needed exclusively for Wills signed within or concerning assets located within the historic presidency towns of Kolkata, Mumbai, and Chennai. Punjab has always been a non-presidency area.
+                  Probate is no longer mandatory anywhere in India. The Repealing and Amending Act, 2025 removed Section 213, the old rule for Mumbai, Kolkata, and Chennai.
                 </p>
               </div>
 
               <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                 <div className="bg-white rounded-3xl border border-slate-200/90 p-6 shadow-xs space-y-3">
                   <span className="px-3 py-1 rounded-full bg-emerald-100 text-emerald-800 text-xs font-extrabold uppercase">
-                    Settled Law: Non-Needed Probate
+                    Settled Law: Non-Mandatory Probate
                   </span>
                   <h3 className="font-bold text-base text-slate-900">
                     Punjab &amp; Haryana High Court Precedents
                   </h3>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                    The High Court of Punjab &amp; Haryana in landmark judgments including <em>Ram Chand v. Sardara Singh</em> (AIR 1962 P&amp;H 382), <em>Mool Raj v. Atma Ram</em>, and <em>Behari Lal v. Madan Lal</em> has firmly settled that probate is not needed for Hindu, Sikh, Jain, or Buddhist Wills in Punjab. A filed Will allows immediate signing of Jamabandi name change and urban estate transfer without expensive court probate delays.
+                    The High Court of Punjab &amp; Haryana in landmark judgments including <em>Ram Chand v. Sardara Singh</em> (AIR 1962 P&amp;H 382), <em>Mool Raj v. Atma Ram</em>, and <em>Behari Lal v. Madan Lal</em> has firmly settled that probate is not compulsory for Hindu, Sikh, Jain, or Buddhist Wills in Punjab. A registered Will allows immediate signing of Jamabandi mutation and urban estate transfer without expensive court probate delays.
                   </p>
                   <div className="pt-2 text-xs text-slate-500 flex items-center gap-1.5">
                     <Check className="w-3.5 h-3.5 text-emerald-600" />
-                    <span>Enables immediate asset transfer without High Court delays</span>
+                    <span>Enables immediate asset transmission without High Court delays</span>
                   </div>
                 </div>
 
@@ -717,7 +717,7 @@ export default function PunjabLocationClient({ faqs }: Props) {
                     When is Probate Filed in Punjab District Courts?
                   </h3>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                    An executor may elect to voluntarily petition for probate or letters of management before the District Judge in Ludhiana, Amritsar, or Jalandhar if hostile co-heirs initiate split lawsuits or allege lack of sound mind. A court probate decree operates <em>in rem</em>, definitively establishing the Will against all third-party fights.
+                    An executor may elect to by choice petition for probate or letters of administration before the District Judge in Ludhiana, Amritsar, or Jalandhar if hostile co-heirs initiate partition lawsuits or allege lack of sound mind. A court probate decree operates <em>in rem</em>, clearly establishing the Will against all third-party fights.
                   </p>
                   <div className="pt-2 text-xs text-slate-500 flex items-center gap-1.5">
                     <AlertTriangle className="w-3.5 h-3.5 text-[#C65378]" />
@@ -735,10 +735,10 @@ export default function PunjabLocationClient({ faqs }: Props) {
                   <span>SRO JURISDICTION DIRECTORY</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  4. NGDRS Punjab: SRO office Directory
+                  4. NGDRS Punjab: SRO Directory
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Punjab registers all Will instruments through the National Generic Paper Filing System (NGDRS Punjab portal at <code>igr.punjab.gov.in</code>). Under Section 32 of the Filing Act, your Will can be filed at the SRO office having area over your permanent residence or where any parcel of your land and flats is located.
+                  Punjab registers all Will instruments through the National Generic Document Filing System (NGDRS Punjab portal at <code>igr.punjab.gov.in</code>). Under Section 32 of the Registration Act, your Will can be registered at the SRO office having jurisdiction over your permanent home or where any parcel of your immovable property is located.
                 </p>
               </div>
 
@@ -810,7 +810,7 @@ export default function PunjabLocationClient({ faqs }: Props) {
                       <p className="text-slate-600">{activeHubData.timings}</p>
                     </div>
                     <div className="md:col-span-2 space-y-1">
-                      <span className="font-bold text-slate-900 block">Key Localities in Area:</span>
+                      <span className="font-bold text-slate-900 block">Key Areas in Jurisdiction:</span>
                       <p className="text-slate-600 leading-relaxed">{activeHubData.areas}</p>
                     </div>
                   </div>
@@ -842,7 +842,7 @@ export default function PunjabLocationClient({ faqs }: Props) {
                   5. Regional Cities: City-Wise Will Drafting in Punjab
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Estate holdings across Punjab span upscale home bungalows and plant manufacturing units in Ludhiana and Jalandhar, high-growth GMADA corridors in SAS Nagar Mohali, heritage assets in Amritsar and Patiala, and farm Jamabandi farmlands across Doaba and Malwa. Our estate lawyers provide bespoke legal drafting, NGDRS slot coordination, and SRO accompaniment across all key regional cities:
+                  Estate holdings across Punjab span upscale bungalows and factory units in Ludhiana and Jalandhar, high-growth GMADA corridors in SAS Nagar Mohali, heritage properties in Amritsar and Patiala, and farm Jamabandi farmlands across Doaba and Malwa. Our estate lawyers provide bespoke legal drafting, NGDRS slot support, and SRO support across all key regional cities:
                 </p>
               </div>
 
@@ -853,7 +853,7 @@ export default function PunjabLocationClient({ faqs }: Props) {
                     <div className="flex items-center justify-between gap-2">
                       <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-rose-50 text-[#C65378] border border-rose-100">
                         <Factory className="w-3.5 h-3.5" />
-                        Plant Hub &amp; Multi-Heir Estates
+                        Industrial Hub &amp; Multi-Heir Estates
                       </span>
                       <span className="text-[11px] font-semibold text-slate-500 bg-slate-100 px-2.5 py-1 rounded-lg">
                         SRO Ludhiana East &amp; West
@@ -868,12 +868,12 @@ export default function PunjabLocationClient({ faqs }: Props) {
                       <span className="px-2 py-0.5 rounded-md bg-slate-100 font-medium">Sarabha Nagar</span>
                       <span className="px-2 py-0.5 rounded-md bg-slate-100 font-medium">Civil Lines</span>
                       <span className="px-2 py-0.5 rounded-md bg-slate-100 font-medium">Model Town</span>
-                      <span className="px-2 py-0.5 rounded-md bg-slate-100 font-medium">Focal Point Plant</span>
+                      <span className="px-2 py-0.5 rounded-md bg-slate-100 font-medium">Focal Point Industrial</span>
                       <span className="px-2 py-0.5 rounded-md bg-slate-100 font-medium">Dugri Phase 1 &amp; 2</span>
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Watertight <strong>Will drafting services in Ludhiana</strong> for hosiery mills, bicycle and auto-component manufacturing units, Focal Point plant leases, and GLADA home plots. Incorporates business estate deeds, corporate shares, and clear joint family allocations to prevent corporate paralysis.
+                      Watertight <strong>Will drafting services in Ludhiana</strong> for hosiery mills, bicycle and auto-component factory units, Focal Point plant leases, and GLADA housing plots. Incorporates business succession deeds, corporate shares, and clear coparcenary allocations to prevent corporate paralysis.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -882,7 +882,7 @@ export default function PunjabLocationClient({ faqs }: Props) {
                         <span>SRO Hub: Mini Secretariat, Ferozepur Road</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        NGDRS Punjab appointment scheduling, lawyer physical attendance, and Section 31 doorstep signing for senior citizens.
+                        NGDRS Punjab appointment booking, lawyer physical attendance, and Section 31 doorstep signing for seniors.
                       </p>
                     </div>
                   </div>
@@ -927,7 +927,7 @@ export default function PunjabLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Specialized <strong>Will drafting services in Amritsar</strong> for shop hospitality assets, heritage home bungalows, export trading houses, and farm land in Majha. Explicitly protects family asset from split fights and resolves HUF joint family questions.
+                      Expert <strong>Will drafting services in Amritsar</strong> for shop hospitality properties, heritage bungalows, export trading houses, and farm land in Majha. Explicitly protects ancestral property from partition disputes and resolves HUF coparcenary questions.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -936,7 +936,7 @@ export default function PunjabLocationClient({ faqs }: Props) {
                         <span>SRO Hub: Kachehri Complex, Court Road</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Digital NGDRS Punjab slot scheduling, independent witness witness signing, and certified Book III registry copy collection.
+                        Digital NGDRS Punjab slot booking, independent witness attestation, and certified Book III registry copy collection.
                       </p>
                     </div>
                   </div>
@@ -981,7 +981,7 @@ export default function PunjabLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Customized <strong>Will drafting services in Jalandhar</strong> for Doaba NRI families owning family farm land, JDA home plots, and sports export enterprises. Fortifies NRI farmland against unauthorized power-of-attorney sales and expedites Jamabandi name change.
+                      Custom <strong>Will drafting services in Jalandhar</strong> for Doaba NRI families owning ancestral farm land, JDA housing plots, and sports export enterprises. Fortifies NRI farmland against unauthorized power-of-attorney sales and speeds up Jamabandi mutation.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -990,7 +990,7 @@ export default function PunjabLocationClient({ faqs }: Props) {
                         <span>SRO Hub: District Office Complex, Ladowali Road</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        NRI consular Will check, NGDRS slot coordination, and Section 31 doorstep signing for elderly parents.
+                        NRI consular Will check, NGDRS slot support, and Section 31 doorstep signing for older parents.
                       </p>
                     </div>
                   </div>
@@ -1035,7 +1035,7 @@ export default function PunjabLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Full <strong>Will drafting services in Mohali</strong> for GMADA freehold and leasehold home plots, luxury high-rises, shop SCOs, and startup equity. Facilitates seamless transfer of asset records with GMADA and city corporations without civil court probate.
+                      Full <strong>Will drafting services in Mohali</strong> for GMADA freehold and leasehold housing plots, luxury high-rises, shop SCOs, and startup equity. Facilitates smooth transmission of property records with GMADA and municipal corporations without civil court probate.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1044,7 +1044,7 @@ export default function PunjabLocationClient({ faqs }: Props) {
                         <span>SRO Hub: DC Office Complex, Sector 76, SAS Nagar</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Direct GMADA transfer compliance, NGDRS biometric scheduling, and senior lawyer review.
+                        Direct GMADA transfer compliance, NGDRS biometric booking, and senior lawyer review.
                       </p>
                     </div>
                   </div>
@@ -1089,7 +1089,7 @@ export default function PunjabLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Expert <strong>Will drafting services in Patiala</strong> for family havelis, PDA approved plots, medical clinics, and Malwa farm acreage. Guarantees clear title transfer, minor child care rules, and medical mental capacity papers for elderly Will makers.
+                      Expert <strong>Will drafting services in Patiala</strong> for ancestral havelis, PDA approved plots, medical clinics, and Malwa farm acreage. Guarantees clear title transmission, minor guardianship rules, and medical mental capacity certificates for elderly Will makers.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1143,7 +1143,7 @@ export default function PunjabLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Tailored <strong>Will drafting services in Bathinda</strong> for farm farm holdings, cotton trading enterprises, plant plots, and BDA home assets. Avoids contentious revenue court fights through checked Jamabandi fard asset descriptions.
+                      Tailored <strong>Will drafting services in Bathinda</strong> for farm holdings, cotton trading enterprises, industrial plots, and BDA home properties. Avoids contentious revenue court fights through checked Jamabandi fard asset descriptions.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1152,7 +1152,7 @@ export default function PunjabLocationClient({ faqs }: Props) {
                         <span>SRO Hub: District Office Complex, Fauji Chowk</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Jamabandi fard reconciliation, SRO appointment booking, and witness witness signing.
+                        Jamabandi fard reconciliation, SRO appointment booking, and witness attestation.
                       </p>
                     </div>
                   </div>
@@ -1197,7 +1197,7 @@ export default function PunjabLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Dedicated <strong>Will drafting services in Hoshiarpur</strong> for overseas Punjabis from Canada, UK, and USA holding citrus orchards, family lands, and rural home bungalows across Hoshiarpur and Dasuya. Pre-empts collusive revenue entries and illicit mutations.
+                      Dedicated <strong>Will drafting services in Hoshiarpur</strong> for overseas Punjabis from Canada, UK, and USA holding citrus orchards, ancestral lands, and rural bungalows across Hoshiarpur and Dasuya. Pre-empts collusive revenue entries and illicit mutations.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1206,13 +1206,13 @@ export default function PunjabLocationClient({ faqs }: Props) {
                         <span>SRO Hub: District Courts Complex, Chandigarh Road</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Overseas apostille coordination, Book III permanent custody, and Jamabandi name change guidance.
+                        Overseas apostille support, Book III permanent custody, and Jamabandi mutation guidance.
                       </p>
                     </div>
                   </div>
 
                   <div className="pt-4 mt-4 border-t border-slate-100 flex items-center justify-between">
-                    <span className="text-xs font-bold text-slate-500">NRI Orchards &amp; Family Land</span>
+                    <span className="text-xs font-bold text-slate-500">NRI Orchards &amp; Ancestral Land</span>
                     <Link
                       href="/start"
                       onClick={handleStartDraft}
@@ -1251,7 +1251,7 @@ export default function PunjabLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Specialized <strong>Will drafting services in Pathankot</strong> for shop wholesale merchants, defence retirees, stone crusher enterprises, and border agro-assets. Codifies survivorship and lifetime tenancy rights for surviving spouses.
+                      Expert <strong>Will drafting services in Pathankot</strong> for shop wholesale merchants, defence retirees, stone crusher enterprises, and border agro-assets. Codifies survivorship and lifetime tenancy rights for surviving spouses.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1260,7 +1260,7 @@ export default function PunjabLocationClient({ faqs }: Props) {
                         <span>SRO Hub: Tehsil Complex, Near Bus Stand, Pathankot</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Defence retiree home visits, NGDRS slot booking, and lawyer accompaniment.
+                        Defence retiree home visits, NGDRS slot booking, and lawyer support.
                       </p>
                     </div>
                   </div>
@@ -1292,7 +1292,7 @@ export default function PunjabLocationClient({ faqs }: Props) {
                   6. Step-by-Step SOP: Online Will Making in Punjab
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Follow this checked 5-stage legal operating step to draft, verify, and register your Will before the SRO across Punjab:
+                  Follow this checked 5-stage legal operating process to draft, verify, and register your Will before the SRO across Punjab:
                 </p>
               </div>
 
@@ -1320,7 +1320,7 @@ export default function PunjabLocationClient({ faqs }: Props) {
                       Lawyer Drafting
                     </h3>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Draft customized legal clauses covering revocation of prior instruments, NRI assets, executor powers, and minor guardianships.
+                      Draft custom legal clauses covering revocation of prior instruments, NRI assets, executor powers, and minor guardianships.
                     </p>
                   </div>
                 </div>
@@ -1334,7 +1334,7 @@ export default function PunjabLocationClient({ faqs }: Props) {
                       Valid Signing
                     </h3>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Print on standard paper and sign each page in the simultaneous presence of two independent non-heir adult witnesses.
+                      Print on standard paper and sign each page in the simultaneous presence of two independent non-beneficiary adult witnesses.
                     </p>
                   </div>
                 </div>
@@ -1377,23 +1377,23 @@ export default function PunjabLocationClient({ faqs }: Props) {
                   <span>DOORSTEP REGISTRATION FOR SENIORS &amp; NRIS</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  7. Section 31: Doorstep Will Filing for NRIs
+                  7. Section 31: Doorstep Will Registration for NRIs
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  For senior citizens, ailing people, or NRI Will makers visiting Punjab on tight itineraries who cannot manage prolonged waiting at tehsil complexes, <strong>Section 31 of the Filing Act, 1908</strong> allows the SRO to attend a private residence, farmhouse, or hospital room to conduct filing.
+                  For seniors, ailing people, or NRI Will makers visiting Punjab on tight itineraries who cannot manage prolonged waiting at tehsil complexes, <strong>Section 31 of the Registration Act, 1908</strong> allows the SRO to attend a private home, farmhouse, or hospital room to conduct filing.
                 </p>
               </div>
 
               <div className="bg-white rounded-3xl border border-slate-200/90 p-6 md:p-8 shadow-xs space-y-4">
                 <h3 className="font-bold text-base text-slate-900">
-                  How Doorstep SRO Filing Operates Across Punjab:
+                  How Doorstep SRO Registration Operates Across Punjab:
                 </h3>
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs sm:text-sm text-slate-700">
                   <div className="flex items-start gap-3 p-4 rounded-2xl bg-slate-50 border border-slate-100">
                     <CheckCircle2 className="w-5 h-5 text-emerald-600 shrink-0 mt-0.5" />
                     <div>
-                      <strong className="text-slate-900 block">Medical Fitness Paper</strong>
-                      <span className="text-slate-600">A filed MBBS or MD doctor certifies that the senior citizen is of sound Will mind but advised against traveling to the tehsil office.</span>
+                      <strong className="text-slate-900 block">Medical Fitness Certificate</strong>
+                      <span className="text-slate-600">A registered MBBS or MD doctor certifies that the senior citizen is of sound Will mind but advised against traveling to the tehsil office.</span>
                     </div>
                   </div>
 
@@ -1401,7 +1401,7 @@ export default function PunjabLocationClient({ faqs }: Props) {
                     <CheckCircle2 className="w-5 h-5 text-emerald-600 shrink-0 mt-0.5" />
                     <div>
                       <strong className="text-slate-900 block">Special Commission Petition</strong>
-                      <span className="text-slate-600">Our legal counsel prepares and files the formal Section 31 commission petition before the local Punjab SRO.</span>
+                      <span className="text-slate-600">Our legal counsel prepares and files the formal Section 31 commission petition before the jurisdictional Punjab SRO.</span>
                     </div>
                   </div>
 
@@ -1417,7 +1417,7 @@ export default function PunjabLocationClient({ faqs }: Props) {
                     <CheckCircle2 className="w-5 h-5 text-emerald-600 shrink-0 mt-0.5" />
                     <div>
                       <strong className="text-slate-900 block">Portable Biometric Hardware</strong>
-                      <span className="text-slate-600">The SRO arrives at the residence with mobile digital camera units and biometric fingerprint scanners to complete Book III entry.</span>
+                      <span className="text-slate-600">The SRO arrives at the home with mobile digital camera units and biometric fingerprint scanners to complete Book III entry.</span>
                     </div>
                   </div>
                 </div>
@@ -1432,10 +1432,10 @@ export default function PunjabLocationClient({ faqs }: Props) {
                   <span>INTERACTIVE CHECKLIST</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  8. Paper Checklist: Rules for Punjab Wills
+                  8. Document Checklist: Rules for Punjab Wills
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Prepare your papers before scheduling your SRO appointment. You have organized <strong>{checkedCount} of {checklist.length}</strong> required papers:
+                  Prepare your documentation before booking your SRO appointment. You have organized <strong>{checkedCount} of {checklist.length}</strong> required documents:
                 </p>
               </div>
 
@@ -1485,20 +1485,20 @@ export default function PunjabLocationClient({ faqs }: Props) {
                   9. Asset Classes: Farmland, Jamabandi &amp; Urban Flats
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Estate steps across Punjab differ substantially depending on whether the asset is rural farm land, planned urban office plots, or shop enterprises:
+                  Succession processes across Punjab differ largely depending on whether the asset is rural farm land, planned urban office plots, or shop enterprises:
                 </p>
               </div>
 
               <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
                 <div className="bg-white rounded-3xl border border-slate-200/90 p-6 shadow-xs space-y-3">
                   <span className="px-3 py-1 rounded-full bg-rose-100 text-[#C65378] text-xs font-bold uppercase">
-                    Urban Office Plots
+                    Urban Authority Plots
                   </span>
                   <h3 className="font-bold text-base text-slate-900">
                     GMADA, GLADA &amp; PDA Plots
                   </h3>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                    For urban freehold plots and shop SCOs governed by GMADA (Mohali), GLADA (Ludhiana), or PDA (Patiala), a filed Will empowers designated heirs to execute direct ownership substitution without being referred to probate court.
+                    For urban freehold plots and shop SCOs governed by GMADA (Mohali), GLADA (Ludhiana), or PDA (Patiala), a registered Will empowers designated beneficiaries to execute direct ownership substitution without being referred to probate court.
                   </p>
                 </div>
 
@@ -1510,7 +1510,7 @@ export default function PunjabLocationClient({ faqs }: Props) {
                     Jamabandi Fard &amp; Inteqal
                   </h3>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                    Will transfer of farm farmland across Punjab requires specific Khasra, Khewat, and Khatoni numbers. Upon the Will maker&apos;s demise, presenting the filed Will ensures Halqa Patwaris sanction the Inteqal (name change) on the PLRS portal without objection.
+                    Will transfer of farmland across Punjab requires specific Khasra, Khewat, and Khatoni numbers. Upon the Will maker&apos;s demise, presenting the registered Will ensures Halqa Patwaris sanction the Inteqal (mutation) on the PLRS portal without objection.
                   </p>
                 </div>
 
@@ -1519,10 +1519,10 @@ export default function PunjabLocationClient({ faqs }: Props) {
                     Shop &amp; MSME Units
                   </span>
                   <h3 className="font-bold text-base text-slate-900">
-                    Plant Mills &amp; Partnerships
+                    Industrial Mills &amp; Partnerships
                   </h3>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                    For plant factories in Ludhiana, Jalandhar, or Mandi Gobindgarh, business estate clauses must clearly bequeath partner capital, private limited share papers, and factory machinery, averting corporate standstill.
+                    For factories in Ludhiana, Jalandhar, or Mandi Gobindgarh, business succession clauses must clearly bequeath partner capital, private limited share certificates, and factory machinery, averting corporate standstill.
                   </p>
                 </div>
               </div>
@@ -1539,7 +1539,7 @@ export default function PunjabLocationClient({ faqs }: Props) {
                   10. Fees &amp; Stamp Duty: NGDRS Punjab Filing Costs
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Unlike shop sale deeds or gift transfers that incur high ad valorem stamp duty in Punjab, Will Wills are completely exempt from stamp duty. Government filing fees across Punjab are purely nominal:
+                  Unlike shop sale deeds or gift transfers that incur high ad valorem stamp duty in Punjab, Wills are fully exempt from stamp duty. Government filing fees across Punjab are purely nominal:
                 </p>
               </div>
 
@@ -1549,19 +1549,19 @@ export default function PunjabLocationClient({ faqs }: Props) {
                     <tr className="bg-slate-100/80 border-b border-slate-200 text-slate-800">
                       <th className="p-4 font-bold">Fee Component</th>
                       <th className="p-4 font-bold">Legal Amount</th>
-                      <th className="p-4 font-bold">Remittance Office</th>
+                      <th className="p-4 font-bold">Remittance Authority</th>
                     </tr>
                   </thead>
                   <tbody className="divide-y divide-slate-100 text-slate-700">
                     <tr>
                       <td className="p-4 font-semibold">Punjab Stamp Duty on Will</td>
-                      <td className="p-4 text-emerald-700 font-bold">₹0 (Completely Exempt under Indian Stamp Act)</td>
+                      <td className="p-4 text-emerald-700 font-bold">₹0 (Fully Exempt under Indian Stamp Act)</td>
                       <td className="p-4">Government of Punjab</td>
                     </tr>
                     <tr>
                       <td className="p-4 font-semibold">NGDRS Book III Filing Fee</td>
                       <td className="p-4 font-bold text-[#C65378]">₹500 (Flat Legal Fee)</td>
-                      <td className="p-4">Revenue Office Punjab via Cyber Treasury</td>
+                      <td className="p-4">Revenue Department Punjab via Cyber Treasury</td>
                     </tr>
                     <tr>
                       <td className="p-4 font-semibold">Computer Scanning &amp; Service Charges</td>
@@ -1583,13 +1583,13 @@ export default function PunjabLocationClient({ faqs }: Props) {
               <div className="space-y-2">
                 <div className="flex items-center gap-2 text-xs font-black uppercase tracking-wider text-[#C65378]">
                   <Award className="w-4 h-4 text-[#C65378]" />
-                  <span>TRANSPARENT PLANS</span>
+                  <span>CLEAR PLANS</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  11. Service Packages: Transparent Will Drafting Fees
+                  11. Service Packages: Clear Will Drafting Fees
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Choose the legal help package tailored to your family&apos;s estate planning and asset portfolio across Punjab:
+                  Choose the legal help package tailored to your family&apos;s estate planning and property portfolio across Punjab:
                 </p>
               </div>
 
@@ -1604,10 +1604,10 @@ export default function PunjabLocationClient({ faqs }: Props) {
                       Online Will Drafting
                     </h3>
                     <div className="text-3xl font-black text-slate-900">
-                      ₹1,990
+                      ₹2,490
                     </div>
                     <p className="text-xs text-slate-600">
-                      Ideal for single homeowners with urban home plots, bank accounts, and demat assets.
+                      Ideal for individual homeowners with urban housing plots, bank accounts, and demat assets.
                     </p>
                     <ul className="space-y-2.5 text-xs text-slate-700 pt-3 border-t border-slate-100">
                       <li className="flex items-center gap-2">
@@ -1643,13 +1643,13 @@ export default function PunjabLocationClient({ faqs }: Props) {
                       Full
                     </span>
                     <h3 className="font-extrabold text-xl text-slate-900">
-                      Lawyer Talk
+                      Lawyer Consultation
                     </h3>
                     <div className="text-3xl font-black text-slate-900">
                       ₹4,990
                     </div>
                     <p className="text-xs text-slate-600">
-                      Senior estate lawyer review for Jamabandi farmland, NRI family assets, and business portfolios.
+                      Senior estate lawyer review for Jamabandi farmland, NRI ancestral assets, and business portfolios.
                     </p>
                     <ul className="space-y-2.5 text-xs text-slate-700 pt-3 border-t border-slate-100">
                       <li className="flex items-center gap-2">
@@ -1685,13 +1685,13 @@ export default function PunjabLocationClient({ faqs }: Props) {
                       Doorstep SRO
                     </span>
                     <h3 className="font-extrabold text-xl text-slate-900">
-                      Complete SRO Filing
+                      Complete SRO Registration
                     </h3>
                     <div className="text-3xl font-black text-slate-900">
                       ₹9,990
                     </div>
                     <p className="text-xs text-slate-600">
-                      End-to-end filing coordination across any Punjab SRO office or home visit.
+                      End-to-end filing support across any Punjab SRO office or home visit.
                     </p>
                     <ul className="space-y-2.5 text-xs text-slate-700 pt-3 border-t border-slate-100">
                       <li className="flex items-center gap-2">
@@ -1704,7 +1704,7 @@ export default function PunjabLocationClient({ faqs }: Props) {
                       </li>
                       <li className="flex items-center gap-2">
                         <Check className="w-4 h-4 text-emerald-600 shrink-0" />
-                        <span>Section 31 doorstep visit coordination</span>
+                        <span>Section 31 doorstep visit support</span>
                       </li>
                       <li className="flex items-center gap-2">
                         <Check className="w-4 h-4 text-emerald-600 shrink-0" />
@@ -1727,13 +1727,13 @@ export default function PunjabLocationClient({ faqs }: Props) {
               <div className="space-y-2">
                 <div className="flex items-center gap-2 text-xs font-black uppercase tracking-wider text-[#C65378]">
                   <HelpCircle className="w-4 h-4 text-[#C65378]" />
-                  <span>FREQUENTLY ASKED QUESTIONS</span>
+                  <span>OFTEN ASKED QUESTIONS</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
                   12. Frequently Asked Questions: Punjab Will Drafting
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Clear, authoritative answers to common legal questions regarding Will drafting, NGDRS filing, and Jamabandi name change in Punjab:
+                  Clear, trusted answers to common legal questions about Will drafting, NGDRS filing, and Jamabandi mutation in Punjab:
                 </p>
               </div>
 
@@ -1778,7 +1778,7 @@ export default function PunjabLocationClient({ faqs }: Props) {
                   13. Legal Framework: Indian Succession Act Punjab
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Our drafting protocols comply strictly with codified Indian statutes and Punjab state filing systems:
+                  Our drafting steps comply strictly with codified Indian statutes and Punjab state filing systems:
                 </p>
               </div>
 
@@ -1788,16 +1788,16 @@ export default function PunjabLocationClient({ faqs }: Props) {
                     Indian Succession Act 1925
                   </span>
                   <p className="text-xs text-slate-600">
-                    Sections 59, 61, 63, and Section 213 (Non-Presidency Town Probate Exemption in Punjab).
+                    Sections 59, 61, and 63. Section 213, the old probate rule, was removed in December 2025.
                   </p>
                 </div>
 
                 <div className="bg-white rounded-2xl border border-slate-200/80 p-5 space-y-1.5 shadow-xs">
                   <span className="font-bold text-xs text-slate-900 block">
-                    Filing Act 1908
+                    Registration Act 1908
                   </span>
                   <p className="text-xs text-slate-600">
-                    Section 18(e) (A Choice Filing) and Section 31 (Special Commission Home Visit).
+                    Section 18(e) (Optional Filing) and Section 31 (Special Commission Home Visit).
                   </p>
                 </div>
 
@@ -1806,7 +1806,7 @@ export default function PunjabLocationClient({ faqs }: Props) {
                     Punjab Land Revenue Act 1887
                   </span>
                   <p className="text-xs text-slate-600">
-                    Section 34 (Name Change Inteqal of Farm Holdings upon Will Estate).
+                    Section 34 (Mutation Inteqal of Farm Holdings upon Testamentary Succession).
                   </p>
                 </div>
 
@@ -1815,7 +1815,7 @@ export default function PunjabLocationClient({ faqs }: Props) {
                     NGDRS Punjab Portal
                   </span>
                   <p className="text-xs text-slate-600">
-                    Official National Generic Paper Filing System: <code>igr.punjab.gov.in</code>.
+                    Official National Generic Document Filing System: <code>igr.punjab.gov.in</code>.
                   </p>
                 </div>
               </div>
@@ -1824,7 +1824,7 @@ export default function PunjabLocationClient({ faqs }: Props) {
             {/* BOTTOM CONVERSION CTA BANNER */}
             <section className="rounded-3xl bg-gradient-to-br from-[#172228] to-[#212F35] text-white p-8 sm:p-12 text-center space-y-5 shadow-xl">
               <h3 className="text-2xl sm:text-3xl md:text-4xl font-extrabold text-white">
-                Protect Your Punjab Assets &amp; Family Legacy
+                Protect Your Punjab Properties &amp; Family Legacy
               </h3>
               <p className="text-sm sm:text-base text-slate-200 max-w-2xl mx-auto leading-relaxed">
                 Do not leave your hard-earned Punjab farmlands, urban plots, or family enterprises to office gridlock or land-grabbing fights. Draft a legally binding Will online today or consult our senior Punjab &amp; Haryana High Court lawyers.
@@ -1841,7 +1841,7 @@ export default function PunjabLocationClient({ faqs }: Props) {
                   href="/contact"
                   className="w-full sm:w-auto px-6 py-3.5 rounded-full bg-white/10 text-white font-bold text-sm sm:text-base hover:bg-white/20 transition-all border border-white/20"
                 >
-                  Book Lawyer Talk
+                  Book Lawyer Consultation
                 </a>
               </div>
             </section>
@@ -1887,7 +1887,7 @@ export default function PunjabLocationClient({ faqs }: Props) {
           >
             <div className="flex items-center justify-between pb-3 border-b border-slate-200">
               <span className="font-bold text-sm text-slate-900">
-                Visual Blueprint: Punjab Will Drafting &amp; Asset Estate Framework
+                Visual Blueprint: Punjab Will Drafting &amp; Property Succession Framework
               </span>
               <button
                 onClick={() => setShowHighResModal(false)}
@@ -1906,7 +1906,7 @@ export default function PunjabLocationClient({ faqs }: Props) {
               />
             </div>
             <div className="pt-3 flex items-center justify-between text-xs text-slate-500">
-              <span>Punjab NGDRS Filed &amp; Jamabandi Name Change Compliant</span>
+              <span>Punjab NGDRS Registered &amp; Jamabandi Mutation Compliant</span>
               <a
                 href="/start"
                 onClick={(e) => {

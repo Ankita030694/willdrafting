@@ -81,27 +81,27 @@ const ASSAM_FAQS = [
   },
   {
     q: "Is probate compulsory for a Will in Assam under Gauhati High Court rules?",
-    a: "No. Under Section 213 read with Section 57 of the Indian Succession Act, 1925, probate is compulsory only within the historical presidency towns of Mumbai, Kolkata, and Chennai. Assam lies outside presidency town jurisdictions. The Gauhati High Court has confirmed that court probate is non-mandatory for Hindu, Muslim, Buddhist, Sikh, and Jain Wills, permitting direct title mutation.",
+    a: "No. Probate is no longer mandatory anywhere in India. The Repealing and Amending Act, 2025 removed Section 213, the old rule for Mumbai, Kolkata, and Chennai. The Gauhati High Court has confirmed that court probate is non-mandatory for Hindu, Muslim, Buddhist, Sikh, and Jain Wills, permitting direct title mutation.",
   },
   {
     q: "How does a registered Will help in Dharitree land mutation in Assam?",
-    a: "Under the Assam Land and Revenue Regulation, 1886, Circle Officers and Lot Mandals require clear documentary proof to update Jamabandi and Chitha records on the Dharitree portal. An unregistered Will is frequently contested by legal heirs during field verification. A registered Will carries strong statutory evidentiary value, enabling swift mutation approval without civil court succession decrees.",
+    a: "Under the Assam Land and Revenue Regulation, 1886, Circle Officers and Lot Mandals require clear documentary proof to update Jamabandi and Chitha records on the Dharitree portal. An unregistered Will is often contested by legal heirs during field verification. A registered Will carries strong statutory evidentiary value, enabling swift mutation approval without civil court succession decrees.",
   },
   {
     q: "What is the official government fee to register a Will in Assam?",
-    a: "Wills are completely exempt from ad-valorem stamp duty across Assam under the Indian Stamp Act. You can draft your Will on plain A4 paper without purchasing non-judicial stamp paper. At Assam Sub-Registrar Offices, you pay a flat nominal registration fee of ₹100 under Book III plus standard computer scanning and service charges of ₹100 to ₹250.",
+    a: "Wills are fully exempt from ad-valorem stamp duty across Assam under the Indian Stamp Act. You can draft your Will on plain A4 paper without purchasing non-judicial stamp paper. At Assam Sub-Registrar Offices, you pay a flat nominal registration fee of ₹100 under Book III plus standard computer scanning and service charges of ₹100 to ₹250.",
   },
   {
     q: "How is succession handled for tea estates and agricultural land in Assam?",
-    a: "Tea gardens and farmland can be bequeathed through a Will. However, testamentary clauses must comply with the Assam Fixation of Ceiling on Land Holdings Act, 1956 (50 bigha ceiling limit) and Chapter X of the Assam Land and Revenue Regulation regarding tribal belts and blocks. The registered Will ensures smooth leasehold transfer with the Tea Board and revenue authorities.",
+    a: "Tea gardens and farmland can be bequeathed through a Will. However, testamentary clauses must comply with the Assam Fixation of Ceiling on Land Holdings Act, 1956 (50 bigha ceiling limit) and Chapter X of the Assam Land and Revenue Regulation about tribal belts and blocks. The registered Will ensures smooth leasehold transfer with the Tea Board and revenue authorities.",
   },
   {
     q: "How do I book an appointment on the Assam Panjeeyan registration portal?",
     a: "You can book appointments online on the Assam Panjeeyan portal (panjeeyan.assam.gov.in). Select your administrative district and jurisdictional Sub-Registrar Office, enter testator and witness KYC information, generate the government e-Challan for the ₹100 fee, and download the official appointment slip with your designated biometric time slot.",
   },
   {
-    q: "Can senior citizens in Assam register a Will from home under Section 31?",
-    a: "Yes. Under Section 31 of the Registration Act, 1908, elderly, bedridden, or medically unwell individuals can request a home or hospital visit. An MBBS doctor issues a certificate confirming physical inability to travel. The Sub-Registrar visits your residence in Guwahati, Dibrugarh, Silchar, or any Assam district with portable biometric equipment.",
+    q: "Can seniors in Assam register a Will from home under Section 31?",
+    a: "Yes. Under Section 31 of the Registration Act, 1908, elderly, bedridden, or medically unwell people can request a home or hospital visit. An MBBS doctor issues a certificate confirming physical inability to travel. The Sub-Registrar visits your home in Guwahati, Dibrugarh, Silchar, or any Assam district with portable biometric equipment.",
   },
   {
     q: "How does a registered Will facilitate Guwahati Municipal Corporation (GMC) mutation?",
@@ -109,11 +109,11 @@ const ASSAM_FAQS = [
   },
   {
     q: "Who can act as attesting witnesses for a Will in Assam?",
-    a: "Any two adult individuals of sound mind holding valid Aadhaar cards or government photo IDs can act as witnesses. Under Section 67 of the Indian Succession Act, witnesses must not be beneficiaries receiving any property or bequest under the Will, nor should they be spouses of beneficiaries. Family doctors, trusted neighbors, or family friends are ideal.",
+    a: "Any two adult people of sound mind holding valid Aadhaar cards or government photo IDs can act as witnesses. Under Section 67 of the Indian Succession Act, witnesses must not be beneficiaries receiving any property or bequest under the Will, nor should they be spouses of beneficiaries. Family doctors, trusted neighbors, or family friends are ideal.",
   },
   {
     q: "Can Non-Resident Assamese (NRIs) make a Will for Assam properties?",
-    a: "Yes. Non-Resident Assamese living in other Indian metros or overseas in the US, UK, Gulf, or Singapore can draft a customized Will online through WillDrafting.in. The Will can be executed before two witnesses abroad and notarized or apostilled, or registered before an Assam Sub-Registrar during their visit to India.",
+    a: "Yes. Non-Resident Assamese living in other Indian metros or overseas in the US, UK, Gulf, or Singapore can draft a custom Will online through WillDrafting.in. The Will can be executed before two witnesses abroad and notarized or apostilled, or registered before an Assam Sub-Registrar during their visit to India.",
   },
 ];
 
@@ -142,7 +142,7 @@ export default function AssamLocationPage() {
         url: canonicalUrl,
         name: "Will Drafting in Assam: Online Will Registration Guide",
         description:
-          "Draft a legally binding Will in Assam. Complete Panjeeyan filing guidance, tea estate estate, and Dharitree revenue name change support.",
+          "Draft a legally binding Will in Assam. Complete Panjeeyan filing guidance, tea estate succession, and Dharitree revenue mutation support.",
         isPartOf: {
           "@type": "WebSite",
           "@id": "https://www.willdrafting.in/#website",
@@ -189,7 +189,7 @@ export default function AssamLocationPage() {
         "@id": `${canonicalUrl}#legalservice`,
         name: "WillDrafting Assam - Estate Planning & SRO Registration",
         description:
-          "Professional Will drafting, lawyer check, Assam Panjeeyan filing, and doorstep signing support across Guwahati, Dibrugarh.",
+          "Expert Will drafting, lawyer check, Assam Panjeeyan filing, and doorstep signing support across Guwahati, Dibrugarh.",
         url: canonicalUrl,
         image: imageUrl,
         email: "hello@willdrafting.in",
@@ -217,14 +217,14 @@ export default function AssamLocationPage() {
           { "@type": "City", name: "North Lakhimpur" },
           { "@type": "City", name: "Golaghat" },
         ],
-        priceRange: "₹1,990 - ₹9,990",
+        priceRange: "₹2,490 - ₹9,990",
         hasOfferCatalog: {
           "@type": "OfferCatalog",
           name: "Assam Will Drafting & Registration Services",
           itemListElement: [
             {
               "@type": "Offer",
-              price: "1990",
+              price: "2490",
               priceCurrency: "INR",
               itemOffered: {
                 "@type": "Service",
@@ -264,7 +264,7 @@ export default function AssamLocationPage() {
             "@type": "HowToStep",
             position: 1,
             name: "Compile Asset Inventory and Successors",
-            text: "List your Assam real estate including GMC apartments, Dharitree farm land, tea estate shares, and financial investments. Designate heirs and an executor.",
+            text: "List your Assam real estate including GMC apartments, Dharitree farm land, tea estate shares, and financial investments. Designate beneficiaries and an executor.",
           },
           {
             "@type": "HowToStep",
@@ -276,7 +276,7 @@ export default function AssamLocationPage() {
             "@type": "HowToStep",
             position: 3,
             name: "Execute Before Two Independent Witnesses",
-            text: "Print the paper on standard A4 paper and sign each page in the presence of two adult witnesses who hold no beneficial interest under the Will.",
+            text: "Print the document on standard A4 paper and sign each page in the presence of two adult witnesses who hold no beneficial interest under the Will.",
           },
           {
             "@type": "HowToStep",
@@ -288,7 +288,7 @@ export default function AssamLocationPage() {
             "@type": "HowToStep",
             position: 5,
             name: "Complete Biometrics at Assam SRO",
-            text: "Visit the SRO office with both witnesses for verbal witness signing, photo capture, and biometric thumbprinting to complete Book III filing.",
+            text: "Visit the SRO office with both witnesses for verbal attestation, photo capture, and biometric thumbprinting to complete Book III filing.",
           },
         ],
       },

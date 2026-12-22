@@ -152,7 +152,7 @@ export default function MuslimWillPage() {
             name: "Can a Muslim in India write a Will for their entire property?",
             acceptedAnswer: {
               "@type": "Answer",
-              text: "No. Under the Muslim Personal Law (Shariat) Form Act, 1937 and Section 118 of Mulla's Mahomedan Law, a Muslim cannot bequeath more than one-third (1/3rd) of their net estate after debts and funeral expenses. The remaining two-thirds (2/3rds) must compulsorily devolve upon legal Quranic heirs under Faraid. Any bequest exceeding one-third is void unless all legal heirs give their free consent after the Will maker's death.",
+              text: "No. Under the Muslim Personal Law (Shariat) Application Act, 1937 and Section 118 of Mulla's Mahomedan Law, a Muslim cannot bequeath more than one-third (1/3rd) of their net estate after debts and funeral expenses. The remaining two-thirds (2/3rds) must compulsorily devolve upon legal Quranic heirs under Faraid. Any bequest exceeding one-third is void unless all legal heirs give their free consent after the Will maker's death.",
             },
           },
           {
@@ -176,7 +176,7 @@ export default function MuslimWillPage() {
             name: "Does a Muslim Will (Wasiyatnama) require stamp paper or registration in India?",
             acceptedAnswer: {
               "@type": "Answer",
-              text: "No stamp paper is required. Under Indian law, a Wasiyatnama can be signed on plain white A4 paper with zero stamp duty. Filing is voluntary under Section 18(e) of the Filing Act, 1908. While an plain written Wasiyatnama attested by two competent witnesses is legally valid, registering it before the SRO provides strong evidential protection against future title fights.",
+              text: "No stamp paper is required. Under Indian law, a Wasiyatnama can be signed on plain white A4 paper with zero stamp duty. Registration is voluntary under Section 18(e) of the Registration Act, 1908. While an unregistered written Wasiyatnama attested by two competent witnesses is legally valid, registering it before the SRO provides strong evidential protection against future title disputes.",
             },
           },
           {
@@ -184,7 +184,7 @@ export default function MuslimWillPage() {
             name: "Does the Indian Succession Act, 1925 apply to Muslim Wills in India?",
             acceptedAnswer: {
               "@type": "Answer",
-              text: "Generally, no. Sections 57 and 58 of the Indian Succession Act, 1925 mainly exempt Muslims from Will estate rules. Muslim wills are governed by uncodified Shariat rules preserved by the Muslim Personal Law (Shariat) Form Act, 1937. However, the procedural rules for the grant of Probate and Letters of Care under Section 213 and Part IX apply optionally.",
+              text: "Generally, no. Sections 57 and 58 of the Indian Succession Act, 1925 mainly exempt Muslims from testamentary succession rules. Muslim wills are governed by uncodified Shariat rules preserved by the Muslim Personal Law (Shariat) Application Act, 1937. However, the procedural rules for the grant of Probate and Letters of Administration under Part IX apply optionally.",
             },
           },
           {
@@ -200,7 +200,7 @@ export default function MuslimWillPage() {
             name: "What debts must be settled before calculating the one-third disposable estate?",
             acceptedAnswer: {
               "@type": "Answer",
-              text: "Under Islamic jurisprudence, estate obligations follow a strict legal hierarchy: (1) Reasonable funeral and burial expenses, (2) Judicial costs of obtaining probate or letters of care, (3) All outstanding personal debts, shop liabilities, and unpaid prompt or deferred Mahr (dower) owed to the surviving wife. Only after deducting these obligations from the gross estate is the net distributable estate determined, from which the 1/3rd disposable share is calculated.",
+              text: "Under Islamic jurisprudence, estate obligations follow a strict legal hierarchy: (1) Reasonable funeral and burial expenses, (2) Judicial costs of obtaining probate or letters of administration, (3) All outstanding personal debts, commercial liabilities, and unpaid prompt or deferred Mahr (dower) owed to the surviving wife. Only after deducting these obligations from the gross estate is the net distributable estate determined, from which the 1/3rd disposable share is calculated.",
             },
           },
           {
@@ -216,7 +216,7 @@ export default function MuslimWillPage() {
             name: "Can a Muslim woman execute a Wasiyatnama for her Stridhan and own property?",
             acceptedAnswer: {
               "@type": "Answer",
-              text: "Yes. A Muslim adult woman has absolute legal rights over her self-acquired asset, inherited estate, and Mahr. She possesses full Will capacity to execute a Wasiyatnama bequeathing up to one-third of her net estate to non-heirs or charities, completely independent of her husband, father, or brothers.",
+              text: "Yes. A Muslim adult woman has absolute legal rights over her self-acquired property, inherited estate, and Mahr. She possesses full testamentary capacity to execute a Wasiyatnama bequeathing up to one-third of her net estate to non-heirs or charities, completely independent of her husband, father, or brothers.",
             },
           },
           {

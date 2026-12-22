@@ -355,7 +355,7 @@ const COMPARISON_ROWS = [
   {
     feature: "Court Probate Requirement",
     greeceLaw: "Greek Court of First Instance (Protodikeio) publication of Will",
-    indianLaw: "Probate mandatory only in Mumbai, Kolkata, Chennai (Section 57/213)",
+    indianLaw: "Probate is optional across India since December 2025",
     ringFenced: "Parallel settlement in Greece and India without cross-border delay",
   },
   {

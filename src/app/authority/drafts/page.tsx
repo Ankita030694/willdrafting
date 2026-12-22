@@ -6,6 +6,7 @@ import WillDetailInspectorModal, {
   type InspectorOrderItem,
 } from "@/components/admin/WillDetailInspectorModal";
 import type { WillDraftingState } from "@/lib/willDraftingStore";
+import { displayPhone } from "@/lib/authValidation";
 
 interface DraftRecord {
   id: string;
@@ -629,7 +630,7 @@ export default function AuthorityDraftsPage() {
                         {d.email || <span style={{ color: "#8C98A0" }}>No email entered</span>}
                       </div>
                       <div style={{ fontSize: "0.73rem", color: "#55636D", marginTop: "1px" }}>
-                        {d.phone ? `+91 ${d.phone}` : "No phone"}
+                        {d.phone ? displayPhone(d.phone) : "No phone"}
                         {d.stateLocation ? ` • ${d.stateLocation}` : ""}
                       </div>
                       {t?.dob || t?.maritalStatus ? (

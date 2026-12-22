@@ -486,7 +486,7 @@ export default function GiftDeedCancellationClient() {
               </h2>
               <div className="space-y-3.5 text-sm md:text-base text-slate-700 leading-relaxed">
                 <p>
-                  Transferring family real estate to a child in the hope of affectionate lifetime care is an emotional tradition in India. However, when children neglect or abandon their elderly parents after securing asset title, senior citizens often face acute hardship. Indian law provides specific legal remedies to reverse these transfers.
+                  Transferring family real estate to a child in the hope of affectionate lifetime care is an emotional tradition in India. However, when children neglect or abandon their elderly parents after securing property title, senior citizens often face acute hardship. Indian law provides specific legal remedies to reverse these transfers.
                 </p>
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-3.5 pt-2">
                   <div className="p-3.5 rounded-xl bg-slate-50 border border-slate-200/70 text-xs text-slate-700 space-y-1.5">
@@ -522,7 +522,7 @@ export default function GiftDeedCancellationClient() {
                       Why a Will is Better:
                     </span>
                     <p>
-                      A Will avoids court battles altogether. Parents retain 100% control for life, pay ₹0 stamp duty, and can change heirs anytime.
+                      A Will avoids court battles altogether. Parents retain 100% control for life, pay ₹0 stamp duty, and can change beneficiaries anytime.
                     </p>
                   </div>
                 </div>
@@ -536,16 +536,16 @@ export default function GiftDeedCancellationClient() {
             >
               <div className="flex items-center gap-2 text-xs font-black uppercase tracking-wider text-[#C65378]">
                 <Scale className="w-4 h-4" />
-                <span>Legal Office &bull; MWPSC Act 2007</span>
+                <span>Legal Authority &bull; MWPSC Act 2007</span>
               </div>
               <h3 className="text-xl sm:text-2xl md:text-3xl font-extrabold text-[#172228] tracking-tight">
                 1. Section 23 Explained: Senior Citizens Act Protection
               </h3>
               <p className="text-sm md:text-base text-slate-700 leading-relaxed">
-                The Parliament of India enacted the <em>Maintenance and Welfare of Parents and Senior Citizens Act, 2007</em> (MWPSC Act) to ensure dignified living and economic security for elders. The cornerstone protection for family assets is codified under <strong>Section 23(1)</strong>.
+                The Parliament of India enacted the <em>Maintenance and Welfare of Parents and Senior Citizens Act, 2007</em> (MWPSC Act) to ensure dignified living and economic security for elders. The cornerstone protection for family properties is codified under <strong>Section 23(1)</strong>.
               </p>
               <p className="text-sm md:text-base text-slate-700 leading-relaxed">
-                Section 23 creates a unique legal mechanism known as a <strong>legal deeming fiction</strong>. Under normal asset jurisprudence, once a gift deed is filed, it cannot be unilaterally cancelled. However, Section 23 overrides ordinary asset laws to safeguard vulnerable senior citizens.
+                Section 23 creates a unique legal mechanism known as a <strong>legal deeming fiction</strong>. Under normal property jurisprudence, once a gift deed is registered, it cannot be unilaterally cancelled. However, Section 23 overrides ordinary property laws to safeguard vulnerable senior citizens.
               </p>
 
               {/* 4 Conditions Card Grid */}
@@ -554,14 +554,14 @@ export default function GiftDeedCancellationClient() {
                   <span className="text-xs font-bold text-[#C65378] uppercase tracking-wider">Condition 1</span>
                   <h3 className="text-sm font-bold text-slate-900">Senior Citizen Status</h3>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    The transferor must be a senior citizen (aged 60 years or older) or a parent at the time of asset transfer.
+                    The transferor must be a senior citizen (aged 60 years or older) or a parent at the time of property transfer.
                   </p>
                 </div>
                 <div className="p-4 rounded-xl border border-slate-200 bg-slate-50/50 space-y-1">
                   <span className="text-xs font-bold text-[#C65378] uppercase tracking-wider">Condition 2</span>
                   <h3 className="text-sm font-bold text-slate-900">Post-2007 Transfer</h3>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    The gift deed or deal must have been signed after the commencement of the Act in that respective state.
+                    The gift deed or settlement must have been signed after the commencement of the Act in that respective state.
                   </p>
                 </div>
                 <div className="p-4 rounded-xl border border-slate-200 bg-slate-50/50 space-y-1">
@@ -583,7 +583,7 @@ export default function GiftDeedCancellationClient() {
               <div className="p-4 rounded-xl bg-amber-50/80 border border-amber-200/80 text-xs text-amber-900 leading-relaxed flex items-start gap-3">
                 <AlertTriangle className="w-5 h-5 text-amber-600 shrink-0 mt-0.5" />
                 <div>
-                  <strong>The Legal Consequence:</strong> When all four preconditions are met, the transfer of asset is legally deemed to have been made by fraud, coercion, or undue influence. The Maintenance Tribunal can declare the gift deed completely null and void under Section 23(1).
+                  <strong>The Legal Consequence:</strong> When all four preconditions are met, the transfer of property is legally deemed to have been made by fraud, coercion, or undue influence. The Maintenance Tribunal can declare the gift deed completely null and void under Section 23(1).
                 </div>
               </div>
             </section>
@@ -610,10 +610,10 @@ export default function GiftDeedCancellationClient() {
                   The Case Facts &amp; Procedural History
                 </h3>
                 <p className="text-xs sm:text-sm text-slate-700 leading-relaxed">
-                  The appellant mother, Urmila Dixit, signed a filed gift deed transferring her home house to her son. Simultaneously, a contemporaneous written promissory note (<em>Vachan Patra</em>) was signed by the son, expressly promising to maintain and look after his parents for life.
+                  The appellant mother, Urmila Dixit, signed a registered gift deed transferring her house to her son. Simultaneously, a contemporaneous written promissory note (<em>Vachan Patra</em>) was signed by the son, expressly promising to maintain and look after his parents for life.
                 </p>
                 <p className="text-xs sm:text-sm text-slate-700 leading-relaxed">
-                  Following the filing, the son began mistreating the mother and completely stopped providing for her basic medical and daily needs. The mother petitioned the Maintenance Tribunal under Section 23. Both the Tribunal and the District Collector declared the gift deed void. The Single Judge of the High Court affirmed this order. However, the Division Bench of the High Court reversed it, adopting a hyper-technical view that the maintenance condition was not written inside the gift deed itself.
+                  Following the registration, the son began mistreating the mother and completely stopped providing for her basic medical and daily needs. The mother petitioned the Maintenance Tribunal under Section 23. Both the Tribunal and the District Collector declared the gift deed void. The Single Judge of the High Court affirmed this order. However, the Division Bench of the High Court reversed it, adopting a hyper-technical view that the maintenance condition was not written inside the gift deed itself.
                 </p>
               </div>
 
@@ -631,13 +631,13 @@ export default function GiftDeedCancellationClient() {
                   <li className="flex items-start gap-2">
                     <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
                     <span>
-                      <strong>2. Contemporaneous Papers Are Legally Binding:</strong> The Court clarified that the maintenance condition does not need to be written strictly within the four corners of the gift deed. A contemporaneous <em>Vachan Patra</em>, promissory note, or family pact signed alongside the deed proves that the transfer was conditional upon lifelong care.
+                      <strong>2. Contemporaneous Documents Are Legally Binding:</strong> The Court clarified that the maintenance condition does not need to be written strictly within the four corners of the gift deed. A contemporaneous <em>Vachan Patra</em>, promissory note, or family agreement signed alongside the deed proves that the transfer was conditional upon lifelong care.
                     </span>
                   </li>
                   <li className="flex items-start gap-2">
                     <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
                     <span>
-                      <strong>3. Reversal of the Division Bench:</strong> The Supreme Court set aside the High Court Division Bench order, fully restoring the Maintenance Tribunal&apos;s cancellation of the gift deed and protecting the mother&apos;s asset rights.
+                      <strong>3. Reversal of the Division Bench:</strong> The Supreme Court set aside the High Court Division Bench order, fully restoring the Maintenance Tribunal&apos;s cancellation of the gift deed and protecting the mother&apos;s property rights.
                     </span>
                   </li>
                 </ul>
@@ -650,7 +650,7 @@ export default function GiftDeedCancellationClient() {
                   Key Distinction: Urmila Dixit (2025) vs Sudesh Chhikara (2022)
                 </span>
                 <p className="leading-relaxed">
-                  In <em>Sudesh Chhikara v. Ramti Devi (2022 INSC 1277)</em>, the Supreme Court had ruled that Section 23 cannot be invoked if the gift deed was completely unconditional and there was zero written pact. The <em>Urmila Dixit</em> ruling harmonizes this by confirming that contemporaneous side agreements or <em>Vachan Patras</em> fulfill the condition rule, protecting parents who did not insert the clause into the deed itself.
+                  In <em>Sudesh Chhikara v. Ramti Devi (2022 INSC 1277)</em>, the Supreme Court had ruled that Section 23 cannot be invoked if the gift deed was completely unconditional and there was zero written agreement. The <em>Urmila Dixit</em> ruling harmonizes this by confirming that contemporaneous side agreements or <em>Vachan Patras</em> fulfill the condition rule, protecting parents who did not insert the clause into the deed itself.
                 </p>
               </div>
             </section>
@@ -668,7 +668,7 @@ export default function GiftDeedCancellationClient() {
                 3. When Can a Gift Deed Be Cancelled vs Irrevocable?
               </h3>
               <p className="text-sm md:text-base text-slate-700 leading-relaxed">
-                Under Section 126 of the <em>Transfer of Property Act, 1882</em> (TPA), the general principle of Indian property law is that a completed gift cannot be revoked at the mere will of the donor. Once accepted by the donee and filed, it transfers legal ownership permanently.
+                Under Section 126 of the <em>Transfer of Property Act, 1882</em> (TPA), the general principle of Indian property law is that a completed gift cannot be revoked at the mere will of the donor. Once accepted by the donee and registered, it transfers legal ownership permanently.
               </p>
               <p className="text-sm md:text-base text-slate-700 leading-relaxed">
                 However, Indian law recognizes four distinct legal avenues where a gift deed can be revoked or declared void:
@@ -719,7 +719,7 @@ export default function GiftDeedCancellationClient() {
                         <td className="py-3 px-4 font-semibold text-slate-900">
                           Mutual Cancellation Deed
                         </td>
-                        <td className="py-3 px-4">Filing Act 1908</td>
+                        <td className="py-3 px-4">Registration Act 1908</td>
                         <td className="py-3 px-4 font-medium text-slate-700">SRO office</td>
                         <td className="py-3 px-4">Mutual consent of both parties</td>
                         <td className="py-3 px-4 text-emerald-700 font-bold">Cancelled by Consent</td>
@@ -752,7 +752,7 @@ export default function GiftDeedCancellationClient() {
                 4. Maintenance Condition Clause: Free Sample Drafting
               </h3>
               <p className="text-sm md:text-base text-slate-700 leading-relaxed">
-                If you are a parent considering a gift deed or deal deed, you must never sign a standard template drafted by asset brokers. To ensure protection under Section 23 of the MWPSC Act, 2007, ensure this exact lawyer-approved covenant is incorporated into the deed.
+                If you are a parent considering a gift deed or settlement deed, you must never sign a standard template drafted by property brokers. To ensure protection under Section 23 of the MWPSC Act, 2007, ensure this exact lawyer-approved covenant is incorporated into the deed.
               </p>
 
               {/* Sample Clause Box */}
@@ -816,10 +816,10 @@ export default function GiftDeedCancellationClient() {
                 <div className="p-3.5 rounded-xl border border-slate-200 bg-slate-50 text-xs text-slate-700 space-y-1">
                   <span className="font-bold text-[#172228] flex items-center gap-1">
                     <CheckCircle2 className="w-3.5 h-3.5 text-emerald-600" />
-                    Tribunal Area Clause:
+                    Tribunal Jurisdiction Clause:
                   </span>
                   <p>
-                    Authorizes the Maintenance Tribunal to summarily void filing and evict the child upon default.
+                    Authorizes the Maintenance Tribunal to summarily void registration and evict the child upon default.
                   </p>
                 </div>
               </div>
@@ -894,17 +894,17 @@ export default function GiftDeedCancellationClient() {
                   {
                     step: "1",
                     title: "Evidentiary Dossier Gathering",
-                    desc: "Assemble certified copies of the filed gift deed, contemporaneous Vachan Patra or agreements, medical prescriptions, bills paid without child support, and proof that the parent was 60+ at transfer.",
+                    desc: "Assemble certified copies of the registered gift deed, contemporaneous Vachan Patra or agreements, medical prescriptions, bills paid without child support, and proof that the parent was 60+ at transfer.",
                   },
                   {
                     step: "2",
                     title: "Statutory Legal Demand Notice",
-                    desc: "Serve a formal legal notice through an lawyer calling upon the child to fulfill their maintenance obligations within 15 days or face Section 23 cancellation proceedings.",
+                    desc: "Serve a formal legal notice through a lawyer calling upon the child to fulfill their maintenance obligations within 15 days or face Section 23 cancellation proceedings.",
                   },
                   {
                     step: "3",
                     title: "Filing Petition Before Sub-Divisional Magistrate",
-                    desc: "File a detailed form under Section 5 read with Section 23 before the Maintenance Tribunal of the sub-division where the parent resides or where the asset is situated.",
+                    desc: "File a detailed application under Section 5 read with Section 23 before the Maintenance Tribunal of the sub-division where the parent resides or where the property is situated.",
                   },
                   {
                     step: "4",
@@ -914,12 +914,12 @@ export default function GiftDeedCancellationClient() {
                   {
                     step: "5",
                     title: "Passing of Cancellation & Eviction Order",
-                    desc: "Upon establishing non-maintenance, the Tribunal declares the transfer void under Section 23(1) and orders the child and their spouse to vacate the asset right away.",
+                    desc: "Upon establishing non-maintenance, the Tribunal declares the transfer void under Section 23(1) and orders the child and their spouse to vacate the property right away.",
                   },
                   {
                     step: "6",
                     title: "Revenue Mutation Reversal & Police Assistance",
-                    desc: "The certified order is submitted to the local Tehsildar / Talathi to cancel name change entries in the child's name, restoring the parent as sole titleholder with local police enforcement.",
+                    desc: "The certified order is submitted to the local Tehsildar / Talathi to cancel mutation entries in the child's name, restoring the parent as sole titleholder with local police enforcement.",
                   },
                 ].map((s) => (
                   <div
@@ -962,22 +962,22 @@ export default function GiftDeedCancellationClient() {
                     <span>1. Age Proof (Senior Citizen Status)</span>
                   </div>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    Aadhaar card, voter ID, passport, or birth paper demonstrating the parent was at least 60 years old when signing the gift deed.
+                    Aadhaar card, voter ID, passport, or birth certificate demonstrating the parent was at least 60 years old when signing the gift deed.
                   </p>
                 </div>
                 <div className="p-4 rounded-2xl border border-purple-200 bg-purple-50/30 space-y-2">
                   <div className="flex items-center gap-2 text-purple-700 font-bold text-sm">
                     <FileCheck className="w-4 h-4" />
-                    <span>2. Maintenance Covenant Papers</span>
+                    <span>2. Maintenance Covenant Documentation</span>
                   </div>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    Certified filed gift deed with express maintenance covenants, or contemporaneous written promissory notes (<em>Vachan Patra</em> per <em>Urmila Dixit</em>).
+                    Certified registered gift deed with express maintenance covenants, or contemporaneous written promissory notes (<em>Vachan Patra</em> per <em>Urmila Dixit</em>).
                   </p>
                 </div>
                 <div className="p-4 rounded-2xl border border-rose-200 bg-rose-50/30 space-y-2">
                   <div className="flex items-center gap-2 text-rose-700 font-bold text-sm">
                     <HeartHandshake className="w-4 h-4" />
-                    <span>3. Proof of Neglect &amp; Non-Rule</span>
+                    <span>3. Proof of Neglect &amp; Non-Provision</span>
                   </div>
                   <p className="text-xs text-slate-600 leading-relaxed">
                     Bank statements showing child contributes zero funds, medical bills paid by parents, utility receipts, or police complaints regarding physical harassment.
@@ -986,10 +986,10 @@ export default function GiftDeedCancellationClient() {
                 <div className="p-4 rounded-2xl border border-emerald-200 bg-emerald-50/30 space-y-2">
                   <div className="flex items-center gap-2 text-emerald-700 font-bold text-sm">
                     <Landmark className="w-4 h-4" />
-                    <span>4. Title &amp; Asset Registry Extracts</span>
+                    <span>4. Title &amp; Property Registry Extracts</span>
                   </div>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    Certified copy of the Gift Deed, Index II extract, asset tax challans, and name change records verifying the asset was self-acquired.
+                    Certified copy of the Gift Deed, Index II extract, property tax challans, and mutation records verifying the property was self-acquired.
                   </p>
                 </div>
               </div>
@@ -1008,7 +1008,7 @@ export default function GiftDeedCancellationClient() {
                 8. Three-Tier Appeals: Tribunal, Collector, High Court
               </h3>
               <p className="text-sm md:text-base text-slate-700 leading-relaxed">
-                When a Maintenance Tribunal passes an order voiding a gift deed, aggrieved children frequently attempt to stall eviction by filing appeals. Understanding the local hierarchy ensures parents are prepared for every stage of court fights.
+                When a Maintenance Tribunal passes an order voiding a gift deed, aggrieved children frequently attempt to stall eviction by filing appeals. Understanding the jurisdictional hierarchy ensures parents are prepared for every stage of litigation.
               </p>
 
               {/* Hierarchy Table */}
@@ -1018,9 +1018,9 @@ export default function GiftDeedCancellationClient() {
                     <thead className="bg-[#172228] text-white">
                       <tr>
                         <th className="py-3.5 px-4 font-bold">Judicial Tier</th>
-                        <th className="py-3.5 px-4 font-bold">Presiding Office</th>
+                        <th className="py-3.5 px-4 font-bold">Presiding Authority</th>
                         <th className="py-3.5 px-4 font-bold">Legal Limitation</th>
-                        <th className="py-3.5 px-4 font-bold">Local Scope</th>
+                        <th className="py-3.5 px-4 font-bold">Jurisdictional Scope</th>
                       </tr>
                     </thead>
                     <tbody className="divide-y divide-slate-200 text-slate-700 bg-white">
@@ -1028,7 +1028,7 @@ export default function GiftDeedCancellationClient() {
                         <td className="py-3 px-4 font-bold text-slate-900">Tier 1: Maintenance Tribunal</td>
                         <td className="py-3 px-4 font-semibold text-blue-700">Sub-Divisional Magistrate (SDM)</td>
                         <td className="py-3 px-4">90 days target</td>
-                        <td className="py-3 px-4">Original area to void deed &amp; order eviction</td>
+                        <td className="py-3 px-4">Original jurisdiction to void deed &amp; order eviction</td>
                       </tr>
                       <tr className="hover:bg-slate-50 transition-colors">
                         <td className="py-3 px-4 font-bold text-slate-900">Tier 2: Appellate Tribunal</td>
@@ -1040,7 +1040,7 @@ export default function GiftDeedCancellationClient() {
                         <td className="py-3 px-4 font-bold text-slate-900">Tier 3: High Court</td>
                         <td className="py-3 px-4 font-semibold text-slate-900">High Court Division / Single Bench</td>
                         <td className="py-3 px-4">Article 226/227 Writ</td>
-                        <td className="py-3 px-4">Judicial review of local errors or illegality</td>
+                        <td className="py-3 px-4">Judicial review of jurisdictional errors or illegality</td>
                       </tr>
                       <tr className="hover:bg-slate-50 transition-colors bg-rose-50/30">
                         <td className="py-3 px-4 font-bold text-rose-950">Tier 4: Supreme Court</td>
@@ -1091,9 +1091,9 @@ export default function GiftDeedCancellationClient() {
                       </tr>
                       <tr className="hover:bg-slate-50 transition-colors">
                         <td className="py-3 px-4 font-mono font-bold text-slate-900">PHASE 2</td>
-                        <td className="py-3 px-4 font-medium text-slate-900">Filing Section 23 Form</td>
+                        <td className="py-3 px-4 font-medium text-slate-900">Filing Section 23 Application</td>
                         <td className="py-3 px-4 text-blue-700 font-semibold">Days 16 – 30</td>
-                        <td className="py-3 px-4">Tribunal case filing &amp; notice issuance</td>
+                        <td className="py-3 px-4">Tribunal case registration &amp; notice issuance</td>
                       </tr>
                       <tr className="hover:bg-slate-50 transition-colors">
                         <td className="py-3 px-4 font-mono font-bold text-slate-900">PHASE 3</td>
@@ -1115,9 +1115,9 @@ export default function GiftDeedCancellationClient() {
                       </tr>
                       <tr className="hover:bg-slate-50 transition-colors bg-blue-50/40">
                         <td className="py-3 px-4 font-mono font-bold text-blue-950">PHASE 6</td>
-                        <td className="py-3 px-4 font-medium text-blue-950">Name Change Reversal &amp; Eviction</td>
+                        <td className="py-3 px-4 font-medium text-blue-950">Mutation Reversal &amp; Eviction</td>
                         <td className="py-3 px-4 text-blue-700 font-bold">Days 90 – 120</td>
-                        <td className="py-3 px-4 font-semibold text-blue-900">Tehsildar name change + police eviction</td>
+                        <td className="py-3 px-4 font-semibold text-blue-900">Tehsildar mutation + police eviction</td>
                       </tr>
                     </tbody>
                   </table>
@@ -1138,7 +1138,7 @@ export default function GiftDeedCancellationClient() {
                 10. Four Complex Scenarios: Daughters-in-Law &amp; Third Parties
               </h3>
               <p className="text-sm md:text-base text-slate-700 leading-relaxed">
-                Asset fights involving senior citizens often intersect with other matrimonial and asset laws. Here is how Indian courts handle four frequent conflict scenarios.
+                Property disputes involving senior citizens often intersect with other matrimonial and property laws. Here is how Indian courts handle four frequent conflict scenarios.
               </p>
 
               {/* 2x2 Specialized Grid */}
@@ -1149,7 +1149,7 @@ export default function GiftDeedCancellationClient() {
                     <span>Daughter-in-Law DV Act Claims</span>
                   </div>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    Daughters-in-law often claim a &quot;shared household&quot; right under Section 17 of the Protection of Women from Domestic Violence Act, 2005. In <em>S. Vanitha v. Deputy Commissioner (2020)</em>, the Supreme Court held both Acts must be harmonized. However, an estranged spouse cannot defeat an elderly parent&apos;s right to shelter and dignity in self-acquired asset.
+                    Daughters-in-law often claim a &quot;shared household&quot; right under Section 17 of the Protection of Women from Domestic Violence Act, 2005. In <em>S. Vanitha v. Deputy Commissioner (2020)</em>, the Supreme Court held both Acts must be harmonized. However, an estranged spouse cannot defeat an elderly parent&apos;s right to shelter and dignity in self-acquired property.
                   </p>
                 </div>
                 <div className="p-4 rounded-2xl border border-slate-200 bg-slate-50/70 space-y-2">
@@ -1158,7 +1158,7 @@ export default function GiftDeedCancellationClient() {
                     <span>Subsequent Sale to Third-Party Buyer</span>
                   </div>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    If the child sells the asset before the parent files a petition, Section 23(2) allows enforcement of maintenance rights against transferees who had notice. However, bona fide purchasers for value create heavy court fights hurdles, illustrating why gifting away title during life is risky.
+                    If the child sells the property before the parent files a petition, Section 23(2) allows enforcement of maintenance rights against transferees who had notice. However, bona fide purchasers for value create heavy litigation hurdles, illustrating why gifting away title during life is risky.
                   </p>
                 </div>
                 <div className="p-4 rounded-2xl border border-slate-200 bg-slate-50/70 space-y-2">
@@ -1167,7 +1167,7 @@ export default function GiftDeedCancellationClient() {
                     <span>Unconditional Deed with Oral Promises</span>
                   </div>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    Where parents signed a standard filed gift deed without any maintenance clause or contemporaneous pact, Section 23 cannot be invoked per <em>Sudesh Chhikara (2022)</em>. The parent&apos;s remedy shifts to seeking monthly maintenance under Section 9 or filing a civil suit for undue influence.
+                    Where parents signed a standard registered gift deed without any maintenance clause or contemporaneous agreement, Section 23 cannot be invoked per <em>Sudesh Chhikara (2022)</em>. The parent&apos;s remedy shifts to seeking monthly maintenance under Section 9 or filing a civil suit for undue influence.
                   </p>
                 </div>
                 <div className="p-4 rounded-2xl border border-slate-200 bg-slate-50/70 space-y-2">
@@ -1176,7 +1176,7 @@ export default function GiftDeedCancellationClient() {
                     <span>Joint Ownership by Both Elderly Parents</span>
                   </div>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    When asset is jointly held by husband and wife, but only one parent signed a gift deed of their undivided share, the surviving spouse retains their independent 50% undivided ownership. The child cannot dispossess the surviving mother from the joint marital home.
+                    When property is jointly held by husband and wife, but only one parent signed a gift deed of their undivided share, the surviving spouse retains their independent 50% undivided ownership. The child cannot dispossess the surviving mother from the joint marital home.
                   </p>
                 </div>
               </div>
@@ -1249,7 +1249,7 @@ export default function GiftDeedCancellationClient() {
                   Never Beg for Shelter in Your Own Home
                 </h3>
                 <p className="text-xs sm:text-sm text-slate-300 max-w-2xl mx-auto leading-relaxed">
-                  A legally structured Will keeps you the absolute master of your asset until your last breath. Pay ₹0 stamp duty, collect all rental income, and change heirs anytime without asking permission from anyone.
+                  A legally structured Will keeps you the absolute master of your property until your last breath. Pay ₹0 stamp duty, collect all rental income, and change beneficiaries anytime without asking permission from anyone.
                 </p>
                 <div className="flex flex-col sm:flex-row items-center justify-center gap-3 pt-2">
                   <a
@@ -1284,7 +1284,7 @@ export default function GiftDeedCancellationClient() {
                 12. Free Check: Are You at Risk Under a Gift Deed?
               </h3>
               <p className="text-sm md:text-base text-slate-700 leading-relaxed">
-                Use this free diagnostic tool to evaluate your asset transfer risk under the Senior Citizens Act, 2007 and discover the safest legal strategy for your family.
+                Use this free diagnostic tool to evaluate your property transfer risk under the Senior Citizens Act, 2007 and discover the safest legal strategy for your family.
               </p>
 
               {/* Assessment Form */}
@@ -1292,7 +1292,7 @@ export default function GiftDeedCancellationClient() {
                 <div className="space-y-4">
                   <div>
                     <label className="block text-xs font-bold text-[#172228] uppercase tracking-wide mb-2">
-                      1. Current Asset Transfer Status
+                      1. Current Property Transfer Status
                     </label>
                     <div className="grid grid-cols-1 sm:grid-cols-3 gap-2 text-xs">
                       {[
@@ -1323,7 +1323,7 @@ export default function GiftDeedCancellationClient() {
                     <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-2 text-xs">
                       {[
                         { id: "will", label: "Will / Testament (No Gift)" },
-                        { id: "express", label: "Written in Filed Deed" },
+                        { id: "express", label: "Written in Registered Deed" },
                         { id: "vachan", label: "Signed Vachan Patra / Note" },
                         { id: "oral", label: "Only Oral Promises" },
                       ].map((opt) => (
@@ -1442,18 +1442,18 @@ export default function GiftDeedCancellationClient() {
                 13. Frequently Asked Questions: Cancelling a Gift Deed
               </h3>
               <p className="text-sm text-slate-600 leading-relaxed">
-                Click any question below to expand detailed legal explanations from our senior estate lawyers.
+                Click any question below to expand detailed legal explanations from our senior succession lawyers.
               </p>
 
               <div className="space-y-3 pt-2">
                 {[
                   {
                     q: "Can a gift deed be cancelled by parents if the child neglects them?",
-                    a: "Yes. Under Section 23 of the Maintenance and Welfare of Parents and Senior Citizens Act, 2007, if a senior citizen (aged 60+) gifts asset subject to the condition of lifelong maintenance and care, and the child fails to provide basic amenities, the Maintenance Tribunal can declare the gift deed null and void.",
+                    a: "Yes. Under Section 23 of the Maintenance and Welfare of Parents and Senior Citizens Act, 2007, if a senior citizen (aged 60+) gifts property subject to the condition of lifelong maintenance and care, and the child fails to provide basic amenities, the Maintenance Tribunal can declare the gift deed null and void.",
                   },
                   {
                     q: "What did the Supreme Court decide in Urmila Dixit v. Sunil Sharan Dixit (2025)?",
-                    a: "In Urmila Dixit v. Sunil Sharan Dixit (2025 INSC 20, decided January 2, 2025), the Supreme Court ruled that the maintenance condition does not need to be written strictly inside the gift deed itself. Contemporaneous papers such as a signed promissory note (Vachan Patra) or written undertaking signed during the asset transfer can be relied upon to void the deed under Section 23.",
+                    a: "In Urmila Dixit v. Sunil Sharan Dixit (2025 INSC 20, decided January 2, 2025), the Supreme Court ruled that the maintenance condition does not need to be written strictly inside the gift deed itself. Contemporaneous documents such as a signed promissory note (Vachan Patra) or written undertaking signed during the property transfer can be relied upon to void the deed under Section 23.",
                   },
                   {
                     q: "Can an unconditional gift deed be cancelled under Section 23?",
@@ -1465,15 +1465,15 @@ export default function GiftDeedCancellationClient() {
                   },
                   {
                     q: "Can parents evict an abusive child and daughter-in-law from the gifted house?",
-                    a: "Yes. Once the Maintenance Tribunal voids the gift deed under Section 23(1), the transferee child loses all legal title and becomes an unauthorized occupant. The Tribunal has summary powers to order their eviction and direct the local police care to restore peaceful physical possession to the elderly parents.",
+                    a: "Yes. Once the Maintenance Tribunal voids the gift deed under Section 23(1), the transferee child loses all legal title and becomes an unauthorized occupant. The Tribunal has summary powers to order their eviction and direct the local police administration to restore peaceful physical possession to the elderly parents.",
                   },
                   {
-                    q: "What happens if the child sells the gifted asset to a third party?",
-                    a: "Under Section 23(2) of the Act, if a senior citizen has a right to receive maintenance out of an estate and the asset is transferred with notice of such right or gratuitously, the right can be enforced against the transferee. However, if sold to a bona fide purchaser for valuable consideration without notice, court fights becomes complex, underscoring why parents should never transfer title during their lifetime.",
+                    q: "What happens if the child sells the gifted property to a third party?",
+                    a: "Under Section 23(2) of the Act, if a senior citizen has a right to receive maintenance out of an estate and the property is transferred with notice of such right or gratuitously, the right can be enforced against the transferee. However, if sold to a bona fide purchaser for valuable consideration without notice, litigation becomes complex, underscoring why parents should never transfer title during their lifetime.",
                   },
                   {
                     q: "Can a gift deed signed before 2007 be cancelled under Section 23?",
-                    a: "No. Section 23 explicitly applies only to transfers of asset signed after the commencement of the Maintenance and Welfare of Parents and Senior Citizens Act, 2007 in that respective state. Transfers signed before the Act came into force can only be challenged in civil court under the Indian Contract Act or Transfer of Property Act.",
+                    a: "No. Section 23 explicitly applies only to transfers of property signed after the commencement of the Maintenance and Welfare of Parents and Senior Citizens Act, 2007 in that respective state. Transfers signed before the Act came into force can only be challenged in civil court under the Indian Contract Act or Transfer of Property Act.",
                   },
                   {
                     q: "Why is creating a Will safer for parents than signing a conditional gift deed?",
@@ -1525,7 +1525,7 @@ export default function GiftDeedCancellationClient() {
             >
               <div className="flex items-center gap-2 text-xs font-black uppercase tracking-wider text-[#C65378]">
                 <BookOpen className="w-4 h-4" />
-                <span>Legal Office &bull; Checked References</span>
+                <span>Legal Authority &bull; Checked References</span>
               </div>
               <h3 className="text-xl sm:text-2xl md:text-3xl font-extrabold text-[#172228] tracking-tight">
                 14. Official Legal Citations &amp; Legal References
@@ -1537,7 +1537,7 @@ export default function GiftDeedCancellationClient() {
                 </p>
                 <ul className="list-disc pl-5 space-y-1.5 text-xs text-slate-600">
                   <li>
-                    <strong>Maintenance and Welfare of Parents and Senior Citizens Act, 2007:</strong> Section 23 (Transfer of property to be void in certain circumstances); Section 5 (Form for maintenance); Section 7 (Constitution of Maintenance Tribunal); Section 16 (Appeals); Section 17 (Right to legal representation); Section 22 (Protection of asset).
+                    <strong>Maintenance and Welfare of Parents and Senior Citizens Act, 2007:</strong> Section 23 (Transfer of property to be void in certain circumstances); Section 5 (Application for maintenance); Section 7 (Constitution of Maintenance Tribunal); Section 16 (Appeals); Section 17 (Right to legal representation); Section 22 (Protection of property).
                   </li>
                   <li>
                     <strong>Transfer of Property Act, 1882:</strong> Section 122 (Gift defined); Section 123 (Transfer how effected); Section 126 (When gift may be suspended or revoked).
@@ -1592,7 +1592,7 @@ export default function GiftDeedCancellationClient() {
               {/* Related Internal Succession Guides */}
               <div className="pt-3 border-t border-slate-200">
                 <span className="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-2">
-                  Related Estate Planning &amp; Estate Guides:
+                  Related Estate Planning &amp; Succession Guides:
                 </span>
                 <div className="flex flex-wrap gap-2">
                   {[
@@ -1605,7 +1605,7 @@ export default function GiftDeedCancellationClient() {
                       href: "/templates/will-format-india",
                     },
                     {
-                      label: "How to Fight a Will in India",
+                      label: "How to Challenge a Will in India",
                       href: "/blogs/how-to-challenge-a-will-in-india",
                     },
                     {
@@ -1675,12 +1675,12 @@ export default function GiftDeedCancellationClient() {
                       Lawyer Anuj Anand Malik
                     </a>
                   </h3>
-                  <p className="text-[11px] font-bold text-[#C65378]">Senior Estate Counsel</p>
+                  <p className="text-[11px] font-bold text-[#C65378]">Senior Succession Counsel</p>
                   <p className="text-[10px] text-slate-500">WillDrafting.in</p>
                 </div>
               </div>
               <p className="text-xs text-slate-600 leading-relaxed">
-                Lawyer Anuj Anand Malik has over 18 years of specialized practice in elder asset fights, Will successions, and High Court writ court fights under the Senior Citizens Act.
+                Lawyer Anuj Anand Malik has over 18 years of specialized practice in elder property disputes, testamentary successions, and High Court writ litigation under the Senior Citizens Act.
               </p>
               <div className="pt-2 border-t border-slate-100 flex items-center justify-between text-[11px] text-slate-500">
                 <span className="flex items-center gap-1 text-emerald-700 font-semibold">
@@ -1706,7 +1706,7 @@ export default function GiftDeedCancellationClient() {
                 <span>Parent Protection Shield</span>
               </div>
               <h3 className="text-lg font-extrabold leading-tight">
-                Facing Child Neglect After Asset Gift?
+                Facing Child Neglect After Property Gift?
               </h3>
               <p className="text-xs text-white/80 leading-relaxed">
                 Do not suffer in silence. Consult specialized senior citizen lawyers to draft maintenance demand notices or create an airtight Will securing remaining assets.
@@ -1720,7 +1720,7 @@ export default function GiftDeedCancellationClient() {
               </button>
               <div className="pt-2 border-t border-white/10 text-[11px] text-white/70 flex items-center justify-center gap-2">
                 <PhoneCall className="w-3 h-3 text-rose-300" />
-                <span>Lawyer talk included</span>
+                <span>Lawyer consultation included</span>
               </div>
             </div>
 
@@ -1740,7 +1740,7 @@ export default function GiftDeedCancellationClient() {
                 <li className="flex items-start gap-2">
                   <Check className="w-3.5 h-3.5 text-emerald-600 shrink-0 mt-0.5" />
                   <span>
-                    <strong>Zero Court Burden:</strong> Revoke or change heirs anytime without court fights.
+                    <strong>Zero Court Burden:</strong> Revoke or change beneficiaries anytime without litigation.
                   </span>
                 </li>
                 <li className="flex items-start gap-2">
@@ -1792,7 +1792,7 @@ export default function GiftDeedCancellationClient() {
                   className="block p-3 rounded-xl border border-slate-200/80 hover:border-rose-200 hover:bg-rose-50/30 transition-all text-xs group"
                 >
                   <span className="font-bold text-slate-900 group-hover:text-[#C65378] transition-colors block">
-                    How to Fight a Will in India
+                    How to Challenge a Will in India
                   </span>
                   <span className="text-[11px] text-slate-500 flex items-center gap-1 mt-1">
                     Grounds &amp; Limitation Period <ArrowRight className="w-3 h-3 text-[#C65378]" />
@@ -1816,7 +1816,7 @@ export default function GiftDeedCancellationClient() {
                   href="/blogs/how-to-challenge-a-will-in-india"
                   className="text-[11px] px-3 py-1 rounded-lg bg-slate-100 text-[#172228] hover:bg-slate-200 transition-colors"
                 >
-                  How to Fight a Will
+                  How to Challenge a Will
                 </Link>
                 <Link
                   href="/templates/will-format-india"
@@ -1828,7 +1828,7 @@ export default function GiftDeedCancellationClient() {
                   href="/templates/release-deed-format"
                   className="text-[11px] px-3 py-1 rounded-lg bg-slate-100 text-[#172228] hover:bg-slate-200 transition-colors"
                 >
-                  Release Deed Format
+                  Relinquishment Deed Format
                 </Link>
               </div>
             </div>

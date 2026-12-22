@@ -95,7 +95,7 @@ const INDORE_FAQS = [
   },
   {
     q: "Is court probate required for a Will in Indore or Madhya Pradesh?",
-    a: "No. Under Section 213 read with Section 57 of the Indian Succession Act, 1925, probate is compulsory only within the historical presidency towns of Mumbai, Kolkata, and Chennai. Madhya Pradesh is a non-presidency jurisdiction. The Madhya Pradesh High Court, including the Indore Bench, has repeatedly held that obtaining court probate or letters of administration is not compulsory to mutate properties or establish legal rights under a Will in Indore.",
+    a: "No. Probate is no longer mandatory anywhere in India. The Repealing and Amending Act, 2025 removed Section 213, the old rule for Mumbai, Kolkata, and Chennai. The Madhya Pradesh High Court, including the Indore Bench, has repeatedly held that obtaining court probate or letters of administration is not compulsory to mutate properties or establish legal rights under a Will in Indore.",
   },
   {
     q: "How do I book an online appointment for Will registration on MP Sampada 2.0?",
@@ -156,7 +156,7 @@ export default function IndoreLocationPage() {
         url: canonicalUrl,
         name: "Will Drafting in Indore: Online Will & Succession Help",
         description:
-          "Draft a valid Will in Indore. Complete MP e-filing guidance, family land estate rules, and professional legal talk online.",
+          "Draft a valid Will in Indore. Complete MP e-filing guidance, ancestral land succession rules, and professional legal talk online.",
         isPartOf: {
           "@type": "WebSite",
           "@id": "https://www.willdrafting.in/#website",
@@ -203,7 +203,7 @@ export default function IndoreLocationPage() {
         "@id": `${canonicalUrl}#legalservice`,
         name: "WillDrafting Indore - Estate Planning & SRO Registration",
         description:
-          "Professional Will drafting, lawyer talk, MP Sampada 2.0 filing, and doorstep signing services across Indore district and.",
+          "Professional Will drafting, lawyer consultation, MP Sampada 2.0 registration, and doorstep signing services across Indore district and.",
         url: canonicalUrl,
         image: imageUrl,
         telephone: "+91-8700343611",
@@ -239,14 +239,14 @@ export default function IndoreLocationPage() {
           { "@type": "City", name: "Depalpur" },
           { "@type": "City", name: "Pithampur" },
         ],
-        priceRange: "₹1,990 - ₹9,990",
+        priceRange: "₹2,490 - ₹9,990",
         hasOfferCatalog: {
           "@type": "OfferCatalog",
           name: "Indore Will Drafting & Registration Services",
           itemListElement: [
             {
               "@type": "Offer",
-              price: "1990",
+              price: "2490",
               priceCurrency: "INR",
               itemOffered: {
                 "@type": "Service",
@@ -286,7 +286,7 @@ export default function IndoreLocationPage() {
             "@type": "HowToStep",
             position: 1,
             name: "Inventory Assets and Designate Beneficiaries",
-            text: "List your Indore assets, including IDA plots, home bungalows, shop shops in Sarafa or Cloth Market, bank accounts, demat shares, and farm lands in Sanwer or Depalpur. Appoint an executor and legal heirs.",
+            text: "List your Indore properties, including IDA plots, bungalows, commercial shops in Sarafa or Cloth Market, bank accounts, demat shares, and farm lands in Sanwer or Depalpur. Appoint an executor and legal beneficiaries.",
           },
           {
             "@type": "HowToStep",
@@ -298,13 +298,13 @@ export default function IndoreLocationPage() {
             "@type": "HowToStep",
             position: 3,
             name: "Execute in Presence of Two Independent Witnesses",
-            text: "Print the Will on plain A4 sheets. The Will maker and two adult independent witnesses sign each page together. Witnesses must not be named heirs or their spouses.",
+            text: "Print the Will on plain A4 sheets. The Will maker and two adult independent witnesses sign each page together. Witnesses must not be named beneficiaries or their spouses.",
           },
           {
             "@type": "HowToStep",
             position: 4,
             name: "Slot Booking on MP Sampada 2.0 Registration Portal",
-            text: "Book an online appointment on the MP Sampada 2.0 portal for your designated Indore SRO office (Moti Bungalow, Kila Maidan, Bicholi Mardana, or Scheme 78) and pay the nominal ₹1,000 filing fee.",
+            text: "Book an online appointment on the MP Sampada 2.0 portal for your designated Indore SRO office (Moti Bungalow, Kila Maidan, Bicholi Mardana, or Scheme 78) and pay the nominal ₹1,000 registration fee.",
           },
           {
             "@type": "HowToStep",

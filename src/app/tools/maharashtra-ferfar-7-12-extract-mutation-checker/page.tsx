@@ -177,7 +177,7 @@ export default function MaharashtraFerfarMutationCheckerPage() {
             name: "Is Probate mandatory to mutate a 7/12 or Property Card through a Will in Maharashtra?",
             acceptedAnswer: {
               "@type": "Answer",
-              text: "Under Section 57 and Section 213 of the Indian Succession Act, 1925, Probate from the Bombay High Court is mandatory if the Will is made in Mumbai or covers immovable property in Mumbai. Outside Mumbai (such as Pune, Nashik, or rural Maharashtra), Probate is not legally compulsory for undisputed Wills, though revenue officers often ask for a Civil Court decree or NOCs if any heir objects.",
+              text: "No. Since December 2025, probate is optional across Maharashtra, and that includes Mumbai. The Repealing and Amending Act, 2025 removed Section 213 of the Indian Succession Act. Still, revenue officers often ask for a Civil Court decree or NOCs if any heir objects.",
             },
           },
           {

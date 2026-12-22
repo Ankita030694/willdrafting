@@ -75,7 +75,7 @@ const NRI_SURINAME_SCENARIOS: NriSurinameScenario[] = [
     legalMechanism:
       "Section 59 of the Indian Succession Act gives you 100% Will freedom over self-made flats. A clear Will lets your heirs update city tax books and housing society papers without court fights.",
     statutoryPrecedent:
-      "Indian Succession Act 1925 ss. 59, 213 & State Flat Ownership Acts",
+      "Indian Succession Act 1925 s. 59 & State Flat Ownership Acts",
     recommendedInstrument:
       "Indian Will with Specific Apartment Demarcations",
     checklist: [

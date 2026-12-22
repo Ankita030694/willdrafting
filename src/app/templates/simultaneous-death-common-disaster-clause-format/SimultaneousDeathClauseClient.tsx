@@ -1031,9 +1031,7 @@ If my spouse is unable or unwilling to act, or dies simultaneously with me or wi
                       3. Kanta Yadav v. Om Prakash Yadav, (2019) SCC
                     </div>
                     <p className="text-xs text-slate-600">
-                      The Supreme Court reaffirmed that probate under Section 213 ISA is mandatory in Mumbai, Kolkata,
-                      and Chennai for Hindu Wills, making double probate in those cities especially costly without a
-                      30-day clause.
+                      The Supreme Court held that probate is not needed for Wills in Delhi and other states. Since December 2025, it is optional across India. If a family does seek it, a 30-day clause avoids paying for probate twice.
                     </p>
                   </div>
                 </div>
@@ -1394,8 +1392,7 @@ If my spouse is unable or unwilling to act, or dies simultaneously with me or wi
                       prior gift failure, and conditional gift-over rules.
                     </li>
                     <li>
-                      <strong>Indian Succession Act, 1925 (Sections 63 &amp; 213):</strong> Two-witness execution rules
-                      and metro probate rules.
+                      <strong>Indian Succession Act, 1925 (Section 63):</strong> Two-witness execution rules.
                     </li>
                   </ul>
                 </div>

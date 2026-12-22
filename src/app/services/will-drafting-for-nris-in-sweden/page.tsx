@@ -363,7 +363,7 @@ const COMPARISON_ROWS = [
   {
     feature: "Court Probate Requirement",
     swedenLaw: "Bouppteckning with Skatteverket or district court (Tingsratt) probate",
-    indianLaw: "Probate mandatory only in Mumbai, Kolkata, Chennai (Section 57/213)",
+    indianLaw: "Probate is optional across India since December 2025",
     ringFenced: "Parallel settlement in Sweden and India without reciprocal court delays",
   },
 ];

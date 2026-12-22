@@ -110,44 +110,44 @@ const INITIAL_CHECKLIST = [
   },
   {
     id: "item-2",
-    label: "Original Aadhaar Card & PAN of Will maker",
+    label: "Aadhaar Card & PAN of Will maker",
     detail:
-      "Needed for biometric identity check, photo recording, and official Book III government entry.",
+      "Mandatory for biometric identity check, photo recording, and official Book III government entry.",
     checked: true,
   },
   {
     id: "item-3",
-    label: "Two Independent Adult Signing Witnesses",
+    label: "Two Neutral Adult Signing Witnesses",
     detail:
-      "Must carry original government photo IDs and cannot be heirs or spouses of heirs under the Will.",
+      "Must carry original government photo IDs and cannot be beneficiaries or spouses of beneficiaries under the Will.",
     checked: true,
   },
   {
     id: "item-4",
-    label: "MBBS Doctor Sound Mind Note",
+    label: "MBBS Doctor Mental Fitness Certificate",
     detail:
-      "Strongly recommended for senior citizens (60+) to certify Will lucidity and ward off future fights.",
+      "Strongly recommended for seniors (60+) to certify Will lucidity and ward off future challenges.",
     checked: false,
   },
   {
     id: "item-5",
-    label: "Plant Estate Allotment / Title Papers",
+    label: "Industrial Estate Allotment / Title Papers",
     detail:
       "Lease allotment letter, DIC filing, or title deeds for Silvassa factories and shop units.",
     checked: false,
   },
   {
     id: "item-6",
-    label: "Portuguese Family Records (If Applicable in Daman/Diu)",
+    label: "Portuguese Ancestral Records (If Applicable in Daman/Diu)",
     detail:
-      "Papers evidencing matrimonial asset regime or family share to prevent community asset conflicts.",
+      "Papers evidencing matrimonial asset regime or ancestral share to prevent community asset conflicts.",
     checked: false,
   },
   {
     id: "item-7",
     label: "Legal SRO Fee Challan / Receipt",
     detail:
-      "Challan receipt evidencing payment of nominal government filing and paper processing fees.",
+      "Challan receipt evidencing payment of small government filing and paper processing fees.",
     checked: false,
   },
 ];
@@ -251,7 +251,7 @@ export default function DnhDdLocationClient({ faqs }: Props) {
               </h1>
 
               <p className="text-base sm:text-lg text-slate-200 leading-relaxed font-normal max-w-2xl">
-                Draft a legally watertight Will for your Silvassa manufacturing units, Portuguese-era coastal estates in Daman, island assets in Diu, and family lands. Senior lawyer drafting, SRO Book III filing, and Section 31 doorstep signing.
+                Draft a legally watertight Will for your Silvassa factory units, Portuguese-era coastal estates in Daman, island assets in Diu, and ancestral lands. Senior lawyer drafting, SRO Book III filing, and Section 31 doorstep signing.
               </p>
 
               <div className="pt-2 flex flex-col sm:flex-row items-stretch sm:items-center gap-4">
@@ -268,7 +268,7 @@ export default function DnhDdLocationClient({ faqs }: Props) {
                   className="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-full bg-white/10 text-white font-bold text-sm sm:text-base hover:bg-white/15 transition-all border border-white/20 text-center"
                 >
                   <MapPin className="w-4 h-4 text-rose-300" />
-                  <span>UT SRO Directory</span>
+                  <span>UT SRO List</span>
                 </a>
               </div>
 
@@ -307,7 +307,7 @@ export default function DnhDdLocationClient({ faqs }: Props) {
               <div className="mt-3 flex items-center justify-between px-2 text-xs text-slate-300">
                 <span className="flex items-center gap-1.5 font-medium text-slate-300">
                   <Sparkles className="w-3.5 h-3.5 text-[#C65378]" />
-                  UT Plant &amp; Coastal Estate Blueprint
+                  UT Industrial &amp; Coastal Succession Blueprint
                 </span>
                 <button
                   onClick={() => setShowHighResModal(true)}
@@ -351,7 +351,7 @@ export default function DnhDdLocationClient({ faqs }: Props) {
             {/* Stat 3 */}
             <div className="bg-white/70 sm:bg-transparent rounded-xl sm:rounded-none p-2.5 sm:p-3 border border-[#172228]/10 sm:border-0 md:border-l md:border-[#172228]/10 shadow-2xs sm:shadow-none flex flex-col items-center justify-center">
               <span className="block text-sm min-[390px]:text-base sm:text-xl lg:text-2xl font-extrabold text-[#172228] tracking-tight leading-tight whitespace-nowrap">
-                A Choice Probate
+                Optional Probate
               </span>
               <span className="text-[9px] min-[390px]:text-[10px] sm:text-xs font-bold uppercase tracking-wider text-[#55636D] mt-1 leading-tight">
                 Outside Greater Mumbai Rule
@@ -505,10 +505,10 @@ export default function DnhDdLocationClient({ faqs }: Props) {
                   <div className="p-4 rounded-2xl bg-slate-50/70 border border-slate-100 space-y-1.5">
                     <div className="flex items-center gap-2 font-bold text-sm text-slate-900">
                       <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0" />
-                      <span>A Choice Filing</span>
+                      <span>Optional Filing</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Wills are legally valid on plain paper under Section 18(e) of the Filing Act. Registering at Silvassa, Daman, or Diu SRO creates unshakeable Book III official custody.
+                      Wills are valid on plain paper under Section 18(e) of the Registration Act. Registering at Silvassa, Daman, or Diu SRO creates unshakeable Book III official custody.
                     </p>
                   </div>
 
@@ -518,17 +518,17 @@ export default function DnhDdLocationClient({ faqs }: Props) {
                       <span>Zero Stamp Duty</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Wills attract ₹0 ad-valorem stamp duty in the Union Territory. Only nominal legal filing charges (₹100 to ₹500) apply at the SRO counter.
+                      Wills attract ₹0 ad-valorem stamp duty in the Union Territory. Only small legal filing charges (₹100 to ₹500) apply at the SRO counter.
                     </p>
                   </div>
 
                   <div className="p-4 rounded-2xl bg-slate-50/70 border border-slate-100 space-y-1.5">
                     <div className="flex items-center gap-2 font-bold text-sm text-slate-900">
                       <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0" />
-                      <span>Plant Unit Estate</span>
+                      <span>Industrial Unit Succession</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Silvassa&apos;s MSME manufacturing plants, corporate equity, and Care plant leaseholds transfer smoothly without frozen bank lines or operational interruption.
+                      Silvassa&apos;s MSME manufacturing plants, corporate equity, and Administration industrial leaseholds transfer smoothly without frozen bank lines or operational interruption.
                     </p>
                   </div>
 
@@ -538,7 +538,7 @@ export default function DnhDdLocationClient({ faqs }: Props) {
                       <span>Portuguese Civil Code Nuance</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      In Daman and Diu, family estates harmonize historical communion of assets with the Indian Succession Act 1925 to resolve community asset questions.
+                      In Daman and Diu, ancestral estates harmonize historical communion of assets with the Indian Succession Act 1925 to resolve community asset questions.
                     </p>
                   </div>
                 </div>
@@ -571,10 +571,10 @@ export default function DnhDdLocationClient({ faqs }: Props) {
                 </div>
                 {/* H2: 52 chars (<= 70) */}
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  1. Legal Framework: Estate in Dadra, Daman &amp; Diu
+                  1. Legal Framework: Succession in Dadra, Daman &amp; Diu
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Estate estate across Dadra and Nagar Haveli and Daman and Diu represents a distinct blend of national legal law and unique historical office traditions. While the Indian Succession Act, 1925 governs the signing, witness signing, and revocation of Wills, local asset transfer mechanisms interface with the Union Territory Care, city corporations, and agrarian land reforms.
+                  Estate succession across Dadra and Nagar Haveli and Daman and Diu represents a distinct blend of national legal law and unique historical office traditions. While the Indian Succession Act, 1925 governs the signing, witness signing, and revocation of Wills, local asset transfer mechanisms interface with the Union Territory Administration, city corporations, and agrarian land reforms.
                 </p>
               </div>
 
@@ -587,7 +587,7 @@ export default function DnhDdLocationClient({ faqs }: Props) {
                     Section 63 Indian Succession Act, 1925
                   </h3>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                    Every valid Will instrument in the UT requires: (a) intention of the Will maker expressed in writing, (b) personal signature or thumbmark of the Will maker, and (c) witness signing by at least two independent adult witnesses who observe the Will maker signing.
+                    Every valid Will instrument in the UT requires: (a) intention of the Will maker expressed in writing, (b) personal signature or thumbmark of the Will maker, and (c) witness signing by at least two neutral adult witnesses who observe the Will maker signing.
                   </p>
                 </div>
 
@@ -599,7 +599,7 @@ export default function DnhDdLocationClient({ faqs }: Props) {
                     Portuguese Civil Code Remnants in Daman &amp; Diu
                   </h3>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                    Prior to liberation in 1961, Daman and Diu were governed by the Portuguese Civil Code of 1867. For native families, family holdings may involve marital communion of asset. Our lawyers make sure your Will cleanly isolates your disposable estate without infringing on legitimate family reserves.
+                    Before liberation in 1961, Daman and Diu were governed by the Portuguese Civil Code of 1867. For native families, ancestral holdings may involve marital communion of assets. Our lawyers ensure your Will cleanly isolates your disposable estate without infringing on legitimate family reserves.
                   </p>
                 </div>
 
@@ -611,7 +611,7 @@ export default function DnhDdLocationClient({ faqs }: Props) {
                     Dadra &amp; Nagar Haveli Land Reforms Regulation, 1971
                   </h3>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                    Under Section 8 of the DNH Land Reforms Regulation 1971, farm occupancy rights held by Scheduled Tribe people (Varli, Dhodia, Kokna) cannot be transferred or bequeathed to non-tribals. Wills must uphold these legal restrictions to secure lawful name change.
+                    Under Section 8 of the DNH Land Reforms Regulation 1971, farm occupancy rights held by Scheduled Tribe people (Varli, Dhodia, Kokna) cannot be transferred or left to non-tribals. Wills must uphold these legal restrictions to secure lawful name change.
                   </p>
                 </div>
 
@@ -623,7 +623,7 @@ export default function DnhDdLocationClient({ faqs }: Props) {
                     The UT Merger Act, 2019 &amp; Office Unified Control
                   </h3>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                    Enacted under Act 44 of 2019, the merger unified office structures while preserving existing regional asset rights. Filing processes at Silvassa, Daman, and Diu SRO Offices operate with uniform efficiency under the Head.
+                    Enacted under Act 44 of 2019, the merger unified office structures while preserving existing regional property rights. Filing processes at Silvassa, Daman, and Diu SRO Offices operate with uniform efficiency under the Administrator.
                   </p>
                 </div>
               </div>
@@ -638,10 +638,10 @@ export default function DnhDdLocationClient({ faqs }: Props) {
                 </div>
                 {/* H2: 51 chars (<= 70) */}
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  2. Filing Rules: A Choice vs Book III Custody
+                  2. Registration Rules: Optional vs Book III Custody
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Under Section 18(e) of the Filing Act, 1908, the filing of a Will Will is strictly a choice throughout the Union Territory. A Will written on ordinary white paper and attested by two witnesses is legally enforceable in Indian courts. However, registering the Will before the SRO provides immense proof benefits:
+                  Under Section 18(e) of the Registration Act, 1908, the registration of a Will is strictly optional throughout the Union Territory. A Will written on ordinary white paper and attested by two witnesses is valid in Indian courts. Still, registering the Will before the SRO provides immense proof benefits:
                 </p>
               </div>
 
@@ -650,7 +650,7 @@ export default function DnhDdLocationClient({ faqs }: Props) {
                 <div className="p-5 sm:p-6 bg-slate-900 text-white flex flex-col sm:flex-row sm:items-center justify-between gap-3">
                   <div>
                     <h3 className="font-extrabold text-lg sm:text-xl">
-                      Plain Will vs. Filed Will in DNH &amp; DD
+                      Unregistered Will vs. Registered Will in DNH &amp; DD
                     </h3>
                     <p className="text-xs sm:text-sm text-slate-300 mt-0.5">
                       Understanding why SRO Book III entry safeguards your estate
@@ -667,8 +667,8 @@ export default function DnhDdLocationClient({ faqs }: Props) {
                     <thead className="bg-slate-50 border-b border-slate-200 text-slate-900 font-bold uppercase tracking-wider text-[11px]">
                       <tr>
                         <th className="p-4 sm:p-5">Legal Metric</th>
-                        <th className="p-4 sm:p-5 text-slate-600">Plain White-Paper Will</th>
-                        <th className="p-4 sm:p-5 text-[#C65378] bg-rose-50/50">SRO Filed Will (Book III)</th>
+                        <th className="p-4 sm:p-5 text-slate-600">Unregistered White-Paper Will</th>
+                        <th className="p-4 sm:p-5 text-[#C65378] bg-rose-50/50">SRO Registered Will (Book III)</th>
                       </tr>
                     </thead>
                     <tbody className="divide-y divide-slate-100">
@@ -694,10 +694,10 @@ export default function DnhDdLocationClient({ faqs }: Props) {
                         </td>
                       </tr>
                       <tr className="hover:bg-slate-50/50 transition-colors">
-                        <td className="p-4 sm:p-5 font-bold text-slate-900">Plant &amp; Land Name Change</td>
-                        <td className="p-4 sm:p-5">Mamlatdar/DIC may mandate civil court estate order</td>
+                        <td className="p-4 sm:p-5 font-bold text-slate-900">Industrial &amp; Land Name Change</td>
+                        <td className="p-4 sm:p-5">Mamlatdar/DIC may mandate civil court succession order</td>
                         <td className="p-4 sm:p-5 font-bold text-emerald-700 bg-rose-50/30">
-                          Expedited name change on revenue records, SMC/DMC registers, and DIC
+                          Faster name change on revenue records, SMC/DMC registers, and DIC
                         </td>
                       </tr>
                       <tr className="hover:bg-slate-50/50 transition-colors">
@@ -725,7 +725,7 @@ export default function DnhDdLocationClient({ faqs }: Props) {
                   3. Bombay High Court Area &amp; Probate Exemption
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  A common point of confusion among asset owners in Dadra and Nagar Haveli and Daman and Diu is whether probate is needed, given that the High Court of Bombay exercises judicial supervision over the Union Territory. The legal reality is clear and favorable:
+                  A common point of confusion among property owners in Dadra and Nagar Haveli and Daman and Diu is whether probate is mandatory, given that the High Court of Bombay exercises judicial supervision over the Union Territory. The legal reality is clear and favorable:
                 </p>
               </div>
 
@@ -736,13 +736,13 @@ export default function DnhDdLocationClient({ faqs }: Props) {
                   </div>
                   <div className="space-y-2">
                     <h3 className="font-extrabold text-lg text-slate-900">
-                      Probate Is Strictly A Choice Outside Greater Mumbai
+                      Probate Is Strictly Optional Outside Greater Mumbai
                     </h3>
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Under Section 213 read with Section 57(a) and 57(b) of the Indian Succession Act, 1925, getting probate is needed only for Wills made by Hindus, Buddhists, Sikhs, or Jains within the historical Ordinary Original Civil Area of the Bombay High Court (the island city and suburban territory of Greater Mumbai).
+                      Probate is no longer mandatory anywhere in India. The Repealing and Amending Act, 2025 removed Section 213, the old rule for Mumbai, Kolkata, and Chennai.
                     </p>
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Because Dadra and Nagar Haveli, Daman, and Diu lie completely outside the presidency city of Mumbai, <strong>probate is non-needed</strong>. The Bombay High Court has consistently affirmed that legal heirs can set up rights over land assets, factories, and bank accounts in the UT without filing an expensive and lengthy probate petition.
+                      Because Dadra and Nagar Haveli, Daman, and Diu lie fully outside the presidency city of Mumbai, <strong>probate is non-compulsory</strong>. The Bombay High Court has consistently affirmed that legal heirs can establish rights over immovable assets, factories, and bank accounts in the UT without filing an expensive and lengthy probate petition.
                     </p>
                   </div>
                 </div>
@@ -751,19 +751,19 @@ export default function DnhDdLocationClient({ faqs }: Props) {
                   <div className="p-4 rounded-2xl bg-slate-50 border border-slate-100 space-y-1.5">
                     <span className="text-[11px] font-bold uppercase tracking-wider text-[#C65378]">Direct Land Name Change</span>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Mamlatdar and Talathi offices mutate farm land records directly based on the filed Will and death paper.
+                      Mamlatdar and Talathi offices mutate farm land records straight based on the registered Will and death certificate.
                     </p>
                   </div>
                   <div className="p-4 rounded-2xl bg-slate-50 border border-slate-100 space-y-1.5">
                     <span className="text-[11px] font-bold uppercase tracking-wider text-[#C65378]">City Councils</span>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Daman, Diu, and Silvassa City Councils update asset tax registers (Varasdar) without requiring High Court probate.
+                      Daman, Diu, and Silvassa City Councils update property tax registers (Varasdar) without requiring High Court probate.
                     </p>
                   </div>
                   <div className="p-4 rounded-2xl bg-slate-50 border border-slate-100 space-y-1.5">
                     <span className="text-[11px] font-bold uppercase tracking-wider text-[#C65378]">Banking &amp; Demat Transfer</span>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Financial institutions release fixed deposits, business accounts, and mutual funds upon receiving the filed Will.
+                      Financial institutions release fixed deposits, business accounts, and mutual funds upon receiving the registered Will.
                     </p>
                   </div>
                 </div>
@@ -800,7 +800,7 @@ export default function DnhDdLocationClient({ faqs }: Props) {
                   4. SRO Directory: Silvassa, Daman &amp; Diu Registry Hubs
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Locate your designated SRO office in Dadra and Nagar Haveli, Daman, or Diu. Filter by region to review official office addresses, geographic areas, and appointment protocols:
+                  Locate your named SRO office in Dadra and Nagar Haveli, Daman, or Diu. Filter by region to review official office addresses, geographic areas, and appointment steps:
                 </p>
               </div>
 
@@ -869,7 +869,7 @@ export default function DnhDdLocationClient({ faqs }: Props) {
                     <p className="text-slate-600 leading-relaxed">{activeHubData.address}</p>
                   </div>
                   <div className="space-y-1">
-                    <span className="font-bold text-slate-900 block">Areas &amp; Plant Zones:</span>
+                    <span className="font-bold text-slate-900 block">Areas &amp; Industrial Zones:</span>
                     <p className="text-slate-600 leading-relaxed">{activeHubData.areas}</p>
                   </div>
                   <div className="space-y-1">
@@ -880,7 +880,7 @@ export default function DnhDdLocationClient({ faqs }: Props) {
 
                 <div className="pt-4 border-t border-slate-100 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3">
                   <p className="text-xs text-slate-500">
-                    Need lawyer accompaniment or doorstep biometric signing at this registry?
+                    Need lawyer support or doorstep biometric signing at this registry?
                   </p>
                   <a
                     href="/start"
@@ -903,10 +903,10 @@ export default function DnhDdLocationClient({ faqs }: Props) {
                 </div>
                 {/* H2: 57 chars (<= 70) */}
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  5. Regional Cities: Estate Across DNH and Daman &amp; Diu
+                  5. Regional Cities: Succession Across DNH and Daman &amp; Diu
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Estate assets in Dadra and Nagar Haveli and Daman and Diu span high-capacity manufacturing plants and corporate headquarters in Silvassa, Portuguese-era coastal estates and beachfront hotels in Daman, heritage fishing and tourism assets in Diu, and farm holdings across rural belts. Our lawyers deliver customized legal drafting and registry accompaniment across every key hub:
+                  Estate assets in Dadra and Nagar Haveli and Daman and Diu span high-capacity manufacturing plants and corporate headquarters in Silvassa, Portuguese-era coastal estates and beachfront hotels in Daman, heritage fishing and tourism assets in Diu, and farm holdings across rural belts. Our lawyers deliver custom legal drafting and registry support across every key hub:
                 </p>
               </div>
 
@@ -917,7 +917,7 @@ export default function DnhDdLocationClient({ faqs }: Props) {
                     <div className="flex items-center justify-between gap-2">
                       <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-rose-50 text-[#C65378] border border-rose-100">
                         <MapPin className="w-3.5 h-3.5" />
-                        Plant Manufacturing Capital
+                        Industrial Manufacturing Capital
                       </span>
                       <span className="text-[11px] font-semibold text-slate-500 bg-slate-100 px-2.5 py-1 rounded-lg">
                         SRO Silvassa (Collectorate)
@@ -937,7 +937,7 @@ export default function DnhDdLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Specialized <strong>Will drafting services in Silvassa &amp; Amli</strong> for factory founders, packaging units, and plant promoters. Codifies transfer of Care leasehold plots, DIC licenses, shop bank guarantees, and private company shares to avoid inter-generational corporate deadlocks.
+                      Expert <strong>Will drafting services in Silvassa &amp; Amli</strong> for factory founders, packaging units, and industrial promoters. Codifies transfer of Administration leasehold plots, DIC licenses, commercial bank guarantees, and private company shares to avoid inter-generational corporate deadlocks.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -946,13 +946,13 @@ export default function DnhDdLocationClient({ faqs }: Props) {
                         <span>SRO Hub: District Collectorate, Silvassa</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Fast-track appointment scheduling, physical lawyer attendance, and Section 31 home visits for business founders.
+                        Fast-track appointment booking, physical lawyer attendance, and Section 31 home visits for business founders.
                       </p>
                     </div>
                   </div>
 
                   <div className="pt-4 mt-4 border-t border-slate-100 flex items-center justify-between">
-                    <span className="text-xs font-bold text-slate-500">₹0 Stamp Duty · Nominal Govt Fee</span>
+                    <span className="text-xs font-bold text-slate-500">₹0 Stamp Duty · Small Govt Fee</span>
                     <Link
                       href="/start"
                       onClick={handleStartDraft}
@@ -991,7 +991,7 @@ export default function DnhDdLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Customized <strong>Will drafting services in Daman</strong> for family Portuguese villas, beachfront hotels, shop shops, and home apartments. Formulates bequests harmonizing Portuguese Civil Code asset traditions with the Indian Succession Act 1925 to resolve community estate entitlements.
+                      Custom <strong>Will drafting services in Daman</strong> for ancestral Portuguese villas, beachfront hotels, commercial shops, and flats. Formulates bequests harmonizing Portuguese Civil Code asset traditions with the Indian Succession Act 1925 to resolve community estate entitlements.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1000,7 +1000,7 @@ export default function DnhDdLocationClient({ faqs }: Props) {
                         <span>SRO Hub: Civil Registrar Complex, Dholar</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Book III filing, NRI power of attorney alignment, and city asset tax name change help.
+                        Book III filing, NRI power of attorney alignment, and city property tax name change help.
                       </p>
                     </div>
                   </div>
@@ -1045,7 +1045,7 @@ export default function DnhDdLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Authoritative <strong>Will drafting services in Diu</strong> for historic townhouses, seaside hospitality resorts, and mechanized fishing fleet assets. Protects family family bequests across generations and safeguards NRI assets held by families residing in the UK, Portugal, or Africa.
+                      Trusted <strong>Will drafting services in Diu</strong> for historic townhouses, seaside hospitality resorts, and mechanized fishing fleet assets. Protects ancestral family bequests across generations and safeguards NRI assets held by families residing in the UK, Portugal, or Africa.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1054,7 +1054,7 @@ export default function DnhDdLocationClient({ faqs }: Props) {
                         <span>SRO Hub: Collectorate Compound, Diu Fort</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Island SRO filing, maritime vessel license bequest, and doorstep signing for elderly citizens.
+                        Island SRO registration, maritime vessel license bequest, and doorstep signing for older people.
                       </p>
                     </div>
                   </div>
@@ -1107,7 +1107,7 @@ export default function DnhDdLocationClient({ faqs }: Props) {
                         <span>SRO Hub: District Collectorate, Silvassa</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Cross-border Gujarat/DNH asset alignment, partnership estate clauses, and swift filing.
+                        Cross-border Gujarat/DNH asset alignment, partnership succession clauses, and swift filing.
                       </p>
                     </div>
                   </div>
@@ -1151,7 +1151,7 @@ export default function DnhDdLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Reliable <strong>Will drafting services in Khanvel &amp; Dudhani</strong> for farm orchards, eco-tourism resorts, and private farmhouses. Ensures strict compliance with Section 8 of the DNH Land Reforms Regulation 1971 regarding tribal tenancy protections and revenue record name change.
+                      Reliable <strong>Will drafting services in Khanvel &amp; Dudhani</strong> for farm orchards, eco-tourism resorts, and private farmhouses. Ensures strict compliance with Section 8 of the DNH Land Reforms Regulation 1971 about tribal tenancy safeguards and revenue record name change.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1160,7 +1160,7 @@ export default function DnhDdLocationClient({ faqs }: Props) {
                         <span>SRO Hub: Mamlatdar Office Compound, Khanvel</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Mamlatdar revenue coordination, tribal tenancy compliance review, and village record name change.
+                        Mamlatdar revenue support, tribal tenancy compliance review, and village record name change.
                       </p>
                     </div>
                   </div>
@@ -1204,7 +1204,7 @@ export default function DnhDdLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Strategic <strong>Will drafting services in Bhimpore &amp; Kadaiya</strong> for pharmaceutical factories, electrical manufacturers, and plant estates in Daman. Covers plant machinery, leasehold factory lands, and corporate IP to secure seamless operational continuity for successors.
+                      Strategic <strong>Will drafting services in Bhimpore &amp; Kadaiya</strong> for pharmaceutical factories, electrical manufacturers, and industrial estates in Daman. Covers plant machinery, leasehold factory lands, and corporate IP to secure smooth operational continuity for successors.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1213,13 +1213,13 @@ export default function DnhDdLocationClient({ faqs }: Props) {
                         <span>SRO Hub: Civil Registrar Complex, Moti Daman</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Corporate asset scheduling, plant lease transfer papers, and SRO signing.
+                        Corporate asset booking, industrial lease transfer papers, and SRO signing.
                       </p>
                     </div>
                   </div>
 
                   <div className="pt-4 mt-4 border-t border-slate-100 flex items-center justify-between">
-                    <span className="text-xs font-bold text-slate-500">Export &amp; Plant Units</span>
+                    <span className="text-xs font-bold text-slate-500">Export &amp; Industrial Units</span>
                     <Link
                       href="/start"
                       onClick={handleStartDraft}
@@ -1246,7 +1246,7 @@ export default function DnhDdLocationClient({ faqs }: Props) {
                   6. 5-Step Process: Draft and Register Your UT Will
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Follow this checked standard legal protocol to draft, attest, and register your Will in Dadra and Nagar Haveli, Daman, or Diu:
+                  Follow this checked standard legal steps to draft, attest, and register your Will in Dadra and Nagar Haveli, Daman, or Diu:
                 </p>
               </div>
 
@@ -1258,13 +1258,13 @@ export default function DnhDdLocationClient({ faqs }: Props) {
                   </div>
                   <div className="space-y-2 flex-1">
                     <h3 className="font-extrabold text-lg text-slate-900">
-                      Compile Asset Inventory &amp; Heirs
+                      Compile Asset Inventory &amp; Beneficiaries
                     </h3>
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      List all your assets: Silvassa manufacturing plants, Daman coastal residences, Diu townhouses, farm farmlands, demat shares, and bank deposits. Assign specific shares to heirs and appoint a trusted executor to oversee management.
+                      List all your assets: Silvassa manufacturing plants, Daman coastal homes, Diu townhouses, farmlands, demat shares, and bank deposits. Assign specific shares to beneficiaries and appoint a trusted executor to oversee administration.
                     </p>
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 text-xs text-slate-600">
-                      <strong>Pro-Tip:</strong> Clearly distinguish between self-acquired asset and inherited family land, noting any Portuguese Civil Code community share where relevant.
+                      <strong>Pro-Tip:</strong> Clearly distinguish between self-acquired assets and inherited ancestral land, noting any Portuguese Civil Code community share where relevant.
                     </div>
                   </div>
                 </div>
@@ -1282,7 +1282,7 @@ export default function DnhDdLocationClient({ faqs }: Props) {
                       Our senior legal team customizes your Will with explicit revocation clauses for prior instruments, executor powers, debt liquidation mandates, and guardian designations for minor children.
                     </p>
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 text-xs text-slate-600">
-                      <strong>Pro-Tip:</strong> Include alternate heirs in case of simultaneous demise to eliminate the risk of partial intestacy.
+                      <strong>Pro-Tip:</strong> Include alternate beneficiaries in case of simultaneous demise to end the risk of partial intestacy.
                     </div>
                   </div>
                 </div>
@@ -1294,13 +1294,13 @@ export default function DnhDdLocationClient({ faqs }: Props) {
                   </div>
                   <div className="space-y-2 flex-1">
                     <h3 className="font-extrabold text-lg text-slate-900">
-                      Witness Signing by Two Independent Witnesses
+                      Witness Signing by Two Neutral Witnesses
                     </h3>
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
                       Print the Will on high-quality A4 paper. Under Section 63 of the Indian Succession Act, sign every page before two adult witnesses who hold zero beneficial interest in the estate.
                     </p>
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 text-xs text-slate-600">
-                      <strong>Pro-Tip:</strong> Avoid using heirs&apos; spouses or relatives as witnesses, as Section 67 ISA can invalidate bequests made to signing parties.
+                      <strong>Pro-Tip:</strong> Avoid using beneficiaries&apos; spouses or relatives as witnesses, as Section 67 ISA can invalidate bequests made to signing parties.
                     </div>
                   </div>
                 </div>
@@ -1315,7 +1315,7 @@ export default function DnhDdLocationClient({ faqs }: Props) {
                       SRO Slot Scheduling &amp; Fee Remittance
                     </h3>
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Schedule your filing appearance at the SRO office in Silvassa, Daman, or Diu. Remit nominal government filing fees and scanning charges.
+                      Book your filing appearance at the SRO office in Silvassa, Daman, or Diu. Remit small government filing fees and scanning charges.
                     </p>
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 text-xs text-slate-600">
                       <strong>Pro-Tip:</strong> Wills are exempt from ad valorem stamp duty across the UT. Only flat filing and scanning fees apply.
@@ -1333,10 +1333,10 @@ export default function DnhDdLocationClient({ faqs }: Props) {
                       Biometric Witness Signing &amp; Book III Filing
                     </h3>
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Attend the SRO with your two witnesses. The SRO verifies personal identity, captures digital photographs and electronic thumbprints, and seals the paper in Book III government custody.
+                      Attend the SRO with your two witnesses. The SRO verifies personal identity, captures digital photos and electronic thumbprints, and seals the paper in Book III government custody.
                     </p>
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 text-xs text-slate-600">
-                      <strong>Pro-Tip:</strong> The filed Will is returned with an official endorsement seal, establishing undeniable proof weight.
+                      <strong>Pro-Tip:</strong> The registered Will is returned with an official endorsement seal, establishing undeniable legal weight.
                     </div>
                   </div>
                 </div>
@@ -1352,10 +1352,10 @@ export default function DnhDdLocationClient({ faqs }: Props) {
                 </div>
                 {/* H2: 45 chars (<= 70) */}
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  7. Doorstep SRO Filing Under Section 31
+                  7. Doorstep SRO Registration Under Section 31
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  For senior citizens, bedridden people, or factory founders unable to travel to the registry counter, Section 31 of the Filing Act, 1908 provides a legal doorstep commission facility:
+                  For seniors, bedridden people, or factory founders unable to travel to the registry counter, Section 31 of the Registration Act, 1908 provides a legal doorstep commission facility:
                 </p>
               </div>
 
@@ -1366,10 +1366,10 @@ export default function DnhDdLocationClient({ faqs }: Props) {
                       A
                     </div>
                     <h3 className="font-extrabold text-sm sm:text-base text-slate-900">
-                      Medical Fitness Paper
+                      Medical Fitness Certificate
                     </h3>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      A filed MBBS or MD medical practitioner certifies that the Will maker is mentally sound, lucid, and possesses full sound mind, but physically unable to travel.
+                      A registered MBBS or MD medical practitioner certifies that the Will maker is mentally sound, lucid, and possesses full sound mind, but physically unable to travel.
                     </p>
                   </div>
 
@@ -1381,7 +1381,7 @@ export default function DnhDdLocationClient({ faqs }: Props) {
                       Formal SRO Petition &amp; Commission
                     </h3>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Our lawyers draft and file a formal commission form with the SRO office in Silvassa, Daman, or Diu along with the doctor&apos;s paper and travel fee.
+                      Our lawyers draft and file a formal commission application with the SRO office in Silvassa, Daman, or Diu along with the doctor&apos;s certificate and travel fee.
                     </p>
                   </div>
 
@@ -1466,7 +1466,7 @@ export default function DnhDdLocationClient({ faqs }: Props) {
 
                 <div className="pt-4 border-t border-slate-100 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 text-xs text-slate-500">
                   <span>
-                    Our legal advisors cross-examine all paper chains prior to filing to make sure 100% first-time acceptance.
+                    Our legal advisors cross-examine all paper chains before filing to ensure 100% first-time acceptance.
                   </span>
                   <a
                     href="/tools/will-checklist"
@@ -1491,7 +1491,7 @@ export default function DnhDdLocationClient({ faqs }: Props) {
                   9. Asset Categories: Plant, Heritage &amp; Urban Plots
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  A full Will Will can cover every category of land and cash assets owned within Dadra and Nagar Haveli and Daman and Diu or across India:
+                  A full Will can cover every category of immovable and movable assets owned within Dadra and Nagar Haveli and Daman and Diu or across India:
                 </p>
               </div>
 
@@ -1501,10 +1501,10 @@ export default function DnhDdLocationClient({ faqs }: Props) {
                     <Factory className="w-4 h-4" />
                   </div>
                   <h3 className="font-extrabold text-sm sm:text-base text-slate-900">
-                    Plant Plants &amp; MSME Units
+                    Industrial Plants &amp; MSME Units
                   </h3>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    Piparia, Masat, Khadoli, and Kadaiya factories, plant equipment, plant leasehold plots, and factory licenses.
+                    Piparia, Masat, Khadoli, and Kadaiya factories, plant equipment, industrial leasehold plots, and factory licenses.
                   </p>
                 </div>
 
@@ -1516,7 +1516,7 @@ export default function DnhDdLocationClient({ faqs }: Props) {
                     Portuguese Heritage Houses
                   </h3>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    Family stone residences in Moti Daman and Diu Fort quarter, coastal townhouses, and family heritage compounds.
+                    Ancestral stone homes in Moti Daman and Diu Fort quarter, coastal townhouses, and family heritage compounds.
                   </p>
                 </div>
 
@@ -1552,7 +1552,7 @@ export default function DnhDdLocationClient({ faqs }: Props) {
                     Home Flats &amp; Plots
                   </h3>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    Modern apartments and row houses in Silvassa and Nani Daman filed under SMC and DMC asset tax registers.
+                    Modern flats and row houses in Silvassa and Nani Daman registered under SMC and DMC property tax registers.
                   </p>
                 </div>
 
@@ -1585,7 +1585,7 @@ export default function DnhDdLocationClient({ faqs }: Props) {
                   10. Fees &amp; Stamp Duty: Filing Schedule in UT
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Will instruments enjoy significant legal fee concessions compared to inter-vivos asset transfers like gift deeds or sale deeds:
+                  Will instruments enjoy major legal fee concessions compared to inter-vivos asset transfers like gift deeds or sale deeds:
                 </p>
               </div>
 
@@ -1603,13 +1603,13 @@ export default function DnhDdLocationClient({ faqs }: Props) {
                     <tbody className="divide-y divide-slate-100">
                       <tr className="hover:bg-slate-50/50 transition-colors bg-rose-50/30">
                         <td className="p-4 sm:p-5 font-bold text-[#C65378]">
-                          Will Will (Book III)
+                          Will (Book III)
                         </td>
                         <td className="p-4 sm:p-5 font-bold text-emerald-700">
                           ₹0 (Exempt from ad-valorem stamp duty)
                         </td>
                         <td className="p-4 sm:p-5 font-bold text-emerald-700">
-                          Nominal flat fee (₹100 - ₹500 + scanning)
+                          Small flat fee (₹100 - ₹500 + scanning)
                         </td>
                         <td className="p-4 sm:p-5">Takes effect only after Will maker&apos;s death</td>
                       </tr>
@@ -1618,7 +1618,7 @@ export default function DnhDdLocationClient({ faqs }: Props) {
                           Gift Deed (Family Transfer)
                         </td>
                         <td className="p-4 sm:p-5">Ad-valorem percentage on market value</td>
-                        <td className="p-4 sm:p-5">1% of asset price check</td>
+                        <td className="p-4 sm:p-5">1% of asset valuation</td>
                         <td className="p-4 sm:p-5">Immediate transfer of ownership</td>
                       </tr>
                       <tr className="hover:bg-slate-50/50 transition-colors">
@@ -1660,10 +1660,10 @@ export default function DnhDdLocationClient({ faqs }: Props) {
                     </span>
                     <div className="space-y-1">
                       <div className="flex items-baseline gap-1">
-                        <span className="text-3xl sm:text-4xl font-extrabold text-slate-900">₹1,990</span>
+                        <span className="text-3xl sm:text-4xl font-extrabold text-slate-900">₹2,490</span>
                         <span className="text-xs text-slate-500 font-semibold">one-time</span>
                       </div>
-                      <p className="text-xs text-slate-500">For home flats, plots &amp; investments</p>
+                      <p className="text-xs text-slate-500">For flats, plots &amp; investments</p>
                     </div>
 
                     <ul className="space-y-2.5 text-xs text-slate-600 pt-3 border-t border-slate-100">
@@ -1703,24 +1703,24 @@ export default function DnhDdLocationClient({ faqs }: Props) {
 
                   <div className="space-y-4">
                     <span className="text-[11px] font-bold uppercase tracking-wider text-[#C65378]">
-                      Lawyer Talk &amp; Review
+                      Lawyer Consult &amp; Review
                     </span>
                     <div className="space-y-1">
                       <div className="flex items-baseline gap-1">
                         <span className="text-3xl sm:text-4xl font-extrabold text-slate-900">₹4,990</span>
                         <span className="text-xs text-slate-500 font-semibold">one-time</span>
                       </div>
-                      <p className="text-xs text-slate-500">For plant units, Portuguese code &amp; family businesses</p>
+                      <p className="text-xs text-slate-500">For industrial units, Portuguese code &amp; family businesses</p>
                     </div>
 
                     <ul className="space-y-2.5 text-xs text-slate-600 pt-3 border-t border-slate-100">
                       <li className="flex items-center gap-2">
                         <Check className="w-3.5 h-3.5 text-emerald-600 shrink-0" />
-                        <span>Everything in the Online Draft plan</span>
+                        <span>All of it in the Online Draft plan</span>
                       </li>
                       <li className="flex items-center gap-2">
                         <Check className="w-3.5 h-3.5 text-emerald-600 shrink-0" />
-                        <span>1-on-1 talk with senior estate lawyer</span>
+                        <span>1-on-1 talk with senior succession lawyer</span>
                       </li>
                       <li className="flex items-center gap-2">
                         <Check className="w-3.5 h-3.5 text-emerald-600 shrink-0" />
@@ -1732,7 +1732,7 @@ export default function DnhDdLocationClient({ faqs }: Props) {
                       </li>
                       <li className="flex items-center gap-2">
                         <Check className="w-3.5 h-3.5 text-emerald-600 shrink-0" />
-                        <span>Doctor mental fitness paper format</span>
+                        <span>Doctor mental fitness certificate format</span>
                       </li>
                     </ul>
                   </div>
@@ -1750,7 +1750,7 @@ export default function DnhDdLocationClient({ faqs }: Props) {
                 <div className="rounded-3xl bg-white border border-slate-200/90 p-6 sm:p-7 shadow-xs flex flex-col justify-between space-y-6 hover:shadow-md transition-shadow">
                   <div className="space-y-4">
                     <span className="text-[11px] font-bold uppercase tracking-wider text-slate-500">
-                      SRO Accompaniment
+                      SRO Support
                     </span>
                     <div className="space-y-1">
                       <div className="flex items-baseline gap-1">
@@ -1767,11 +1767,11 @@ export default function DnhDdLocationClient({ faqs }: Props) {
                       </li>
                       <li className="flex items-center gap-2">
                         <Check className="w-3.5 h-3.5 text-emerald-600 shrink-0" />
-                        <span>SRO appointment slot booking at Silvassa, Daman, or Diu</span>
+                        <span>SRO slot booking at Silvassa, Daman, or Diu</span>
                       </li>
                       <li className="flex items-center gap-2">
                         <Check className="w-3.5 h-3.5 text-emerald-600 shrink-0" />
-                        <span>Physical lawyer accompaniment at the registry counter</span>
+                        <span>Physical lawyer support at the registry counter</span>
                       </li>
                       <li className="flex items-center gap-2">
                         <Check className="w-3.5 h-3.5 text-emerald-600 shrink-0" />
@@ -1806,10 +1806,10 @@ export default function DnhDdLocationClient({ faqs }: Props) {
                 </div>
                 {/* H2: 54 chars (<= 70) */}
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  12. Frequently Asked Questions: Estate in DNH &amp; DD
+                  12. Frequently Asked Questions: Succession in DNH &amp; DD
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Clear answers to key practical questions regarding Will making, filing, probate exemption, and asset estate in Dadra and Nagar Haveli and Daman and Diu:
+                  Clear answers to key practical questions about Will making, filing, probate exemption, and asset succession in Dadra and Nagar Haveli and Daman and Diu:
                 </p>
               </div>
 
@@ -1857,10 +1857,10 @@ export default function DnhDdLocationClient({ faqs }: Props) {
                 </div>
                 {/* H2: 53 chars (<= 70) */}
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  13. Legal Rules: Governing Estate &amp; Land
+                  13. Legal Rules: Governing Succession &amp; Land
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Formal legal rules governing Will drafting, witness signing, filing, and asset name change in Dadra and Nagar Haveli and Daman and Diu:
+                  Formal legal rules governing Will drafting, witness signing, filing, and property mutation in Dadra and Nagar Haveli and Daman and Diu:
                 </p>
               </div>
 
@@ -1876,10 +1876,10 @@ export default function DnhDdLocationClient({ faqs }: Props) {
 
                 <div className="p-4 rounded-2xl bg-white border border-slate-200/90 space-y-1.5 shadow-2xs">
                   <span className="text-xs font-extrabold text-slate-900 block">
-                    Section 18(e) &amp; Section 31, Filing Act, 1908
+                    Section 18(e) &amp; Section 31, Registration Act, 1908
                   </span>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    Establishes that Will filing is a choice, and authorizes Sub-Registrars to conduct special commission visits to the residence of infirm Will makers.
+                    Establishes that Will registration is optional, and authorizes Sub-Registrars to conduct special commission visits to the home of infirm Will makers.
                   </p>
                 </div>
 
@@ -1888,7 +1888,7 @@ export default function DnhDdLocationClient({ faqs }: Props) {
                     Portuguese Civil Code, 1867 (Daman &amp; Diu)
                   </span>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    Preserves historical civil law rules regarding communion of matrimonial asset (communio bonorum) and reserved legal portions for native lineages.
+                    Preserves historical civil law rules about communion of matrimonial asset (communio bonorum) and reserved legal portions for native lineages.
                   </p>
                 </div>
 
@@ -1903,10 +1903,10 @@ export default function DnhDdLocationClient({ faqs }: Props) {
 
                 <div className="p-4 rounded-2xl bg-white border border-slate-200/90 space-y-1.5 shadow-2xs">
                   <span className="text-xs font-extrabold text-slate-900 block">
-                    Section 213, Indian Succession Act, 1925
+                    Repealing and Amending Act, 2025
                   </span>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    Confirms that High Court probate is not needed for Wills concerning land and flats situated outside historical presidency town limits.
+                    Removed Section 213 of the Indian Succession Act, so probate is optional across India.
                   </p>
                 </div>
 
@@ -1915,7 +1915,7 @@ export default function DnhDdLocationClient({ faqs }: Props) {
                     The Dadra &amp; Nagar Haveli and Daman &amp; Diu Merger Act, 2019
                   </span>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    Act 44 of 2019 unified the office framework of both territories under a single Union Territory while preserving existing regional land records.
+                    Act 44 of 2019 unified the office rules of both territories under a single Union Territory while preserving existing regional land records.
                   </p>
                 </div>
               </div>
@@ -1978,7 +1978,7 @@ export default function DnhDdLocationClient({ faqs }: Props) {
             </div>
             <div className="p-4 bg-[#172228] border-t border-white/10 flex items-center justify-between text-xs text-slate-300">
               <span className="font-semibold text-white">
-                Dadra &amp; Nagar Haveli and Daman &amp; Diu Estate Blueprint
+                Dadra &amp; Nagar Haveli and Daman &amp; Diu Succession Blueprint
               </span>
               <span>16:9 Standard High-Definition View</span>
             </div>
@@ -2002,7 +2002,7 @@ export default function DnhDdLocationClient({ faqs }: Props) {
             href="#dnh-dd-sro-directory"
             className="py-3 px-4 rounded-xl bg-slate-100 text-slate-800 font-bold text-xs text-center border border-slate-200"
           >
-            SRO Directory
+            SRO List
           </a>
         </div>
       </div>

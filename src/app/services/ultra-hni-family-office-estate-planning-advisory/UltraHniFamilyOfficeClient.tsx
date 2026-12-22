@@ -83,7 +83,7 @@ const FAQS = [
   },
   {
     q: "Is a Family Constitution legally binding in Indian courts?",
-    a: "Yes. In Kale v. Dy. Director of Consolidation, the Supreme Court upheld family deals. We link the charter to company Articles of Association. We also add voting pacts. This makes the family charter fully binding under the Indian Contract Act.",
+    a: "Yes. In Kale v. Dy. Director of Consolidation, the Supreme Court upheld family settlements. We link the charter to company Articles of Association. We also add voting pacts. This makes the family charter fully binding under the Indian Contract Act.",
   },
   {
     q: "When should a family office use a HoldCo versus a Private Trust?",
@@ -392,8 +392,7 @@ export default function UltraHniFamilyOfficeClient() {
                 <li className="flex items-start gap-2">
                   <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
                   <span>
-                    <strong>Beyond Retail Wills:</strong> Retail wills require public court probate in
-                    presidency cities, invite contested suits, and leave business assets vulnerable to personal creditor claims.
+                    <strong>Beyond Retail Wills:</strong> Retail wills can end up in public court probate, invite contested suits, and leave business assets vulnerable to personal creditor claims.
                   </span>
                 </li>
                 <li className="flex items-start gap-2">
@@ -493,8 +492,7 @@ export default function UltraHniFamilyOfficeClient() {
                   High-net-worth founders, promoters, and family business dynasties in India face
                   complex legal challenges. When family wealth exceeds ₹50 Crore, relying solely on
                   a testamentary Will creates severe structural vulnerabilities. A simple Will takes
-                  effect only upon death, requires cumbersome probate in High Courts under Section 213
-                  of the Indian Succession Act, and offers zero protection against business liabilities during the founder&apos;s lifetime.
+                  effect only upon death, can lead to slow probate in the High Court if heirs disagree, and offers zero protection against business liabilities during the founder&apos;s lifetime.
                 </p>
                 <p>
                   Our institutional practice structures comprehensive estate architecture through the{" "}
@@ -907,7 +905,7 @@ export default function UltraHniFamilyOfficeClient() {
                         Immediate continuity via successor trustees
                       </td>
                       <td className="py-3.5 px-4 sm:px-6 text-slate-600">
-                        Requires share transmission &amp; probate in presidency towns
+                        Requires share transmission; probate if disputed
                       </td>
                     </tr>
                     <tr className="hover:bg-slate-50/60">
@@ -1094,7 +1092,7 @@ export default function UltraHniFamilyOfficeClient() {
                     <Clock className="w-4 h-4 text-slate-400" />
                   </div>
                   <div className="font-extrabold text-slate-900 text-sm">
-                    Execution, SRO Filing, Demat Transmission &amp; Closure
+                    Execution, SRO Registration, Demat Transmission &amp; Closure
                   </div>
                   <ul className="space-y-1.5 text-xs text-slate-600">
                     <li className="flex items-start gap-1.5">
@@ -1561,7 +1559,7 @@ export default function UltraHniFamilyOfficeClient() {
                   <p className="text-slate-600 mt-1">Personal guarantees cannot attach trust land. Safe under Section 32A. Your family home is safe.</p>
                 </div>
                 <div className="p-3 rounded-xl bg-emerald-50/50 border border-emerald-100">
-                  <p className="font-bold text-slate-900">Seamless SRO Filing</p>
+                  <p className="font-bold text-slate-900">Seamless SRO Registration</p>
                   <p className="text-slate-600 mt-1">We handle all stamp papers. We attend the Sub Registrar Office. Quick and stress free.</p>
                 </div>
                 <div className="p-3 rounded-xl bg-emerald-50/50 border border-emerald-100">
@@ -1707,13 +1705,13 @@ export default function UltraHniFamilyOfficeClient() {
                 </div>
 
                 <div className="pt-4 flex flex-col sm:flex-row items-center gap-4">
-                  <Link
-                    href="/contact"
+                  <a
+                    href="#enquiry"
                     className="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-8 py-4 rounded-full bg-[#C65378] hover:bg-[#a33b5c] text-white font-extrabold text-sm sm:text-base shadow-lg transition-transform hover:-translate-y-0.5"
                   >
                     <span>Request Confidential Consultation</span>
                     <ArrowRight className="w-4 h-4" />
-                  </Link>
+                  </a>
                   <Link
                     href="/services/business-succession-family-constitution-lawyer"
                     className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-4 rounded-full bg-white/10 hover:bg-white/20 text-white font-bold text-sm border border-white/15 transition-colors"
@@ -1889,13 +1887,13 @@ export default function UltraHniFamilyOfficeClient() {
                   An irrevocable private family trust legally ring-fences living assets, real estate,
                   and company equity against future business insolvency under Section 32A of the IBC.
                 </p>
-                <Link
-                  href="/contact"
+                <a
+                  href="#enquiry"
                   className="w-full inline-flex items-center justify-center gap-2 px-5 py-3 rounded-full bg-[#C65378] hover:bg-[#a33b5c] text-white font-extrabold text-xs shadow-md transition-transform hover:-translate-y-0.5"
                 >
                   <Sparkles className="w-3.5 h-3.5" />
                   <span>Book Partner Briefing</span>
-                </Link>
+                </a>
                 <div className="pt-1 text-[11px] text-white/70 flex items-center justify-center gap-1.5">
                   <ShieldCheck className="w-3.5 h-3.5 text-emerald-400" />
                   <span>Strict Non-Disclosure &amp; Full Privilege</span>
@@ -1964,13 +1962,13 @@ export default function UltraHniFamilyOfficeClient() {
           <Calculator className="w-3.5 h-3.5" />
           <span>Fee Calculator</span>
         </a>
-        <Link
-          href="/contact"
+        <a
+          href="#enquiry"
           className="flex-1 inline-flex items-center justify-center gap-1.5 py-2.5 rounded-full bg-[#C65378] text-white text-xs font-bold shadow-sm"
         >
           <ShieldCheck className="w-3.5 h-3.5" />
           <span>Partner Call</span>
-        </Link>
+        </a>
       </div>
     </div>
   );

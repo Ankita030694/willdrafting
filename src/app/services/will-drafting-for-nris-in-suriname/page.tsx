@@ -894,7 +894,7 @@ export default function WillDraftingForNrisInSurinamePage() {
                     <span>Hague Apostille Convention</span>
                   </div>
                   <p className="text-xs text-[#55636D] leading-relaxed">
-                    Suriname joined the 1961 Hague Apostille Treaty. Birth records, death papers, and family trees need an Apostille sticker from Suriname authorities. This validates the papers for Indian authorities.
+                    Suriname joined the 1961 Hague Apostille Treaty. Birth records, death certificates, and family trees need an Apostille sticker from Suriname authorities. This validates the papers for Indian authorities.
                   </p>
                 </div>
 

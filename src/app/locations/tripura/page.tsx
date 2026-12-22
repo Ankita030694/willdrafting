@@ -77,11 +77,11 @@ export const metadata: Metadata = {
 const TRIPURA_FAQS = [
   {
     q: "Is Will registration mandatory in Tripura?",
-    a: "No. Under Section 18(e) of the Registration Act, 1908, registering a Will is optional in Tripura. A Will written on plain paper and attested by two competent witnesses is legally valid. However, registering your Will before the Sub-Registrar in Agartala Sadar, Udaipur, Dharmanagar, or other district SROs enters it into permanent Book III government custody, eliminating allegations of fraud and accelerating revenue mutation under the TLR & LR Act.",
+    a: "No. Under Section 18(e) of the Registration Act, 1908, registering a Will is optional in Tripura. A Will written on plain paper and attested by two competent witnesses is valid. Still, registering your Will before the Sub-Registrar in Agartala Sadar, Udaipur, Dharmanagar, or other district SROs enters it into permanent Book III government custody, ending allegations of fraud and accelerating revenue mutation under the TLR & LR Act.",
   },
   {
     q: "Is probate required for a Will in Tripura under High Court rules?",
-    a: "No. Under Section 213 read with Section 57 of the Indian Succession Act, 1925, probate is compulsory only within the historical presidency towns of Mumbai, Kolkata, and Chennai. Tripura lies outside these presidency limits. The High Court of Tripura has maintained that court probate is non-mandatory for Hindu, Buddhist, Sikh, and Jain Wills, enabling direct property mutation without expensive probate litigation.",
+    a: "No. Probate is no longer mandatory anywhere in India. The Repealing and Amending Act, 2025 removed Section 213, the old rule for Mumbai, Kolkata, and Chennai. The High Court of Tripura has maintained that court probate is non-mandatory for Hindu, Buddhist, Sikh, and Jain Wills, enabling direct property mutation without expensive probate litigation.",
   },
   {
     q: "How does the Tripura Land Revenue and Land Reforms Act, 1960 affect bequests?",
@@ -92,16 +92,16 @@ const TRIPURA_FAQS = [
     a: "The Tripura Tribal Areas Autonomous District Council (TTAADC), established under the Sixth Schedule of the Indian Constitution, oversees customary tribal land governance. In TTAADC areas, ancestral lands follow traditional customary laws of succession. A Will dealing with properties located within ADC areas must align with community land customs and council regulations to prevent disputes during village council verification.",
   },
   {
-    q: "What is the official government fee to register a Will in Tripura?",
-    a: "Wills in Tripura attract ₹0 stamp duty under the Indian Stamp Act, 1899 as applicable to Tripura, because a Will is not an inter-vivos conveyance. At Tripura Sub-Registrar Offices (SROs), you only pay nominal statutory Book III registration and computerized scanning fees. There is no ad-valorem percentage-based property market value tax charged on registering a Will.",
+    q: "What is the government fee to register a Will in Tripura?",
+    a: "Wills in Tripura attract ₹0 stamp duty under the Indian Stamp Act, 1899 as applicable to Tripura, because a Will is not an inter-vivos conveyance. At Tripura Sub-Registrar Offices (SROs), you only pay small statutory Book III registration and digital scanning fees. There is no ad-valorem percentage-based property market value tax charged on registering a Will.",
   },
   {
     q: "How does a registered Will help in Agartala Municipal Corporation (AMC) mutation?",
-    a: "Agartala Municipal Corporation (AMC) requires authentic legal evidence of succession before updating property tax registers and municipal holding records. A registered Will serves as prima facie authentic evidence of the deceased testator's intentions, eliminating expensive civil court succession proceedings, no-objection disputes among distant relatives, or intestate delays.",
+    a: "Agartala Municipal Corporation (AMC) requires authentic legal evidence of succession before updating property tax registers and municipal holding records. A registered Will serves as prima facie authentic evidence of the deceased testator's intentions, ending expensive civil court succession proceedings, no-objection disputes among distant relatives, or intestate delays.",
   },
   {
-    q: "Can senior citizens in Tripura register a Will from home under Section 31?",
-    a: "Yes. Under Section 31 of the Registration Act, 1908, senior citizens, bedridden persons, or individuals with severe medical or mobility restrictions can request a doorstep visit by the Sub-Registrar. Upon submitting an application with a medical fitness certificate from a registered MBBS physician, the SRO official visits your residence in Agartala, Udaipur, or other subdivisions with mobile biometric recording apparatus.",
+    q: "Can seniors in Tripura register a Will from home under Section 31?",
+    a: "Yes. Under Section 31 of the Registration Act, 1908, seniors, bedridden persons, or people with severe medical or mobility restrictions can request a doorstep visit by the Sub-Registrar. Upon submitting an application with a medical fitness certificate from a registered MBBS physician, the SRO official visits your home in Agartala, Udaipur, or other subdivisions with mobile biometric recording apparatus.",
   },
   {
     q: "How are agricultural lands (Nal, Lunga, Tilla) in Tripura transferred via Will?",
@@ -109,11 +109,11 @@ const TRIPURA_FAQS = [
   },
   {
     q: "Who can serve as valid attesting witnesses for a Will in Tripura?",
-    a: "Under Section 63 of the Indian Succession Act, 1925, a Will must be attested by at least two competent adult witnesses of sound mind. Crucially, under Section 67, attesting witnesses must not be beneficiaries receiving any property or bequest under the Will. Family physicians, longtime neighbors, or professional colleagues carrying valid Aadhaar cards or voter IDs make ideal witnesses.",
+    a: "Under Section 63 of the Indian Succession Act, 1925, a Will must be attested by at least two competent adult witnesses of sound mind. Crucially, under Section 67, attesting witnesses must not be beneficiaries receiving any property or bequest under the Will. Family physicians, longtime neighbors, or expert colleagues carrying valid Aadhaar cards or voter IDs make ideal witnesses.",
   },
   {
     q: "Can Non-Resident Indians (NRIs) make a Will for property located in Tripura?",
-    a: "Yes. Many NRIs and professionals living outside Tripura or overseas own residential apartments, family homesteads, or tea garden interests in Agartala, Dharmanagar, and Udaipur. NRIs can draft a comprehensive Indian Will online with our legal team, execute it before two witnesses abroad with consular notarization or apostille, or register it before the local Sub-Registrar during their visit to Tripura.",
+    a: "Yes. Many NRIs and professionals living outside Tripura or overseas own residential flats, family homesteads, or tea garden interests in Agartala, Dharmanagar, and Udaipur. NRIs can draft a full Indian Will online with our legal team, execute it before two witnesses abroad with consular notarization or apostille, or register it before the local Sub-Registrar during their visit to Tripura.",
   },
 ];
 
@@ -142,7 +142,7 @@ export default function TripuraLocationPage() {
         url: canonicalUrl,
         name: "Will Drafting in Tripura: Online Will Registration Guide",
         description:
-          "Draft a valid Will in Tripura. Expert guidance on TLR & LR Act rules, tribal area Sixth Schedule land rules, and SRO filing in.",
+          "Draft a valid Will in Tripura. Expert guidance on TLR & LR Act rules, tribal area Sixth Schedule land rules, and SRO registration in.",
         isPartOf: {
           "@type": "WebSite",
           "@id": "https://www.willdrafting.in/#website",
@@ -189,7 +189,7 @@ export default function TripuraLocationPage() {
         "@id": `${canonicalUrl}#legalservice`,
         name: "WillDrafting Tripura - Estate Planning & SRO Registration",
         description:
-          "Professional Will drafting, lawyer check, TLR & LR Act compliance, and SRO office help across Agartala, Udaipur.",
+          "Expert Will drafting, lawyer check, TLR & LR Act compliance, and SRO office help across Agartala, Udaipur.",
         url: canonicalUrl,
         image: imageUrl,
         email: "hello@willdrafting.in",
@@ -213,14 +213,14 @@ export default function TripuraLocationPage() {
           { "@type": "City", name: "Sabroom" },
           { "@type": "City", name: "Melaghar" },
         ],
-        priceRange: "₹1,990 - ₹9,990",
+        priceRange: "₹2,490 - ₹9,990",
         hasOfferCatalog: {
           "@type": "OfferCatalog",
           name: "Tripura Will Drafting & Registration Services",
           itemListElement: [
             {
               "@type": "Offer",
-              price: "1990",
+              price: "2490",
               priceCurrency: "INR",
               itemOffered: {
                 "@type": "Service",
@@ -260,13 +260,13 @@ export default function TripuraLocationPage() {
             "@type": "HowToStep",
             position: 1,
             name: "Compile Asset Inventory and Successors",
-            text: "List your Tripura real estate including Agartala city holdings, Nal/Lunga/Tilla land Khatians, and financial investments. Designate heirs and an executor.",
+            text: "List your Tripura real estate including Agartala city holdings, Nal/Lunga/Tilla land Khatians, and financial investments. Designate beneficiaries and an executor.",
           },
           {
             "@type": "HowToStep",
             position: 2,
             name: "Draft Customized Legal Clauses",
-            text: "Draft your Will using checked legal clauses compliant with the TLR & LR Act 1960, TTAADC protections, survivorship terms, and guardian appointments for minors.",
+            text: "Draft your Will using checked legal clauses compliant with the TLR & LR Act 1960, TTAADC safeguards, survivorship terms, and guardian appointments for minors.",
           },
           {
             "@type": "HowToStep",
@@ -278,7 +278,7 @@ export default function TripuraLocationPage() {
             "@type": "HowToStep",
             position: 4,
             name: "Schedule Sub-Registrar Office Visit",
-            text: "Prepare your form for your local SRO office in Agartala Sadar, Udaipur, Dharmanagar, or other district registries and pay nominal government Book III fees.",
+            text: "Prepare your application for your local SRO office in Agartala Sadar, Udaipur, Dharmanagar, or other district registries and pay small government Book III fees.",
           },
           {
             "@type": "HowToStep",

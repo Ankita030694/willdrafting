@@ -118,7 +118,7 @@ const ASSAM_SRO_HUBS = [
 const INITIAL_CHECKLIST = [
   {
     id: "item-1",
-    label: "Two Printed Copies of the Will Paper",
+    label: "Two Printed Copies of the Will Document",
     detail: "Printed on standard white A4 sheets. Under Indian law, non-judicial stamp paper is not required for a Will.",
     checked: true,
   },
@@ -131,13 +131,13 @@ const INITIAL_CHECKLIST = [
   {
     id: "item-3",
     label: "Two Independent Adult Witnesses with Aadhaar",
-    detail: "Must carry original photo IDs and must not be heirs receiving any asset or legacy under the Will.",
+    detail: "Must carry original photo IDs and must not be beneficiaries receiving any asset or legacy under the Will.",
     checked: true,
   },
   {
     id: "item-4",
-    label: "Doctor Sound Mind Note (MBBS / MD)",
-    detail: "Strongly advised for senior citizens aged 60+. Certifies Will mental capacity and voluntary lucidity.",
+    label: "Doctor Mental Fitness Certificate (MBBS / MD)",
+    detail: "Strongly advised for seniors aged 60+. Certifies Will mental capacity and voluntary lucidity.",
     checked: false,
   },
   {
@@ -148,14 +148,14 @@ const INITIAL_CHECKLIST = [
   },
   {
     id: "item-6",
-    label: "GMC Asset Tax Receipts & Filed Sale Deeds",
-    detail: "Copy of Guwahati City City Board tax assessment, GMDA approval records, or local city holdings.",
+    label: "GMC Property Tax Receipts & Registered Sale Deeds",
+    detail: "Copy of Guwahati Municipal Corporation tax assessment, GMDA approval records, or local city holdings.",
     checked: false,
   },
   {
     id: "item-7",
     label: "Dharitree Jamabandi & Chitha Extracts (For Farmland / Tea Estates)",
-    detail: "Recent computerized land records from the Dharitree portal for farm plots or tea garden lease papers.",
+    detail: "Recent digital land records from the Dharitree portal for farm plots or tea garden lease documents.",
     checked: false,
   },
 ];
@@ -252,7 +252,7 @@ export default function AssamLocationClient({ faqs }: Props) {
               </h1>
 
               <p className="text-base sm:text-lg text-slate-200 leading-relaxed font-normal max-w-2xl">
-                Draft a legally binding Will for your Guwahati apartments, family lands, upper Assam tea garden estates, and shop holdings. Get senior Gauhati High Court lawyer drafting, Assam Panjeeyan booking, and Section 31 doorstep signing.
+                Draft a legally binding Will for your Guwahati apartments, ancestral lands, upper Assam tea garden estates, and shop holdings. Get senior Gauhati High Court lawyer drafting, Assam Panjeeyan booking, and Section 31 doorstep signing.
               </p>
 
               <div className="pt-2 flex flex-col sm:flex-row items-stretch sm:items-center gap-4">
@@ -308,7 +308,7 @@ export default function AssamLocationClient({ faqs }: Props) {
               <div className="mt-3 flex items-center justify-between px-2 text-xs text-slate-300">
                 <span className="flex items-center gap-1.5 font-medium text-slate-300">
                   <Sparkles className="w-3.5 h-3.5 text-[#C65378]" />
-                  Assam Urban &amp; Tea Estate Estate Blueprint
+                  Assam Urban &amp; Tea Estate Succession Blueprint
                 </span>
                 <button
                   onClick={() => setShowHighResModal(true)}
@@ -353,7 +353,7 @@ export default function AssamLocationClient({ faqs }: Props) {
             {/* Stat 3 */}
             <div className="bg-white/70 sm:bg-transparent rounded-xl sm:rounded-none p-2.5 sm:p-3 border border-[#172228]/10 sm:border-0 md:border-l md:border-[#172228]/10 shadow-2xs sm:shadow-none flex flex-col items-center justify-center">
               <span className="block text-sm min-[390px]:text-base sm:text-xl lg:text-2xl font-extrabold text-[#172228] tracking-tight leading-tight whitespace-nowrap">
-                A Choice Probate
+                Optional Probate
               </span>
               <span className="text-[9px] min-[390px]:text-[10px] sm:text-xs font-bold uppercase tracking-wider text-[#55636D] mt-1 leading-tight">
                 Gauhati High Court Rule
@@ -501,20 +501,20 @@ export default function AssamLocationClient({ faqs }: Props) {
                   <div className="p-4 rounded-2xl bg-slate-50/70 border border-slate-100 space-y-1.5">
                     <div className="flex items-center gap-2 font-bold text-sm text-slate-900">
                       <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0" />
-                      <span>A Choice Filing</span>
+                      <span>Optional Filing</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Will filing is a choice under Section 18(e) of the Filing Act, 1908. A Will written on plain paper before two witnesses is valid. However, Book III filing on the Assam Panjeeyan portal provides permanent legal proof against family fights.
+                      Will registration is optional under Section 18(e) of the Registration Act, 1908. A Will written on plain paper before two witnesses is valid. However, Book III filing on the Assam Panjeeyan portal provides permanent legal proof against family fights.
                     </p>
                   </div>
 
                   <div className="p-4 rounded-2xl bg-slate-50/70 border border-slate-100 space-y-1.5">
                     <div className="flex items-center gap-2 font-bold text-sm text-slate-900">
                       <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0" />
-                      <span>Probate Non-Needed</span>
+                      <span>Probate Non-Compulsory</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Assam is outside the historical presidency towns. Under Section 213 of the Indian Succession Act, Gauhati High Court confirms court probate is a choice for Hindu, Muslim, Buddhist, Sikh, and Jain Wills, saving families years of court steps.
+                      Assam is outside the historical presidency towns. Gauhati High Court confirms court probate is optional for Hindu, Muslim, Buddhist, Sikh, and Jain Wills, saving families years of court processes.
                     </p>
                   </div>
 
@@ -524,17 +524,17 @@ export default function AssamLocationClient({ faqs }: Props) {
                       <span>Zero Assam Stamp Duty</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Wills do not require expensive stamp paper in Assam under the Indian Stamp Act. You only pay a flat nominal filing fee of ₹100 plus standard computer scanning charges at your local SRO office.
+                      Wills do not require expensive stamp paper in Assam under the Indian Stamp Act. You only pay a flat nominal filing fee of ₹100 plus standard computer scanning charges at your jurisdictional SRO office.
                     </p>
                   </div>
 
                   <div className="p-4 rounded-2xl bg-slate-50/70 border border-slate-100 space-y-1.5">
                     <div className="flex items-center gap-2 font-bold text-sm text-slate-900">
                       <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0" />
-                      <span>Dharitree &amp; GMC Name Change</span>
+                      <span>Dharitree &amp; GMC Mutation</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      A filed Will expedites online revenue name change on Assam Dharitree (ILRMS) through the Circle Office, while making sure smooth asset tax transfer with the Guwahati City City Board (GMC) and urban local bodies.
+                      A registered Will speeds up online revenue mutation on Assam Dharitree (ILRMS) through the Circle Office, while ensuring smooth property tax transfer with the Guwahati Municipal Corporation (GMC) and urban local bodies.
                     </p>
                   </div>
                 </div>
@@ -550,13 +550,13 @@ export default function AssamLocationClient({ faqs }: Props) {
                 </div>
                 {/* H2: Exactly 55 characters */}
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  1. Legal Framework: Will Drafting &amp; Estate in Assam
+                  1. Legal Framework: Will Drafting &amp; Succession in Assam
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Will estate across Assam is governed by the <strong>Indian Succession Act, 1925</strong>, the <strong>Filing Act, 1908</strong>, and the <strong>Assam Land and Revenue Regulation, 1886</strong>. Every adult of sound mind has the legal right to dispose of their self-acquired real estate, tea garden rights, farm land, and financial savings.
+                  Testamentary succession across Assam is governed by the <strong>Indian Succession Act, 1925</strong>, the <strong>Registration Act, 1908</strong>, and the <strong>Assam Land and Revenue Regulation, 1886</strong>. Every adult of sound mind has the legal right to dispose of their self-acquired real estate, tea garden rights, farm land, and financial savings.
                 </p>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Assam presents unique asset configurations. Families often possess high-value home flats in Guwahati, shop shops along GS Road or MG Road, family farm homesteads (Bari and Bosti land), or partnership shares in Upper Assam tea gardens. A carefully drafted Will eliminates office hurdles during revenue name change and keeps family wealth unified.
+                  Assam presents unique asset configurations. Families often possess high-value flats in Guwahati, commercial shops along GS Road or MG Road, ancestral farm homesteads (Bari and Bosti land), or partnership shares in Upper Assam tea gardens. A carefully drafted Will ends office hurdles during revenue mutation and keeps family wealth unified.
                 </p>
               </div>
 
@@ -577,7 +577,7 @@ export default function AssamLocationClient({ faqs }: Props) {
                   </span>
                   <h3 className="font-bold text-sm text-slate-900">Free Consent</h3>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    Signed voluntarily without undue influence, fraudulent inducement, or family pressure (Section 61).
+                    Signed by choice without undue influence, fraudulent inducement, or family pressure (Section 61).
                   </p>
                 </div>
 
@@ -595,9 +595,9 @@ export default function AssamLocationClient({ faqs }: Props) {
                   <span className="w-8 h-8 rounded-xl bg-rose-50 text-[#C65378] flex items-center justify-center font-bold text-sm">
                     <ShieldCheck className="w-4 h-4" />
                   </span>
-                  <h3 className="font-bold text-sm text-slate-900">Non-Heir</h3>
+                  <h3 className="font-bold text-sm text-slate-900">Non-Beneficiary</h3>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    Witnesses and their spouses must not receive any legacy or asset under the Will (Section 67).
+                    Witnesses and their spouses must not receive any legacy or property under the Will (Section 67).
                   </p>
                 </div>
               </div>
@@ -612,13 +612,13 @@ export default function AssamLocationClient({ faqs }: Props) {
                 </div>
                 {/* H2: Exactly 53 characters */}
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  2. Filing Status: Needed vs A Choice in Assam
+                  2. Filing Status: Mandatory vs Optional in Assam
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Under Section 18(e) of the Filing Act, 1908, the filing of a Will Will is strictly <strong>a choice</strong>. An plain Will signed on standard white paper before two independent witnesses is legally enforceable and admissible in judicial proceedings.
+                  Under Section 18(e) of the Registration Act, 1908, the registration of a Will is strictly <strong>optional</strong>. An unregistered Will signed on standard white paper before two independent witnesses is legally enforceable and admissible in judicial proceedings.
                 </p>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  However, with rising asset values across Guwahati, Silchar, and Dibrugarh, filing before the SRO is strongly recommended. Placing your Will in Book III government custody establishes strong proof presumption under the Indian Evidence Act, preventing spurious split lawsuits and delays in Dharitree land name change.
+                  However, with rising property values across Guwahati, Silchar, and Dibrugarh, filing before the SRO is strongly recommended. Placing your Will in Book III government custody establishes strong legal presumption under the Indian Evidence Act, preventing spurious partition lawsuits and delays in Dharitree land mutation.
                 </p>
               </div>
 
@@ -627,9 +627,9 @@ export default function AssamLocationClient({ faqs }: Props) {
                 <table className="w-full text-left border-collapse text-xs sm:text-sm">
                   <thead>
                     <tr className="bg-slate-100/80 border-b border-slate-200 text-slate-800">
-                      <th className="p-4 font-bold">Estate Parameter</th>
-                      <th className="p-4 font-bold text-rose-900 bg-rose-50/60">Filed Will (Assam SRO)</th>
-                      <th className="p-4 font-bold text-slate-800 bg-slate-50/60">Plain Will (Plain Paper)</th>
+                      <th className="p-4 font-bold">Succession Parameter</th>
+                      <th className="p-4 font-bold text-rose-900 bg-rose-50/60">Registered Will (Assam SRO)</th>
+                      <th className="p-4 font-bold text-slate-800 bg-slate-50/60">Unregistered Will (Plain Paper)</th>
                     </tr>
                   </thead>
                   <tbody className="divide-y divide-slate-100 text-slate-700">
@@ -644,19 +644,19 @@ export default function AssamLocationClient({ faqs }: Props) {
                       <td className="p-4 bg-slate-50/20">Vulnerable to allegations of fraud, forgery, or coercion</td>
                     </tr>
                     <tr>
-                      <td className="p-4 font-semibold">Dharitree Land Name Change</td>
-                      <td className="p-4 bg-rose-50/20">Circle Officer grants prompt Jamabandi name change</td>
+                      <td className="p-4 font-semibold">Dharitree Land Mutation</td>
+                      <td className="p-4 bg-rose-50/20">Circle Officer grants prompt Jamabandi mutation</td>
                       <td className="p-4 bg-slate-50/20">Fights and objections often stall Circle Office orders</td>
                     </tr>
                     <tr>
-                      <td className="p-4 font-semibold">GMC City Name Change</td>
+                      <td className="p-4 font-semibold">GMC City Mutation</td>
                       <td className="p-4 bg-rose-50/20">Swift transfer of city tax assessment holdings</td>
-                      <td className="p-4 bg-slate-50/20">Demands multiple family sworn notes and indemnity bonds</td>
+                      <td className="p-4 bg-slate-50/20">Demands multiple family affidavits and indemnity bonds</td>
                     </tr>
                     <tr>
                       <td className="p-4 font-semibold">Tea Estate &amp; Business Transfer</td>
-                      <td className="p-4 bg-rose-50/20">Accepted by Tea Board, ROC, and shop banks</td>
-                      <td className="p-4 bg-slate-50/20">Institutions often mandate court estate papers</td>
+                      <td className="p-4 bg-rose-50/20">Accepted by Tea Board, ROC, and commercial banks</td>
+                      <td className="p-4 bg-slate-50/20">Institutions often mandate court succession certificates</td>
                     </tr>
                     <tr>
                       <td className="p-4 font-semibold">Legal Filing Cost</td>
@@ -680,39 +680,39 @@ export default function AssamLocationClient({ faqs }: Props) {
                   3. Gauhati High Court Probate Rules: Assam Jurisprudence
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  A common point of confusion among asset owners in Assam is whether getting probate from the Gauhati High Court or District Judge is needed. Under settled Indian succession law, the answer is <strong>no</strong>.
+                  A common point of confusion among property owners in Assam is whether getting probate from the Gauhati High Court or District Judge is compulsory. Under settled Indian succession law, the answer is <strong>no</strong>.
                 </p>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Under Section 213 read with Section 57(a) and 57(b) of the Indian Succession Act, 1925, probate is needed only for Wills signed within or concerning assets located inside the historical presidency towns of Mumbai, Kolkata, and Chennai. The entire state of Assam lies outside presidency town areas.
+                  Probate is no longer mandatory anywhere in India. The Repealing and Amending Act, 2025 removed Section 213, the old rule for Mumbai, Kolkata, and Chennai.
                 </p>
               </div>
 
               <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                 <div className="bg-white rounded-3xl border border-slate-200/90 p-6 shadow-xs space-y-3">
                   <span className="px-3 py-1 rounded-full bg-emerald-100 text-emerald-800 text-xs font-extrabold uppercase">
-                    Settled Law: Non-Needed
+                    Settled Law: Non-Compulsory
                   </span>
                   <h3 className="font-bold text-base text-slate-900">
                     Gauhati High Court Precedents
                   </h3>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                    The Gauhati High Court has consistently held that getting probate is non-needed for Hindu, Buddhist, Sikh, Jain, and Muslim Will makers in Assam. A filed Will is fully operational for Dharitree revenue name change, GMC asset tax transfer, and banking transmissions without judicial delays.
+                    The Gauhati High Court has consistently held that getting probate is non-mandatory for Hindu, Buddhist, Sikh, Jain, and Muslim Will makers in Assam. A registered Will is fully operational for Dharitree revenue mutation, GMC property tax transfer, and banking transmissions without judicial delays.
                   </p>
                   <div className="pt-2 text-xs text-slate-500 flex items-center gap-1.5">
                     <Check className="w-3.5 h-3.5 text-emerald-600" />
-                    <span>Enables immediate asset transfer without High Court delays</span>
+                    <span>Enables immediate asset transmission without High Court delays</span>
                   </div>
                 </div>
 
                 <div className="bg-white rounded-3xl border border-rose-200 p-6 shadow-xs space-y-3 bg-rose-50/30">
                   <span className="px-3 py-1 rounded-full bg-rose-100 text-[#C65378] text-xs font-extrabold uppercase">
-                    Voluntary Filings: High-Value Fights
+                    Voluntary Filings: High-Value Disputes
                   </span>
                   <h3 className="font-bold text-base text-slate-900">
                     When is Probate Filed in Assam District Courts?
                   </h3>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                    An executor may voluntarily file for probate or letters of management before the District Judge in Kamrup, Dibrugarh, or Cachar only if estranged relatives fight the Will maker&apos;s mental capacity or file contested split suits. A court probate order operates as a strong judgment <em>in rem</em>.
+                    An executor may voluntarily file for probate or letters of administration before the District Judge in Kamrup, Dibrugarh, or Cachar only if estranged relatives fight the Will maker&apos;s mental capacity or file contested partition suits. A court probate order operates as a strong judgment <em>in rem</em>.
                   </p>
                   <div className="pt-2 text-xs text-slate-500 flex items-center gap-1.5">
                     <AlertTriangle className="w-3.5 h-3.5 text-[#C65378]" />
@@ -734,7 +734,7 @@ export default function AssamLocationClient({ faqs }: Props) {
                   4. Assam SRO Hubs: Panjeeyan Filing Directory
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Assam manages filing through designated SRO Offices under the Directorate of Filing, Government of Assam. Using the <strong>Assam Panjeeyan portal (panjeeyan.assam.gov.in)</strong>, Will makers can schedule filing slots at the registry office where they permanently reside or where any part of their asset is situated.
+                  Assam manages filing through designated SRO Offices under the Directorate of Registration, Government of Assam. Using the <strong>Assam Panjeeyan portal (panjeeyan.assam.gov.in)</strong>, Will makers can schedule filing slots at the registry office where they permanently reside or where any part of their property is situated.
                 </p>
               </div>
 
@@ -806,7 +806,7 @@ export default function AssamLocationClient({ faqs }: Props) {
                       <p className="text-slate-600">{activeHubData.timings}</p>
                     </div>
                     <div className="md:col-span-2 space-y-1">
-                      <span className="font-bold text-slate-900 block">Key Localities in Area:</span>
+                      <span className="font-bold text-slate-900 block">Key Areas in Jurisdiction:</span>
                       <p className="text-slate-600 leading-relaxed">{activeHubData.areas}</p>
                     </div>
                   </div>
@@ -839,7 +839,7 @@ export default function AssamLocationClient({ faqs }: Props) {
                   5. Regional Cities: City-Wise Will Drafting in Assam
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Estate assets in Assam span modern high-rise apartments in Guwahati, colonial bungalows and tea estates in Dibrugarh and Jorhat, shop hubs in Silchar and Tinsukia, and expansive farm lands across central and lower Assam. Our estate lawyers deliver customized legal drafting, Assam Panjeeyan slot booking, and SRO accompaniment across all key regional cities:
+                  Estate assets in Assam span modern high-rise apartments in Guwahati, colonial bungalows and tea estates in Dibrugarh and Jorhat, shop hubs in Silchar and Tinsukia, and expansive farm lands across central and lower Assam. Our estate lawyers deliver custom legal drafting, Assam Panjeeyan slot booking, and SRO support across all key regional cities:
                 </p>
               </div>
 
@@ -869,7 +869,7 @@ export default function AssamLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Specialized <strong>Will drafting services in Guwahati</strong> and Dispur for luxury apartments, duplex homes, and prime shop plots along GS Road. Streamlines GMC city asset tax transfer, bank locker estate, and mutual fund transmissions to protect your successors from fight.
+                      Expert <strong>Will drafting services in Guwahati</strong> and Dispur for luxury apartments, duplex homes, and prime shop plots along GS Road. Streamlines GMC city property tax transfer, bank locker succession, and mutual fund transmissions to protect your successors from fight.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -878,7 +878,7 @@ export default function AssamLocationClient({ faqs }: Props) {
                         <span>SRO Hubs: Panbazar &amp; Dispur Supermarket</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Panjeeyan booking, lawyer physical attendance, and Section 31 doorstep signing for elderly citizens across Kamrup Metro.
+                        Panjeeyan booking, lawyer physical attendance, and Section 31 doorstep signing for older people across Kamrup Metro.
                       </p>
                     </div>
                   </div>
@@ -922,7 +922,7 @@ export default function AssamLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Customized <strong>Will drafting services in Dibrugarh</strong> for tea plantation owners, petroleum sector executives, and Brahmaputra riverfront asset holders. Formulates clear clauses for tea estate leaseholds, corporate shareholdings, and farm Dharitree name change.
+                      Custom <strong>Will drafting services in Dibrugarh</strong> for tea plantation owners, petroleum sector executives, and Brahmaputra riverfront property holders. Formulates clear clauses for tea estate leaseholds, corporate shareholdings, and farm Dharitree mutation.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -931,7 +931,7 @@ export default function AssamLocationClient({ faqs }: Props) {
                         <span>SRO Hub: DC Office Compound, Kadamoni</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Tea estate estate structuring, doctor capacity certification, and Book III Panjeeyan filing.
+                        Tea estate succession structuring, doctor capacity certification, and Book III Panjeeyan filing.
                       </p>
                     </div>
                   </div>
@@ -975,7 +975,7 @@ export default function AssamLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Full <strong>Will drafting services in Silchar</strong> and across Cachar district for family businesses, shop markets, and home houses. Codifies clear split among sons and daughters, bank nominations, and city holding updates.
+                      Full <strong>Will drafting services in Silchar</strong> and across Cachar district for family businesses, shop markets, and houses. Codifies clear split among sons and daughters, bank nominations, and city holding updates.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -984,7 +984,7 @@ export default function AssamLocationClient({ faqs }: Props) {
                         <span>SRO Hub: District Registry Office, Club Road</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Assam Panjeeyan portal slot scheduling, independent witness witness signing, and doorstep check for seniors.
+                        Assam Panjeeyan portal slot booking, independent witness attestation, and doorstep check for seniors.
                       </p>
                     </div>
                   </div>
@@ -1028,7 +1028,7 @@ export default function AssamLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Dedicated <strong>Will drafting services in Jorhat</strong> for heritage tea bungalows, farm farmland, and urban home assets. Ensures Will bequests respect ceiling limits under the Assam Fixation of Ceiling on Land Holdings Act.
+                      Dedicated <strong>Will drafting services in Jorhat</strong> for heritage tea bungalows, farmland, and urban home properties. Ensures Will bequests respect ceiling limits under the Assam Fixation of Ceiling on Land Holdings Act.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1037,7 +1037,7 @@ export default function AssamLocationClient({ faqs }: Props) {
                         <span>SRO Hub: Gar-Ali Road, Near Court Field</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Dharitree Jamabandi name change compliance, tea garden asset inventory, and Section 31 home signing.
+                        Dharitree Jamabandi mutation compliance, tea garden asset inventory, and Section 31 home signing.
                       </p>
                     </div>
                   </div>
@@ -1081,7 +1081,7 @@ export default function AssamLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Specialized <strong>Will drafting services in Tezpur</strong> for defence veterans, medical professionals, and family landholders. Clarifies defence pension gratuities, bank deposits, and North Bank farm land inheritances without legal conflicts.
+                      Expert <strong>Will drafting services in Tezpur</strong> for defence veterans, medical professionals, and ancestral landholders. Clarifies defence pension gratuities, bank deposits, and North Bank farm land inheritances without legal conflicts.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1090,7 +1090,7 @@ export default function AssamLocationClient({ faqs }: Props) {
                         <span>SRO Hub: Sonitpur DC Office Compound, Tezpur</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Assam Panjeeyan slot coordination, senior citizen doorstep filing, and certified copy delivery.
+                        Assam Panjeeyan slot support, senior citizen doorstep filing, and certified copy delivery.
                       </p>
                     </div>
                   </div>
@@ -1134,7 +1134,7 @@ export default function AssamLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Expert <strong>Will drafting services in Nagaon</strong> for farm estates, rubber plantations, and shop trading establishments. Establishes legal certainty for family land shares and smooth Circle Office field name change under the 1886 Regulation.
+                      Expert <strong>Will drafting services in Nagaon</strong> for farm estates, rubber plantations, and shop trading establishments. Establishes legal certainty for ancestral land shares and smooth Circle Office field mutation under the 1886 Regulation.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1187,7 +1187,7 @@ export default function AssamLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Customized <strong>Will drafting services in Tinsukia</strong> for wholesale traders, timber enterprises, and tea business owners. Structures estate across shop shops, warehouse inventory, business partnerships, and home bungalows.
+                      Custom <strong>Will drafting services in Tinsukia</strong> for wholesale traders, timber enterprises, and tea business owners. Structures succession across commercial shops, warehouse inventory, business partnerships, and bungalows.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1196,7 +1196,7 @@ export default function AssamLocationClient({ faqs }: Props) {
                         <span>SRO Hub: District Registry Office, Tinsukia</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Business asset estate, Panjeeyan electronic booking, and lawyer legal representation.
+                        Business asset succession, Panjeeyan electronic booking, and lawyer legal representation.
                       </p>
                     </div>
                   </div>
@@ -1221,7 +1221,7 @@ export default function AssamLocationClient({ faqs }: Props) {
                     <div className="flex items-center justify-between gap-2">
                       <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-rose-50 text-[#C65378] border border-rose-100">
                         <Factory className="w-3.5 h-3.5" />
-                        Plant &amp; Refinery Belt
+                        Industrial &amp; Refinery Belt
                       </span>
                       <span className="text-[11px] font-semibold text-slate-500 bg-slate-100 px-2.5 py-1 rounded-lg">
                         SRO Bongaigaon Sadar
@@ -1240,7 +1240,7 @@ export default function AssamLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Full <strong>Will drafting services in Bongaigaon</strong> for refinery professionals, railway employees, and home homeowners. Provides airtight legal protection for pensions, gratuity distributions, company shares, and family assets.
+                      Full <strong>Will drafting services in Bongaigaon</strong> for refinery professionals, railway employees, and home homeowners. Provides airtight legal protection for pensions, gratuity distributions, company shares, and family properties.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1282,7 +1282,7 @@ export default function AssamLocationClient({ faqs }: Props) {
                   6. Step-by-Step SOP: Drafting to Filing in Assam
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Follow this checked 5-stage legal standard operating step to create, execute, and register your Will before the SRO in Assam:
+                  Follow this checked 5-stage legal standard operating process to create, execute, and register your Will before the SRO in Assam:
                 </p>
               </div>
 
@@ -1310,7 +1310,7 @@ export default function AssamLocationClient({ faqs }: Props) {
                       Lawyer Drafting
                     </h3>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Draft customized legal clauses covering revocation of prior wills, survivorship, executor powers, and minor guardianships.
+                      Draft custom legal clauses covering revocation of prior wills, survivorship, executor powers, and minor guardianships.
                     </p>
                   </div>
                 </div>
@@ -1324,7 +1324,7 @@ export default function AssamLocationClient({ faqs }: Props) {
                       Valid Signing
                     </h3>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Print on standard white A4 sheets and sign each page in the physical presence of two independent non-heir witnesses.
+                      Print on standard white A4 sheets and sign each page in the physical presence of two independent non-beneficiary witnesses.
                     </p>
                   </div>
                 </div>
@@ -1352,7 +1352,7 @@ export default function AssamLocationClient({ faqs }: Props) {
                       SRO Biometrics
                     </h3>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Visit your Assam SRO office with witnesses for verbal witness signing, photo capture, and biometric thumbprint to seal Book III entry.
+                      Visit your Assam SRO office with witnesses for verbal attestation, photo capture, and biometric thumbprint to seal Book III entry.
                     </p>
                   </div>
                 </div>
@@ -1368,31 +1368,31 @@ export default function AssamLocationClient({ faqs }: Props) {
                 </div>
                 {/* H2: Exactly 51 characters */}
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  7. Section 31 Doorstep SRO Filing for Seniors
+                  7. Section 31 Doorstep SRO Registration for Seniors
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  For elderly, unwell, or bedridden citizens residing in Guwahati, Dibrugarh, Silchar, or remote tea estates, traveling to the SRO office can be physically demanding. Under <strong>Section 31 of the Filing Act, 1908</strong>, the SRO possesses legal office to attend a private residence or hospital to register a Will.
+                  For elderly, unwell, or bedridden citizens residing in Guwahati, Dibrugarh, Silchar, or remote tea estates, traveling to the SRO office can be physically demanding. Under <strong>Section 31 of the Registration Act, 1908</strong>, the SRO possesses legal power to attend a private home or hospital to register a Will.
                 </p>
               </div>
 
               <div className="bg-white rounded-3xl border border-slate-200/90 p-6 md:p-8 shadow-xs space-y-4">
                 <h3 className="font-bold text-base text-slate-900">
-                  How Doorstep SRO Filing Operates Across Assam:
+                  How Doorstep SRO Registration Operates Across Assam:
                 </h3>
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs sm:text-sm text-slate-700">
                   <div className="flex items-start gap-3 p-4 rounded-2xl bg-slate-50 border border-slate-100">
                     <CheckCircle2 className="w-5 h-5 text-emerald-600 shrink-0 mt-0.5" />
                     <div>
-                      <strong className="text-slate-900 block">Doctor Medical Paper</strong>
-                      <span className="text-slate-600">A filed MBBS or MD doctor certifies that the senior citizen is of sound mind but medically advised against traveling.</span>
+                      <strong className="text-slate-900 block">Doctor Medical Certificate</strong>
+                      <span className="text-slate-600">A registered MBBS or MD doctor certifies that the senior citizen is of sound mind but medically advised against traveling.</span>
                     </div>
                   </div>
 
                   <div className="flex items-start gap-3 p-4 rounded-2xl bg-slate-50 border border-slate-100">
                     <CheckCircle2 className="w-5 h-5 text-emerald-600 shrink-0 mt-0.5" />
                     <div>
-                      <strong className="text-slate-900 block">Commission Form</strong>
-                      <span className="text-slate-600">Our legal team drafts and submits the formal Section 31 special commission petition before the local Assam SRO.</span>
+                      <strong className="text-slate-900 block">Commission Application</strong>
+                      <span className="text-slate-600">Our legal team drafts and submits the formal Section 31 special commission petition before the jurisdictional Assam SRO.</span>
                     </div>
                   </div>
 
@@ -1424,10 +1424,10 @@ export default function AssamLocationClient({ faqs }: Props) {
                 </div>
                 {/* H2: Exactly 52 characters */}
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  8. Paper Checklist for Assam SRO Offices
+                  8. Document Checklist for Assam SRO Offices
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Prepare your papers before scheduling your SRO appointment. You have organized <strong>{checkedCount} of {checklist.length}</strong> required papers:
+                  Prepare your documentation before booking your SRO appointment. You have organized <strong>{checkedCount} of {checklist.length}</strong> required documents:
                 </p>
               </div>
 
@@ -1478,7 +1478,7 @@ export default function AssamLocationClient({ faqs }: Props) {
                   9. Assam Asset Classes: Tea Estates, Land &amp; GMC Flats
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Estate steps in Assam depend directly on asset categorization, land revenue tenures, and urban city offices:
+                  Succession processes in Assam depend directly on property categorization, land revenue tenures, and city offices:
                 </p>
               </div>
 
@@ -1491,7 +1491,7 @@ export default function AssamLocationClient({ faqs }: Props) {
                     GMC Flats &amp; Society Apartments
                   </h3>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                    For home apartments and houses across Guwahati and city towns, the filed Will guides the Guwahati City City Board (GMC) to update the asset tax assessment holding smoothly without demands for costly civil court estate decrees.
+                    For apartments and houses across Guwahati and city towns, the registered Will guides the Guwahati Municipal Corporation (GMC) to update the property tax assessment holding smoothly without demands for costly civil court succession decrees.
                   </p>
                 </div>
 
@@ -1503,7 +1503,7 @@ export default function AssamLocationClient({ faqs }: Props) {
                     Tea Plantations &amp; Dharitree Land
                   </h3>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                    Tea gardens and farm holdings in Dibrugarh, Jorhat, or Nagaon require precise legal drafting. Will clauses must comply with the Assam Fixation of Ceiling on Land Holdings Act and Chapter X tribal belt protections before Circle Office name change.
+                    Tea gardens and farm holdings in Dibrugarh, Jorhat, or Nagaon require precise legal drafting. Will clauses must comply with the Assam Fixation of Ceiling on Land Holdings Act and Chapter X tribal belt protections before Circle Office mutation.
                   </p>
                 </div>
 
@@ -1515,7 +1515,7 @@ export default function AssamLocationClient({ faqs }: Props) {
                     Trade Enterprises &amp; MSMEs
                   </h3>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                    Shop trading firms in Fancy Bazar or Tinsukia require explicit Will bequeathal of partnership capital, trade licenses, private limited company shares, and shop bank credit facilities to prevent operational deadlock.
+                    Shop trading firms in Fancy Bazar or Tinsukia require explicit Will bequeathal of partnership capital, trade licenses, private limited company shares, and commercial bank credit facilities to prevent operational deadlock.
                   </p>
                 </div>
               </div>
@@ -1533,7 +1533,7 @@ export default function AssamLocationClient({ faqs }: Props) {
                   10. Official Panjeeyan Filing Fees &amp; Stamp Duty
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Unlike shop asset sale deeds or gift transfers that attract high ad-valorem stamp duty in Assam, Will Wills are completely exempt from stamp duty. Government filing charges in Assam are purely nominal:
+                  Unlike commercial property sale deeds or gift transfers that attract high ad-valorem stamp duty in Assam, Wills are fully exempt from stamp duty. Government filing charges in Assam are purely nominal:
                 </p>
               </div>
 
@@ -1543,13 +1543,13 @@ export default function AssamLocationClient({ faqs }: Props) {
                     <tr className="bg-slate-100/80 border-b border-slate-200 text-slate-800">
                       <th className="p-4 font-bold">Fee Component</th>
                       <th className="p-4 font-bold">Legal Amount</th>
-                      <th className="p-4 font-bold">Remittance Office</th>
+                      <th className="p-4 font-bold">Remittance Authority</th>
                     </tr>
                   </thead>
                   <tbody className="divide-y divide-slate-100 text-slate-700">
                     <tr>
                       <td className="p-4 font-semibold">Assam Stamp Duty on Will</td>
-                      <td className="p-4 text-emerald-700 font-bold">₹0 (Completely Exempt under Indian Stamp Act)</td>
+                      <td className="p-4 text-emerald-700 font-bold">₹0 (Fully Exempt under Indian Stamp Act)</td>
                       <td className="p-4">Government of Assam</td>
                     </tr>
                     <tr>
@@ -1577,14 +1577,14 @@ export default function AssamLocationClient({ faqs }: Props) {
               <div className="space-y-2">
                 <div className="flex items-center gap-2 text-xs font-black uppercase tracking-wider text-[#C65378]">
                   <Award className="w-4 h-4 text-[#C65378]" />
-                  <span>TRANSPARENT PLANS</span>
+                  <span>CLEAR PLANS</span>
                 </div>
                 {/* H2: Exactly 50 characters */}
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
                   11. Transparent Will Packages &amp; Legal Fees in Assam
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Choose the legal help package tailored to your family&apos;s estate planning and asset portfolio in Assam:
+                  Choose the legal help package tailored to your family&apos;s estate planning and property portfolio in Assam:
                 </p>
               </div>
 
@@ -1599,10 +1599,10 @@ export default function AssamLocationClient({ faqs }: Props) {
                       Online Will Drafting
                     </h3>
                     <div className="text-3xl font-black text-slate-900">
-                      ₹1,990
+                      ₹2,490
                     </div>
                     <p className="text-xs text-slate-600">
-                      Ideal for single homeowners with GMC flats, bank accounts, and demat investments.
+                      Ideal for individual homeowners with GMC flats, bank accounts, and demat investments.
                     </p>
                     <ul className="space-y-2.5 text-xs text-slate-700 pt-3 border-t border-slate-100">
                       <li className="flex items-center gap-2">
@@ -1638,7 +1638,7 @@ export default function AssamLocationClient({ faqs }: Props) {
                       Full
                     </span>
                     <h3 className="font-extrabold text-xl text-slate-900">
-                      Lawyer Talk
+                      Lawyer Consultation
                     </h3>
                     <div className="text-3xl font-black text-slate-900">
                       ₹4,990
@@ -1680,13 +1680,13 @@ export default function AssamLocationClient({ faqs }: Props) {
                       Doorstep SRO
                     </span>
                     <h3 className="font-extrabold text-xl text-slate-900">
-                      Complete SRO Filing
+                      Complete SRO Registration
                     </h3>
                     <div className="text-3xl font-black text-slate-900">
                       ₹9,990
                     </div>
                     <p className="text-xs text-slate-600">
-                      End-to-end filing coordination across any Assam SRO office or home visit.
+                      End-to-end filing support across any Assam SRO office or home visit.
                     </p>
                     <ul className="space-y-2.5 text-xs text-slate-700 pt-3 border-t border-slate-100">
                       <li className="flex items-center gap-2">
@@ -1699,7 +1699,7 @@ export default function AssamLocationClient({ faqs }: Props) {
                       </li>
                       <li className="flex items-center gap-2">
                         <Check className="w-4 h-4 text-emerald-600 shrink-0" />
-                        <span>Section 31 doorstep visit coordination</span>
+                        <span>Section 31 doorstep visit support</span>
                       </li>
                       <li className="flex items-center gap-2">
                         <Check className="w-4 h-4 text-emerald-600 shrink-0" />
@@ -1722,14 +1722,14 @@ export default function AssamLocationClient({ faqs }: Props) {
               <div className="space-y-2">
                 <div className="flex items-center gap-2 text-xs font-black uppercase tracking-wider text-[#C65378]">
                   <HelpCircle className="w-4 h-4 text-[#C65378]" />
-                  <span>FREQUENTLY ASKED QUESTIONS</span>
+                  <span>OFTEN ASKED QUESTIONS</span>
                 </div>
                 {/* H2: Exactly 53 characters */}
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
                   12. Frequently Asked Questions: Will Drafting in Assam
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Clear, authoritative answers to common legal questions regarding Will drafting and asset filing in Assam:
+                  Clear, trusted answers to common legal questions about Will drafting and property filing in Assam:
                 </p>
               </div>
 
@@ -1775,7 +1775,7 @@ export default function AssamLocationClient({ faqs }: Props) {
                   13. Legal Citations &amp; Assam Government Portals
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Our drafting protocols comply strictly with codified Indian succession statutes and Assam state filing systems:
+                  Our drafting steps comply strictly with codified Indian succession statutes and Assam state filing systems:
                 </p>
               </div>
 
@@ -1785,16 +1785,16 @@ export default function AssamLocationClient({ faqs }: Props) {
                     Indian Succession Act 1925
                   </span>
                   <p className="text-xs text-slate-600">
-                    Sections 59, 61, 63, and Section 213 (Non-Presidency Town Probate Exemption).
+                    Sections 59, 61, and 63. Section 213, the old probate rule, was removed in December 2025.
                   </p>
                 </div>
 
                 <div className="bg-white rounded-2xl border border-slate-200/80 p-5 space-y-1.5 shadow-xs">
                   <span className="font-bold text-xs text-slate-900 block">
-                    Filing Act 1908
+                    Registration Act 1908
                   </span>
                   <p className="text-xs text-slate-600">
-                    Section 18(e) (A Choice Filing) and Section 31 (Special Commission Home Visit).
+                    Section 18(e) (Optional Filing) and Section 31 (Special Commission Home Visit).
                   </p>
                 </div>
 
@@ -1803,7 +1803,7 @@ export default function AssamLocationClient({ faqs }: Props) {
                     Assam Land &amp; Revenue Regulation
                   </span>
                   <p className="text-xs text-slate-600">
-                    Regulation 1 of 1886 and Dharitree portal rules for field and office name change.
+                    Regulation 1 of 1886 and Dharitree portal rules for field and office mutation.
                   </p>
                 </div>
 
@@ -1821,10 +1821,10 @@ export default function AssamLocationClient({ faqs }: Props) {
             {/* BOTTOM CONVERSION CTA BANNER */}
             <section className="rounded-3xl bg-gradient-to-br from-[#172228] to-[#212F35] text-white p-8 sm:p-12 text-center space-y-5 shadow-xl">
               <h3 className="text-2xl sm:text-3xl md:text-4xl font-extrabold text-white">
-                Protect Your Assam Assets &amp; Family Legacy
+                Protect Your Assam Properties &amp; Family Legacy
               </h3>
               <p className="text-sm sm:text-base text-slate-200 max-w-2xl mx-auto leading-relaxed">
-                Do not leave your hard-earned Assam flats, tea garden shares, or family farmlands to office gridlock. Draft a legally binding Will online today or consult our senior Gauhati High Court lawyers.
+                Do not leave your hard-earned Assam flats, tea garden shares, or ancestral farmlands to office gridlock. Draft a legally binding Will online today or consult our senior Gauhati High Court lawyers.
               </p>
               <div className="pt-3 flex flex-col sm:flex-row items-center justify-center gap-4">
                 <a
@@ -1838,7 +1838,7 @@ export default function AssamLocationClient({ faqs }: Props) {
                   href="/contact"
                   className="w-full sm:w-auto px-6 py-3.5 rounded-full bg-white/10 text-white font-bold text-sm sm:text-base hover:bg-white/20 transition-all border border-white/20"
                 >
-                  Book Lawyer Talk
+                  Book Lawyer Consultation
                 </a>
               </div>
             </section>
@@ -1884,7 +1884,7 @@ export default function AssamLocationClient({ faqs }: Props) {
           >
             <div className="flex items-center justify-between pb-3 border-b border-slate-200">
               <span className="font-bold text-sm text-slate-900">
-                Visual Blueprint: Assam Will Drafting &amp; Asset Estate Framework
+                Visual Blueprint: Assam Will Drafting &amp; Property Succession Framework
               </span>
               <button
                 onClick={() => setShowHighResModal(false)}
@@ -1903,7 +1903,7 @@ export default function AssamLocationClient({ faqs }: Props) {
               />
             </div>
             <div className="pt-3 flex items-center justify-between text-xs text-slate-500">
-              <span>Assam Panjeeyan Filed &amp; Dharitree Name Change Compliant</span>
+              <span>Assam Panjeeyan Registered &amp; Dharitree Mutation Compliant</span>
               <a
                 href="/start"
                 onClick={(e) => {

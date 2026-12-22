@@ -88,7 +88,7 @@ export const AGRA_FAQS = [
   },
   {
     q: "Is court probate required for a Will in Agra?",
-    a: "No. Under Section 213 read with Section 57 of the Indian Succession Act, 1925, court probate is compulsory only for properties in the historical presidency towns of Mumbai, Kolkata, and Chennai. Agra is a non-presidency city under the Allahabad High Court. High Court rulings confirm that probate is optional across Uttar Pradesh, allowing banks, ADA, and municipal offices to act on registered Wills without court decrees.",
+    a: "No. Probate is no longer mandatory anywhere in India. The Repealing and Amending Act, 2025 removed Section 213, the old rule for Mumbai, Kolkata, and Chennai. High Court rulings confirm that probate is optional across Uttar Pradesh, allowing banks, ADA, and municipal offices to act on registered Wills without court decrees.",
   },
   {
     q: "What is the official government fee to register a Will in Agra on IGRSUP?",
@@ -141,7 +141,7 @@ export default function AgraLocationPage() {
         url: canonicalUrl,
         name: "Will Drafting in Agra: Online Will Registration Support",
         description:
-          "Protect your family asset in Agra. Expert lawyer Will drafting, UP SRO filing help, and ADA home asset transfer.",
+          "Protect your family property in Agra. Expert lawyer Will drafting, UP SRO registration help, and ADA home property transfer.",
         isPartOf: {
           "@type": "WebSite",
           "@id": "https://www.willdrafting.in/#website",
@@ -188,7 +188,7 @@ export default function AgraLocationPage() {
         "@id": `${canonicalUrl}#legalservice`,
         name: "WillDrafting Agra - Legal Estate Planning & SRO Registration",
         description:
-          "Professional Will drafting, lawyer check, UP IGRSUP filing support, and doorstep signing help across Agra, ADA schemes.",
+          "Professional Will drafting, lawyer check, UP IGRSUP registration support, and doorstep signing help across Agra, ADA schemes.",
         url: canonicalUrl,
         image: imageUrl,
         telephone: "+91-8700343611",
@@ -217,14 +217,14 @@ export default function AgraLocationPage() {
           { "@type": "City", name: "Nunhai" },
           { "@type": "City", name: "Fatehabad" },
         ],
-        priceRange: "₹1,990 - ₹9,990",
+        priceRange: "₹2,490 - ₹9,990",
         hasOfferCatalog: {
           "@type": "OfferCatalog",
           name: "Agra Will Drafting & Registration Services",
           itemListElement: [
             {
               "@type": "Offer",
-              price: "1990",
+              price: "2490",
               priceCurrency: "INR",
               itemOffered: {
                 "@type": "Service",
@@ -264,7 +264,7 @@ export default function AgraLocationPage() {
             "@type": "HowToStep",
             position: 1,
             name: "List Your Assets and Beneficiaries",
-            text: "List your Agra assets including ADA home plots, city houses, shop footwear units, bank savings, and farm land. Name your heirs and an executor.",
+            text: "List your Agra properties including ADA housing plots, city houses, commercial footwear units, bank savings, and farm land. Name your beneficiaries and an executor.",
           },
           {
             "@type": "HowToStep",
@@ -276,19 +276,19 @@ export default function AgraLocationPage() {
             "@type": "HowToStep",
             position: 3,
             name: "Execute Before Two Witnesses",
-            text: "Print the Will on plain A4 paper and sign each page in the presence of two independent adult witnesses who are not heirs.",
+            text: "Print the Will on plain A4 paper and sign each page in the presence of two independent adult witnesses who are not beneficiaries.",
           },
           {
             "@type": "HowToStep",
             position: 4,
             name: "Book Agra SRO Appointment on IGRSUP Portal",
-            text: "Book an e-appointment on the UP IGRSUP portal (igrsup.gov.in) for your local SRO office and pay the nominal ₹100 filing fee.",
+            text: "Book an e-appointment on the UP IGRSUP portal (igrsup.gov.in) for your local SRO office and pay the nominal ₹100 registration fee.",
           },
           {
             "@type": "HowToStep",
             position: 5,
             name: "Complete Biometric Verification at Agra SRO",
-            text: "Visit the SRO office with your two witnesses and original IDs for biometric fingerprinting, digital photo capture, and official Book III filing.",
+            text: "Visit the SRO office with your two witnesses and original IDs for biometric fingerprinting, digital photo capture, and official Book III registration.",
           },
         ],
       },

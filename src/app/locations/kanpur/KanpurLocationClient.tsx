@@ -117,7 +117,7 @@ const INITIAL_CHECKLIST = [
   {
     id: "item-2",
     title: "Two Independent Adult Witnesses",
-    description: "Two adult witnesses (minimum 18 years) with their Aadhaar cards. Witnesses must not be heirs.",
+    description: "Two adult witnesses (minimum 18 years) with their Aadhaar cards. Witnesses must not be beneficiaries.",
     checked: true,
   },
   {
@@ -129,25 +129,25 @@ const INITIAL_CHECKLIST = [
   {
     id: "item-4",
     title: "Passport Sized Photographs",
-    description: "Two recent passport size color photographs of the Will maker and one each of both witnesses.",
+    description: "Two recent passport size color photos of the Will maker and one each of both witnesses.",
     checked: false,
   },
   {
     id: "item-5",
     title: "KDA / KNN Property Documents",
-    description: "KDA allotment letter, possession paper, filed sale deed, or city tax receipt for asset ID.",
+    description: "KDA allotment letter, possession certificate, registered sale deed, or city tax receipt for property ID.",
     checked: false,
   },
   {
     id: "item-6",
     title: "Doctor's Medical Fitness Certificate",
-    description: "Fitness paper from a filed MBBS doctor confirming sound mental disposing capacity (essential for seniors 60+).",
+    description: "Fitness certificate from a registered MBBS doctor confirming sound mental disposing capacity (key for seniors 60+).",
     checked: false,
   },
   {
     id: "item-7",
     title: "IGRSUP Online Appointment Token",
-    description: "Official e-appointment booking receipt and ₹100 online filing fee receipt from igrsup.gov.in.",
+    description: "Official e-appointment booking receipt and ₹100 online registration fee receipt from igrsup.gov.in.",
     checked: false,
   },
 ];
@@ -173,10 +173,10 @@ const KANPUR_LOCALITIES: KanpurLocality[] = [
     badge: "CIVIL LINES & VIP ROAD",
     sroBadge: "SRO Sadar",
     title: "Will Drafting Services in Civil Lines & Mall Road",
-    subAreas: ["Civil Lines Kothis", "VIP Road", "Mall Road Shop", "Phoolbagh", "Kanpur Cantonment"],
+    subAreas: ["Civil Lines Kothis", "VIP Road", "Mall Road Commercial", "Phoolbagh", "Kanpur Cantonment"],
     leadText: "Looking for verified ",
     strongKeyword: "Will drafting services in Civil Lines & Mall Road",
-    descRest: "? Civil Lines houses Kanpur's elite office institutions, banking headquarters, and high-value colonial freehold bungalows. Our lawyers structure precise executor powers, shop asset transfer clauses, and fight-proof share split covenants.",
+    descRest: "? Civil Lines houses Kanpur's elite office institutions, banking headquarters, and high-value colonial freehold bungalows. Our lawyers structure precise executor powers, commercial asset transmission clauses, and dispute-proof share partition covenants.",
     sroHub: "Collectorate Compound, Civil Lines",
     sroDetail: "Collectorate SRO registration, high-value freehold property title check, and doorstep biometric coordination for prominent business families.",
     corridor: "Central Office Corridor",
@@ -190,9 +190,9 @@ const KANPUR_LOCALITIES: KanpurLocality[] = [
     subAreas: ["Swaroop Nagar KDA Plots", "Motijheel Enclave", "GSVM Medical Campus Area", "Arya Nagar Crossing"],
     leadText: "Secure premier ",
     strongKeyword: "Will drafting services in Swaroop Nagar & Motijheel",
-    descRest: ". As Kanpur's most prestigious home enclave, Swaroop Nagar is dominated by senior industrialists, doctors, and multi-crore KDA home plots. We draft tailored clauses for KDA leasehold to freehold conversion, single-child and multi-heir split, and municipal tax name change.",
+    descRest: ". As Kanpur's most prestigious housing enclave, Swaroop Nagar is dominated by senior industrialists, doctors, and multi-crore KDA housing plots. We draft tailored clauses for KDA leasehold to freehold conversion, single-child and multi-heir split, and municipal tax mutation.",
     sroHub: "SRO Sadar (Collectorate Compound)",
-    sroDetail: "KDA Moti Jheel authority name change guidance, registered Will Book III archival check, and fast-track IGRSUP slot booking.",
+    sroDetail: "KDA Moti Jheel authority mutation guidance, registered Will Book III archival check, and fast-track IGRSUP slot booking.",
     corridor: "Upscale Home Core",
     ctaText: "Draft Swaroop Nagar Will",
   },
@@ -204,7 +204,7 @@ const KANPUR_LOCALITIES: KanpurLocality[] = [
     subAreas: ["Tilak Nagar Kothis", "Arya Nagar Markets", "Vishnupuri", "Parwati Bagla Road", "Khalasi Line"],
     leadText: "Get specialized ",
     strongKeyword: "Will drafting services in Tilak Nagar & Arya Nagar",
-    descRest: ". Featuring established multi-story luxury apartments and independent family homes. Our legal team drafts clear undivided land share (UDS) allocation, covered parking succession, and apartment owners association (AOA) transfer clauses under UP laws.",
+    descRest: ". Featuring established multi-story luxury apartments and independent ancestral homes. Our legal team drafts clear undivided land share (UDS) allocation, covered parking succession, and apartment owners association (AOA) transmission clauses under UP laws.",
     sroHub: "SRO Sadar (Collectorate Compound)",
     sroDetail: "Multi-story builder floor succession structuring, family trust integration, and Section 31 home visit coordination.",
     corridor: "Heritage & Apartment Belt",
@@ -218,9 +218,9 @@ const KANPUR_LOCALITIES: KanpurLocality[] = [
     subAreas: ["Kakadeo Coaching Corridor", "Geeta Nagar", "Sharda Nagar", "Deoki Nagar", "Chapasi Road"],
     leadText: "Opt for professional ",
     strongKeyword: "Will drafting services in Kakadeo & Geeta Nagar",
-    descRest: ". Renowned as Kanpur's education and student accommodation center, assets here often generate recurring hostel and shop coaching rental income. We create life-interest and revenue-sharing mechanisms for surviving spouses while keeping real estate undivided.",
+    descRest: ". Renowned as Kanpur's education and student accommodation center, properties here often generate recurring hostel and commercial coaching rental income. We create life-interest and revenue-sharing mechanisms for surviving spouses while keeping real estate undivided.",
     sroHub: "SRO Govind Nagar / SRO Sadar",
-    sroDetail: "Rental shop income preservation clauses, hostel asset division, and municipal property tax name change help.",
+    sroDetail: "Rental commercial income preservation clauses, hostel asset division, and municipal property tax mutation help.",
     corridor: "Education & Rental Belt",
     ctaText: "Draft Kakadeo Will",
   },
@@ -232,10 +232,10 @@ const KANPUR_LOCALITIES: KanpurLocality[] = [
     subAreas: ["Govind Nagar Markets", "Fazalganj Light Industrial", "Ratan Lal Nagar", "Dabouli", "Gupta Market"],
     leadText: "Choose dedicated ",
     strongKeyword: "Will drafting services in Govind Nagar & Fazalganj",
-    descRest: ". The trade and retail engine of South Kanpur with thousands of shop shops and light manufacturing workshops. We draft specialized retail tenancy distinction terms, proprietary firm transfer covenants, and partnership buyout clauses to prevent family court fights.",
+    descRest: ". The trade and retail engine of South Kanpur with thousands of commercial shops and light manufacturing workshops. We draft specialized retail tenancy distinction terms, proprietary firm transfer covenants, and partnership buyout clauses to prevent family litigation.",
     sroHub: "SRO Govind Nagar (South Kanpur)",
-    sroDetail: "Local South Kanpur SRO appointment generation, proprietary shop succession advisory, and bank current account nominee transfer.",
-    corridor: "Shop Trade Corridor",
+    sroDetail: "Local South Kanpur SRO appointment generation, proprietary shop succession advisory, and bank current account nominee transmission.",
+    corridor: "Commercial Trade Corridor",
     ctaText: "Draft Govind Nagar Will",
   },
   {
@@ -260,9 +260,9 @@ const KANPUR_LOCALITIES: KanpurLocality[] = [
     subAreas: ["IIT Kanpur Campus Vicinity", "Rawatpur", "Vikas Nagar", "Indira Nagar Kanpur", "Mandhana"],
     leadText: "Secure top-rated ",
     strongKeyword: "Will drafting services in Kalyanpur & Rawatpur",
-    descRest: ". Fast-growing home and academic corridor housing professors, engineers, and NRI families. We draft digital asset succession, university pensioner family trust clauses, and seamless Kanpur Nagar Nigam property tax record transfer.",
+    descRest: ". Fast-growing home and academic corridor housing professors, engineers, and NRI families. We draft digital asset succession, university pensioner family trust clauses, and seamless Kanpur Nagar Nigam property tax record transmission.",
     sroHub: "SRO Kalyanpur (GT Road / Tehsil)",
-    sroDetail: "Kalyanpur Tehsil SRO scheduling, NRI cross-border estate papers, and digital asset transfer protocols.",
+    sroDetail: "Kalyanpur Tehsil SRO scheduling, NRI cross-border estate papers, and digital asset transmission protocols.",
     corridor: "Academic & Tech Corridor",
     ctaText: "Draft Kalyanpur Will",
   },
@@ -276,7 +276,7 @@ const KANPUR_LOCALITIES: KanpurLocality[] = [
     strongKeyword: "Will drafting services in Panki & Dada Nagar",
     descRest: ". As Kanpur's primary heavy engineering, packaging, chemical, and MSME industrial center, business continuity is paramount. We draft UPSIDA leasehold industrial plot transfers, company shares succession, and plant machinery split without operational disruption.",
     sroHub: "SRO Govind Nagar / UPSIDA",
-    sroDetail: "UPSIDA leasehold factory plot transfer advisory, MSME director share transfer, and corporate bank mandate drafting.",
+    sroDetail: "UPSIDA leasehold factory plot transfer advisory, MSME director share transmission, and corporate bank mandate drafting.",
     corridor: "Industrial & Manufacturing Hub",
     ctaText: "Draft Industrial Will",
   },
@@ -288,7 +288,7 @@ const KANPUR_LOCALITIES: KanpurLocality[] = [
     subAreas: ["Barra Sectors 1, 2, 4, 6 & 8", "Gujaini KDA Flats", "Meharban Singh Ka Purwa", "Damodar Nagar"],
     leadText: "Opt for verified ",
     strongKeyword: "Will drafting services in Barra & Gujaini",
-    descRest: ". Encompassing one of North India's largest planned home layouts developed by KDA. We make sure your original KDA allotment orders, hire-buy final clearance papers, and municipal house tax records are legally aligned to avoid name change roadblocks.",
+    descRest: ". Encompassing one of North India's largest planned housing layouts developed by KDA. We ensure your original KDA allotment orders, hire-buy final clearance certificates, and municipal house tax records are legally aligned to avoid mutation roadblocks.",
     sroHub: "SRO Govind Nagar",
     sroDetail: "KDA hire-buy succession check, SRO registration scheduling, and nominal fee challan processing on IGRSUP.",
     corridor: "South-West Home Belt",
@@ -302,9 +302,9 @@ const KANPUR_LOCALITIES: KanpurLocality[] = [
     subAreas: ["Bilhaur Tehsil", "Ghatampur Farm Belt", "Historic Bithoor Ganga Ghats", "Shivrajpur", "Narwal"],
     leadText: "Get specialized ",
     strongKeyword: "Will drafting services in Bilhaur, Ghatampur & Bithoor",
-    descRest: ". Farm land succession in Uttar Pradesh is strictly governed by Sections 107 and 108 of the UP Revenue Code, 2006. Our lawyers make sure revenue Khatauni and Khasra details match UP Bhulekh records for seamless Tehsil name change.",
+    descRest: ". Farm land succession in Uttar Pradesh is strictly governed by Sections 107 and 108 of the UP Revenue Code, 2006. Our lawyers ensure revenue Khatauni and Khasra details match UP Bhulekh records for seamless Tehsil mutation.",
     sroHub: "SRO Bilhaur & SRO Ghatampur",
-    sroDetail: "UP Revenue Code 2006 compliance review, farm land ceiling check, and Tehsil Khatauni name change support.",
+    sroDetail: "UP Revenue Code 2006 compliance review, farm land ceiling check, and Tehsil Khatauni mutation support.",
     corridor: "Farm & Heritage Corridor",
     ctaText: "Draft Farmland Will",
   },
@@ -399,8 +399,8 @@ export default function KanpurLocationClient({ faqs }: Props) {
               </h1>
 
               <p className="text-base sm:text-lg text-slate-200 leading-relaxed font-normal max-w-2xl">
-                Protect your KDA plots, shop units, and family family estates in Kanpur.
-                Get expert lawyer drafting, UP IGRSUP e-filing guidance, and doorstep signing for senior citizens across Kanpur Nagar.
+                Protect your KDA plots, commercial units, and ancestral family estates in Kanpur.
+                Get expert lawyer drafting, UP IGRSUP e-filing guidance, and doorstep signing for seniors across Kanpur Nagar.
               </p>
 
               <div className="pt-2 flex flex-col sm:flex-row items-stretch sm:items-center gap-4">
@@ -488,7 +488,7 @@ export default function KanpurLocationClient({ faqs }: Props) {
             {/* Stat 3 */}
             <div className="bg-white/70 sm:bg-transparent rounded-xl sm:rounded-none p-2.5 sm:p-3 border border-[#172228]/10 sm:border-0 md:border-l md:border-[#172228]/10 shadow-2xs sm:shadow-none flex flex-col items-center justify-center">
               <span className="block text-sm min-[390px]:text-base sm:text-xl lg:text-2xl font-extrabold text-[#172228] tracking-tight leading-tight whitespace-nowrap">
-                A Choice Probate
+                Optional Probate
               </span>
               <span className="text-[9px] min-[390px]:text-[10px] sm:text-xs font-bold uppercase tracking-wider text-[#55636D] mt-1 leading-tight">
                 Allahabad HC Area
@@ -634,16 +634,16 @@ export default function KanpurLocationClient({ faqs }: Props) {
                 </div>
                 {/* Length: 52 chars (dec), 56 chars (raw) - Strictly <= 70 chars */}
                 <h2 className="text-xl md:text-2xl font-extrabold text-slate-900 tracking-tight leading-snug mb-6">
-                  Key Highlights: Will Making &amp; Filing in Kanpur
+                  Key Highlights: Will Making &amp; Registration in Kanpur
                 </h2>
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                   <div className="p-4 rounded-2xl bg-slate-50/70 border border-slate-100 space-y-1.5">
                     <div className="flex items-center gap-2 font-bold text-sm text-slate-900">
                       <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0" />
-                      <span>A Choice UP Filing</span>
+                      <span>Optional UP Registration</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Will filing is a choice across Uttar Pradesh under Section 18(e) of the Filing Act, 1908. An plain Will on plain white paper signed before two witnesses is legally enforceable.
+                      Will registration is optional across Uttar Pradesh under Section 18(e) of the Registration Act, 1908. An unregistered Will on plain white paper signed before two witnesses is legally enforceable.
                     </p>
                   </div>
 
@@ -653,7 +653,7 @@ export default function KanpurLocationClient({ faqs }: Props) {
                       <span>Probate Exemption in UP</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Kanpur is a non-presidency town governed by Allahabad High Court rulings. Court probate is strictly non-needed in Uttar Pradesh for Hindu, Sikh, Jain, and Buddhist estates.
+                      Court probate is strictly non-compulsory in Uttar Pradesh for Hindu, Sikh, Jain, and Buddhist estates.
                     </p>
                   </div>
 
@@ -663,17 +663,17 @@ export default function KanpurLocationClient({ faqs }: Props) {
                       <span>Zero Stamp Duty in UP</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Wills incur ₹0 stamp duty in Uttar Pradesh. At Kanpur SRO offices, Will makers pay only a nominal flat government filing fee of ₹100 plus scanning charges.
+                      Wills incur ₹0 stamp duty in Uttar Pradesh. At Kanpur SRO offices, Will makers pay only a nominal flat government registration fee of ₹100 plus scanning charges.
                     </p>
                   </div>
 
                   <div className="p-4 rounded-2xl bg-slate-50/70 border border-slate-100 space-y-1.5">
                     <div className="flex items-center gap-2 font-bold text-sm text-slate-900">
                       <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0" />
-                      <span>Smooth KDA &amp; KNN Name Change</span>
+                      <span>Smooth KDA &amp; KNN Mutation</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      A filed Will drastically accelerates asset substitution before the Kanpur Development Office (KDA) and Kanpur Nagar Nigam, bypassing 30-day public objection notices.
+                      A registered Will drastically accelerates property substitution before the Kanpur Development Authority (KDA) and Kanpur Nagar Nigam, bypassing 30-day public objection notices.
                     </p>
                   </div>
                 </div>
@@ -692,12 +692,12 @@ export default function KanpurLocationClient({ faqs }: Props) {
                   1. Will Drafting &amp; Legal Framework in Kanpur, UP
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Estate estate and Will drafting in Kanpur are governed by two principal central statutes: the <strong>Indian Succession Act, 1925</strong> and the <strong>Filing Act, 1908</strong>, complemented by state-level enactments including the <strong>Uttar Pradesh Revenue Code, 2006</strong>.
-                  Any competent adult possessing sound mind can execute a Will to bequeath their self-acquired real estate, shop assets, business shares, bank deposits, and jewelry.
+                  Estate succession and Will drafting in Kanpur are governed by two principal central statutes: the <strong>Indian Succession Act, 1925</strong> and the <strong>Registration Act, 1908</strong>, complemented by state-level enactments including the <strong>Uttar Pradesh Revenue Code, 2006</strong>.
+                  Any competent adult possessing sound mind can execute a Will to bequeath their self-acquired real estate, commercial assets, business shares, bank deposits, and jewelry.
                 </p>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Kanpur presents a distinct blend of assets. Families often hold high-value KDA home plots in Swaroop Nagar or Civil Lines, bustling retail shops in Govind Nagar or General Ganj, plant factories in Panki and Dada Nagar, or family farmland in Bilhaur and Ghatampur.
-                  Without an clear legal Will, these multi-generational estates face severe estate bottlenecks and asset name change fights before local city offices.
+                  Kanpur presents a distinct blend of assets. Families often hold high-value KDA housing plots in Swaroop Nagar or Civil Lines, bustling retail shops in Govind Nagar or General Ganj, industrial factories in Panki and Dada Nagar, or ancestral farmland in Bilhaur and Ghatampur.
+                  Without a clear legal Will, these multi-generational estates face severe succession bottlenecks and property mutation disputes before local city offices.
                 </p>
               </div>
 
@@ -718,7 +718,7 @@ export default function KanpurLocationClient({ faqs }: Props) {
                   </span>
                   <h3 className="font-bold text-sm text-slate-900">Free Volition</h3>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    Signed voluntarily without undue influence, coercion, family duress, or fraud (Section 61).
+                    Signed by choice without undue influence, coercion, family duress, or fraud (Section 61).
                   </p>
                 </div>
 
@@ -738,7 +738,7 @@ export default function KanpurLocationClient({ faqs }: Props) {
                   </span>
                   <h3 className="font-bold text-sm text-slate-900">Independent Heirs</h3>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    Witnesses must not be heirs under the Will to avoid bequest voidance (Section 67).
+                    Witnesses must not be beneficiaries under the Will to avoid bequest voidance (Section 67).
                   </p>
                 </div>
               </div>
@@ -753,14 +753,14 @@ export default function KanpurLocationClient({ faqs }: Props) {
                 </div>
                 {/* Length: 44 chars - Strictly <= 70 chars */}
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  2. Is Will Filing Needed in Kanpur?
+                  2. Is Will Registration Mandatory in Kanpur?
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Under Section 18(e) of the Filing Act, 1908, registering a Will is entirely <strong>a choice</strong> in the State of Uttar Pradesh.
-                  An plain Will signed on plain paper and duly attested by two independent witnesses is legally enforceable in Indian courts.
+                  Under Section 18(e) of the Registration Act, 1908, registering a Will is entirely <strong>optional</strong> in the State of Uttar Pradesh.
+                  An unregistered Will signed on plain paper and duly attested by two independent witnesses is legally enforceable in Indian courts.
                 </p>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  However, in plant and shop cities like Kanpur, registering your Will at the local SRO office via the UP IGRS portal is strongly advised by senior legal counsel.
+                  However, in industrial and commercial cities like Kanpur, registering your Will at the local SRO office via the UP IGRS portal is strongly advised by senior legal counsel.
                   The table below highlights the crucial differences:
                 </p>
               </div>
@@ -770,12 +770,12 @@ export default function KanpurLocationClient({ faqs }: Props) {
                 <table className="w-full text-left border-collapse text-xs sm:text-sm">
                   <thead>
                     <tr className="bg-slate-100/80 border-b border-slate-200 text-slate-900 font-extrabold">
-                      <th className="p-4 sm:p-5">Estate Parameter</th>
+                      <th className="p-4 sm:p-5">Succession Parameter</th>
                       <th className="p-4 sm:p-5 text-emerald-800 bg-emerald-50/50">
-                        Filed Will (UP IGRS SRO Kanpur)
+                        Registered Will (UP IGRS SRO Kanpur)
                       </th>
                       <th className="p-4 sm:p-5 text-slate-600">
-                        Plain Will (Plain Paper)
+                        Unregistered Will (Plain Paper)
                       </th>
                     </tr>
                   </thead>
@@ -790,18 +790,18 @@ export default function KanpurLocationClient({ faqs }: Props) {
                       </td>
                     </tr>
                     <tr>
-                      <td className="p-4 sm:p-5 font-bold text-slate-900">KDA &amp; City Name Change</td>
+                      <td className="p-4 sm:p-5 font-bold text-slate-900">KDA &amp; City Mutation</td>
                       <td className="p-4 sm:p-5 bg-emerald-50/20 text-emerald-900 font-semibold">
-                        Expedited asset transfer at KDA Moti Jheel and Kanpur Nagar Nigam.
+                        Faster property transfer at KDA Moti Jheel and Kanpur Nagar Nigam.
                       </td>
                       <td className="p-4 sm:p-5">
-                        Triggers needed newspaper notices, 30-day objection wait, and indemnity bonds.
+                        Triggers mandatory newspaper notices, 30-day objection wait, and indemnity bonds.
                       </td>
                     </tr>
                     <tr>
                       <td className="p-4 sm:p-5 font-bold text-slate-900">Stamp Duty in UP</td>
                       <td className="p-4 sm:p-5 bg-emerald-50/20 text-emerald-900 font-semibold">
-                        ₹0 stamp duty. Fixed flat filing fee of ₹100 on IGRSUP.
+                        ₹0 stamp duty. Fixed flat registration fee of ₹100 on IGRSUP.
                       </td>
                       <td className="p-4 sm:p-5">
                         ₹0 stamp duty (signed on plain white paper).
@@ -813,7 +813,7 @@ export default function KanpurLocationClient({ faqs }: Props) {
                         SRO confirms identity and sound mental state under official seal.
                       </td>
                       <td className="p-4 sm:p-5">
-                        Frequently contested for suspicious circumstances, coercion, or signature forgery.
+                        Often contested for suspicious circumstances, coercion, or signature forgery.
                       </td>
                     </tr>
                     <tr>
@@ -842,10 +842,10 @@ export default function KanpurLocationClient({ faqs }: Props) {
                   3. Kanpur Probate Rules: Allahabad High Court Law
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  A common misconception among Kanpur asset owners is that getting probate from a civil court is needed to transfer inherited assets. Under Section 213 read with Section 57 of the <strong>Indian Succession Act, 1925</strong>, probate is needed only for estates situated in the three historical British presidency towns: <strong>Mumbai, Kolkata, and Chennai</strong>.
+                  A common misconception among Kanpur property owners is that getting probate from a civil court is mandatory to transfer inherited properties. Probate is no longer mandatory anywhere in India. The Repealing and Amending Act, 2025 removed Section 213, the old rule for Mumbai, Kolkata, and Chennai.
                 </p>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Kanpur is a non-presidency metropolitan district under the appellate area of the <strong>Hon&apos;ble Allahabad High Court</strong>. In catena of landmark rulings, the Allahabad High Court has affirmed that getting court probate is <strong>strictly a choice</strong> in Uttar Pradesh for Hindu, Sikh, Jain, and Buddhist Will makers.
+                  Kanpur is a non-presidency metropolitan district under the appellate area of the <strong>Hon&apos;ble Allahabad High Court</strong>. In catena of landmark rulings, the Allahabad High Court has affirmed that getting court probate is <strong>strictly optional</strong> in Uttar Pradesh for Hindu, Sikh, Jain, and Buddhist Will makers.
                 </p>
               </div>
 
@@ -855,10 +855,10 @@ export default function KanpurLocationClient({ faqs }: Props) {
                     ₹
                   </div>
                   <h3 className="font-extrabold text-base text-slate-900">
-                    Saves Substantial Court Fees
+                    Saves Large Court Fees
                   </h3>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                    Probate petitions in civil courts require ad-valorem court fees based on asset market value. In Kanpur, a filed Will bypasses these hefty court duties altogether.
+                    Probate petitions in civil courts require ad-valorem court fees based on property market value. In Kanpur, a registered Will bypasses these hefty court duties altogether.
                   </p>
                 </div>
 
@@ -870,7 +870,7 @@ export default function KanpurLocationClient({ faqs }: Props) {
                     Avoids 2 to 4 Years of Court Delays
                   </h3>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                    Civil court probate proceedings involve general citations, hearings, and family notices that often take 24 to 48 months. A filed Will allows immediate KDA and bank transfer.
+                    Civil court probate proceedings involve general citations, hearings, and family notices that often take 24 to 48 months. A registered Will allows immediate KDA and bank transmission.
                   </p>
                 </div>
               </div>
@@ -885,38 +885,38 @@ export default function KanpurLocationClient({ faqs }: Props) {
                 </div>
                 {/* Length: 46 chars (dec), 50 chars (raw) - Strictly <= 70 chars */}
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  4. KDA Asset Will Transfer &amp; Name Change Guide
+                  4. KDA Property Will Transfer &amp; Mutation Guide
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  The <strong>Kanpur Development Office (KDA)</strong>, headquartered at Moti Jheel, regulates planned urban developments across Kanpur under the Uttar Pradesh Urban Planning and Development Act, 1973.
-                  Whether your asset is an independent home plot in Swaroop Nagar, a shop complex in Kakadeo, or a multi-unit housing flat in Barra, estate name change requires adherence to KDA guidelines.
+                  The <strong>Kanpur Development Authority (KDA)</strong>, headquartered at Moti Jheel, regulates planned urban developments across Kanpur under the Uttar Pradesh Urban Planning and Development Act, 1973.
+                  Whether your property is an independent housing plot in Swaroop Nagar, a commercial complex in Kakadeo, or a multi-unit housing flat in Barra, succession mutation requires adherence to KDA guidelines.
                 </p>
               </div>
 
               <div className="p-6 md:p-8 rounded-3xl bg-white border border-slate-200/90 shadow-xs space-y-4">
                 <h3 className="text-base sm:text-lg font-extrabold text-slate-900">
-                  KDA Name Change Protocol for Inherited Assets
+                  KDA Mutation Steps for Inherited Properties
                 </h3>
                 <div className="grid grid-cols-1 md:grid-cols-3 gap-4 pt-2">
                   <div className="p-4 rounded-2xl bg-slate-50 border border-slate-100 space-y-2">
                     <span className="text-xs font-bold text-[#C65378] uppercase tracking-wider">Step 1</span>
                     <h4 className="font-bold text-sm text-slate-900">Paper Filing</h4>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Submit form at KDA Moti Jheel with original allotment letter, death paper, filed Will copy, and surviving legal heir sworn note.
+                      Submit application at KDA Moti Jheel with original allotment letter, death certificate, registered Will copy, and surviving legal heir affidavit.
                     </p>
                   </div>
                   <div className="p-4 rounded-2xl bg-slate-50 border border-slate-100 space-y-2">
                     <span className="text-xs font-bold text-[#C65378] uppercase tracking-wider">Step 2</span>
                     <h4 className="font-bold text-sm text-slate-900">Notice &amp; Check</h4>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      For filed Wills, KDA verifies the SRO Book III record. Plain Wills require public advertisement in daily Hindi and English newspapers.
+                      For registered Wills, KDA verifies the SRO Book III record. Unregistered Wills require public advertisement in daily Hindi and English newspapers.
                     </p>
                   </div>
                   <div className="p-4 rounded-2xl bg-slate-50 border border-slate-100 space-y-2">
                     <span className="text-xs font-bold text-[#C65378] uppercase tracking-wider">Step 3</span>
-                    <h4 className="font-bold text-sm text-slate-900">Name Change Order</h4>
+                    <h4 className="font-bold text-sm text-slate-900">Mutation Order</h4>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Upon clearance, KDA issues a formal name change letter substituting the deceased owner&apos;s name with the heir, enabling freehold conversion or subsequent sale.
+                      Upon clearance, KDA issues a formal mutation letter substituting the deceased owner&apos;s name with the beneficiary, enabling freehold conversion or subsequent sale.
                     </p>
                   </div>
                 </div>
@@ -936,11 +936,11 @@ export default function KanpurLocationClient({ faqs }: Props) {
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
                   Kanpur Nagar district encompasses vast farm belts across Bilhaur, Ghatampur, Bithoor, and Narwal.
-                  Estate of farm land in Uttar Pradesh is not governed by personal religious laws, but exclusively by the <strong>Uttar Pradesh Revenue Code, 2006</strong>.
+                  Succession of farm land in Uttar Pradesh is not governed by personal religious laws, but only by the <strong>Uttar Pradesh Revenue Code, 2006</strong>.
                 </p>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
                   Under <strong>Section 107</strong> of the UP Revenue Code, a Bhumidhar with transferable rights can bequeath their landholding by Will.
-                  However, Will makers must carefully respect legal ceilings and estate rules under <strong>Section 108</strong> to prevent the Will from being challenged during Tehsil Khatauni name change on the UP Bhulekh portal.
+                  However, Will makers must carefully respect legal ceilings and succession rules under <strong>Section 108</strong> to prevent the Will from being challenged during Tehsil Khatauni mutation on the UP Bhulekh portal.
                 </p>
               </div>
 
@@ -954,7 +954,7 @@ export default function KanpurLocationClient({ faqs }: Props) {
                     <strong>Bhumidhari Status:</strong> Only Bhumidhars with transferable rights can make a valid Will. Asamis and government licensees cannot bequeath land.
                   </li>
                   <li>
-                    <strong>Scheduled Caste Landholdings:</strong> Land belonging to a person of Scheduled Caste cannot be transferred to a non-SC single through a Will without prior legal sanction from the District Collector.
+                    <strong>Scheduled Caste Landholdings:</strong> Land belonging to a person of Scheduled Caste cannot be transferred to a non-SC individual through a Will without prior legal sanction from the District Collector.
                   </li>
                   <li>
                     <strong>Khatauni Records:</strong> Always cross-check that Khasra numbers, Gata numbers, and Tehsil Khatauni entries match the revenue records on UP Bhulekh exactly.
@@ -975,8 +975,8 @@ export default function KanpurLocationClient({ faqs }: Props) {
                   6. Kanpur SRO Offices: Tehsil Directory
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Will filing appointments across Kanpur Nagar district are booked online on the Stamps and Filing Office Uttar Pradesh portal (<strong>IGRSUP</strong> - <code>igrsup.gov.in</code>).
-                  Locate your local SRO office below based on where you reside or own asset:
+                  Will registration appointments across Kanpur Nagar district are booked online on the Stamps and Registration Department Uttar Pradesh portal (<strong>IGRSUP</strong> - <code>igrsup.gov.in</code>).
+                  Locate your local SRO office below based on where you reside or own property:
                 </p>
               </div>
 
@@ -1038,7 +1038,7 @@ export default function KanpurLocationClient({ faqs }: Props) {
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
                   Kanpur&apos;s diverse real estate encompasses premium KDA bungalows, high-rise builder floors, bustling trade shops, large manufacturing complexes, and rural farmlands.
-                  Review the strategic estate nuances tailored for prominent Kanpur neighborhoods:
+                  Review the strategic succession nuances tailored for prominent Kanpur neighborhoods:
                 </p>
               </div>
 
@@ -1117,10 +1117,10 @@ export default function KanpurLocationClient({ faqs }: Props) {
                 </div>
                 {/* Length: 47 chars - Strictly <= 70 chars */}
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  8. Step-by-Step Will Filing SOP on IGRSUP
+                  8. Step-by-Step Will Registration SOP on IGRSUP
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Follow this checked five-step protocol to prepare, draft, execute, and register your Will before the SRO in Kanpur Nagar:
+                  Follow this checked five-step process to prepare, draft, execute, and register your Will before the SRO in Kanpur Nagar:
                 </p>
               </div>
 
@@ -1145,10 +1145,10 @@ export default function KanpurLocationClient({ faqs }: Props) {
                   </div>
                   <div className="space-y-1.5">
                     <h3 className="font-extrabold text-base text-slate-900">
-                      Draft Customized Will with Legal Clauses
+                      Draft Custom Will with Legal Clauses
                     </h3>
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Draft your Will online with WillDrafting or consult our senior lawyers. Ensure clauses for clear survivorship, guardian appointment for minors, alternate heirs, and revocation of prior wills are included.
+                      Draft your Will online with WillDrafting or consult our senior lawyers. Ensure clauses for clear survivorship, guardian appointment for minors, alternate beneficiaries, and revocation of prior wills are included.
                     </p>
                   </div>
                 </div>
@@ -1176,7 +1176,7 @@ export default function KanpurLocationClient({ faqs }: Props) {
                       Generate Online e-Appointment on igrsup.gov.in
                     </h3>
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Access the UP Stamps &amp; Filing portal, enter Kanpur Nagar, select your tehsil SRO office (Sadar, Kalyanpur, Govind Nagar, etc.), upload draft particulars, pay ₹100 filing fee, and download your e-token.
+                      Access the UP Stamps &amp; Registration portal, enter Kanpur Nagar, select your tehsil SRO office (Sadar, Kalyanpur, Govind Nagar, etc.), upload draft particulars, pay ₹100 registration fee, and download your e-token.
                     </p>
                   </div>
                 </div>
@@ -1187,10 +1187,10 @@ export default function KanpurLocationClient({ faqs }: Props) {
                   </div>
                   <div className="space-y-1.5">
                     <h3 className="font-extrabold text-base text-slate-900">
-                      Biometric SRO Filing &amp; Book III Preservation
+                      Biometric SRO Registration &amp; Book III Preservation
                     </h3>
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Appear before the SRO with both witnesses carrying original Aadhaar cards. Complete digital photo and biometric fingerprint capture. The SRO seals the Will under Book III archives and issues your filed copy.
+                      Appear before the SRO with both witnesses carrying original Aadhaar cards. Complete digital photo and biometric fingerprint capture. The SRO seals the Will under Book III archives and issues your registered copy.
                     </p>
                   </div>
                 </div>
@@ -1206,11 +1206,11 @@ export default function KanpurLocationClient({ faqs }: Props) {
                 </div>
                 {/* Length: 52 chars - Strictly <= 70 chars */}
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  9. Section 31 Doorstep Will Filing for Seniors
+                  9. Section 31 Doorstep Will Registration for Seniors
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Visiting crowded government tehsils like the Collectorate in Civil Lines can be exhausting for senior citizens, bedridden elders, or medically infirm people.
-                  Under <strong>Section 31 of the Filing Act, 1908</strong>, the SRO holds discretionary office to attend the residence or private hospital of a Will maker to complete formal Will filing.
+                  Visiting crowded government tehsils like the Collectorate in Civil Lines can be exhausting for seniors, bedridden elders, or medically infirm people.
+                  Under <strong>Section 31 of the Registration Act, 1908</strong>, the SRO holds discretionary office to attend the home or private hospital of a Will maker to complete formal Will registration.
                 </p>
               </div>
 
@@ -1219,7 +1219,7 @@ export default function KanpurLocationClient({ faqs }: Props) {
                   <div className="space-y-1.5">
                     <h3 className="font-bold text-sm text-slate-900">1. Medical Certification</h3>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Obtain an MBBS doctor&apos;s medical fitness paper certifying mental soundness and explaining why travel to the registry office is medically inadvisable.
+                      Obtain an MBBS doctor&apos;s medical fitness certificate certifying mental soundness and explaining why travel to the registry office is medically inadvisable.
                     </p>
                   </div>
                   <div className="space-y-1.5">
@@ -1231,7 +1231,7 @@ export default function KanpurLocationClient({ faqs }: Props) {
                   <div className="space-y-1.5">
                     <h3 className="font-bold text-sm text-slate-900">3. Doorstep Signing</h3>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      The SRO visits your home in Swaroop Nagar, Civil Lines, or Kidwai Nagar, captures biometrics, verifies witnesses, and completes filing on site.
+                      The SRO visits your home in Swaroop Nagar, Civil Lines, or Kidwai Nagar, captures biometrics, verifies witnesses, and completes registration on site.
                     </p>
                   </div>
                 </div>
@@ -1323,10 +1323,10 @@ export default function KanpurLocationClient({ faqs }: Props) {
                 </div>
                 {/* Length: 47 chars (dec), 51 chars (raw) - Strictly <= 70 chars */}
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  11. Kanpur Asset Types: KDA, Freehold &amp; Land
+                  11. Kanpur Property Types: KDA, Freehold &amp; Land
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Estate planning requires tailoring specific Will clauses based on the legal nature of each asset category in Kanpur:
+                  Succession planning requires tailoring specific Will clauses based on the legal nature of each asset category in Kanpur:
                 </p>
               </div>
 
@@ -1337,7 +1337,7 @@ export default function KanpurLocationClient({ faqs }: Props) {
                     KDA Leasehold &amp; Freehold Plots
                   </h3>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    Allotted by Kanpur Development Office in Swaroop Nagar, Kidwai Nagar, and Barra. Specify original scheme name, allotment letter number, possession slip, and lease terms clearly.
+                    Allotted by Kanpur Development Authority in Swaroop Nagar, Kidwai Nagar, and Barra. Specify original scheme name, allotment letter number, possession slip, and lease terms clearly.
                   </p>
                 </div>
 
@@ -1347,14 +1347,14 @@ export default function KanpurLocationClient({ faqs }: Props) {
                     Freehold Kothis &amp; Builder Floors
                   </h3>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    Family kothis in Civil Lines and newly constructed apartments in Tilak Nagar or Kakadeo. Demarcate floor-wise rights, terrace easements, and undivided land shares.
+                    Ancestral kothis in Civil Lines and newly constructed apartments in Tilak Nagar or Kakadeo. Demarcate floor-wise rights, terrace easements, and undivided land shares.
                   </p>
                 </div>
 
                 <div className="p-6 rounded-3xl bg-white border border-slate-200/90 shadow-xs space-y-2.5">
                   <span className="text-xs font-mono font-bold text-[#C65378] uppercase">Type 3</span>
                   <h3 className="font-extrabold text-base text-slate-900">
-                    Plant Units &amp; Shop Shops
+                    Industrial Units &amp; Commercial Shops
                   </h3>
                   <p className="text-xs text-slate-600 leading-relaxed">
                     UPSIDA factory sheds in Panki, MSME engineering units in Dada Nagar, leather export firms in Jajmau, and retail shops in General Ganj. Specify partnership equity transfers and trade licenses.
@@ -1367,7 +1367,7 @@ export default function KanpurLocationClient({ faqs }: Props) {
                     Farm Land &amp; Farmhouses
                   </h3>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    Farmland tracts in Bilhaur, Ghatampur, and Narwal. Must comply with Section 107 and 108 UP Revenue Code, citing accurate Khasra/Khatauni numbers for smooth UP Bhulekh name change.
+                    Farmland tracts in Bilhaur, Ghatampur, and Narwal. Must comply with Section 107 and 108 UP Revenue Code, citing accurate Khasra/Khatauni numbers for smooth UP Bhulekh mutation.
                   </p>
                 </div>
               </div>
@@ -1382,10 +1382,10 @@ export default function KanpurLocationClient({ faqs }: Props) {
                 </div>
                 {/* Length: 48 chars (dec), 52 chars (raw) - Strictly <= 70 chars */}
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  12. IGRSUP Portal Filing Fees &amp; Exemptions
+                  12. IGRSUP Portal Registration Fees &amp; Exemptions
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Unlike sale deeds or gift deeds which attract substantial ad-valorem stamp duties in Uttar Pradesh, Will Wills are completely exempt from stamp duty under the Indian Stamp Act, 1899:
+                  Unlike sale deeds or gift deeds which attract large ad-valorem stamp duties in Uttar Pradesh, Wills are fully exempt from stamp duty under the Indian Stamp Act, 1899:
                 </p>
               </div>
 
@@ -1395,7 +1395,7 @@ export default function KanpurLocationClient({ faqs }: Props) {
                     <tr className="bg-slate-100/80 border-b border-slate-200 text-slate-900 font-extrabold">
                       <th className="p-4 sm:p-5">Government Fee Component</th>
                       <th className="p-4 sm:p-5">Applicable UP Rate</th>
-                      <th className="p-4 sm:p-5">Legal Legal Rule</th>
+                      <th className="p-4 sm:p-5">Legal Rule</th>
                     </tr>
                   </thead>
                   <tbody className="divide-y divide-slate-100 text-slate-700">
@@ -1407,7 +1407,7 @@ export default function KanpurLocationClient({ faqs }: Props) {
                       </td>
                     </tr>
                     <tr>
-                      <td className="p-4 sm:p-5 font-bold text-slate-900">Filing Fee</td>
+                      <td className="p-4 sm:p-5 font-bold text-slate-900">Registration Fee</td>
                       <td className="p-4 sm:p-5 font-bold text-slate-900">₹100 flat</td>
                       <td className="p-4 sm:p-5 text-slate-600">
                         Standard fixed fee on IGRSUP portal (igrsup.gov.in)
@@ -1437,14 +1437,14 @@ export default function KanpurLocationClient({ faqs }: Props) {
               <div className="space-y-2">
                 <div className="flex items-center gap-2 text-xs font-black uppercase tracking-wider text-[#C65378]">
                   <Award className="w-4 h-4 text-[#C65378]" />
-                  <span>TRANSPARENT LEGAL PRICING</span>
+                  <span>CLEAR LEGAL PRICING</span>
                 </div>
                 {/* Length: 45 chars (dec), 49 chars (raw) - Strictly <= 70 chars */}
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
                   13. Transparent Will Packages &amp; Legal Pricing
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Choose a tailored estate planning package designed mainly for Kanpur asset owners, business houses, and families:
+                  Choose a tailored estate planning package designed mainly for Kanpur property owners, business houses, and families:
                 </p>
               </div>
 
@@ -1456,9 +1456,9 @@ export default function KanpurLocationClient({ faqs }: Props) {
                       ESSENTIAL
                     </span>
                     <h3 className="font-extrabold text-xl text-slate-900">Online Lawyer Will</h3>
-                    <div className="text-2xl font-black text-slate-900">₹1,990</div>
+                    <div className="text-2xl font-black text-slate-900">₹2,490</div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Ideal for single homeowners in Kanpur with straightforward home and financial assets.
+                      Ideal for individual homeowners in Kanpur with straightforward home and financial assets.
                     </p>
                     <ul className="text-xs text-slate-700 space-y-2 pt-2 border-t border-slate-100">
                       <li className="flex items-center gap-2">
@@ -1467,7 +1467,7 @@ export default function KanpurLocationClient({ faqs }: Props) {
                       </li>
                       <li className="flex items-center gap-2">
                         <Check className="w-3.5 h-3.5 text-emerald-600 shrink-0" />
-                        <span>KDA Asset Clauses Included</span>
+                        <span>KDA Property Clauses Included</span>
                       </li>
                       <li className="flex items-center gap-2">
                         <Check className="w-3.5 h-3.5 text-emerald-600 shrink-0" />
@@ -1496,12 +1496,12 @@ export default function KanpurLocationClient({ faqs }: Props) {
                     <h3 className="font-extrabold text-xl text-slate-900">Senior Lawyer Review</h3>
                     <div className="text-2xl font-black text-slate-900">₹4,990</div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Full legal talk for multiple real estate holdings, shop shops, and farmland.
+                      Full legal talk for multiple real estate holdings, commercial shops, and farmland.
                     </p>
                     <ul className="text-xs text-slate-700 space-y-2 pt-2 border-t border-slate-100">
                       <li className="flex items-center gap-2">
                         <Check className="w-3.5 h-3.5 text-emerald-600 shrink-0" />
-                        <span>1-on-1 Senior Lawyer Talk</span>
+                        <span>1-on-1 Senior Lawyer Consultation</span>
                       </li>
                       <li className="flex items-center gap-2">
                         <Check className="w-3.5 h-3.5 text-emerald-600 shrink-0" />
@@ -1548,11 +1548,11 @@ export default function KanpurLocationClient({ faqs }: Props) {
                       </li>
                       <li className="flex items-center gap-2">
                         <Check className="w-3.5 h-3.5 text-emerald-600 shrink-0" />
-                        <span>Section 31 Doorstep Coordination</span>
+                        <span>Section 31 Doorstep Support</span>
                       </li>
                       <li className="flex items-center gap-2">
                         <Check className="w-3.5 h-3.5 text-emerald-600 shrink-0" />
-                        <span>Doctor Medical Paper Format</span>
+                        <span>Doctor Medical Certificate Format</span>
                       </li>
                     </ul>
                   </div>
@@ -1579,7 +1579,7 @@ export default function KanpurLocationClient({ faqs }: Props) {
                   14. Frequently Asked Questions: Kanpur Wills
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Answers to legal queries regarding Will making, SRO filing, KDA asset mutations, and farm estate in Kanpur Nagar:
+                  Answers to legal queries about Will making, SRO registration, KDA property mutations, and farm succession in Kanpur Nagar:
                 </p>
               </div>
 
@@ -1627,7 +1627,7 @@ export default function KanpurLocationClient({ faqs }: Props) {
                   15. Legal References &amp; Kanpur Legal Portals
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Authoritative statutes, government portals, and office guidelines governing estate planning and asset name change across Kanpur, Uttar Pradesh:
+                  Trusted statutes, government portals, and office guidelines governing estate planning and property mutation across Kanpur, Uttar Pradesh:
                 </p>
               </div>
 
@@ -1642,10 +1642,10 @@ export default function KanpurLocationClient({ faqs }: Props) {
                     OFFICIAL PORTAL
                   </span>
                   <h3 className="font-bold text-sm text-slate-900 group-hover:text-[#C65378] transition-colors">
-                    IGRSUP Filing Portal
+                    IGRSUP Registration Portal
                   </h3>
                   <p className="text-xs text-slate-500 leading-relaxed">
-                    Stamps &amp; Filing Office UP e-appointment booking for Kanpur SROs.
+                    Stamps &amp; Registration Department UP e-appointment booking for Kanpur SROs.
                   </p>
                 </a>
 
@@ -1659,10 +1659,10 @@ export default function KanpurLocationClient({ faqs }: Props) {
                     CIVIC AUTHORITY
                   </span>
                   <h3 className="font-bold text-sm text-slate-900 group-hover:text-[#C65378] transition-colors">
-                    Kanpur Development Office
+                    Kanpur Development Authority
                   </h3>
                   <p className="text-xs text-slate-500 leading-relaxed">
-                    KDA Moti Jheel portal for home and shop asset name change.
+                    KDA Moti Jheel portal for home and commercial property mutation.
                   </p>
                 </a>
 
@@ -1688,10 +1688,10 @@ export default function KanpurLocationClient({ faqs }: Props) {
             {/* BOTTOM CONVERSION CTA BANNER */}
             <section className="rounded-3xl bg-gradient-to-br from-[#172228] to-[#212F35] text-white p-8 sm:p-12 text-center space-y-5 shadow-xl">
               <h3 className="text-2xl sm:text-3xl md:text-4xl font-extrabold text-white">
-                Protect Your Kanpur Assets &amp; Family Today
+                Protect Your Kanpur Properties &amp; Family Today
               </h3>
               <p className="text-sm sm:text-base text-slate-200 max-w-2xl mx-auto leading-relaxed">
-                Do not leave your hard-earned Kanpur assets and shop enterprises to painful city estate fights.
+                Do not leave your hard-earned Kanpur assets and commercial enterprises to painful city succession disputes.
                 Draft a legally robust Will online in minutes or consult our senior Uttar Pradesh estate lawyers.
               </p>
               <div className="pt-2 flex flex-col sm:flex-row items-center justify-center gap-4">
@@ -1706,7 +1706,7 @@ export default function KanpurLocationClient({ faqs }: Props) {
                   href="/contact"
                   className="w-full sm:w-auto px-6 py-3.5 rounded-full bg-white/10 hover:bg-white/15 text-white font-bold text-sm sm:text-base transition-all border border-white/20 text-center"
                 >
-                  Book Lawyer Talk
+                  Book Lawyer Consultation
                 </Link>
               </div>
             </section>
@@ -1751,7 +1751,7 @@ export default function KanpurLocationClient({ faqs }: Props) {
           >
             <div className="flex items-center justify-between pb-3 border-b border-slate-200">
               <span className="font-bold text-sm text-slate-900">
-                Visual Blueprint: Kanpur Estate Planning &amp; Filing Architecture
+                Visual Blueprint: Kanpur Estate Planning &amp; Registration Architecture
               </span>
               <button
                 onClick={() => setShowHighResModal(false)}
@@ -1770,7 +1770,7 @@ export default function KanpurLocationClient({ faqs }: Props) {
               />
             </div>
             <div className="pt-3 flex items-center justify-between text-xs text-slate-500">
-              <span>Kanpur Nagar SRO Filed &amp; KDA Name Change Compliant</span>
+              <span>Kanpur Nagar SRO Registered &amp; KDA Mutation Compliant</span>
               <a
                 href="/start"
                 onClick={handleStartDraft}

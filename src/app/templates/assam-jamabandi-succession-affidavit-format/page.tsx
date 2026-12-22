@@ -219,7 +219,7 @@ export default function AssamJamabandiAffidavitPage() {
             name: "Is probate compulsory in Assam to mutate Periodic Patta land under a Will?",
             acceptedAnswer: {
               "@type": "Answer",
-              text: "No. Under Section 213 read with Section 57 of the Indian Succession Act, 1925, probate is mandatory only in Mumbai, Kolkata, and Chennai presidency towns. In Assam, Hindu, Sikh, Jain, and Buddhist Wills can be produced directly before the Circle Officer for office mutation.",
+              text: "No. Probate is not mandatory in Assam. Since December 2025, it is optional across India. Wills can be produced directly before the Circle Officer for office mutation.",
             },
           },
           {

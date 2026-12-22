@@ -608,7 +608,7 @@ We, the undersigned legal heirs of the deceased Late [Full Name of Expat], holde
                       {
                         id: "stage1_death_cert",
                         label: "Stage 1: Only Death Certificate",
-                        desc: "Holding Saudi death paper; yet to apply for Legal Heir Certificate",
+                        desc: "Holding Saudi death certificate; yet to apply for Legal Heir Certificate",
                       },
                       {
                         id: "stage2_legal_heir",

@@ -77,7 +77,7 @@ const FAQS = [
   },
   {
     q: "Is an unregistered Codicil valid for a registered Will?",
-    a: "Yes. Under Section 18 of the Registration Act, filing a Will or Codicil at the office is optional. Still, courts check unregistered changes strictly. Filing it in Book 3 keeps the record clean.",
+    a: "Yes. Under Section 18 of the Registration Act, registering a Will or Codicil at the office is optional. Still, courts check unregistered changes strictly. Filing it in Book 3 keeps the record clean.",
   },
   {
     q: "How does the Sub-Registrar link a Codicil in Book 3?",
@@ -272,7 +272,7 @@ Address: [Complete Address]`;
 
           {/* Subtitle Paragraph (Plain language, readable, active voice) */}
           <p className="text-sm sm:text-base md:text-lg text-white/90 leading-relaxed max-w-3xl mx-auto mb-8">
-            Bought a new flat or bank deposit after filing your Will? Update small parts without writing the whole Will again.
+            Bought a new flat or bank deposit after registering your Will? Update small parts without writing the whole Will again.
             Get our free Codicil deed draft and Sub-Registrar filing guide today.
           </p>
 
@@ -985,7 +985,7 @@ Address: [Complete Address]`}
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
                       The Supreme Court ruled that a Codicil stands equal to a Will in court. Heirs must prove it under Section 68 of the
-                      Evidence Act (now Section 68 BSA, 2023) by calling at least one signing witness to the court stand.
+                      Evidence Act (now Section 68 BSA, 2023) by calling at least one attesting witness to the court stand.
                     </p>
                   </div>
 
@@ -1115,7 +1115,7 @@ Address: [Complete Address]`}
               <div className="bg-white rounded-2xl border border-slate-200/90 p-5 sm:p-6 shadow-xs space-y-4 text-xs sm:text-sm text-slate-700 leading-relaxed">
                 <p>
                   WillDrafting.in is powered by <strong>AMA Legal Solutions</strong>. Our legal team writes clear, dispute-proof Wills,
-                  Codicils, and family settlements across India. We help families file Book 3 deeds smoothly and avoid costly probate fights.
+                  Codicils, and family settlements across India. We help families file Book 3 deeds smoothly and avoid costly probate disputes.
                 </p>
                 <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 pt-2 text-center">
                   <div className="p-3 rounded-xl bg-slate-50 border border-slate-200">
@@ -1236,7 +1236,7 @@ Address: [Complete Address]`}
                       href="/templates/attesting-witness-affidavit-probate-format"
                       className="px-3 py-1.5 rounded-lg bg-slate-100 text-slate-800 hover:bg-rose-50 hover:text-rose-800 font-bold"
                     >
-                      Witness Sworn Note Format
+                      Witness Affidavit Format
                     </Link>
                     <Link
                       href="/templates/revocation-of-will-deed-format-india"
@@ -1248,7 +1248,7 @@ Address: [Complete Address]`}
                       href="/templates/family-settlement-agreement-format-india"
                       className="px-3 py-1.5 rounded-lg bg-slate-100 text-slate-800 hover:bg-rose-50 hover:text-rose-800 font-bold"
                     >
-                      Family Deal Format
+                      Family Settlement Format
                     </Link>
                   </div>
                 </div>

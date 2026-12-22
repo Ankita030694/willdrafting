@@ -51,7 +51,7 @@ const QUESTIONS: QuestionConfig[] = [
     number: 1,
     question: "Is the Will contested or likely to be challenged by any legal heir?",
     subtitle:
-      "Fights regarding mental capacity, forged signatures, or unequal asset shares among children or siblings.",
+      "Disputes regarding mental capacity, forged signatures, or unequal asset shares among children or siblings.",
     rationale:
       "Sections 276 & 289, Indian Succession Act: If any family member disputes the Will, getting a court probate provides conclusive proof that the Will is genuine. Once the court grants probate, it binds the entire world and stops civil property lawsuits.",
     statute: "Section 276 & 289, Indian Succession Act, 1925",
@@ -69,12 +69,12 @@ const QUESTIONS: QuestionConfig[] = [
   {
     id: "q3_location",
     number: 3,
-    question: "Does the estate include land asset in Mumbai, Chennai, or Kolkata?",
+    question: "Did the Will maker die before 20 December 2025, leaving a home or land in Mumbai, Chennai, or Kolkata?",
     subtitle:
-      "Flats, plots, houses, or shop shops located within the city limits of these three cities.",
+      "The law changed on this date. Answer No if the death was later, or if there is no property in these three cities.",
     rationale:
-      "Sections 57 & 213, Indian Succession Act: Probate is 100% compulsory by law for Hindu, Buddhist, Sikh, and Jain Wills that deal with real estate situated in Mumbai, Chennai, or Kolkata.",
-    statute: "Section 57 & Section 213, Indian Succession Act, 1925",
+      "Until December 2025, Section 213 of the Indian Succession Act made probate compulsory for most Wills in Mumbai, Chennai, and Kolkata. The Repealing and Amending Act, 2025 removed that rule. For older deaths, a lawyer should check if the old rule still matters.",
+    statute: "Repealing and Amending Act, 2025 (removed Section 213)",
   },
   {
     id: "q4_bank",
@@ -91,7 +91,7 @@ const QUESTIONS: QuestionConfig[] = [
     number: 5,
     question: "Is an executor named in the Will who is alive, competent, and willing to act?",
     subtitle:
-      "Check whether a specific person was named in the Will to distribute your asset.",
+      "Check whether a specific person was named in the Will to distribute your property.",
     rationale:
       "Section 222, Indian Succession Act: Court probate can ONLY be granted to an executor named in the Will. If no executor is named, or if that person has passed away, your family must apply for 'Letters of Administration with Will Annexed' instead.",
     statute: "Section 222 & Section 232, Indian Succession Act, 1925",
@@ -101,12 +101,12 @@ const QUESTIONS: QuestionConfig[] = [
 const TOC_ITEMS = [
   { id: "statutory-framework", label: "1. What is Probate & When is It Needed?" },
   { id: "interactive-diagnostic-tool", label: "2. Free Probate Checker Tool" },
-  { id: "presidential-towns-rule", label: "3. The 3 Needed Cities (Mumbai, Chennai, Kolkata)" },
-  { id: "diagnostic-matrix", label: "4. The 5 Common Reasons Courts Require Probate" },
+  { id: "presidential-towns-rule", label: "3. The December 2025 Law Change" },
+  { id: "diagnostic-matrix", label: "4. The 5 Common Reasons to Seek Probate" },
   { id: "state-by-state-guide", label: "5. State-by-State Rules Across India" },
   { id: "visual-blueprint", label: "6. Visual Guide to the Probate Process" },
   { id: "step-by-step-sop", label: "7. Step-by-Step Court Process" },
-  { id: "legal-instruments-compared", label: "8. Probate vs Letters of Care vs Estate Paper" },
+  { id: "legal-instruments-compared", label: "8. Probate vs Letters of Administration vs Succession Certificate" },
   { id: "court-fees-and-timelines", label: "9. State Court Fees & Expected Timelines" },
   { id: "defensive-estate-planning", label: "10. How to Avoid Probate Hassles in Advance" },
   { id: "specialized-scenarios", label: "11. Special Scenarios (NRIs, Lost Wills & Foreign Grants)" },
@@ -118,31 +118,31 @@ const TOC_ITEMS = [
 const FAQS = [
   {
     q: "What is Probate of a Will in simple words?",
-    a: "Probate is an official paper issued by a court confirming that a Will is genuine and that the executor named in it has the legal right to distribute the deceased person's asset (Section 2(f), Indian Succession Act, 1925). It is the court's stamp of authenticity, proving to banks, registrars, and society offices that no one can fight the executor's office.",
+    a: "Probate is an official certificate issued by a court confirming that a Will is genuine and that the executor named in it has the legal right to distribute the deceased person's property (Section 2(f), Indian Succession Act, 1925). It is the court's stamp of authenticity, proving to banks, registrars, and society offices that no one can dispute the executor's authority.",
   },
   {
-    q: "Where in India is Probate needed by law?",
-    a: "Under Sections 57 and 213 of the Indian Succession Act, probate is needed by law ONLY if: (1) The Will was signed in Mumbai, Chennai, or Kolkata, or (2) The Will deals with asset (flats, land, houses) located in Mumbai, Chennai, or Kolkata (for Hindu, Buddhist, Sikh, and Jain Will makers). Outside these three cities, probate is generally a choice.",
+    q: "Where in India is Probate compulsory by law?",
+    a: "Nowhere, since December 2025. The Repealing and Amending Act, 2025 removed Section 213 of the Indian Succession Act. That section had made probate compulsory for most Wills in Mumbai, Chennai, and Kolkata. Heirs can now rely on a valid Will without probate in every city. You may still apply by choice. If the person died before 20 December 2025, ask a lawyer first, as the old rule may still matter.",
   },
   {
-    q: "Do I need probate for assets in Delhi, Bengaluru, Pune, or Hyderabad?",
-    a: "No, probate is not required by law in cities like Delhi NCR, Bengaluru, Hyderabad, Pune, Ahmedabad, Lucknow, or Chandigarh. The Supreme Court of India (Kanta Yadav v. Om Prakash Yadav, 2020) confirmed that asset rights under a valid Will can be established outside Mumbai, Chennai, and Kolkata without getting a court probate.",
+    q: "Do I need probate for properties in Delhi, Bengaluru, Pune, or Hyderabad?",
+    a: "No, probate is not required by law in cities like Delhi NCR, Bengaluru, Hyderabad, Pune, Ahmedabad, Lucknow, or Chandigarh. The Supreme Court of India (Kanta Yadav v. Om Prakash Yadav, 2020) confirmed this for Delhi and other states. Since December 2025, the same is true in Mumbai, Chennai, and Kolkata.",
   },
   {
-    q: "Why do banks or housing societies still ask for probate if it is not needed?",
-    a: "Banks and cooperative housing societies often ask for probate for safety, especially when large bank balances (over ₹25 Lakhs) or valuable flats are involved, or if other relatives object. Under Section 216 of the Act, if a bank pays out based on a court probate, the bank cannot be sued later by angry relatives. However, if all legal heirs agree and sign an Indemnity Bond and No Objection Papers (NOCs), institutions can release funds without court probate.",
+    q: "Why do banks or housing societies still ask for probate if it is not mandatory?",
+    a: "Banks and cooperative housing societies often ask for probate for safety, especially when large bank balances (over ₹25 Lakhs) or valuable flats are involved, or if other relatives object. Under Section 216 of the Act, if a bank pays out based on a court probate, the bank cannot be sued later by angry relatives. However, if all legal heirs agree and sign an Indemnity Bond and No Objection Certificates (NOCs), institutions can release funds without court probate.",
   },
   {
     q: "What happens if the Will does not name an executor?",
-    a: "Under Section 222 of the Act, a court can only grant probate to a person explicitly named as 'Executor' in the Will. If no executor was named, or if the named executor has passed away or refuses to act, the court cannot grant probate. Instead, the family heirs must apply for Letters of Care with Will Annexed (under Section 232).",
+    a: "Under Section 222 of the Act, a court can only grant probate to a person explicitly named as 'Executor' in the Will. If no executor was named, or if the named executor has passed away or refuses to act, the court cannot grant probate. Instead, the family heirs must apply for Letters of Administration with Will Annexed (under Section 232).",
   },
   {
-    q: "Can a plain paper, plain Will get court probate?",
-    a: "Yes! In India, registering a Will is completely a choice under Section 18(e) of the Filing Act, 1908. A Will written on ordinary white paper is 100% legally valid as long as the person signed it in front of two witnesses who also signed (Section 63). Courts across India grant probate for plain plain-paper Wills every day.",
+    q: "Can a plain paper, unregistered Will get court probate?",
+    a: "Yes! In India, registering a Will is completely optional under Section 18(e) of the Registration Act, 1908. A Will written on ordinary white paper is 100% legally valid as long as the person signed it in front of two witnesses who also signed (Section 63). Courts across India grant probate for unregistered plain-paper Wills every day.",
   },
   {
-    q: "What is the difference between Probate and a Estate Paper?",
-    a: "A Probate is issued only when there is a valid Will, and covers both land/flats (land assets) and money/shares (cash assets). A Estate Paper is used when someone passes away without a Will, and can ONLY be used to claim bank balances, shares, mutual funds, or debts (cash assets)—it cannot be used for land or flats.",
+    q: "What is the difference between Probate and a Succession Certificate?",
+    a: "A Probate is issued only when there is a valid Will, and covers both land/flats (immovable assets) and money/shares (movable assets). A Succession Certificate is used when someone passes away without a Will, and can ONLY be used to claim bank balances, shares, mutual funds, or debts (movable assets)—it cannot be used for land or flats.",
   },
   {
     q: "How long does it take to get probate from court?",
@@ -154,7 +154,7 @@ const FAQS = [
   },
   {
     q: "Do NRIs need Indian court approval for a Will made abroad?",
-    a: "Yes. If an NRI leaves an overseas Will (made in the US, UK, Canada, UAE, etc.) that was probated in a foreign court, Indian sub-registrars and banks will not accept that foreign order directly. Under Section 228 of the Indian Succession Act, the family must file an form in an Indian court to get Letters of Care based on the certified foreign Will.",
+    a: "Yes. If an NRI leaves an overseas Will (made in the US, UK, Canada, UAE, etc.) that was probated in a foreign court, Indian sub-registrars and banks will not accept that foreign order directly. Under Section 228 of the Indian Succession Act, the family must file an application in an Indian court to get Letters of Administration based on the certified foreign Will.",
   },
 ];
 
@@ -256,37 +256,7 @@ export default function ProbateCheckerClient() {
 
     const { q1_contested, q2_foreign, q3_location, q4_bank, q5_executor } = answers;
 
-    // Trigger 1: Immovable property in Mumbai, Chennai, or Kolkata
-    if (q3_location === true) {
-      if (q5_executor === false) {
-        return {
-          status: "mandatory_loa",
-          level: "Mandatory (Letters of Administration)",
-          color: "rose",
-          badge: "Court Grant Mandatory",
-          title: "Letters of Administration with Will Annexed Required",
-          description:
-            "Because real estate is located in Mumbai, Chennai, or Kolkata, court certification is needed under Section 57 and Section 213. Since no executor is named or available, the court must grant Letters of Care with Will Annexed under Section 232.",
-          mandatory: true,
-          requiresLoa: true,
-          actionType: "lawyer",
-        };
-      }
-      return {
-        status: "mandatory_probate",
-        level: "Mandatory by Statute",
-        color: "rose",
-        badge: "Court Probate Mandatory",
-        title: "High Court Probate Petition Required Under Section 213",
-        description:
-          "Under Section 57 and Section 213 of the Indian Succession Act, 1925, probate is legally needed for Hindu, Buddhist, Sikh, and Jain Wills concerning land asset in Mumbai, Chennai, or Kolkata. Sub-Registrars and housing societies cannot mutate ownership without court probate.",
-        mandatory: true,
-        requiresLoa: false,
-        actionType: "lawyer",
-      };
-    }
-
-    // Trigger 2: Contested Will
+    // Trigger 1: Contested Will
     if (q1_contested === true) {
       return {
         status: "high_risk_contested",
@@ -295,14 +265,14 @@ export default function ProbateCheckerClient() {
         badge: "Court Probate Essential",
         title: "Probate Petition Strongly Advised to Settle Legal Title",
         description:
-          "Your Will is facing fight or caveat from legal heirs. Outside presidency towns, an unprobated Will has weak proof defense against civil suits. A court probate order is a judgment in rem that conclusively establishes validity against all disputing relatives.",
+          "Your Will is facing dispute or caveat from legal heirs. Without probate, the Will can be attacked in a civil suit at any time. A court probate order is a judgment in rem that conclusively establishes validity against all disputing relatives.",
         mandatory: false,
         requiresLoa: q5_executor === false,
         actionType: "lawyer",
       };
     }
 
-    // Trigger 3: Foreign Will or NRI Assets
+    // Trigger 2: Foreign Will or NRI Assets
     if (q2_foreign === true) {
       return {
         status: "ancillary_probate",
@@ -311,9 +281,25 @@ export default function ProbateCheckerClient() {
         badge: "Section 228 Filing Needed",
         title: "Indian Ancillary Letters of Administration Required",
         description:
-          "Indian authorities do not execute foreign court probate decrees directly. Under Section 228 of the Act, you must file an ancillary petition for Letters of Care with an authenticated copy of the foreign Will in the competent Indian District or High Court.",
+          "Indian authorities do not execute foreign court probate decrees directly. Under Section 228 of the Act, you must file an ancillary petition for Letters of Administration with an authenticated copy of the foreign Will in the competent Indian District or High Court.",
         mandatory: true,
         requiresLoa: true,
+        actionType: "lawyer",
+      };
+    }
+
+    // Trigger 3: death before Section 213 was removed, with property in the three old cities
+    if (q3_location === true) {
+      return {
+        status: "pre_repeal_death",
+        level: "Check With a Lawyer",
+        color: "amber",
+        badge: "Death Before the Law Changed",
+        title: "The Old Probate Rule May Still Matter",
+        description:
+          "Until 20 December 2025, most Wills covering a home or land in Mumbai, Chennai, or Kolkata needed probate. That rule is now gone, but it may still affect an older death. Ask a lawyer to check the dates and the Will before you transfer the property.",
+        mandatory: false,
+        requiresLoa: q5_executor === false,
         actionType: "lawyer",
       };
     }
@@ -327,14 +313,14 @@ export default function ProbateCheckerClient() {
         badge: "Institution Demands Clearance",
         title: "Probate or Legal Heir Indemnity Clearance Required",
         description:
-          "While probate is not mandated by statute outside Mumbai, Chennai, and Kolkata, financial institutions demand it for legal immunity under Section 216. Our lawyers can petition the court or negotiate release via full Indemnity Bonds and legal heir NOCs.",
+          "Probate is no longer compulsory anywhere in India. Even so, some banks and societies ask for it, as it protects them under Section 216. Our lawyers can petition the court or negotiate release via full Indemnity Bonds and legal heir NOCs.",
         mandatory: false,
         requiresLoa: q5_executor === false,
         actionType: "lawyer",
       };
     }
 
-    // Trigger 5: No Executor Named (in non-presidency jurisdictions)
+    // Trigger 5: No Executor Named
     if (q5_executor === false) {
       return {
         status: "loa_unnamed_executor",
@@ -343,7 +329,7 @@ export default function ProbateCheckerClient() {
         badge: "Section 232 Applicable",
         title: "Letters of Administration Required Instead of Probate",
         description:
-          "Under Section 222, probate is granted only to a named executor. If you need court certification outside presidency towns, your petition must be for Letters of Care with Will Annexed under Section 232, filed by the primary heir.",
+          "Under Section 222, probate is granted only to a named executor. If you choose to seek a court grant, your petition must be for Letters of Administration with Will Annexed under Section 232, filed by the primary beneficiary.",
         mandatory: false,
         requiresLoa: true,
         actionType: "lawyer",
@@ -358,7 +344,7 @@ export default function ProbateCheckerClient() {
       badge: "Zero Court Mandate",
       title: "Probate is Not Compulsory Under Indian Succession Law",
       description:
-        "Your estate is located outside Mumbai, Chennai, and Kolkata, the Will is uncontested, domestic, and has a named executor. Under Supreme Court precedent (Kanta Yadav, 2020), Section 213 does not apply. You can transfer asset and bank assets directly using legal heirship papers and an Indemnity Bond.",
+        "The Will is uncontested, made in India, and has a named executor. Section 213, which once made probate compulsory in three cities, was removed in December 2025. You can transfer property and bank assets directly using legal heirship documents and an Indemnity Bond.",
       mandatory: false,
       requiresLoa: false,
       actionType: "start",
@@ -392,9 +378,9 @@ export default function ProbateCheckerClient() {
           {/* Subtitle Paragraph */}
           <p className="text-sm sm:text-base md:text-lg text-white/90 leading-relaxed max-w-3xl mx-auto mb-8">
             Answer 5 quick legal questions to determine if your Will requires High Court
-            probate under Section 57 and Section 213 of the Indian Succession Act, 1925. Discover
-            area rules for Mumbai, Chennai, and Kolkata, manage bank deadlocks, and download
-            your legal diagnostic summary.
+            probate. The law changed in December 2025, and probate is no longer compulsory in
+            Mumbai, Chennai, or Kolkata. See when it still helps, how to deal with a bank that
+            asks for it, and download your summary.
           </p>
 
           {/* Action CTAs in Hero */}
@@ -489,11 +475,11 @@ export default function ProbateCheckerClient() {
             <div className="bg-white rounded-2xl border border-slate-200/90 shadow-xs p-4 text-xs text-slate-600 space-y-2">
               <div className="flex items-center gap-2 font-bold text-[#172228]">
                 <ShieldCheck className="w-4 h-4 text-[#5F7E75]" />
-                <span>Legal Office</span>
+                <span>Legal Authority</span>
               </div>
               <p className="leading-relaxed text-[11px]">
-                Governed under Sections 57, 211, 213, 222, 228, 232 & 276 of the Indian Succession
-                Act, 1925, and Supreme Court judgments in Clarence Pais (2001) and Kanta Yadav
+                Governed under Sections 57, 211, 222, 228, 232 & 276 of the Indian Succession
+                Act, 1925, the Repealing and Amending Act, 2025, and Supreme Court judgments in Clarence Pais (2001) and Kanta Yadav
                 (2020).
               </p>
             </div>
@@ -513,18 +499,16 @@ export default function ProbateCheckerClient() {
                 <li className="flex items-start gap-2">
                   <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
                   <span>
-                    <strong>Presidency Towns Mandate:</strong> Probate is legally needed ONLY
-                    for Hindu, Sikh, Jain, and Buddhist Wills made in Mumbai, Chennai, and Kolkata,
-                    or concerning land asset situated within those 3 cities (Section 57 &
-                    213).
+                    <strong>December 2025 Change:</strong> Probate is no longer compulsory in
+                    Mumbai, Chennai, or Kolkata. The Repealing and Amending Act, 2025 removed
+                    Section 213, the rule that required it.
                   </span>
                 </li>
                 <li className="flex items-start gap-2">
                   <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
                   <span>
-                    <strong>Non-Presidency Exemption:</strong> Outside Mumbai, Chennai, and Kolkata
-                    (e.g., Delhi NCR, Bengaluru, Pune, Hyderabad, UP), probate is NOT legally
-                    needed. An unprobated Will is fully valid under Supreme Court precedent.
+                    <strong>When It Still Helps:</strong> Apply for probate if heirs disagree, or if a bank,
+                    housing society, or buyer asks for a court order.
                   </span>
                 </li>
                 <li className="flex items-start gap-2">
@@ -532,7 +516,7 @@ export default function ProbateCheckerClient() {
                   <span>
                     <strong>The Named Executor Rule:</strong> Under Section 222, probate can be
                     granted ONLY to an executor explicitly named in the Will. If no executor is
-                    named, the court issues Letters of Care with Will Annexed under
+                    named, the court issues Letters of Administration with Will Annexed under
                     Section 232.
                   </span>
                 </li>
@@ -540,8 +524,8 @@ export default function ProbateCheckerClient() {
                   <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
                   <span>
                     <strong>Foreign Wills & NRIs:</strong> Overseas Wills probated abroad cannot be
-                    used directly in India. Heirs must obtain ancillary Letters of
-                    Care under Section 228 from an Indian court.
+                    used directly in India. Beneficiaries must obtain ancillary Letters of
+                    Administration under Section 228 from an Indian court.
                   </span>
                 </li>
               </ul>
@@ -558,11 +542,11 @@ export default function ProbateCheckerClient() {
               </h2>
               <div className="space-y-3 text-slate-700 leading-relaxed text-sm md:text-base">
                 <p>
-                  In Indian estate law, probate is the formal paper issued by a court of
-                  competent area confirming that a Will was genuinely signed by a
+                  In Indian estate law, probate is the formal certificate issued by a court of
+                  competent jurisdiction confirming that a Will was genuinely signed by a
                   Will maker of sound mind. Under Section 2(f) of the Indian Succession Act, 1925,
                   probate is defined as &ldquo;the copy of a Will certified under the seal of a
-                  court of competent area with a grant of care to the estate of the
+                  court of competent jurisdiction with a grant of administration to the estate of the
                   Will maker.&rdquo;
                 </p>
                 <p>
@@ -575,7 +559,7 @@ export default function ProbateCheckerClient() {
                 </p>
                 <p>
                   Under Section 211 of the Indian Succession Act, the executor named in the Will
-                  becomes the legal agent of the deceased for all purposes. Also,
+                  becomes the legal representative of the deceased for all purposes. Also,
                   Section 216 provides legal indemnity to any bank, tenant, or debtor who pays
                   money to an executor holding a court probate.
                 </p>
@@ -596,8 +580,8 @@ export default function ProbateCheckerClient() {
               </h3>
               <p className="text-slate-700 leading-relaxed text-sm md:text-base">
                 Select Yes or No for the 5 legal criteria below. The diagnostic engine applies
-                Sections 57, 213, 222, and 228 of the Indian Succession Act to determine if your
-                estate requires court probate.
+                the Indian Succession Act, as changed in December 2025, to show if your
+                estate needs a court order.
               </p>
 
               {/* Progress Bar & Counter */}
@@ -773,9 +757,9 @@ export default function ProbateCheckerClient() {
                         <span>Recommended Legal Course of Action:</span>
                       </div>
                       <p className="text-slate-700">
-                        Probate is completely a choice for your estate. You do not need expensive court
-                        court fights. Ensure your Will has Section 63 compliant witness signing, medical fitness
-                        certification, and filed nominations to enable direct asset transfer.
+                        Probate is completely optional for your estate. You do not need expensive court
+                        litigation. Ensure your Will has Section 63 compliant attestation, medical fitness
+                        certification, and registered nominations to enable direct property transfer.
                       </p>
                     </div>
                   )}
@@ -796,7 +780,7 @@ export default function ProbateCheckerClient() {
                         onClick={handleStartDraft}
                         className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3 rounded-xl bg-white border border-slate-300 hover:bg-slate-50 text-slate-800 font-bold text-sm"
                       >
-                        <span>Draft Fight-Proof Will</span>
+                        <span>Draft Challenge-Proof Will</span>
                         <ArrowRight className="w-4 h-4" />
                       </button>
                     </>
@@ -829,55 +813,28 @@ export default function ProbateCheckerClient() {
                 <span>GEOGRAPHIC JURISDICTION</span>
               </div>
               <h3 className="text-xl sm:text-2xl md:text-3xl font-extrabold text-slate-900 tracking-tight">
-                3. Presidential Towns Rule: Section 57 & 213 Areas
+                3. Mumbai, Chennai, and Kolkata: What Changed in 2025
               </h3>
               <div className="space-y-3 text-slate-700 leading-relaxed text-sm md:text-base">
                 <p>
-                  A common point of confusion among Indian families is why probate is required in
-                  Mumbai or Kolkata but completely a choice in Delhi or Bengaluru. The answer lies
-                  in the colonial legal architecture preserved in Section 57 and Section 213 of
-                  the Indian Succession Act, 1925.
+                  For almost a century, Mumbai, Chennai, and Kolkata had their own rule. Section 213 of the
+                  Indian Succession Act, 1925 said that most Wills in these cities could not be used in
+                  court without probate. In the rest of India, probate was a choice.
                 </p>
                 <p>
-                  Section 213(1) establishes the general principle that no executor or legatee can
-                  establish any right in court under a Will without obtaining probate. However,
-                  Section 213(2) creates a massive legal carve-out for Hindus, Buddhists, Sikhs,
-                  and Jains. Under Section 213(2), this rule applies ONLY to Wills specified
-                  in Section 57, clauses (a) and (b):
+                  On 20 December 2025, the <strong>Repealing and Amending Act, 2025</strong> removed Section
+                  213. Heirs in these three cities can now rely on a valid Will without probate, just like
+                  heirs in Delhi or Bengaluru.
                 </p>
-                <div className="bg-white rounded-2xl border border-slate-200/90 p-5 space-y-3">
-                  <div className="flex items-start gap-2.5">
-                    <span className="w-6 h-6 rounded-full bg-rose-50 text-[#C65378] font-bold text-xs flex items-center justify-center shrink-0 mt-0.5">
-                      A
-                    </span>
-                    <div className="text-xs sm:text-sm text-slate-700">
-                      <strong>Section 57(a) — Territorial Signing:</strong> Wills made within the
-                      local limits of the ordinary original civil area of the High Courts of
-                      Judicature at Fort William (Kolkata), Madras (Chennai), and Bombay (Mumbai).
-                    </div>
-                  </div>
-                  <div className="flex items-start gap-2.5">
-                    <span className="w-6 h-6 rounded-full bg-rose-50 text-[#C65378] font-bold text-xs flex items-center justify-center shrink-0 mt-0.5">
-                      B
-                    </span>
-                    <div className="text-xs sm:text-sm text-slate-700">
-                      <strong>Section 57(b) — Asset Situate Rule:</strong> Wills made outside
-                      those territories, but relating to land asset situated within the
-                      ordinary original civil area of Mumbai, Chennai, or Kolkata.
-                    </div>
-                  </div>
+                <div className="p-4 rounded-2xl bg-amber-50 border border-amber-200 text-sm">
+                  <strong>Did the person die before 20 December 2025?</strong> The old rule may still matter
+                  for that estate. Ask a lawyer to check the dates before you transfer the property.
                 </div>
                 <p>
-                  In the landmark judgment <strong>Clarence Pais v. Union of India (2001) 4 SCC 325</strong>,
-                  the Supreme Court affirmed that Section 213 does not apply to Wills signed outside
-                  these three historic presidential cities unless the Will affects land asset
-                  located inside them.
-                </p>
-                <p>
-                  This position was reaffirmed in <strong>Kanta Yadav v. Om Prakash Yadav (2020) 14 SCC 102</strong>,
-                  where the Supreme Court held that in Delhi, Haryana, and Punjab, probate of a Hindu
-                  Will is not needed, and heirs can establish rights directly in court
-                  without prior probate certification.
+                  Probate itself has not gone away. An executor can still apply for it. It is worth the cost
+                  when heirs disagree, or when a bank, housing society, or buyer wants a court order. In{" "}
+                  <strong>Kanta Yadav v. Om Prakash Yadav (2020) 14 SCC 102</strong>, the Supreme Court had
+                  already held that heirs in Delhi, Haryana, and Punjab can prove a Will without it.
                 </p>
               </div>
             </section>
@@ -912,7 +869,7 @@ export default function ProbateCheckerClient() {
                         <td className="py-3 px-4 font-bold text-slate-900">
                           1. Contested Will
                         </td>
-                        <td className="py-3 px-4">Caveat filed or heirs fight validity</td>
+                        <td className="py-3 px-4">Caveat filed or heirs dispute validity</td>
                         <td className="py-3 px-4 font-mono text-[11px]">Sec 276 & 284 ISA</td>
                         <td className="py-3 px-4 text-rose-600 font-semibold">
                           Probate judgment in rem required
@@ -930,12 +887,12 @@ export default function ProbateCheckerClient() {
                       </tr>
                       <tr className="hover:bg-slate-50/80">
                         <td className="py-3 px-4 font-bold text-slate-900">
-                          3. Asset in Mumbai / Chennai / Kolkata
+                          3. Older Death in Mumbai / Chennai / Kolkata
                         </td>
-                        <td className="py-3 px-4">Land asset in presidency towns</td>
-                        <td className="py-3 px-4 font-mono text-[11px]">Sec 57 & 213 ISA</td>
+                        <td className="py-3 px-4">Death before 20 December 2025</td>
+                        <td className="py-3 px-4 font-mono text-[11px]">Repealing and Amending Act, 2025</td>
                         <td className="py-3 px-4 text-rose-600 font-semibold">
-                          Statutorily needed for Hindus
+                          Old rule may apply; ask a lawyer
                         </td>
                       </tr>
                       <tr className="hover:bg-slate-50/80">
@@ -971,13 +928,12 @@ export default function ProbateCheckerClient() {
                 <span>STATEWISE LEGAL GUIDE</span>
               </div>
               <h3 className="text-xl sm:text-2xl md:text-3xl font-extrabold text-slate-900 tracking-tight">
-                5. State-by-State Guide: Where Probate is Needed in India
+                5. State-by-State Guide: Probate Practice in India
               </h3>
               <div className="space-y-3 text-slate-700 leading-relaxed text-sm md:text-base">
                 <p>
-                  Court probate rules vary dramatically across Indian states. The table below details
-                  the practical and legal rules enforced by High Courts and revenue
-                  offices across India:
+                  Since December 2025, one rule covers all of India: probate is a choice. Local practice still
+                  varies. The table below shows what offices in each place tend to ask for:
                 </p>
 
                 <div className="bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-xs">
@@ -996,54 +952,52 @@ export default function ProbateCheckerClient() {
                           <td className="py-3 px-4 font-bold text-slate-900">
                             Mumbai (Maharashtra)
                           </td>
-                          <td className="py-3 px-4 text-rose-600 font-bold">Needed</td>
-                          <td className="py-3 px-4">Sec 57(a)/(b) & Bombay HC Rules</td>
+                          <td className="py-3 px-4 text-rose-600 font-bold">Optional since Dec 2025</td>
+                          <td className="py-3 px-4">Section 213 removed in Dec 2025</td>
                           <td className="py-3 px-4">
-                            Co-op housing societies and SRO insist on Bombay HC probate. Capped at
-                            ₹75k court fee.
+                            Some housing societies may still ask for probate. The court fee is capped
+                            at ₹75,000.
                           </td>
                         </tr>
                         <tr className="hover:bg-slate-50/80">
                           <td className="py-3 px-4 font-bold text-slate-900">
                             Rest of Maharashtra (Pune, Nagpur)
                           </td>
-                          <td className="py-3 px-4 text-emerald-600 font-bold">Not Needed</td>
-                          <td className="py-3 px-4">Outside Bombay HC original area</td>
+                          <td className="py-3 px-4 text-emerald-600 font-bold">Not Mandatory</td>
+                          <td className="py-3 px-4">Never compulsory</td>
                           <td className="py-3 px-4">
-                            Direct name change permitted with death cert, Will copy, and heir
-                            sworn notes.
+                            Direct mutation permitted with death cert, Will copy, and heir
+                            affidavits.
                           </td>
                         </tr>
                         <tr className="hover:bg-slate-50/80">
                           <td className="py-3 px-4 font-bold text-slate-900">
                             Kolkata (West Bengal)
                           </td>
-                          <td className="py-3 px-4 text-rose-600 font-bold">Needed</td>
-                          <td className="py-3 px-4">Fort William original area</td>
+                          <td className="py-3 px-4 text-rose-600 font-bold">Optional since Dec 2025</td>
+                          <td className="py-3 px-4">Section 213 removed in Dec 2025</td>
                           <td className="py-3 px-4">
-                            Calcutta High Court or City Civil Court probate required for Kolkata
-                            assets.
+                            Heirs can rely on a valid Will. Probate helps if the Will is disputed.
                           </td>
                         </tr>
                         <tr className="hover:bg-slate-50/80">
                           <td className="py-3 px-4 font-bold text-slate-900">
                             Chennai (Tamil Nadu)
                           </td>
-                          <td className="py-3 px-4 text-rose-600 font-bold">Needed</td>
-                          <td className="py-3 px-4">Madras High Court original area</td>
+                          <td className="py-3 px-4 text-rose-600 font-bold">Optional since Dec 2025</td>
+                          <td className="py-3 px-4">Section 213 removed in Dec 2025</td>
                           <td className="py-3 px-4">
-                            Madras High Court probate required for asset within Chennai city
-                            limits.
+                            Heirs can rely on a valid Will. Probate helps if the Will is disputed.
                           </td>
                         </tr>
                         <tr className="hover:bg-slate-50/80">
                           <td className="py-3 px-4 font-bold text-slate-900">
                             Delhi NCR
                           </td>
-                          <td className="py-3 px-4 text-emerald-600 font-bold">Not Needed</td>
+                          <td className="py-3 px-4 text-emerald-600 font-bold">Not Mandatory</td>
                           <td className="py-3 px-4">Kanta Yadav v. Om Prakash Yadav (SC 2020)</td>
                           <td className="py-3 px-4">
-                            DDA, MCD, and banks process transfer via filed Will, NOC, and
+                            DDA, MCD, and banks process transfer via registered Will, NOC, and
                             indemnity bond.
                           </td>
                         </tr>
@@ -1051,10 +1005,10 @@ export default function ProbateCheckerClient() {
                           <td className="py-3 px-4 font-bold text-slate-900">
                             Karnataka (Bengaluru)
                           </td>
-                          <td className="py-3 px-4 text-emerald-600 font-bold">Not Needed</td>
-                          <td className="py-3 px-4">Karnataka HC rulings on Sec 213</td>
+                          <td className="py-3 px-4 text-emerald-600 font-bold">Not Mandatory</td>
+                          <td className="py-3 px-4">Karnataka HC rulings</td>
                           <td className="py-3 px-4">
-                            BBMP khata transfer requires filed Will, family tree sworn note,
+                            BBMP khata transfer requires registered Will, family tree affidavit,
                             and death cert.
                           </td>
                         </tr>
@@ -1062,10 +1016,10 @@ export default function ProbateCheckerClient() {
                           <td className="py-3 px-4 font-bold text-slate-900">
                             Telangana & Andhra Pradesh
                           </td>
-                          <td className="py-3 px-4 text-emerald-600 font-bold">Not Needed</td>
+                          <td className="py-3 px-4 text-emerald-600 font-bold">Not Mandatory</td>
                           <td className="py-3 px-4">Hyderabad HC precedents</td>
                           <td className="py-3 px-4">
-                            GHMC and filing departments accept unprobated Wills with legal
+                            GHMC and registration departments accept unprobated Wills with legal
                             heir consent.
                           </td>
                         </tr>
@@ -1073,11 +1027,10 @@ export default function ProbateCheckerClient() {
                           <td className="py-3 px-4 font-bold text-slate-900">
                             Punjab & Haryana
                           </td>
-                          <td className="py-3 px-4 text-emerald-600 font-bold">Not Needed</td>
+                          <td className="py-3 px-4 text-emerald-600 font-bold">Not Mandatory</td>
                           <td className="py-3 px-4">Behari Lal Ram Charan (AIR 1968 P&H 108)</td>
                           <td className="py-3 px-4">
-                            Section 213 has no form in Punjab or Haryana. Unprobated Will is
-                            binding.
+                            A Will is valid here without probate.
                           </td>
                         </tr>
                       </tbody>
@@ -1098,7 +1051,7 @@ export default function ProbateCheckerClient() {
               </h3>
               <p className="text-slate-700 leading-relaxed text-sm md:text-base">
                 An authoritative roadmap illustrating how the 5 legal criteria direct an estate
-                toward needed probate, Letters of Care, or seamless direct transfer.
+                toward mandatory probate, Letters of Administration, or seamless direct transfer.
               </p>
 
               {/* Infographic Image Card */}
@@ -1140,7 +1093,7 @@ export default function ProbateCheckerClient() {
               </h3>
               <p className="text-slate-700 leading-relaxed text-sm md:text-base">
                 When probate is required, the named executor must follow a strict legal
-                step under the Indian Succession Act, 1925, and relevant High Court Original
+                process under the Indian Succession Act, 1925, and relevant High Court Original
                 Side Rules.
               </p>
 
@@ -1152,12 +1105,12 @@ export default function ProbateCheckerClient() {
                   </div>
                   <div className="space-y-1">
                     <h3 className="font-bold text-slate-900 text-base">
-                      Stage 1: Petition Drafting & Area Check (Section 270)
+                      Stage 1: Petition Drafting & Jurisdiction Check (Section 270)
                     </h3>
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Verify that the deceased had a fixed place of abode or left land asset
-                      within the court area. The named executor prepares the formal probate
-                      petition along with Schedule of Assets (cash and land) and list of all
+                      Verify that the deceased had a fixed place of abode or left immovable property
+                      within the court jurisdiction. The named executor prepares the formal probate
+                      petition along with Schedule of Assets (movable and immovable) and list of all
                       Class I legal heirs.
                     </p>
                   </div>
@@ -1185,12 +1138,12 @@ export default function ProbateCheckerClient() {
                   </div>
                   <div className="space-y-1">
                     <h3 className="font-bold text-slate-900 text-base">
-                      Stage 3: Signing Witness Sworn Note (Section 281 ISA & Section 68 Evidence Act)
+                      Stage 3: Attesting Witness Affidavit (Section 281 ISA & Section 68 Evidence Act)
                     </h3>
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      At least one signing witness must submit a sworn sworn note under Section 281,
+                      At least one attesting witness must submit a sworn affidavit under Section 281,
                       confirming that they personally saw the Will maker sign the Will and signed in
-                      the Will maker&rsquo;s physical presence. This step is statutorily needed.
+                      the Will maker&rsquo;s physical presence. This step is statutorily mandatory.
                     </p>
                   </div>
                 </div>
@@ -1217,11 +1170,11 @@ export default function ProbateCheckerClient() {
                   </div>
                   <div className="space-y-1">
                     <h3 className="font-bold text-slate-900 text-base">
-                      Stage 5: Asset Price Check & Ad Valorem Court Fee Payment
+                      Stage 5: Asset Valuation & Ad Valorem Court Fee Payment
                     </h3>
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      The court refers asset details to the Collector / Superintendent of Stamps
-                      to verify asset price check. The executor deposits the applicable ad valorem
+                      The court refers property details to the Collector / Superintendent of Stamps
+                      to verify property valuation. The executor deposits the applicable ad valorem
                       court fee (capped at ₹75,000 in Maharashtra).
                     </p>
                   </div>
@@ -1255,12 +1208,12 @@ export default function ProbateCheckerClient() {
                 <span>COMPARATIVE JURISPRUDENCE</span>
               </div>
               <h3 className="text-xl sm:text-2xl md:text-3xl font-extrabold text-slate-900 tracking-tight">
-                8. Legal Instruments Compared: Probate vs LOA vs Estate
+                8. Legal Instruments Compared: Probate vs LOA vs Succession
               </h3>
               <div className="space-y-3 text-slate-700 leading-relaxed text-sm md:text-base">
                 <p>
                   Indian law provides three distinct court instruments to administer or clear title
-                  to an estate. Choosing the wrong paper leads to dismissals and wasted court fees:
+                  to an estate. Choosing the wrong document leads to dismissals and wasted court fees:
                 </p>
 
                 <div className="bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-xs">
@@ -1279,35 +1232,35 @@ export default function ProbateCheckerClient() {
                         <tr className="hover:bg-slate-50/80">
                           <td className="py-3 px-4 font-bold text-slate-900">Probate</td>
                           <td className="py-3 px-4 font-mono text-[11px]">Sec 222 & 276 ISA</td>
-                          <td className="py-3 px-4 text-emerald-600 font-bold">Yes (Needed)</td>
+                          <td className="py-3 px-4 text-emerald-600 font-bold">Yes (Mandatory)</td>
                           <td className="py-3 px-4">Named Executor ONLY</td>
-                          <td className="py-3 px-4">All Cash & Land assets</td>
+                          <td className="py-3 px-4">All Movable & Immovable assets</td>
                         </tr>
                         <tr className="hover:bg-slate-50/80">
                           <td className="py-3 px-4 font-bold text-slate-900">
-                            Letters of Care (With Will)
+                            Letters of Administration (With Will)
                           </td>
                           <td className="py-3 px-4 font-mono text-[11px]">Sec 232 & 234 ISA</td>
                           <td className="py-3 px-4 text-emerald-600 font-bold">Yes</td>
-                          <td className="py-3 px-4">Heir / Universal Legatee</td>
-                          <td className="py-3 px-4">All Cash & Land assets</td>
+                          <td className="py-3 px-4">Beneficiary / Universal Legatee</td>
+                          <td className="py-3 px-4">All Movable & Immovable assets</td>
                         </tr>
                         <tr className="hover:bg-slate-50/80">
                           <td className="py-3 px-4 font-bold text-slate-900">
-                            Letters of Care (Without Will)
+                            Letters of Administration (Without Will)
                           </td>
                           <td className="py-3 px-4 font-mono text-[11px]">Sec 218 ISA</td>
-                          <td className="py-3 px-4 text-rose-600 font-bold">No (No-Will)</td>
+                          <td className="py-3 px-4 text-rose-600 font-bold">No (Intestate)</td>
                           <td className="py-3 px-4">Class I Legal Heirs</td>
-                          <td className="py-3 px-4">All Cash & Land assets</td>
+                          <td className="py-3 px-4">All Movable & Immovable assets</td>
                         </tr>
                         <tr className="hover:bg-slate-50/80">
                           <td className="py-3 px-4 font-bold text-slate-900">
-                            Estate Paper
+                            Succession Certificate
                           </td>
                           <td className="py-3 px-4 font-mono text-[11px]">Sec 370–390 ISA</td>
                           <td className="py-3 px-4 text-amber-600 font-bold">Either</td>
-                          <td className="py-3 px-4">Legal Heirs or Heirs</td>
+                          <td className="py-3 px-4">Legal Heirs or Beneficiaries</td>
                           <td className="py-3 px-4 text-rose-600 font-semibold">
                             Debts & Securities ONLY (No Real Estate)
                           </td>
@@ -1343,7 +1296,7 @@ export default function ProbateCheckerClient() {
                     <table className="w-full text-left text-xs sm:text-sm border-collapse min-w-[620px]">
                       <thead>
                         <tr className="bg-slate-900 text-white border-b border-slate-800">
-                          <th className="py-3 px-4 font-bold">Area / Forum</th>
+                          <th className="py-3 px-4 font-bold">Jurisdiction / Forum</th>
                           <th className="py-3 px-4 font-bold">Ad Valorem Court Fee</th>
                           <th className="py-3 px-4 font-bold">Legal Maximum Cap</th>
                           <th className="py-3 px-4 font-bold">Average Uncontested Duration</th>
@@ -1376,7 +1329,7 @@ export default function ProbateCheckerClient() {
                           </td>
                           <td className="py-3 px-4">Approx 3% under TN Court Fees Act</td>
                           <td className="py-3 px-4 text-rose-600 font-semibold">
-                            Subject to price check schedule
+                            Subject to valuation schedule
                           </td>
                           <td className="py-3 px-4">6 to 12 Months</td>
                         </tr>
@@ -1408,7 +1361,7 @@ export default function ProbateCheckerClient() {
                 10. Defensive Estate Planning: Avoiding Court Friction
               </h3>
               <p className="text-slate-700 leading-relaxed text-sm md:text-base">
-                If your asset is outside Mumbai, Chennai, and Kolkata, you can completely avoid
+                If your property is outside Mumbai, Chennai, and Kolkata, you can completely avoid
                 expensive court probate by following 4 defensive estate drafting rules:
               </p>
 
@@ -1421,7 +1374,7 @@ export default function ProbateCheckerClient() {
                   </div>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
                     Under Section 63, use two witnesses who are younger than you and receive zero
-                    bequests under the Will. This avoids the Section 67 heir witness
+                    bequests under the Will. This avoids the Section 67 beneficiary witness
                     forfeiture trap and ensures they can depose in court if ever questioned.
                   </p>
                 </div>
@@ -1429,10 +1382,10 @@ export default function ProbateCheckerClient() {
                 <div className="bg-white rounded-2xl border border-slate-200/90 p-5 shadow-xs space-y-2">
                   <div className="flex items-center gap-2 font-bold text-slate-900 text-base">
                     <FileCheck className="w-5 h-5 text-indigo-600" />
-                    <span>Doctor Mental Fitness Paper</span>
+                    <span>Doctor Mental Fitness Certificate</span>
                   </div>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                    Under Section 59, having a filed medical practitioner certify sound mental
+                    Under Section 59, having a registered medical practitioner certify sound mental
                     disposing capacity on the date of signing destroys allegations of cognitive
                     decline, dementia, or undue influence by disgruntled relatives.
                   </p>
@@ -1446,17 +1399,17 @@ export default function ProbateCheckerClient() {
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
                     As held by the Supreme Court in Sarbati Devi and Shakti Yezdani, nominees are
                     merely trustees. Align your bank FD and demat nominations to match your Will
-                    heirs so institutions release funds without court friction.
+                    beneficiaries so institutions release funds without court friction.
                   </p>
                 </div>
 
                 <div className="bg-white rounded-2xl border border-slate-200/90 p-5 shadow-xs space-y-2">
                   <div className="flex items-center gap-2 font-bold text-slate-900 text-base">
                     <Award className="w-5 h-5 text-emerald-600" />
-                    <span>A Choice SRO Filing</span>
+                    <span>Optional SRO Registration</span>
                   </div>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                    While a choice under Section 18 of the Filing Act, registering your Will
+                    While optional under Section 18 of the Registration Act, registering your Will
                     at the SRO office creates a public record under Section 114 of the
                     Indian Evidence Act, making allegations of post-death forgery nearly impossible.
                   </p>
@@ -1492,7 +1445,7 @@ export default function ProbateCheckerClient() {
                     If an NRI executes a Will in the US, UK, or UAE covering Indian property,
                     foreign probate decrees cannot directly transfer Indian real estate. Under
                     Section 228 of the Indian Succession Act, an ancillary petition for Letters of
-                    Care with an authenticated copy of the Will must be filed in India.
+                    Administration with an authenticated copy of the Will must be filed in India.
                   </p>
                 </div>
 
@@ -1503,8 +1456,8 @@ export default function ProbateCheckerClient() {
                   </div>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
                     When an excluded child or relative files a caveat in court, the probate
-                    petition is automatically converted into a regular civil Will suit. The
-                    propounder of the Will must examine signing witnesses and prove Will
+                    petition is automatically converted into a regular civil testamentary suit. The
+                    propounder of the Will must examine attesting witnesses and prove testamentary
                     capacity under stringent scrutiny.
                   </p>
                 </div>
@@ -1516,8 +1469,8 @@ export default function ProbateCheckerClient() {
                   </div>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
                     If the named executor dies before the Will maker, or formally renounces
-                    executorship under Section 230, the heirs cannot obtain probate. They
-                    must petition the court for Letters of Care with Will Annexed under
+                    executorship under Section 230, the beneficiaries cannot obtain probate. They
+                    must petition the court for Letters of Administration with Will Annexed under
                     Section 232 to distribute the estate.
                   </p>
                 </div>
@@ -1529,8 +1482,8 @@ export default function ProbateCheckerClient() {
                   </div>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
                     Under Bye-Law 35 of the Maharashtra Cooperative Societies Bye-Laws, housing
-                    societies in Mumbai require Bombay High Court probate or a court estate
-                    order before transferring share papers and membership to a legatee,
+                    societies in Mumbai require Bombay High Court probate or a court succession
+                    order before transferring share certificates and membership to a legatee,
                     despite nominee rules.
                   </p>
                 </div>
@@ -1566,12 +1519,12 @@ export default function ProbateCheckerClient() {
                 </div>
 
                 <p className="text-xs sm:text-sm text-slate-700 leading-relaxed">
-                  WillDrafting.in is India&rsquo;s premier estate planning and estate technology
-                  platform, powered by AMA Legal Solutions. Our senior Will bench possesses
+                  WillDrafting.in is India&rsquo;s premier estate planning and succession technology
+                  platform, powered by AMA Legal Solutions. Our senior testamentary bench possesses
                   over a decade of trial and appellate experience across the Supreme Court of India,
                   Delhi High Court, Bombay High Court, Calcutta High Court, and District Courts
-                  nationwide. We have structured over 15,000 fight-proof Wills and successfully
-                  navigated hundreds of complex probate petitions and Letters of Care.
+                  nationwide. We have structured over 15,000 dispute-proof Wills and successfully
+                  navigated hundreds of complex probate petitions and Letters of Administration.
                 </p>
 
                 {/* Service Grid Chips */}
@@ -1594,7 +1547,7 @@ export default function ProbateCheckerClient() {
                     href="/tools/succession-calculator"
                     className="p-3 rounded-xl bg-slate-50 hover:bg-rose-50 border border-slate-200 hover:border-rose-200 transition-colors flex items-center justify-between"
                   >
-                    <span>Estate Tool</span>
+                    <span>Succession Tool</span>
                     <ArrowRight className="w-3.5 h-3.5 text-[#C65378]" />
                   </Link>
                 </div>
@@ -1615,7 +1568,7 @@ export default function ProbateCheckerClient() {
               </h3>
               <p className="text-slate-700 leading-relaxed text-sm md:text-base">
                 Plain-English answers to the most common legal questions about court probate,
-                area rules, timelines, and costs in India:
+                jurisdiction rules, timelines, and costs in India:
               </p>
 
               {/* Accordion Stack */}
@@ -1665,9 +1618,9 @@ export default function ProbateCheckerClient() {
               <div className="space-y-3 text-xs sm:text-sm text-slate-700 leading-relaxed">
                 <p>This diagnostic tool is calibrated under the following legal rules:</p>
                 <ul className="list-disc pl-5 space-y-1.5 text-xs text-slate-600">
-                  <li>Indian Succession Act, 1925 (Sections 2(f), 57, 211, 213, 216, 222, 228, 232, 276, 281 & 289)</li>
+                  <li>Indian Succession Act, 1925 (Sections 2(f), 57, 211, 216, 222, 228, 232, 276, 281 & 289)</li>
                   <li>Indian Evidence Act, 1872 (Section 41 & Section 68)</li>
-                  <li>Filing Act, 1908 (Section 18(e) a choice filing of Wills)</li>
+                  <li>Registration Act, 1908 (Section 18(e) optional registration of Wills)</li>
                   <li>Supreme Court of India: Clarence Pais & Ors v. Union of India (2001) 4 SCC 325</li>
                   <li>Supreme Court of India: Kanta Yadav v. Om Prakash Yadav (2020) 14 SCC 102</li>
                   <li>Bombay High Court Original Side Rules & Maharashtra Court Fees Act, 1959</li>
@@ -1728,7 +1681,7 @@ export default function ProbateCheckerClient() {
 
                 <div className="pt-3 space-y-2">
                   <div className="text-xs font-bold text-slate-900 uppercase tracking-wider">
-                    Related Internal Estate Guides & Tools
+                    Related Internal Succession Guides & Tools
                   </div>
                   <div className="flex flex-wrap gap-2">
                     <Link
@@ -1747,7 +1700,7 @@ export default function ProbateCheckerClient() {
                       href="/tools/succession-calculator"
                       className="text-[11px] px-3 py-1.5 rounded-lg bg-slate-100 text-slate-800 hover:bg-rose-50 hover:text-rose-800 transition-colors font-bold"
                     >
-                      Indian Legal Heir Estate Tool
+                      Indian Legal Heir Succession Tool
                     </Link>
                     <Link
                       href="/services/nri-will-india"
@@ -1811,13 +1764,13 @@ export default function ProbateCheckerClient() {
                     </a>
                   </div>
                   <div className="text-[11px] font-bold text-[#C65378] uppercase tracking-wider">
-                    Senior Estate Counsel
+                    Senior Succession Counsel
                   </div>
                 </div>
               </div>
               <p className="text-xs text-slate-600 leading-relaxed">
                 Expert in Indian testamentary jurisprudence, high-value High Court probate
-                court fights, Section 228 foreign Will ancillary grants, and cross-border NRI estate
+                litigation, Section 228 foreign Will ancillary grants, and cross-border NRI estate
                 planning.
               </p>
               <div className="pt-2 border-t border-slate-100 flex items-center justify-between text-[11px] font-bold text-slate-700">
@@ -1873,13 +1826,13 @@ export default function ProbateCheckerClient() {
                 <li className="flex items-start gap-2">
                   <Check className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
                   <span>
-                    <strong>Legal Precision:</strong> Calibrated strictly to Sections 57 & 213.
+                    <strong>Legal Precision:</strong> Updated for the December 2025 law change.
                   </span>
                 </li>
                 <li className="flex items-start gap-2">
                   <Check className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
                   <span>
-                    <strong>Pan-India Bar Licensed:</strong> High Court enrolled Will bench.
+                    <strong>Pan-India Bar Licensed:</strong> High Court enrolled testamentary bench.
                   </span>
                 </li>
                 <li className="flex items-start gap-2">
@@ -1900,14 +1853,14 @@ export default function ProbateCheckerClient() {
             {/* CARD 4: RELATED TOOLS & GUIDES */}
             <div className="hidden lg:block bg-white rounded-3xl border border-slate-200/90 shadow-xs p-5 space-y-3">
               <div className="font-extrabold text-slate-900 text-xs uppercase tracking-wider">
-                Related Estate Tools
+                Related Succession Tools
               </div>
               <div className="space-y-2">
                 <Link
                   href="/tools/succession-calculator"
                   className="block p-3 rounded-xl border border-slate-100 hover:border-rose-200 hover:bg-rose-50/50 transition-colors"
                 >
-                  <div className="font-bold text-slate-900 text-xs">Estate Tool</div>
+                  <div className="font-bold text-slate-900 text-xs">Succession Tool</div>
                   <div className="text-[10px] text-slate-500 mt-0.5 flex items-center justify-between">
                     <span>Calculate exact legal heir shares</span>
                     <ArrowRight className="w-3 h-3 text-[#C65378]" />
@@ -1959,13 +1912,13 @@ export default function ProbateCheckerClient() {
                   href="/blogs/how-to-challenge-a-will-in-india"
                   className="text-[11px] px-3 py-1 rounded-lg bg-slate-100 text-[#172228] hover:bg-slate-200 transition-colors"
                 >
-                  How to Fight a Will
+                  How to Challenge a Will
                 </Link>
                 <Link
                   href="/services/succession-certificate"
                   className="text-[11px] px-3 py-1 rounded-lg bg-slate-100 text-[#172228] hover:bg-slate-200 transition-colors"
                 >
-                  Estate Paper Lawyers
+                  Succession Certificate Lawyers
                 </Link>
               </div>
             </div>

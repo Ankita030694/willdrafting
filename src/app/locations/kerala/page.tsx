@@ -77,15 +77,15 @@ export const metadata: Metadata = {
 const KERALA_FAQS = [
   {
     q: "Is Will registration required by law in Kerala?",
-    a: "No. Under Section 18(e) of the Registration Act, 1908, filing a Will at the SRO is optional in Kerala. A Will signed on plain white paper before two witnesses is valid. Still, recording your Will at a Kerala SRO through the PEARLS portal stores it in safe Book III state records. This stops fake title claims and speeds up Thandapper and city house tax transfers.",
+    a: "No. Under Section 18(e) of the Registration Act, 1908, registering a Will at the SRO is optional in Kerala. A Will signed on plain white paper before two witnesses is valid. Still, recording your Will at a Kerala SRO through the PEARLS portal stores it in safe Book III state records. This stops fake title claims and speeds up Thandapper and city house tax transfers.",
   },
   {
     q: "Is court probate needed for a Will in Kerala?",
-    a: "No. Under Section 213 and Section 57 of the Indian Succession Act, 1925, court probate is needed only in the old presidency cities of Mumbai, Kolkata, and Chennai. Kerala falls under the Kerala High Court, where probate is not required. Heirs can transfer land, bank funds, and farms directly using a registered Will.",
+    a: "No. Probate is no longer mandatory anywhere in India. The Repealing and Amending Act, 2025 removed Section 213, the old rule for Mumbai, Kolkata, and Chennai. Kerala falls under the Kerala High Court, where probate is not required. Heirs can transfer land, bank funds, and farms directly using a registered Will.",
   },
   {
     q: "How do Christian succession laws apply to Wills in Kerala?",
-    a: "After the Supreme Court ruling in Mary Roy v. State of Kerala, Christian succession in Kerala follows Part V of the Indian Succession Act, 1925. Any Christian adult can sign a Will to pass self-earned and family property freely to chosen heirs, daughters, sons, or trusts without equal-share limits.",
+    a: "After the Supreme Court ruling in Mary Roy v. State of Kerala, Christian succession in Kerala follows Part V of the Indian Succession Act, 1925. Any Christian adult can sign a Will to pass self-earned and ancestral property freely to chosen beneficiaries, daughters, sons, or trusts without equal-share limits.",
   },
   {
     q: "Can Gulf NRIs draft and sign a Will for properties in Kerala?",
@@ -97,7 +97,7 @@ const KERALA_FAQS = [
   },
   {
     q: "How does a registered Will help in Thandapper transfer and Pokkuvaravu?",
-    a: "After the owner passes away, the heir shows the registered Will and death certificate to the local Village Officer. Under the Kerala Transfer of Registry Rules, 1966, the Village Officer completes Pokkuvaravu (mutation) and moves the Thandapper account on revenue.kerala.gov.in without a slow court case.",
+    a: "After the owner passes away, the heir shows the registered Will and death certificate to the jurisdictional Village Officer. Under the Kerala Transfer of Registry Rules, 1966, the Village Officer completes Pokkuvaravu (mutation) and moves the Thandapper account on revenue.kerala.gov.in without a slow court case.",
   },
   {
     q: "How do I book a slot on the Kerala PEARLS portal?",
@@ -109,7 +109,7 @@ const KERALA_FAQS = [
   },
   {
     q: "Does a bank nominee become the true owner of property in Kerala?",
-    a: "No. Under settled Supreme Court law and RBI rules, a nominee is only a caretaker who receives funds or shares after death. True ownership passes strictly to the legal heirs named in a valid Will.",
+    a: "No. Under settled Supreme Court law and RBI rules, a nominee is only a caretaker who receives funds or shares after death. True ownership passes strictly to the legal beneficiaries named in a valid Will.",
   },
   {
     q: "How are rubber, tea, and spice estates in Kerala passed by Will?",
@@ -142,7 +142,7 @@ export default function KeralaLocationPage() {
         url: canonicalUrl,
         name: "Will Drafting in Kerala: Online Will & NRI Estate Guide",
         description:
-          "Draft a legally binding Will in Kerala. Full support for Gulf NRI asset owners, Christian estate law, and PEARLS portal SRO.",
+          "Draft a legally binding Will in Kerala. Full support for Gulf NRI property owners, Christian inheritance law, and PEARLS portal SRO.",
         isPartOf: {
           "@type": "WebSite",
           "@id": "https://www.willdrafting.in/#website",
@@ -189,7 +189,7 @@ export default function KeralaLocationPage() {
         "@id": `${canonicalUrl}#legalservice`,
         name: "WillDrafting Kerala - Estate Planning & SRO Registration",
         description:
-          "Professional Will drafting, lawyer check, PEARLS portal signing, Gulf NRI estate planning, and doorstep signing support across.",
+          "Professional Will drafting, lawyer check, PEARLS portal registration, Gulf NRI estate planning, and doorstep signing support across.",
         url: canonicalUrl,
         image: imageUrl,
         email: "hello@willdrafting.in",
@@ -216,14 +216,14 @@ export default function KeralaLocationPage() {
           { "@type": "City", name: "Kakkanad" },
           { "@type": "City", name: "Aluva" },
         ],
-        priceRange: "₹1,990 - ₹9,990",
+        priceRange: "₹2,490 - ₹9,990",
         hasOfferCatalog: {
           "@type": "OfferCatalog",
           name: "Kerala Will Drafting & Registration Services",
           itemListElement: [
             {
               "@type": "Offer",
-              price: "1990",
+              price: "2490",
               priceCurrency: "INR",
               itemOffered: {
                 "@type": "Service",
@@ -263,31 +263,31 @@ export default function KeralaLocationPage() {
             "@type": "HowToStep",
             position: 1,
             name: "Compile Full Asset Inventory",
-            text: "List your Kerala land and flats including apartments in Kochi or Trivandrum, family homes, rubber plantations, bank deposits, and cross-border Gulf assets. Designate heirs and an executor.",
+            text: "List your Kerala immovable properties including apartments in Kochi or Trivandrum, ancestral homes, rubber plantations, bank deposits, and cross-border Gulf assets. Designate beneficiaries and an executor.",
           },
           {
             "@type": "HowToStep",
             position: 2,
             name: "Draft Tailored Legal Clauses",
-            text: "Draft your Will incorporating legal rules under the Indian Succession Act, survivorship terms, minor guardianships, and explicit revocation of prior Will instruments.",
+            text: "Draft your Will incorporating legal rules under the Indian Succession Act, survivorship terms, minor guardianships, and explicit revocation of prior testamentary instruments.",
           },
           {
             "@type": "HowToStep",
             position: 3,
             name: "Execute Before Two Independent Witnesses",
-            text: "Print the paper on standard A4 paper and sign each page in the physical presence of two independent adult witnesses who hold no beneficial interest under the Will.",
+            text: "Print the document on standard A4 paper and sign each page in the physical presence of two independent adult witnesses who hold no beneficial interest under the Will.",
           },
           {
             "@type": "HowToStep",
             position: 4,
             name: "Book PEARLS Portal SRO Slot",
-            text: "Schedule your signing appointment on the Filing Office Kerala PEARLS portal (keralasigning.gov.in) and pay nominal legal fees through the e-Treasury portal.",
+            text: "Schedule your registration appointment on the Registration Department Kerala PEARLS portal (keralaregistration.gov.in) and pay nominal legal fees through the e-Treasury portal.",
           },
           {
             "@type": "HowToStep",
             position: 5,
             name: "Complete Biometrics at Kerala SRO",
-            text: "Attend the SRO office with both witnesses for verbal check, digital photo capture, and biometric thumbprinting to complete permanent Book III signing.",
+            text: "Attend the SRO office with both witnesses for verbal check, digital photo capture, and biometric thumbprinting to complete permanent Book III registration.",
           },
         ],
       },

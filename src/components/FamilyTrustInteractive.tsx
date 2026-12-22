@@ -78,11 +78,11 @@ const TRUST_SCENARIOS: TrustScenario[] = [
     icon: "building",
     heading: "Smooth Wealth Transfer Without High Court Probate",
     challengeSummary:
-      "Probating a Will in Mumbai, Chennai, or Kolkata takes 12 to 24 months, causing asset freezes and bitter disputes among surviving heirs.",
+      "If a Will is disputed, probate can take 12 to 24 months, causing asset freezes and bitter disputes among surviving heirs.",
     legalMechanism:
-      "A Private Family Trust owns legal title during the settlor lifetime. Upon demise, ownership does not require court confirmation. Trustees immediately manage rental yields, business interests, and Demat shares according to the trust deed without public High Court probate under Section 213 of the Indian Succession Act.",
+      "A Private Family Trust owns legal title during the settlor lifetime. Upon demise, ownership does not require court confirmation. Trustees immediately manage rental yields, business interests, and Demat shares according to the trust deed without public High Court probate.",
     statutoryPrecedent:
-      "Indian Trusts Act, 1882 s. 3 & Indian Succession Act, 1925 s. 213 Exemption",
+      "Indian Trusts Act, 1882 s. 3",
     recommendedInstrument:
       "Irrevocable Determinate Family Trust with Multi-Tier Governance",
     taxStatus:

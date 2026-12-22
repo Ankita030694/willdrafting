@@ -13,6 +13,7 @@ import {
 } from "lucide-react";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
+import ServiceEnquiry from "@/components/ServiceEnquiry";
 import CTA from "@/components/cta";
 import NriWillInteractive from "@/components/NriWillInteractive";
 import WillWalkthroughVideo from "@/components/WillWalkthroughVideo";
@@ -41,7 +42,7 @@ export const metadata: Metadata = {
     "indian will for nri in australia singapore",
     "nri will for nre nro bank accounts india",
     "will for elderly parents in india by nri children",
-    "do i need a separate will for indian property as an nri",
+    "do i need a separate will for indian property as a nri",
     "two will strategy for nri",
     "foreign will validity in india section 228",
     "can oci inherit agricultural land in india fema",
@@ -378,7 +379,7 @@ export default function NriWillIndiaPage() {
               </h1>
 
               <p className="text-[1.02rem] sm:text-[1.14rem] leading-[1.68] text-[#49585F] mb-8 max-w-2xl">
-                Under <strong className="text-[#111827]">Section 5 of the Indian Succession Act, 1925</strong> (<em>Lex Situs</em>), estate to land asset in India is governed strictly by Indian law, regardless of your citizenship or foreign domicile. Draft a separate, lawyer-checked <strong className="text-[#111827]">Indian Will from abroad</strong> so your family never faces 18 months of Section 228 foreign probate re-sealing.
+                Under <strong className="text-[#111827]">Section 5 of the Indian Succession Act, 1925</strong> (<em>Lex Situs</em>), succession to immovable property in India is governed strictly by Indian law, regardless of your citizenship or foreign domicile. Draft a separate, lawyer-checked <strong className="text-[#111827]">Indian Will from abroad</strong> so your family never faces 18 months of Section 228 foreign probate re-sealing.
               </p>
 
               <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3.5 mb-8">
@@ -487,7 +488,7 @@ export default function NriWillIndiaPage() {
               Infographic: Foreign Will vs. NRI Two-Will Strategy
             </h3>
             <p className="text-[0.98rem] sm:text-[1.05rem] leading-[1.65] text-[#49585F]">
-              How a separate Indian Will bypasses foreign probate re-sealing under Section 228 of the Indian Succession Act, 1925 and accelerates NRO sending cash home:
+              How a separate Indian Will bypasses foreign probate re-sealing under Section 228 of the Indian Succession Act, 1925 and accelerates NRO repatriation:
             </p>
           </div>
 
@@ -501,7 +502,7 @@ export default function NriWillIndiaPage() {
             />
             <figcaption className="mt-4 px-2 text-xs sm:text-[13px] text-[#55636D] flex flex-col sm:flex-row sm:items-center justify-between gap-2">
               <span>
-                <strong>Figure 1:</strong> Comparison of Indian asset transfer timelines under a Single Foreign Will (Section 228 ISA) vs. a Dedicated Indian Will (Section 63 ISA).
+                <strong>Figure 1:</strong> Comparison of Indian asset transmission timelines under a Single Foreign Will (Section 228 ISA) vs. a Dedicated Indian Will (Section 63 ISA).
               </span>
               <span>Source: WillDrafting Editorial Team &amp; AMA Legal Solutions</span>
             </figcaption>
@@ -515,13 +516,13 @@ export default function NriWillIndiaPage() {
           <div className="max-w-3xl mb-8 sm:mb-10">
             <div className="inline-flex items-center gap-2 text-[#C65378] text-[0.75rem] font-bold tracking-[0.16em] uppercase mb-3">
               <Landmark className="w-4 h-4" />
-              <span>FEMA 1999 &amp; RBI Sending Cash Home Rules</span>
+              <span>FEMA 1999 &amp; RBI Repatriation Rules</span>
             </div>
             <h3 className="text-[1.85rem] sm:text-[2.4rem] font-medium leading-[1.12] tracking-[-0.02em] text-[#111827] mb-4">
-              FEMA Rules &amp; USD 1 Million Sending Cash Home for NRIs
+              FEMA Rules &amp; USD 1 Million Repatriation for NRIs
             </h3>
             <p className="text-[0.98rem] sm:text-[1.05rem] leading-[1.65] text-[#49585F]">
-              Inheriting asset in India is 100% tax-free under Section 56(2)(x) of the Income Tax Act, 1961. However, mutating title and wiring sale proceeds abroad through an Authorised Dealer (AD) bank requires strict compliance with the <strong className="text-[#111827]">Foreign Exchange Management Act (FEMA), 1999</strong>:
+              Inheriting property in India is 100% tax-free under Section 56(2)(x) of the Income Tax Act, 1961. However, mutating title and wiring sale proceeds abroad through an Authorised Dealer (AD) bank requires strict compliance with the <strong className="text-[#111827]">Foreign Exchange Management Act (FEMA), 1999</strong>:
             </p>
           </div>
 
@@ -532,8 +533,8 @@ export default function NriWillIndiaPage() {
                   <tr className="bg-[#FAF7F0] border-b border-[#172228]/10 text-[11px] font-bold uppercase tracking-[0.14em] text-[#55636D]">
                     <th className="py-4 px-6 w-[24%]">Indian Asset Class</th>
                     <th className="py-4 px-6 w-[24%]">Governing FEMA / Legal Rule</th>
-                    <th className="py-4 px-6 w-[22%]">NRI / OCI Estate Status</th>
-                    <th className="py-4 px-6 w-[30%]">Sending Cash Home &amp; Bank Release Rule</th>
+                    <th className="py-4 px-6 w-[22%]">NRI / OCI Inheritance Status</th>
+                    <th className="py-4 px-6 w-[30%]">Repatriation &amp; Bank Release Rule</th>
                   </tr>
                 </thead>
                 <tbody className="divide-y divide-[#172228]/10 text-[14px] leading-[1.6] text-[#374151]">
@@ -583,7 +584,7 @@ export default function NriWillIndiaPage() {
               {
                 step: "03",
                 title: "Sign on Plain A4 Paper",
-                desc: "Print your court-ready Will PDF on plain A4 paper abroad and sign in the simultaneous presence of two independent adult witnesses (who are not heirs).",
+                desc: "Print your court-ready Will PDF on plain A4 paper abroad and sign in the simultaneous presence of two independent adult witnesses (who are not beneficiaries).",
               },
               {
                 step: "04",
@@ -621,20 +622,20 @@ export default function NriWillIndiaPage() {
                 Helping Elderly Parents in India Make Their Will
               </h3>
               <p className="text-[15px] sm:text-[16px] leading-[1.7] text-[#374151] mb-4">
-                One of the most stressful situations for NRIs in the US, UK, UAE, Canada, and Australia occurs when aging parents in Delhi, Mumbai, Bengaluru, Chennai, Pune, Hyderabad, or Kolkata pass away without a clear Will, leaving NRI children to take repeated international flights for court Estate Papers and bank KYC clearances.
+                One of the most stressful situations for NRIs in the US, UK, UAE, Canada, and Australia occurs when aging parents in Delhi, Mumbai, Bengaluru, Chennai, Pune, Hyderabad, or Kolkata pass away without a clear Will, leaving NRI children to take repeated international flights for court Succession Certificates and bank KYC clearances.
               </p>
               <p className="text-[15px] sm:text-[16px] leading-[1.7] text-[#374151]">
-                With WillDrafting.in, your parents can complete their Will from home using our <strong className="text-[#111827]">Bilingual (English &amp; Hindi) interface and AI Voice Assistant</strong>, attach a Doctor&apos;s Medical Fitness Paper, and have an <strong className="text-[#111827]">AMA Legal Solutions</strong> lawyer verify that every bequest and bank nomination matches.
+                With WillDrafting.in, your parents can complete their Will from home using our <strong className="text-[#111827]">Bilingual (English &amp; Hindi) interface and AI Voice Assistant</strong>, attach a Doctor&apos;s Medical Fitness Certificate, and have an <strong className="text-[#111827]">AMA Legal Solutions</strong> lawyer verify that every bequest and bank nomination matches.
               </p>
             </div>
             <div className="lg:col-span-4 flex flex-col gap-3">
-              <Link
-                href="/contact"
+              <a
+                href="#enquiry"
                 className="w-full inline-flex items-center justify-center gap-2 rounded-full bg-[#172228] hover:bg-[#C65378] text-white text-sm font-semibold px-6 py-4 transition-colors"
               >
                 <span>Arrange a Call for My Parents</span>
                 <ArrowUpRight className="w-4 h-4" />
-              </Link>
+              </a>
               <Link
                 href="/blogs/nominee-vs-legal-heir-india-supreme-court-rule"
                 className="w-full inline-flex items-center justify-center gap-2 rounded-full bg-white border border-[#172228]/15 hover:border-[#C65378] text-[#172228] text-xs font-bold uppercase tracking-[0.12em] px-5 py-3.5 transition-colors text-center"
@@ -652,7 +653,7 @@ export default function NriWillIndiaPage() {
           <div className="max-w-3xl mb-10">
             <div className="inline-flex items-center gap-2 text-[#C65378] text-[0.75rem] font-bold tracking-[0.16em] uppercase mb-3">
               <BookOpen className="w-4 h-4" />
-              <span>NRI Estate Law FAQs</span>
+              <span>NRI Succession Law FAQs</span>
             </div>
             <h3 className="text-[1.85rem] sm:text-[2.4rem] font-medium leading-[1.12] tracking-[-0.02em] text-[#111827] mb-3">
               Frequently Asked Questions on NRI Wills in India
@@ -1041,7 +1042,7 @@ export default function NriWillIndiaPage() {
               · Reviewed by AMA Legal Solutions
             </div>
             <p className="text-xs sm:text-[13px] text-[#55636D] leading-relaxed max-w-3xl">
-              This guide is prepared in accordance with the Indian Succession Act, 1925, the Hindu Succession Act, 1956, the Muslim Personal Law (Shariat) Form Act, 1937, and the Foreign Exchange Management Act (FEMA), 1999. It is intended for informational purposes and does not substitute individualized cross-border tax counsel.
+              This guide is prepared in accordance with the Indian Succession Act, 1925, the Hindu Succession Act, 1956, the Muslim Personal Law (Shariat) Application Act, 1937, and the Foreign Exchange Management Act (FEMA), 1999. It is intended for informational purposes and does not substitute individualized cross-border tax counsel.
             </p>
           </div>
           <a
@@ -1056,6 +1057,7 @@ export default function NriWillIndiaPage() {
         </section>
       </main>
 
+      <ServiceEnquiry topic="an NRI Will" />
       <CTA />
       <Footer />
     </div>

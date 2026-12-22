@@ -89,7 +89,7 @@ const PUDUCHERRY_FAQS = [
   },
   {
     q: "Is court probate compulsory in Puducherry under Madras High Court rules?",
-    a: "No. Under Section 213 read with Section 57 of the Indian Succession Act, 1925, probate is compulsory only within the historical presidency towns of Chennai, Mumbai, and Kolkata. Although the Madras High Court holds appellate jurisdiction over Puducherry, Puducherry lies outside its Ordinary Original Civil Jurisdiction. Therefore, probate is strictly optional for properties situated in Puducherry, Karaikal, Mahe, and Yanam.",
+    a: "No. Probate is no longer mandatory anywhere in India. The Repealing and Amending Act, 2025 removed Section 213, the old rule for Mumbai, Kolkata, and Chennai. Although the Madras High Court holds appellate jurisdiction over Puducherry, Puducherry lies outside its Ordinary Original Civil Jurisdiction. Therefore, probate is strictly optional for properties situated in Puducherry, Karaikal, Mahe, and Yanam.",
   },
   {
     q: "What are the official government fees to register a Will in Puducherry?",
@@ -189,7 +189,7 @@ export default function PuducherryLocationPage() {
         "@id": `${canonicalUrl}#legalservice`,
         name: "WillDrafting Puducherry - Estate Planning & SRO Registration",
         description:
-          "Professional Will drafting, lawyer check, French Civil Code and Indian Succession Act talk, and SRO filing support.",
+          "Professional Will drafting, lawyer check, French Civil Code and Indian Succession Act talk, and SRO registration support.",
         url: canonicalUrl,
         image: imageUrl,
         email: "hello@willdrafting.in",
@@ -214,14 +214,14 @@ export default function PuducherryLocationPage() {
           { "@type": "City", name: "Mahe" },
           { "@type": "City", name: "Yanam" },
         ],
-        priceRange: "₹1,990 - ₹9,990",
+        priceRange: "₹2,490 - ₹9,990",
         hasOfferCatalog: {
           "@type": "OfferCatalog",
           name: "Puducherry Will Drafting & Registration Services",
           itemListElement: [
             {
               "@type": "Offer",
-              price: "1990",
+              price: "2490",
               priceCurrency: "INR",
               itemOffered: {
                 "@type": "Service",
@@ -261,7 +261,7 @@ export default function PuducherryLocationPage() {
             "@type": "HowToStep",
             position: 1,
             name: "Identify Succession Regime and Compile Assets",
-            text: "Determine whether the Will maker is governed by the French Civil Code (Renonçant) or the Indian Succession Act. Compile all land assets in White Town, Oulgaret, Karaikal, or farm tracts.",
+            text: "Determine whether the Will maker is governed by the French Civil Code (Renonçant) or the Indian Succession Act. Compile all immovable properties in White Town, Oulgaret, Karaikal, or farm tracts.",
           },
           {
             "@type": "HowToStep",
@@ -273,19 +273,19 @@ export default function PuducherryLocationPage() {
             "@type": "HowToStep",
             position: 3,
             name: "Execute Before Two Independent Witnesses",
-            text: "Print the Will on plain white A4 paper. The Will maker and two independent non-heir witnesses sign each page in each other's physical presence.",
+            text: "Print the Will on plain white A4 paper. The Will maker and two independent non-beneficiary witnesses sign each page in each other's physical presence.",
           },
           {
             "@type": "HowToStep",
             position: 4,
             name: "Schedule Sub-Registrar Office Appointment",
-            text: "Book an appointment slot at the relevant SRO office in Puducherry, Oulgaret, Villianur, Bahour, Karaikal, Mahe, or Yanam and pay nominal official filing fees.",
+            text: "Book an appointment slot at the relevant SRO office in Puducherry, Oulgaret, Villianur, Bahour, Karaikal, Mahe, or Yanam and pay nominal official registration fees.",
           },
           {
             "@type": "HowToStep",
             position: 5,
             name: "Complete Biometrics at the Sub-Registrar Office",
-            text: "Attend the SRO with both signing witnesses. Complete verbal check, digital photograph capture, and thumbprint impression to secure permanent Book III government filing.",
+            text: "Attend the SRO with both attesting witnesses. Complete verbal check, digital photograph capture, and thumbprint impression to secure permanent Book III government registration.",
           },
         ],
       },

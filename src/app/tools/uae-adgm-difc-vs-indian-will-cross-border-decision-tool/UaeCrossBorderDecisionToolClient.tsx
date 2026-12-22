@@ -212,7 +212,7 @@ export default function UaeCrossBorderDecisionToolClient() {
     primaryRecommendation =
       "Draft a legally airtight Indian Will under Section 63 of the Indian Succession Act 1925 and register it at your local Sub-Registrar Office in India. Appoint a trustworthy executor based in India.";
     statutoryRationale =
-      "Indian immovable property is strictly governed by Lex Situs. A registered Indian Will eliminates delays, simplifies revenue mutation, and satisfies Section 213 ISA requirements.";
+      "Indian immovable property is strictly governed by Lex Situs. A registered Indian Will eliminates delays, and simplifies revenue mutation. Probate is optional across India since December 2025.";
   } else if (assetGeography === "uae_business_india_ancestral") {
     decisionTitle = "Tri-Partite Structure: ADGM / DIFC Commercial + ADJD + Indian Will";
     decisionBadge = "Corporate & Ancestral Complex";
@@ -469,7 +469,7 @@ I appoint [Name of Indian Executor], resident of [Address in India], as the sole
                       {
                         id: "presidency_town",
                         label: "Flat in Mumbai, Kolkata or Chennai",
-                        desc: "Presidency towns where court probate is mandatory under Section 213 ISA",
+                        desc: "Probate is optional here since December 2025",
                       },
                       {
                         id: "non_presidency",

@@ -91,7 +91,7 @@ const DELHI_FAQS = [
   },
   {
     q: "Is probate required for a Will in Delhi?",
-    a: "No. Under Section 213 read with Section 57 of the Indian Succession Act, 1925, probate is mandatory only in the historical presidency towns of Mumbai, Kolkata, and Chennai. Delhi is a non-presidency town. The Delhi High Court has confirmed in multiple rulings that obtaining court probate is not mandatory for Hindu, Sikh, Jain, and Buddhist Wills in Delhi.",
+    a: "No. Probate is no longer mandatory anywhere in India. The Repealing and Amending Act, 2025 removed Section 213, the old rule for Mumbai, Kolkata, and Chennai. The Delhi High Court has confirmed in multiple rulings that obtaining court probate is not mandatory for Hindu, Sikh, Jain, and Buddhist Wills in Delhi.",
   },
   {
     q: "What is the official government fee to register a Will in Delhi?",
@@ -222,14 +222,14 @@ export default function DelhiLocationPage() {
           { "@type": "City", name: "Faridabad" },
           { "@type": "City", name: "Ghaziabad" },
         ],
-        priceRange: "₹1,990 - ₹9,990",
+        priceRange: "₹2,490 - ₹9,990",
         hasOfferCatalog: {
           "@type": "OfferCatalog",
           name: "Delhi Will Drafting & Registration Services",
           itemListElement: [
             {
               "@type": "Offer",
-              price: "1990",
+              price: "2490",
               priceCurrency: "INR",
               itemOffered: {
                 "@type": "Service",
@@ -269,7 +269,7 @@ export default function DelhiLocationPage() {
             "@type": "HowToStep",
             position: 1,
             name: "List Your Assets and Beneficiaries",
-            text: "List your Delhi assets including DDA flats, builder floors, bank accounts, and demat holdings. Name your heirs and an executor.",
+            text: "List your Delhi properties including DDA flats, builder floors, bank accounts, and demat holdings. Name your beneficiaries and an executor.",
           },
           {
             "@type": "HowToStep",
@@ -281,19 +281,19 @@ export default function DelhiLocationPage() {
             "@type": "HowToStep",
             position: 3,
             name: "Execute Before Two Witnesses",
-            text: "Print the Will on plain A4 paper and sign each page in the presence of two independent adult witnesses who are not heirs.",
+            text: "Print the Will on plain A4 paper and sign each page in the presence of two independent adult witnesses who are not beneficiaries.",
           },
           {
             "@type": "HowToStep",
             position: 4,
             name: "Book Delhi SRO Appointment on DORIS",
-            text: "Book an e-appointment on the Delhi Revenue Office portal for your local SRO office and pay the nominal ₹100 filing fee.",
+            text: "Book an e-appointment on the Delhi Revenue Department portal for your local SRO office and pay the nominal ₹100 registration fee.",
           },
           {
             "@type": "HowToStep",
             position: 5,
             name: "Complete Biometric Verification at Sub-Registrar Office",
-            text: "Visit the SRO office with your two witnesses and original IDs for biometric fingerprinting, digital photo capture, and official Book III filing.",
+            text: "Visit the SRO office with your two witnesses and original IDs for biometric fingerprinting, digital photo capture, and official Book III registration.",
           },
         ],
       },

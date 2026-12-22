@@ -139,7 +139,7 @@ export default function LettersOfAdminInteractive() {
     recommendationTitle = "Probate of Will under Section 222 & 276 ISA";
     recommendationBadge = "Executor Testamentary Petition";
     courtForum = "District Judge or High Court (Bombay, Calcutta, Madras)";
-    keyStatute = "Indian Succession Act, 1925 ss. 213, 222 & 276";
+    keyStatute = "Indian Succession Act, 1925 ss. 222 & 276";
     timeline = "5 to 9 Months (Uncontested)";
     analysisText =
       "A valid Will exists with a living nominated executor. The named executor holds the exclusive legal standing to apply for Probate under Section 222, proving the authenticity of the Will under court seal.";

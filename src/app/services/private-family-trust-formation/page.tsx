@@ -18,6 +18,7 @@ import {
 } from "lucide-react";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
+import ServiceEnquiry from "@/components/ServiceEnquiry";
 import CTA from "@/components/cta";
 import FamilyTrustInteractive from "@/components/FamilyTrustInteractive";
 import CopyableTrustClauseBox from "@/components/CopyableTrustClauseBox";
@@ -414,7 +415,7 @@ export default function PrivateFamilyTrustFormationPage() {
 
               {/* Single H1: 54 characters (Strictly 30 to 65 chars, distinct from Title) */}
               <h1 className="text-[2.1rem] sm:text-[2.7rem] lg:text-[3.35rem] font-medium leading-[1.08] tracking-[-0.025em] text-[#111827] mb-5">
-                Private Family Trust Formation &amp; Filing in India
+                Private Family Trust Formation &amp; Registration in India
               </h1>
 
               <p className="text-[1.02rem] sm:text-[1.14rem] leading-[1.68] text-[#49585F] mb-8 max-w-2xl">
@@ -422,13 +423,13 @@ export default function PrivateFamilyTrustFormationPage() {
               </p>
 
               <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3.5 mb-8">
-                <Link
-                  href="/contact"
+                <a
+                  href="#enquiry"
                   className="inline-flex items-center justify-center gap-2 rounded-full bg-[#C65378] hover:bg-[#a13c5d] text-white text-[15px] sm:text-[16px] font-semibold px-7 py-3.5 shadow-sm transition-all"
                 >
-                  <span>Book Trust Talk</span>
+                  <span>Book Trust Consultation</span>
                   <ArrowUpRight className="w-4 h-4" />
-                </Link>
+                </a>
                 <Link
                   href="/start"
                   className="inline-flex items-center justify-center gap-2 rounded-full border-2 border-[#172228]/20 hover:border-[#C65378] text-[#172228] hover:text-[#C65378] text-[15px] font-semibold px-6 py-3.5 transition-all"
@@ -476,13 +477,13 @@ export default function PrivateFamilyTrustFormationPage() {
                 <li className="flex items-start gap-2.5">
                   <span className="w-1.5 h-1.5 rounded-full bg-[#C65378] mt-2 shrink-0" />
                   <span>
-                    <strong>Ironclad Asset Protection:</strong> Assets placed in an irrevocable trust are protected from business creditors, future bankruptcies, and family split claims.
+                    <strong>Ironclad Asset Protection:</strong> Assets placed in an irrevocable trust are protected from business creditors, future bankruptcies, and family partition claims.
                   </span>
                 </li>
                 <li className="flex items-start gap-2.5">
                   <span className="w-1.5 h-1.5 rounded-full bg-[#C65378] mt-2 shrink-0" />
                   <span>
-                    <strong>100% Financial Confidentiality:</strong> Unlike a probated Will which becomes a public court paper, a private trust deed remains confidential among trustees and family members.
+                    <strong>100% Financial Confidentiality:</strong> Unlike a probated Will which becomes a public court document, a private trust deed remains confidential among trustees and family members.
                   </span>
                 </li>
               </ul>
@@ -490,7 +491,7 @@ export default function PrivateFamilyTrustFormationPage() {
                 href="/services/family-settlement-deed-lawyer"
                 className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-[0.14em] text-[#172228] hover:text-[#C65378] transition-colors"
               >
-                <span>Compare Family Deal Deed Options</span>
+                <span>Compare Family Settlement Deed Options</span>
                 <ArrowUpRight className="w-3.5 h-3.5" />
               </Link>
             </div>
@@ -518,7 +519,7 @@ export default function PrivateFamilyTrustFormationPage() {
               Visual Blueprint: Private Trust Architecture in India
             </h3>
             <p className="text-[0.98rem] sm:text-[1.05rem] leading-[1.65] text-[#49585F]">
-              A filed Private Family Trust splits asset ownership from control. Trustees hold legal title under the Indian Trusts Act, 1882. Heirs receive steady income and protection.
+              A registered Private Family Trust splits asset ownership from control. Trustees hold legal title under the Indian Trusts Act, 1882. Beneficiaries receive steady income and protection.
             </p>
           </div>
 
@@ -533,7 +534,7 @@ export default function PrivateFamilyTrustFormationPage() {
             />
             <figcaption className="mt-4 px-2 text-xs sm:text-[13px] text-[#55636D] flex flex-col sm:flex-row sm:items-center justify-between gap-2">
               <span>
-                <strong>Figure 1:</strong> Private Family Trust architecture in India under the Indian Trusts Act, 1882 — ring-fencing family assets, establishing trustee governance, and safeguarding heirs.
+                <strong>Figure 1:</strong> Private Family Trust architecture in India under the Indian Trusts Act, 1882 — ring-fencing family assets, establishing trustee governance, and safeguarding beneficiaries.
               </span>
               <span>Source: WillDrafting Editorial Team &amp; AMA Legal Solutions</span>
             </figcaption>
@@ -567,7 +568,7 @@ export default function PrivateFamilyTrustFormationPage() {
                     <th className="py-4 px-6 w-[20%]">Legal Ownership &amp; Control</th>
                     <th className="py-4 px-6 w-[20%]">Taxation (IT Act 1961)</th>
                     <th className="py-4 px-6 w-[18%]">Creditor Ring-Fencing</th>
-                    <th className="py-4 px-6 w-[20%]">Ideal Family Form</th>
+                    <th className="py-4 px-6 w-[20%]">Ideal Family Application</th>
                   </tr>
                 </thead>
                 <tbody className="divide-y divide-[#172228]/10 text-[14px] leading-[1.6] text-[#374151]">
@@ -608,28 +609,28 @@ export default function PrivateFamilyTrustFormationPage() {
                 Special Needs Child Trust: Lifetime Care Protection
               </h3>
               <p className="text-[15px] sm:text-[16px] leading-[1.7] text-[#374151] mb-3">
-                Parents of special needs children worry about lifetime care. Leaving cash or asset directly to a disabled child creates high risks. Relatives or court guardians might mismanage the funds.
+                Parents of special needs children worry about lifetime care. Leaving cash or property directly to a disabled child creates high risks. Relatives or court guardians might mismanage the funds.
               </p>
               <p className="text-[15px] sm:text-[16px] leading-[1.7] text-[#374151] mb-3">
                 A Special Needs Trust helps your child. It works under the Indian Trusts Act, 1882. You can name trusted co-trustees. They release funds for health, care, and home costs.
               </p>
               <p className="text-[14px] text-[#047857] font-semibold bg-white/70 p-3.5 rounded-xl border border-[#047857]/20">
-                The Income Tax Act offers key tax relief. Under the Proviso to Section 164(1), special needs trusts pay normal single slab rates. They do not face the high Maximum Marginal Rate.
+                The Income Tax Act offers key tax relief. Under the Proviso to Section 164(1), special needs trusts pay normal individual slab rates. They do not face the high Maximum Marginal Rate.
               </p>
             </div>
             <div className="lg:col-span-4 flex flex-col gap-3">
-              <Link
-                href="/contact"
+              <a
+                href="#enquiry"
                 className="w-full inline-flex items-center justify-center gap-2 rounded-full bg-[#172228] hover:bg-[#C65378] text-white text-sm font-semibold px-6 py-4 transition-colors"
               >
                 <span>Structure Special Needs Trust</span>
                 <ArrowUpRight className="w-4 h-4" />
-              </Link>
+              </a>
               <Link
                 href="/tools/succession-calculator"
                 className="w-full inline-flex items-center justify-center gap-2 rounded-full bg-white border border-[#172228]/15 hover:border-[#C65378] text-[#172228] text-xs font-bold uppercase tracking-[0.12em] px-5 py-3.5 transition-colors text-center"
               >
-                <span>Calculate Estate Shares</span>
+                <span>Calculate Succession Shares</span>
               </Link>
             </div>
           </div>
@@ -649,7 +650,7 @@ export default function PrivateFamilyTrustFormationPage() {
               4-Step Signing Protocol for Private Trust Formation
             </h3>
             <p className="text-[0.98rem] sm:text-[1.05rem] leading-[1.65] text-[#49585F]">
-              Setting up a trust is simple with expert counsel. Our High Court lawyers handle the whole process. Here is our 4-step roadmap from drafting to filing:
+              Setting up a trust is simple with expert counsel. Our High Court lawyers handle the whole process. Here is our 4-step roadmap from drafting to registration:
             </p>
           </div>
 
@@ -658,22 +659,22 @@ export default function PrivateFamilyTrustFormationPage() {
               {
                 step: "01",
                 title: "Trust Structuring",
-                desc: "Identify trust assets, choose between revocable or irrevocable formats, and define heir payout milestones.",
+                desc: "Identify trust assets, choose between revocable or irrevocable formats, and define beneficiary payout milestones.",
               },
               {
                 step: "02",
                 title: "Advocate Legal Drafting",
-                desc: "High Court counsel drafts the Trust Deed with protective spendthrift clauses, trustee estate lines, and tax safeguards.",
+                desc: "High Court counsel drafts the Trust Deed with protective spendthrift clauses, trustee succession lines, and tax safeguards.",
               },
               {
                 step: "03",
                 title: "SRO Registration",
-                desc: "Execute the deed on required state stamp paper and complete filing before the SRO under Section 17.",
+                desc: "Execute the deed on required state stamp paper and complete registration before the SRO under Section 17.",
               },
               {
                 step: "04",
                 title: "PAN & Asset Settlement",
-                desc: "Procure a permanent Trust PAN card, open a dedicated bank account, and transfer the initial deal corpus seamlessly.",
+                desc: "Procure a permanent Trust PAN card, open a dedicated bank account, and transfer the initial settlement corpus seamlessly.",
               },
             ].map((item) => (
               <div
@@ -720,7 +721,7 @@ export default function PrivateFamilyTrustFormationPage() {
                 Section 161: Determinate Trusts
               </h3>
               <p className="text-[14px] leading-[1.65] text-[#49585F] mb-3">
-                Where heirs are identifiable and their percentage shares are expressly declared in the trust deed, income is taxed at each heir single tax slab rate.
+                Where beneficiaries are identifiable and their percentage shares are expressly declared in the trust deed, income is taxed at each beneficiary individual tax slab rate.
               </p>
               <div className="text-xs font-semibold text-[#047857] bg-[#047857]/10 p-2.5 rounded-lg">
                 Advantage: Avoids high corporate rates; ideal for clear family maintenance.
@@ -848,7 +849,7 @@ export default function PrivateFamilyTrustFormationPage() {
             </div>
             {/* H2 #10: 54 characters */}
             <h3 className="text-[1.85rem] sm:text-[2.4rem] font-medium leading-[1.12] tracking-[-0.02em] text-[#111827] mb-3">
-              Frequently Asked Questions: Private Trust Filing
+              Frequently Asked Questions: Private Trust Registration
             </h3>
             <p className="text-[0.98rem] sm:text-[1.05rem] leading-[1.65] text-[#49585F]">
               Find quick answers to common questions about private trust formation, taxes, and court rules:
@@ -875,10 +876,10 @@ export default function PrivateFamilyTrustFormationPage() {
           <div className="mt-10 p-6 sm:p-8 rounded-2xl bg-white border border-[#172228]/10 flex flex-col lg:flex-row lg:items-center justify-between gap-6">
             <div>
               <div className="text-xs font-bold uppercase tracking-[0.15em] text-[#C65378] mb-1">
-                Related Estate Planning &amp; Estate Resources
+                Related Estate Planning &amp; Succession Resources
               </div>
               <p className="text-sm text-[#49585F]">
-                Explore our legal guides, split formats, and free tools:
+                Explore our legal guides, partition formats, and free tools:
               </p>
             </div>
             <div className="flex flex-wrap gap-3">
@@ -893,7 +894,7 @@ export default function PrivateFamilyTrustFormationPage() {
                 href="/services/family-settlement-deed-lawyer"
                 className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#172228] bg-[#FAF7F0] hover:bg-[#C65378] hover:text-white px-4 py-2.5 rounded-full border border-[#172228]/10 transition-colors"
               >
-                <span>Family Deal Deed Lawyer</span>
+                <span>Family Settlement Deed Lawyer</span>
                 <ArrowUpRight className="w-3.5 h-3.5" />
               </Link>
               <Link
@@ -907,7 +908,7 @@ export default function PrivateFamilyTrustFormationPage() {
                 href="/tools/succession-calculator"
                 className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#172228] bg-[#FAF7F0] hover:bg-[#C65378] hover:text-white px-4 py-2.5 rounded-full border border-[#172228]/10 transition-colors"
               >
-                <span>Estate Tool Tool</span>
+                <span>Succession Tool</span>
                 <ArrowUpRight className="w-3.5 h-3.5" />
               </Link>
             </div>
@@ -935,7 +936,7 @@ export default function PrivateFamilyTrustFormationPage() {
               · Reviewed by AMA Legal Solutions
             </div>
             <p className="text-xs sm:text-[13px] text-[#55636D] leading-relaxed max-w-3xl">
-              This advisory guide is prepared in accordance with the Indian Trusts Act, 1882, the Filing Act, 1908, the Indian Stamp Act, 1889, the Income Tax Act, 1961, and the National Trust Act, 1999. It provides legal information for estate planning and does not replace individualized legal representation.
+              This advisory guide is prepared in accordance with the Indian Trusts Act, 1882, the Registration Act, 1908, the Indian Stamp Act, 1889, the Income Tax Act, 1961, and the National Trust Act, 1999. It provides legal information for estate planning and does not replace individualized legal representation.
             </p>
           </div>
           <a
@@ -950,6 +951,7 @@ export default function PrivateFamilyTrustFormationPage() {
         </section>
       </main>
 
+      <ServiceEnquiry topic="a private family trust" />
       <CTA />
       <Footer />
     </div>

@@ -18,6 +18,7 @@ import {
 } from "lucide-react";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
+import ServiceEnquiry from "@/components/ServiceEnquiry";
 import CTA from "@/components/cta";
 import PropertyMutationInteractive from "@/components/PropertyMutationInteractive";
 import CopyableMutationBox from "@/components/CopyableMutationBox";
@@ -86,8 +87,8 @@ export const metadata: Metadata = {
 
 const MUTATION_FAQS = [
   {
-    q: "What is property mutation (Dakhil Kharij) and why is it necessary after death?",
-    a: "Property mutation, known regionally as Dakhil Kharij, Khata transfer, or Varas Nond, is the administrative process of updating local revenue and municipal records after a property owner dies. It substitutes the name of the deceased owner with the lawful heirs or legatees. Mutation is necessary to pay municipal property taxes, secure water and electricity connections, and ensure smooth resale without buyer loan rejections.",
+    q: "What is property mutation (Dakhil Kharij) and why is it needed after death?",
+    a: "Property mutation, known regionally as Dakhil Kharij, Khata transfer, or Varas Nond, is the administrative process of updating local revenue and municipal records after a property owner dies. It substitutes the name of the deceased owner with the lawful heirs or legatees. Mutation is needed to pay municipal property taxes, secure water and electricity connections, and ensure smooth resale without buyer loan rejections.",
   },
   {
     q: "Does property mutation confer absolute ownership title in India?",
@@ -95,7 +96,7 @@ const MUTATION_FAQS = [
   },
   {
     q: "How does property mutation with a registered Will differ from intestate mutation?",
-    a: "When the deceased left a registered Will, mutation is initiated directly in favor of the named beneficiaries. Heirs submit a certified copy of the Will, death certificate, and an affidavit of testamentary capacity. In contrast, intestate mutation (where no Will exists) requires a Legal Heir Certificate or Surviving Member Certificate (SMC) and includes all Class 1 legal heirs equally, unless co-heirs execute a registered Relinquishment Deed.",
+    a: "When the deceased left a registered Will, mutation is initiated straight in favor of the named beneficiaries. Heirs submit a certified copy of the Will, death certificate, and an affidavit of testamentary capacity. In contrast, intestate mutation (where no Will exists) requires a Legal Heir Certificate or Surviving Member Certificate (SMC) and includes all Class 1 legal heirs equally, unless co-heirs execute a registered Relinquishment Deed.",
   },
   {
     q: "Can a married daughter be excluded from property mutation records?",
@@ -107,7 +108,7 @@ const MUTATION_FAQS = [
   },
   {
     q: "What happens if a co-heir files an objection against the mutation application?",
-    a: "If an objection is lodged, the revenue official issues notice and conducts a summary inquiry. However, if a genuine title dispute emerges (such as a forged Will or contested succession), the Tehsildar has no judicial authority to adjudicate ownership. Under Section 35 of state revenue codes, the revenue court directs the disputing parties to obtain an injunction or declaration of title from a competent civil court.",
+    a: "If an objection is lodged, the revenue official issues notice and conducts a summary inquiry. Still, if a genuine title dispute emerges (such as a forged Will or contested succession), the Tehsildar has no judicial authority to adjudicate ownership. Under Section 35 of state revenue codes, the revenue court directs the disputing parties to obtain an injunction or declaration of title from a competent civil court.",
   },
   {
     q: "Will banks approve a home loan if the seller has not updated the property mutation?",
@@ -115,7 +116,7 @@ const MUTATION_FAQS = [
   },
   {
     q: "What is the statutory time limit to apply for property mutation after the owner passes away?",
-    a: "Most state municipal acts and land revenue codes recommend reporting the death and filing for mutation within 3 to 6 months of demise. While delayed applications are accepted upon filing an explanatory affidavit and paying nominal late fees, prolonged delay creates risks of fraudulent third-party claims, property tax penalties, and utility disconnection.",
+    a: "Most state municipal acts and land revenue codes recommend reporting the death and filing for mutation within 3 to 6 months of demise. While delayed applications are accepted upon filing an explanatory affidavit and paying small late fees, prolonged delay creates risks of fraudulent third-party claims, property tax penalties, and utility disconnection.",
   },
 ];
 
@@ -374,7 +375,7 @@ export default function PropertyMutationPage() {
             </Link>
             <span>/</span>
             <span aria-current="page" className="text-[#111827] font-semibold">
-              Asset Name Change &amp; Dakhil Kharij Service
+              Property Mutation &amp; Dakhil Kharij Service
             </span>
           </nav>
 
@@ -413,21 +414,21 @@ export default function PropertyMutationPage() {
 
               {/* Single Strict H1: 50 chars */}
               <h1 className="text-[2.1rem] sm:text-[2.7rem] lg:text-[3.35rem] font-medium leading-[1.08] tracking-[-0.025em] text-[#111827] mb-5">
-                Asset Name Change &amp; Dakhil Kharij Service in India
+                Property Mutation &amp; Dakhil Kharij Service in India
               </h1>
 
               <p className="text-[1.02rem] sm:text-[1.14rem] leading-[1.68] text-[#49585F] mb-8 max-w-2xl">
-                When a parent or asset owner passes away, leaving their name in city and revenue records exposes your family to tax penalties, unauthorized claims, and bank loan rejections. Our senior lawyers handle end-to-end <strong className="text-[#111827]">Asset Name Change, Dakhil Kharij, BBMP Khata Transfer, and 7/12 Varas Nond</strong> across India without requiring you to wait in queues at government offices.
+                When a parent or property owner passes away, leaving their name in city and revenue records exposes your family to tax penalties, unauthorized claims, and bank loan rejections. Our senior lawyers handle end-to-end <strong className="text-[#111827]">Property Mutation, Dakhil Kharij, BBMP Khata Transfer, and 7/12 Varas Nond</strong> across India without requiring you to wait in queues at government offices.
               </p>
 
               <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3.5 mb-8">
-                <Link
-                  href="/contact"
+                <a
+                  href="#enquiry"
                   className="inline-flex items-center justify-center gap-2 rounded-full bg-[#C65378] hover:bg-[#a13c5d] text-white text-[15px] sm:text-[16px] font-semibold px-7 py-3.5 shadow-sm transition-all"
                 >
-                  <span>Hire Lawyer for Asset Name Change</span>
+                  <span>Hire Lawyer for Property Mutation</span>
                   <ArrowUpRight className="w-4 h-4" />
-                </Link>
+                </a>
                 <Link
                   href="/start"
                   className="inline-flex items-center justify-center gap-2 rounded-full border-2 border-[#172228]/20 hover:border-[#C65378] text-[#172228] hover:text-[#C65378] text-[15px] font-semibold px-6 py-3.5 transition-all"
@@ -459,28 +460,28 @@ export default function PropertyMutationPage() {
             {/* Right Summary Box (H2 <= 70 chars: 42 chars) */}
             <div className="lg:col-span-5 bg-white rounded-[28px] border border-[#172228]/10 p-6 sm:p-8 shadow-[0_4px_24px_rgba(0,0,0,0.04)]">
               <div className="text-xs font-bold uppercase tracking-[0.16em] text-[#C65378] mb-3">
-                Critical Estate Transfer Warning
+                Critical Estate Transmission Warning
               </div>
               <h2 className="text-xl sm:text-2xl font-medium text-[#111827] mb-4 leading-snug">
-                Why Asset Name Change After Death Is Vital
+                Why Property Mutation After Death Is Vital
               </h2>
               <ul className="space-y-3.5 text-[14px] leading-[1.6] text-[#374151] mb-6">
                 <li className="flex items-start gap-2.5">
                   <span className="w-1.5 h-1.5 rounded-full bg-[#C65378] mt-2 shrink-0" />
                   <span>
-                    <strong>Title Deeds Do Not Update City Bills:</strong> Registering a conveyance deed or inheriting through a Will is only step one. City asset tax bills remain in the deceased person&apos;s name until name change is formally granted.
+                    <strong>Title Deeds Do Not Update City Bills:</strong> Registering a conveyance deed or inheriting through a Will is only step one. City property tax bills remain in the deceased person&apos;s name until mutation is formally granted.
                   </span>
                 </li>
                 <li className="flex items-start gap-2.5">
                   <span className="w-1.5 h-1.5 rounded-full bg-[#C65378] mt-2 shrink-0" />
                   <span>
-                    <strong>Home Loan &amp; Resale Gridlock:</strong> Prospective buyers cannot obtain bank mortgages on assets where the city Khata, 7/12 extract, or Jamabandi still lists a deceased ancestor.
+                    <strong>Home Loan &amp; Resale Gridlock:</strong> Prospective buyers cannot obtain bank mortgages on properties where the city Khata, 7/12 extract, or Jamabandi still lists a deceased ancestor.
                   </span>
                 </li>
                 <li className="flex items-start gap-2.5">
                   <span className="w-1.5 h-1.5 rounded-full bg-[#C65378] mt-2 shrink-0" />
                   <span>
-                    <strong>Shield Against Encroachment &amp; Fraud:</strong> Un-mutated assets are frequent targets for bogus claims and illegal sale deeds by unscrupulous distant relatives or local land syndicates.
+                    <strong>Shield Against Encroachment &amp; Fraud:</strong> Un-mutated properties are frequent targets for bogus claims and illegal sale deeds by unscrupulous distant relatives or local land syndicates.
                   </span>
                 </li>
               </ul>
@@ -488,7 +489,7 @@ export default function PropertyMutationPage() {
                 href="/services/relinquishment-deed"
                 className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-[0.14em] text-[#172228] hover:text-[#C65378] transition-colors"
               >
-                <span>Need to Transfer Shares Among Co-Heirs? Explore Release Deeds</span>
+                <span>Need to Transfer Shares Among Co-Heirs? Explore Relinquishment Deeds</span>
                 <ArrowUpRight className="w-3.5 h-3.5" />
               </Link>
             </div>
@@ -509,10 +510,10 @@ export default function PropertyMutationPage() {
           <div className="max-w-3xl mb-8">
             <div className="inline-flex items-center gap-2 text-[#C65378] text-[0.75rem] font-bold tracking-[0.16em] uppercase mb-3">
               <FileCheck className="w-4 h-4" />
-              <span>Lawyer-Managed Asset Transfer</span>
+              <span>Lawyer-Managed Asset Transmission</span>
             </div>
             <h3 className="text-[1.85rem] sm:text-[2.4rem] font-medium leading-[1.12] tracking-[-0.02em] text-[#111827] mb-3">
-              Visual Legal Overview: Lawyer-Managed Asset Name Change
+              Visual Legal Overview: Lawyer-Managed Property Mutation
             </h3>
             <p className="text-[0.98rem] sm:text-[1.05rem] leading-[1.65] text-[#49585F]">
               How our High Court legal team coordinates city and revenue records across Delhi MCD/DDA, Bengaluru BBMP Khata, Mumbai BMC/7-12, and Uttar Pradesh Tehsildar offices:
@@ -530,7 +531,7 @@ export default function PropertyMutationPage() {
             />
             <figcaption className="mt-4 px-2 text-xs sm:text-[13px] text-[#55636D] flex flex-col sm:flex-row sm:items-center justify-between gap-2">
               <span>
-                <strong>Figure 1:</strong> End-to-end lawyer workflow for asset name change, Record of Rights transfer, and city tax reassessment following the owner&apos;s death.
+                <strong>Figure 1:</strong> End-to-end lawyer workflow for property mutation, Record of Rights transfer, and city tax reassessment following the owner&apos;s death.
               </span>
               <span>Source: WillDrafting Editorial Team &amp; AMA Legal Solutions</span>
             </figcaption>
@@ -547,10 +548,10 @@ export default function PropertyMutationPage() {
               <span>Supreme Court Precedent &amp; Judicial Reality</span>
             </div>
             <h3 className="text-[1.85rem] sm:text-[2.4rem] font-medium leading-[1.12] tracking-[-0.02em] text-[#111827] mb-4">
-              Name Change vs Registry: Why Title Deeds Are Not Tax Records
+              Mutation vs Registry: Why Title Deeds Are Not Tax Records
             </h3>
             <p className="text-[0.98rem] sm:text-[1.05rem] leading-[1.65] text-[#49585F]">
-              A common misconception among Indian homeowners is believing that having a filed Sale Deed or Will automatically completes asset transfer. The Supreme Court in <strong className="text-[#111827]">Sawarni v. Inder Kaur</strong> firmly established the boundary between legal title and city name change:
+              A common misconception among Indian homeowners is believing that having a registered Sale Deed or Will by default completes property transfer. The Supreme Court in <strong className="text-[#111827]">Sawarni v. Inder Kaur</strong> firmly established the boundary between legal title and city mutation:
             </p>
           </div>
 
@@ -560,8 +561,8 @@ export default function PropertyMutationPage() {
                 <thead>
                   <tr className="bg-[#FAF7F0] border-b border-[#172228]/10 text-[11px] font-bold uppercase tracking-[0.14em] text-[#55636D]">
                     <th className="py-4 px-6 w-[20%]">Legal Feature</th>
-                    <th className="py-4 px-6 w-[26%]">Filed Title Deed / Conveyance</th>
-                    <th className="py-4 px-6 w-[26%]">Asset Name Change (Dakhil Kharij / Khata)</th>
+                    <th className="py-4 px-6 w-[26%]">Registered Title Deed / Conveyance</th>
+                    <th className="py-4 px-6 w-[26%]">Property Mutation (Dakhil Kharij / Khata)</th>
                     <th className="py-4 px-6 w-[28%]">Supreme Court Doctrine</th>
                   </tr>
                 </thead>
@@ -590,7 +591,7 @@ export default function PropertyMutationPage() {
               <span>Legal Compliance Matrix</span>
             </div>
             <h3 className="text-[1.85rem] sm:text-[2.4rem] font-medium leading-[1.12] tracking-[-0.02em] text-[#111827] mb-3">
-              Paper Rules: Name Change With Will vs No-Will Case
+              Paper Rules: Mutation With Will vs Intestate Case
             </h3>
             <p className="text-[0.98rem] sm:text-[1.05rem] leading-[1.65] text-[#49585F]">
               The papers required by city corporations and revenue tehsildars depend heavily on whether the deceased owner left a valid Will:
@@ -602,30 +603,30 @@ export default function PropertyMutationPage() {
             <div className="bg-white rounded-[24px] p-7 sm:p-8 border border-[#172228]/10 shadow-[0_2px_12px_rgba(0,0,0,0.02)] flex flex-col justify-between">
               <div>
                 <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#047857]/10 text-[#047857] text-xs font-bold uppercase tracking-wider mb-4">
-                  <span>Track A: Testate Estate</span>
+                  <span>Track A: Testate Succession</span>
                 </div>
                 <h3 className="text-xl font-semibold text-[#111827] mb-3">
-                  Name Change Under a Filed Will
+                  Mutation Under a Registered Will
                 </h3>
                 <p className="text-[14.5px] leading-[1.65] text-[#49585F] mb-6">
-                  Where the deceased left a filed Will bequeathing the asset to specific heirs or an executor, city offices proceed with expedited check:
+                  Where the deceased left a registered Will leaving the property to specific heirs or an executor, city offices proceed with faster check:
                 </p>
                 <ul className="space-y-3 text-xs sm:text-[13.5px] text-[#374151]">
                   <li className="flex items-start gap-2.5">
                     <CheckCircle2 className="w-4 h-4 text-[#047857] shrink-0 mt-0.5" />
-                    <span>Original Death Paper from City Registrar</span>
+                    <span>Original Death Certificate from City Registrar</span>
                   </li>
                   <li className="flex items-start gap-2.5">
                     <CheckCircle2 className="w-4 h-4 text-[#047857] shrink-0 mt-0.5" />
-                    <span>Certified True Copy of the Filed Will from SRO</span>
+                    <span>Certified True Copy of the Registered Will from SRO</span>
                   </li>
                   <li className="flex items-start gap-2.5">
                     <CheckCircle2 className="w-4 h-4 text-[#047857] shrink-0 mt-0.5" />
-                    <span>Sworn Note of Heir declaring the Will is the Will maker&apos;s final testate gift</span>
+                    <span>Affidavit of Beneficiary declaring the Will is the Will maker&apos;s final testate gift</span>
                   </li>
                   <li className="flex items-start gap-2.5">
                     <CheckCircle2 className="w-4 h-4 text-[#047857] shrink-0 mt-0.5" />
-                    <span>High Court Probate order (needed only in Mumbai, Kolkata, Chennai presidential limits)</span>
+                    <span>High Court Probate order, if you have one (optional since December 2025)</span>
                   </li>
                   <li className="flex items-start gap-2.5">
                     <CheckCircle2 className="w-4 h-4 text-[#047857] shrink-0 mt-0.5" />
@@ -648,30 +649,30 @@ export default function PropertyMutationPage() {
             <div className="bg-white rounded-[24px] p-7 sm:p-8 border border-[#172228]/10 shadow-[0_2px_12px_rgba(0,0,0,0.02)] flex flex-col justify-between">
               <div>
                 <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#C65378]/10 text-[#C65378] text-xs font-bold uppercase tracking-wider mb-4">
-                  <span>Track B: No-Will Estate</span>
+                  <span>Track B: Intestate Succession</span>
                 </div>
                 <h3 className="text-xl font-semibold text-[#111827] mb-3">
-                  Name Change Without a Will (No-Will)
+                  Mutation Without a Will (Intestate)
                 </h3>
                 <p className="text-[14.5px] leading-[1.65] text-[#49585F] mb-6">
-                  When someone dies no-Will, all Class 1 legal heirs inherit undivided co-shares. Transferring records requires establishing the complete family tree:
+                  When someone dies intestate, all Class 1 legal heirs inherit undivided co-shares. Transferring records requires establishing the complete family tree:
                 </p>
                 <ul className="space-y-3 text-xs sm:text-[13.5px] text-[#374151]">
                   <li className="flex items-start gap-2.5">
                     <CheckCircle2 className="w-4 h-4 text-[#C65378] shrink-0 mt-0.5" />
-                    <span>Legal Heir Paper, Waris Praman Patra, or Surviving Member Paper</span>
+                    <span>Legal Heir Certificate, Waris Praman Patra, or Surviving Member Certificate</span>
                   </li>
                   <li className="flex items-start gap-2.5">
                     <CheckCircle2 className="w-4 h-4 text-[#C65378] shrink-0 mt-0.5" />
-                    <span>Filed Release Deed (if transferring title to one heir instead of joint name change)</span>
+                    <span>Registered Relinquishment Deed (if transferring title to one heir instead of joint mutation)</span>
                   </li>
                   <li className="flex items-start gap-2.5">
                     <CheckCircle2 className="w-4 h-4 text-[#C65378] shrink-0 mt-0.5" />
-                    <span>No Objection Paper (NOC) sworn sworn notes from all surviving siblings and mother</span>
+                    <span>No Objection Certificate (NOC) sworn affidavits from all surviving siblings and mother</span>
                   </li>
                   <li className="flex items-start gap-2.5">
                     <CheckCircle2 className="w-4 h-4 text-[#C65378] shrink-0 mt-0.5" />
-                    <span>Family Genealogy Sworn Note (Pedigree Tree) attested by an Executive Magistrate</span>
+                    <span>Family Genealogy Affidavit (Pedigree Tree) attested by an Executive Magistrate</span>
                   </li>
                   <li className="flex items-start gap-2.5">
                     <CheckCircle2 className="w-4 h-4 text-[#C65378] shrink-0 mt-0.5" />
@@ -684,7 +685,7 @@ export default function PropertyMutationPage() {
                   href="/services/legal-heir"
                   className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-[0.14em] text-[#172228] hover:text-[#C65378]"
                 >
-                  <span>Need Help Getting a Legal Heir Paper? Explore Services</span>
+                  <span>Need Help Getting a Legal Heir Certificate? Explore Services</span>
                   <ArrowUpRight className="w-3.5 h-3.5" />
                 </Link>
               </div>
@@ -699,13 +700,13 @@ export default function PropertyMutationPage() {
           <div className="max-w-3xl mb-10">
             <div className="inline-flex items-center gap-2 text-[#C65378] text-[0.75rem] font-bold tracking-[0.16em] uppercase mb-3">
               <ShieldCheck className="w-4 h-4" />
-              <span>Lawyer-Managed Signing Protocol</span>
+              <span>Lawyer-Managed Signing Steps</span>
             </div>
             <h3 className="text-[1.85rem] sm:text-[2.4rem] font-medium leading-[1.12] tracking-[-0.02em] text-[#111827] mb-3">
-              Step-by-Step SOP: Lawyer-Managed Asset Name Change Protocol
+              Step-by-Step SOP: Lawyer-Managed Property Mutation Steps
             </h3>
             <p className="text-[0.98rem] sm:text-[1.05rem] leading-[1.65] text-[#49585F]">
-              How AMA Legal Solutions transitions parental asset records smoothly through a rigorous 4-step conveyancing protocol:
+              How AMA Legal Solutions transitions parental property records smoothly through a rigorous 4-step conveyancing steps:
             </p>
           </div>
 
@@ -714,22 +715,22 @@ export default function PropertyMutationPage() {
               {
                 step: "01",
                 title: "Chain Audit & Title Search",
-                desc: "Our legal team verifies the parent filed sale deed, encumbrance papers, city assessment books, and ensures all outstanding asset tax dues are computed.",
+                desc: "Our legal team verifies the parent registered sale deed, encumbrance certificates, city assessment books, and ensures all outstanding property tax dues are computed.",
               },
               {
                 step: "02",
                 title: "Drafting Affidavits & Deeds",
-                desc: "We draft court-compliant family tree sworn notes, city indemnity bonds, and coordinate SRO signing of Release Deeds if co-heirs are releasing shares.",
+                desc: "We draft court-compliant family tree affidavits, city indemnity bonds, and coordinate SRO signing of Relinquishment Deeds if co-heirs are releasing shares.",
               },
               {
                 step: "03",
                 title: "Revenue & Municipal Filing",
-                desc: "We file formal name change petitions on state revenue portals (MCD, BBMP, Aaple Sarkar, UP Bhulekh), liaise with local Lekhpals/Talathis, and manage public notice ads.",
+                desc: "We file formal mutation petitions on state revenue portals (MCD, BBMP, Aaple Sarkar, UP Bhulekh), liaise with local Lekhpals/Talathis, and manage public notice ads.",
               },
               {
                 step: "04",
                 title: "Delivery of Certified Records",
-                desc: "Following certification, we procure the newly issued Asset Tax ID (UPIC), e-Khata Paper & Extract, or updated 7/12 Satbara copy delivered straight to your home.",
+                desc: "Following certification, we procure the newly issued Property Tax ID (UPIC), e-Khata Certificate & Extract, or updated 7/12 Satbara copy delivered straight to your home.",
               },
             ].map((item) => (
               <div
@@ -758,10 +759,10 @@ export default function PropertyMutationPage() {
               <span>Court-Ready Drafting Template</span>
             </div>
             <h3 className="text-[1.85rem] sm:text-[2.4rem] font-medium leading-[1.12] tracking-[-0.02em] text-[#111827] mb-3">
-              Legal Checklist &amp; Sworn Note Format for Asset Name Change
+              Legal Checklist &amp; Affidavit Format for Property Mutation
             </h3>
             <p className="text-[0.98rem] sm:text-[1.05rem] leading-[1.65] text-[#49585F]">
-              Every city office and revenue tehsildar in India requires a formal sworn sworn note. Below is our lawyer-checked draft template:
+              Every city office and revenue tehsildar in India requires a formal sworn affidavit. Below is our lawyer-checked draft template:
             </p>
           </div>
 
@@ -778,7 +779,7 @@ export default function PropertyMutationPage() {
                 Free Legal Diagnostic Tools
               </div>
               <p className="text-sm text-[#49585F] max-w-xl">
-                Unsure how your deceased parent&apos;s estate divides under the Hindu Succession Act or Indian Succession Act? Use our free legal tool before applying for name change:
+                Unsure how your deceased parent&apos;s estate divides under the Hindu Succession Act or Indian Succession Act? Use our free legal tool before applying for mutation:
               </p>
             </div>
             <div className="flex flex-wrap gap-3">
@@ -793,7 +794,7 @@ export default function PropertyMutationPage() {
                 href="/tools/probate-checker"
                 className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#172228] bg-[#FAF7F0] hover:bg-[#172228]/10 px-5 py-3 rounded-full border border-[#172228]/10 transition-colors"
               >
-                <span>Check If Probate Is Needed</span>
+                <span>Check If Probate Is Mandatory</span>
                 <ArrowUpRight className="w-3.5 h-3.5" />
               </Link>
             </div>
@@ -808,26 +809,26 @@ export default function PropertyMutationPage() {
             <div className="lg:col-span-8">
               <div className="inline-flex items-center gap-2 text-[#C65378] text-[0.75rem] font-bold tracking-[0.16em] uppercase mb-3">
                 <Users className="w-4 h-4" />
-                <span>Specialized Cross-Border Service</span>
+                <span>Expert Cross-Border Service</span>
               </div>
               <h3 className="text-[1.75rem] sm:text-[2.3rem] font-medium leading-[1.14] tracking-[-0.02em] text-[#111827] mb-4">
-                For NRIs &amp; Remote Heirs: Smooth Asset Name Change from Abroad
+                For NRIs &amp; Remote Heirs: Smooth Property Mutation from Abroad
               </h3>
               <p className="text-[15px] sm:text-[16px] leading-[1.7] text-[#374151] mb-4">
-                Managing parental asset name change in Bengaluru, Delhi NCR, Mumbai, Hyderabad, or Lucknow from the United States, United Kingdom, UAE, Canada, or Australia is notoriously frustrating. Dealing with local revenue clerks, verifying boundary records, and tracking 15-day objection periods often forces NRIs to take repeated expensive international flights.
+                Managing parental property mutation in Bengaluru, Delhi NCR, Mumbai, Hyderabad, or Lucknow from the United States, United Kingdom, UAE, Canada, or Australia is notoriously frustrating. Dealing with local revenue clerks, verifying boundary records, and tracking 15-day objection periods often forces NRIs to take repeated expensive international flights.
               </p>
               <p className="text-[15px] sm:text-[16px] leading-[1.7] text-[#374151]">
-                With AMA Legal Solutions, NRIs execute an lawyer-drafted <strong className="text-[#111827]">Special Power of Attorney (PoA)</strong> abroad. We guide you through Hague Apostille or Indian Embassy witness signing, complete the needed 90-day Indian stamp adjudication under Section 18 of the Indian Stamp Act, and represent you before city corporations and revenue courts until your updated Khata or 7/12 extract is issued.
+                With AMA Legal Solutions, NRIs execute a lawyer-drafted <strong className="text-[#111827]">Special Power of Attorney (PoA)</strong> abroad. We guide you through Hague Apostille or Indian Embassy witness signing, complete the mandatory 90-day Indian stamp adjudication under Section 18 of the Indian Stamp Act, and represent you before city corporations and revenue courts until your updated Khata or 7/12 extract is issued.
               </p>
             </div>
             <div className="lg:col-span-4 flex flex-col gap-3">
-              <Link
-                href="/contact"
+              <a
+                href="#enquiry"
                 className="w-full inline-flex items-center justify-center gap-2 rounded-full bg-[#172228] hover:bg-[#C65378] text-white text-sm font-semibold px-6 py-4 transition-colors"
               >
-                <span>Book NRI Remote Name Change Talk</span>
+                <span>Book NRI Remote Mutation Talk</span>
                 <ArrowUpRight className="w-4 h-4" />
-              </Link>
+              </a>
               <Link
                 href="/services/nri-will-india"
                 className="w-full inline-flex items-center justify-center gap-2 rounded-full bg-white border border-[#172228]/15 hover:border-[#C65378] text-[#172228] text-xs font-bold uppercase tracking-[0.12em] px-5 py-3.5 transition-colors text-center"
@@ -848,10 +849,10 @@ export default function PropertyMutationPage() {
               <span>Legal FAQs &amp; Judicial Guidance</span>
             </div>
             <h3 className="text-[1.85rem] sm:text-[2.4rem] font-medium leading-[1.12] tracking-[-0.02em] text-[#111827] mb-3">
-              Frequently Asked Questions on Asset Name Change in India
+              Frequently Asked Questions on Property Mutation in India
             </h3>
             <p className="text-[0.98rem] sm:text-[1.05rem] leading-[1.65] text-[#49585F]">
-              Authoritative answers prepared by the <strong className="text-[#111827]">WillDrafting Editorial Team</strong> and checked by <strong className="text-[#111827]">AMA Legal Solutions</strong> lawyers:
+              Trusted answers prepared by the <strong className="text-[#111827]">WillDrafting Editorial Team</strong> and checked by <strong className="text-[#111827]">AMA Legal Solutions</strong> lawyers:
             </p>
           </div>
 
@@ -873,10 +874,10 @@ export default function PropertyMutationPage() {
           <div className="mt-10 p-6 sm:p-8 rounded-2xl bg-white border border-[#172228]/10 flex flex-col lg:flex-row lg:items-center justify-between gap-6">
             <div>
               <h3 className="text-xs font-bold uppercase tracking-[0.15em] text-[#C65378] mb-1">
-                Related Asset Transfer Guides &amp; Legal Resources
+                Related Property Transmission Guides &amp; Legal Resources
               </h3>
               <p className="text-sm text-[#49585F]">
-                Explore related estate transfer and revenue conveyancing services:
+                Explore related estate transmission and revenue conveyancing services:
               </p>
             </div>
             <div className="flex flex-wrap gap-3">
@@ -884,21 +885,21 @@ export default function PropertyMutationPage() {
                 href="/services/relinquishment-deed"
                 className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#172228] bg-[#FAF7F0] hover:bg-[#C65378] hover:text-white px-4 py-2.5 rounded-full border border-[#172228]/10 transition-colors"
               >
-                <span>Release Deed Filing</span>
+                <span>Relinquishment Deed Registration</span>
                 <ArrowUpRight className="w-3.5 h-3.5" />
               </Link>
               <Link
                 href="/services/legal-heir"
                 className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#172228] bg-[#FAF7F0] hover:bg-[#C65378] hover:text-white px-4 py-2.5 rounded-full border border-[#172228]/10 transition-colors"
               >
-                <span>Legal Heir Paper Services</span>
+                <span>Legal Heir Certificate Services</span>
                 <ArrowUpRight className="w-3.5 h-3.5" />
               </Link>
               <Link
                 href="/services/survivor-member-certificate"
                 className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#172228] bg-[#FAF7F0] hover:bg-[#C65378] hover:text-white px-4 py-2.5 rounded-full border border-[#172228]/10 transition-colors"
               >
-                <span>Surviving Member Paper</span>
+                <span>Surviving Member Certificate</span>
                 <ArrowUpRight className="w-3.5 h-3.5" />
               </Link>
               <Link
@@ -933,7 +934,7 @@ export default function PropertyMutationPage() {
               · Reviewed by AMA Legal Solutions
             </div>
             <p className="text-xs sm:text-[13px] text-[#55636D] leading-relaxed max-w-3xl">
-              This legal guide is prepared in accordance with state land revenue codes (UP Revenue Code, 2006; Maharashtra Land Revenue Code, 1966; Karnataka Land Revenue Act, 1964; West Bengal Land Reforms Act, 1955) and city city board acts (Delhi City City Board Act, 1957; Bruhat Bengaluru Mahanagara Palike Act, 2020; Mumbai City City Board Act, 1888). It is intended for informational and conveyancing guidance and does not replace tailored courtroom legal counsel in active civil court fights.
+              This legal guide is prepared in accordance with state land revenue codes (UP Revenue Code, 2006; Maharashtra Land Revenue Code, 1966; Karnataka Land Revenue Act, 1964; West Bengal Land Reforms Act, 1955) and municipal corporation acts (Delhi Municipal Corporation Act, 1957; Bruhat Bengaluru Mahanagara Palike Act, 2020; Mumbai Municipal Corporation Act, 1888). It is intended for informational and conveyancing guidance and does not replace tailored courtroom legal counsel in active civil court cases.
             </p>
           </div>
           <a
@@ -948,6 +949,7 @@ export default function PropertyMutationPage() {
         </section>
       </main>
 
+      <ServiceEnquiry topic="property mutation" />
       <CTA />
       <Footer />
     </div>

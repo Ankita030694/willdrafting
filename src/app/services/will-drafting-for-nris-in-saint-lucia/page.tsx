@@ -360,7 +360,7 @@ const COMPARISON_ROWS = [
   {
     feature: "Court Probate Requirement",
     saintLuciaLaw: "Eastern Caribbean Supreme Court probate for Saint Lucian estate",
-    indianLaw: "Probate mandatory only in Mumbai, Kolkata, Chennai (Section 57/213)",
+    indianLaw: "Probate is optional across India since December 2025",
     ringFenced: "Parallel settlement in Saint Lucia and India without reciprocal delays",
   },
 ];

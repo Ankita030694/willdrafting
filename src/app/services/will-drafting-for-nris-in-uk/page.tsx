@@ -349,7 +349,7 @@ const COMPARISON_ROWS = [
   {
     feature: "Probate Requirement",
     ukLaw: "Mandatory via UK Probate Registry",
-    indianLaw: "Only mandatory in Mumbai, Kolkata & Chennai",
+    indianLaw: "Probate is optional across India since December 2025",
     crossBorderImpact: "Indian assets outside 3 cities pass without probate",
   },
   {

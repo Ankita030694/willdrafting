@@ -124,38 +124,38 @@ const INITIAL_CHECKLIST = [
   },
   {
     id: "item-2",
-    label: "Original Aadhaar Card & PAN of Will maker",
+    label: "Aadhaar Card & PAN of Will maker",
     detail: "Essential for biometric identity validation, electronic thumbprinting, and digital web-camera photo at the AP SRO counter.",
     checked: true,
   },
   {
     id: "item-3",
-    label: "Two Independent Adult Witnesses with Aadhaar",
-    detail: "Must carry original photo IDs and must not be heirs receiving any asset or bequest under the Will.",
+    label: "Two Neutral Adult Witnesses with Aadhaar",
+    detail: "Must carry original photo IDs and must not be beneficiaries receiving any property or bequest under the Will.",
     checked: true,
   },
   {
     id: "item-4",
-    label: "Doctor Sound Mind Note (MBBS / MD)",
-    detail: "Strongly advised for senior citizens aged 60+. Certifies Will mental capacity, soundness of mind, and voluntariness.",
+    label: "Doctor Mental Fitness Certificate (MBBS / MD)",
+    detail: "Strongly advised for seniors aged 60+. Certifies Will mental capacity, soundness of mind, and voluntariness.",
     checked: false,
   },
   {
     id: "item-5",
     label: "AP IGRS Appointment Slip & CFMS Challan",
-    detail: "Official time-slot booking receipt downloaded from filing.ap.gov.in portal with CFMS Cyber Treasury payment confirmation.",
+    detail: "Official time-slot booking receipt downloaded from registration.ap.gov.in portal with CFMS Cyber Treasury payment confirmation.",
     checked: false,
   },
   {
     id: "item-6",
-    label: "City House Tax Receipts & Filed Deeds",
-    detail: "Copies of GVMC, VMC, GMC, or local city asset tax receipts and filed sale or gift deeds.",
+    label: "City House Tax Receipts & Registered Deeds",
+    detail: "Copies of GVMC, VMC, GMC, or local city property tax receipts and registered sale or gift deeds.",
     checked: false,
   },
   {
     id: "item-7",
     label: "Meebhoomi 1-B Adangal & Pattadar Passbook (For Farmland)",
-    detail: "Recent computerized land records and digital e-Pattadar passbooks from meebhoomi.ap.gov.in for farm parcels.",
+    detail: "Recent digital land records and digital e-Pattadar passbooks from meebhoomi.ap.gov.in for farm parcels.",
     checked: false,
   },
 ];
@@ -247,7 +247,7 @@ export default function AndhraPradeshLocationClient({ faqs }: Props) {
               </h1>
 
               <p className="text-base sm:text-lg text-slate-200 leading-relaxed font-normal max-w-2xl">
-                Draft a legally airtight Will for your urban apartments in Visakhapatnam and Vijayawada, APCRDA plots in Amaravati, shop assets, and Meebhoomi farm farmlands. Get expert lawyer drafting, AP IGRS filing guidance, and Section 31 doorstep signing.
+                Draft a legally airtight Will for your urban flats in Visakhapatnam and Vijayawada, APCRDA plots in Amaravati, commercial assets, and Meebhoomi farmlands. Get expert lawyer drafting, AP IGRS filing guidance, and Section 31 doorstep signing.
               </p>
 
               <div className="pt-2 flex flex-col sm:flex-row items-stretch sm:items-center gap-4">
@@ -264,7 +264,7 @@ export default function AndhraPradeshLocationClient({ faqs }: Props) {
                   className="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-full bg-white/10 text-white font-bold text-sm sm:text-base hover:bg-white/15 transition-all border border-white/20 text-center"
                 >
                   <MapPin className="w-4 h-4 text-rose-300" />
-                  <span>AP SRO Directory</span>
+                  <span>AP SRO List</span>
                 </a>
               </div>
 
@@ -303,7 +303,7 @@ export default function AndhraPradeshLocationClient({ faqs }: Props) {
               <div className="mt-3 flex items-center justify-between px-2 text-xs text-slate-300">
                 <span className="flex items-center gap-1.5 font-medium text-slate-300">
                   <Sparkles className="w-3.5 h-3.5 text-[#C65378]" />
-                  Andhra Urban &amp; Farmland Estate Framework
+                  Andhra Urban &amp; Farmland Succession Framework
                 </span>
                 <button
                   onClick={() => setShowHighResModal(true)}
@@ -348,10 +348,10 @@ export default function AndhraPradeshLocationClient({ faqs }: Props) {
             {/* Stat 3 */}
             <div className="bg-white/70 sm:bg-transparent rounded-xl sm:rounded-none p-2.5 sm:p-3 border border-[#172228]/10 sm:border-0 md:border-l md:border-[#172228]/10 shadow-2xs sm:shadow-none flex flex-col items-center justify-center">
               <span className="block text-sm min-[390px]:text-base sm:text-xl lg:text-2xl font-extrabold text-[#172228] tracking-tight leading-tight whitespace-nowrap">
-                A Choice Probate
+                Optional Probate
               </span>
               <span className="text-[9px] min-[390px]:text-[10px] sm:text-xs font-bold uppercase tracking-wider text-[#55636D] mt-1 leading-tight">
-                Non-Presidency State Rule
+                Probate Now Optional
               </span>
             </div>
 
@@ -361,7 +361,7 @@ export default function AndhraPradeshLocationClient({ faqs }: Props) {
                 Meebhoomi Sync
               </span>
               <span className="text-[9px] min-[390px]:text-[10px] sm:text-xs font-bold uppercase tracking-wider text-[#55636D] mt-1 leading-tight">
-                1-B Adangal &amp; Passbook Name Change
+                1-B Adangal &amp; Passbook Mutation
               </span>
             </div>
           </div>
@@ -486,20 +486,20 @@ export default function AndhraPradeshLocationClient({ faqs }: Props) {
                   <div className="p-4 rounded-2xl bg-slate-50/70 border border-slate-100 space-y-1.5">
                     <div className="flex items-center gap-2 font-bold text-sm text-slate-900">
                       <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0" />
-                      <span>A Choice Filing</span>
+                      <span>Optional Filing</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Will filing is a choice under Section 18(e) of the Filing Act, 1908. An plain Will signed before two witnesses is legally binding. However, registering your Will in Book III of the local AP SRO office provides undeniable proof validity.
+                      Will registration is optional under Section 18(e) of the Registration Act, 1908. An unregistered Will signed before two witnesses is binding. Still, registering your Will in Book III of the local AP SRO office provides undeniable proof validity.
                     </p>
                   </div>
 
                   <div className="p-4 rounded-2xl bg-slate-50/70 border border-slate-100 space-y-1.5">
                     <div className="flex items-center gap-2 font-bold text-sm text-slate-900">
                       <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0" />
-                      <span>Probate Non-Needed</span>
+                      <span>Probate Non-Compulsory</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Andhra Pradesh is a non-presidency state. Under Section 213 of the Indian Succession Act, court probate is strictly a choice in Andhra Pradesh. Legal heirs can transfer title and mutate records without High Court probate.
+                      Court probate is strictly optional in Andhra Pradesh. Legal heirs can transfer title and mutate records without High Court probate.
                     </p>
                   </div>
 
@@ -509,17 +509,17 @@ export default function AndhraPradeshLocationClient({ faqs }: Props) {
                       <span>Zero Andhra Stamp Duty</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Wills are 100% exempt from ad-valorem stamp duty across Andhra Pradesh. You only pay nominal filing charges (₹100 to ₹200) and minor computer scanning charges at the SRO office.
+                      Wills are 100% exempt from ad-valorem stamp duty across Andhra Pradesh. You only pay small filing charges (₹100 to ₹200) and minor computer scanning charges at the SRO office.
                     </p>
                   </div>
 
                   <div className="p-4 rounded-2xl bg-slate-50/70 border border-slate-100 space-y-1.5">
                     <div className="flex items-center gap-2 font-bold text-sm text-slate-900">
                       <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0" />
-                      <span>Meebhoomi &amp; City Name Change</span>
+                      <span>Meebhoomi &amp; City Mutation</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      A filed Will expedites online asset tax name change with GVMC, VMC, and GMC, and enables smooth 1-B Adangal and e-Pattadar passbook updates for farm land on the Meebhoomi portal.
+                      A registered Will speeds up online property tax mutation with GVMC, VMC, and GMC, and enables smooth 1-B Adangal and e-Pattadar passbook updates for farm land on the Meebhoomi portal.
                     </p>
                   </div>
                 </div>
@@ -537,7 +537,7 @@ export default function AndhraPradeshLocationClient({ faqs }: Props) {
                   1. Will Drafting &amp; Legal Framework in Andhra Pradesh
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Estate in Andhra Pradesh is governed by central legal codes integrated with state land and city laws. Whether allocating home apartments in Visakhapatnam, shop establishments in Vijayawada, or fertile Godavari farm farmland, Will gifts must comply with three core legal pillars:
+                  Succession in Andhra Pradesh is governed by central legal codes integrated with state land and city laws. Whether allocating flats in Visakhapatnam, commercial establishments in Vijayawada, or fertile Godavari farmland, Will gifts must comply with three core legal pillars:
                 </p>
               </div>
 
@@ -550,7 +550,7 @@ export default function AndhraPradeshLocationClient({ faqs }: Props) {
                     Section 63, Indian Succession Act, 1925
                   </h3>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    Mandates that every Will must be signed by the Will maker in the presence of at least two adult witnesses. Each witness must attest that the Will maker signed the instrument voluntarily while in a sound disposing state of mind.
+                    Mandates that every Will must be signed by the Will maker in the presence of at least two adult witnesses. Each witness must attest that the Will maker signed the instrument by choice while in a sound disposing state of mind.
                   </p>
                 </div>
 
@@ -559,10 +559,10 @@ export default function AndhraPradeshLocationClient({ faqs }: Props) {
                     02
                   </div>
                   <h3 className="font-extrabold text-base text-slate-900">
-                    Filing Act, 1908 (Sec 18e &amp; 31)
+                    Registration Act, 1908 (Sec 18e &amp; 31)
                   </h3>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    Section 18(e) classifies Will filing as a choice. Section 31 empowers the SRO to conduct doorstep home or hospital visits for elderly, unwell, or mobility-restricted Will makers across all 26 districts of Andhra Pradesh.
+                    Section 18(e) classifies Will registration as optional. Section 31 empowers the SRO to conduct doorstep home or hospital visits for older, unwell, or mobility-restricted Will makers across all 26 districts of Andhra Pradesh.
                   </p>
                 </div>
 
@@ -574,7 +574,7 @@ export default function AndhraPradeshLocationClient({ faqs }: Props) {
                     AP Rights in Land &amp; Passbooks Act
                   </h3>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    Governs farm title name change across Andhra Pradesh. Under this statute, revenue offices update the Record of Rights (ROR) on the Meebhoomi portal directly upon production of a filed Will and death paper.
+                    Governs farm title mutation across Andhra Pradesh. Under this statute, revenue offices update the Record of Rights (ROR) on the Meebhoomi portal straight upon production of a registered Will and death certificate.
                   </p>
                 </div>
               </div>
@@ -588,10 +588,10 @@ export default function AndhraPradeshLocationClient({ faqs }: Props) {
                   <span>REGISTRATION COMPARISON MATRIX</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  2. Is Will Filing Needed in Andhra Pradesh?
+                  2. Is Will Registration Mandatory in Andhra Pradesh?
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  While plain Wills signed on plain paper are legally recognized, estate planners and legal practitioners strongly advise registering your Will at the local AP SRO office. Filing establishes strong government custody under Book III and prevents family fights:
+                  While unregistered Wills signed on plain paper are legally recognized, estate planners and legal practitioners strongly advise registering your Will at the local AP SRO office. Filing establishes strong government custody under Book III and prevents family fights:
                 </p>
               </div>
 
@@ -601,9 +601,9 @@ export default function AndhraPradeshLocationClient({ faqs }: Props) {
                   <table className="w-full text-left text-xs sm:text-sm">
                     <thead className="bg-[#172228] text-white font-mono uppercase tracking-wider text-[11px]">
                       <tr>
-                        <th className="p-4">Estate Criterion</th>
-                        <th className="p-4 text-rose-300">Filed Will (AP IGRS)</th>
-                        <th className="p-4 text-slate-300">Plain Will</th>
+                        <th className="p-4">Succession Criterion</th>
+                        <th className="p-4 text-rose-300">Registered Will (AP IGRS)</th>
+                        <th className="p-4 text-slate-300">Unregistered Will</th>
                       </tr>
                     </thead>
                     <tbody className="divide-y divide-slate-100 text-slate-700">
@@ -620,7 +620,7 @@ export default function AndhraPradeshLocationClient({ faqs }: Props) {
                       <tr>
                         <td className="p-4 font-bold text-slate-900">Proof Presumption in Court</td>
                         <td className="p-4 bg-rose-50/30 font-medium">Strong legal presumption of genuine signing</td>
-                        <td className="p-4">Heir must formally prove handwriting &amp; mental soundness</td>
+                        <td className="p-4">Beneficiary must formally prove handwriting &amp; mental soundness</td>
                       </tr>
                       <tr>
                         <td className="p-4 font-bold text-slate-900">Risk of Forgery or Coercion Claims</td>
@@ -628,9 +628,9 @@ export default function AndhraPradeshLocationClient({ faqs }: Props) {
                         <td className="p-4 text-amber-700 font-semibold">High risk of fight by excluded relatives</td>
                       </tr>
                       <tr>
-                        <td className="p-4 font-bold text-slate-900">Meebhoomi &amp; City Name Change</td>
-                        <td className="p-4 bg-rose-50/30 text-emerald-800 font-semibold">Fast single-window name name change</td>
-                        <td className="p-4">Revenue officials often demand court estate papers</td>
+                        <td className="p-4 font-bold text-slate-900">Meebhoomi &amp; City Mutation</td>
+                        <td className="p-4 bg-rose-50/30 text-emerald-800 font-semibold">Fast single-window name mutation</td>
+                        <td className="p-4">Revenue officials often demand court succession certificates</td>
                       </tr>
                       <tr>
                         <td className="p-4 font-bold text-slate-900">Government Stamp Duty</td>
@@ -654,7 +654,7 @@ export default function AndhraPradeshLocationClient({ faqs }: Props) {
                   3. AP Probate Law: Exemption Under High Court Rules
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  One of the most frequent misconceptions among asset owners in Andhra Pradesh is whether a Will must be probated by a court before transferring ownership. Under Indian succession jurisprudence, the answer is clear:
+                  One of the most frequent misconceptions among property owners in Andhra Pradesh is whether a Will must be probated by a court before transferring ownership. Under Indian succession jurisprudence, the answer is clear:
                 </p>
               </div>
 
@@ -665,10 +665,10 @@ export default function AndhraPradeshLocationClient({ faqs }: Props) {
                   </div>
                   <div className="space-y-2">
                     <h3 className="font-extrabold text-lg text-slate-900">
-                      Probate Is Strictly A Choice for Andhra Pradesh Assets
+                      Probate Is Strictly Optional for Andhra Pradesh Properties
                     </h3>
                     <p className="text-sm text-slate-600 leading-relaxed">
-                      Under Section 213(1) read with Section 57(a) and 57(b) of the Indian Succession Act, 1925, probate is needed only for Wills signed within or covering land assets inside the historic presidency towns of Mumbai, Kolkata, and Chennai. Because Andhra Pradesh has never been a presidency town, the High Court of Andhra Pradesh at Amaravati has ruled that getting probate is entirely non-needed for Hindu, Buddhist, Sikh, and Jain Wills.
+                      Probate is no longer mandatory anywhere in India. The Repealing and Amending Act, 2025 removed Section 213, the old rule for Mumbai, Kolkata, and Chennai. The High Court of Andhra Pradesh at Amaravati has ruled that getting probate is entirely non-mandatory for Hindu, Buddhist, Sikh, and Jain Wills.
                     </p>
                   </div>
                 </div>
@@ -676,10 +676,10 @@ export default function AndhraPradeshLocationClient({ faqs }: Props) {
                 <div className="p-4 rounded-2xl bg-amber-50/70 border border-amber-200/80 space-y-2 text-xs sm:text-sm text-amber-900">
                   <div className="flex items-center gap-2 font-bold">
                     <AlertTriangle className="w-4 h-4 text-amber-700 shrink-0" />
-                    <span>Important Distinction: Probate vs. Title Fight</span>
+                    <span>Important Distinction: Probate vs. Title Dispute</span>
                   </div>
                   <p className="text-amber-800 leading-relaxed">
-                    While city bodies (GVMC, VMC, GMC) and Tahsildars cannot insist on court probate for routine name change, any disgruntled legal heir can still file a regular civil suit challenging sound mind, coercion, or fraud. Registering your Will on the AP IGRS portal provides the strongest defense against such frivolous court fights.
+                    While city bodies (GVMC, VMC, GMC) and Tahsildars cannot insist on court probate for routine mutation, any disgruntled legal heir can still file a regular civil suit challenging sound mind, coercion, or fraud. Registering your Will on the AP IGRS portal provides the strongest defense against such frivolous court fights.
                   </p>
                 </div>
 
@@ -706,10 +706,10 @@ export default function AndhraPradeshLocationClient({ faqs }: Props) {
                   <span>REGISTRATION JURISDICTION HUBS</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  4. AP SRO Offices: District SRO Directory
+                  4. AP SRO Offices: District SRO List
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Wills can be filed at any SRO office within the revenue district where the Will maker resides or where any part of the land and flats is located. Explore key filing hubs across Andhra Pradesh:
+                  Wills can be registered at any SRO office within the revenue district where the Will maker resides or where any part of the immovable property is located. Explore key filing hubs across Andhra Pradesh:
                 </p>
               </div>
 
@@ -775,13 +775,13 @@ export default function AndhraPradeshLocationClient({ faqs }: Props) {
 
                   <div className="pt-3 border-t border-slate-100 flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-3">
                     <span className="text-xs text-slate-500">
-                      Need an lawyer to accompany you to this SRO office?
+                      Need a lawyer to accompany you to this SRO office?
                     </span>
                     <a
                       href="/services/will-registration"
                       className="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-xl bg-[#172228] text-white text-xs font-bold hover:bg-slate-800 transition-colors text-center"
                     >
-                      <span>Book SRO Lawyer Accompaniment</span>
+                      <span>Book SRO Lawyer Support</span>
                       <ArrowRight className="w-3.5 h-3.5" />
                     </a>
                   </div>
@@ -800,7 +800,7 @@ export default function AndhraPradeshLocationClient({ faqs }: Props) {
                   5. Regional Cities: Will Drafting Across Andhra Pradesh
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Estate assets in Andhra Pradesh span coastal shop hubs, high-growth IT corridors in Visakhapatnam, capital region lands in Amaravati, trading centers in Vijayawada, and farm delta farmlands in Godavari and Krishna. Our estate lawyers deliver customized legal drafting, AP IGRS slot booking, and SRO accompaniment across all key regional cities:
+                  Estate assets in Andhra Pradesh span coastal commercial hubs, high-growth IT belts in Visakhapatnam, capital region lands in Amaravati, trading centers in Vijayawada, and farm delta farmlands in Godavari and Krishna. Our estate lawyers deliver custom legal drafting, AP IGRS slot booking, and SRO support across all key regional cities:
                 </p>
               </div>
 
@@ -826,11 +826,11 @@ export default function AndhraPradeshLocationClient({ faqs }: Props) {
                       <span className="px-2 py-0.5 rounded-md bg-slate-100 font-medium">MVP Colony</span>
                       <span className="px-2 py-0.5 rounded-md bg-slate-100 font-medium">Seethammadhara</span>
                       <span className="px-2 py-0.5 rounded-md bg-slate-100 font-medium">Madhurawada IT Belt</span>
-                      <span className="px-2 py-0.5 rounded-md bg-slate-100 font-medium">Gajuwaka Plant</span>
+                      <span className="px-2 py-0.5 rounded-md bg-slate-100 font-medium">Gajuwaka Industrial</span>
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Specialized <strong>Will drafting services in Visakhapatnam</strong> for luxury beachfront apartments, VMRDA plotted layouts, defense personnel retirement estates, and shop logistics firms. Prepares watertight clauses for Greater Visakhapatnam City City Board (GVMC) asset tax name substitution.
+                      Expert <strong>Will drafting services in Visakhapatnam</strong> for high-end beachfront flats, VMRDA plotted layouts, defense personnel retirement estates, and commercial logistics firms. Prepares watertight clauses for Greater Visakhapatnam Municipal Corporation (GVMC) property tax name substitution.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -839,13 +839,13 @@ export default function AndhraPradeshLocationClient({ faqs }: Props) {
                         <span>SRO Hub: Dwarakanagar, MVP Colony &amp; Gajuwaka</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        AP IGRS slot booking, lawyer physical attendance at Dwarakanagar SRO, and Section 31 doorstep signing for naval veterans and senior citizens.
+                        AP IGRS slot booking, lawyer physical attendance at Dwarakanagar SRO, and Section 31 doorstep signing for naval veterans and seniors.
                       </p>
                     </div>
                   </div>
 
                   <div className="pt-4 mt-4 border-t border-slate-100 flex items-center justify-between">
-                    <span className="text-xs font-bold text-slate-500">₹0 Stamp Duty · Nominal AP Govt Fee</span>
+                    <span className="text-xs font-bold text-slate-500">₹0 Stamp Duty · Small AP Govt Fee</span>
                     <Link
                       href="/start"
                       onClick={handleStartDraft}
@@ -864,7 +864,7 @@ export default function AndhraPradeshLocationClient({ faqs }: Props) {
                     <div className="flex items-center justify-between gap-2">
                       <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-rose-50 text-[#C65378] border border-rose-100">
                         <MapPin className="w-3.5 h-3.5" />
-                        Shop Capital &amp; NTR District
+                        Commercial Capital &amp; NTR District
                       </span>
                       <span className="text-[11px] font-semibold text-slate-500 bg-slate-100 px-2.5 py-1 rounded-lg">
                         SRO Governorpet &amp; Patamata
@@ -883,7 +883,7 @@ export default function AndhraPradeshLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Tailored <strong>Will drafting services in Vijayawada</strong> for shop trading family businesses, multi-story shop buildings on MG Road, and Krishna delta farm lands. Includes clear partnership estate clauses and Vijayawada City City Board (VMC) name change roadmap.
+                      Tailored <strong>Will drafting services in Vijayawada</strong> for commercial trading family businesses, multi-story commercial buildings on MG Road, and Krishna delta farm lands. Includes clear partnership succession clauses and Vijayawada Municipal Corporation (VMC) mutation roadmap.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -898,7 +898,7 @@ export default function AndhraPradeshLocationClient({ faqs }: Props) {
                   </div>
 
                   <div className="pt-4 mt-4 border-t border-slate-100 flex items-center justify-between">
-                    <span className="text-xs font-bold text-slate-500">₹0 Stamp Duty · Nominal AP Govt Fee</span>
+                    <span className="text-xs font-bold text-slate-500">₹0 Stamp Duty · Small AP Govt Fee</span>
                     <Link
                       href="/start"
                       onClick={handleStartDraft}
@@ -936,7 +936,7 @@ export default function AndhraPradeshLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Expert <strong>Will drafting in Guntur &amp; Amaravati</strong> addressing APCRDA land pooling reconstitution plots, high-value shop assets, and chili/tobacco export businesses. Ensures flawless estate before APCRDA single-window portals and GMC records.
+                      Expert <strong>Will drafting in Guntur &amp; Amaravati</strong> addressing APCRDA land pooling reconstitution plots, high-value commercial properties, and chili/tobacco export businesses. Ensures flawless succession before APCRDA single-window portals and GMC records.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -951,7 +951,7 @@ export default function AndhraPradeshLocationClient({ faqs }: Props) {
                   </div>
 
                   <div className="pt-4 mt-4 border-t border-slate-100 flex items-center justify-between">
-                    <span className="text-xs font-bold text-slate-500">₹0 Stamp Duty · Nominal AP Govt Fee</span>
+                    <span className="text-xs font-bold text-slate-500">₹0 Stamp Duty · Small AP Govt Fee</span>
                     <Link
                       href="/start"
                       onClick={handleStartDraft}
@@ -989,7 +989,7 @@ export default function AndhraPradeshLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Customized <strong>Will drafting services in Tirupati</strong> covering TUDA approved home layouts, hospitality businesses, private educational assets, and farm groves in Chittoor district. Clarifies religious charitable trust bequests and family survivorship rights.
+                      Custom <strong>Will drafting services in Tirupati</strong> covering TUDA approved housing layouts, hospitality businesses, private educational assets, and farm groves in Chittoor district. Clarifies religious charitable trust bequests and family survivorship rights.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -998,13 +998,13 @@ export default function AndhraPradeshLocationClient({ faqs }: Props) {
                         <span>SRO Hub: TUDA Complex, Bhavani Nagar</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        AP IGRS slot booking, token tracking, and Section 31 home signing for senior citizens and pilgrims residing in Tirupati urban.
+                        AP IGRS slot booking, token tracking, and Section 31 home signing for seniors and pilgrims residing in Tirupati urban.
                       </p>
                     </div>
                   </div>
 
                   <div className="pt-4 mt-4 border-t border-slate-100 flex items-center justify-between">
-                    <span className="text-xs font-bold text-slate-500">₹0 Stamp Duty · Nominal AP Govt Fee</span>
+                    <span className="text-xs font-bold text-slate-500">₹0 Stamp Duty · Small AP Govt Fee</span>
                     <Link
                       href="/start"
                       onClick={handleStartDraft}
@@ -1042,7 +1042,7 @@ export default function AndhraPradeshLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Full <strong>Will drafting in Rajamahendravaram</strong> for riverfront assets, paper and agro-processing businesses, and fertile Godavari paddy farmlands. Structures smooth Meebhoomi 1-B Adangal revenue estate without family court fights.
+                      Full <strong>Will drafting in Rajamahendravaram</strong> for riverfront properties, paper and agro-processing businesses, and fertile Godavari paddy farmlands. Structures smooth Meebhoomi 1-B Adangal revenue succession without family court fights.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1051,13 +1051,13 @@ export default function AndhraPradeshLocationClient({ faqs }: Props) {
                         <span>SRO Hub: Danavaipeta &amp; Dowleswaram</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        AP IGRS slot scheduling, lawyer accompaniment, and doorstep filing for elderly residents across Danavaipeta and T. Nagar.
+                        AP IGRS slot booking, lawyer support, and doorstep filing for older residents across Danavaipeta and T. Nagar.
                       </p>
                     </div>
                   </div>
 
                   <div className="pt-4 mt-4 border-t border-slate-100 flex items-center justify-between">
-                    <span className="text-xs font-bold text-slate-500">₹0 Stamp Duty · Nominal AP Govt Fee</span>
+                    <span className="text-xs font-bold text-slate-500">₹0 Stamp Duty · Small AP Govt Fee</span>
                     <Link
                       href="/start"
                       onClick={handleStartDraft}
@@ -1095,7 +1095,7 @@ export default function AndhraPradeshLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Specialized <strong>Will drafting services in Kakinada</strong> for port logistics infrastructure, aquaculture hatcheries, and Konaseema coconut plantations. Protects multi-generational farm tenures and shop deepwater shipping shares.
+                      Expert <strong>Will drafting services in Kakinada</strong> for port logistics infrastructure, aquaculture hatcheries, and Konaseema coconut plantations. Protects multi-generational farm tenures and commercial deepwater shipping shares.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1110,7 +1110,7 @@ export default function AndhraPradeshLocationClient({ faqs }: Props) {
                   </div>
 
                   <div className="pt-4 mt-4 border-t border-slate-100 flex items-center justify-between">
-                    <span className="text-xs font-bold text-slate-500">₹0 Stamp Duty · Nominal AP Govt Fee</span>
+                    <span className="text-xs font-bold text-slate-500">₹0 Stamp Duty · Small AP Govt Fee</span>
                     <Link
                       href="/start"
                       onClick={handleStartDraft}
@@ -1148,7 +1148,7 @@ export default function AndhraPradeshLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Strategic <strong>Will drafting in Nellore</strong> for shrimp aquaculture estates, mica processing units, port ancillary warehousing, and home layouts in Magunta Layout. Ensures seamless estate before Nellore City City Board and port offices.
+                      Strategic <strong>Will drafting in Nellore</strong> for shrimp aquaculture estates, mica processing units, port ancillary warehousing, and housing layouts in Magunta Layout. Ensures smooth succession before Nellore Municipal Corporation and port offices.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1157,13 +1157,13 @@ export default function AndhraPradeshLocationClient({ faqs }: Props) {
                         <span>SRO Hub: Dargamitta Filing Complex</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        AP IGRS slot booking, lawyer review of plant and coastal aquaculture leaseholds, and Section 31 home filing.
+                        AP IGRS slot booking, lawyer review of industrial and coastal aquaculture leaseholds, and Section 31 home filing.
                       </p>
                     </div>
                   </div>
 
                   <div className="pt-4 mt-4 border-t border-slate-100 flex items-center justify-between">
-                    <span className="text-xs font-bold text-slate-500">₹0 Stamp Duty · Nominal AP Govt Fee</span>
+                    <span className="text-xs font-bold text-slate-500">₹0 Stamp Duty · Small AP Govt Fee</span>
                     <Link
                       href="/start"
                       onClick={handleStartDraft}
@@ -1195,13 +1195,13 @@ export default function AndhraPradeshLocationClient({ faqs }: Props) {
 
                     <div className="flex flex-wrap gap-1.5 text-[11px] text-slate-600">
                       <span className="px-2 py-0.5 rounded-md bg-slate-100 font-medium">Kurnool B-Camp</span>
-                      <span className="px-2 py-0.5 rounded-md bg-slate-100 font-medium">Nandyal Plant</span>
+                      <span className="px-2 py-0.5 rounded-md bg-slate-100 font-medium">Nandyal Industrial</span>
                       <span className="px-2 py-0.5 rounded-md bg-slate-100 font-medium">Ananthapuramu Urban</span>
                       <span className="px-2 py-0.5 rounded-md bg-slate-100 font-medium">Puttaparthi Sri Sathya Sai</span>
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Authoritative <strong>Will drafting in Kurnool &amp; Anantapur</strong> covering granite quarrying rights, cement factory shares, solar park leases, and dryland groundnut farms. Codifies undivided family shares under Mitakshara Hindu law and KUDA layouts.
+                      Trusted <strong>Will drafting in Kurnool &amp; Anantapur</strong> covering granite quarrying rights, cement factory shares, solar park leases, and dryland groundnut farms. Codifies undivided ancestral shares under Mitakshara Hindu law and KUDA layouts.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1216,7 +1216,7 @@ export default function AndhraPradeshLocationClient({ faqs }: Props) {
                   </div>
 
                   <div className="pt-4 mt-4 border-t border-slate-100 flex items-center justify-between">
-                    <span className="text-xs font-bold text-slate-500">₹0 Stamp Duty · Nominal AP Govt Fee</span>
+                    <span className="text-xs font-bold text-slate-500">₹0 Stamp Duty · Small AP Govt Fee</span>
                     <Link
                       href="/start"
                       onClick={handleStartDraft}
@@ -1242,7 +1242,7 @@ export default function AndhraPradeshLocationClient({ faqs }: Props) {
                   6. Step-by-Step SOP: Drafting to AP IGRS Filing
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Registering a Will in Andhra Pradesh is straightforward when following the legal sequence. Here is the checked 5-step Standard Operating Step (SOP) managed by our estate lawyers:
+                  Registering a Will in Andhra Pradesh is straightforward when following the legal sequence. Here is the checked 5-step Standard Operating Process (SOP) managed by our estate lawyers:
                 </p>
               </div>
 
@@ -1254,10 +1254,10 @@ export default function AndhraPradeshLocationClient({ faqs }: Props) {
                     <span className="text-xs font-bold text-slate-500">Asset Audit</span>
                   </div>
                   <h3 className="font-extrabold text-base text-slate-900">
-                    Full Asset Inventory &amp; Heir Structuring
+                    Full Asset Inventory &amp; Beneficiary Structuring
                   </h3>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                    Collate clear descriptions of all real estate (GVMC, VMC, APCRDA, VMRDA, or TUDA layouts), farm survey numbers with Meebhoomi 1-B extracts, bank accounts, mutual funds, and business shares. Appoint an executor and outline alternate heirs.
+                    Collate clear descriptions of all real estate (GVMC, VMC, APCRDA, VMRDA, or TUDA layouts), farm survey numbers with Meebhoomi 1-B extracts, bank accounts, mutual funds, and business shares. Appoint an executor and outline alternate beneficiaries.
                   </p>
                 </div>
 
@@ -1279,13 +1279,13 @@ export default function AndhraPradeshLocationClient({ faqs }: Props) {
                 <div className="rounded-2xl bg-white border border-slate-200/90 p-5 space-y-2 shadow-xs">
                   <div className="flex items-center justify-between">
                     <span className="text-xs font-black uppercase tracking-wider text-[#C65378]">Step 3 · Day 2</span>
-                    <span className="text-xs font-bold text-slate-500">Physical Witness Signing</span>
+                    <span className="text-xs font-bold text-slate-500">Physical Attestation</span>
                   </div>
                   <h3 className="font-extrabold text-base text-slate-900">
                     Physical Signing in the Presence of Two Witnesses
                   </h3>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                    Print the approved Will on standard A4 executive bond paper. The Will maker signs or affixes their thumb impression at the foot of each page before two independent, non-heir witnesses who sign right away afterwards.
+                    Print the approved Will on standard A4 executive bond paper. The Will maker signs or affixes their thumb impression at the foot of each page before two neutral, non-beneficiary witnesses who sign right away afterwards.
                   </p>
                 </div>
 
@@ -1299,7 +1299,7 @@ export default function AndhraPradeshLocationClient({ faqs }: Props) {
                     AP IGRS Public Data Entry &amp; Cyber Challan Generation
                   </h3>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                    Our legal team submits the Public Data Entry (PDE) on filing.ap.gov.in, uploads Will maker and witness KYC information, pays the nominal filing fee via CFMS cyber treasury challan, and books a confirmed time slot.
+                    Our legal team submits the Public Data Entry (PDE) on registration.ap.gov.in, uploads Will maker and witness KYC information, pays the small filing fee via CFMS cyber treasury challan, and books a confirmed time slot.
                   </p>
                 </div>
 
@@ -1313,7 +1313,7 @@ export default function AndhraPradeshLocationClient({ faqs }: Props) {
                     Biometric Check &amp; Book III Safe Custody
                   </h3>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                    The Will maker and both witnesses attend the designated AP SRO office accompanied by our lawyer. After biometric thumbprinting and live digital photo capture, the original Will is filed into Book III and returned with official government endorsement.
+                    The Will maker and both witnesses attend the named AP SRO office accompanied by our lawyer. After biometric thumbprinting and live digital photo capture, the original Will is registered into Book III and returned with government endorsement.
                   </p>
                 </div>
               </div>
@@ -1327,10 +1327,10 @@ export default function AndhraPradeshLocationClient({ faqs }: Props) {
                   <span>DOORSTEP CONVENIENCE</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  7. Section 31 Doorstep SRO Filing in Andhra Pradesh
+                  7. Section 31 Doorstep SRO Registration in Andhra Pradesh
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  For senior citizens, bedridden Will makers, or hospital-bound people who cannot physically travel to the filing complex, Indian law provides a dignified alternative:
+                  For seniors, bedridden Will makers, or hospital-bound people who cannot physically travel to the filing complex, Indian law provides a dignified alternative:
                 </p>
               </div>
 
@@ -1339,20 +1339,20 @@ export default function AndhraPradeshLocationClient({ faqs }: Props) {
                   SRO Home &amp; Hospital Attendance Protocol
                 </h3>
                 <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                  Under Section 31 of the Filing Act, 1908, the SRO is legally empowered to attend the private residence or hospital room of a Will maker upon special cause. Our lawyer desk coordinates the entire legal commission workflow:
+                  Under Section 31 of the Registration Act, 1908, the SRO is legally empowered to attend the private home or hospital room of a Will maker upon special cause. Our lawyer desk coordinates the entire legal commission workflow:
                 </p>
 
                 <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 pt-2">
                   <div className="p-3.5 rounded-xl bg-slate-50 border border-slate-100 space-y-1">
-                    <span className="font-bold text-xs text-slate-900 block">1. Doctor Fitness Paper</span>
+                    <span className="font-bold text-xs text-slate-900 block">1. Doctor Fitness Certificate</span>
                     <p className="text-[11px] text-slate-500">
-                      An MBBS/MD doctor issues a paper confirming Will lucidity and certifying travel disability.
+                      An MBBS/MD doctor issues a certificate confirming Will lucidity and certifying travel disability.
                     </p>
                   </div>
                   <div className="p-3.5 rounded-xl bg-slate-50 border border-slate-100 space-y-1">
-                    <span className="font-bold text-xs text-slate-900 block">2. Formal SRO Form</span>
+                    <span className="font-bold text-xs text-slate-900 block">2. Formal SRO Application</span>
                     <p className="text-[11px] text-slate-500">
-                      We submit a formal petition under Section 31 with the medical paper to the District Registrar.
+                      We submit a formal petition under Section 31 with the medical certificate to the District Registrar.
                     </p>
                   </div>
                   <div className="p-3.5 rounded-xl bg-slate-50 border border-slate-100 space-y-1">
@@ -1382,7 +1382,7 @@ export default function AndhraPradeshLocationClient({ faqs }: Props) {
                   8. Paper Checklist for AP SRO Offices
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Ensure you have all necessary papers ready before your AP IGRS appointment slot. Check off the items below:
+                  Ensure you have all needed papers ready before your AP IGRS appointment slot. Check off the items below:
                 </p>
               </div>
 
@@ -1444,10 +1444,10 @@ export default function AndhraPradeshLocationClient({ faqs }: Props) {
                   <span>ASSET CLASSIFICATION</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  9. Andhra Asset Types: VMRDA, APCRDA &amp; Farmland
+                  9. Andhra Property Types: VMRDA, APCRDA &amp; Farmland
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  A legally robust Will must accurately describe asset according to its legal office to make sure prompt name substitution after the Will maker&apos;s lifetime:
+                  A legally robust Will must accurately describe property according to its legal office to ensure prompt name substitution after the Will maker&apos;s lifetime:
                 </p>
               </div>
 
@@ -1458,17 +1458,17 @@ export default function AndhraPradeshLocationClient({ faqs }: Props) {
                     <span>Urban Apartments &amp; Gated Communities</span>
                   </div>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    High-rise apartments and gated villas across GVMC Visakhapatnam, VMC Vijayawada, and GMC Guntur. Codifies undivided share of land (UDS), dedicated car parking slots, and corpus fund deposits with resident welfare associations.
+                    High-rise flats and gated villas across GVMC Visakhapatnam, VMC Vijayawada, and GMC Guntur. Codifies undivided share of land (UDS), dedicated car parking slots, and corpus fund deposits with resident welfare associations.
                   </p>
                 </div>
 
                 <div className="p-5 rounded-2xl bg-white border border-slate-200/90 space-y-2 shadow-xs">
                   <div className="flex items-center gap-2 font-extrabold text-slate-900 text-sm">
                     <Landmark className="w-4 h-4 text-[#C65378]" />
-                    <span>Development Office Plots &amp; Leases</span>
+                    <span>Development Authority Plots &amp; Leases</span>
                   </div>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    Plotted layouts and leasehold/freehold allotments under APCRDA (Amaravati), VMRDA (Visakhapatnam), and TUDA (Tirupati). Explicitly cites allotment letters, possession papers, and master development plans to avoid office transfer penalties.
+                    Plotted layouts and leasehold/freehold allotments under APCRDA (Amaravati), VMRDA (Visakhapatnam), and TUDA (Tirupati). Explicitly cites allotment letters, possession certificates, and master development plans to avoid office transfer penalties.
                   </p>
                 </div>
 
@@ -1478,17 +1478,17 @@ export default function AndhraPradeshLocationClient({ faqs }: Props) {
                     <span>Meebhoomi Farm Farmland &amp; Aqua Farms</span>
                   </div>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    Fertile paddy land, horticulture orchards, and coastal aquaculture shrimp ponds. Bequests are drafted using exact survey numbers, sub-division numbers, and 1-B Namuna khatas to facilitate immediate Tahsildar name change.
+                    Fertile paddy land, horticulture orchards, and coastal aquaculture shrimp ponds. Bequests are drafted using exact survey numbers, sub-division numbers, and 1-B Namuna khatas to facilitate immediate Tahsildar mutation.
                   </p>
                 </div>
 
                 <div className="p-5 rounded-2xl bg-white border border-slate-200/90 space-y-2 shadow-xs">
                   <div className="flex items-center gap-2 font-extrabold text-slate-900 text-sm">
                     <Factory className="w-4 h-4 text-[#C65378]" />
-                    <span>Shop Showrooms, MSMEs &amp; Financial Wealth</span>
+                    <span>Commercial Showrooms, MSMEs &amp; Financial Wealth</span>
                   </div>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    Wholesale trading stores in Governorpet, auto ancillary units in Gajuwaka, Demat share portfolios, bank fixed deposits, and mutual funds. Overrides nominee status to guarantee undisputed legal ownership.
+                    Wholesale trading stores in Governorpet, auto ancillary units in Gajuwaka, Demat share holdings, bank fixed deposits, and mutual funds. Overrides nominee status to guarantee undisputed legal ownership.
                   </p>
                 </div>
               </div>
@@ -1505,7 +1505,7 @@ export default function AndhraPradeshLocationClient({ faqs }: Props) {
                   10. Official AP IGRS Filing Fees &amp; Stamp Duty
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Unlike shop sale deeds or gift settlements that attract 5% to 7.5% stamp duty in Andhra Pradesh, Will Wills are completely exempt from stamp duty. Government filing charges are strictly nominal:
+                  Unlike commercial sale deeds or gift settlements that attract 5% to 7.5% stamp duty in Andhra Pradesh, Wills are fully exempt from stamp duty. Government filing charges are small:
                 </p>
               </div>
 
@@ -1516,19 +1516,19 @@ export default function AndhraPradeshLocationClient({ faqs }: Props) {
                     <tr>
                       <th className="p-4">Government Fee Head</th>
                       <th className="p-4 text-rose-300">Legal Rate in AP</th>
-                      <th className="p-4 text-slate-300">Official Heir Office</th>
+                      <th className="p-4 text-slate-300">Official Beneficiary Authority</th>
                     </tr>
                   </thead>
                   <tbody className="divide-y divide-slate-100 text-slate-700">
                     <tr>
                       <td className="p-4 font-semibold">Andhra Pradesh Stamp Duty on Will</td>
-                      <td className="p-4 text-emerald-700 font-bold">₹0 (Completely Exempt)</td>
+                      <td className="p-4 text-emerald-700 font-bold">₹0 (Fully Exempt)</td>
                       <td className="p-4">Government of Andhra Pradesh</td>
                     </tr>
                     <tr>
                       <td className="p-4 font-semibold">AP IGRS Legal Filing Fee</td>
                       <td className="p-4 font-bold text-slate-900">₹100 to ₹200</td>
-                      <td className="p-4">Filing &amp; Stamps Office</td>
+                      <td className="p-4">Registration &amp; Stamps Department</td>
                     </tr>
                     <tr>
                       <td className="p-4 font-semibold">Computer User &amp; Scanning Charges</td>
@@ -1537,7 +1537,7 @@ export default function AndhraPradeshLocationClient({ faqs }: Props) {
                     </tr>
                     <tr>
                       <td className="p-4 font-semibold">Section 31 Doorstep Commission Fee</td>
-                      <td className="p-4 font-bold text-slate-900">As per official SRO distance tariff</td>
+                      <td className="p-4 font-bold text-slate-900">As per SRO distance tariff</td>
                       <td className="p-4">District Registrar Office</td>
                     </tr>
                   </tbody>
@@ -1550,7 +1550,7 @@ export default function AndhraPradeshLocationClient({ faqs }: Props) {
               <div className="space-y-2">
                 <div className="flex items-center gap-2 text-xs font-black uppercase tracking-wider text-[#C65378]">
                   <Sparkles className="w-4 h-4 text-[#C65378]" />
-                  <span>TRANSPARENT SERVICES</span>
+                  <span>CLEAR SERVICES</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
                   11. Transparent Will Packages &amp; Legal Fees in AP
@@ -1569,11 +1569,11 @@ export default function AndhraPradeshLocationClient({ faqs }: Props) {
                     </span>
                     <h3 className="font-extrabold text-xl text-slate-900">Online Will Drafting</h3>
                     <div className="flex items-baseline gap-1">
-                      <span className="text-3xl font-black text-slate-900">₹1,990</span>
+                      <span className="text-3xl font-black text-slate-900">₹2,490</span>
                       <span className="text-xs text-slate-500">/ one-time</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Ideal for people with straightforward estates comprising home flats, bank accounts, and investments.
+                      Ideal for people with straightforward estates comprising flats, bank accounts, and investments.
                     </p>
                     <ul className="space-y-2 pt-2 text-xs text-slate-700">
                       <li className="flex items-center gap-2">
@@ -1617,16 +1617,16 @@ export default function AndhraPradeshLocationClient({ faqs }: Props) {
                       <span className="text-xs text-slate-300">/ one-time</span>
                     </div>
                     <p className="text-xs text-slate-200 leading-relaxed">
-                      Recommended for families with farm land, APCRDA/VMRDA plots, multi-asset portfolios, and business assets.
+                      Recommended for families with farm land, APCRDA/VMRDA plots, multi-asset holdings, and business assets.
                     </p>
                     <ul className="space-y-2 pt-2 text-xs text-slate-200">
                       <li className="flex items-center gap-2">
                         <Check className="w-3.5 h-3.5 text-rose-400 shrink-0" />
-                        <span>Everything in Standard Draft</span>
+                        <span>All of it in Standard Draft</span>
                       </li>
                       <li className="flex items-center gap-2">
                         <Check className="w-3.5 h-3.5 text-rose-400 shrink-0" />
-                        <span>Senior High Court Lawyer Talk</span>
+                        <span>Senior High Court Lawyer Consultation</span>
                       </li>
                       <li className="flex items-center gap-2">
                         <Check className="w-3.5 h-3.5 text-rose-400 shrink-0" />
@@ -1706,7 +1706,7 @@ export default function AndhraPradeshLocationClient({ faqs }: Props) {
                   12. Frequently Asked Questions: Will Drafting in AP
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Clear answers to key legal questions regarding filing, probate exemptions, Meebhoomi land mutations, and witness rules in Andhra Pradesh:
+                  Clear answers to key legal questions about filing, probate exemptions, Meebhoomi land mutations, and witness rules in Andhra Pradesh:
                 </p>
               </div>
 
@@ -1751,7 +1751,7 @@ export default function AndhraPradeshLocationClient({ faqs }: Props) {
                   13. Legal Citations &amp; AP Legal Framework Portals
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Will drafting and Will estate in Andhra Pradesh are rooted in checked legal frameworks and official government e-services:
+                  Will drafting and testamentary succession in Andhra Pradesh are rooted in checked legal rules and government e-services:
                 </p>
               </div>
 
@@ -1761,16 +1761,16 @@ export default function AndhraPradeshLocationClient({ faqs }: Props) {
                     Indian Succession Act, 1925
                   </span>
                   <p className="text-xs text-slate-600">
-                    Section 63 (Signing &amp; Witness Signing), Section 57 &amp; Section 213 (Probate Area and non-presidency rules).
+                    Section 63 (Signing &amp; Attestation). Section 213, the old probate rule, was removed in December 2025.
                   </p>
                 </div>
 
                 <div className="bg-white rounded-2xl border border-slate-200/80 p-5 space-y-1.5 shadow-xs">
                   <span className="font-bold text-xs text-slate-900 block">
-                    Filing Act, 1908
+                    Registration Act, 1908
                   </span>
                   <p className="text-xs text-slate-600">
-                    Section 18(e) (A Choice Will Filing) and Section 31 (Doorstep filing by SRO commission).
+                    Section 18(e) (Optional Will Registration) and Section 31 (Doorstep filing by SRO commission).
                   </p>
                 </div>
 
@@ -1779,7 +1779,7 @@ export default function AndhraPradeshLocationClient({ faqs }: Props) {
                     AP Rights in Land &amp; Pattadar Pass Books Act
                   </span>
                   <p className="text-xs text-slate-600">
-                    Governs title name change for farm lands via 1-B Adangal on the official Meebhoomi portal (<code>meebhoomi.ap.gov.in</code>).
+                    Governs title mutation for farm lands via 1-B Adangal on the official Meebhoomi portal (<code>meebhoomi.ap.gov.in</code>).
                   </p>
                 </div>
 
@@ -1788,7 +1788,7 @@ export default function AndhraPradeshLocationClient({ faqs }: Props) {
                     AP IGRS Government Portal
                   </span>
                   <p className="text-xs text-slate-600">
-                    Filing &amp; Stamps Office Andhra Pradesh Public Data Entry portal (<code>filing.ap.gov.in</code>).
+                    Registration &amp; Stamps Department Andhra Pradesh Public Data Entry portal (<code>registration.ap.gov.in</code>).
                   </p>
                 </div>
               </div>
@@ -1797,10 +1797,10 @@ export default function AndhraPradeshLocationClient({ faqs }: Props) {
             {/* BOTTOM CONVERSION CTA BANNER */}
             <section className="rounded-3xl bg-gradient-to-br from-[#172228] to-[#212F35] text-white p-8 sm:p-12 text-center space-y-5 shadow-xl">
               <h3 className="text-2xl sm:text-3xl md:text-4xl font-extrabold text-white">
-                Protect Your Andhra Assets &amp; Family Legacy
+                Protect Your Andhra Properties &amp; Family Legacy
               </h3>
               <p className="text-sm sm:text-base text-slate-200 max-w-2xl mx-auto leading-relaxed">
-                Do not leave your hard-earned Andhra Pradesh flats, shop businesses, or farm lands to office delays or family fights. Draft a legally valid Will online today or consult our senior lawyers.
+                Do not leave your hard-earned Andhra Pradesh flats, commercial businesses, or farm lands to office delays or family fights. Draft a valid Will online today or consult our senior lawyers.
               </p>
               <div className="pt-3 flex flex-col sm:flex-row items-center justify-center gap-4">
                 <a
@@ -1814,7 +1814,7 @@ export default function AndhraPradeshLocationClient({ faqs }: Props) {
                   href="/contact"
                   className="w-full sm:w-auto px-6 py-3.5 rounded-full bg-white/10 text-white font-bold text-sm sm:text-base hover:bg-white/20 transition-all border border-white/20"
                 >
-                  Book Lawyer Talk
+                  Book Lawyer Consultation
                 </a>
               </div>
             </section>
@@ -1860,7 +1860,7 @@ export default function AndhraPradeshLocationClient({ faqs }: Props) {
           >
             <div className="flex items-center justify-between pb-3 border-b border-slate-200">
               <span className="font-bold text-sm text-slate-900">
-                Visual Blueprint: Andhra Pradesh Will Drafting &amp; Asset Estate Framework
+                Visual Blueprint: Andhra Pradesh Will Drafting &amp; Property Succession Framework
               </span>
               <button
                 onClick={() => setShowHighResModal(false)}
@@ -1879,7 +1879,7 @@ export default function AndhraPradeshLocationClient({ faqs }: Props) {
               />
             </div>
             <div className="pt-3 flex items-center justify-between text-xs text-slate-500">
-              <span>AP IGRS Filed &amp; Meebhoomi Name Change Compliant</span>
+              <span>AP IGRS Registered &amp; Meebhoomi Mutation Compliant</span>
               <a
                 href="/start"
                 onClick={(e) => {

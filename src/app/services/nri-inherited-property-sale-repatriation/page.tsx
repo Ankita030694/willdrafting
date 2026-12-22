@@ -15,6 +15,7 @@ import {
 } from "lucide-react";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
+import ServiceEnquiry from "@/components/ServiceEnquiry";
 import CTA from "@/components/cta";
 import NriPropertySaleInteractive from "@/components/NriPropertySaleInteractive";
 import CopyableNriPropertyClauseBox from "@/components/CopyableNriPropertyClauseBox";
@@ -497,13 +498,13 @@ export default function NriInheritedPropertySalePage() {
               </p>
 
               <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3.5 mb-8">
-                <Link
-                  href="/contact"
+                <a
+                  href="#enquiry"
                   className="inline-flex items-center justify-center gap-2 rounded-full bg-[#C65378] hover:bg-[#a13c5d] text-white text-[15px] sm:text-[16px] font-semibold px-7 py-3.5 shadow-sm transition-all"
                 >
                   <span>Consult NRI Legal &amp; CA Team</span>
                   <ArrowUpRight className="w-4 h-4" />
-                </Link>
+                </a>
                 <a
                   href="#comparison-matrix"
                   className="inline-flex items-center justify-center gap-2 rounded-full border-2 border-[#172228]/20 hover:border-[#C65378] text-[#172228] hover:text-[#C65378] text-[15px] font-semibold px-6 py-3.5 transition-all"
@@ -708,7 +709,7 @@ export default function NriInheritedPropertySalePage() {
               {
                 step: "01",
                 title: "Title Check & Court Orders",
-                desc: "We check your parents' title deeds. We secure court probate in Mumbai, Chennai, or Kolkata. We also obtain legal heir certificates.",
+                desc: "We check your parents' title deeds. We secure court probate if the Will is disputed or a buyer asks for it. We also obtain legal heir certificates.",
                 law: "Indian Succession Act, 1925",
               },
               {
@@ -849,13 +850,13 @@ export default function NriInheritedPropertySalePage() {
               </p>
             </div>
             <div className="pt-4 border-t border-[#172228]/10">
-              <Link
-                href="/contact"
+              <a
+                href="#enquiry"
                 className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-[0.14em] text-[#C65378] hover:text-[#172228] transition-colors"
               >
                 <span>Engage Our CA Team for Form 13 Filing</span>
                 <ArrowUpRight className="w-3.5 h-3.5" />
-              </Link>
+              </a>
             </div>
           </div>
 
@@ -883,13 +884,13 @@ export default function NriInheritedPropertySalePage() {
               </p>
             </div>
             <div className="pt-4 border-t border-[#172228]/10">
-              <Link
-                href="/contact"
+              <a
+                href="#enquiry"
                 className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-[0.14em] text-[#047857] hover:text-[#172228] transition-colors"
               >
                 <span>Initiate 15CA/15CB Overseas Remittance</span>
                 <ArrowUpRight className="w-3.5 h-3.5" />
-              </Link>
+              </a>
             </div>
           </div>
         </section>
@@ -919,13 +920,13 @@ export default function NriInheritedPropertySalePage() {
               </p>
             </div>
             <div className="lg:col-span-4 flex flex-col gap-3">
-              <Link
-                href="/contact"
+              <a
+                href="#enquiry"
                 className="w-full inline-flex items-center justify-center gap-2 rounded-full bg-[#172228] hover:bg-[#C65378] text-white text-sm font-semibold px-6 py-4 transition-colors"
               >
                 <span>Book Advocate &amp; CA Consultation</span>
                 <ArrowUpRight className="w-4 h-4" />
-              </Link>
+              </a>
               <Link
                 href="/start"
                 className="w-full inline-flex items-center justify-center gap-2 rounded-full bg-white border border-[#172228]/15 hover:border-[#C65378] text-[#172228] text-xs font-bold uppercase tracking-[0.12em] px-5 py-3.5 transition-colors text-center"
@@ -1053,6 +1054,7 @@ export default function NriInheritedPropertySalePage() {
         </section>
       </main>
 
+      <ServiceEnquiry topic="selling inherited property as an NRI" />
       <CTA />
       <Footer />
     </div>

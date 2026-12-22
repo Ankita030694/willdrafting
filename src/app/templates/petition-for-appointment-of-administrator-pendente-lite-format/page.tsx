@@ -183,7 +183,7 @@ export default function AdministratorPendenteLitePage() {
           },
           {
             "@type": "Question",
-            name: "Can an named executor or an interested heir be appointed as Administrator Pendente Lite?",
+            name: "Can a named executor or an interested heir be appointed as Administrator Pendente Lite?",
             acceptedAnswer: {
               "@type": "Answer",
               text: "As a general rule, Indian courts prefer appointing an independent, neutral third party, such as an advocate commissioner, court receiver, or chartered accountant. A named executor or an interested heir will generally not be appointed if their bona fides are challenged or if other heirs object, unless all disputing parties give written consent.",

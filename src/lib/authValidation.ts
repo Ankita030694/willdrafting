@@ -16,6 +16,24 @@ export function normalizePhone(raw: unknown): string | null {
   return /^[6-9]\d{9}$/.test(digits) ? digits : null;
 }
 
+/**
+ * Phone from a lead form, where NRIs write from abroad. Indian mobiles come back as 10 digits, as
+ * everywhere else in the app; overseas numbers come back as "+<country code><number>".
+ * A number without a "+" is always read as Indian, so it can never be mistaken for a foreign one.
+ */
+export function normalizeContactPhone(raw: unknown): string | null {
+  const text = String(raw ?? "").trim();
+  if (!text.startsWith("+")) return normalizePhone(text);
+  const digits = text.replace(/\D/g, "");
+  if (digits.startsWith("91")) return normalizePhone(digits);
+  return /^[1-9]\d{7,14}$/.test(digits) ? `+${digits}` : null;
+}
+
+/** "9876543210" -> "+91 9876543210"; overseas numbers already carry their country code. */
+export function displayPhone(phone: string): string {
+  return phone.startsWith("+") ? phone : `+91 ${phone}`;
+}
+
 export function cleanName(raw: unknown): string {
   return String(raw ?? "")
     .replace(/[^\p{L}\p{M}\s.'-]/gu, "")

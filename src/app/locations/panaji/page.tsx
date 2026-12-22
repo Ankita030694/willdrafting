@@ -77,43 +77,43 @@ export const metadata: Metadata = {
 const PANAJI_FAQS = [
   {
     q: "Is Will registration mandatory in Panaji under Goa law?",
-    a: "No. Under Section 18(e) of the Registration Act, 1908, Will registration is optional in Panaji. However, under the Goa Civil Code and local succession practice, registering a Public Will (Testamento Público) before the Special Notary or Civil Registrar of Tiswadi in Panaji records the instrument in the official Book of Wills (Livro de Notas). This establishes indisputable authenticity against future claims and ensures smooth inventory proceedings in court.",
+    a: "No. Under Section 18(e) of the Registration Act, 1908, Will registration is optional in Panaji. Still, under the Goa Civil Code and local succession practice, registering a Public Will (Testamento Público) before the Special Notary or Civil Registrar of Tiswadi in Panaji records the instrument in the official Book of Wills (Livro de Notas). This establishes indisputable authenticity against future claims and ensures smooth inventory proceedings in court.",
   },
   {
     q: "How does the Goa Civil Code legitime quota rule apply in Panaji?",
-    a: "Unlike the Indian Succession Act where testators enjoy complete testamentary freedom over self-acquired assets, Panaji testators are governed by the Goa Civil Code. Under this regime, forced heirs (descendants or ascendants) hold a protected statutory claim known as the Legitime (Quota Indisponível), which reserves 50% of the estate. A testator can only freely bequeath the remaining 50% known as the Disposable Quota (Quota Disponível).",
+    a: "Unlike the Indian Succession Act where testators enjoy complete testamentary freedom over self-acquired assets, Panaji testators are governed by the Goa Civil Code. Under this regime, forced heirs (descendants or ascendants) hold a protected statutory claim known as the Legitime (Quota Indisponível), which reserves 50% of the estate. A testator can only freely leave the remaining 50% known as the Disposable Quota (Quota Disponível).",
   },
   {
     q: "How does Communion of Assets (Comunhão de Bens) affect a Panaji Will?",
-    a: "In Goa, marriages default to the Communion of Assets (Comunhão de Bens) unless an Antenuptial Contract was executed before solemnization. Under communion, each spouse holds an undivided 50% half-share (meeação) in all matrimonial assets. Consequently, one spouse cannot bequeath an entire shared property; each spouse must execute an independent Will covering only their personal 50% undivided share.",
+    a: "In Goa, marriages default to the Communion of Assets (Comunhão de Bens) unless an Antenuptial Contract was executed before solemnization. Under communion, each spouse holds an undivided 50% half-share (meeação) in all matrimonial assets. So, one spouse cannot leave an entire shared property; each spouse must execute an independent Will covering only their personal 50% undivided share.",
   },
   {
     q: "What is the difference between a Public Will and a Sealed Will in Panaji?",
-    a: "In Panaji, a Public Will (Testamento Público) is dictated and recorded directly by the Special Notary or Civil Registrar in the official registry book (Livro de Notas) before independent witnesses. A Sealed or Closed Will (Testamento Cerrado) is drafted privately by the testator or legal counsel, enclosed in a sealed cover, and presented to the Civil Registrar who executes an official Act of Approval (Instrumento de Aprovação) on the envelope.",
+    a: "In Panaji, a Public Will (Testamento Público) is dictated and recorded straight by the Special Notary or Civil Registrar in the official registry book (Livro de Notas) before neutral witnesses. A Sealed or Closed Will (Testamento Cerrado) is drafted privately by the testator or legal counsel, enclosed in a sealed cover, and presented to the Civil Registrar who executes an official Act of Approval (Instrumento de Aprovação) on the envelope.",
   },
   {
     q: "Are Inventory Proceedings required instead of probate in Panaji?",
-    a: "Yes. In Panaji and across Goa, standard High Court probate under Section 213 of the Indian Succession Act is generally not applicable. Estate administration and partition between legal heirs take place through Inventory Proceedings (Processo de Inventário) before the Civil Court or Special Notary under the Goa Succession, Special Notaries and Inventory Proceeding Act, 2012.",
+    a: "Yes. In Panaji and across Goa, standard High Court probate is mostly not applicable. Estate administration and partition between legal heirs take place through Inventory Proceedings (Processo de Inventário) before the Civil Court or Special Notary under the Goa Succession, Special Notaries and Inventory Proceeding Act, 2012.",
   },
   {
-    q: "Can Comunidade land or Gaunkari rights (Zon) in Panaji be bequeathed by Will?",
-    a: "Leasehold plots and residential structures built on Comunidade lands in Tiswadi can be willed to beneficiaries subject to the Code of Comunidades (Código das Comunidades) and consent from the managing committee. However, traditional Gaunkar lineage privileges, voting rights, and annual dividend rights (Zon) follow customary patriarchal lines and cannot be transferred via a testamentary Will.",
+    q: "Can Comunidade land or Gaunkari rights (Zon) in Panaji be left by Will?",
+    a: "Leasehold plots and residential structures built on Comunidade lands in Tiswadi can be willed to beneficiaries subject to the Code of Comunidades (Código das Comunidades) and consent from the managing committee. Still, traditional Gaunkar lineage privileges, voting rights, and annual dividend rights (Zon) follow customary patriarchal lines and cannot be transferred via a testamentary Will.",
   },
   {
-    q: "What are the official government registration fees for a Will in Panaji?",
-    a: "Wills are exempt from ad-valorem stamp duty based on property market valuation across Goa. At the Civil Registrar or Sub-Registrar Office of Tiswadi in Panaji, registration charges, scanning fees, and Notary Public recording fees typically range between ₹500 and ₹2,500 depending on page count and whether the instrument is executed as a Public Will or Sealed Will.",
+    q: "What are the government registration fees for a Will in Panaji?",
+    a: "Wills are exempt from ad-valorem stamp duty based on property market valuation across Goa. At the Civil Registrar or Sub-Registrar Office of Tiswadi in Panaji, registration charges, scanning fees, and Notary Public recording fees often range between ₹500 and ₹2,500 depending on page count and whether the instrument is executed as a Public Will or Sealed Will.",
   },
   {
     q: "How does a registered Will help in mutating Form I & XIV in Panaji?",
     a: "Following the testator's demise, the beneficiary submits the registered Will along with the final Inventory partition order or Deed of Succession (Escritura de Habilitação de Herdeiros) to the Tiswadi Mamlatdar or Talathi. A mutation entry is posted to update Form I & XIV (the official Goan Record of Rights) and Corporation of the City of Panaji (CCP) municipal tax records.",
   },
   {
-    q: "Can senior citizens in Panaji register a Will from home under Section 31?",
-    a: "Yes. Under Section 31 of the Registration Act, 1908 and Goa registration regulations, senior citizens, bedridden individuals, or persons with certified medical mobility issues can request a doorstep visit. Upon submitting a fitness certificate from an MBBS practitioner, the Civil Registrar or Sub-Registrar visits your home in Miramar, Caranzalem, Altinho, or Dona Paula with portable biometric equipment.",
+    q: "Can seniors in Panaji register a Will from home under Section 31?",
+    a: "Yes. Under Section 31 of the Registration Act, 1908 and Goa registration regulations, seniors, bedridden people, or persons with certified medical mobility issues can request a doorstep visit. Upon submitting a fitness certificate from an MBBS practitioner, the Civil Registrar or Sub-Registrar visits your home in Miramar, Caranzalem, Altinho, or Dona Paula with portable biometric equipment.",
   },
   {
     q: "Can Non-Resident Indians (NRIs) make a Will for properties located in Panaji?",
-    a: "Yes. Many Goan diaspora members and NRIs residing in the Gulf, the UK, Europe, or North America hold ancestral villas and apartments in Panaji. NRIs can draft a Goa-compliant Will online through our advocate service. They can execute it before the Indian High Commission or Consulate abroad, or schedule an in-person appointment with the Civil Registrar in Panaji during their visit.",
+    a: "Yes. Many Goan diaspora members and NRIs residing in the Gulf, the UK, Europe, or North America hold ancestral villas and flats in Panaji. NRIs can draft a Goa-compliant Will online through our advocate service. They can execute it before the Indian High Commission or Consulate abroad, or schedule an in-person appointment with the Civil Registrar in Panaji during their visit.",
   },
 ];
 
@@ -142,7 +142,7 @@ export default function PanajiLocationPage() {
         url: canonicalUrl,
         name: "Will Drafting in Panaji: Goa Civil Code Will Guide",
         description:
-          "Draft a valid Will in Panaji. Expert guidance on the Goa Civil Code, legitime quota rules, Comunidade asset estate, and Notary Public.",
+          "Draft a valid Will in Panaji. Expert guidance on the Goa Civil Code, legitime quota rules, Comunidade property succession, and Notary Public.",
         isPartOf: {
           "@type": "WebSite",
           "@id": "https://www.willdrafting.in/#website",
@@ -189,7 +189,7 @@ export default function PanajiLocationPage() {
         "@id": `${canonicalUrl}#legalservice`,
         name: "WillDrafting Panaji - Estate Planning & Civil Registrar Assistance",
         description:
-          "Professional Will drafting, lawyer check, Goa Civil Code compliance, and Civil Registrar filing support across Panaji, Miramar.",
+          "Expert Will drafting, lawyer check, Goa Civil Code compliance, and Civil Registrar registration support across Panaji, Miramar.",
         url: canonicalUrl,
         image: imageUrl,
         email: "hello@willdrafting.in",
@@ -217,14 +217,14 @@ export default function PanajiLocationPage() {
           { "@type": "City", name: "Vasco da Gama" },
           { "@type": "City", name: "Ponda" },
         ],
-        priceRange: "₹1,990 - ₹9,990",
+        priceRange: "₹2,490 - ₹9,990",
         hasOfferCatalog: {
           "@type": "OfferCatalog",
           name: "Panaji Will Drafting & Registration Services",
           itemListElement: [
             {
               "@type": "Offer",
-              price: "1990",
+              price: "2490",
               priceCurrency: "INR",
               itemOffered: {
                 "@type": "Service",
@@ -270,7 +270,7 @@ export default function PanajiLocationPage() {
             "@type": "HowToStep",
             position: 2,
             name: "Account for Communion of Assets",
-            text: "Confirm your matrimonial asset regime. For default communion of assets marriages, ensure the Will covers only the Will maker's undivided 50% half-share (meeação).",
+            text: "Confirm your matrimonial property regime. For default communion of assets marriages, ensure the Will covers only the Will maker's undivided 50% half-share (meeação).",
           },
           {
             "@type": "HowToStep",
@@ -288,7 +288,7 @@ export default function PanajiLocationPage() {
             "@type": "HowToStep",
             position: 5,
             name: "Register Before the Civil Registrar of Tiswadi",
-            text: "Appear at the Civil Registrar office in Panaji with two independent adult witnesses for identity check, thumbprinting, and official record entry.",
+            text: "Appear at the Civil Registrar office in Panaji with two neutral adult witnesses for identity check, thumbprinting, and official record entry.",
           },
         ],
       },

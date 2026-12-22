@@ -163,7 +163,7 @@ export default function OdishaBhulekhCalculatorPage() {
             name: "Is probate of a Will mandatory in Odisha for RoR land mutation?",
             acceptedAnswer: {
               "@type": "Answer",
-              text: "No. Under Section 213 read with Section 57 of the Indian Succession Act, probate is not mandatory for Wills executed by Hindus in the State of Odisha outside the Presidency towns. A registered Will can be submitted directly before the Tahasildar for RoR correction, provided no contentious civil dispute arises.",
+              text: "No. Probate is not mandatory in Odisha. Since December 2025, it is optional across India. A registered Will can be submitted directly before the Tahasildar for RoR correction, provided no contentious civil dispute arises.",
             },
           },
           {

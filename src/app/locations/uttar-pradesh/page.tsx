@@ -84,7 +84,7 @@ const UP_FAQS = [
   },
   {
     q: "Is court probate required for properties in Uttar Pradesh?",
-    a: "No. Under Section 213 read with Section 57 of the Indian Succession Act, 1925, probate is mandatory only in former presidency towns (Mumbai, Kolkata, and Chennai). The Allahabad High Court has repeatedly settled that probate is non-mandatory for Hindu, Sikh, Jain, Buddhist, and Muslim Wills in Uttar Pradesh. Legal heirs can directly apply for mutation without probate proceedings.",
+    a: "No. Probate is no longer mandatory anywhere in India. The Repealing and Amending Act, 2025 removed Section 213, the old rule for Mumbai, Kolkata, and Chennai. The Allahabad High Court has repeatedly settled that probate is non-mandatory for Hindu, Sikh, Jain, Buddhist, and Muslim Wills in Uttar Pradesh. Legal heirs can directly apply for mutation without probate proceedings.",
   },
   {
     q: "How does Section 108 of the UP Revenue Code affect agricultural land Wills?",
@@ -145,7 +145,7 @@ export default function UttarPradeshLocationPage() {
         url: canonicalUrl,
         name: "Will Drafting in Uttar Pradesh: Online Will Registration",
         description:
-          "Draft a valid Will in Uttar Pradesh. Complete IGRSUP filing support, Section 108 UP Revenue Code farm estate, and lawyer.",
+          "Draft a valid Will in Uttar Pradesh. Complete IGRSUP registration support, Section 108 UP Revenue Code farm succession, and lawyer.",
         isPartOf: {
           "@type": "WebSite",
           "@id": "https://www.willdrafting.in/#website",
@@ -192,7 +192,7 @@ export default function UttarPradeshLocationPage() {
         "@id": `${canonicalUrl}#legalservice`,
         name: "WillDrafting Uttar Pradesh - Legal Estate Planning & IGRSUP Registration",
         description:
-          "Professional Will drafting, lawyer check, IGRSUP online filing, Section 108 UP Revenue Code farm estate, and.",
+          "Professional Will drafting, lawyer check, IGRSUP online registration, Section 108 UP Revenue Code farm succession, and.",
         url: canonicalUrl,
         image: imageUrl,
         telephone: "+91-8700343611",
@@ -225,14 +225,14 @@ export default function UttarPradeshLocationPage() {
           { "@type": "City", name: "Firozabad" },
           { "@type": "City", name: "Muzaffarnagar" },
         ],
-        priceRange: "₹1,990 - ₹9,990",
+        priceRange: "₹2,490 - ₹9,990",
         hasOfferCatalog: {
           "@type": "OfferCatalog",
           name: "Uttar Pradesh Will Drafting & Registration Services",
           itemListElement: [
             {
               "@type": "Offer",
-              price: "1990",
+              price: "2490",
               priceCurrency: "INR",
               itemOffered: {
                 "@type": "Service",
@@ -272,7 +272,7 @@ export default function UttarPradeshLocationPage() {
             "@type": "HowToStep",
             position: 1,
             name: "Compile Assets and Designate Beneficiaries",
-            text: "List your Uttar Pradesh assets including development office flats (Noida, LDA, KDA), farm Bhumidhari farmland, urban houses, bank FDs, and demat shares. Appoint your heirs and an executor.",
+            text: "List your Uttar Pradesh assets including development office flats (Noida, LDA, KDA), farm Bhumidhari farmland, urban houses, bank FDs, and demat shares. Appoint your beneficiaries and an executor.",
           },
           {
             "@type": "HowToStep",
@@ -284,19 +284,19 @@ export default function UttarPradeshLocationPage() {
             "@type": "HowToStep",
             position: 3,
             name: "Execute Before Two Independent Witnesses",
-            text: "Print the Will on plain A4 paper and sign each page in the presence of two independent adult witnesses who are not heirs under the Will.",
+            text: "Print the Will on plain A4 paper and sign each page in the presence of two independent adult witnesses who are not beneficiaries under the Will.",
           },
           {
             "@type": "HowToStep",
             position: 4,
             name: "Book SRO Slot on IGRSUP Portal",
-            text: "Book an appointment token on the official UP Stamps and Filing Office portal (igrsup.gov.in) for your local Tehsil SRO office.",
+            text: "Book an appointment token on the official UP Stamps and Registration Department portal (igrsup.gov.in) for your local Tehsil SRO office.",
           },
           {
             "@type": "HowToStep",
             position: 5,
             name: "Complete Biometric Verification at SRO",
-            text: "Visit the SRO office with your two witnesses and original Aadhaar cards for biometric thumbprint scanning, live webcam photo capture, and official Book III filing.",
+            text: "Visit the SRO office with your two witnesses and original Aadhaar cards for biometric thumbprint scanning, live webcam photo capture, and official Book III registration.",
           },
         ],
       },

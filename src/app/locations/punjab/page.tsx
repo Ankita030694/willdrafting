@@ -75,11 +75,11 @@ export const metadata: Metadata = {
 const PUNJAB_FAQS = [
   {
     q: "Is Will registration mandatory in Punjab?",
-    a: "No. Under Section 18(e) of the Registration Act, 1908, registering a Will is optional in Punjab. An unregistered Will executed on plain white paper is legally valid if signed before two independent adult witnesses. However, registering your Will via the NGDRS Punjab portal enters it into permanent Book III government custody, eliminating fraudulent title challenges, disputed General Power of Attorney sales, and delays during Jamabandi fard mutations.",
+    a: "No. Under Section 18(e) of the Registration Act, 1908, registering a Will is optional in Punjab. An unregistered Will executed on plain white paper is legally valid if signed before two independent adult witnesses. However, registering your Will via the NGDRS Punjab portal enters it into permanent Book III government custody, ending fraudulent title challenges, disputed General Power of Attorney sales, and delays during Jamabandi fard mutations.",
   },
   {
     q: "Is probate required for a Will in Punjab under High Court rules?",
-    a: "No. Under Section 213 read with Section 57 of the Indian Succession Act, 1925, probate is mandatory solely in the historical presidency towns of Mumbai, Kolkata, and Chennai. The High Court of Punjab & Haryana has conclusively ruled in landmark judgments, including Ram Chand v. Sardara Singh (AIR 1962 P&H 382), that court probate is non-mandatory for Hindu, Sikh, Jain, and Buddhist Wills in Punjab, allowing direct property transfer with a registered Will.",
+    a: "No. Probate is no longer mandatory anywhere in India. The Repealing and Amending Act, 2025 removed Section 213, the old rule for Mumbai, Kolkata, and Chennai. The High Court of Punjab & Haryana has clearly ruled in landmark judgments, including Ram Chand v. Sardara Singh (AIR 1962 P&H 382), that court probate is non-mandatory for Hindu, Sikh, Jain, and Buddhist Wills in Punjab, allowing direct property transfer with a registered Will.",
   },
   {
     q: "How do NRIs draft and register a Will for ancestral property in Punjab?",
@@ -87,7 +87,7 @@ const PUNJAB_FAQS = [
   },
   {
     q: "What is the official government fee to register a Will on NGDRS Punjab?",
-    a: "Testamentary Wills are completely exempt from ad valorem stamp duty across Punjab under the Indian Stamp Act, 1899. At Punjab Sub-Registrar offices, testators pay only a flat statutory registration fee of ₹500 plus modest computer scanning and service charges of approximately ₹100 to ₹200. There is zero percentage-based property market value duty.",
+    a: "Testamentary Wills are fully exempt from ad valorem stamp duty across Punjab under the Indian Stamp Act, 1899. At Punjab Sub-Registrar offices, testators pay only a flat statutory registration fee of ₹500 plus modest computer scanning and service charges of about ₹100 to ₹200. There is zero percentage-based property market value duty.",
   },
   {
     q: "How is agricultural farmland transferred via Will on the Punjab Jamabandi portal?",
@@ -98,8 +98,8 @@ const PUNJAB_FAQS = [
     a: "Appointments are scheduled online through the National Generic Document Registration System (NGDRS Punjab) at igr.punjab.gov.in. You create a citizen login, select your district and jurisdictional Sub-Registrar Office, enter testator and witness KYC details, pay the statutory ₹500 fee online via Cyber Treasury, and select a convenient time slot for biometric execution.",
   },
   {
-    q: "Can senior citizens or bedridden individuals in Punjab register a Will at home under Section 31?",
-    a: "Yes. Under Section 31 of the Registration Act, 1908, senior citizens, unwell individuals, or bedridden testators can request a home visit by the Sub-Registrar. An MBBS medical practitioner certifies the testator's physical inability to visit the tehsil office along with sound testamentary capacity. The Sub-Registrar attends the residence with portable biometric scanners to complete Book III registration.",
+    q: "Can seniors or bedridden people in Punjab register a Will at home under Section 31?",
+    a: "Yes. Under Section 31 of the Registration Act, 1908, seniors, unwell people, or bedridden testators can request a home visit by the Sub-Registrar. An MBBS medical practitioner certifies the testator's physical inability to visit the tehsil office along with sound testamentary capacity. The Sub-Registrar attends the home with portable biometric scanners to complete Book III registration.",
   },
   {
     q: "How does a registered Will simplify GMADA, GLADA, or PDA property mutation?",
@@ -107,7 +107,7 @@ const PUNJAB_FAQS = [
   },
   {
     q: "Who can act as attesting witnesses for a Will in Punjab?",
-    a: "Any two adult individuals of sound mind holding valid Aadhaar cards or government photo IDs can act as attesting witnesses. Crucially, under Section 67 of the Indian Succession Act, witnesses must not be beneficiaries receiving any property or bequest under the Will. Family doctors, trusted neighbors, or independent professionals are ideal choices.",
+    a: "Any two adult people of sound mind holding valid Aadhaar cards or government photo IDs can act as attesting witnesses. Crucially, under Section 67 of the Indian Succession Act, witnesses must not be beneficiaries receiving any property or bequest under the Will. Family doctors, trusted neighbors, or independent professionals are ideal choices.",
   },
   {
     q: "Can ancestral agricultural land be bequeathed through a Will in Punjab?",
@@ -140,7 +140,7 @@ export default function PunjabLocationPage() {
         url: canonicalUrl,
         name: "Will Drafting in Punjab: Online Will & NRI Estate Guide",
         description:
-          "Draft a valid Will in Punjab. Expert guidance for NRI family asset protection, NGDRS Punjab portal filing, and Jamabandi fard.",
+          "Draft a valid Will in Punjab. Expert guidance for NRI ancestral property protection, NGDRS Punjab portal filing, and Jamabandi fard.",
         isPartOf: {
           "@type": "WebSite",
           "@id": "https://www.willdrafting.in/#website",
@@ -187,7 +187,7 @@ export default function PunjabLocationPage() {
         "@id": `${canonicalUrl}#legalservice`,
         name: "WillDrafting Punjab - NRI Estate Planning & NGDRS Registration",
         description:
-          "Professional Will drafting, lawyer check, NGDRS Punjab SRO filing, and NRI family farmland protection across Ludhiana.",
+          "Expert Will drafting, lawyer check, NGDRS Punjab SRO registration, and NRI ancestral farmland protection across Ludhiana.",
         url: canonicalUrl,
         image: imageUrl,
         email: "hello@willdrafting.in",
@@ -219,14 +219,14 @@ export default function PunjabLocationPage() {
           { "@type": "City", name: "Kapurthala" },
           { "@type": "City", name: "Sangrur" },
         ],
-        priceRange: "₹1,990 - ₹9,990",
+        priceRange: "₹2,490 - ₹9,990",
         hasOfferCatalog: {
           "@type": "OfferCatalog",
           name: "Punjab Will Drafting & NGDRS Registration Services",
           itemListElement: [
             {
               "@type": "Offer",
-              price: "1990",
+              price: "2490",
               priceCurrency: "INR",
               itemOffered: {
                 "@type": "Service",
@@ -266,7 +266,7 @@ export default function PunjabLocationPage() {
             "@type": "HowToStep",
             position: 1,
             name: "Compile Asset Inventory and Successors",
-            text: "List your Punjab real estate including Jamabandi farm fards, GMADA or GLADA home plots, plant manufacturing units, bank deposits, and demat folios. Designate heirs and an executor.",
+            text: "List your Punjab real estate including Jamabandi farm fards, GMADA or GLADA housing plots, factory units, bank deposits, and demat folios. Designate beneficiaries and an executor.",
           },
           {
             "@type": "HowToStep",
@@ -278,7 +278,7 @@ export default function PunjabLocationPage() {
             "@type": "HowToStep",
             position: 3,
             name: "Execute Before Two Independent Witnesses",
-            text: "Print the paper on standard A4 paper and sign each page in the physical presence of two adult witnesses who hold zero beneficial interest under the Will.",
+            text: "Print the document on standard A4 paper and sign each page in the physical presence of two adult witnesses who hold zero beneficial interest under the Will.",
           },
           {
             "@type": "HowToStep",
@@ -290,7 +290,7 @@ export default function PunjabLocationPage() {
             "@type": "HowToStep",
             position: 5,
             name: "Complete Biometrics at Punjab SRO",
-            text: "Visit the SRO office with both witnesses for verbal witness signing, photo capture, and biometric thumbprinting to complete Book III government filing.",
+            text: "Visit the SRO office with both witnesses for verbal attestation, photo capture, and biometric thumbprinting to complete Book III government filing.",
           },
         ],
       },

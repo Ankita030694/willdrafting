@@ -133,32 +133,32 @@ const INITIAL_CHECKLIST = [
   },
   {
     id: "item-2",
-    label: "Original Aadhaar Card & PAN of Will maker",
+    label: "Aadhaar Card & PAN of Will maker",
     detail: "Essential for biometric identity check, electronic thumbprint, and digital photo at the Tripura SRO counter.",
     checked: true,
   },
   {
     id: "item-3",
-    label: "Two Independent Adult Witnesses with Photo IDs",
-    detail: "Must carry original photo IDs and must not be heirs receiving any asset or bequest under the Will.",
+    label: "Two Neutral Adult Witnesses with Photo IDs",
+    detail: "Must carry original photo IDs and must not be beneficiaries receiving any asset or bequest under the Will.",
     checked: true,
   },
   {
     id: "item-4",
-    label: "Doctor Sound Mind Note (MBBS / MD)",
+    label: "Doctor Mental Fitness Certificate (MBBS / MD)",
     detail: "Strongly advised for senior Will makers aged 60+. Certifies sound Will, memory, and understanding.",
     checked: false,
   },
   {
     id: "item-5",
     label: "Tripura Land Records (Khatian / Jamabandi Extract)",
-    detail: "Revenue Record of Rights (RoR) issued by the Directorate of Land Records & Deal for Nal, Lunga, or Tilla land.",
+    detail: "Revenue Record of Rights (RoR) issued by the Directorate of Land Records & Settlement for Nal, Lunga, or Tilla land.",
     checked: false,
   },
   {
     id: "item-6",
-    label: "AMC / City Asset Tax Assessment Receipts",
-    detail: "Holding tax receipts or title deeds proving ownership of Agartala home apartments or urban shop buildings.",
+    label: "AMC / City Property Tax Assessment Receipts",
+    detail: "Holding tax receipts or title deeds proving ownership of Agartala flats or urban shop buildings.",
     checked: false,
   },
   {
@@ -170,7 +170,7 @@ const INITIAL_CHECKLIST = [
   {
     id: "item-8",
     label: "SRO Fee Receipt & Book III Filing Requisition",
-    detail: "Legal filing fee challan and form form submitted before the SRO office.",
+    detail: "Legal filing fee challan and application form submitted before the SRO office.",
     checked: false,
   },
 ];
@@ -262,11 +262,11 @@ export default function TripuraLocationClient({ faqs }: Props) {
 
               {/* Strictly 1 H1 Tag: Exactly 60 characters */}
               <h1 className="text-3xl sm:text-4xl md:text-5xl font-extrabold tracking-tight leading-tight text-white drop-shadow-xs">
-                Will Drafting Services in Tripura: Asset Estate Guide
+                Will Drafting Services in Tripura: Asset Succession Guide
               </h1>
 
               <p className="text-base sm:text-lg text-slate-200 leading-relaxed font-normal max-w-2xl">
-                Draft a legally enforceable Will for your Agartala City City Board (AMC) home holdings, Nal, Lunga, and Tilla land Khatians, and shop business assets. Ensure full compliance with the TLR &amp; LR Act 1960 and TTAADC protections with lawyer check and SRO filing support.
+                Draft a legally enforceable Will for your Agartala Municipal Corporation (AMC) home holdings, Nal, Lunga, and Tilla land Khatians, and shop business assets. Ensure full compliance with the TLR &amp; LR Act 1960 and TTAADC protections with lawyer check and SRO registration support.
               </p>
 
               <div className="pt-2 flex flex-col sm:flex-row items-stretch sm:items-center gap-4">
@@ -283,7 +283,7 @@ export default function TripuraLocationClient({ faqs }: Props) {
                   className="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-full bg-white/10 text-white font-bold text-sm sm:text-base hover:bg-white/15 transition-all border border-white/20 text-center"
                 >
                   <MapPin className="w-4 h-4 text-rose-300" />
-                  <span>Tripura SRO Directory</span>
+                  <span>Tripura SRO List</span>
                 </a>
               </div>
 
@@ -322,7 +322,7 @@ export default function TripuraLocationClient({ faqs }: Props) {
               <div className="mt-3 flex items-center justify-between px-2 text-xs text-slate-300">
                 <span className="flex items-center gap-1.5 font-medium text-slate-300">
                   <Sparkles className="w-3.5 h-3.5 text-[#C65378]" />
-                  Tripura Estate Estate &amp; TLR Blueprint
+                  Tripura Estate Succession &amp; TLR Blueprint
                 </span>
                 <button
                   onClick={() => setShowHighResModal(true)}
@@ -367,7 +367,7 @@ export default function TripuraLocationClient({ faqs }: Props) {
             {/* Stat 3 */}
             <div className="bg-white/70 sm:bg-transparent rounded-xl sm:rounded-none p-2.5 sm:p-3 border border-[#172228]/10 sm:border-0 md:border-l md:border-[#172228]/10 shadow-2xs sm:shadow-none flex flex-col items-center justify-center">
               <span className="block text-sm min-[390px]:text-base sm:text-xl lg:text-2xl font-extrabold text-[#172228] tracking-tight leading-tight whitespace-nowrap">
-                A Choice Probate
+                Optional Probate
               </span>
               <span className="text-[9px] min-[390px]:text-[10px] sm:text-xs font-bold uppercase tracking-wider text-[#55636D] mt-1 leading-tight">
                 High Court of Tripura Rule
@@ -515,20 +515,20 @@ export default function TripuraLocationClient({ faqs }: Props) {
                   <div className="p-4 rounded-2xl bg-slate-50/70 border border-slate-100 space-y-1.5">
                     <div className="flex items-center gap-2 font-bold text-sm text-slate-900">
                       <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0" />
-                      <span>A Choice Filing</span>
+                      <span>Optional Filing</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Will filing is a choice under Section 18(e) of the Filing Act, 1908. An plain Will signed before two witnesses is legally valid, but official Book III SRO filing provides legal authenticity against asset fights.
+                      Will registration is optional under Section 18(e) of the Registration Act, 1908. An unregistered Will signed before two witnesses is valid, but official Book III SRO registration provides legal authenticity against asset fights.
                     </p>
                   </div>
 
                   <div className="p-4 rounded-2xl bg-slate-50/70 border border-slate-100 space-y-1.5">
                     <div className="flex items-center gap-2 font-bold text-sm text-slate-900">
                       <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0" />
-                      <span>Probate Non-Needed</span>
+                      <span>Probate Non-Compulsory</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Tripura lies outside the historical presidency towns of Mumbai, Kolkata, and Chennai. Under Section 213 of the Indian Succession Act, court probate is strictly non-needed in Tripura, enabling direct revenue name change with a filed Will.
+                      Court probate is strictly non-compulsory in Tripura, enabling direct revenue name change with a registered Will.
                     </p>
                   </div>
 
@@ -538,7 +538,7 @@ export default function TripuraLocationClient({ faqs }: Props) {
                       <span>Zero Indian Stamp Duty</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Wills attract ₹0 stamp duty in Tripura under the Indian Stamp Act, 1899 as applicable to the State. You only pay nominal Book III filing and computerized scanning fees at the SRO office.
+                      Wills attract ₹0 stamp duty in Tripura under the Indian Stamp Act, 1899 as applicable to the State. You only pay small Book III filing and digital scanning fees at the SRO office.
                     </p>
                   </div>
 
@@ -548,7 +548,7 @@ export default function TripuraLocationClient({ faqs }: Props) {
                       <span>TLR &amp; LR Act &amp; TTAADC Nuances</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Section 187 of the TLR &amp; LR Act 1960 restricts transfer of tribal land to non-tribals, and TTAADC Sixth Schedule customs govern family tribal inheritances. Our lawyers make sure complete legal alignment.
+                      Section 187 of the TLR &amp; LR Act 1960 restricts transfer of tribal land to non-tribals, and TTAADC Sixth Schedule customs govern ancestral tribal inheritances. Our lawyers ensure complete legal alignment.
                     </p>
                   </div>
                 </div>
@@ -567,10 +567,10 @@ export default function TripuraLocationClient({ faqs }: Props) {
                   1. Will Drafting &amp; Legal Framework in Tripura
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Will estate in Tripura operates at the intersection of the <strong>Indian Succession Act, 1925</strong>, the <strong>Filing Act, 1908</strong>, and the <strong>Tripura Land Revenue and Land Reforms Act, 1960 (TLR &amp; LR Act)</strong>. Any adult of sound mind possesses sound mind to bequeath self-acquired urban assets, home apartments, bank deposits, mutual funds, shop ventures, and farm land holdings.
+                  Testamentary succession in Tripura operates at the intersection of the <strong>Indian Succession Act, 1925</strong>, the <strong>Registration Act, 1908</strong>, and the <strong>Tripura Land Revenue and Land Reforms Act, 1960 (TLR &amp; LR Act)</strong>. Any adult of sound mind possesses sound mind to leave self-acquired urban assets, flats, bank deposits, mutual funds, shop ventures, and farm land holdings.
                 </p>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Tripura features unique land classifications and constitutional protections. While urban assets in Agartala City City Board (AMC) and non-tribal city councils follow general estate principles, rural farm lands (Nal, Lunga, and Tilla) and holdings within the <strong>Tripura Tribal Areas Autonomous District Council (TTAADC)</strong> require careful navigation of Section 187 restrictions and Sixth Schedule customary safeguards.
+                  Tripura features unique land classifications and constitutional safeguards. While urban assets in Agartala Municipal Corporation (AMC) and non-tribal city councils follow general succession principles, rural farm lands (Nal, Lunga, and Tilla) and holdings within the <strong>Tripura Tribal Areas Autonomous District Council (TTAADC)</strong> require careful navigation of Section 187 restrictions and Sixth Schedule customary safeguards.
                 </p>
               </div>
 
@@ -591,7 +591,7 @@ export default function TripuraLocationClient({ faqs }: Props) {
                   </span>
                   <h3 className="font-bold text-sm text-slate-900">Free Consent</h3>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    Signed voluntarily without undue influence, coercion, misrepresentation, or family pressure (Section 61).
+                    Signed by choice without undue influence, coercion, misrepresentation, or family pressure (Section 61).
                   </p>
                 </div>
 
@@ -623,7 +623,7 @@ export default function TripuraLocationClient({ faqs }: Props) {
                   <span>Section 187 of TLR &amp; LR Act 1960: Safeguarding Tribal Land Rights</span>
                 </div>
                 <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                  Under Section 187 of the Tripura Land Revenue and Land Reforms Act, 1960, no transfer of land by a person belonging to a Scheduled Tribe to a person not belonging to a Scheduled Tribe is valid without previous written permission of the Collector. The High Court of Tripura has affirmed that Will gifts cannot circumvent Section 187. When drafting a Will involving tribal land holdings, bequests must stay within eligible tribal heirs or comply with legal steps, protecting families against title voids and court fights.
+                  Under Section 187 of the Tripura Land Revenue and Land Reforms Act, 1960, no transfer of land by a person belonging to a Scheduled Tribe to a person not belonging to a Scheduled Tribe is valid without previous written permission of the Collector. The High Court of Tripura has affirmed that Will gifts cannot circumvent Section 187. When drafting a Will involving tribal land holdings, bequests must stay within eligible tribal heirs or comply with legal processes, protecting families against title voids and court fights.
                 </p>
               </div>
             </section>
@@ -637,13 +637,13 @@ export default function TripuraLocationClient({ faqs }: Props) {
                 </div>
                 {/* H2 <= 70 chars: 55 chars */}
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  2. Needed vs A Choice: Registering a Will in Tripura
+                  2. Mandatory vs Optional: Registering a Will in Tripura
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Under Section 18(e) of the <strong>Filing Act, 1908</strong>, the filing of a Will is strictly a choice across India, including Tripura. An plain Will drafted on standard A4 paper, signed by the Will maker in the physical presence of two independent witnesses, holds full legal force.
+                  Under Section 18(e) of the <strong>Registration Act, 1908</strong>, the registration of a Will is strictly optional across India, including Tripura. An unregistered Will drafted on standard A4 paper, signed by the Will maker in front of two neutral witnesses, holds full legal force.
                 </p>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  However, registering your Will before the SRO in Agartala Sadar, Udaipur, Dharmanagar, or other district registries elevates the instrument from a private pact into a checked public record placed under government seal in Book III.
+                  Still, registering your Will before the SRO in Agartala Sadar, Udaipur, Dharmanagar, or other district registries elevates the instrument from a private agreement into a checked public record placed under government seal in Book III.
                 </p>
               </div>
 
@@ -653,8 +653,8 @@ export default function TripuraLocationClient({ faqs }: Props) {
                   <thead className="bg-[#172228] text-white">
                     <tr>
                       <th className="py-3 px-4 font-bold">Parameter</th>
-                      <th className="py-3 px-4 font-bold">Plain Will in Tripura</th>
-                      <th className="py-3 px-4 font-bold">Filed Will (Book III SRO)</th>
+                      <th className="py-3 px-4 font-bold">Unregistered Will in Tripura</th>
+                      <th className="py-3 px-4 font-bold">Registered Will (Book III SRO)</th>
                     </tr>
                   </thead>
                   <tbody className="divide-y divide-slate-100 text-slate-700">
@@ -676,7 +676,7 @@ export default function TripuraLocationClient({ faqs }: Props) {
                       <td className="py-3 px-4 font-bold text-slate-900">AMC / Revenue Name Change</td>
                       <td className="py-3 px-4">May require legal heir NOCs or court testimony</td>
                       <td className="py-3 px-4 text-emerald-800 font-semibold bg-emerald-50/50">
-                        Smooth, expedited Khatian and AMC holding name change
+                        Smooth, faster Khatian and AMC holding name change
                       </td>
                     </tr>
                     <tr className="hover:bg-slate-50/80 transition-colors">
@@ -689,7 +689,7 @@ export default function TripuraLocationClient({ faqs }: Props) {
                     <tr className="hover:bg-slate-50/80 transition-colors">
                       <td className="py-3 px-4 font-bold text-slate-900">Government Stamp Duty</td>
                       <td className="py-3 px-4">₹0 Stamp Duty</td>
-                      <td className="py-3 px-4">₹0 Stamp Duty (only nominal SRO fees)</td>
+                      <td className="py-3 px-4">₹0 Stamp Duty (only small SRO fees)</td>
                     </tr>
                   </tbody>
                 </table>
@@ -705,13 +705,13 @@ export default function TripuraLocationClient({ faqs }: Props) {
                 </div>
                 {/* H2 <= 70 chars: 55 chars */}
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  3. High Court of Tripura: Estate &amp; Probate Mandates
+                  3. High Court of Tripura: Succession &amp; Probate Mandates
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  One of the most frequent legal misconceptions among estate owners in Tripura is that a Will must be probated in court before assets can be transferred. Under <strong>Section 213 read with Section 57 of the Indian Succession Act, 1925</strong>, probate is needed only for Wills made within or involving land and flats located in the historical presidency towns of Mumbai, Kolkata, and Chennai.
+                  One of the most frequent legal misconceptions among estate owners in Tripura is that a Will must be probated in court before assets can be transferred. Probate is no longer mandatory anywhere in India. The Repealing and Amending Act, 2025 removed Section 213, the old rule for Mumbai, Kolkata, and Chennai.
                 </p>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  The <strong>High Court of Tripura at Agartala</strong> has clearly held that court probate is non-needed for Hindu, Buddhist, Sikh, and Jain Will makers. Heirs inheriting apartments in Agartala, tea estate interests in Kailashahar, or farmlands in Udaipur can directly apply for name change before the Tehsildar or AMC city revenue officer with a filed Will.
+                  The <strong>High Court of Tripura at Agartala</strong> has clearly held that court probate is non-mandatory for Hindu, Buddhist, Sikh, and Jain Will makers. Beneficiaries inheriting flats in Agartala, tea estate interests in Kailashahar, or farmlands in Udaipur can straight apply for name change before the Tehsildar or AMC city revenue officer with a registered Will.
                 </p>
               </div>
 
@@ -719,13 +719,13 @@ export default function TripuraLocationClient({ faqs }: Props) {
                 <div className="rounded-2xl bg-white border border-slate-200/90 p-5 sm:p-6 shadow-xs space-y-3">
                   <div className="flex items-center gap-2 font-bold text-sm text-slate-900">
                     <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0" />
-                    <span>When Probate is Non-Needed</span>
+                    <span>When Probate is Non-Compulsory</span>
                   </div>
                   <ul className="text-xs sm:text-sm text-slate-600 space-y-2 list-disc list-inside">
                     <li>Assets situated within Tripura state boundaries (Agartala, Udaipur, Dharmanagar, etc.).</li>
-                    <li>Will maker and heirs belong to Hindu, Buddhist, Jain, or Sikh communities.</li>
+                    <li>Will maker and beneficiaries belong to Hindu, Buddhist, Jain, or Sikh communities.</li>
                     <li>Direct name change on Khatian / Jamabandi records before Tehsil Revenue Officers.</li>
-                    <li>Name Change of holding numbers with Agartala City City Board (AMC).</li>
+                    <li>Name Change of holding numbers with Agartala Municipal Corporation (AMC).</li>
                   </ul>
                 </div>
 
@@ -735,9 +735,9 @@ export default function TripuraLocationClient({ faqs }: Props) {
                     <span>When Court Probate is Advisable</span>
                   </div>
                   <ul className="text-xs sm:text-sm text-slate-600 space-y-2 list-disc list-inside">
-                    <li>Will includes real estate located inside Kolkata, Greater Mumbai, or Chennai presidency limits.</li>
+                    <li>A bank, housing society, or buyer asks for a court order on a high-value asset.</li>
                     <li>Disputed estates where estranged legal heirs threaten caveat petitions or fight sound mind.</li>
-                    <li>Certain central financial institutions or foreign asset custodians requiring letters of management.</li>
+                    <li>Certain central financial institutions or foreign asset custodians requiring letters of administration.</li>
                     <li>Christian Will gifts under specific clauses of the Indian Succession Act.</li>
                   </ul>
                 </div>
@@ -756,7 +756,7 @@ export default function TripuraLocationClient({ faqs }: Props) {
                   4. Tripura SRO Directory: Agartala &amp; District Hubs
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Tripura operates SRO Offices (SROs) administered by the Directorate of Land Records &amp; Deal under the Revenue Office. Find your designated SRO hub, area coverage, and operational details below:
+                  Tripura operates SRO Offices (SROs) administered by the Directorate of Land Records &amp; Settlement under the Revenue Department. Find your designated SRO hub, jurisdiction coverage, and operational details below:
                 </p>
               </div>
 
@@ -816,7 +816,7 @@ export default function TripuraLocationClient({ faqs }: Props) {
                   <div className="flex items-center justify-between border-b border-slate-100 pb-4">
                     <div>
                       <span className="text-[11px] font-bold uppercase tracking-wider text-[#C65378]">
-                        Designated SRO
+                        Named SRO
                       </span>
                       <h3 className="font-extrabold text-lg text-slate-900">{activeHubData.sro}</h3>
                     </div>
@@ -850,7 +850,7 @@ export default function TripuraLocationClient({ faqs }: Props) {
                         onClick={handleStartDraft}
                         className="inline-flex items-center justify-center gap-1.5 px-4 py-2 rounded-xl bg-[#C65378] text-white font-bold text-xs hover:bg-[#a13c5d] transition-all cursor-pointer"
                       >
-                        <span>Book Tripura Will Filing</span>
+                        <span>Book Tripura Will Registration</span>
                         <ArrowRight className="w-3.5 h-3.5" />
                       </a>
                     </div>
@@ -871,7 +871,7 @@ export default function TripuraLocationClient({ faqs }: Props) {
                   5. Regional Cities: Area-Wise Will Drafting in Tripura
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Estate assets in Tripura span high-value urban home flats in Agartala City City Board wards, shop holdings along national highways, border trade developments in Sabroom and Sonamura, tea garden interests in Unakoti, and farm Nal, Lunga, and Tilla lands in Gomati and North Tripura. Our estate lawyers deliver customized legal drafting and SRO accompaniment across all key regional cities:
+                  Estate assets in Tripura span high-value urban flats in Agartala Municipal Corporation wards, shop holdings along national highways, border trade developments in Sabroom and Sonamura, tea garden interests in Unakoti, and farm Nal, Lunga, and Tilla lands in Gomati and North Tripura. Our estate lawyers deliver custom legal drafting and SRO support across all key regional cities:
                 </p>
               </div>
 
@@ -902,7 +902,7 @@ export default function TripuraLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Specialized <strong>Will drafting services in Agartala</strong> for premium multi-story apartments, independent family houses, shop buildings, and mutual fund portfolios. Codifies Agartala City City Board (AMC) holding tax name change clauses, undivided land share split, and life-interest protections for surviving spouses.
+                      Expert <strong>Will drafting services in Agartala</strong> for premium multi-story flats, independent family houses, shop buildings, and mutual fund holdings. Codifies Agartala Municipal Corporation (AMC) holding tax name change clauses, undivided land share split, and life-interest safeguards for surviving spouses.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -911,13 +911,13 @@ export default function TripuraLocationClient({ faqs }: Props) {
                         <span>SRO Hub: Agartala Sadar Registry</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Filing at District Registry Office, Old Secretariat Road, lawyer accompaniment, and Section 31 doorstep signing for senior citizens.
+                        Filing at District Registry Office, Old Secretariat Road, lawyer support, and Section 31 doorstep signing for seniors.
                       </p>
                     </div>
                   </div>
 
                   <div className="pt-4 mt-4 border-t border-slate-100 flex items-center justify-between">
-                    <span className="text-xs font-bold text-slate-500">₹0 Stamp Duty · Nominal Govt Fee</span>
+                    <span className="text-xs font-bold text-slate-500">₹0 Stamp Duty · Small Govt Fee</span>
                     <Link
                       href="/start"
                       onClick={handleStartDraft}
@@ -956,7 +956,7 @@ export default function TripuraLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Tailored <strong>Will drafting in Greater Agartala</strong> for suburban home layouts, highway shop plots, Bodhjungnagar plant MSMEs, and rural homesteads. Formulates clear boundary delineations and Khatian name change steps under the TLR &amp; LR Act 1960.
+                      Tailored <strong>Will drafting in Greater Agartala</strong> for suburban housing layouts, highway shop plots, Bodhjungnagar plant MSMEs, and rural homesteads. Formulates clear boundary delineations and Khatian name change processes under the TLR &amp; LR Act 1960.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -965,13 +965,13 @@ export default function TripuraLocationClient({ faqs }: Props) {
                         <span>SRO Hub: Mohanpur &amp; Jirania Sub-Divisions</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Registry coordination at SDM complexes with full title deed and boundary schedule validation.
+                        Registry support at SDM complexes with full title deed and boundary schedule validation.
                       </p>
                     </div>
                   </div>
 
                   <div className="pt-4 mt-4 border-t border-slate-100 flex items-center justify-between">
-                    <span className="text-xs font-bold text-slate-500">₹0 Stamp Duty · Nominal Govt Fee</span>
+                    <span className="text-xs font-bold text-slate-500">₹0 Stamp Duty · Small Govt Fee</span>
                     <Link
                       href="/start"
                       onClick={handleStartDraft}
@@ -1010,7 +1010,7 @@ export default function TripuraLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Customized <strong>Will drafting in Udaipur</strong> for urban family houses, market establishments near Matabari, Gomati fertile farm river lands, and horticultural orchards. Manages split rules, family estate settlements, and revenue circle records.
+                      Custom <strong>Will drafting in Udaipur</strong> for urban ancestral houses, market establishments near Matabari, Gomati fertile farm river lands, and horticultural orchards. Manages partition rules, family succession settlements, and revenue circle records.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1025,7 +1025,7 @@ export default function TripuraLocationClient({ faqs }: Props) {
                   </div>
 
                   <div className="pt-4 mt-4 border-t border-slate-100 flex items-center justify-between">
-                    <span className="text-xs font-bold text-slate-500">₹0 Stamp Duty · Nominal Govt Fee</span>
+                    <span className="text-xs font-bold text-slate-500">₹0 Stamp Duty · Small Govt Fee</span>
                     <Link
                       href="/start"
                       onClick={handleStartDraft}
@@ -1064,7 +1064,7 @@ export default function TripuraLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Legal <strong>Will drafting in Dharmanagar</strong> for shop wholesale traders, transport logistics operators, home estates, and North Tripura plantations. Integrates business estate mandates, debt-free bequest clauses, and multi-district asset schedules.
+                      Legal <strong>Will drafting in Dharmanagar</strong> for shop wholesale traders, transport logistics operators, housing estates, and North Tripura plantations. Integrates business succession mandates, debt-free bequest clauses, and multi-district asset schedules.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1073,13 +1073,13 @@ export default function TripuraLocationClient({ faqs }: Props) {
                         <span>SRO Hub: Office Tilla, Dharmanagar</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Sub-Divisional Magistrate Complex SRO, biometric witness signing coordination, and multi-state cross-border asset planning.
+                        Sub-Divisional Magistrate Complex SRO, biometric witness signing support, and multi-state cross-border asset planning.
                       </p>
                     </div>
                   </div>
 
                   <div className="pt-4 mt-4 border-t border-slate-100 flex items-center justify-between">
-                    <span className="text-xs font-bold text-slate-500">₹0 Stamp Duty · Nominal Govt Fee</span>
+                    <span className="text-xs font-bold text-slate-500">₹0 Stamp Duty · Small Govt Fee</span>
                     <Link
                       href="/start"
                       onClick={handleStartDraft}
@@ -1118,7 +1118,7 @@ export default function TripuraLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Specialized <strong>Will drafting in Kailashahar</strong> for tea garden holdings, historic family homesteads, farm lowlands, and city shop assets. Provides precise Will trusts and executor appointments for smooth intergenerational handover.
+                      Expert <strong>Will drafting in Kailashahar</strong> for tea garden holdings, historic family homesteads, farm lowlands, and city shop assets. Provides precise testamentary trusts and executor appointments for smooth intergenerational handover.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1127,13 +1127,13 @@ export default function TripuraLocationClient({ faqs }: Props) {
                         <span>SRO Hub: District Registry, Kailashahar</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        District Care Complex registry, elderly home filing under Section 31, and tea lease estate advice.
+                        District Administration Complex registry, older home registration under Section 31, and tea lease succession advice.
                       </p>
                     </div>
                   </div>
 
                   <div className="pt-4 mt-4 border-t border-slate-100 flex items-center justify-between">
-                    <span className="text-xs font-bold text-slate-500">₹0 Stamp Duty · Nominal Govt Fee</span>
+                    <span className="text-xs font-bold text-slate-500">₹0 Stamp Duty · Small Govt Fee</span>
                     <Link
                       href="/start"
                       onClick={handleStartDraft}
@@ -1172,7 +1172,7 @@ export default function TripuraLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Expert <strong>Will drafting in Belonia and Sabroom</strong> for prime shop plots along the international trade highway, border SEZ investments, and family farm assets. Preempts co-owner fights and simplifies revenue record updating.
+                      Expert <strong>Will drafting in Belonia and Sabroom</strong> for prime shop plots along the international trade highway, border SEZ investments, and ancestral farm assets. Preempts co-owner fights and simplifies revenue record updating.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1181,13 +1181,13 @@ export default function TripuraLocationClient({ faqs }: Props) {
                         <span>SRO Hub: Belonia SDM Complex</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        SRO office Belonia, Sabroom logistics corridor papers, and lawyer talk.
+                        SRO office Belonia, Sabroom logistics belt papers, and lawyer consult.
                       </p>
                     </div>
                   </div>
 
                   <div className="pt-4 mt-4 border-t border-slate-100 flex items-center justify-between">
-                    <span className="text-xs font-bold text-slate-500">₹0 Stamp Duty · Nominal Govt Fee</span>
+                    <span className="text-xs font-bold text-slate-500">₹0 Stamp Duty · Small Govt Fee</span>
                     <Link
                       href="/start"
                       onClick={handleStartDraft}
@@ -1226,22 +1226,22 @@ export default function TripuraLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Full <strong>Will drafting in Bishalgarh</strong> covering rubber plantations, fishery water bodies around Rudrasagar, agro-trading stores, and suburban home houses. Resolves boundary schedules and joint family ownership structures.
+                      Full <strong>Will drafting in Bishalgarh</strong> covering rubber plantations, fishery water bodies around Rudrasagar, agro-trading stores, and suburban houses. Resolves boundary schedules and joint family ownership structures.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
                       <div className="flex items-center gap-2 font-bold text-slate-900">
                         <Building className="w-3.5 h-3.5 text-[#C65378]" />
-                        <span>SRO Hub: Bishalgarh Office Office</span>
+                        <span>SRO Hub: Bishalgarh Office</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        SRO office Bishalgarh, Sonamura sub-division legal witness signing, and plantation estate drafting.
+                        SRO office Bishalgarh, Sonamura sub-division legal witness signing, and plantation succession drafting.
                       </p>
                     </div>
                   </div>
 
                   <div className="pt-4 mt-4 border-t border-slate-100 flex items-center justify-between">
-                    <span className="text-xs font-bold text-slate-500">₹0 Stamp Duty · Nominal Govt Fee</span>
+                    <span className="text-xs font-bold text-slate-500">₹0 Stamp Duty · Small Govt Fee</span>
                     <Link
                       href="/start"
                       onClick={handleStartDraft}
@@ -1280,7 +1280,7 @@ export default function TripuraLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Dedicated <strong>Will drafting in Ambassa</strong> for civil servants, business owners, and planters in Dhalai. Ensures complete harmony between legal Indian Succession Act rules and TTAADC Sixth Schedule customary land protections.
+                      Dedicated <strong>Will drafting in Ambassa</strong> for civil servants, business owners, and planters in Dhalai. Ensures complete harmony between legal Indian Succession Act rules and TTAADC Sixth Schedule customary land safeguards.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1295,7 +1295,7 @@ export default function TripuraLocationClient({ faqs }: Props) {
                   </div>
 
                   <div className="pt-4 mt-4 border-t border-slate-100 flex items-center justify-between">
-                    <span className="text-xs font-bold text-slate-500">₹0 Stamp Duty · Nominal Govt Fee</span>
+                    <span className="text-xs font-bold text-slate-500">₹0 Stamp Duty · Small Govt Fee</span>
                     <Link
                       href="/start"
                       onClick={handleStartDraft}
@@ -1319,7 +1319,7 @@ export default function TripuraLocationClient({ faqs }: Props) {
                 </div>
                 {/* H2 <= 70 chars: 52 chars */}
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  6. 5-Step Process: Will Drafting to SRO Filing
+                  6. 5-Step Process: Will Drafting to SRO Registration
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
                   Follow this standardized 5-step legal protocol to draft, attest, and register your Will in Tripura with absolute compliance under the Indian Succession Act, 1925 and the TLR &amp; LR Act, 1960:
@@ -1337,7 +1337,7 @@ export default function TripuraLocationClient({ faqs }: Props) {
                       Asset &amp; Khatian Papers
                     </h3>
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Compile a complete inventory of your land and cash assets in Tripura. Gather title deeds, AMC holding receipts, Khatian extracts for Nal, Lunga, and Tilla lands, bank account numbers, mutual fund folios, and insurance policies. Clearly identify your intended heirs and nominate a reliable executor.
+                      Compile a complete inventory of your immovable and movable assets in Tripura. Gather title deeds, AMC holding receipts, Khatian extracts for Nal, Lunga, and Tilla lands, bank account numbers, mutual fund folios, and insurance policies. Clearly identify your intended beneficiaries and nominate a reliable executor.
                     </p>
                   </div>
                 </div>
@@ -1367,7 +1367,7 @@ export default function TripuraLocationClient({ faqs }: Props) {
                       Signing &amp; Witness Signing by Two Witnesses
                     </h3>
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Print the Will on standard A4 paper. Under Section 63 of the Indian Succession Act, sign the bottom of each page in the simultaneous presence of two independent adult witnesses who hold no beneficial interest under the Will. For senior Will makers aged 60+, attach an MBBS doctor mental fitness paper.
+                      Print the Will on standard A4 paper. Under Section 63 of the Indian Succession Act, sign the bottom of each page in front of two neutral adult witnesses who hold no beneficial interest under the Will. For senior Will makers aged 60+, attach an MBBS doctor mental fitness certificate.
                     </p>
                   </div>
                 </div>
@@ -1382,7 +1382,7 @@ export default function TripuraLocationClient({ faqs }: Props) {
                       SRO Scheduling &amp; Requisition Preparation
                     </h3>
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Prepare the filing docket for your designated SRO office in Agartala Sadar, Udaipur, Dharmanagar, or other district registries. Remit the nominal Book III legal filing and computer scanning fees.
+                      Prepare the filing docket for your named SRO office in Agartala Sadar, Udaipur, Dharmanagar, or other district registries. Remit the small Book III legal filing and computer scanning fees.
                     </p>
                   </div>
                 </div>
@@ -1397,7 +1397,7 @@ export default function TripuraLocationClient({ faqs }: Props) {
                       Biometric Witness Signing &amp; Book III Archival
                     </h3>
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Visit the SRO office accompanied by our legal coordinator and both witnesses. The SRO verifies personal identity, captures digital photographs and biometric thumbprints, and seals the Will into permanent Book III government custody.
+                      Visit the SRO office accompanied by our legal coordinator and both witnesses. The SRO verifies personal identity, captures digital photos and biometric thumbprints, and seals the Will into permanent Book III government custody.
                     </p>
                   </div>
                 </div>
@@ -1413,13 +1413,13 @@ export default function TripuraLocationClient({ faqs }: Props) {
                 </div>
                 {/* H2 <= 70 chars: 52 chars */}
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  7. Section 31 Home Visit: Doorstep Will Filing
+                  7. Section 31 Home Visit: Doorstep Will Registration
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Under <strong>Section 31 of the Filing Act, 1908</strong>, an single who is physically unable to attend the SRO office due to advanced age, severe illness, or medical immobility can lawfully petition for filing at their private residence or hospital room in Tripura.
+                  Under <strong>Section 31 of the Registration Act, 1908</strong>, an individual who is physically unable to attend the SRO office due to advanced age, severe illness, or medical immobility can lawfully petition for filing at their private home or hospital room in Tripura.
                 </p>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  This legal rule ensures that senior citizens across Agartala, Udaipur, Dharmanagar, and all district towns can execute and register their Will comfortably without undergoing arduous travel or courthouse congestion.
+                  This legal rule ensures that seniors across Agartala, Udaipur, Dharmanagar, and all district towns can execute and register their Will comfortably without undergoing arduous travel or courthouse congestion.
                 </p>
               </div>
 
@@ -1428,9 +1428,9 @@ export default function TripuraLocationClient({ faqs }: Props) {
                   <span className="w-8 h-8 rounded-xl bg-rose-50 text-[#C65378] flex items-center justify-center font-bold text-sm">
                     1
                   </span>
-                  <h3 className="font-bold text-sm text-slate-900">Doctor Medical Paper</h3>
+                  <h3 className="font-bold text-sm text-slate-900">Doctor Medical Certificate</h3>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    A filed medical practitioner (MBBS/MD) issues a paper confirming Will lucidity and certifying that travel to the SRO presents health risks.
+                    A registered medical practitioner (MBBS/MD) issues a certificate confirming Will lucidity and certifying that travel to the SRO presents health risks.
                   </p>
                 </div>
 
@@ -1440,7 +1440,7 @@ export default function TripuraLocationClient({ faqs }: Props) {
                   </span>
                   <h3 className="font-bold text-sm text-slate-900">SRO Doorstep Requisition</h3>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    Our legal team submits a formal Section 31 petition along with the medical paper and pays the nominal legal home-visit fee to the SRO.
+                    Our legal team submits a formal Section 31 petition along with the medical certificate and pays the small legal home-visit fee to the SRO.
                   </p>
                 </div>
 
@@ -1465,10 +1465,10 @@ export default function TripuraLocationClient({ faqs }: Props) {
                 </div>
                 {/* H2 <= 70 chars: 56 chars */}
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  8. Checklist: Papers for Will Filing in Tripura
+                  8. Checklist: Papers for Will Registration in Tripura
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Use this free checklist to verify that all necessary papers and legal credentials are in order before attending your SRO office appointment:
+                  Use this free checklist to verify that all needed papers and legal credentials are in order before attending your SRO office slot:
                 </p>
               </div>
 
@@ -1528,7 +1528,7 @@ export default function TripuraLocationClient({ faqs }: Props) {
                   9. Asset Types: TTAADC Land, Patta &amp; Urban Flats
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Estate planning in Tripura requires precise legal classification of each asset category to avoid conflicts with local land revenue laws, tribal autonomy councils, and city rules:
+                  Succession planning in Tripura requires precise legal classification of each asset category to avoid conflicts with local land revenue laws, tribal autonomy councils, and city rules:
                 </p>
               </div>
 
@@ -1540,7 +1540,7 @@ export default function TripuraLocationClient({ faqs }: Props) {
                     <span>AMC Apartments &amp; Urban Holdings</span>
                   </div>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                    Home apartments, shop shops, and independent bungalows in Agartala City City Board (AMC). Estate requires updating the City Holding Tax register and water connection records. A filed Will eliminates estate fights among distant relatives.
+                    Flats, commercial shops, and bungalows in Agartala Municipal Corporation (AMC). Succession requires updating the City Holding Tax register and water connection records. A registered Will ends succession fights among distant relatives.
                   </p>
                 </div>
 
@@ -1551,7 +1551,7 @@ export default function TripuraLocationClient({ faqs }: Props) {
                     <span>Nal, Lunga &amp; Tilla Farmlands</span>
                   </div>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                    Tripura farm land is classified into Nal (plains/paddy), Lunga (low-lying valleys), and Tilla (elevated highlands). All parcels are recorded in Khatians under the Revenue Office. A Will enables smooth name change of Khatians under the TLR &amp; LR Act 1960 through the Circle Tehsildar.
+                    Tripura farm land is classified into Nal (plains/paddy), Lunga (low-lying valleys), and Tilla (elevated highlands). All parcels are recorded in Khatians under the Revenue Department. A Will enables smooth name change of Khatians under the TLR &amp; LR Act 1960 through the Circle Tehsildar.
                   </p>
                 </div>
 
@@ -1573,7 +1573,7 @@ export default function TripuraLocationClient({ faqs }: Props) {
                     <span>Bank Deposits, Tea Gardens &amp; Shares</span>
                   </div>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                    Savings accounts, fixed deposits, demat shares, vehicles, and tea garden leasehold shares in Kailashahar and Dharmanagar. Nominees act solely as temporary trustees; only a valid Will dictates true beneficial estate.
+                    Savings accounts, fixed deposits, demat shares, vehicles, and tea garden leasehold shares in Kailashahar and Dharmanagar. Nominees act solely as temporary trustees; only a valid Will dictates true beneficial inheritance.
                   </p>
                 </div>
               </div>
@@ -1591,7 +1591,7 @@ export default function TripuraLocationClient({ faqs }: Props) {
                   10. Stamp Duty &amp; Govt Filing Fees in Tripura
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Registering a Will in Tripura does not attract heavy asset conveyance taxes. Here is the official fee framework:
+                  Registering a Will in Tripura does not attract heavy asset conveyance taxes. Here is the official fee rules:
                 </p>
               </div>
 
@@ -1607,18 +1607,18 @@ export default function TripuraLocationClient({ faqs }: Props) {
                   <tbody className="divide-y divide-slate-100 text-slate-700">
                     <tr className="hover:bg-slate-50/80 transition-colors">
                       <td className="py-3 px-4 font-bold text-slate-900">State Stamp Duty</td>
-                      <td className="py-3 px-4 text-emerald-800 font-bold bg-emerald-50/50">₹0 (Completely Exempt)</td>
+                      <td className="py-3 px-4 text-emerald-800 font-bold bg-emerald-50/50">₹0 (Fully Exempt)</td>
                       <td className="py-3 px-4">Wills are Will, not inter-vivos transfers</td>
                     </tr>
                     <tr className="hover:bg-slate-50/80 transition-colors">
-                      <td className="py-3 px-4 font-bold text-slate-900">Book III SRO Filing</td>
-                      <td className="py-3 px-4 font-semibold">Nominal Legal Fee</td>
-                      <td className="py-3 px-4">Flat fee under Tripura Filing Rules</td>
+                      <td className="py-3 px-4 font-bold text-slate-900">Book III SRO Registration</td>
+                      <td className="py-3 px-4 font-semibold">Small Legal Fee</td>
+                      <td className="py-3 px-4">Flat fee under Tripura Registration Rules</td>
                     </tr>
                     <tr className="hover:bg-slate-50/80 transition-colors">
                       <td className="py-3 px-4 font-bold text-slate-900">Scanning &amp; Data Archival</td>
                       <td className="py-3 px-4 font-semibold">₹100 to ₹300 approx</td>
-                      <td className="py-3 px-4">Nominal computerized record digitization charge</td>
+                      <td className="py-3 px-4">Small digital record digitization charge</td>
                     </tr>
                     <tr className="hover:bg-slate-50/80 transition-colors">
                       <td className="py-3 px-4 font-bold text-slate-900">Section 31 Home Visit Fee</td>
@@ -1635,14 +1635,14 @@ export default function TripuraLocationClient({ faqs }: Props) {
               <div className="space-y-2">
                 <div className="flex items-center gap-2 text-xs font-black uppercase tracking-wider text-[#C65378]">
                   <Award className="w-4 h-4 text-[#C65378]" />
-                  <span>TRANSPARENT LEGAL PACKAGES</span>
+                  <span>CLEAR LEGAL PACKAGES</span>
                 </div>
                 {/* H2 <= 70 chars: 55 chars */}
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
                   11. Packages &amp; Pricing: Lawyer Will Drafting in Tripura
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Choose the legal support tier that matches your estate complexity. Fixed transparent pricing with zero hidden charges:
+                  Choose the legal support tier that matches your estate complexity. Fixed clear pricing with zero hidden charges:
                 </p>
               </div>
 
@@ -1655,11 +1655,11 @@ export default function TripuraLocationClient({ faqs }: Props) {
                     </span>
                     <h3 className="font-extrabold text-lg text-slate-900">Essential Online Will</h3>
                     <div className="flex items-baseline gap-1">
-                      <span className="text-3xl font-black text-slate-900">₹1,990</span>
+                      <span className="text-3xl font-black text-slate-900">₹2,490</span>
                       <span className="text-xs text-slate-500">all-inclusive</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Ideal for simple nuclear estates with home flats, bank savings, and clear direct bequests.
+                      Ideal for simple nuclear estates with flats, bank savings, and clear direct bequests.
                     </p>
                     <ul className="text-xs text-slate-700 space-y-2 border-t border-slate-100 pt-3">
                       <li className="flex items-center gap-2">
@@ -1692,7 +1692,7 @@ export default function TripuraLocationClient({ faqs }: Props) {
                   </span>
                   <div className="space-y-3 pt-1">
                     <span className="text-[10px] font-bold uppercase tracking-wider px-2.5 py-1 rounded-full bg-rose-50 text-[#C65378]">
-                      Lawyer Talk
+                      Lawyer Consult
                     </span>
                     <h3 className="font-extrabold text-lg text-slate-900">Lawyer Vetted Will</h3>
                     <div className="flex items-baseline gap-1">
@@ -1700,7 +1700,7 @@ export default function TripuraLocationClient({ faqs }: Props) {
                       <span className="text-xs text-slate-500">all-inclusive</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Recommended for estates with Nal/Lunga lands, AMC apartments, multi-heir split, or business assets.
+                      Recommended for estates with Nal/Lunga lands, AMC flats, multi-heir split, or business assets.
                     </p>
                     <ul className="text-xs text-slate-700 space-y-2 border-t border-slate-100 pt-3">
                       <li className="flex items-center gap-2">
@@ -1717,7 +1717,7 @@ export default function TripuraLocationClient({ faqs }: Props) {
                       </li>
                       <li className="flex items-center gap-2">
                         <Check className="w-3.5 h-3.5 text-emerald-600 shrink-0" />
-                        <span>Doctor paper format for seniors</span>
+                        <span>Doctor certificate format for seniors</span>
                       </li>
                     </ul>
                   </div>
@@ -1742,7 +1742,7 @@ export default function TripuraLocationClient({ faqs }: Props) {
                       <span className="text-xs text-slate-500">all-inclusive</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Full-service support covering drafting, lawyer review, SRO token coordination, and Section 31 home visits.
+                      Full-service support covering drafting, lawyer review, SRO token support, and Section 31 home visits.
                     </p>
                     <ul className="text-xs text-slate-700 space-y-2 border-t border-slate-100 pt-3">
                       <li className="flex items-center gap-2">
@@ -1751,15 +1751,15 @@ export default function TripuraLocationClient({ faqs }: Props) {
                       </li>
                       <li className="flex items-center gap-2">
                         <Check className="w-3.5 h-3.5 text-emerald-600 shrink-0" />
-                        <span>SRO appointment scheduling</span>
+                        <span>SRO slot booking</span>
                       </li>
                       <li className="flex items-center gap-2">
                         <Check className="w-3.5 h-3.5 text-emerald-600 shrink-0" />
-                        <span>Physical lawyer accompaniment at SRO</span>
+                        <span>Physical lawyer support at SRO</span>
                       </li>
                       <li className="flex items-center gap-2">
                         <Check className="w-3.5 h-3.5 text-emerald-600 shrink-0" />
-                        <span>Section 31 doorstep help for elderly</span>
+                        <span>Section 31 doorstep help for older</span>
                       </li>
                     </ul>
                   </div>
@@ -1786,7 +1786,7 @@ export default function TripuraLocationClient({ faqs }: Props) {
                   12. Frequently Asked Questions: Tripura Will Drafting
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Authoritative legal answers on Will drafting, TLR &amp; LR Act rules, SRO filing, and asset estate in Tripura:
+                  Authoritative legal answers on Will drafting, TLR &amp; LR Act rules, SRO registration, and asset inheritance in Tripura:
                 </p>
               </div>
 
@@ -1827,11 +1827,11 @@ export default function TripuraLocationClient({ faqs }: Props) {
               <div className="space-y-2">
                 <div className="flex items-center gap-2 text-xs font-black uppercase tracking-wider text-[#C65378]">
                   <Scale className="w-4 h-4 text-[#C65378]" />
-                  <span>AUTHORITATIVE STATUTES</span>
+                  <span>TRUSTED STATUTES</span>
                 </div>
                 {/* H2 <= 70 chars: 46 chars */}
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  13. Legal Legal Acts &amp; Land Law Precedents
+                  13. Legal Acts &amp; Land Law Precedents
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
                   Our estate planning instruments adhere strictly to primary legal codes and High Court precedents:
@@ -1844,16 +1844,16 @@ export default function TripuraLocationClient({ faqs }: Props) {
                     Indian Succession Act, 1925 (Act No. 39 of 1925)
                   </div>
                   <p className="text-slate-600 text-xs">
-                    Sections 59 (sound mind), 61 (free consent), 63 (signing &amp; witness signing), 67 (disqualification of witness heirs), and 213 read with 57 (probate exemption outside presidency towns).
+                    Sections 59 (sound mind), 61 (free consent), 63 (signing &amp; witness signing), and 67 (disqualification of witness heirs). Section 213, the old probate rule, was removed in December 2025.
                   </p>
                 </div>
 
                 <div className="p-4 rounded-2xl bg-white border border-slate-200/90 space-y-1.5 shadow-xs">
                   <div className="font-extrabold text-slate-900">
-                    Filing Act, 1908 (Act No. 16 of 1908)
+                    Registration Act, 1908 (Act No. 16 of 1908)
                   </div>
                   <p className="text-slate-600 text-xs">
-                    Sections 18(e) (a choice filing of Wills), 31 (filing at private residence / home visit), 57 &amp; 60 (proof value of filed papers in Book III).
+                    Sections 18(e) (optional registration of Wills), 31 (filing at private residence / home visit), 57 &amp; 60 (legal value of registered papers in Book III).
                   </p>
                 </div>
 
@@ -1862,7 +1862,7 @@ export default function TripuraLocationClient({ faqs }: Props) {
                     Tripura Land Revenue &amp; Land Reforms Act, 1960
                   </div>
                   <p className="text-slate-600 text-xs">
-                    Section 187 (restrictions on the transfer of land belonging to Scheduled Tribes to non-tribals) and name change protocols for updating RoR Khatians before Circle Tehsildars.
+                    Section 187 (restrictions on the transfer of land belonging to Scheduled Tribes to non-tribals) and name change steps for updating RoR Khatians before Circle Tehsildars.
                   </p>
                 </div>
 
@@ -1871,7 +1871,7 @@ export default function TripuraLocationClient({ faqs }: Props) {
                     Constitution of India: Sixth Schedule (TTAADC)
                   </div>
                   <p className="text-slate-600 text-xs">
-                    Governs customary tribal self-rule and village council land management across the Tripura Tribal Areas Autonomous District Council boundaries.
+                    Governs customary tribal self-rule and village council land administration across the Tripura Tribal Areas Autonomous District Council boundaries.
                   </p>
                 </div>
               </div>
@@ -1889,7 +1889,7 @@ export default function TripuraLocationClient({ faqs }: Props) {
                   Ready to Draft Your Tripura Will?
                 </h3>
                 <p className="text-slate-300 text-xs sm:text-sm leading-relaxed">
-                  Protect your AMC home asset, farm Khatians, and business investments from costly family fights. Get checked legal drafting and SRO filing support today.
+                  Protect your AMC home assets, farm Khatians, and business investments from costly family fights. Get checked legal drafting and SRO registration support today.
                 </p>
                 <div className="pt-2 flex flex-col sm:flex-row items-stretch sm:items-center gap-3">
                   <a
@@ -1904,7 +1904,7 @@ export default function TripuraLocationClient({ faqs }: Props) {
                     href="#tripura-sro-directory"
                     className="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-full bg-white/10 text-white font-bold text-xs sm:text-sm hover:bg-white/15 transition-all border border-white/15"
                   >
-                    <span>Explore Tripura SRO Directory</span>
+                    <span>Explore Tripura SRO List</span>
                   </a>
                 </div>
               </div>

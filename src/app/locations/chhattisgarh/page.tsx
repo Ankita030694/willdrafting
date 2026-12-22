@@ -11,7 +11,7 @@ export const metadata: Metadata = {
     absolute: "Will Drafting in Chhattisgarh: Online Will Making Guide",
   },
   description:
-    "Draft a legally valid Will in Chhattisgarh. Complete NGDRS e-panjiyan guidance, Bhuiyan land portal mutation, and commercial business.",
+    "Draft a valid Will in Chhattisgarh. Complete NGDRS e-panjiyan guidance, Bhuiyan land portal mutation, and commercial business.",
   keywords: [
     "will drafting in chhattisgarh",
     "will registration chhattisgarh ngdrs",
@@ -48,7 +48,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Will Drafting in Chhattisgarh: Online Will Making Guide",
     description:
-      "Draft a legally valid Will in Chhattisgarh. Complete NGDRS e-panjiyan guidance, Bhuiyan land portal mutation, and commercial business.",
+      "Draft a valid Will in Chhattisgarh. Complete NGDRS e-panjiyan guidance, Bhuiyan land portal mutation, and commercial business.",
     url: "https://www.willdrafting.in/locations/chhattisgarh",
     siteName: "WillDrafting.in",
     locale: "en_IN",
@@ -66,7 +66,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Will Drafting in Chhattisgarh: Online Will Making Guide",
     description:
-      "Draft a legally valid Will in Chhattisgarh. Complete NGDRS e-panjiyan guidance, Bhuiyan land portal mutation, and commercial business.",
+      "Draft a valid Will in Chhattisgarh. Complete NGDRS e-panjiyan guidance, Bhuiyan land portal mutation, and commercial business.",
     images: ["https://www.willdrafting.in/images/will-drafting-in-chhattisgarh-og.jpg"],
   },
   robots: {
@@ -81,19 +81,19 @@ export const metadata: Metadata = {
 const CHHATTISGARH_FAQS = [
   {
     q: "Is Will registration mandatory in Chhattisgarh?",
-    a: "No. Under Section 18(e) of the Registration Act, 1908, registering a Will is optional in Chhattisgarh. A Will written or typed on plain white paper is legally valid if signed before two independent witnesses. However, registering your Will at a Chhattisgarh Sub-Registrar Office via the NGDRS portal places it in permanent Book III government custody. This protects against fraudulent challenges and accelerates mutation on the Bhuiyan land records portal and municipal records.",
+    a: "No. Under Section 18(e) of the Registration Act, 1908, registering a Will is optional in Chhattisgarh. A Will written or typed on plain white paper is valid if signed before two neutral witnesses. Still, registering your Will at a Chhattisgarh Sub-Registrar Office via the NGDRS portal places it in permanent Book III government custody. This protects against fraudulent challenges and accelerates mutation on the Bhuiyan land records portal and municipal records.",
   },
   {
     q: "Is court probate required for a Will in Chhattisgarh under High Court rules?",
-    a: "No. Under Section 213 read with Section 57 of the Indian Succession Act, 1925, probate is compulsory only within the historical presidency towns of Mumbai, Kolkata, and Chennai. Chhattisgarh is a non-presidency state. The High Court of Chhattisgarh at Bilaspur has settled that probate is non-mandatory for Hindu, Sikh, Jain, and Buddhist Wills, allowing direct asset transfer upon presenting a registered Will.",
+    a: "No. Probate is no longer mandatory anywhere in India. The Repealing and Amending Act, 2025 removed Section 213, the old rule for Mumbai, Kolkata, and Chennai. The High Court of Chhattisgarh at Bilaspur has settled that probate is non-mandatory for Hindu, Sikh, Jain, and Buddhist Wills, allowing direct asset transfer upon presenting a registered Will.",
   },
   {
-    q: "What is the official government fee to register a Will in Chhattisgarh?",
-    a: "Testamentary Wills are 100% exempt from ad-valorem stamp duty across Chhattisgarh under the Indian Stamp Act, 1899 as applicable to the state. At Chhattisgarh Sub-Registrar offices, testators only pay a nominal statutory registration fee of approximately ₹100 to ₹500 via the NGDRS portal, alongside minor scanning and computer service fees. There are zero percentage-based charges tied to property market valuation.",
+    q: "What is the government fee to register a Will in Chhattisgarh?",
+    a: "Testamentary Wills are 100% exempt from ad-valorem stamp duty across Chhattisgarh under the Indian Stamp Act, 1899 as applicable to the state. At Chhattisgarh Sub-Registrar offices, testators only pay a small statutory registration fee of about ₹100 to ₹500 via the NGDRS portal, alongside minor scanning and computer service fees. There are zero percentage-based charges tied to property market valuation.",
   },
   {
     q: "How is agricultural land transferred via the Bhuiyan portal using a registered Will?",
-    a: "Agricultural land mutation (Namantran) in Chhattisgarh is governed by Section 109 and Section 110 of the Chhattisgarh Land Revenue Code, 1959. Following the testator's demise, the nominated beneficiary submits an application with the registered Will and death certificate to the local Tehsildar or Patwari. The Patwari updates the computerized B-1 (Khatiyan) and P-II (Khasra) records on the official Bhuiyan portal (bhuiyan.cg.nic.in).",
+    a: "Agricultural land mutation (Namantran) in Chhattisgarh is governed by Section 109 and Section 110 of the Chhattisgarh Land Revenue Code, 1959. Following the testator's demise, the nominated beneficiary submits an application with the registered Will and death certificate to the local Tehsildar or Patwari. The Patwari updates the digital B-1 (Khatiyan) and P-II (Khasra) records on the official Bhuiyan portal (bhuiyan.cg.nic.in).",
   },
   {
     q: "How does a Will handle RDA schemes and Nava Raipur Atal Nagar smart city plots?",
@@ -101,15 +101,15 @@ const CHHATTISGARH_FAQS = [
   },
   {
     q: "Can tribal land in Schedule V areas of Chhattisgarh be bequeathed through a Will?",
-    a: "Testators must exercise strict caution. Under Section 170-B of the Chhattisgarh Land Revenue Code, 1959, agricultural land belonging to an Aboriginal Tribe (Scheduled Tribe) cannot be alienated, transferred, or bequeathed to a non-tribal person. A Will attempting to transfer tribal land to a non-tribal is void ab initio. Specialized legal drafting ensures complete compliance with tribal land tenure safeguards.",
+    a: "Testators must exercise strict caution. Under Section 170-B of the Chhattisgarh Land Revenue Code, 1959, agricultural land belonging to an Aboriginal Tribe (Scheduled Tribe) cannot be alienated, transferred, or bequeathed to a non-tribal person. A Will attempting to transfer tribal land to a non-tribal is void ab initio. Expert legal drafting ensures complete compliance with tribal land tenure safeguards.",
   },
   {
     q: "How do I book an NGDRS e-Panjiyan registration appointment in Chhattisgarh?",
-    a: "Appointments are booked through the National Generic Document Registration System (NGDRS Chhattisgarh) portal at ngdrs.cg.gov.in. The testator or advocate selects the local district Sub-Registrar Office, uploads the draft Will, inputs testator and witness KYC details, pays nominal registration fees via e-Challan, and reserves a confirmed biometric verification time slot.",
+    a: "Appointments are booked through the National Generic Document Registration System (NGDRS Chhattisgarh) portal at ngdrs.cg.gov.in. The testator or advocate selects the local district Sub-Registrar Office, uploads the draft Will, inputs testator and witness KYC details, pays small registration fees via e-Challan, and reserves a confirmed biometric verification time slot.",
   },
   {
-    q: "Can senior citizens in Chhattisgarh register a Will from home under Section 31?",
-    a: "Yes. Under Section 31 of the Registration Act, 1908, elderly, bedridden, or medically vulnerable citizens can request a doorstep Sub-Registrar visit. A registered MBBS doctor issues a medical certificate stating the testator is of sound mind but unable to travel. The Sub-Registrar visits the testator's residence in Raipur, Bilaspur, Durg, or other districts with portable biometric equipment to complete registration.",
+    q: "Can seniors in Chhattisgarh register a Will from home under Section 31?",
+    a: "Yes. Under Section 31 of the Registration Act, 1908, elderly, bedridden, or medically vulnerable citizens can request a doorstep Sub-Registrar visit. A registered MBBS doctor issues a medical certificate stating the testator is of sound mind but unable to travel. The Sub-Registrar visits the testator's home in Raipur, Bilaspur, Durg, or other districts with portable biometric equipment to complete registration.",
   },
   {
     q: "How can industrial enterprises, sponge iron units, and trading firms be bequeathed?",
@@ -117,15 +117,15 @@ const CHHATTISGARH_FAQS = [
   },
   {
     q: "How does a registered Will facilitate municipal property tax mutation in Raipur and Bilaspur?",
-    a: "Municipal corporations, including Raipur Municipal Corporation (RMC) and Bilaspur Municipal Corporation (BMC), require authenticated testamentary proof to transfer property tax assessment records. A registered Will serves as conclusive documentary evidence of succession, eliminating the need for expensive civil court succession certificates or disputed family indemnity affidavits.",
+    a: "Municipal corporations, including Raipur Municipal Corporation (RMC) and Bilaspur Municipal Corporation (BMC), require authenticated testamentary proof to transfer property tax assessment records. A registered Will serves as conclusive documentary evidence of succession, ending the need for expensive civil court succession certificates or disputed family indemnity affidavits.",
   },
   {
     q: "Who can serve as valid attesting witnesses at Chhattisgarh Sub-Registrar offices?",
-    a: "Any two adult individuals of sound mind carrying original government photo identity cards (such as Aadhaar or PAN) can serve as witnesses. Under Section 67 of the Indian Succession Act, witnesses must not be beneficiaries receiving any property or legacy under the Will. Family doctors, trusted colleagues, or family acquaintances are suitable witnesses.",
+    a: "Any two adult people of sound mind carrying original government photo identity cards (such as Aadhaar or PAN) can serve as witnesses. Under Section 67 of the Indian Succession Act, witnesses must not be beneficiaries receiving any property or legacy under the Will. Family doctors, trusted colleagues, or family acquaintances are suitable witnesses.",
   },
   {
     q: "Can Non-Resident Indians (NRIs) make a Will for properties located in Chhattisgarh?",
-    a: "Yes. NRIs residing in the UAE, USA, UK, Singapore, or elsewhere who own ancestral or acquired properties in Chhattisgarh can draft a customized Will online. They can execute it abroad before two independent witnesses and have it attested at the Indian Consulate or notarized. Alternatively, they can register it before a Chhattisgarh Sub-Registrar during their visit to India.",
+    a: "Yes. NRIs residing in the UAE, USA, UK, Singapore, or elsewhere who own ancestral or acquired properties in Chhattisgarh can draft a custom Will online. They can execute it abroad before two neutral witnesses and have it attested at the Indian Consulate or notarized. Alternatively, they can register it before a Chhattisgarh Sub-Registrar during their visit to India.",
   },
 ];
 
@@ -154,7 +154,7 @@ export default function ChhattisgarhLocationPage() {
         url: canonicalUrl,
         name: "Will Drafting in Chhattisgarh: Online Will Making Guide",
         description:
-          "Draft a legally valid Will in Chhattisgarh. Complete NGDRS e-panjiyan guidance, Bhuiyan land portal name change, and shop business.",
+          "Draft a valid Will in Chhattisgarh. Complete NGDRS e-panjiyan guidance, Bhuiyan land portal mutation, and commercial business.",
         isPartOf: {
           "@type": "WebSite",
           "@id": "https://www.willdrafting.in/#website",
@@ -201,7 +201,7 @@ export default function ChhattisgarhLocationPage() {
         "@id": `${canonicalUrl}#legalservice`,
         name: "WillDrafting Chhattisgarh - Estate Planning & SRO Registration",
         description:
-          "Professional Will drafting, lawyer check, NGDRS e-Panjiyan filing, and Section 31 doorstep signing support across Raipur.",
+          "Expert Will drafting, lawyer check, NGDRS e-Panjiyan registration, and Section 31 doorstep signing support across Raipur.",
         url: canonicalUrl,
         image: imageUrl,
         email: "hello@willdrafting.in",
@@ -225,14 +225,14 @@ export default function ChhattisgarhLocationPage() {
           { "@type": "City", name: "Dhamtari" },
           { "@type": "City", name: "Mahasamund" },
         ],
-        priceRange: "₹1,990 - ₹9,990",
+        priceRange: "₹2,490 - ₹9,990",
         hasOfferCatalog: {
           "@type": "OfferCatalog",
           name: "Chhattisgarh Will Drafting & Registration Services",
           itemListElement: [
             {
               "@type": "Offer",
-              price: "1990",
+              price: "2490",
               priceCurrency: "INR",
               itemOffered: {
                 "@type": "Service",
@@ -272,7 +272,7 @@ export default function ChhattisgarhLocationPage() {
             "@type": "HowToStep",
             position: 1,
             name: "Compile Asset Inventory and Successors",
-            text: "List your Chhattisgarh land assets including RDA/NRDA plots, Bhuiyan farm parcels, and business equity. Designate heirs and an executor.",
+            text: "List your Chhattisgarh immovable assets including RDA/NRDA plots, Bhuiyan farm parcels, and business equity. Designate beneficiaries and an executor.",
           },
           {
             "@type": "HowToStep",
@@ -284,19 +284,19 @@ export default function ChhattisgarhLocationPage() {
             "@type": "HowToStep",
             position: 3,
             name: "Execute Before Two Independent Witnesses",
-            text: "Print the paper on standard A4 paper and sign each page in the physical presence of two adult witnesses who hold no beneficial interest under the Will.",
+            text: "Print the document on standard A4 paper and sign each page in the physical presence of two adult witnesses who hold no beneficial interest under the Will.",
           },
           {
             "@type": "HowToStep",
             position: 4,
             name: "Book NGDRS Chhattisgarh e-Panjiyan Slot",
-            text: "Schedule your filing appointment on the NGDRS Chhattisgarh portal for your relevant SRO and remit the nominal filing fee via e-Challan.",
+            text: "Schedule your registration appointment on the NGDRS Chhattisgarh portal for your relevant SRO and remit the small registration fee via e-Challan.",
           },
           {
             "@type": "HowToStep",
             position: 5,
             name: "Complete Biometrics at Chhattisgarh SRO",
-            text: "Visit the SRO office with both witnesses for verbal witness signing, photo capture, and biometric thumbprinting to complete Book III filing.",
+            text: "Visit the SRO office with both witnesses for verbal attestation, photo capture, and biometric thumbprinting to complete Book III registration.",
           },
         ],
       },

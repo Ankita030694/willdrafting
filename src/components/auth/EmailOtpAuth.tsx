@@ -3,6 +3,8 @@
 import React, { useEffect, useRef, useState } from "react";
 import { signIn } from "next-auth/react";
 import InfoTooltip from "@/components/wizard/InfoTooltip";
+import DialCodeSelect from "@/components/ui/DialCodeSelect";
+import { HOME_COUNTRY, maxLocalDigits, splitContactPhone, toContactPhone } from "@/lib/dialCodes";
 
 export interface EmailOtpAuthProps {
   /** "signup" additionally collects name + mobile (applied only if the email is new). */
@@ -66,7 +68,8 @@ export default function EmailOtpAuth({
   const [step, setStep] = useState<"details" | "code">("details");
   const [email, setEmail] = useState(initialEmail);
   const [name, setName] = useState(initialName);
-  const [phone, setPhone] = useState(initialPhone);
+  const [country, setCountry] = useState(() => splitContactPhone(initialPhone).country);
+  const [phone, setPhone] = useState(() => splitContactPhone(initialPhone).digits);
   const [code, setCode] = useState("");
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState("");
@@ -94,7 +97,7 @@ export default function EmailOtpAuth({
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
           email: email.trim(),
-          ...(mode === "signup" ? { name: name.trim(), phone: phone.trim() } : {}),
+          ...(mode === "signup" ? { name: name.trim(), phone: toContactPhone(country, phone) } : {}),
           ...(interestedPlanId ? { interestedPlanId } : {}),
         }),
       });
@@ -308,10 +311,10 @@ export default function EmailOtpAuth({
       {mode === "signup" && (
         <div>
           <label htmlFor="otpPhone" style={labelStyle}>
-            10-Digit Mobile Number *
+            Mobile Number *
             <InfoTooltip
-              text="Enter your 10-digit Indian mobile number for account security and legal support updates."
-              hindiText="खाते की सुरक्षा और कानूनी सहायता अपडेट के लिए अपना 10-अंकों का मोबाइल नंबर दर्ज करें।"
+              text="Enter your mobile number for account security and legal support updates. Outside India, change the country code first."
+              hindiText="खाते की सुरक्षा और कानूनी सहायता अपडेट के लिए अपना मोबाइल नंबर दर्ज करें। भारत से बाहर हैं तो पहले देश का कोड बदलें।"
             />
           </label>
           <div
@@ -333,14 +336,21 @@ export default function EmailOtpAuth({
                 borderRight: "1px solid rgba(23, 34, 40, 0.12)",
               }}
             >
-              +91
+              <DialCodeSelect
+                id="otpPhoneCountry"
+                value={country}
+                onChange={(next) => {
+                  setCountry(next);
+                  setPhone((p) => p.slice(0, maxLocalDigits(next)));
+                }}
+              />
             </span>
             <input
               id="otpPhone"
               type="tel"
               required
-              maxLength={10}
-              placeholder="98XXXXXXXX"
+              maxLength={maxLocalDigits(country)}
+              placeholder={country === HOME_COUNTRY ? "98XXXXXXXX" : "Your number"}
               value={phone}
               onChange={(e) => setPhone(e.target.value.replace(/\D/g, ""))}
               style={{ flex: 1, padding: "0.75rem 0.85rem", border: "none", outline: "none", fontSize: "0.9rem", color: "#172228" }}

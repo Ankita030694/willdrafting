@@ -106,26 +106,26 @@ const INITIAL_CHECKLIST = [
   },
   {
     id: "item-2",
-    label: "Original Aadhaar Card & PAN of Will maker",
+    label: "Aadhaar Card & PAN of Will maker",
     detail: "Required for biometric fingerprint check and web-camera photography at the Mangaluru SRO.",
     checked: true,
   },
   {
     id: "item-3",
-    label: "Two Independent Adult Witnesses with Photo IDs",
-    detail: "Both witnesses must carry original photo IDs and must not be heirs receiving asset in the Will.",
+    label: "Two Neutral Adult Witnesses with Photo IDs",
+    detail: "Both witnesses must carry original photo IDs and must not be beneficiaries receiving property in the Will.",
     checked: true,
   },
   {
     id: "item-4",
-    label: "Doctor's Mental Fitness Paper (For Seniors)",
-    detail: "Issued by an MBBS doctor. Confirms sound sound mind and protects against incapacity fights.",
+    label: "Doctor's Mental Fitness Certificate (For Seniors)",
+    detail: "Issued by an MBBS doctor. Confirms sound mind and protects against incapacity fights.",
     checked: false,
   },
   {
     id: "item-5",
     label: "Karnataka Kaveri 2.0 Appointment Booking Slip",
-    detail: "Online booking confirmation from kaveri.karnataka.gov.in displaying your form number and time slot.",
+    detail: "Online booking confirmation from kaveri.karnataka.gov.in displaying your application number and time slot.",
     checked: false,
   },
   {
@@ -136,8 +136,8 @@ const INITIAL_CHECKLIST = [
   },
   {
     id: "item-7",
-    label: "Two Passport-Sized Photographs Each",
-    detail: "Recent color photographs of the Will maker and both witnesses for pasting into the official Book III registers.",
+    label: "Two Passport-Sized Photos Each",
+    detail: "Recent color photos of the Will maker and both witnesses for pasting into the official Book III registers.",
     checked: false,
   },
 ];
@@ -233,8 +233,8 @@ export default function MangaluruLocationClient({ faqs }: Props) {
               </h1>
 
               <p className="text-base sm:text-lg text-slate-200 leading-relaxed font-normal max-w-2xl">
-                Draft a legally sound Will for your MUDA allotted plots, coastal assets, Gulf NRI assets, and family businesses.
-                Receive expert Karnataka lawyer drafting, Kaveri 2.0 SRO filing support, and estate planning guidance across Mangaluru.
+                Draft a sound Will for your MUDA allotted plots, coastal properties, Gulf NRI assets, and family businesses.
+                Receive expert Karnataka lawyer drafting, Kaveri 2.0 SRO registration support, and estate planning guidance across Mangaluru.
               </p>
 
               <div className="pt-2 flex flex-col sm:flex-row items-stretch sm:items-center gap-4">
@@ -249,7 +249,7 @@ export default function MangaluruLocationClient({ faqs }: Props) {
                   href="#mangaluru-sro-directory"
                   className="px-6 py-3.5 rounded-full bg-white/10 text-white font-bold text-sm sm:text-base hover:bg-white/20 transition-all text-center border border-white/20 cursor-pointer"
                 >
-                  View Mangaluru SRO Directory
+                  View Mangaluru SRO List
                 </a>
               </div>
 
@@ -323,10 +323,10 @@ export default function MangaluruLocationClient({ faqs }: Props) {
             {/* Stat 3 */}
             <div className="bg-white/80 sm:bg-transparent rounded-xl sm:rounded-none p-2.5 sm:p-3 border border-[#172228]/10 sm:border-0 md:border-l md:border-[#172228]/10 shadow-2xs sm:shadow-none flex flex-col items-center justify-center">
               <span className="block text-sm min-[390px]:text-base sm:text-xl lg:text-2xl font-extrabold text-[#172228] tracking-tight leading-tight whitespace-nowrap">
-                Probate A Choice
+                Probate Optional
               </span>
               <span className="text-[10px] min-[390px]:text-[11px] sm:text-xs font-semibold text-slate-600 mt-1 leading-tight">
-                Section 213 (Non-Presidency)
+                Probate Now Optional
               </span>
             </div>
 
@@ -430,10 +430,10 @@ export default function MangaluruLocationClient({ faqs }: Props) {
                   <div className="p-4 rounded-2xl bg-slate-50/70 border border-slate-100 space-y-1.5">
                     <div className="flex items-center gap-2 font-bold text-sm text-slate-900">
                       <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0" />
-                      <span>A Choice Filing</span>
+                      <span>Optional Filing</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Will filing is a choice in Mangaluru under Section 18(e) of the Filing Act, 1908. An plain Will on plain white paper is legally valid if signed before two independent witnesses.
+                      Will registration is optional in Mangaluru under Section 18(e) of the Registration Act, 1908. An unregistered Will on plain white paper is valid if signed before two neutral witnesses.
                     </p>
                   </div>
 
@@ -443,7 +443,7 @@ export default function MangaluruLocationClient({ faqs }: Props) {
                       <span>Karnataka HC Probate Rules</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Under Section 213 of the Indian Succession Act, probate is not needed for non-presidency towns. Mangaluru residents do not require needed court probate to transfer estates unless contested.
+                      Mangaluru residents do not require court probate to transfer estates unless contested.
                     </p>
                   </div>
 
@@ -453,7 +453,7 @@ export default function MangaluruLocationClient({ faqs }: Props) {
                       <span>Zero Stamp Duty Exemption</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Wills incur zero stamp duty across Karnataka under Article 64 of the Karnataka Stamp Act. At the SRO office, you pay only a nominal ₹200 fee plus standard scanning charges.
+                      Wills incur zero stamp duty across Karnataka under Article 64 of the Karnataka Stamp Act. At the SRO office, you pay only a small ₹200 fee plus standard scanning charges.
                     </p>
                   </div>
 
@@ -463,7 +463,7 @@ export default function MangaluruLocationClient({ faqs }: Props) {
                       <span>Direct MUDA &amp; MCC Name Change</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      A filed Will enables your heirs to execute direct E-Aasthi Khata transfer with Mangaluru City City Board and title name change with the Mangalore Urban Development Office (MUDA).
+                      A registered Will enables your beneficiaries to execute direct E-Aasthi Khata transfer with Mangaluru City Corporation and title name change with the Mangalore Urban Development Authority (MUDA).
                     </p>
                   </div>
                 </div>
@@ -478,16 +478,16 @@ export default function MangaluruLocationClient({ faqs }: Props) {
                   <span>STATUTORY PROVISIONS</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  1. Legal Framework for Will Drafting in Mangaluru
+                  1. Legal Rules for Will Drafting in Mangaluru
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Will drafting and estate estate in Mangaluru are governed by the <strong>Indian Succession Act, 1925</strong> and the <strong>Filing Act, 1908</strong>.
-                  Any single who is of sound mind and at least 18 years of age can execute a Will to dispose of self-acquired cash and land assets.
+                  Will drafting and estate succession in Mangaluru are governed by the <strong>Indian Succession Act, 1925</strong> and the <strong>Registration Act, 1908</strong>.
+                  Any individual who is of sound mind and at least 18 years of age can execute a Will to dispose of self-acquired movable and immovable assets.
                 </p>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Mangaluru families possess distinctive asset portfolios.
-                  These encompass MUDA plotted layouts, coastal plantations, family homes in Kadri or Kodialbail, shop establishments near Old Port, and cross-border Gulf NRI bank accounts.
-                  A professionally prepared Will prevents ambiguous estate claims among legal heirs.
+                  Mangaluru families possess distinctive property holdings.
+                  These encompass MUDA plotted layouts, coastal plantations, ancestral homes in Kadri or Kodialbail, shop establishments near Old Port, and cross-border Gulf NRI bank accounts.
+                  A professionally prepared Will prevents ambiguous inheritance claims among legal heirs.
                 </p>
               </div>
 
@@ -508,7 +508,7 @@ export default function MangaluruLocationClient({ faqs }: Props) {
                   </span>
                   <h3 className="font-bold text-sm text-slate-900">Free Choice</h3>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    The Will paper must be signed voluntarily without coercion, undue influence, or fraud (Section 61).
+                    The Will paper must be signed by choice without coercion, undue influence, or fraud (Section 61).
                   </p>
                 </div>
 
@@ -518,7 +518,7 @@ export default function MangaluruLocationClient({ faqs }: Props) {
                   </span>
                   <h3 className="font-bold text-sm text-slate-900">Two Witnesses</h3>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    Sign in the simultaneous presence of two adult witnesses who observe the Will maker affixing signatures (Section 63).
+                    Sign in front of two adult witnesses who observe the Will maker affixing signatures (Section 63).
                   </p>
                 </div>
 
@@ -528,7 +528,7 @@ export default function MangaluruLocationClient({ faqs }: Props) {
                   </span>
                   <h3 className="font-bold text-sm text-slate-900">Independent</h3>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    Witnesses must not receive any legacy or asset bequest under the Will (Section 67).
+                    Witnesses must not receive any legacy or property bequest under the Will (Section 67).
                   </p>
                 </div>
               </div>
@@ -542,15 +542,15 @@ export default function MangaluruLocationClient({ faqs }: Props) {
                   <span>REGISTRATION STATUS</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  2. Is Will Filing Needed in Mangaluru?
+                  2. Is Will Registration Needed in Mangaluru?
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Under Section 18(e) of the Filing Act, 1908, registering a Will is <strong>a choice</strong>.
-                  An plain Will signed on plain white A4 paper is legally valid and recognized by Indian courts if signed before two independent witnesses.
+                  Under Section 18(e) of the Registration Act, 1908, registering a Will is <strong>optional</strong>.
+                  An unregistered Will signed on plain white A4 paper is valid and recognized by Indian courts if signed before two neutral witnesses.
                 </p>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  However, registering your Will at a Mangaluru SRO office provides vital legal safeguards.
-                  Here is how a filed Will compares against an plain paper:
+                  Still, registering your Will at a Mangaluru SRO office provides vital legal safeguards.
+                  Here is how a registered Will compares against an unregistered paper:
                 </p>
               </div>
 
@@ -559,16 +559,16 @@ export default function MangaluruLocationClient({ faqs }: Props) {
                 <table className="w-full text-left border-collapse text-xs sm:text-sm">
                   <thead>
                     <tr className="bg-slate-100/80 border-b border-slate-200 text-slate-800">
-                      <th className="p-4 font-bold">Estate Parameter</th>
-                      <th className="p-4 font-bold text-[#C65378]">Filed Will (Kaveri 2.0 SRO)</th>
-                      <th className="p-4 font-bold text-slate-600">Plain Plain Paper Will</th>
+                      <th className="p-4 font-bold">Succession Parameter</th>
+                      <th className="p-4 font-bold text-[#C65378]">Registered Will (Kaveri 2.0 SRO)</th>
+                      <th className="p-4 font-bold text-slate-600">Unregistered Plain Paper Will</th>
                     </tr>
                   </thead>
                   <tbody className="divide-y divide-slate-100 text-slate-700">
                     <tr>
                       <td className="p-4 font-semibold">Legal Validity &amp; Admissibility</td>
                       <td className="p-4 text-emerald-800 font-bold">Full legal validity with government presumption</td>
-                      <td className="p-4">Legally valid, but burden of proof remains on propounder</td>
+                      <td className="p-4">Valid, but burden of proof remains on propounder</td>
                     </tr>
                     <tr>
                       <td className="p-4 font-semibold">Fraud &amp; Tampering Protection</td>
@@ -581,9 +581,9 @@ export default function MangaluruLocationClient({ faqs }: Props) {
                       <td className="p-4">May require indemnity bonds or family NOC confirmations</td>
                     </tr>
                     <tr>
-                      <td className="p-4 font-semibold">Bank &amp; Demat Transfer</td>
+                      <td className="p-4 font-semibold">Bank &amp; Demat Transmission</td>
                       <td className="p-4 text-emerald-800 font-bold">Accepted smoothly by nationalized banks and brokers</td>
-                      <td className="p-4">Often requires additional surety bonds or sworn notes</td>
+                      <td className="p-4">Often requires extra surety bonds or affidavits</td>
                     </tr>
                     <tr>
                       <td className="p-4 font-semibold">Official Archival &amp; Certified Copy</td>
@@ -603,16 +603,16 @@ export default function MangaluruLocationClient({ faqs }: Props) {
                   <span>HIGH COURT JURISDICTION</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  3. Karnataka High Court Probate Rules: Section 213
+                  3. Karnataka High Court Probate Rules: Now Optional Across India
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
                   Probate is an official decree issued by a competent court certifying the validity of a Will.
                   It grants the designated executor the legal right to administer the Will maker&apos;s assets.
                 </p>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Under Section 213 read with Section 57 of the Indian Succession Act, 1925, probate is needed only for Wills signed in historic presidency towns (Mumbai, Kolkata, Chennai).
-                  Mangaluru is a non-presidency city in Karnataka.
-                  The Karnataka High Court has clarified that Hindus, Christians, Sikhs, Jains, and Buddhists do not need needed probate to set up Will rights in Karnataka.
+                  Probate is no longer mandatory anywhere in India. The Repealing and Amending Act, 2025 removed Section 213, the old rule for Mumbai, Kolkata, and Chennai.
+                  Mangaluru follows this rule, like the rest of Karnataka.
+                  The Karnataka High Court has clarified that Hindus, Christians, Sikhs, Jains, and Buddhists do not need court probate to establish Will rights in Karnataka.
                 </p>
               </div>
 
@@ -625,11 +625,11 @@ export default function MangaluruLocationClient({ faqs }: Props) {
                     Understanding Key Legal Distinctions
                   </h3>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                    Signing a Will involves drafting, signing, and signing the instrument. Filing records the paper with the Karnataka Stamps and Filing Office. Probate is a formal judicial decree from the District Court or High Court.
+                    Signing a Will involves drafting, signing, and signing the instrument. Filing records the paper with the Karnataka Stamps and Registration Department. Probate is a formal judicial decree from the District Court or High Court.
                   </p>
                   <div className="pt-2 text-xs text-slate-500 flex items-center gap-1.5">
                     <Check className="w-3.5 h-3.5 text-emerald-600" />
-                    <span>Letters of Care apply when no executor is named</span>
+                    <span>Letters of Administration apply when no executor is named</span>
                   </div>
                 </div>
 
@@ -641,7 +641,7 @@ export default function MangaluruLocationClient({ faqs }: Props) {
                     When is Probate Advisable in Mangaluru?
                   </h3>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                    Filing a probate petition before the Principal District and Sessions Court in Kodialbail becomes advisable when legal heirs fight the Will. It is also prudent when handling high-value disputed estates or real estate situated in presidency cities.
+                    Filing a probate petition before the Principal District and Sessions Court in Kodialbail becomes advisable when legal heirs fight the Will. It is also prudent when handling high-value disputed estates.
                   </p>
                   <div className="pt-2 text-xs text-slate-500 flex items-center gap-1.5">
                     <AlertTriangle className="w-3.5 h-3.5 text-[#C65378]" />
@@ -675,14 +675,14 @@ export default function MangaluruLocationClient({ faqs }: Props) {
               <div className="space-y-2">
                 <div className="flex items-center gap-2 text-xs font-black uppercase tracking-wider text-[#C65378]">
                   <MapPin className="w-4 h-4 text-[#C65378]" />
-                  <span>SRO JURISDICTION DIRECTORY</span>
+                  <span>SRO JURISDICTION LIST</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  4. Mangaluru SRO office Directory &amp; SROs
+                  4. Mangaluru SRO Directory &amp; SROs
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Will filing across Mangaluru is administered by the Office of Stamps and Filing, Government of Karnataka.
-                  Under Section 32 of the Filing Act, you can register your Will before the SRO where you reside or where your land and flats are situated.
+                  Will registration across Mangaluru is administered by the Office of Stamps and Filing, Government of Karnataka.
+                  Under Section 32 of the Registration Act, you can register your Will before the SRO where you reside or where your immovable properties are situated.
                 </p>
               </div>
 
@@ -784,8 +784,8 @@ export default function MangaluruLocationClient({ faqs }: Props) {
                   5. Area-Wise Will Drafting Services Across Mangaluru
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Seeking lawyer-supervised <strong>Will drafting services in Kodialbail, Kadri, Bejai, Falnir, or Surathkal</strong>? Asset ownership frameworks, MUDA layout stipulations, coastal regulations, and SRO areas vary across Dakshina Kannada.
-                  Whether you own an family bungalow in Kadri, a high-rise apartment in Bejai, or maritime investments near Bunder, our estate lawyers provide customized legal solutions:
+                  Seeking lawyer-supervised <strong>Will drafting services in Kodialbail, Kadri, Bejai, Falnir, or Surathkal</strong>? Property ownership rules, MUDA layout stipulations, coastal regulations, and SRO areas vary across Dakshina Kannada.
+                  Whether you own an ancestral bungalow in Kadri, a high-rise flat in Bejai, or maritime investments near Bunder, our estate lawyers provide custom legal solutions:
                 </p>
               </div>
 
@@ -815,13 +815,13 @@ export default function MangaluruLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Esteemed for premier home apartments, legal professionals, and heritage bungalows. We draft clear bequests for prime freehold plots, structured partitions among multiple siblings, and protective covenants for surviving spouses.
+                      Esteemed for premier flats, legal professionals, and old bungalows. We draft clear bequests for prime freehold plots, structured partitions among multiple siblings, and protective covenants for surviving spouses.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
-                      <div className="font-bold text-slate-900">Key Legal Considerations:</div>
+                      <div className="font-bold text-slate-900">Key Legal Points:</div>
                       <p className="text-slate-600">
-                        Clear boundaries, family title deeds, and life-interest covenants prevent split court fights in civil court.
+                        Clear boundaries, ancestral title deeds, and life-interest covenants prevent partition court cases in civil court.
                       </p>
                     </div>
                   </div>
@@ -869,9 +869,9 @@ export default function MangaluruLocationClient({ faqs }: Props) {
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
-                      <div className="font-bold text-slate-900">Key Legal Considerations:</div>
+                      <div className="font-bold text-slate-900">Key Legal Points:</div>
                       <p className="text-slate-600">
-                        Doctor mental capacity certifications and Section 31 doorstep signing make sure seamless filing for elderly Will makers.
+                        Doctor mental capacity certifications and Section 31 doorstep signing ensure smooth filing for older Will makers.
                       </p>
                     </div>
                   </div>
@@ -896,7 +896,7 @@ export default function MangaluruLocationClient({ faqs }: Props) {
                     <div className="flex items-center justify-between gap-2">
                       <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-rose-50 text-[#C65378] border border-rose-100">
                         <MapPin className="w-3.5 h-3.5" />
-                        Plant &amp; Port Corridor
+                        Industrial &amp; Port Corridor
                       </span>
                       <span className="text-[11px] font-semibold text-slate-500 bg-slate-100 px-2.5 py-1 rounded-lg">
                         SRO Surathkal
@@ -909,19 +909,19 @@ export default function MangaluruLocationClient({ faqs }: Props) {
 
                     <div className="flex flex-wrap gap-1.5 text-[11px] text-slate-600">
                       <span className="px-2 py-0.5 rounded-md bg-slate-100 font-medium">NITK Surathkal Campus</span>
-                      <span className="px-2 py-0.5 rounded-md bg-slate-100 font-medium">Baikampady Plant Estate</span>
+                      <span className="px-2 py-0.5 rounded-md bg-slate-100 font-medium">Baikampady Industrial Estate</span>
                       <span className="px-2 py-0.5 rounded-md bg-slate-100 font-medium">Panambur Port Area</span>
                       <span className="px-2 py-0.5 rounded-md bg-slate-100 font-medium">Kulai &amp; Hosabettu</span>
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Hub for plant entrepreneurs, engineering academics, and maritime logistics companies. We draft Wills incorporating factory leasehold rights, corporate share allocations, shop warehouses, and beachside home assets.
+                      Hub for plant entrepreneurs, engineering academics, and maritime logistics companies. We draft Wills incorporating factory leasehold rights, corporate share allocations, shop warehouses, and beachside home properties.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
-                      <div className="font-bold text-slate-900">Key Legal Considerations:</div>
+                      <div className="font-bold text-slate-900">Key Legal Points:</div>
                       <p className="text-slate-600">
-                        KIADB plant lease transfer rules and partnership estate covenants protect ongoing family businesses.
+                        KIADB industrial lease transfer rules and partnership succession covenants protect ongoing family businesses.
                       </p>
                     </div>
                   </div>
@@ -965,13 +965,13 @@ export default function MangaluruLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Prominent medical education center and coastal heritage zone. We structure estate plans for doctors, university professors, and coastal landholders covering medical practice clinics, rental home complexes, and family coastal lands.
+                      Prominent medical education center and coastal heritage zone. We structure succession plans for doctors, university professors, and coastal landholders covering medical practice clinics, rental housing complexes, and ancestral coastal lands.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
-                      <div className="font-bold text-slate-900">Key Legal Considerations:</div>
+                      <div className="font-bold text-slate-900">Key Legal Points:</div>
                       <p className="text-slate-600">
-                        CRZ regulatory clearances and local city approvals safeguard coastal assets from estate objections.
+                        CRZ regulatory clearances and local city approvals safeguard coastal properties from inheritance objections.
                       </p>
                     </div>
                   </div>
@@ -1015,11 +1015,11 @@ export default function MangaluruLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Fast-expanding home suburbs with MUDA layouts, housing societies, and modern apartment towers. Our legal instruments provide straightforward bequests and specific shares for children and grandchildren, avoiding intestacy fights.
+                      Fast-expanding home suburbs with MUDA layouts, housing societies, and modern flat towers. Our legal instruments provide straightforward bequests and specific shares for children and grandchildren, avoiding intestacy fights.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
-                      <div className="font-bold text-slate-900">Key Legal Considerations:</div>
+                      <div className="font-bold text-slate-900">Key Legal Points:</div>
                       <p className="text-slate-600">
                         MCC E-Aasthi Khata numbers and MUDA site allotment check enable swift title name change.
                       </p>
@@ -1065,13 +1065,13 @@ export default function MangaluruLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Known for rich Jain heritage, educational institutions, and thriving arecanut plantations. We draft specialized estate instruments addressing farm land ceilings under the Karnataka Land Reforms Act and multi-heir farm divisions.
+                      Known for rich Jain heritage, educational institutions, and thriving arecanut plantations. We draft expert succession instruments addressing farm land ceilings under the Karnataka Land Reforms Act and multi-heir farm divisions.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
-                      <div className="font-bold text-slate-900">Key Legal Considerations:</div>
+                      <div className="font-bold text-slate-900">Key Legal Points:</div>
                       <p className="text-slate-600">
-                        Pahani RTC records from the Bhoomi portal and defined split boundaries prevent rural revenue court fights.
+                        Pahani RTC records from the Bhoomi portal and defined partition boundaries prevent rural revenue court fights.
                       </p>
                     </div>
                   </div>
@@ -1115,13 +1115,13 @@ export default function MangaluruLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Historic trading epicenter with mercantile lineages, shop godowns, and joint family enterprises. We structure corporate shareholdings, shop tenancy rights, and explicit Will trusts for seamless business continuation.
+                      Historic trading epicenter with mercantile lineages, shop godowns, and joint family enterprises. We structure corporate shareholdings, shop tenancy rights, and explicit testamentary trusts for smooth business continuation.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
-                      <div className="font-bold text-slate-900">Key Legal Considerations:</div>
+                      <div className="font-bold text-slate-900">Key Legal Points:</div>
                       <p className="text-slate-600">
-                        Executor appointment and separate business estate schedules avoid disruption in shop trade operations.
+                        Executor appointment and separate business succession schedules avoid disruption in shop trade operations.
                       </p>
                     </div>
                   </div>
@@ -1165,13 +1165,13 @@ export default function MangaluruLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Riverine farm communities with rubber, cocoa, and arecanut estates. Our legal team prepares instruments addressing family joint family rights under the Hindu Succession Act, 1956 and Aliya Santana historical lineage assets.
+                      Riverine farm communities with rubber, cocoa, and arecanut estates. Our legal team prepares instruments addressing ancestral coparcenary rights under the Hindu Succession Act, 1956 and Aliya Santana historical lineage properties.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
-                      <div className="font-bold text-slate-900">Key Legal Considerations:</div>
+                      <div className="font-bold text-slate-900">Key Legal Points:</div>
                       <p className="text-slate-600">
-                        Distinguishing family joint family shares from self-acquired farm land protects against title fights.
+                        Distinguishing ancestral coparcenary shares from self-acquired farm land protects against title fights.
                       </p>
                     </div>
                   </div>
@@ -1200,10 +1200,10 @@ export default function MangaluruLocationClient({ faqs }: Props) {
                   <span>PROCEDURAL BLUEPRINT</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  6. Step-by-Step Will Filing in Karnataka
+                  6. Step-by-Step Will Registration in Karnataka
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Registering a Will in Mangaluru under the Karnataka Stamps and Filing Office requires a structured 5-step legal protocol:
+                  Registering a Will in Mangaluru under the Karnataka Stamps and Registration Department requires a structured 5-step legal process:
                 </p>
               </div>
 
@@ -1215,10 +1215,10 @@ export default function MangaluruLocationClient({ faqs }: Props) {
                   </div>
                   <div className="space-y-2 flex-1">
                     <h3 className="font-extrabold text-base text-slate-900">
-                      Asset Inventory &amp; Heir Apportionment
+                      Asset Inventory &amp; Beneficiary Apportionment
                     </h3>
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Compile a detailed schedule of all assets. Include MUDA sites, MCC home flats, family lands, bank accounts, Gulf NRI savings, demat holdings, and shop shares. Clearly determine heir proportions and appoint a dependable executor.
+                      Compile a detailed schedule of all assets. Include MUDA sites, MCC flats, ancestral lands, bank accounts, Gulf NRI savings, demat holdings, and shop shares. Clearly determine beneficiary proportions and appoint a dependable executor.
                     </p>
                   </div>
                 </div>
@@ -1248,7 +1248,7 @@ export default function MangaluruLocationClient({ faqs }: Props) {
                       Physical Signing &amp; Independent Witness Signing
                     </h3>
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Print the drafted Will on clean white A4 paper. The Will maker signs each page in the simultaneous presence of two independent adult witnesses who are not heirs under the paper, fulfilling Section 63 of the Indian Succession Act.
+                      Print the drafted Will on clean white A4 paper. The Will maker signs each page in front of two neutral adult witnesses who are not beneficiaries under the paper, fulfilling Section 63 of the Indian Succession Act.
                     </p>
                   </div>
                 </div>
@@ -1278,7 +1278,7 @@ export default function MangaluruLocationClient({ faqs }: Props) {
                       SRO Biometric Check &amp; Book III Archival
                     </h3>
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Attend the appointed SRO office with both witnesses carrying original Aadhaar cards. Complete biometric thumbprinting, web-camera photo capture, and official Book III archival. Receive the sealed filed Will deed.
+                      Attend the appointed SRO office with both witnesses carrying Aadhaar cards. Complete biometric thumbprinting, web-camera photo capture, and official Book III archival. Receive the sealed registered Will deed.
                     </p>
                   </div>
                 </div>
@@ -1293,11 +1293,11 @@ export default function MangaluruLocationClient({ faqs }: Props) {
                   <span>SPECIAL COMMISSION VISITS</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  7. Doorstep Will Filing for Senior Citizens
+                  7. Doorstep Will Registration for Seniors
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Mangaluru has a large demographic of senior retirees and elderly residents with overseas family members.
-                  Under <strong>Section 31 of the Filing Act, 1908</strong>, Will makers who are elderly, ill, or physically unable to visit a government office can request the SRO to attend their home or hospital room:
+                  Mangaluru has a large demographic of senior retirees and older residents with overseas family members.
+                  Under <strong>Section 31 of the Registration Act, 1908</strong>, Will makers who are older, ill, or physically unable to visit a government office can request the SRO to attend their home or hospital room:
                 </p>
               </div>
 
@@ -1308,7 +1308,7 @@ export default function MangaluruLocationClient({ faqs }: Props) {
                   </span>
                   <h3 className="font-bold text-sm text-slate-900">Medical Fitness</h3>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    Obtain a paper from a filed MBBS doctor signing that the Will maker is mentally sound but unable to travel.
+                    Obtain a certificate from a registered MBBS doctor signing that the Will maker is mentally sound but unable to travel.
                   </p>
                 </div>
 
@@ -1352,10 +1352,10 @@ export default function MangaluruLocationClient({ faqs }: Props) {
                   <span>INTERACTIVE VERIFICATION</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  8. Papers Checklist for Will Filing
+                  8. Papers Checklist for Will Registration
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Prepare these essential papers before booking your appointment at a Mangaluru SRO office. Click each item to track your filing readiness:
+                  Prepare these key papers before booking your appointment at a Mangaluru SRO office. Click each item to track your filing readiness:
                 </p>
               </div>
 
@@ -1423,7 +1423,7 @@ export default function MangaluruLocationClient({ faqs }: Props) {
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
                   Real estate in Mangaluru encompasses planned urban office layouts, coastal beach parcels, and multi-local NRI investments.
-                  Each asset category requires tailored legal drafting:
+                  Each property category requires tailored legal drafting:
                 </p>
               </div>
 
@@ -1448,7 +1448,7 @@ export default function MangaluruLocationClient({ faqs }: Props) {
                     Beachside &amp; Riverine Parcels
                   </h3>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                    Assets across Ullal, Panambur, and Netravati riverbanks require exact survey numbers, Bhoomi RTC records, and KCZMA coastal clearance citations to prevent future title court fights.
+                    Properties across Ullal, Panambur, and Netravati riverbanks require exact survey numbers, Bhoomi RTC records, and KCZMA coastal clearance citations to prevent future title court cases.
                   </p>
                 </div>
 
@@ -1460,7 +1460,7 @@ export default function MangaluruLocationClient({ faqs }: Props) {
                     Overseas Accounts &amp; Heritage Homes
                   </h3>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                    NRE/FCNR accounts, overseas remittances under FEMA, and family Bunt Guttu houses or Catholic family assets need clear Will trusts and explicit survivorship clauses.
+                    NRE/FCNR accounts, overseas remittances under FEMA, and ancestral Bunt Guttu houses or Catholic family properties need clear testamentary trusts and explicit survivorship clauses.
                   </p>
                 </div>
               </div>
@@ -1477,8 +1477,8 @@ export default function MangaluruLocationClient({ faqs }: Props) {
                   10. Official Stamp Duty &amp; Filing Fees: Mangaluru
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Unlike asset sale conveyance deeds which attract heavy ad-valorem stamp duties in Karnataka, Wills are 100 percent exempt from stamp duty across the state.
-                  Under the Karnataka Stamp Act, 1957, government fees for registering a Will are purely nominal:
+                  Unlike property sale conveyance deeds which attract heavy ad-valorem stamp duties in Karnataka, Wills are 100 percent exempt from stamp duty across the state.
+                  Under the Karnataka Stamp Act, 1957, government fees for registering a Will are small:
                 </p>
               </div>
 
@@ -1494,11 +1494,11 @@ export default function MangaluruLocationClient({ faqs }: Props) {
                   <tbody className="divide-y divide-slate-100 text-slate-700">
                     <tr>
                       <td className="p-4 font-semibold">Karnataka Stamp Duty on Will</td>
-                      <td className="p-4 text-emerald-700 font-bold">₹0 (Completely Exempt)</td>
+                      <td className="p-4 text-emerald-700 font-bold">₹0 (Fully Exempt)</td>
                       <td className="p-4">Government of Karnataka</td>
                     </tr>
                     <tr>
-                      <td className="p-4 font-semibold">SRO Filing Fee</td>
+                      <td className="p-4 font-semibold">SRO Registration Fee</td>
                       <td className="p-4 font-bold text-[#C65378]">₹200 (Flat Fee)</td>
                       <td className="p-4">Kaveri 2.0 Portal / SRO Account</td>
                     </tr>
@@ -1543,10 +1543,10 @@ export default function MangaluruLocationClient({ faqs }: Props) {
                       Online Will Drafting
                     </h3>
                     <div className="text-3xl font-black text-slate-900">
-                      ₹1,990
+                      ₹2,490
                     </div>
                     <p className="text-xs text-slate-600">
-                      Ideal for simple estates with bank deposits, mutual funds, and a single home apartment or site.
+                      Ideal for simple estates with bank deposits, mutual funds, and a single flat or site.
                     </p>
                     <ul className="space-y-2.5 text-xs text-slate-700 pt-3 border-t border-slate-100">
                       <li className="flex items-center gap-2">
@@ -1582,18 +1582,18 @@ export default function MangaluruLocationClient({ faqs }: Props) {
                       Full
                     </span>
                     <h3 className="font-extrabold text-xl text-slate-900">
-                      Lawyer Talk
+                      Lawyer Consult
                     </h3>
                     <div className="text-3xl font-black text-slate-900">
                       ₹4,990
                     </div>
                     <p className="text-xs text-slate-600">
-                      Senior estate lawyer review for MUDA sites, coastal land, Gulf NRI estate, and family business planning.
+                      Senior estate lawyer review for MUDA sites, coastal land, Gulf NRI succession, and family business planning.
                     </p>
                     <ul className="space-y-2.5 text-xs text-slate-700 pt-3 border-t border-slate-100">
                       <li className="flex items-center gap-2">
                         <Check className="w-4 h-4 text-emerald-600 shrink-0" />
-                        <span>Everything in Standard</span>
+                        <span>All of it in Standard</span>
                       </li>
                       <li className="flex items-center gap-2">
                         <Check className="w-4 h-4 text-emerald-600 shrink-0" />
@@ -1624,7 +1624,7 @@ export default function MangaluruLocationClient({ faqs }: Props) {
                       Doorstep SRO
                     </span>
                     <h3 className="font-extrabold text-xl text-slate-900">
-                      Complete SRO Filing
+                      Complete SRO Registration
                     </h3>
                     <div className="text-3xl font-black text-slate-900">
                       ₹9,990
@@ -1643,11 +1643,11 @@ export default function MangaluruLocationClient({ faqs }: Props) {
                       </li>
                       <li className="flex items-center gap-2">
                         <Check className="w-4 h-4 text-emerald-600 shrink-0" />
-                        <span>Section 31 home visit coordination</span>
+                        <span>Section 31 home visit support</span>
                       </li>
                       <li className="flex items-center gap-2">
                         <Check className="w-4 h-4 text-emerald-600 shrink-0" />
-                        <span>Collection of filed Book III deed</span>
+                        <span>Collection of registered Book III deed</span>
                       </li>
                     </ul>
                   </div>
@@ -1666,13 +1666,13 @@ export default function MangaluruLocationClient({ faqs }: Props) {
               <div className="space-y-2">
                 <div className="flex items-center gap-2 text-xs font-black uppercase tracking-wider text-[#C65378]">
                   <HelpCircle className="w-4 h-4 text-[#C65378]" />
-                  <span>FREQUENTLY ASKED QUESTIONS</span>
+                  <span>OFTEN ASKED QUESTIONS</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
                   12. Frequently Asked Questions: Mangaluru Wills
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Accurate answers to practical legal questions regarding drafting, registering, and probating a Will in Mangaluru:
+                  Accurate answers to practical legal questions about drafting, registering, and probating a Will in Mangaluru:
                 </p>
               </div>
 
@@ -1716,7 +1716,7 @@ export default function MangaluruLocationClient({ faqs }: Props) {
                   13. Legal References &amp; Karnataka Kaveri 2.0
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Our estate planning practices strictly adhere to Indian succession statutes and Karnataka office frameworks:
+                  Our estate planning practices strictly adhere to Indian succession statutes and Karnataka rules:
                 </p>
               </div>
 
@@ -1726,16 +1726,16 @@ export default function MangaluruLocationClient({ faqs }: Props) {
                     Indian Succession Act 1925
                   </span>
                   <p className="text-xs text-slate-600">
-                    Sections 59, 63, 67, and Section 213 read with Section 57 (Probate Area).
+                    Sections 59, 63, and 67. Section 213, the old probate rule, was removed in December 2025.
                   </p>
                 </div>
 
                 <div className="bg-white rounded-2xl border border-slate-200/80 p-5 space-y-1.5 shadow-xs">
                   <span className="font-bold text-xs text-slate-900 block">
-                    Filing Act 1908
+                    Registration Act 1908
                   </span>
                   <p className="text-xs text-slate-600">
-                    Section 18(e) (A Choice Filing) and Section 31 (Doorstep Commission Visits).
+                    Section 18(e) (Optional Filing) and Section 31 (Doorstep Commission Visits).
                   </p>
                 </div>
 
@@ -1753,7 +1753,7 @@ export default function MangaluruLocationClient({ faqs }: Props) {
                     Karnataka High Court Precedents
                   </span>
                   <p className="text-xs text-slate-600">
-                    Judicial rulings establishing probate exemption for non-presidency Karnataka cities.
+                    Judicial rulings establishing probate exemption for Karnataka cities.
                   </p>
                 </div>
               </div>
@@ -1762,11 +1762,11 @@ export default function MangaluruLocationClient({ faqs }: Props) {
             {/* BOTTOM CONVERSION CTA BANNER */}
             <section className="rounded-3xl bg-gradient-to-br from-[#172228] to-[#212F35] text-white p-8 sm:p-12 text-center space-y-5 shadow-xl">
               <h3 className="text-2xl sm:text-3xl md:text-4xl font-extrabold text-white">
-                Protect Your Mangaluru Assets &amp; Family Today
+                Protect Your Mangaluru Properties &amp; Family Today
               </h3>
               <p className="text-sm sm:text-base text-slate-200 max-w-2xl mx-auto leading-relaxed">
-                Ensure your MUDA sites, coastal family homes, and financial investments transition seamlessly to your loved ones.
-                Draft a legally valid Will online or consult our experienced Karnataka estate lawyers today.
+                Ensure your MUDA sites, coastal family homes, and financial investments transition smoothly to your loved ones.
+                Draft a valid Will online or consult our experienced Karnataka estate lawyers today.
               </p>
               <div className="pt-3 flex flex-col sm:flex-row items-center justify-center gap-4">
                 <Link
@@ -1780,7 +1780,7 @@ export default function MangaluruLocationClient({ faqs }: Props) {
                   href="/contact"
                   className="w-full sm:w-auto px-6 py-3.5 rounded-full bg-white/10 text-white font-bold text-sm sm:text-base hover:bg-white/20 transition-all border border-white/20"
                 >
-                  Book Lawyer Talk
+                  Book Lawyer Consult
                 </Link>
               </div>
             </section>
@@ -1846,7 +1846,7 @@ export default function MangaluruLocationClient({ faqs }: Props) {
           >
             <div className="flex items-center justify-between pb-3 border-b border-slate-200">
               <span className="font-bold text-sm text-slate-900">
-                Visual Guide: Will Drafting in Mangaluru &amp; Coastal Estate Estate
+                Visual Guide: Will Drafting in Mangaluru &amp; Coastal Estate Succession
               </span>
               <button
                 onClick={() => setShowHighResModal(false)}

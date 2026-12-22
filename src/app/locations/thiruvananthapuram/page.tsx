@@ -77,11 +77,11 @@ export const metadata: Metadata = {
 const THIRUVANANTHAPURAM_FAQS = [
   {
     q: "Is Will registration required by law in Thiruvananthapuram?",
-    a: "No. Under Section 18(e) of the Registration Act, 1908, filing a Will at the SRO is optional in Kerala. A Will written on plain white paper is valid if you sign it in front of two witnesses. Still, recording your Will at a Trivandrum SRO stores it in safe Book III state records. This stops family fights, blocks fake claims, and speeds up title transfers at the TMC and local Village Offices.",
+    a: "No. Under Section 18(e) of the Registration Act, 1908, registering a Will at the SRO is optional in Kerala. A Will written on plain white paper is valid if you sign it in front of two witnesses. Still, recording your Will at a Trivandrum SRO stores it in safe Book III state records. This stops family disputes, blocks fake claims, and speeds up title transfers at the TMC and local Village Offices.",
   },
   {
     q: "Is court probate needed for a Will in Thiruvananthapuram?",
-    a: "No. Under Section 213 and Section 57 of the Indian Succession Act, 1925, court probate is needed only in Mumbai, Kolkata, and Chennai. Trivandrum falls under the Kerala High Court, where probate is not required for Hindu, Christian, Sikh, Jain, or Buddhist Wills. Heirs can update bank accounts and land titles directly without a slow court case.",
+    a: "No. Probate is no longer mandatory anywhere in India. The Repealing and Amending Act, 2025 removed Section 213, the old rule for Mumbai, Kolkata, and Chennai. Trivandrum falls under the Kerala High Court, where probate is not required for Hindu, Christian, Sikh, Jain, or Buddhist Wills. Heirs can update bank accounts and land titles directly without a slow court case.",
   },
   {
     q: "How do Technopark IT staff plan for stock options and digital assets?",
@@ -142,7 +142,7 @@ export default function ThiruvananthapuramLocationPage() {
         url: canonicalUrl,
         name: "Will Drafting in Thiruvananthapuram: Online Will Guide",
         description:
-          "Draft a legally binding Will in Thiruvananthapuram. Expert guidance on PEARLS portal signing, Technopark IT assets, and family wealth.",
+          "Draft a legally binding Will in Thiruvananthapuram. Expert guidance on PEARLS portal registration, Technopark IT assets, and family wealth.",
         isPartOf: {
           "@type": "WebSite",
           "@id": "https://www.willdrafting.in/#website",
@@ -189,7 +189,7 @@ export default function ThiruvananthapuramLocationPage() {
         "@id": `${canonicalUrl}#legalservice`,
         name: "WillDrafting Thiruvananthapuram - Legal Estate Planning & PEARLS Registration",
         description:
-          "Professional Will drafting, lawyer check, Kerala PEARLS signing, Technopark digital asset planning, and doorstep signing.",
+          "Professional Will drafting, lawyer check, Kerala PEARLS registration, Technopark digital asset planning, and doorstep signing.",
         url: canonicalUrl,
         image: imageUrl,
         telephone: "+91-8700343611",
@@ -223,14 +223,14 @@ export default function ThiruvananthapuramLocationPage() {
           { "@type": "City", name: "Attingal" },
           { "@type": "City", name: "Nedumangad" },
         ],
-        priceRange: "₹1,990 - ₹9,990",
+        priceRange: "₹2,490 - ₹9,990",
         hasOfferCatalog: {
           "@type": "OfferCatalog",
           name: "Thiruvananthapuram Will Drafting & Registration Services",
           itemListElement: [
             {
               "@type": "Offer",
-              price: "1990",
+              price: "2490",
               priceCurrency: "INR",
               itemOffered: {
                 "@type": "Service",
@@ -270,7 +270,7 @@ export default function ThiruvananthapuramLocationPage() {
             "@type": "HowToStep",
             position: 1,
             name: "Catalog Assets, Tech Portfolios & Heirs",
-            text: "List your Thiruvananthapuram assets including TMC flats, land plots, Technopark stock equity, demat accounts, and bank deposits. Name heirs and a trusted executor.",
+            text: "List your Thiruvananthapuram properties including TMC flats, land plots, Technopark stock equity, demat accounts, and bank deposits. Name beneficiaries and a trusted executor.",
           },
           {
             "@type": "HowToStep",
@@ -288,7 +288,7 @@ export default function ThiruvananthapuramLocationPage() {
             "@type": "HowToStep",
             position: 4,
             name: "Book PEARLS Token Online",
-            text: "Generate an online signing token on the Kerala Filing PEARLS portal (keralasigning.gov.in) for your local SRO and pay the nominal ₹1,000 fee via e-Challan.",
+            text: "Generate an online registration token on the Kerala Registration PEARLS portal (keralaregistration.gov.in) for your local SRO and pay the nominal ₹1,000 fee via e-Challan.",
           },
           {
             "@type": "HowToStep",

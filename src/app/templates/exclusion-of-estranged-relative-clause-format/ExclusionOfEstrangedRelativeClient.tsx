@@ -71,7 +71,7 @@ const FAQS = [
   },
   {
     q: "Do I need a doctor sound mind certificate when excluding a legal heir?",
-    a: "Yes, a same-day doctor sound mind note helps whenever a close heir is left out. It proves you knew your family, your assets, and your choice on signing day. This blocks later claims of memory loss or pressure.",
+    a: "Yes, a same-day doctor's fitness certificate helps whenever a close heir is left out. It proves you knew your family, your assets, and your choice on signing day. This blocks later claims of memory loss or pressure.",
   },
   {
     q: "Should I write harsh details of abuse inside the Will clause itself?",
@@ -332,7 +332,7 @@ Place: [City, State]                         [Dr. Full Name & Medical Council Re
               className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-full bg-white text-[#172228] hover:bg-slate-100 font-extrabold text-sm sm:text-base transition-transform hover:-translate-y-0.5 shadow-md cursor-pointer"
             >
               <Sparkles className="w-4 h-4 text-[#C65378]" />
-              <span>Draft Fight-Proof Will</span>
+              <span>Draft Dispute-Proof Will</span>
             </button>
           </div>
         </div>
@@ -528,7 +528,7 @@ Place: [City, State]                         [Dr. Full Name & Medical Council Re
                 </div>
                 <p>
                   A strong Will solves both traps at once. It names the estranged relative, states calm true facts, gives
-                  all leftover items to your chosen heir, and adds a doctor sound mind note.
+                  all leftover items to your chosen heir, and adds a doctor&apos;s fitness certificate.
                 </p>
               </div>
             </section>
@@ -1194,7 +1194,7 @@ Place: [City, State]                         [Dr. Full Name & Medical Council Re
                 <span>DUAL PROTECTION: SELF-SERVE WILL &amp; LITIGATION AUDIT</span>
               </div>
               <h3 className="text-lg sm:text-xl font-extrabold">
-                Draft a Fight-Proof Will or Get a High Court Litigation Audit
+                Draft a Dispute-Proof Will or Get a High Court Litigation Audit
               </h3>
               <p className="text-xs sm:text-sm text-slate-300 max-w-2xl leading-relaxed">
                 Start your customized Will online with lawyer review or test your Will against contested probate traps
@@ -1502,7 +1502,7 @@ Place: [City, State]                         [Dr. Full Name & Medical Council Re
                   <span>PREVENT PROBATE COURT CHALLENGES</span>
                 </div>
                 <h3 className="text-lg sm:text-xl font-extrabold text-white leading-snug">
-                  Draft a Fight-Proof Will for Your Family
+                  Draft a Dispute-Proof Will for Your Family
                 </h3>
                 <p className="text-xs text-white/80 leading-relaxed">
                   Build a lawyer-checked Will with clear exclusion clauses and a complete residuary gift in 15 minutes.
@@ -1576,7 +1576,7 @@ Place: [City, State]                         [Dr. Full Name & Medical Council Re
                   </li>
                   <li className="flex items-start gap-1.5">
                     <Check className="w-3.5 h-3.5 text-emerald-600 shrink-0 mt-0.5" />
-                    <span>SRO Filing &amp; Video Proof</span>
+                    <span>SRO Registration &amp; Video Proof</span>
                   </li>
                 </ul>
               </div>

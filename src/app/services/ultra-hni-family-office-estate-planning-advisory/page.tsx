@@ -2,6 +2,7 @@ import React from "react";
 import type { Metadata } from "next";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
+import ServiceEnquiry from "@/components/ServiceEnquiry";
 import UltraHniFamilyOfficeClient from "./UltraHniFamilyOfficeClient";
 
 // Screaming Frog SEO Rules: Title strictly 50-60 chars, Meta Description strictly 140-155 chars, 0 em-dashes
@@ -205,7 +206,7 @@ export default function UltraHniFamilyOfficePage() {
             name: "What is the difference between a simple Will and an institutional Private Family Trust for an ultra-HNI?",
             acceptedAnswer: {
               "@type": "Answer",
-              text: "A simple Will only takes effect after death and requires court probate in presidency towns like Mumbai, Kolkata, and Chennai. A Private Family Trust operates during the founder's lifetime. It provides immediate asset ring-fencing against creditors, avoids court probate delays, maintains complete confidentiality, and allows structured distributions to multiple generations.",
+              text: "A simple Will only takes effect after death. Heirs may also seek court probate if it is disputed. A Private Family Trust operates during the founder's lifetime. It provides immediate asset ring-fencing against creditors, avoids court probate delays, maintains complete confidentiality, and allows structured distributions to multiple generations.",
             },
           },
           {
@@ -278,6 +279,7 @@ export default function UltraHniFamilyOfficePage() {
       <div className="min-h-screen bg-[#FAF7F0] text-[#172228] antialiased">
         <Navbar />
         <UltraHniFamilyOfficeClient />
+        <ServiceEnquiry topic="family office planning" />
         <Footer />
       </div>
     </>

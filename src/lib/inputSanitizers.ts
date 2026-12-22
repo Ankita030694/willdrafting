@@ -20,7 +20,7 @@ export function sanitizeAadhaar(value: string): string {
   return digitsOnly(value, 12);
 }
 
-/** Aadhaar formatted as "XXXX XXXX XXXX" (partial input supported). */
+/** Aadhaar formatted as "XXXX XXXX" (partial input supported). */
 export function formatAadhaar(value: string): string {
   const d = sanitizeAadhaar(value);
   return d.replace(/(\d{4})(?=\d)/g, "$1 ").trim();

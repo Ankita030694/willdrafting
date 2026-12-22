@@ -181,7 +181,7 @@ export default function DelhiDistrictCourtProbateSuccessionFeeCalculatorPage() {
             name: "Is probate of a Will legally mandatory in Delhi?",
             acceptedAnswer: {
               "@type": "Answer",
-              text: "No. Under Sections 57 and 213 of the Indian Succession Act, 1925, probate is not mandatory in Delhi for Wills made by Hindus, Sikhs, Jains, or Buddhists for Delhi properties. The Supreme Court in Kanta Yadav v. Om Prakash Yadav confirmed this rule. However, heirs often seek probate voluntarily if a bank, society, or buyer asks for court proof.",
+              text: "No. Probate is not mandatory in Delhi. The Supreme Court in Kanta Yadav v. Om Prakash Yadav confirmed this. Since December 2025, probate is optional across India. However, heirs often seek probate voluntarily if a bank, society, or buyer asks for court proof.",
             },
           },
           {

@@ -76,15 +76,15 @@ const SIKKIM_FAQS = [
   },
   {
     q: "What is Revenue Order No. 1 of 1917 and how does it restrict Will bequests in Sikkim?",
-    a: "Revenue Order No. 1 of 1917 is a historic, constitutionally protected regulation in Sikkim (under Article 371F) that strictly prohibits the alienation, mortgage, or transfer of Bhutia-Lepcha ancestral and agricultural land to non-Bhutia-Lepcha individuals. A testator cannot circumvent Revenue Order No. 1 by bequeathing protected Bhutia-Lepcha land to a non-BL person through a Will; any such bequest is void ab initio.",
+    a: "Revenue Order No. 1 of 1917 is a historic, constitutionally protected regulation in Sikkim (under Article 371F) that strictly prohibits the alienation, mortgage, or transfer of Bhutia-Lepcha ancestral and agricultural land to non-Bhutia-Lepcha people. A testator cannot circumvent Revenue Order No. 1 by bequeathing protected Bhutia-Lepcha land to a non-BL person through a Will; any such bequest is void ab initio.",
   },
   {
     q: "How does Article 371F of the Constitution of India protect succession laws in Sikkim?",
-    a: "Article 371F(k) of the Constitution of India guarantees that all pre-merger laws in force in Sikkim prior to 1975 continue in full force until explicitly amended or repealed by the Sikkim State Legislature. This protects Sikkim's unique land tenure regulations, local residential property protections, and community-specific customary succession practices from being diluted by generalized central enactments.",
+    a: "Article 371F(k) of the Constitution of India guarantees that all pre-merger laws in force in Sikkim before 1975 continue in full force until explicitly amended or repealed by the Sikkim State Legislature. This protects Sikkim's unique land tenure regulations, local residential property protections, and community-specific customary succession practices from being diluted by generalized central enactments.",
   },
   {
     q: "Is court probate mandatory for a Will executed in Sikkim?",
-    a: "No. Under Section 213 read with Section 57 of the Indian Succession Act, 1925, court probate is compulsory only for Wills executed within or concerning immovable properties located inside the historical presidency towns of Mumbai, Kolkata, and Chennai. Sikkim lies completely outside these presidency town jurisdictions, meaning probate is optional and beneficiaries can effectuate title mutations directly.",
+    a: "No. Probate is no longer mandatory anywhere in India. The Repealing and Amending Act, 2025 removed Section 213, the old rule for Mumbai, Kolkata, and Chennai. Beneficiaries can effectuate title mutations directly.",
   },
   {
     q: "What property can an individual in Sikkim freely bequeath through a Will?",
@@ -95,8 +95,8 @@ const SIKKIM_FAQS = [
     a: "Wills are 100% exempt from ad-valorem stamp duty across Sikkim. You can execute your Will on standard white A4 paper without purchasing non-judicial stamp paper. At Sikkim Sub-Registrar Offices (DC Office registry desks), you only pay a nominal flat registration fee of ₹100 to ₹200 under Book III plus nominal computer scanning charges.",
   },
   {
-    q: "Can senior citizens in Sikkim register a Will from home under Section 31?",
-    a: "Yes. Under Section 31 of the Registration Act, 1908, elderly citizens, bedridden individuals, or persons with medical mobility restrictions across Sikkim's hilly terrain can request a home visit. Upon submitting a certified medical fitness certificate, the Sub-Registrar attends your residence in Gangtok, Namchi, or surrounding areas with portable biometric equipment.",
+    q: "Can seniors in Sikkim register a Will from home under Section 31?",
+    a: "Yes. Under Section 31 of the Registration Act, 1908, older people, bedridden people, or persons with medical mobility restrictions across Sikkim's hilly terrain can request a home visit. Upon submitting a certified medical fitness certificate, the Sub-Registrar attends your home in Gangtok, Namchi, or surrounding areas with portable biometric equipment.",
   },
   {
     q: "How does a registered Will help with Gangtok Municipal Corporation (GMC) mutation?",
@@ -104,11 +104,11 @@ const SIKKIM_FAQS = [
   },
   {
     q: "Who can serve as valid attesting witnesses for a Sikkim Will?",
-    a: "Any two adult individuals of sound mind holding valid Aadhaar cards, Voter IDs, or Sikkim Certificates of Identification (COI) can act as witnesses. Under Section 67 of the Indian Succession Act, witnesses must not be beneficiaries receiving any property or bequest under the Will.",
+    a: "Any two adult people of sound mind holding valid Aadhaar cards, Voter IDs, or Sikkim Certificates of Identification (COI) can act as witnesses. Under Section 67 of the Indian Succession Act, witnesses must not be beneficiaries receiving any property or bequest under the Will.",
   },
   {
     q: "Can Sikkimese residents working outside Sikkim or NRIs make a Will for local properties?",
-    a: "Yes. Many Sikkimese professionals living in Delhi, Bengaluru, Kolkata, or abroad own properties in Gangtok and surrounding districts. You can draft a customized Will online, execute it before two witnesses where you reside, and complete formal Book III registration before a Sikkim Sub-Registrar during your visit to the state.",
+    a: "Yes. Many Sikkimese professionals living in Delhi, Bengaluru, Kolkata, or abroad own properties in Gangtok and surrounding districts. You can draft a custom Will online, execute it before two witnesses where you reside, and complete formal Book III registration before a Sikkim Sub-Registrar during your visit to the state.",
   },
 ];
 
@@ -137,7 +137,7 @@ export default function SikkimLocationPage() {
         url: canonicalUrl,
         name: "Will Drafting in Sikkim: Online Will & Land Law Guide",
         description:
-          "Draft a valid Will in Sikkim. Guidance on Revenue Order No. 1 land protections, Bhutia-Lepcha customary estate, and SRO filing in.",
+          "Draft a valid Will in Sikkim. Guidance on Revenue Order No. 1 land protections, Bhutia-Lepcha customary succession, and SRO registration in.",
         isPartOf: {
           "@type": "WebSite",
           "@id": "https://www.willdrafting.in/#website",
@@ -184,7 +184,7 @@ export default function SikkimLocationPage() {
         "@id": `${canonicalUrl}#legalservice`,
         name: "WillDrafting Sikkim - Estate Planning & SRO Registration",
         description:
-          "Professional Will drafting, lawyer check, Revenue Order No. 1 land protection compliance, and SRO filing support across.",
+          "Expert Will drafting, lawyer check, Revenue Order No. 1 land protection compliance, and SRO registration support across.",
         url: canonicalUrl,
         image: imageUrl,
         email: "hello@willdrafting.in",
@@ -207,14 +207,14 @@ export default function SikkimLocationPage() {
           { "@type": "City", name: "Ravangla" },
           { "@type": "City", name: "Pelling" },
         ],
-        priceRange: "₹1,990 - ₹9,990",
+        priceRange: "₹2,490 - ₹9,990",
         hasOfferCatalog: {
           "@type": "OfferCatalog",
           name: "Sikkim Will Drafting & Registration Services",
           itemListElement: [
             {
               "@type": "Offer",
-              price: "1990",
+              price: "2490",
               priceCurrency: "INR",
               itemOffered: {
                 "@type": "Service",
@@ -254,13 +254,13 @@ export default function SikkimLocationPage() {
             "@type": "HowToStep",
             position: 1,
             name: "Compile Asset Inventory and Check Land Category",
-            text: "List your home flats, shop assets, bank deposits, and verify whether any farm land falls under Revenue Order No. 1 Bhutia-Lepcha protections.",
+            text: "List your flats, commercial properties, bank deposits, and verify whether any farm land falls under Revenue Order No. 1 Bhutia-Lepcha protections.",
           },
           {
             "@type": "HowToStep",
             position: 2,
             name: "Draft Customized Legal Clauses",
-            text: "Draft your Will incorporating clear heir allocations, survivorship clauses, executor appointment, and compliance with Article 371F rules.",
+            text: "Draft your Will incorporating clear beneficiary allocations, survivorship clauses, executor appointment, and compliance with Article 371F rules.",
           },
           {
             "@type": "HowToStep",
@@ -278,7 +278,7 @@ export default function SikkimLocationPage() {
             "@type": "HowToStep",
             position: 5,
             name: "Complete Biometrics at Sikkim SRO",
-            text: "Visit the SRO office with both witnesses for verbal witness signing, photo capture, and biometric thumbprinting to complete Book III filing.",
+            text: "Visit the SRO office with both witnesses for verbal attestation, photo capture, and biometric thumbprinting to complete Book III filing.",
           },
         ],
       },

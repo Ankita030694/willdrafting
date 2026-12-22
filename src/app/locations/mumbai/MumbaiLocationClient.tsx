@@ -121,12 +121,12 @@ const INITIAL_CHECKLIST = [
   {
     id: "item-3",
     label: "Two Independent Adult Witnesses with Aadhaar",
-    detail: "Both witnesses must carry original photo IDs and must not be heirs receiving bequests in the Will.",
+    detail: "Both witnesses must carry original photo IDs and must not be beneficiaries receiving bequests in the Will.",
     checked: true,
   },
   {
     id: "item-4",
-    label: "Doctor's Mental Fitness Paper (For Seniors)",
+    label: "Doctor's Mental Fitness Certificate (For Seniors)",
     detail: "Issued by an MBBS practitioner. Attests to sound mental capacity and shields the estate against incapacity claims.",
     checked: false,
   },
@@ -138,8 +138,8 @@ const INITIAL_CHECKLIST = [
   },
   {
     id: "item-6",
-    label: "CHS Share Paper & Filed Sale Pact",
-    detail: "Paper copies verifying housing society filing, flat number, CTS number, and building share numbers.",
+    label: "CHS Share Certificate & Registered Sale Agreement",
+    detail: "Document copies verifying housing society registration, flat number, CTS number, and building share numbers.",
     checked: false,
   },
   {
@@ -241,8 +241,8 @@ export default function MumbaiLocationClient({ faqs }: Props) {
               </h1>
 
               <p className="text-base sm:text-lg text-slate-200 leading-relaxed font-normal max-w-2xl">
-                Draft a legally valid Will for your Mumbai cooperative housing society flats, shop spaces, and demat investments.
-                Get senior lawyer drafting, IGR Maharashtra e-Stepin filing guidance, and Bombay High Court probate advisory across Mumbai and MMR.
+                Draft a legally valid Will for your Mumbai cooperative housing society flats, commercial spaces, and demat investments.
+                Get senior lawyer drafting, IGR Maharashtra e-Stepin registration guidance, and Bombay High Court probate advisory across Mumbai and MMR.
               </p>
 
               <div className="pt-2 flex flex-col sm:flex-row items-stretch sm:items-center gap-4">
@@ -327,7 +327,7 @@ export default function MumbaiLocationClient({ faqs }: Props) {
             {/* Stat 3 */}
             <div className="bg-white/70 sm:bg-transparent rounded-xl sm:rounded-none p-2.5 sm:p-3 border border-[#172228]/10 sm:border-0 md:border-l md:border-[#172228]/10 shadow-2xs sm:shadow-none flex flex-col items-center justify-center">
               <span className="block text-sm min-[390px]:text-base sm:text-xl lg:text-2xl font-extrabold text-[#172228] tracking-tight leading-tight whitespace-nowrap">
-                Section 213
+                Probate Now Optional
               </span>
               <span className="text-[9px] min-[390px]:text-[10px] sm:text-xs font-bold uppercase tracking-wider text-[#55636D] mt-1 leading-tight">
                 Bombay HC Probate Advisory
@@ -472,10 +472,10 @@ export default function MumbaiLocationClient({ faqs }: Props) {
                   <div className="p-4 rounded-2xl bg-slate-50/70 border border-slate-100 space-y-1.5">
                     <div className="flex items-center gap-2 font-bold text-sm text-slate-900">
                       <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0" />
-                      <span>A Choice Filing</span>
+                      <span>Optional Registration</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Will filing is a choice in Mumbai under Section 18(e) of the Filing Act, 1908. A Will on plain paper is valid if signed before two independent witnesses.
+                      Will registration is optional in Mumbai under Section 18(e) of the Registration Act, 1908. A Will on plain paper is valid if signed before two independent witnesses.
                     </p>
                   </div>
 
@@ -485,7 +485,7 @@ export default function MumbaiLocationClient({ faqs }: Props) {
                       <span>Bombay HC Probate Context</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Under Section 213 of the Indian Succession Act, probate guidance is vital in Mumbai. It is required when a Will is contested or when societies and banks demand court certification.
+                      Probate is no longer mandatory in Mumbai. Parliament removed Section 213 in December 2025. Probate still helps when a Will is contested, or when a society or bank asks for a court order.
                     </p>
                   </div>
 
@@ -505,7 +505,7 @@ export default function MumbaiLocationClient({ faqs }: Props) {
                       <span>Smooth CHS Flat Transfer</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Most Mumbai homes are cooperative society flats. A filed Will directs the society to transfer share papers smoothly and prevents fights between nominees and legal heirs.
+                      Most Mumbai homes are cooperative society flats. A registered Will directs the society to transfer share certificates smoothly and prevents disputes between nominees and legal heirs.
                     </p>
                   </div>
                 </div>
@@ -523,13 +523,13 @@ export default function MumbaiLocationClient({ faqs }: Props) {
                   1. Legal Framework for Will Drafting in Mumbai
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Writing a Will in Mumbai is governed by the <strong>Indian Succession Act, 1925</strong> and the <strong>Filing Act, 1908</strong>.
+                  Writing a Will in Mumbai is governed by the <strong>Indian Succession Act, 1925</strong> and the <strong>Registration Act, 1908</strong>.
                   Any adult of sound mind who has reached 18 years can make a Will to distribute their assets.
                 </p>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
                   Mumbai families often hold unique assets.
-                  These include cooperative housing society flats, shop offices in BKC, mutual funds, and demat folios.
-                  A clearly drafted Will protects your loved ones from bitter asset fights.
+                  These include cooperative housing society flats, commercial offices in BKC, mutual funds, and demat folios.
+                  A clearly drafted Will protects your loved ones from bitter property disputes.
                 </p>
               </div>
 
@@ -570,7 +570,7 @@ export default function MumbaiLocationClient({ faqs }: Props) {
                   </span>
                   <h3 className="font-bold text-sm text-slate-900">Independent</h3>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    Witnesses must not receive any gift or asset under the Will (Section 67).
+                    Witnesses must not receive any gift or property under the Will (Section 67).
                   </p>
                 </div>
               </div>
@@ -584,15 +584,15 @@ export default function MumbaiLocationClient({ faqs }: Props) {
                   <span>REGISTRATION STATUS</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  2. Is Will Filing Needed in Mumbai?
+                  2. Is Will Registration Compulsory in Mumbai?
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Under Section 18(e) of the Filing Act, 1908, registering a Will is <strong>a choice</strong>.
-                  An plain Will on plain white paper is legally valid in Indian courts if properly attested.
+                  Under Section 18(e) of the Registration Act, 1908, registering a Will is <strong>optional</strong>.
+                  An unregistered Will on plain white paper is legally valid in Indian courts if properly attested.
                 </p>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
                   However, registering your Will at a Mumbai SRO office offers great legal benefits.
-                  Here is how filed Wills compare against plain papers:
+                  Here is how registered Wills compare against unregistered papers:
                 </p>
               </div>
 
@@ -601,9 +601,9 @@ export default function MumbaiLocationClient({ faqs }: Props) {
                 <table className="w-full text-left border-collapse text-xs sm:text-sm">
                   <thead>
                     <tr className="bg-slate-100/80 border-b border-slate-200 text-slate-800">
-                      <th className="p-4 font-bold">Estate Factor</th>
-                      <th className="p-4 font-bold text-rose-900 bg-rose-50/60">Filed Will (Mumbai SRO)</th>
-                      <th className="p-4 font-bold text-slate-800 bg-slate-50/60">Plain Will (Plain Paper)</th>
+                      <th className="p-4 font-bold">Succession Factor</th>
+                      <th className="p-4 font-bold text-rose-900 bg-rose-50/60">Registered Will (Mumbai SRO)</th>
+                      <th className="p-4 font-bold text-slate-800 bg-slate-50/60">Unregistered Will (Plain Paper)</th>
                     </tr>
                   </thead>
                   <tbody className="divide-y divide-slate-100 text-slate-700">
@@ -620,16 +620,16 @@ export default function MumbaiLocationClient({ faqs }: Props) {
                     <tr>
                       <td className="p-4 font-semibold">Cooperative Society Transfer</td>
                       <td className="p-4 bg-rose-50/20">Enables rapid share transfer with certified SRO copy</td>
-                      <td className="p-4 bg-slate-50/20">Society committees often demand indemnity bonds or court estate orders</td>
+                      <td className="p-4 bg-slate-50/20">Society committees often demand indemnity bonds or court succession orders</td>
                     </tr>
                     <tr>
                       <td className="p-4 font-semibold">Judicial Proof Value</td>
                       <td className="p-4 bg-rose-50/20">Legal presumption of genuine signing under Section 60</td>
-                      <td className="p-4 bg-slate-50/20">Heirs must formally set up sound mind from the start</td>
+                      <td className="p-4 bg-slate-50/20">Heirs must formally establish sound mind from the start</td>
                     </tr>
                     <tr>
                       <td className="p-4 font-semibold">Official Maharashtra Fee</td>
-                      <td className="p-4 bg-rose-50/20 font-bold text-[#C65378]">Flat ₹100 legal filing fee</td>
+                      <td className="p-4 bg-rose-50/20 font-bold text-[#C65378]">Flat ₹100 legal registration fee</td>
                       <td className="p-4 bg-slate-50/20 font-bold text-slate-700">₹0 cost</td>
                     </tr>
                   </tbody>
@@ -645,16 +645,16 @@ export default function MumbaiLocationClient({ faqs }: Props) {
                   <span>HIGH COURT JURISDICTION</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  3. Bombay High Court Probate Rules: Section 213
+                  3. Bombay High Court Probate Rules: Now Optional Across India
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
                   Probate is an official court order certifying that a Will is genuine.
                   It grants the executor legal power to manage and distribute the estate.
                 </p>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Under Section 213 read with Section 57 of the Indian Succession Act, 1925, probate rules historically applied to certain Wills in Mumbai.
-                  This included Wills made in South Mumbai or covering asset situated there.
-                  Muslim Wills are governed by Muslim personal law and do not require probate under Section 213.
+                  Until December 2025, Section 213 of the Indian Succession Act made probate compulsory for most Wills in Mumbai.
+                  This included Wills made in South Mumbai or covering property situated there.
+                  The Repealing and Amending Act, 2025 removed that rule, so probate is now optional. If the person died before 20 December 2025, ask a lawyer first, as the old rule may still matter.
                 </p>
               </div>
 
@@ -667,11 +667,11 @@ export default function MumbaiLocationClient({ faqs }: Props) {
                     Understanding Key Legal Distinctions
                   </h3>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                    Signing a Will means signing and signing the paper. Filing records it with the state SRO. In contrast, probate is a decree from the High Court or District Judge that binds the whole world.
+                    Signing a Will means signing and attesting the paper. Registration records it with the state SRO. In contrast, probate is a decree from the High Court or District Judge that binds the whole world.
                   </p>
                   <div className="pt-2 text-xs text-slate-500 flex items-center gap-1.5">
                     <Check className="w-3.5 h-3.5 text-emerald-600" />
-                    <span>Letters of Care apply when no executor is named</span>
+                    <span>Letters of Administration apply when no executor is named</span>
                   </div>
                 </div>
 
@@ -680,14 +680,14 @@ export default function MumbaiLocationClient({ faqs }: Props) {
                     Practical Practice in Mumbai
                   </span>
                   <h3 className="font-bold text-base text-slate-900">
-                    When is Probate Necessary in Mumbai Today?
+                    When Does Probate Still Help in Mumbai?
                   </h3>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                    Filing a probate petition before the Bombay High Court or City Civil Court is vital when heirs contest a Will. It is also needed when selling high-value assets or when banks and housing societies require court clearance.
+                    Filing a probate petition before the Bombay High Court or City Civil Court is vital when heirs contest a Will. It can also help when selling high-value assets, or when a bank or housing society asks for a court order.
                   </p>
                   <div className="pt-2 text-xs text-slate-500 flex items-center gap-1.5">
                     <AlertTriangle className="w-3.5 h-3.5 text-[#C65378]" />
-                    <span>Case-specific facts determine whether probate is required</span>
+                    <span>Case-specific facts decide whether probate is worth it</span>
                   </div>
                 </div>
               </div>
@@ -696,7 +696,7 @@ export default function MumbaiLocationClient({ faqs }: Props) {
               <div className="p-5 rounded-2xl bg-white border border-slate-200/90 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 shadow-xs">
                 <div>
                   <h4 className="font-bold text-sm text-slate-900">
-                    Unsure if your Mumbai estate requires Bombay High Court probate?
+                    Unsure if your Mumbai estate would gain from Bombay High Court probate?
                   </h4>
                   <p className="text-xs text-slate-600 mt-1">
                     Use our free diagnostic assessment tool to check probate rules based on your asset location and family structure.
@@ -720,11 +720,11 @@ export default function MumbaiLocationClient({ faqs }: Props) {
                   <span>SRO JURISDICTION DIRECTORY</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  4. Mumbai &amp; MMR SRO office Directory
+                  4. Mumbai &amp; MMR SRO Directory
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Will filing in Maharashtra is handled by the Office of Filing and Stamps (IGR Maharashtra).
-                  Under Section 32 of the Filing Act, you can register your Will where you live or where your asset is located.
+                  Will registration in Maharashtra is handled by the Office of Registration and Stamps (IGR Maharashtra).
+                  Under Section 32 of the Registration Act, you can register your Will where you live or where your property is located.
                 </p>
               </div>
 
@@ -827,8 +827,8 @@ export default function MumbaiLocationClient({ faqs }: Props) {
                   5. Area-Wise Will Drafting Services Across Mumbai &amp; MMR Suburbs
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Looking for legally checked <strong>Will drafting services in Borivali, Bandra, Andheri, or South Mumbai</strong>? Cooperative society bye-laws, asset ownership models, and SRO areas vary significantly across Mumbai.
-                  Whether you own a high-rise CHS apartment in Borivali, a shop floor in BKC, an family bungalow in Bandra, or a gated township home in Thane, our High Court lawyers deliver tailored drafting, filing, and probate advisory:
+                  Looking for legally checked <strong>Will drafting services in Borivali, Bandra, Andheri, or South Mumbai</strong>? Cooperative society bye-laws, property ownership models, and SRO jurisdictions vary significantly across Mumbai.
+                  Whether you own a high-rise CHS apartment in Borivali, a commercial floor in BKC, an ancestral bungalow in Bandra, or a gated township home in Thane, our High Court lawyers deliver tailored drafting, registration, and probate advisory:
                 </p>
               </div>
 
@@ -859,7 +859,7 @@ export default function MumbaiLocationClient({ faqs }: Props) {
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
                       Looking for professional <strong>Will drafting services in Borivali &amp; Kandivali</strong>? Borivali and Kandivali have the highest density of Cooperative Housing Societies (CHS) in Mumbai, many undergoing active redevelopment.
-                      Under Maharashtra Model Bye-laws 34 and 35, making a Will ensures your cooperative society share papers transfer directly to your chosen heir without requiring expensive court indemnity bonds or probate fights among siblings.
+                      Under Maharashtra Model Bye-laws 34 and 35, making a Will ensures your cooperative society share certificates transfer directly to your chosen heir without requiring expensive court indemnity bonds or probate disputes among siblings.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -868,7 +868,7 @@ export default function MumbaiLocationClient({ faqs }: Props) {
                         <span>SRO Hub: Ambedkar Bhavan, Borivali West</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Help with IGR e-Stepin slot booking, Book III filing, and Section 31 home visits for senior residents across IC Colony and Gorai.
+                        Help with IGR e-Stepin slot booking, Book III registration, and Section 31 home visits for senior residents across IC Colony and Gorai.
                       </p>
                     </div>
                   </div>
@@ -914,7 +914,7 @@ export default function MumbaiLocationClient({ faqs }: Props) {
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
                       Get specialized <strong>Will drafting services in Thane &amp; Ghodbunder Road</strong>. Thane&apos;s real estate landscape features large integrated townships (Hiranandani Estate, Lodha, Rustomjee) alongside established societies in Naupada.
-                      Our lawyers draft airtight bequests for self-acquired high-rise flats, shop office units, and demat accounts, while coordinating filing at the Thane Collectorate SRO at Court Naka.
+                      Our lawyers draft airtight bequests for self-acquired high-rise flats, commercial office units, and demat accounts, while coordinating registration at the Thane Collectorate SRO at Court Naka.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -923,13 +923,13 @@ export default function MumbaiLocationClient({ faqs }: Props) {
                         <span>SRO Hub: Court Naka Collectorate, Thane West</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Full lawyer accompanied filing, home signing for senior citizens, and nominee-to-heir estate planning across MMR.
+                        Full lawyer accompanied registration, home signing for senior citizens, and nominee-to-heir succession planning across MMR.
                       </p>
                     </div>
                   </div>
 
                   <div className="pt-4 mt-4 border-t border-slate-100 flex items-center justify-between">
-                    <span className="text-xs font-bold text-slate-500">Thane Court Area</span>
+                    <span className="text-xs font-bold text-slate-500">Thane Court Jurisdiction</span>
                     <Link
                       href="/start"
                       onClick={handleStartDraft}
@@ -967,8 +967,8 @@ export default function MumbaiLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Opt for premier <strong>Will drafting services in Andheri &amp; Juhu</strong>. Andheri combines luxury home societies, media production businesses, and shop hubs.
-                      We specialize in multi-asset Wills covering home penthouses in Lokhandwala, studio royalties, shop warehouses in MIDC, and international mutual funds, making sure clean signing before independent witnesses.
+                      Opt for premier <strong>Will drafting services in Andheri &amp; Juhu</strong>. Andheri combines luxury housing societies, media production businesses, and commercial hubs.
+                      We specialize in multi-asset Wills covering penthouses in Lokhandwala, studio royalties, commercial warehouses in MIDC, and international mutual funds, ensuring clean signing before independent witnesses.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -983,7 +983,7 @@ export default function MumbaiLocationClient({ faqs }: Props) {
                   </div>
 
                   <div className="pt-4 mt-4 border-t border-slate-100 flex items-center justify-between">
-                    <span className="text-xs font-bold text-slate-500">Shop &amp; CHS Assets</span>
+                    <span className="text-xs font-bold text-slate-500">Commercial &amp; CHS Assets</span>
                     <Link
                       href="/start"
                       onClick={handleStartDraft}
@@ -1022,13 +1022,13 @@ export default function MumbaiLocationClient({ faqs }: Props) {
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
                       Secure expert <strong>Will drafting services in Bandra &amp; Khar</strong>. Bandra is home to prime heritage bungalows, seafacing penthouses, and corporate leaders in BKC.
-                      High-net-worth estate planning here requires clear executor appointments, Will trusts for minors, cross-border NRI asset clauses, and proactive Bombay High Court probate planning under Section 213.
+                      High-net-worth estate planning here requires clear executor appointments, testamentary trusts for minors, cross-border NRI asset clauses, and proactive Bombay High Court probate planning.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
                       <div className="flex items-center gap-2 font-bold text-slate-900">
                         <Building className="w-3.5 h-3.5 text-[#C65378]" />
-                        <span>SRO Hub: Office Building, Bandra East</span>
+                        <span>SRO Hub: Administrative Building, Bandra East</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
                         Senior lawyer 1-on-1 consultations, private home signing, and full Bombay High Court probate advisory.
@@ -1075,8 +1075,8 @@ export default function MumbaiLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Consult High Court lawyers for <strong>Will drafting services in South Mumbai (Colaba, Malabar Hill, Fort)</strong>. South Mumbai assets fall squarely within the Ordinary Original Civil Area of the Bombay High Court.
-                      Our legal team guides families through complex tenancy rights under the Maharashtra Rent Control Act, heritage freehold mansions, family trusts, art collections, and needed High Court probate petitions.
+                      Consult High Court lawyers for <strong>Will drafting services in South Mumbai (Colaba, Malabar Hill, Fort)</strong>. South Mumbai properties fall squarely within the Ordinary Original Civil Jurisdiction of the Bombay High Court.
+                      Our legal team guides families through complex tenancy rights under the Maharashtra Rent Control Act, heritage freehold mansions, family trusts, art collections, and High Court probate petitions.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1085,7 +1085,7 @@ export default function MumbaiLocationClient({ faqs }: Props) {
                         <span>SRO Hub: Old Custom House, Fort, Mumbai</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Complete support for Book III archival, witness check, and Will petitions before the Bombay High Court.
+                        Complete support for Book III archival, witness check, and testamentary petitions before the Bombay High Court.
                       </p>
                     </div>
                   </div>
@@ -1130,7 +1130,7 @@ export default function MumbaiLocationClient({ faqs }: Props) {
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
                       Avail end-to-end <strong>Will drafting services in Navi Mumbai (Vashi, Nerul, Belapur)</strong>. Navi Mumbai real estate often involves CIDCO leasehold plots, tripartite transfer agreements, and newly formed cooperative societies.
-                      A clear, filed Will enables smooth legal heir name change at CIDCO Bhavan and NMMC city offices without requiring endless NOCs or court court fights.
+                      A clear, registered Will enables smooth legal heir mutation at CIDCO Bhavan and NMMC municipal offices without requiring endless NOCs or court litigation.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1139,13 +1139,13 @@ export default function MumbaiLocationClient({ faqs }: Props) {
                         <span>SRO Hub: Konkan Bhavan, CBD Belapur &amp; Sector 19 Vashi</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        CIDCO leasehold check, Kaveri/IGR e-Stepin slot appointments, and seamless local filing help.
+                        CIDCO leasehold check, Kaveri/IGR e-Stepin slot appointments, and seamless local registration help.
                       </p>
                     </div>
                   </div>
 
                   <div className="pt-4 mt-4 border-t border-slate-100 flex items-center justify-between">
-                    <span className="text-xs font-bold text-slate-500">CIDCO &amp; NMMC Estate</span>
+                    <span className="text-xs font-bold text-slate-500">CIDCO &amp; NMMC Succession</span>
                     <Link
                       href="/start"
                       onClick={handleStartDraft}
@@ -1183,8 +1183,8 @@ export default function MumbaiLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Protect your heritage with <strong>Will drafting services in Chembur, Ghatkopar &amp; Eastern Suburbs</strong>. The Eastern Suburbs house vibrant mercantile families, family housing societies, and redevelopment projects along the LBS Marg corridor.
-                      We help family businesses draft clean estate plans dividing shop shops, home flats, gold assets, and bank lockers fairly to prevent contentious probate proceedings.
+                      Protect your heritage with <strong>Will drafting services in Chembur, Ghatkopar &amp; Eastern Suburbs</strong>. The Eastern Suburbs house vibrant mercantile families, ancestral housing societies, and redevelopment projects along the LBS Marg corridor.
+                      We help family businesses draft clean succession plans dividing commercial shops, flats, gold assets, and bank lockers fairly to prevent contentious probate proceedings.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1193,13 +1193,13 @@ export default function MumbaiLocationClient({ faqs }: Props) {
                         <span>SRO Hub: Kurla Tahsil Complex &amp; Chembur Admin Office</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Doctor fitness papers, Section 31 home commissioner visits, and lawyer check across Chembur and Ghatkopar.
+                        Doctor fitness certificates, Section 31 home commissioner visits, and lawyer check across Chembur and Ghatkopar.
                       </p>
                     </div>
                   </div>
 
                   <div className="pt-4 mt-4 border-t border-slate-100 flex items-center justify-between">
-                    <span className="text-xs font-bold text-slate-500">Family Business Estate</span>
+                    <span className="text-xs font-bold text-slate-500">Family Business Succession</span>
                     <Link
                       href="/start"
                       onClick={handleStartDraft}
@@ -1238,7 +1238,7 @@ export default function MumbaiLocationClient({ faqs }: Props) {
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
                       Full <strong>Will drafting services in Goregaon &amp; Malad</strong>. With a massive concentration of corporate executives, IT professionals, and modern gated towers, Goregaon and Malad residents require digital and physical estate protection.
-                      We make sure your mutual fund portfolios, demat shares, crypto assets, and home flats pass cleanly without society nomination conflicts.
+                      We ensure your mutual fund portfolios, demat shares, crypto assets, and flats pass cleanly without society nomination conflicts.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1247,7 +1247,7 @@ export default function MumbaiLocationClient({ faqs }: Props) {
                         <span>SRO Hub: Tahsil Office, Goregaon</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Instant online Will draft creation, lawyer talk, and SRO appointment booking on igrmaharashtra.gov.in.
+                        Instant online Will draft creation, lawyer consultation, and SRO appointment booking on igrmaharashtra.gov.in.
                       </p>
                     </div>
                   </div>
@@ -1276,10 +1276,10 @@ export default function MumbaiLocationClient({ faqs }: Props) {
                   <span>STEP-BY-STEP PROCEDURE</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  6. Step-by-Step Will Filing in Maharashtra
+                  6. Step-by-Step Will Registration in Maharashtra
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Registering your Will in Mumbai follows five clear steps set by Maharashtra filing rules:
+                  Registering your Will in Mumbai follows five clear steps set by Maharashtra registration rules:
                 </p>
               </div>
 
@@ -1304,10 +1304,10 @@ export default function MumbaiLocationClient({ faqs }: Props) {
                       2
                     </span>
                     <h3 className="font-bold text-sm text-slate-900">
-                      Doctor Paper
+                      Doctor Certificate
                     </h3>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Get an MBBS medical fitness paper confirming sound mind, especially for senior Will makers.
+                      Get an MBBS medical fitness certificate confirming sound mind, especially for senior Will makers.
                     </p>
                   </div>
                 </div>
@@ -1349,7 +1349,7 @@ export default function MumbaiLocationClient({ faqs }: Props) {
                       Book III Archival
                     </h3>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Record your biometric thumbprints and live photos. Receive the filed deed promptly.
+                      Record your biometric thumbprints and live photos. Receive the registered deed promptly.
                     </p>
                   </div>
                 </div>
@@ -1364,24 +1364,24 @@ export default function MumbaiLocationClient({ faqs }: Props) {
                   <span>DOORSTEP REGISTRATION</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  7. Doorstep Will Filing for Senior Citizens
+                  7. Doorstep Will Registration for Senior Citizens
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
                   Traffic and stairs at government offices can be difficult for seniors in Mumbai.
-                  Under <strong>Section 31 of the Filing Act, 1908</strong>, the SRO can visit your home, hospital, or care home to register your Will.
+                  Under <strong>Section 31 of the Registration Act, 1908</strong>, the SRO can visit your home, hospital, or care home to register your Will.
                 </p>
               </div>
 
               <div className="bg-white rounded-3xl border border-slate-200/90 p-6 md:p-8 shadow-xs space-y-4">
                 <h3 className="font-bold text-base text-slate-900">
-                  How Doorstep Filing Operates in Mumbai:
+                  How Doorstep Registration Operates in Mumbai:
                 </h3>
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs sm:text-sm text-slate-700">
                   <div className="flex items-start gap-3 p-4 rounded-2xl bg-slate-50 border border-slate-100">
                     <CheckCircle2 className="w-5 h-5 text-emerald-600 shrink-0 mt-0.5" />
                     <div>
-                      <strong className="text-slate-900 block">Doctor Inability Paper</strong>
-                      <span className="text-slate-600">A filed doctor certifies that the senior citizen is bedridden or cannot travel safely.</span>
+                      <strong className="text-slate-900 block">Doctor Inability Certificate</strong>
+                      <span className="text-slate-600">A registered doctor certifies that the senior citizen is bedridden or cannot travel safely.</span>
                     </div>
                   </div>
 
@@ -1420,7 +1420,7 @@ export default function MumbaiLocationClient({ faqs }: Props) {
                   <span>INTERACTIVE CHECKLIST</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  8. Papers Checklist for Will Filing
+                  8. Documents Checklist for Will Registration
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
                   Prepare your paperwork before visiting the SRO office in Mumbai.
@@ -1474,8 +1474,8 @@ export default function MumbaiLocationClient({ faqs }: Props) {
                   9. Mumbai Real Estate: CHS Flats, SRA &amp; Parsi Homes
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Asset estate in Mumbai depends on how your ownership is held.
-                  Here is how a Will affects major Mumbai asset types:
+                  Property succession in Mumbai depends on how your ownership is held.
+                  Here is how a Will affects major Mumbai property types:
                 </p>
               </div>
 
@@ -1488,7 +1488,7 @@ export default function MumbaiLocationClient({ faqs }: Props) {
                     Cooperative Housing Society Flats
                   </h3>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                    Under Maharashtra cooperative society bye-laws, a nominee is only a custodian. A filed Will directs the society to transfer the share paper to the rightful heir without demanding court indemnity bonds.
+                    Under Maharashtra cooperative society bye-laws, a nominee is only a custodian. A registered Will directs the society to transfer the share certificate to the rightful heir without demanding court indemnity bonds.
                   </p>
                 </div>
 
@@ -1500,7 +1500,7 @@ export default function MumbaiLocationClient({ faqs }: Props) {
                     South Mumbai &amp; Parsi Colonies
                   </h3>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                    High-value homes in South Mumbai, Bandra, and Parsi colonies require clear revocation clauses. They also need named executors and probate planning to stop split suits.
+                    High-value homes in South Mumbai, Bandra, and Parsi colonies require clear revocation clauses. They also need named executors and probate planning to stop partition suits.
                   </p>
                 </div>
 
@@ -1512,7 +1512,7 @@ export default function MumbaiLocationClient({ faqs }: Props) {
                     Suburban Apartments &amp; MHADA
                   </h3>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                    Homes in Andheri, Borivali, and Thane must specify undivided land shares, car parking, and chain title deeds to enable clean city name change.
+                    Homes in Andheri, Borivali, and Thane must specify undivided land shares, car parking, and chain title deeds to enable clean municipal mutation.
                   </p>
                 </div>
               </div>
@@ -1526,10 +1526,10 @@ export default function MumbaiLocationClient({ faqs }: Props) {
                   <span>OFFICIAL CHARGES</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  10. Official Stamp Duty &amp; Filing Fees in Mumbai
+                  10. Official Stamp Duty &amp; Registration Fees in Mumbai
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Asset sale deeds incur high stamp duty in Mumbai.
+                  Property sale deeds incur high stamp duty in Mumbai.
                   In contrast, Wills are 100 percent exempt from stamp duty across Maharashtra under Article 64 of Schedule I of the Maharashtra Stamp Act.
                   Government charges for registering a Will are purely nominal:
                 </p>
@@ -1551,7 +1551,7 @@ export default function MumbaiLocationClient({ faqs }: Props) {
                       <td className="p-4">Government of Maharashtra</td>
                     </tr>
                     <tr>
-                      <td className="p-4 font-semibold">SRO Filing Fee</td>
+                      <td className="p-4 font-semibold">SRO Registration Fee</td>
                       <td className="p-4 font-bold text-[#C65378]">₹100 (Flat Fee)</td>
                       <td className="p-4">IGR Maharashtra / e-Stepin Portal</td>
                     </tr>
@@ -1596,10 +1596,10 @@ export default function MumbaiLocationClient({ faqs }: Props) {
                       Online Will Drafting
                     </h3>
                     <div className="text-3xl font-black text-slate-900">
-                      ₹1,990
+                      ₹2,490
                     </div>
                     <p className="text-xs text-slate-600">
-                      Ideal for simple estates with bank accounts, mutual funds, and home asset.
+                      Ideal for simple estates with bank accounts, mutual funds, and home property.
                     </p>
                     <ul className="space-y-2.5 text-xs text-slate-700 pt-3 border-t border-slate-100">
                       <li className="flex items-center gap-2">
@@ -1634,13 +1634,13 @@ export default function MumbaiLocationClient({ faqs }: Props) {
                       Full
                     </span>
                     <h3 className="font-extrabold text-xl text-slate-900">
-                      Lawyer Talk
+                      Lawyer Consultation
                     </h3>
                     <div className="text-3xl font-black text-slate-900">
                       ₹4,990
                     </div>
                     <p className="text-xs text-slate-600">
-                      Senior estate lawyer review for CHS apartments, shop units, and probate planning.
+                      Senior estate lawyer review for CHS apartments, commercial units, and probate planning.
                     </p>
                     <ul className="space-y-2.5 text-xs text-slate-700 pt-3 border-t border-slate-100">
                       <li className="flex items-center gap-2">
@@ -1649,7 +1649,7 @@ export default function MumbaiLocationClient({ faqs }: Props) {
                       </li>
                       <li className="flex items-center gap-2">
                         <Check className="w-4 h-4 text-emerald-600 shrink-0" />
-                        <span>1-on-1 talk with senior lawyer</span>
+                        <span>1-on-1 consultation with senior lawyer</span>
                       </li>
                       <li className="flex items-center gap-2">
                         <Check className="w-4 h-4 text-emerald-600 shrink-0" />
@@ -1675,13 +1675,13 @@ export default function MumbaiLocationClient({ faqs }: Props) {
                       Doorstep SRO
                     </span>
                     <h3 className="font-extrabold text-xl text-slate-900">
-                      Complete SRO Filing
+                      Complete SRO Registration
                     </h3>
                     <div className="text-3xl font-black text-slate-900">
                       ₹9,990
                     </div>
                     <p className="text-xs text-slate-600">
-                      Full end-to-end filing help at SRO offices across Mumbai and MMR.
+                      Full end-to-end registration help at SRO offices across Mumbai and MMR.
                     </p>
                     <ul className="space-y-2.5 text-xs text-slate-700 pt-3 border-t border-slate-100">
                       <li className="flex items-center gap-2">
@@ -1698,7 +1698,7 @@ export default function MumbaiLocationClient({ faqs }: Props) {
                       </li>
                       <li className="flex items-center gap-2">
                         <Check className="w-4 h-4 text-emerald-600 shrink-0" />
-                        <span>Collection of filed Book III deed</span>
+                        <span>Collection of registered Book III deed</span>
                       </li>
                     </ul>
                   </div>
@@ -1777,16 +1777,16 @@ export default function MumbaiLocationClient({ faqs }: Props) {
                     Indian Succession Act 1925
                   </span>
                   <p className="text-xs text-slate-600">
-                    Sections 59, 63, 67, and Section 213 read with Section 57 (Probate Area).
+                    Sections 59, 63, and 67. Section 213, the old probate rule, was removed in December 2025.
                   </p>
                 </div>
 
                 <div className="bg-white rounded-2xl border border-slate-200/80 p-5 space-y-1.5 shadow-xs">
                   <span className="font-bold text-xs text-slate-900 block">
-                    Filing Act 1908
+                    Registration Act 1908
                   </span>
                   <p className="text-xs text-slate-600">
-                    Section 18(e) (A Choice Filing) and Section 31 (Doorstep Commission).
+                    Section 18(e) (Optional Registration) and Section 31 (Doorstep Commission).
                   </p>
                 </div>
 
@@ -1804,7 +1804,7 @@ export default function MumbaiLocationClient({ faqs }: Props) {
                     Bombay High Court Precedents
                   </span>
                   <p className="text-xs text-slate-600">
-                    Will and Without a Will Area precedents on Section 213 probate.
+                    Testamentary and Intestate Jurisdiction precedents on probate.
                   </p>
                 </div>
               </div>
@@ -1813,7 +1813,7 @@ export default function MumbaiLocationClient({ faqs }: Props) {
             {/* BOTTOM CONVERSION CTA BANNER */}
             <section className="rounded-3xl bg-gradient-to-br from-[#172228] to-[#212F35] text-white p-8 sm:p-12 text-center space-y-5 shadow-xl">
               <h3 className="text-2xl sm:text-3xl md:text-4xl font-extrabold text-white">
-                Protect Your Mumbai Assets &amp; Family Today
+                Protect Your Mumbai Properties &amp; Family Today
               </h3>
               <p className="text-sm sm:text-base text-slate-200 max-w-2xl mx-auto leading-relaxed">
                 Ensure your Mumbai cooperative society flats and financial assets pass smoothly to your loved ones.
@@ -1829,7 +1829,7 @@ export default function MumbaiLocationClient({ faqs }: Props) {
                 <Link href="/contact"
                   className="w-full sm:w-auto px-6 py-3.5 rounded-full bg-white/10 text-white font-bold text-sm sm:text-base hover:bg-white/20 transition-all border border-white/20"
                 >
-                  Book Lawyer Talk
+                  Book Lawyer Consultation
                 </Link>
               </div>
             </section>

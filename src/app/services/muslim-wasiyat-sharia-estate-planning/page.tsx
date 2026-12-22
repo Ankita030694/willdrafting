@@ -15,6 +15,7 @@ import {
 } from "lucide-react";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
+import ServiceEnquiry from "@/components/ServiceEnquiry";
 import CTA from "@/components/cta";
 import MuslimEstateInteractive from "@/components/MuslimEstateInteractive";
 import CopyableWasiyatClauseBox from "@/components/CopyableWasiyatClauseBox";
@@ -101,7 +102,7 @@ const WASIYAT_FAQS = [
   },
   {
     q: "Is probate of a Muslim Will mandatory in Indian High Courts?",
-    a: "No. Under Section 213(2) of the Indian Succession Act, 1925, Muslim Wills do not need court probate in India. Registering the Wasiyat with the Sub-Registrar provides strong proof and stops false claims.",
+    a: "No. Muslim Wills do not need court probate in India. Since December 2025, no Will does. Registering the Wasiyat with the Sub-Registrar provides strong proof and stops false claims.",
   },
   {
     q: "Does an oral gift (Hiba) of immovable property require mandatory registration?",
@@ -351,7 +352,7 @@ const COMPARISON_ROWS = [
   },
   {
     feature: "Probate in Presidency Towns",
-    wasiyat: "Exempt under Section 213(2) of Indian Succession Act",
+    wasiyat: "Not needed anywhere in India",
     hiba: "Not applicable; inter vivos transfer effective at once",
     genericIsa: "Mandatory for Hindu/Parsi wills in Mumbai/Kolkata/Chennai",
   },
@@ -448,13 +449,13 @@ export default function MuslimWasiyatShariaEstatePlanningPage() {
               </p>
 
               <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3.5 mb-8">
-                <Link
-                  href="/contact"
+                <a
+                  href="#enquiry"
                   className="inline-flex items-center justify-center gap-2 rounded-full bg-[#C65378] hover:bg-[#a13c5d] text-white text-[15px] sm:text-[16px] font-semibold px-7 py-3.5 shadow-sm transition-all"
                 >
                   <span>Consult Sharia Advocate</span>
                   <ArrowUpRight className="w-4 h-4" />
-                </Link>
+                </a>
                 <a
                   href="#wasiyat-vs-hiba"
                   className="inline-flex items-center justify-center gap-2 rounded-full border-2 border-[#172228]/20 hover:border-[#C65378] text-[#172228] hover:text-[#C65378] text-[15px] font-semibold px-6 py-3.5 transition-all"
@@ -679,7 +680,7 @@ export default function MuslimWasiyatShariaEstatePlanningPage() {
               },
               {
                 step: "04",
-                title: "SRO Filing or Hiba Delivery",
+                title: "SRO Registration or Hiba Delivery",
                 desc: "We manage Sub-Registrar registration for Wasiyats, or draft registered Hiba deeds with proof of physical possession.",
               },
             ].map((item) => (
@@ -785,13 +786,13 @@ PROVIDED ALWAYS that the remaining two-thirds (2/3rds) of my net estate shall de
                 </ul>
               </div>
               <div className="pt-6">
-                <Link
-                  href="/contact"
+                <a
+                  href="#enquiry"
                   className="w-full inline-flex items-center justify-center gap-2 rounded-full bg-[#C65378] hover:bg-[#a13c5d] text-white text-xs font-bold uppercase tracking-[0.12em] py-3.5 px-5 transition-colors"
                 >
                   <span>Request Custom Wasiyat Review</span>
                   <ArrowUpRight className="w-4 h-4" />
-                </Link>
+                </a>
               </div>
             </div>
           </div>
@@ -852,13 +853,13 @@ PROVIDED ALWAYS that the remaining two-thirds (2/3rds) of my net estate shall de
               </p>
             </div>
             <div className="lg:col-span-4 flex flex-col gap-3">
-              <Link
-                href="/contact"
+              <a
+                href="#enquiry"
                 className="w-full inline-flex items-center justify-center gap-2 rounded-full bg-[#172228] hover:bg-[#C65378] text-white text-sm font-semibold px-6 py-4 transition-colors"
               >
                 <span>Book Sharia Estate Consultation</span>
                 <ArrowUpRight className="w-4 h-4" />
-              </Link>
+              </a>
               <Link
                 href="/start"
                 className="w-full inline-flex items-center justify-center gap-2 rounded-full bg-white border border-[#172228]/15 hover:border-[#C65378] text-[#172228] text-xs font-bold uppercase tracking-[0.12em] px-5 py-3.5 transition-colors text-center"
@@ -888,7 +889,7 @@ PROVIDED ALWAYS that the remaining two-thirds (2/3rds) of my net estate shall de
               <strong>4. Sunni Heir Rule:</strong> A Will gift to an heir is void unless all other heirs give written consent after death.
             </div>
             <div className="p-4 rounded-xl bg-[#FAF7F0] border border-[#172228]/5">
-              <strong>5. Skip Costly Probate:</strong> Muslim Wills do not require court probate under Section 213(2) of the Succession Act.
+              <strong>5. Skip Costly Probate:</strong> Muslim Wills do not require court probate in India.
             </div>
             <div className="p-4 rounded-xl bg-[#FAF7F0] border border-[#172228]/5">
               <strong>6. SRO Registration:</strong> Register your Wasiyat with the local Sub-Registrar to create permanent proof.
@@ -1022,6 +1023,7 @@ PROVIDED ALWAYS that the remaining two-thirds (2/3rds) of my net estate shall de
         </section>
       </main>
 
+      <ServiceEnquiry topic="a Muslim Will" />
       <CTA />
       <Footer />
     </div>

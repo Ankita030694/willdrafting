@@ -130,38 +130,38 @@ const INITIAL_CHECKLIST = [
   },
   {
     id: "item-2",
-    label: "Original Aadhaar Card & PAN of Will maker",
-    detail: "Required for biometric identity check and digital webcam photograph capture at the SRO counter.",
+    label: "Aadhaar Card & PAN of Will maker",
+    detail: "Required for biometric identity check and digital webcam photo capture at the SRO counter.",
     checked: true,
   },
   {
     id: "item-3",
-    label: "Two Independent Adult Witnesses with Original IDs",
-    detail: "Both witnesses must carry their original Aadhaar cards and be people who are not heirs under the Will.",
+    label: "Two Neutral Adult Witnesses with Original IDs",
+    detail: "Both witnesses must carry their Aadhaar cards and be people who are not beneficiaries under the Will.",
     checked: true,
   },
   {
     id: "item-4",
-    label: "Doctor's Medical Fitness Paper (For Seniors 60+)",
+    label: "Doctor's Medical Fitness Certificate (For Seniors 60+)",
     detail: "Issued on the same day or within 48 hours by an MBBS doctor, confirming mental alertness and sound disposing memory.",
     checked: true,
   },
   {
     id: "item-5",
-    label: "Asset Title Papers & GHMC PTIN / Dharani Passbook",
-    detail: "Filed sale deeds, split deeds, GHMC asset tax receipts, or Dharani passbook survey numbers for exact asset schedule.",
+    label: "Property Title Papers & GHMC PTIN / Dharani Passbook",
+    detail: "Registered sale deeds, partition deeds, GHMC property tax receipts, or Dharani passbook survey numbers for exact asset schedule.",
     checked: false,
   },
   {
     id: "item-6",
     label: "IGRS Telangana Portal Appointment Slip",
-    detail: "Downloaded e-appointment token from filing.telangana.gov.in confirming your SRO time slot.",
+    detail: "Downloaded e-appointment token from registration.telangana.gov.in confirming your SRO time slot.",
     checked: false,
   },
   {
     id: "item-7",
-    label: "Two Passport-Sized Photographs",
-    detail: "Recent color photographs of the Will maker and both witnesses for physical record pasting in Book-III registers.",
+    label: "Two Passport-Sized Photos",
+    detail: "Recent color photos of the Will maker and both witnesses for physical record pasting in Book-III registers.",
     checked: false,
   },
 ];
@@ -259,8 +259,8 @@ export default function HyderabadLocationClient({ faqs }: Props) {
               </h1>
 
               <p className="text-base sm:text-lg text-slate-200 leading-relaxed font-normal max-w-2xl">
-                Draft a legally sound Will for your GHMC apartments, HMDA plots, and tech company shares.
-                Get expert lawyer drafting, IGRS Telangana appointment support, and doorstep filing for senior citizens across Hyderabad, Secunderabad, and Cyberabad.
+                Draft a sound Will for your GHMC flats, HMDA plots, and tech company shares.
+                Get expert lawyer drafting, IGRS Telangana appointment support, and doorstep registration for seniors across Hyderabad, Secunderabad, and Cyberabad.
               </p>
 
               <div className="pt-2 flex flex-col sm:flex-row items-stretch sm:items-center gap-4">
@@ -277,7 +277,7 @@ export default function HyderabadLocationClient({ faqs }: Props) {
                   className="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-full bg-white/10 text-white font-bold text-sm sm:text-base hover:bg-white/15 transition-all border border-white/20 text-center"
                 >
                   <MapPin className="w-4 h-4 text-rose-300" />
-                  <span>Hyderabad SRO Directory</span>
+                  <span>Hyderabad SRO List</span>
                 </a>
               </div>
 
@@ -348,10 +348,10 @@ export default function HyderabadLocationClient({ faqs }: Props) {
             {/* Stat 3 */}
             <div className="bg-white/70 sm:bg-transparent rounded-xl sm:rounded-none p-2.5 sm:p-3 border border-[#172228]/10 sm:border-0 md:border-l md:border-[#172228]/10 shadow-2xs sm:shadow-none flex flex-col items-center justify-center">
               <span className="block text-sm min-[390px]:text-base sm:text-xl lg:text-2xl font-extrabold text-[#172228] tracking-tight leading-tight whitespace-nowrap">
-                A Choice Probate
+                Optional Probate
               </span>
               <span className="text-[9px] min-[390px]:text-[10px] sm:text-xs font-bold uppercase tracking-wider text-[#55636D] mt-1 leading-tight">
-                Non-Presidency Town Rules
+                Probate Now Optional
               </span>
             </div>
 
@@ -493,26 +493,26 @@ export default function HyderabadLocationClient({ faqs }: Props) {
                   <span>TELANGANA SUCCESSION BRIEF</span>
                 </div>
                 <h2 className="text-xl md:text-2xl font-extrabold text-slate-900 tracking-tight leading-snug mb-6">
-                  Key Highlights: Will Making &amp; Filing in Hyderabad
+                  Key Highlights: Will Making &amp; Registration in Hyderabad
                 </h2>
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                   <div className="p-4 rounded-2xl bg-slate-50/70 border border-slate-100 space-y-1.5">
                     <div className="flex items-center gap-2 font-bold text-sm text-slate-900">
                       <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0" />
-                      <span>A Choice Filing</span>
+                      <span>Optional Registration</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Will filing is a choice under Section 18(e) of the Filing Act, 1908. An plain Will signed before two witnesses is valid, but filing via IGRS Telangana creates undeniable legal proof.
+                      Will registration is optional under Section 18(e) of the Registration Act, 1908. An unregistered Will signed before two witnesses is valid, but registration via IGRS Telangana creates undeniable legal proof.
                     </p>
                   </div>
 
                   <div className="p-4 rounded-2xl bg-slate-50/70 border border-slate-100 space-y-1.5">
                     <div className="flex items-center gap-2 font-bold text-sm text-slate-900">
                       <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0" />
-                      <span>Probate Not Needed</span>
+                      <span>Probate Not Compulsory</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Hyderabad is a non-presidency town. Unlike Mumbai, Kolkata, or Chennai, court probate is not needed in Telangana for Hindu, Sikh, Jain, or Buddhist Wills under Section 213 of the Indian Succession Act.
+                      Court probate is not compulsory in Telangana for Hindu, Sikh, Jain, or Buddhist Wills.
                     </p>
                   </div>
 
@@ -522,17 +522,17 @@ export default function HyderabadLocationClient({ faqs }: Props) {
                       <span>Zero Stamp Duty</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Wills incur ₹0 stamp duty across Telangana. At the SRO office, Will makers pay only a flat nominal filing fee and minimal computer processing charges.
+                      Wills incur ₹0 stamp duty across Telangana. At the SRO office, Will makers pay only a flat small registration fee and minimal computer processing charges.
                     </p>
                   </div>
 
                   <div className="p-4 rounded-2xl bg-slate-50/70 border border-slate-100 space-y-1.5">
                     <div className="flex items-center gap-2 font-bold text-sm text-slate-900">
                       <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0" />
-                      <span>GHMC &amp; Dharani Name Change</span>
+                      <span>GHMC &amp; Dharani Mutation</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      A filed Will enables swift ownership name change before the Greater Hyderabad City City Board (GHMC), HMDA, and on the Dharani portal for peri-urban farm lands.
+                      A registered Will enables swift ownership mutation before the Greater Hyderabad Municipal Corporation (GHMC), HMDA, and on the Dharani portal for peri-urban farm lands.
                     </p>
                   </div>
                 </div>
@@ -550,13 +550,13 @@ export default function HyderabadLocationClient({ faqs }: Props) {
                   1. Will Drafting &amp; Legal Framework in Hyderabad
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Estate split in Hyderabad is governed by the <strong>Indian Succession Act, 1925</strong>, the <strong>Filing Act, 1908</strong>, and the rules of the Telangana Filing and Stamps Office (IGRS Telangana).
+                  Estate split in Hyderabad is governed by the <strong>Indian Succession Act, 1925</strong>, the <strong>Registration Act, 1908</strong>, and the rules of the Telangana Registration and Stamps Department (IGRS Telangana).
                   Any adult of sound mind can write a Will to dispose of self-acquired real estate, bank deposits, mutual funds, company shares, and family heirlooms.
                 </p>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
                   Hyderabad features unique estate dynamics.
-                  A family may own an family asset in Secunderabad, a shop showroom in Banjara Hills, an apartment in Kondapur, or tech equity options in HITEC City.
-                  Telugu family traditions also involve clarifying <em>Pasupu-Kumkuma</em> (stridhana gifts given to daughters during marriage) against the residue estate to prevent subsequent split suits.
+                  A family may own an ancestral property in Secunderabad, a shop showroom in Banjara Hills, a flat in Kondapur, or tech equity options in HITEC City.
+                  Telugu family traditions also involve clarifying <em>Pasupu-Kumkuma</em> (stridhana gifts given to daughters during marriage) against the residue estate to prevent subsequent partition suits.
                 </p>
               </div>
 
@@ -577,7 +577,7 @@ export default function HyderabadLocationClient({ faqs }: Props) {
                   </span>
                   <h3 className="font-bold text-sm text-slate-900">Free Choice</h3>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    The Will must be made voluntarily, without coercion, undue influence, deception, or misrepresentation.
+                    The Will must be made by choice, without coercion, undue influence, deception, or misrepresentation.
                   </p>
                 </div>
 
@@ -587,7 +587,7 @@ export default function HyderabadLocationClient({ faqs }: Props) {
                   </span>
                   <h3 className="font-bold text-sm text-slate-900">Two Witnesses</h3>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    Signed before two independent adult witnesses who attest seeing the Will maker sign (Section 63(c)).
+                    Signed before two neutral adult witnesses who attest seeing the Will maker sign (Section 63(c)).
                   </p>
                 </div>
 
@@ -597,7 +597,7 @@ export default function HyderabadLocationClient({ faqs }: Props) {
                   </span>
                   <h3 className="font-bold text-sm text-slate-900">Revocable</h3>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    The Will maker can modify, amend via codicil, or completely revoke the Will at any point during their lifetime.
+                    The Will maker can change, amend via codicil, or fully revoke the Will at any point during their lifetime.
                   </p>
                 </div>
               </div>
@@ -611,14 +611,14 @@ export default function HyderabadLocationClient({ faqs }: Props) {
                   <span>REGISTRATION ACT SECTION 18(E)</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  2. Is Will Filing Needed in Telangana?
+                  2. Is Will Registration Mandatory in Telangana?
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Under <strong>Section 18(e) of the Filing Act, 1908</strong>, registering a Will is a choice across Hyderabad and the State of Telangana.
-                  An plain Will signed on plain paper and signed before two witnesses is legally enforceable.
+                  Under <strong>Section 18(e) of the Registration Act, 1908</strong>, registering a Will is optional across Hyderabad and the State of Telangana.
+                  An unregistered Will signed on plain paper and signed before two witnesses is valid.
                 </p>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  However, filing before the SRO office via IGRS Telangana provides immense practical and proof advantages.
+                  However, registration before the SRO office via IGRS Telangana provides immense practical and legal advantages.
                   It permanently records the Will maker&apos;s physical presence, biometric thumb scan, and mental soundness in government Book-III archives, making fraudulent fights nearly impossible to sustain in court.
                 </p>
               </div>
@@ -629,15 +629,15 @@ export default function HyderabadLocationClient({ faqs }: Props) {
                   <thead className="bg-slate-50 text-slate-900 font-bold border-b border-slate-200">
                     <tr>
                       <th className="p-3.5 sm:p-4">Key Legal Parameter</th>
-                      <th className="p-3.5 sm:p-4 text-[#C65378]">Filed Will (IGRS Telangana)</th>
-                      <th className="p-3.5 sm:p-4 text-slate-600">Plain Will (Plain Paper)</th>
+                      <th className="p-3.5 sm:p-4 text-[#C65378]">Registered Will (IGRS Telangana)</th>
+                      <th className="p-3.5 sm:p-4 text-slate-600">Unregistered Will (Plain Paper)</th>
                     </tr>
                   </thead>
                   <tbody className="divide-y divide-slate-100 text-slate-700">
                     <tr>
                       <td className="p-3.5 sm:p-4 font-semibold text-slate-900">Legal Validity</td>
                       <td className="p-3.5 sm:p-4 text-emerald-700 font-medium">Valid with strong legal presumption</td>
-                      <td className="p-3.5 sm:p-4 text-slate-600">Valid if signature &amp; witness signing are proven</td>
+                      <td className="p-3.5 sm:p-4 text-slate-600">Valid if signature &amp; attestation are proven</td>
                     </tr>
                     <tr>
                       <td className="p-3.5 sm:p-4 font-semibold text-slate-900">SRO Biometric Record</td>
@@ -645,13 +645,13 @@ export default function HyderabadLocationClient({ faqs }: Props) {
                       <td className="p-3.5 sm:p-4 text-rose-600 font-medium">None; depends on witness testimony later</td>
                     </tr>
                     <tr>
-                      <td className="p-3.5 sm:p-4 font-semibold text-slate-900">GHMC &amp; Dharani Name Change</td>
-                      <td className="p-3.5 sm:p-4 text-emerald-700 font-medium">Smooth city and revenue name change</td>
+                      <td className="p-3.5 sm:p-4 font-semibold text-slate-900">GHMC &amp; Dharani Mutation</td>
+                      <td className="p-3.5 sm:p-4 text-emerald-700 font-medium">Smooth city and revenue mutation</td>
                       <td className="p-3.5 sm:p-4 text-amber-700 font-medium">Often delayed; offices seek indemnity bonds</td>
                     </tr>
                     <tr>
                       <td className="p-3.5 sm:p-4 font-semibold text-slate-900">Court Fight Defense</td>
-                      <td className="p-3.5 sm:p-4 text-emerald-700 font-medium">Very high proof weight in civil courts</td>
+                      <td className="p-3.5 sm:p-4 text-emerald-700 font-medium">Very high legal weight in civil courts</td>
                       <td className="p-3.5 sm:p-4 text-rose-600 font-medium">Vulnerable to claims of forgery or coercion</td>
                     </tr>
                     <tr>
@@ -669,19 +669,19 @@ export default function HyderabadLocationClient({ faqs }: Props) {
               <div className="space-y-2">
                 <div className="flex items-center gap-2 text-xs font-black uppercase tracking-wider text-[#C65378]">
                   <Scale className="w-4 h-4 text-[#C65378]" />
-                  <span>SECTION 213 INDIAN SUCCESSION ACT</span>
+                  <span>REPEALING AND AMENDING ACT, 2025</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  3. Hyderabad Probate Rules: Non-Presidency Town Law
+                  3. Hyderabad Probate Rules: Now Optional Across India
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  One of the most frequent misconceptions among Hyderabad asset owners is that court probate is needed.
-                  Under <strong>Section 213(2) read with Section 57(a) and (b) of the Indian Succession Act, 1925</strong>, getting probate from a civil court is needed <em>only</em> if the Will is signed within the ordinary original civil area of Mumbai, Kolkata, or Chennai, or concerns land and flats situated in those three historic presidency cities.
+                  One of the most frequent misconceptions among Hyderabad property owners is that court probate is compulsory.
+                  Probate is no longer mandatory anywhere in India. The Repealing and Amending Act, 2025 removed Section 213, the old rule for Mumbai, Kolkata, and Chennai.
                 </p>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Hyderabad and the State of Telangana are non-presidency areas.
-                  The <strong>Hon&apos;ble High Court for the State of Telangana</strong> has settled in extensive jurisprudence that Hindu, Sikh, Jain, and Buddhist Wills signed in Hyderabad do not require needed probate.
-                  Heirs can set up title directly before GHMC, banks, mutual fund registrars, and registrar offices without filing for court probate.
+                  Hyderabad and the rest of Telangana follow the same rule.
+                  The <strong>Hon&apos;ble High Court for the State of Telangana</strong> has settled in extensive jurisprudence that Hindu, Sikh, Jain, and Buddhist Wills signed in Hyderabad do not require mandatory probate.
+                  Beneficiaries can establish title straight before GHMC, banks, mutual fund registrars, and registrar offices without filing for court probate.
                 </p>
               </div>
 
@@ -691,12 +691,12 @@ export default function HyderabadLocationClient({ faqs }: Props) {
                   <span>When is Probate Recommended or Sought in Hyderabad?</span>
                 </div>
                 <p className="text-xs sm:text-sm text-amber-800 leading-relaxed">
-                  While probate is not legal needed in Hyderabad, an executor may voluntarily apply for probate before the City Civil Court, Hyderabad or the High Court if:
+                  While probate is not legal mandatory in Hyderabad, an executor may by choice apply for probate before the City Civil Court, Hyderabad or the High Court if:
                 </p>
                 <ul className="text-xs sm:text-sm text-amber-800 space-y-1.5 list-disc list-inside">
                   <li>Disgruntled legal heirs threaten intense court fights or claim the Will maker lacked mental capacity.</li>
-                  <li>The Will maker bequeathed high-value shop assets in Jubilee Hills or Banjara Hills with complex corporate structures.</li>
-                  <li>Certain foreign financial institutions or overseas asset registries request a court-certified grant of probate.</li>
+                  <li>The Will maker left high-value shop properties in Jubilee Hills or Banjara Hills with complex corporate structures.</li>
+                  <li>Certain foreign financial institutions or overseas property registries request a court-certified grant of probate.</li>
                 </ul>
               </div>
             </section>
@@ -709,11 +709,11 @@ export default function HyderabadLocationClient({ faqs }: Props) {
                   <span>IGRS TELANGANA SRO NETWORK</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  4. Hyderabad SRO Offices: SRO Directory
+                  4. Hyderabad SRO Offices: SRO List
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  The Hyderabad metropolitan region spans three key revenue filing districts: <strong>Hyderabad District</strong>, <strong>Ranga Reddy District</strong>, and <strong>Medchal-Malkajgiri District</strong>.
-                  Find your local SRO office, area localities, and official working hours below:
+                  The Hyderabad metropolitan region spans three key revenue registration districts: <strong>Hyderabad District</strong>, <strong>Ranga Reddy District</strong>, and <strong>Medchal-Malkajgiri District</strong>.
+                  Find your local SRO office, jurisdiction areas, and official working hours below:
                 </p>
               </div>
 
@@ -751,7 +751,7 @@ export default function HyderabadLocationClient({ faqs }: Props) {
                         <strong className="text-slate-800">Office Location:</strong> {d.address}
                       </div>
                       <div>
-                        <strong className="text-slate-800">Key Localities:</strong> {d.areas}
+                        <strong className="text-slate-800">Key Areas:</strong> {d.areas}
                       </div>
                       <div>
                         <strong className="text-slate-800">Official Hours:</strong> {d.timings}
@@ -773,8 +773,8 @@ export default function HyderabadLocationClient({ faqs }: Props) {
                   5. Area-Wise Will Drafting Services Across Hyderabad Regions
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Looking for legally checked <strong>Will drafting services in Banjara Hills, HITEC City, Gachibowli, or Secunderabad</strong>? Assets across Greater Hyderabad range from luxury gated community villas in Kokapet and Tellapur to high-rise IT apartments in HITEC City, shop prime plots in Banjara Hills, and cantonment residences in Secunderabad.
-                  Our senior lawyers provide full legal drafting, IGRS slot booking, and SRO accompaniment across all key micro-markets:
+                  Looking for legally checked <strong>Will drafting services in Banjara Hills, HITEC City, Gachibowli, or Secunderabad</strong>? Properties across Greater Hyderabad range from high-end gated community villas in Kokapet and Tellapur to high-rise IT flats in HITEC City, shop prime plots in Banjara Hills, and cantonment homes in Secunderabad.
+                  Our senior lawyers provide full legal drafting, IGRS slot booking, and SRO support across all key micro-markets:
                 </p>
               </div>
 
@@ -785,7 +785,7 @@ export default function HyderabadLocationClient({ faqs }: Props) {
                     <div className="flex items-center justify-between gap-2">
                       <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-rose-50 text-[#C65378] border border-rose-100">
                         <MapPin className="w-3.5 h-3.5" />
-                        Central HNI Corridors
+                        Central HNI Belts
                       </span>
                       <span className="text-[11px] font-semibold text-slate-500 bg-slate-100 px-2.5 py-1 rounded-lg">
                         SRO Banjara Hills
@@ -804,8 +804,8 @@ export default function HyderabadLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Looking for professional <strong>Will drafting services in Banjara Hills &amp; Jubilee Hills</strong>? Banjara Hills and Jubilee Hills house prominent plant families, film personalities, and business leaders.
-                      Our lawyers draft sophisticated Will structures covering luxury independent villas, shop rental assets, family business shareholding, and private trust bequests.
+                      Looking for expert <strong>Will drafting services in Banjara Hills &amp; Jubilee Hills</strong>? Banjara Hills and Jubilee Hills house prominent plant families, film personalities, and business leaders.
+                      Our lawyers draft sophisticated Will structures covering high-end villas, shop rental properties, family business shareholding, and private trust bequests.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -814,13 +814,13 @@ export default function HyderabadLocationClient({ faqs }: Props) {
                         <span>SRO Hub: Red Hills Complex, Nampally (SRO Banjara Hills)</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        IGRS portal slot booking, lawyer representation, and Section 31 doorstep signing for elderly Will makers across Jubilee Hills and Banjara Hills.
+                        IGRS portal slot booking, lawyer representation, and Section 31 doorstep signing for older Will makers across Jubilee Hills and Banjara Hills.
                       </p>
                     </div>
                   </div>
 
                   <div className="pt-4 mt-4 border-t border-slate-100 flex items-center justify-between">
-                    <span className="text-xs font-bold text-slate-500">₹0 Stamp Duty · Nominal IGRS Fee</span>
+                    <span className="text-xs font-bold text-slate-500">₹0 Stamp Duty · Small IGRS Fee</span>
                     <Link
                       href="/start"
                       onClick={handleStartDraft}
@@ -858,8 +858,8 @@ export default function HyderabadLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Get specialized <strong>Will drafting services in HITEC City &amp; Gachibowli</strong>. Cyberabad represents software professionals, tech entrepreneurs, and corporate executives.
-                      Wills for IT professionals incorporate full global asset clauses: US stocks, vested RSUs (Microsoft, Google, Oracle), Indian mutual funds, Demat accounts, and luxury gated community flats.
+                      Get expert <strong>Will drafting services in HITEC City &amp; Gachibowli</strong>. Cyberabad represents software professionals, tech entrepreneurs, and corporate executives.
+                      Wills for IT professionals incorporate full global asset clauses: US stocks, vested RSUs (Microsoft, Google, Oracle), Indian mutual funds, Demat accounts, and high-end gated community flats.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -868,7 +868,7 @@ export default function HyderabadLocationClient({ faqs }: Props) {
                         <span>SRO Hub: MIG Complex, Chandanagar (SRO Serilingampally)</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Fast-track appointment scheduling, dual-witness arrangement, and digital nominee-heir synchronization.
+                        Fast-track appointment booking, dual-witness arrangement, and digital nominee-heir synchronization.
                       </p>
                     </div>
                   </div>
@@ -893,7 +893,7 @@ export default function HyderabadLocationClient({ faqs }: Props) {
                     <div className="flex items-center justify-between gap-2">
                       <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-rose-50 text-[#C65378] border border-rose-100">
                         <MapPin className="w-3.5 h-3.5" />
-                        West Luxury Growth Belt
+                        West High-end Growth Belt
                       </span>
                       <span className="text-[11px] font-semibold text-slate-500 bg-slate-100 px-2.5 py-1 rounded-lg">
                         SRO Rajendranagar / Serilingampally
@@ -912,7 +912,7 @@ export default function HyderabadLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Opt for premier <strong>Will drafting services in Kondapur, Tellapur &amp; Kokapet</strong>. West Hyderabad&apos;s luxury boom encompasses high-rise home towers, duplex villas, and premium shop projects.
+                      Opt for premier <strong>Will drafting services in Kondapur, Tellapur &amp; Kokapet</strong>. West Hyderabad&apos;s luxury boom encompasses high-rise housing towers, duplex villas, and premium shop projects.
                       Our legal experts structure clear Will bequests that specify builder-buyer agreements, undivided share of land (UDS), and society maintenance transfers.
                     </p>
 
@@ -922,7 +922,7 @@ export default function HyderabadLocationClient({ faqs }: Props) {
                         <span>SRO Hub: Pillar No 143, Attapur &amp; Serilingampally</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Specialized drafting for high-value gated community villas, NRI ownership clauses, and GHMC PTIN name change guidance.
+                        Expert drafting for high-value gated community villas, NRI ownership clauses, and GHMC PTIN mutation guidance.
                       </p>
                     </div>
                   </div>
@@ -966,8 +966,8 @@ export default function HyderabadLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Secure expert <strong>Will drafting services in Secunderabad &amp; Marredpally</strong>. Secunderabad features established independent houses, heritage bungalows, and armed forces cantonment assets.
-                      Our lawyers assist senior citizens and defence veterans with Section 31 home filing visits and precise split declarations for family family estates.
+                      Secure expert <strong>Will drafting services in Secunderabad &amp; Marredpally</strong>. Secunderabad features established houses, old bungalows, and armed forces cantonment properties.
+                      Our lawyers assist seniors and defence veterans with Section 31 home registration visits and precise partition declarations for ancestral family estates.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -976,13 +976,13 @@ export default function HyderabadLocationClient({ faqs }: Props) {
                         <span>SRO Hub: Clock Tower Complex, SD Road &amp; Marredpally</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Senior lawyer talk, doorstep signing for retired veterans, and Secunderabad Cantonment Board title records help.
+                        Senior lawyer consult, doorstep signing for retired veterans, and Secunderabad Cantonment Board title records help.
                       </p>
                     </div>
                   </div>
 
                   <div className="pt-4 mt-4 border-t border-slate-100 flex items-center justify-between">
-                    <span className="text-xs font-bold text-slate-500">Cantonment &amp; Family Estates</span>
+                    <span className="text-xs font-bold text-slate-500">Cantonment &amp; Ancestral Estates</span>
                     <Link
                       href="/start"
                       onClick={handleStartDraft}
@@ -1021,7 +1021,7 @@ export default function HyderabadLocationClient({ faqs }: Props) {
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
                       Full <strong>Will drafting services in Kukatpally &amp; Miyapur</strong>. KPHB and surrounding suburbs represent massive home clusters of double-income families and Telugu business owners.
-                      We make sure smooth Will planning for home apartments, independent builder floors, shop retail units, and bank locker contents.
+                      We ensure smooth Will planning for flats, independent builder floors, shop retail units, and bank locker contents.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1030,7 +1030,7 @@ export default function HyderabadLocationClient({ faqs }: Props) {
                         <span>SRO Hub: KPHB Colony 4th Phase (SRO Kukatpally)</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Local lawyer drafting, IGRS appointment token generation, and GHMC circle office name change coordination.
+                        Local lawyer drafting, IGRS appointment token generation, and GHMC circle office mutation support.
                       </p>
                     </div>
                   </div>
@@ -1074,8 +1074,8 @@ export default function HyderabadLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Protect your family assets with <strong>Will drafting services in Dilsukhnagar &amp; LB Nagar</strong>. East Hyderabad features longstanding family residences, shop markets, and plotting ventures.
-                      Drafting a filed Will clarifies joint family rights among multiple siblings, demarcates self-acquired assets, and prevents asset fights across generations.
+                      Protect your family assets with <strong>Will drafting services in Dilsukhnagar &amp; LB Nagar</strong>. East Hyderabad features longstanding family homes, shop markets, and plotting ventures.
+                      Drafting a registered Will clarifies coparcenary rights among multiple siblings, demarcates self-acquired assets, and prevents property fights across generations.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1084,7 +1084,7 @@ export default function HyderabadLocationClient({ faqs }: Props) {
                         <span>SRO Hub: Chikkadpally &amp; Uppal SRO Offices</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Complete support for Telugu family wills, split deed references, and GHMC PTIN title transfers.
+                        Complete support for Telugu family wills, partition deed references, and GHMC PTIN title transfers.
                       </p>
                     </div>
                   </div>
@@ -1110,14 +1110,14 @@ export default function HyderabadLocationClient({ faqs }: Props) {
               <div className="space-y-2">
                 <div className="flex items-center gap-2 text-xs font-black uppercase tracking-wider text-[#C65378]">
                   <FileCheck className="w-4 h-4 text-[#C65378]" />
-                  <span>5-STEP EXECUTION PROTOCOL</span>
+                  <span>5-STEP EXECUTION PROCESS</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  6. Step-by-Step Will Filing in Hyderabad
+                  6. Step-by-Step Will Registration in Hyderabad
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
                   Registering a Will in Hyderabad is straightforward when backed by competent legal counsel.
-                  Follow our checked five-step protocol to create an airtight Will and register it through the IGRS Telangana portal:
+                  Follow our checked five-step process to create an airtight Will and register it through the IGRS Telangana portal:
                 </p>
               </div>
 
@@ -1129,11 +1129,11 @@ export default function HyderabadLocationClient({ faqs }: Props) {
                   </div>
                   <div className="space-y-1.5 flex-1">
                     <h3 className="font-extrabold text-base text-slate-900">
-                      Asset Inventory &amp; Heir Mapping
+                      Asset Inventory &amp; Beneficiary Mapping
                     </h3>
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Compile an exhaustive schedule of all land and cash assets: GHMC apartments, HMDA plots, Dharani farm lands, bank accounts, mutual funds, company equity, and locker contents.
-                      Identify primary heirs, alternate heirs, and appoint an independent Executor.
+                      Compile an exhaustive schedule of all immovable and movable assets: GHMC flats, HMDA plots, Dharani farm lands, bank accounts, mutual funds, company equity, and locker contents.
+                      Identify primary beneficiaries, alternate beneficiaries, and appoint an independent Executor.
                     </p>
                   </div>
                 </div>
@@ -1148,8 +1148,8 @@ export default function HyderabadLocationClient({ faqs }: Props) {
                       Lawyer Drafting &amp; Custom Legal Clauses
                     </h3>
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Draft the Will incorporating needed legal clauses: revocation of prior wills, sound mental capacity declaration, survivorship rules, and specific bequests.
-                      For Telugu families, include clarifications regarding earlier split deeds (<em>Vibhaga Pathram</em>) or gifts given during marriage (<em>Pasupu-Kumkuma</em>).
+                      Draft the Will incorporating mandatory legal clauses: revocation of prior wills, sound mental capacity declaration, survivorship rules, and specific bequests.
+                      For Telugu families, include clarifications about earlier partition deeds (<em>Vibhaga Pathram</em>) or gifts given during marriage (<em>Pasupu-Kumkuma</em>).
                     </p>
                   </div>
                 </div>
@@ -1161,10 +1161,10 @@ export default function HyderabadLocationClient({ faqs }: Props) {
                   </div>
                   <div className="space-y-1.5 flex-1">
                     <h3 className="font-extrabold text-base text-slate-900">
-                      Signing Before Two Independent Witnesses
+                      Signing Before Two Neutral Witnesses
                     </h3>
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Print the final Will on plain white A4 paper. Under Section 63(c) of the Indian Succession Act, the Will maker signs or affixes thumb impressions at the foot of each page in the simultaneous presence of two independent witnesses who are not heirs.
+                      Print the final Will on plain white A4 paper. Under Section 63(c) of the Indian Succession Act, the Will maker signs or affixes thumb impressions at the foot of each page in front of two neutral witnesses who are not beneficiaries.
                     </p>
                   </div>
                 </div>
@@ -1179,8 +1179,8 @@ export default function HyderabadLocationClient({ faqs }: Props) {
                       IGRS Telangana Portal Slot Booking
                     </h3>
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Book an official filing appointment on <strong>filing.telangana.gov.in</strong>.
-                      Select your designated SRO office, input Will maker and witness KYC details, pay the nominal government fee online, and download the official appointment token.
+                      Book an official registration appointment on <strong>registration.telangana.gov.in</strong>.
+                      Select your named SRO office, input Will maker and witness KYC details, pay the small government fee online, and download the official appointment token.
                     </p>
                   </div>
                 </div>
@@ -1192,10 +1192,10 @@ export default function HyderabadLocationClient({ faqs }: Props) {
                   </div>
                   <div className="space-y-1.5 flex-1">
                     <h3 className="font-extrabold text-base text-slate-900">
-                      SRO Biometric Check &amp; Book-III Filing
+                      SRO Biometric Check &amp; Book-III Registration
                     </h3>
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Visit the SRO office with your two witnesses and original IDs. The SRO captures biometric thumb scans and digital webcam photos, records the Will in Book-III, and returns the filed paper with an official filing stamp and endorsement.
+                      Visit the SRO office with your two witnesses and original IDs. The SRO captures biometric thumb scans and digital webcam photos, records the Will in Book-III, and returns the registered paper with an official registration stamp and endorsement.
                     </p>
                   </div>
                 </div>
@@ -1207,14 +1207,14 @@ export default function HyderabadLocationClient({ faqs }: Props) {
               <div className="space-y-2">
                 <div className="flex items-center gap-2 text-xs font-black uppercase tracking-wider text-[#C65378]">
                   <Home className="w-4 h-4 text-[#C65378]" />
-                  <span>DOORSTEP REGISTRATION FOR SENIOR CITIZENS</span>
+                  <span>DOORSTEP REGISTRATION FOR SENIORS</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  7. Section 31 Doorstep Filing for Seniors
+                  7. Section 31 Doorstep Registration for Seniors
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Visiting a crowded government SRO office can be physically exhausting for senior citizens, bedridden elders, or medically infirm Will makers.
-                  <strong>Section 31 of the Filing Act, 1908</strong> allows the SRO to visit the Will maker&apos;s residence or hospital room to complete formal Will filing:
+                  Visiting a crowded government SRO office can be physically exhausting for seniors, bedridden elders, or medically infirm Will makers.
+                  <strong>Section 31 of the Registration Act, 1908</strong> allows the SRO to visit the Will maker&apos;s residence or hospital room to complete formal Will registration:
                 </p>
               </div>
 
@@ -1223,9 +1223,9 @@ export default function HyderabadLocationClient({ faqs }: Props) {
                   <div className="w-8 h-8 rounded-xl bg-rose-50 text-[#C65378] flex items-center justify-center font-bold text-sm">
                     1
                   </div>
-                  <h3 className="font-bold text-sm text-slate-900">Doctor Fitness Paper</h3>
+                  <h3 className="font-bold text-sm text-slate-900">Doctor Fitness Certificate</h3>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    Obtain a medical paper from a filed MBBS practitioner certifying that the Will maker is of sound mind, memory, and capable of understanding the gift.
+                    Obtain a medical certificate from a registered MBBS practitioner certifying that the Will maker is of sound mind, memory, and capable of understanding the gift.
                   </p>
                 </div>
 
@@ -1233,9 +1233,9 @@ export default function HyderabadLocationClient({ faqs }: Props) {
                   <div className="w-8 h-8 rounded-xl bg-rose-50 text-[#C65378] flex items-center justify-center font-bold text-sm">
                     2
                   </div>
-                  <h3 className="font-bold text-sm text-slate-900">Advance SRO Form</h3>
+                  <h3 className="font-bold text-sm text-slate-900">Advance SRO Application</h3>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    Submit a formal requisition letter to the District Registrar along with the doctor&apos;s paper, requesting an official home visit under Section 31.
+                    Submit a formal requisition letter to the District Registrar along with the doctor&apos;s certificate, requesting an official home visit under Section 31.
                   </p>
                 </div>
 
@@ -1245,7 +1245,7 @@ export default function HyderabadLocationClient({ faqs }: Props) {
                   </div>
                   <h3 className="font-bold text-sm text-slate-900">Doorstep Biometric Capture</h3>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    The SRO visits the residence with official registers and biometric scanners, completing thumb scans, photo capture, and Book-III entry at home.
+                    The SRO visits the home with official registers and biometric scanners, completing thumb scans, photo capture, and Book-III entry at home.
                   </p>
                 </div>
               </div>
@@ -1262,7 +1262,7 @@ export default function HyderabadLocationClient({ faqs }: Props) {
                   8. Papers Checklist for IGRS SRO
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Keep these needed papers organized before visiting the SRO office in Hyderabad.
+                  Keep these mandatory papers organized before visiting the SRO office in Hyderabad.
                   Use our free checklist below to track your preparation:
                 </p>
               </div>
@@ -1319,11 +1319,11 @@ export default function HyderabadLocationClient({ faqs }: Props) {
                   <span>MUNICIPAL &amp; REVENUE CLASSIFICATIONS</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  9. Hyderabad Asset Types: GHMC, HMDA &amp; Plots
+                  9. Hyderabad Property Types: GHMC, HMDA &amp; Plots
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Estate steps in Hyderabad differ depending on asset ownership category.
-                  Here is how a legally valid Will addresses specific asset classes:
+                  Succession processes in Hyderabad differ depending on property ownership category.
+                  Here is how a valid Will addresses specific asset classes:
                 </p>
               </div>
 
@@ -1331,42 +1331,42 @@ export default function HyderabadLocationClient({ faqs }: Props) {
                 <div className="bg-white rounded-2xl border border-slate-200/90 p-5 shadow-xs space-y-2">
                   <h3 className="font-bold text-sm text-slate-900">GHMC Apartments &amp; Flats</h3>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    Apartments filed with GHMC Asset Tax ID Numbers (PTIN). A filed Will enables straightforward city name change and transfer of water (HMWSSB) and electricity connections.
+                    Flats registered with GHMC Property Tax ID Numbers (PTIN). A registered Will enables straightforward city mutation and transfer of water (HMWSSB) and electricity connections.
                   </p>
                 </div>
 
                 <div className="bg-white rounded-2xl border border-slate-200/90 p-5 shadow-xs space-y-2">
                   <h3 className="font-bold text-sm text-slate-900">HMDA Approved Layout Plots</h3>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    Open home plots in HMDA layouts across Tellapur, Mokila, and Ghatkesar. The Will must accurately state layout permit numbers, plot numbers, and boundary measurements.
+                    Open housing plots in HMDA layouts across Tellapur, Mokila, and Ghatkesar. The Will must accurately state layout permit numbers, plot numbers, and boundary measurements.
                   </p>
                 </div>
 
                 <div className="bg-white rounded-2xl border border-slate-200/90 p-5 shadow-xs space-y-2">
                   <h3 className="font-bold text-sm text-slate-900">Gated Community Villas</h3>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    Luxury duplex villas in Kokapet, Gandipet, and Narsingi. Precision drafting addresses undivided share of land (UDS) and clubhouse membership transfer rights.
+                    High-end duplex villas in Kokapet, Gandipet, and Narsingi. Precision drafting addresses undivided share of land (UDS) and clubhouse membership transfer rights.
                   </p>
                 </div>
 
                 <div className="bg-white rounded-2xl border border-slate-200/90 p-5 shadow-xs space-y-2">
                   <h3 className="font-bold text-sm text-slate-900">Dharani Farm Lands</h3>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    Farmlands and peri-urban farmhouses in Ranga Reddy and Medchal. Estate requires name change through the Tahsildar on the Dharani portal based on clear Will title.
+                    Farmlands and peri-urban farmhouses in Ranga Reddy and Medchal. Succession requires mutation through the Tahsildar on the Dharani portal based on clear title under the Will.
                   </p>
                 </div>
 
                 <div className="bg-white rounded-2xl border border-slate-200/90 p-5 shadow-xs space-y-2">
                   <h3 className="font-bold text-sm text-slate-900">IT Shares, RSUs &amp; Crypto</h3>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    US equities, vested RSUs, ESOPs, and crypto holdings of Cyberabad software professionals. An appointed executor coordinates global transfer with brokerage platforms.
+                    US equities, vested RSUs, ESOPs, and crypto holdings of Cyberabad software professionals. An appointed executor coordinates global transmission with brokerage platforms.
                   </p>
                 </div>
 
                 <div className="bg-white rounded-2xl border border-slate-200/90 p-5 shadow-xs space-y-2">
                   <h3 className="font-bold text-sm text-slate-900">Shop &amp; Trade Units</h3>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    Retail shops in General Bazaar, Secunderabad, or shop office spaces in Madhapur. Incorporate lease rental assignment clauses directly to named heirs.
+                    Retail shops in General Bazaar, Secunderabad, or shop office spaces in Madhapur. Incorporate lease rental assignment clauses straight to named beneficiaries.
                   </p>
                 </div>
               </div>
@@ -1383,8 +1383,8 @@ export default function HyderabadLocationClient({ faqs }: Props) {
                   10. Official Telangana Government Fees &amp; Charges
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Many citizens mistakenly believe that registering a Will costs a percentage of asset market value.
-                  In reality, Wills are <strong>completely exempt from stamp duty</strong> across Telangana under the Indian Stamp Act, 1899.
+                  Many citizens mistakenly believe that registering a Will costs a percentage of property market value.
+                  In reality, Wills are <strong>fully exempt from stamp duty</strong> across Telangana under the Indian Stamp Act, 1899.
                   Only flat legal fees apply at the SRO office:
                 </p>
               </div>
@@ -1395,7 +1395,7 @@ export default function HyderabadLocationClient({ faqs }: Props) {
                     <tr>
                       <th className="p-3.5 sm:p-4">Legal Fee Component</th>
                       <th className="p-3.5 sm:p-4">Government Charge</th>
-                      <th className="p-3.5 sm:p-4">Legal Office &amp; Notes</th>
+                      <th className="p-3.5 sm:p-4">Legal Authority &amp; Notes</th>
                     </tr>
                   </thead>
                   <tbody className="divide-y divide-slate-100 text-slate-700">
@@ -1405,9 +1405,9 @@ export default function HyderabadLocationClient({ faqs }: Props) {
                       <td className="p-3.5 sm:p-4 text-slate-600">100% exempt under Indian Stamp Act, 1899</td>
                     </tr>
                     <tr>
-                      <td className="p-3.5 sm:p-4 font-semibold text-slate-900">IGRS Filing Fee</td>
+                      <td className="p-3.5 sm:p-4 font-semibold text-slate-900">IGRS Registration Fee</td>
                       <td className="p-3.5 sm:p-4 text-slate-900 font-bold">₹200 to ₹1,000</td>
-                      <td className="p-3.5 sm:p-4 text-slate-600">Nominal legal Book-III filing fee</td>
+                      <td className="p-3.5 sm:p-4 text-slate-600">Small legal Book-III registration fee</td>
                     </tr>
                     <tr>
                       <td className="p-3.5 sm:p-4 font-semibold text-slate-900">Computer Scanning Charges</td>
@@ -1417,7 +1417,7 @@ export default function HyderabadLocationClient({ faqs }: Props) {
                     <tr>
                       <td className="p-3.5 sm:p-4 font-semibold text-slate-900">Section 31 Doorstep Visit Commission</td>
                       <td className="p-3.5 sm:p-4 text-slate-900 font-bold">Official Govt Attendance Fee</td>
-                      <td className="p-3.5 sm:p-4 text-slate-600">Prescribed fee for SRO home visit for senior citizens</td>
+                      <td className="p-3.5 sm:p-4 text-slate-600">Prescribed fee for SRO home visit for seniors</td>
                     </tr>
                   </tbody>
                 </table>
@@ -1429,14 +1429,14 @@ export default function HyderabadLocationClient({ faqs }: Props) {
               <div className="space-y-2">
                 <div className="flex items-center gap-2 text-xs font-black uppercase tracking-wider text-[#C65378]">
                   <Award className="w-4 h-4 text-[#C65378]" />
-                  <span>TRANSPARENT LEGAL PACKAGES</span>
+                  <span>CLEAR LEGAL PACKAGES</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
                   11. Transparent Will Packages &amp; Legal Fees
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
                   Select the estate planning package tailored to your family situation.
-                  All packages include lawyer review, customized Telugu estate clauses, and clear legal guidance:
+                  All packages include lawyer review, custom Telugu estate clauses, and clear legal guidance:
                 </p>
               </div>
 
@@ -1448,7 +1448,7 @@ export default function HyderabadLocationClient({ faqs }: Props) {
                       Essential
                     </div>
                     <div>
-                      <div className="text-3xl font-black text-slate-900">₹1,990</div>
+                      <div className="text-3xl font-black text-slate-900">₹2,490</div>
                       <div className="text-xs text-slate-500 mt-1">Single Will maker · Standard Assets</div>
                     </div>
                     <ul className="text-xs space-y-2.5 text-slate-600">
@@ -1491,12 +1491,12 @@ export default function HyderabadLocationClient({ faqs }: Props) {
                     </div>
                     <div>
                       <div className="text-3xl font-black text-slate-900">₹4,990</div>
-                      <div className="text-xs text-slate-500 mt-1">High Court Lawyer Talk</div>
+                      <div className="text-xs text-slate-500 mt-1">High Court Lawyer Consult</div>
                     </div>
                     <ul className="text-xs space-y-2.5 text-slate-600">
                       <li className="flex items-center gap-2">
                         <Check className="w-4 h-4 text-emerald-600 shrink-0" />
-                        <span>1-on-1 lawyer talk call</span>
+                        <span>1-on-1 lawyer consult call</span>
                       </li>
                       <li className="flex items-center gap-2">
                         <Check className="w-4 h-4 text-emerald-600 shrink-0" />
@@ -1504,11 +1504,11 @@ export default function HyderabadLocationClient({ faqs }: Props) {
                       </li>
                       <li className="flex items-center gap-2">
                         <Check className="w-4 h-4 text-emerald-600 shrink-0" />
-                        <span>Telugu joint family &amp; Pasupu-Kumkuma clauses</span>
+                        <span>Telugu coparcenary &amp; Pasupu-Kumkuma clauses</span>
                       </li>
                       <li className="flex items-center gap-2">
                         <Check className="w-4 h-4 text-emerald-600 shrink-0" />
-                        <span>Doctor fitness paper format</span>
+                        <span>Doctor fitness certificate format</span>
                       </li>
                       <li className="flex items-center gap-2">
                         <Check className="w-4 h-4 text-emerald-600 shrink-0" />
@@ -1534,7 +1534,7 @@ export default function HyderabadLocationClient({ faqs }: Props) {
                     </div>
                     <div>
                       <div className="text-3xl font-black text-slate-900">₹9,990</div>
-                      <div className="text-xs text-slate-500 mt-1">End-to-End Filing Support</div>
+                      <div className="text-xs text-slate-500 mt-1">End-to-End Registration Support</div>
                     </div>
                     <ul className="text-xs space-y-2.5 text-slate-600">
                       <li className="flex items-center gap-2">
@@ -1547,7 +1547,7 @@ export default function HyderabadLocationClient({ faqs }: Props) {
                       </li>
                       <li className="flex items-center gap-2">
                         <Check className="w-4 h-4 text-emerald-600 shrink-0" />
-                        <span>Physical lawyer accompaniment at SRO</span>
+                        <span>Physical lawyer support at SRO</span>
                       </li>
                       <li className="flex items-center gap-2">
                         <Check className="w-4 h-4 text-emerald-600 shrink-0" />
@@ -1582,7 +1582,7 @@ export default function HyderabadLocationClient({ faqs }: Props) {
                   12. Frequently Asked Questions: Hyderabad Wills
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Clear answers to key legal questions about Will drafting, SRO filing, and asset split in Hyderabad:
+                  Clear answers to key legal questions about Will drafting, SRO registration, and asset split in Hyderabad:
                 </p>
               </div>
 
@@ -1627,7 +1627,7 @@ export default function HyderabadLocationClient({ faqs }: Props) {
                   13. Legal References &amp; Telangana Legal Links
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Authoritative statutes and official Telangana state web portals governing Will drafting and estate:
+                  Trusted statutes and official Telangana state web portals governing Will drafting and succession:
                 </p>
               </div>
 
@@ -1643,7 +1643,7 @@ export default function HyderabadLocationClient({ faqs }: Props) {
                     <ArrowRight className="w-3.5 h-3.5 text-slate-400 group-hover:text-[#C65378] group-hover:translate-x-0.5 transition-all" />
                   </div>
                   <p className="text-[11px] text-slate-500">
-                    Official Filing and Stamps Office appointment booking &amp; guidelines.
+                    Official Registration and Stamps Department appointment booking &amp; guidelines.
                   </p>
                 </a>
 
@@ -1654,11 +1654,11 @@ export default function HyderabadLocationClient({ faqs }: Props) {
                   className="p-4 rounded-2xl bg-white border border-slate-200/90 hover:border-[#C65378] transition-all space-y-1 block shadow-xs group"
                 >
                   <div className="font-bold text-xs sm:text-sm text-slate-900 group-hover:text-[#C65378] transition-colors flex items-center justify-between">
-                    <span>GHMC City City Board</span>
+                    <span>GHMC Municipal Corporation</span>
                     <ArrowRight className="w-3.5 h-3.5 text-slate-400 group-hover:text-[#C65378] group-hover:translate-x-0.5 transition-all" />
                   </div>
                   <p className="text-[11px] text-slate-500">
-                    Asset tax name change and title transfer portal across Greater Hyderabad.
+                    Property tax mutation and title transfer portal across Greater Hyderabad.
                   </p>
                 </a>
 
@@ -1673,7 +1673,7 @@ export default function HyderabadLocationClient({ faqs }: Props) {
                     <ArrowRight className="w-3.5 h-3.5 text-slate-400 group-hover:text-[#C65378] group-hover:translate-x-0.5 transition-all" />
                   </div>
                   <p className="text-[11px] text-slate-500">
-                    Farm land records, passbooks, and estate name change in Telangana.
+                    Farm land records, passbooks, and succession mutation in Telangana.
                   </p>
                 </a>
 
@@ -1688,7 +1688,7 @@ export default function HyderabadLocationClient({ faqs }: Props) {
                     <ArrowRight className="w-3.5 h-3.5 text-slate-400 group-hover:text-[#C65378] group-hover:translate-x-0.5 transition-all" />
                   </div>
                   <p className="text-[11px] text-slate-500">
-                    Judicial decisions regarding Indian Succession Act, non-presidency probate, and joint family rights.
+                    Judicial decisions about Indian Succession Act, optional probate, and coparcenary rights.
                   </p>
                 </a>
               </div>
@@ -1756,7 +1756,7 @@ export default function HyderabadLocationClient({ faqs }: Props) {
           >
             <div className="flex items-center justify-between pb-3 border-b border-slate-200">
               <span className="font-bold text-sm text-slate-900">
-                Visual Blueprint: Hyderabad Will Drafting &amp; SRO Filing
+                Visual Blueprint: Hyderabad Will Drafting &amp; SRO Registration
               </span>
               <button
                 onClick={() => setShowHighResModal(false)}

@@ -212,7 +212,7 @@ export default function TamilNaduPattaChittaTransferCheckerPage() {
             name: "What can I do if the Tahsildar rejects my Patta transfer application?",
             acceptedAnswer: {
               "@type": "Answer",
-              text: "You can file a first appeal before the Revenue Divisional Officer (RDO) under Section 12 of the Tamil Nadu Patta Pass Book Act, 1983 (Rule 14). Against an RDO order, you can file a revision before the District Revenue Officer (DRO) under Section 13. If there is a title fight, you must file a declaration suit in a Civil Court under the Proviso to Section 14.",
+              text: "You can file a first appeal before the Revenue Divisional Officer (RDO) under Section 12 of the Tamil Nadu Patta Pass Book Act, 1983 (Rule 14). Against an RDO order, you can file a revision before the District Revenue Officer (DRO) under Section 13. If there is a title dispute, you must file a declaration suit in a Civil Court under the Proviso to Section 14.",
             },
           },
         ],

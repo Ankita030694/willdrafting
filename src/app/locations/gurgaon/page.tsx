@@ -86,7 +86,7 @@ export const GURGAON_FAQS = [
   },
   {
     q: "Is court probate required for a Will in Gurgaon?",
-    a: "No. Under Section 213 read with Section 57(a) and 57(b) of the Indian Succession Act, 1925, probate is mandatory only for properties located within the historical presidency towns of Mumbai, Kolkata, and Chennai. Haryana is a non-presidency state. The Hon'ble Punjab & Haryana High Court in landmark rulings (including Ram Chand v. Raghbir Singh and Kanta v. State of Haryana) has established that probate is not compulsory in Haryana for Hindu, Sikh, Jain, or Buddhist Wills.",
+    a: "No. Probate is no longer mandatory anywhere in India. The Repealing and Amending Act, 2025 removed Section 213, the old rule for Mumbai, Kolkata, and Chennai. The Hon'ble Punjab & Haryana High Court in landmark rulings (including Ram Chand v. Raghbir Singh and Kanta v. State of Haryana) has established that probate is not compulsory in Haryana for Hindu, Sikh, Jain, or Buddhist Wills.",
   },
   {
     q: "What is the official government fee to register a Will in Gurgaon on Jamabandi?",
@@ -143,7 +143,7 @@ export default function GurgaonLocationPage() {
         url: canonicalUrl,
         name: "Will Drafting in Gurgaon: Online Will Services in NCR",
         description:
-          "Protect family asset in Gurgaon. Expert online Will drafting, HSVP floor transfer advice, and SRO filing guidance in Gurugram.",
+          "Protect family property in Gurgaon. Expert online Will drafting, HSVP floor transfer advice, and SRO registration guidance in Gurugram.",
         isPartOf: {
           "@type": "WebSite",
           "@id": "https://www.willdrafting.in/#website",
@@ -190,7 +190,7 @@ export default function GurgaonLocationPage() {
         "@id": `${canonicalUrl}#legalservice`,
         name: "WillDrafting Gurgaon - Estate Planning & HSVP Succession",
         description:
-          "Professional Will drafting, lawyer check, and SRO office e-token filing support across Gurgaon, Wazirabad, Badshahpur.",
+          "Professional Will drafting, lawyer check, and SRO office e-token registration support across Gurgaon, Wazirabad, Badshahpur.",
         url: canonicalUrl,
         image: imageUrl,
         telephone: "+91-8700343611",
@@ -217,14 +217,14 @@ export default function GurgaonLocationPage() {
           { "@type": "City", name: "Manesar" },
           { "@type": "City", name: "Palam Vihar" },
         ],
-        priceRange: "₹1,990 - ₹9,990",
+        priceRange: "₹2,490 - ₹9,990",
         hasOfferCatalog: {
           "@type": "OfferCatalog",
           name: "Gurgaon Will Drafting & Registration Services",
           itemListElement: [
             {
               "@type": "Offer",
-              price: "1990",
+              price: "2490",
               priceCurrency: "INR",
               itemOffered: {
                 "@type": "Service",
@@ -264,7 +264,7 @@ export default function GurgaonLocationPage() {
             "@type": "HowToStep",
             position: 1,
             name: "List Your Assets and HSVP Properties",
-            text: "Compile your Gurgaon asset details including HSVP allotment letters, builder floor conveyance deeds, bank accounts, and mutual funds. Name your heirs and an executor.",
+            text: "Compile your Gurgaon property details including HSVP allotment letters, builder floor conveyance deeds, bank accounts, and mutual funds. Name your beneficiaries and an executor.",
           },
           {
             "@type": "HowToStep",
@@ -276,19 +276,19 @@ export default function GurgaonLocationPage() {
             "@type": "HowToStep",
             position: 3,
             name: "Execute Before Two Independent Witnesses",
-            text: "Print the Will on plain A4 paper and sign each page in the presence of two independent adult witnesses who are not heirs in the paper.",
+            text: "Print the Will on plain A4 paper and sign each page in the presence of two independent adult witnesses who are not beneficiaries in the document.",
           },
           {
             "@type": "HowToStep",
             position: 4,
             name: "Book Gurugram SRO Appointment on Jamabandi Portal",
-            text: "Book an e-token slot on jamabandi.nic.in for your relevant Tehsil (Gurgaon Sadar, Wazirabad, Badshahpur, or Manesar) and pay the nominal ₹100 filing fee online.",
+            text: "Book an e-token slot on jamabandi.nic.in for your relevant Tehsil (Gurgaon Sadar, Wazirabad, Badshahpur, or Manesar) and pay the nominal ₹100 registration fee online.",
           },
           {
             "@type": "HowToStep",
             position: 5,
             name: "Complete Biometric Verification at Sub-Registrar Office",
-            text: "Visit the Tehsil office with your two witnesses and original IDs for biometric fingerprinting, digital photo capture, and official Book III filing.",
+            text: "Visit the Tehsil office with your two witnesses and original IDs for biometric fingerprinting, digital photo capture, and official Book III registration.",
           },
         ],
       },

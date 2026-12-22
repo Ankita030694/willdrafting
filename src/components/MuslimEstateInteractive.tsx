@@ -92,13 +92,13 @@ const SHARIA_SCENARIOS: MuslimEstateScenario[] = [
     challengeSummary:
       "Families worry about court delays and high probate fees when executing a Muslim Will in India.",
     legalMechanism:
-      "Under Section 213(2) of the Indian Succession Act, 1925, Muslim Wills do not need court probate anywhere in India. Registering the Wasiyat with the Sub-Registrar creates a secure public record. This protects against false forgery claims.",
+      "Muslim Wills do not need court probate anywhere in India. Registering the Wasiyat with the Sub-Registrar creates a secure public record. This protects against false forgery claims.",
     statutoryPrecedent:
-      "Section 213(2) Indian Succession Act, 1925 & Registration Act s. 17",
+      "Muslim Personal Law & Registration Act s. 18",
     recommendedInstrument:
       "Advocate-Verified & Sub-Registrar Registered Muslim Wasiyatnama",
     checklist: [
-      "Confirm probate exemption under Section 213(2) to save court fees",
+      "Skip probate, which is not needed, to save court fees",
       "Sign before two adult male Muslim witnesses or acceptable attestors",
       "Lodge the original Will with the Sub-Registrar for secure archival",
     ],

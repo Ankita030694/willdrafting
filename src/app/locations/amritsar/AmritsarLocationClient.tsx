@@ -109,20 +109,20 @@ const INITIAL_CHECKLIST = [
   },
   {
     id: "item-2",
-    label: "Original Aadhaar Card & PAN / Passport of Will maker",
+    label: "Aadhaar Card & PAN / Passport of Will maker",
     detail: "Essential for biometric identity validation, electronic thumbprint, and digital photo at NGDRS counter.",
     checked: true,
   },
   {
     id: "item-3",
-    label: "Two Independent Adult Witnesses with Aadhaar",
-    detail: "Must carry original photo IDs and must not be heirs receiving any asset under the Will.",
+    label: "Two Neutral Adult Witnesses with Aadhaar",
+    detail: "Must carry original photo IDs and must not be beneficiaries receiving any asset under the Will.",
     checked: true,
   },
   {
     id: "item-4",
-    label: "Filed Doctor Sound Mind Note (MBBS / MD)",
-    detail: "Strongly advised for senior citizens aged 60+ to certify sound sound mind and lucidity.",
+    label: "Registered Doctor Mental Fitness Certificate (MBBS / MD)",
+    detail: "Strongly advised for seniors aged 60+ to certify sound mind and lucidity.",
     checked: false,
   },
   {
@@ -133,20 +133,20 @@ const INITIAL_CHECKLIST = [
   },
   {
     id: "item-6",
-    label: "ADA Allotment Letters & MCA Asset Tax Receipts",
-    detail: "Ownership records for Amritsar Development Office plots or City City Board Amritsar assessments.",
+    label: "ADA Allotment Letters & MCA Property Tax Receipts",
+    detail: "Ownership records for Amritsar Development Authority plots or Municipal Corporation Amritsar assessments.",
     checked: false,
   },
   {
     id: "item-7",
     label: "Jamabandi Fard & Khasra / Khewat Extracts",
-    detail: "Recent computerized land records from plrs.org.in for farm farmlands in Ajnala, Majitha, or Baba Bakala.",
+    detail: "Recent digital land records from plrs.org.in for farmlands in Ajnala, Majitha, or Baba Bakala.",
     checked: false,
   },
   {
     id: "item-8",
     label: "NRI Passport & Foreign Residence Proof (If Applicable)",
-    detail: "Essential for NRI Will makers bequeathing family Punjabi assets or cross-border assets.",
+    detail: "Essential for NRI Will makers leaving ancestral Punjabi properties or cross-border assets.",
     checked: false,
   },
 ];
@@ -239,11 +239,11 @@ export default function AmritsarLocationClient({ faqs }: Props) {
 
               {/* Strictly 1 H1 Tag: Length 56 characters */}
               <h1 className="text-3xl sm:text-4xl md:text-5xl font-extrabold tracking-tight leading-tight text-white drop-shadow-xs">
-                Will Drafting Services in Amritsar: NRI Estate Guide
+                Will Drafting Services in Amritsar: NRI Succession Guide
               </h1>
 
               <p className="text-base sm:text-lg text-slate-200 leading-relaxed font-normal max-w-2xl">
-                Draft a legally watertight Will for your ADA home plots, Ranjit Avenue bungalows, shop havelis, and NRI family farmlands in Ajnala and Majitha. Get senior Punjab &amp; Haryana High Court lawyer drafting, NGDRS Punjab slot booking, and Section 31 doorstep signing.
+                Draft a legally watertight Will for your ADA housing plots, Ranjit Avenue bungalows, commercial havelis, and NRI ancestral farmlands in Ajnala and Majitha. Get senior Punjab &amp; Haryana High Court lawyer drafting, NGDRS Punjab slot booking, and Section 31 doorstep signing.
               </p>
 
               <div className="pt-2 flex flex-col sm:flex-row items-stretch sm:items-center gap-4">
@@ -260,7 +260,7 @@ export default function AmritsarLocationClient({ faqs }: Props) {
                   className="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-full bg-white/10 text-white font-bold text-sm sm:text-base hover:bg-white/15 transition-all border border-white/20 text-center"
                 >
                   <MapPin className="w-4 h-4 text-rose-300" />
-                  <span>Amritsar SRO Directory</span>
+                  <span>Amritsar SRO List</span>
                 </a>
               </div>
 
@@ -344,7 +344,7 @@ export default function AmritsarLocationClient({ faqs }: Props) {
             {/* Stat 3 */}
             <div className="bg-white/70 sm:bg-transparent rounded-xl sm:rounded-none p-2.5 sm:p-3 border border-[#172228]/10 sm:border-0 md:border-l md:border-[#172228]/10 shadow-2xs sm:shadow-none flex flex-col items-center justify-center">
               <span className="block text-sm min-[390px]:text-base sm:text-xl lg:text-2xl font-extrabold text-[#172228] tracking-tight leading-tight whitespace-nowrap">
-                A Choice Probate
+                Optional Probate
               </span>
               <span className="text-[9px] min-[390px]:text-[10px] sm:text-xs font-bold uppercase tracking-wider text-[#55636D] mt-1 leading-tight">
                 Punjab &amp; Haryana HC Rule
@@ -485,33 +485,33 @@ export default function AmritsarLocationClient({ faqs }: Props) {
                   <span>AMRITSAR ESTATE SUCCESSION BRIEF</span>
                 </div>
                 <h2 className="text-xl md:text-2xl font-extrabold text-slate-900 tracking-tight leading-snug mb-6">
-                  Key Highlights: Will Making &amp; Filing in Amritsar
+                  Key Highlights: Will Making &amp; Registration in Amritsar
                 </h2>
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                   <div className="p-4 rounded-2xl bg-slate-50/70 border border-slate-100 space-y-1.5">
                     <div className="flex items-center gap-2 font-bold text-sm text-slate-900">
                       <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0" />
-                      <span>A Choice Filing</span>
+                      <span>Optional Registration</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Wills written on plain paper before two witnesses are legally binding under Section 18(e) of the Filing Act. However, Book III filing on NGDRS Punjab shields against fraudulent name change fights.
+                      Wills written on plain paper before two witnesses are binding under Section 18(e) of the Registration Act. Still, Book III registration on NGDRS Punjab shields against fraudulent mutation fights.
                     </p>
                   </div>
 
                   <div className="p-4 rounded-2xl bg-slate-50/70 border border-slate-100 space-y-1.5">
                     <div className="flex items-center gap-2 font-bold text-sm text-slate-900">
                       <Scale className="w-4 h-4 text-emerald-600 shrink-0" />
-                      <span>Probate Not Needed</span>
+                      <span>Probate Not Compulsory</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Under Section 213 read with Section 57 of the Indian Succession Act, court probate is strictly non-needed across Punjab. A filed Will enables direct name change with ADA and the Revenue Office.
+                      Court probate is strictly non-mandatory across Punjab. A registered Will enables direct mutation with ADA and the Revenue Department.
                     </p>
                   </div>
 
                   <div className="p-4 rounded-2xl bg-slate-50/70 border border-slate-100 space-y-1.5">
                     <div className="flex items-center gap-2 font-bold text-sm text-slate-900">
                       <Globe className="w-4 h-4 text-emerald-600 shrink-0" />
-                      <span>NRI Family Land Protection</span>
+                      <span>NRI Ancestral Land Protection</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
                       Custom cross-border Will bequests prevent illegal encroachers (kabza) from forging power of attorney deeds over valuable farmlands in Ajnala, Majitha, and Baba Bakala during overseas stays.
@@ -524,7 +524,7 @@ export default function AmritsarLocationClient({ faqs }: Props) {
                       <span>Flat ₹500 Government Fee</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Zero ad-valorem stamp duty applies on Will Wills in Punjab. Filing requires solely a legal fee of ₹500 plus nominal computer scanning charges via the official Cyber Treasury portal.
+                      Zero ad-valorem stamp duty applies on Wills in Punjab. Registration requires solely a legal fee of ₹500 plus small computer scanning charges via the official Cyber Treasury portal.
                     </p>
                   </div>
                 </div>
@@ -539,10 +539,10 @@ export default function AmritsarLocationClient({ faqs }: Props) {
                   <span>STATUTORY FRAMEWORK &amp; ESTATE JURISDICTION</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  1. Punjab Estate Framework: Indian Succession Act Rules
+                  1. Punjab Estate Rules: Indian Succession Act Rules
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Estate in Amritsar is governed by the Indian Succession Act, 1925, alongside the Hindu Succession Act, 1956 and the Punjab Land Revenue Act, 1887. Whether you own self-acquired bungalows in Ranjit Avenue, family farm land in Ajnala, or shop havelis near the Golden Temple, signing a checked Will eliminates ambiguous without a Will estate.
+                  Succession in Amritsar is governed by the Indian Succession Act, 1925, alongside the Hindu Succession Act, 1956 and the Punjab Land Revenue Act, 1887. Whether you own self-acquired bungalows in Ranjit Avenue, ancestral farm land in Ajnala, or commercial havelis near the Golden Temple, signing a checked Will ends ambiguous intestate succession.
                 </p>
               </div>
 
@@ -555,7 +555,7 @@ export default function AmritsarLocationClient({ faqs }: Props) {
                     Section 59: Will Capacity
                   </h3>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    Every major of sound mind, including married women, can dispose of their asset by Will. Senior citizens can protect their Will from undue influence fights by getting an MBBS mental fitness paper.
+                    Every major of sound mind, including married women, can dispose of their property by Will. Seniors can protect their Will from undue influence fights by getting an MBBS mental fitness certificate.
                   </p>
                 </div>
 
@@ -567,7 +567,7 @@ export default function AmritsarLocationClient({ faqs }: Props) {
                     Section 63: Witness Signing Rules
                   </h3>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    The Will maker must sign or affix their thumb impression in the presence of at least two adult witnesses. Each witness must attest the Will in the visual presence of the Will maker to make sure legal validity.
+                    The Will maker must sign or affix their thumb impression in the presence of at least two adult witnesses. Each witness must attest the Will in the visual presence of the Will maker to ensure legal validity.
                   </p>
                 </div>
 
@@ -576,10 +576,10 @@ export default function AmritsarLocationClient({ faqs }: Props) {
                     03
                   </div>
                   <h3 className="font-extrabold text-base text-slate-900">
-                    Section 67: Heir Disqualification
+                    Section 67: Beneficiary Disqualification
                   </h3>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    Any bequest or appointment made to an signing witness, or their spouse, is void. In Amritsar, make sure your witnesses are independent people with no beneficial interest in the bequeathed assets.
+                    Any bequest or appointment made to an attesting witness, or their spouse, is void. In Amritsar, ensure your witnesses are independent people with no beneficial interest in the left properties.
                   </p>
                 </div>
               </div>
@@ -593,10 +593,10 @@ export default function AmritsarLocationClient({ faqs }: Props) {
                   <span>REGISTRATION LEGALITIES &amp; EVIDENTIARY VALUE</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  2. Voluntary Filing: NGDRS Punjab Book III Rules
+                  2. Voluntary Registration: NGDRS Punjab Book III Rules
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Under Section 18(e) of the Filing Act, 1908, registering a Will is a choice in Punjab. A Will written on ordinary white paper is legally valid if properly signed. However, registering your Will at an Amritsar SRO office through NGDRS Punjab provides decisive proof advantages.
+                  Under Section 18(e) of the Registration Act, 1908, registering a Will is optional in Punjab. A Will written on ordinary white paper is valid if properly signed. Still, registering your Will at an Amritsar SRO office through NGDRS Punjab provides decisive legal advantages.
                 </p>
               </div>
 
@@ -604,7 +604,7 @@ export default function AmritsarLocationClient({ faqs }: Props) {
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                   <div className="space-y-3">
                     <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-rose-50 text-[#C65378]">
-                      Plain Will
+                      Unregistered Will
                     </span>
                     <h3 className="text-lg font-bold text-slate-900">
                       Vulnerable to Forgery Allegations
@@ -616,18 +616,18 @@ export default function AmritsarLocationClient({ faqs }: Props) {
                       </li>
                       <li className="flex items-start gap-2">
                         <AlertTriangle className="w-4 h-4 text-amber-500 shrink-0 mt-0.5" />
-                        <span>The Amritsar Development Office (ADA) mandates public newspaper notices with a needed 30-day objection window.</span>
+                        <span>The Amritsar Development Authority (ADA) mandates public newspaper notices with a mandatory 30-day objection window.</span>
                       </li>
                       <li className="flex items-start gap-2">
                         <AlertTriangle className="w-4 h-4 text-amber-500 shrink-0 mt-0.5" />
-                        <span>Revenue Patwaris may refuse fast-track Inteqal (name change) without exhaustive civil indemnity bonds.</span>
+                        <span>Revenue Patwaris may refuse fast-track Inteqal (mutation) without exhaustive civil indemnity bonds.</span>
                       </li>
                     </ul>
                   </div>
 
                   <div className="space-y-3">
                     <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-emerald-50 text-emerald-700">
-                      NGDRS Filed Will
+                      NGDRS Registered Will
                     </span>
                     <h3 className="text-lg font-bold text-slate-900">
                       Book III Permanent Custody
@@ -662,7 +662,7 @@ export default function AmritsarLocationClient({ faqs }: Props) {
                   3. Probate Exemption: Punjab &amp; Haryana High Court Law
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  One of the most persistent misconceptions among asset owners in Amritsar is that a court-issued probate is needed to inherit or mutate asset. Under the Indian Succession Act, probate is needed only within the presidency towns of Mumbai, Kolkata, and Chennai.
+                  One of the most persistent misconceptions among property owners in Amritsar is that a court-issued probate is mandatory to inherit or mutate property. Probate is no longer mandatory anywhere in India. The Repealing and Amending Act, 2025 removed Section 213, the old rule for Mumbai, Kolkata, and Chennai.
                 </p>
               </div>
 
@@ -675,7 +675,7 @@ export default function AmritsarLocationClient({ faqs }: Props) {
                     Ram Chand v. Sardara Singh (AIR 1962 P&amp;H 382)
                   </h3>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                    The High Court of Punjab &amp; Haryana has conclusively reaffirmed in <em>Ram Chand v. Sardara Singh</em> and subsequent rulings (including <em>Madan Lal v. Dev Raj</em>) that Section 213(2) of the Indian Succession Act exempts Wills signed by Hindus, Sikhs, Jains, and Buddhists in Punjab from needed probate.
+                    The High Court of Punjab &amp; Haryana has conclusively reaffirmed in <em>Ram Chand v. Sardara Singh</em> and subsequent rulings (including <em>Madan Lal v. Dev Raj</em>) that Wills signed by Hindus, Sikhs, Jains, and Buddhists in Punjab do not need probate. Since December 2025, this is the rule across India.
                   </p>
                   <div className="pt-2 text-xs text-slate-500 flex items-center gap-1.5">
                     <CheckCircle2 className="w-3.5 h-3.5 text-emerald-600" />
@@ -685,13 +685,13 @@ export default function AmritsarLocationClient({ faqs }: Props) {
 
                 <div className="rounded-3xl bg-white border border-slate-200/90 p-5 sm:p-6 shadow-xs space-y-3">
                   <span className="text-xs font-bold text-[#C65378] uppercase tracking-wider">
-                    Voluntary Filings: High-Value Fights
+                    Voluntary Filings: High-Value Disputes
                   </span>
                   <h3 className="font-bold text-base text-slate-900">
                     When is Probate Filed in Amritsar District Court?
                   </h3>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                    An executor may voluntarily file for probate or letters of management before the District Judge in Amritsar only if hostile co-heirs initiate split suits or fight sound mind. A decree of probate acts as a judgment <em>in rem</em> that conclusively settles ownership.
+                    An executor may by choice file for probate or letters of administration before the District Judge in Amritsar only if hostile co-heirs initiate partition suits or fight sound mind. A decree of probate acts as a judgment <em>in rem</em> that clearly settles ownership.
                   </p>
                   <div className="pt-2 text-xs text-slate-500 flex items-center gap-1.5">
                     <AlertTriangle className="w-3.5 h-3.5 text-[#C65378]" />
@@ -706,13 +706,13 @@ export default function AmritsarLocationClient({ faqs }: Props) {
               <div className="space-y-2">
                 <div className="flex items-center gap-2 text-xs font-black uppercase tracking-wider text-[#C65378]">
                   <MapPin className="w-4 h-4 text-[#C65378]" />
-                  <span>SRO JURISDICTION DIRECTORY</span>
+                  <span>SRO JURISDICTION LIST</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  4. Amritsar SRO Offices: SRO District Directory
+                  4. Amritsar SRO Offices: SRO District List
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Amritsar district operates designated SRO Offices under the Office of Revenue, Rehabilitation and Disaster Management Punjab (NGDRS Punjab). Under Section 32 of the Filing Act, your Will can be filed at the SRO office having area over your permanent residence or where any part of your real estate is situated.
+                  Amritsar district operates named SRO Offices under the Office of Revenue, Rehabilitation and Disaster Management Punjab (NGDRS Punjab). Under Section 32 of the Registration Act, your Will can be registered at the SRO office having jurisdiction over your permanent home or where any part of your real estate is situated.
                 </p>
               </div>
 
@@ -763,7 +763,7 @@ export default function AmritsarLocationClient({ faqs }: Props) {
                   <div className="flex flex-wrap items-center justify-between gap-3 pb-3 border-b border-slate-200">
                     <div>
                       <span className="text-xs font-bold uppercase tracking-wider text-[#C65378] block">
-                        Amritsar Filing District
+                        Amritsar Registration District
                       </span>
                       <h3 className="text-lg font-extrabold text-slate-900">
                         {activeHubData.sro}
@@ -784,14 +784,14 @@ export default function AmritsarLocationClient({ faqs }: Props) {
                       <p className="text-slate-600">{activeHubData.timings}</p>
                     </div>
                     <div className="md:col-span-2 space-y-1">
-                      <span className="font-bold text-slate-900 block">Key Localities in Area:</span>
+                      <span className="font-bold text-slate-900 block">Key Areas in Area:</span>
                       <p className="text-slate-600 leading-relaxed">{activeHubData.areas}</p>
                     </div>
                   </div>
 
                   <div className="pt-3 flex flex-wrap gap-4 items-center justify-between border-t border-slate-200/70 text-xs">
                     <span className="text-slate-500">
-                      Official Portal: <strong>igr.punjab.gov.in (NGDRS Punjab)</strong>
+                      Portal: <strong>igr.punjab.gov.in (NGDRS Punjab)</strong>
                     </span>
                     <a
                       href="/contact"
@@ -813,10 +813,10 @@ export default function AmritsarLocationClient({ faqs }: Props) {
                   <span>LOCAL AREA COVERAGE &amp; ASSET NUANCES</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  5. Localities Covered: Area-Wise Will Drafting in Amritsar
+                  5. Areas Covered: Area-Wise Will Drafting in Amritsar
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Real estate in Amritsar spans prestigious planned home sectors in Ranjit Avenue and Green Avenue, historic shop trade hubs around the Golden Temple, defense bungalows in Cantonment, and NRI family farmlands in Ajnala and Baba Bakala. Our estate planning lawyers provide specialized drafting, NGDRS slot booking, and SRO accompaniment across all key micro-markets:
+                  Real estate in Amritsar spans prestigious planned housing sectors in Ranjit Avenue and Green Avenue, historic commercial trade hubs around the Golden Temple, defense bungalows in Cantonment, and NRI ancestral farmlands in Ajnala and Baba Bakala. Our estate planning lawyers provide expert drafting, NGDRS slot booking, and SRO support across all key micro-markets:
                 </p>
               </div>
 
@@ -846,7 +846,7 @@ export default function AmritsarLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Specialized <strong>Will drafting services in Ranjit Avenue</strong> and Green Avenue for premium independent kothis, ADA plotted developments, and corporate business assets. Drafts clear clauses for Amritsar Development Office plot re-allotment, City City Board tax record substitutions, and liquid financial assets.
+                      Expert <strong>Will drafting services in Ranjit Avenue</strong> and Green Avenue for premium independent kothis, ADA plotted developments, and corporate business assets. Drafts clear clauses for Amritsar Development Authority plot re-allotment, Municipal Corporation tax record substitutions, and liquid financial assets.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -855,7 +855,7 @@ export default function AmritsarLocationClient({ faqs }: Props) {
                         <span>SRO Hub: SRO 2, Majitha Road Complex</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        NGDRS Punjab slot scheduling, lawyer physical attendance, and Section 31 doorstep signing for senior citizens.
+                        NGDRS Punjab slot booking, lawyer physical attendance, and Section 31 doorstep signing for seniors.
                       </p>
                     </div>
                   </div>
@@ -899,7 +899,7 @@ export default function AmritsarLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Customized <strong>Will drafting services in Mall Road</strong> and Civil Lines for historic colonial-era bungalows, doctors&apos; clinics, boutique shop showrooms, and prominent family trusts. Includes life-interest clauses for surviving spouses and doctor mental capacity certifications.
+                      Custom <strong>Will drafting services in Mall Road</strong> and Civil Lines for historic colonial-era bungalows, doctors&apos; clinics, boutique commercial showrooms, and prominent family trusts. Includes life-interest clauses for surviving spouses and doctor mental capacity certifications.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -908,13 +908,13 @@ export default function AmritsarLocationClient({ faqs }: Props) {
                         <span>SRO Hub: District Courts, Kachehri Compound</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        High-net-worth estate structuring, private family asset mapping, and expedited Book III filing.
+                        High-net-worth estate structuring, private family asset mapping, and faster Book III registration.
                       </p>
                     </div>
                   </div>
 
                   <div className="pt-4 mt-4 border-t border-slate-100 flex items-center justify-between">
-                    <span className="text-xs font-bold text-slate-500">Shop &amp; Home</span>
+                    <span className="text-xs font-bold text-slate-500">Commercial &amp; Home</span>
                     <Link
                       href="/start"
                       onClick={handleStartDraft}
@@ -952,7 +952,7 @@ export default function AmritsarLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Full <strong>Will drafting services in Golden Temple Corridor</strong> for traditional textile, dry fruit, shawl manufacturing, and gold jewelry merchants. Resolves multi-generation joint family tenancy rights, partitioned shop allocations, and family partnership equity.
+                      Full <strong>Will drafting services in Golden Temple Corridor</strong> for traditional textile, dry fruit, shawl factory, and gold jewelry merchants. Resolves multi-generation coparcenary tenancy rights, partitioned shop allocations, and family partnership equity.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -961,13 +961,13 @@ export default function AmritsarLocationClient({ faqs }: Props) {
                         <span>SRO Hub: Kachehri Compound, Amritsar 1</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Family haveli estate, partnership deed alignment, and seamless filing.
+                        Ancestral haveli succession, partnership deed alignment, and smooth registration.
                       </p>
                     </div>
                   </div>
 
                   <div className="pt-4 mt-4 border-t border-slate-100 flex items-center justify-between">
-                    <span className="text-xs font-bold text-slate-500">Family Havelis &amp; Shops</span>
+                    <span className="text-xs font-bold text-slate-500">Ancestral Havelis &amp; Shops</span>
                     <Link
                       href="/start"
                       onClick={handleStartDraft}
@@ -1005,7 +1005,7 @@ export default function AmritsarLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Tailored <strong>Will drafting services in Majitha Road</strong> and Medical Enclave for doctors, healthcare operators, and plotted housing residents. Ensures clear division of duplex homes, clinic equipment, shop rentals, and safe deposit lockers between sons and daughters.
+                      Tailored <strong>Will drafting services in Majitha Road</strong> and Medical Enclave for doctors, healthcare operators, and plotted housing residents. Ensures clear division of duplex homes, clinic equipment, commercial rentals, and safe deposit lockers between sons and daughters.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1014,7 +1014,7 @@ export default function AmritsarLocationClient({ faqs }: Props) {
                         <span>SRO Hub: SRO 2, Near GND Hospital</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Fast-track papers review, biometric scheduling, and certified copy delivery.
+                        Fast-track papers review, biometric booking, and certified copy delivery.
                       </p>
                     </div>
                   </div>
@@ -1067,7 +1067,7 @@ export default function AmritsarLocationClient({ faqs }: Props) {
                         <span>SRO Hub: District Courts Kachehri Compound</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Doorstep filing for elderly veterans, NGDRS booking, and lawyer accompaniment.
+                        Doorstep registration for older veterans, NGDRS booking, and lawyer support.
                       </p>
                     </div>
                   </div>
@@ -1111,7 +1111,7 @@ export default function AmritsarLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Specialized <strong>Will drafting services in Ajnala</strong> for farm farmlands and NRI family holdings. Specifies Khasra and Khewat numbers, prevents illegal encroachments (kabza) during overseas absence, and streamlines revenue name change under Section 34 of the Punjab Land Revenue Act.
+                      Expert <strong>Will drafting services in Ajnala</strong> for farmlands and NRI ancestral holdings. Specifies Khasra and Khewat numbers, prevents illegal encroachments (kabza) during overseas absence, and streamlines revenue mutation under Section 34 of the Punjab Land Revenue Act.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1145,7 +1145,7 @@ export default function AmritsarLocationClient({ faqs }: Props) {
                     <div className="flex items-center justify-between gap-2">
                       <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-rose-50 text-[#C65378] border border-rose-100">
                         <Wheat className="w-3.5 h-3.5" />
-                        Agro-Shop Sub-District
+                        Agro-Commercial Sub-District
                       </span>
                       <span className="text-[11px] font-semibold text-slate-500 bg-slate-100 px-2.5 py-1 rounded-lg">
                         SRO Baba Bakala Sahib
@@ -1164,7 +1164,7 @@ export default function AmritsarLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Expert <strong>Will drafting services in Baba Bakala</strong> and Rayya Mandi for grain merchants, cold storage owners, and family farm estates along GT Road. Codifies clear partitions to avoid inter-generational land fragmentation and revenue court court fights.
+                      Expert <strong>Will drafting services in Baba Bakala</strong> and Rayya Mandi for grain merchants, cold storage owners, and ancestral farm estates along GT Road. Codifies clear partitions to avoid inter-generational land fragmentation and revenue court cases.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1173,7 +1173,7 @@ export default function AmritsarLocationClient({ faqs }: Props) {
                         <span>SRO Hub: Tehsil Complex, Baba Bakala</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Farm land estate, GT Road shop showroom transfer, and Book III filing.
+                        Farm land succession, GT Road commercial showroom transfer, and Book III registration.
                       </p>
                     </div>
                   </div>
@@ -1198,7 +1198,7 @@ export default function AmritsarLocationClient({ faqs }: Props) {
                     <div className="flex items-center justify-between gap-2">
                       <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-rose-50 text-[#C65378] border border-rose-100">
                         <Factory className="w-3.5 h-3.5" />
-                        Plant &amp; Processing
+                        Industrial &amp; Processing
                       </span>
                       <span className="text-[11px] font-semibold text-slate-500 bg-slate-100 px-2.5 py-1 rounded-lg">
                         SRO Amritsar 1 &amp; 2
@@ -1206,7 +1206,7 @@ export default function AmritsarLocationClient({ faqs }: Props) {
                     </div>
 
                     <h3 className="font-extrabold text-lg text-slate-900 group-hover:text-[#C65378] transition-colors">
-                      Will Drafting Services in Verka &amp; GT Road Plant
+                      Will Drafting Services in Verka &amp; GT Road Industrial
                     </h3>
 
                     <div className="flex flex-wrap gap-1.5 text-[11px] text-slate-600">
@@ -1217,7 +1217,7 @@ export default function AmritsarLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Customized <strong>Will drafting services in Verka and Focal Point</strong> for manufacturing founders, dairy processing units, logistics owners, and PSIEC plant plot holders. Outlines transfer of private limited shares, machinery, trademark licenses, and executive office.
+                      Custom <strong>Will drafting services in Verka and Focal Point</strong> for factory founders, dairy processing units, logistics owners, and PSIEC industrial plot holders. Outlines transfer of private limited shares, machinery, trademark licenses, and executive office.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1226,7 +1226,7 @@ export default function AmritsarLocationClient({ faqs }: Props) {
                         <span>SRO Hub: Majitha Road / Kachehri Complex</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Plant asset audit, partnership continuity clauses, and PSIEC leasehold transfer guidance.
+                        Industrial asset audit, partnership continuity clauses, and PSIEC leasehold transfer guidance.
                       </p>
                     </div>
                   </div>
@@ -1239,7 +1239,7 @@ export default function AmritsarLocationClient({ faqs }: Props) {
                       aria-label="Will Drafting Services in Verka Industrial"
                       className="inline-flex items-center gap-1.5 text-xs font-bold text-[#C65378] hover:text-[#a13c5d] group-hover:translate-x-0.5 transition-all"
                     >
-                      <span>Draft Plant Will</span>
+                      <span>Draft Industrial Will</span>
                       <ArrowRight className="w-3.5 h-3.5" />
                     </Link>
                   </div>
@@ -1252,13 +1252,13 @@ export default function AmritsarLocationClient({ faqs }: Props) {
               <div className="space-y-2">
                 <div className="flex items-center gap-2 text-xs font-black uppercase tracking-wider text-[#C65378]">
                   <FileCheck className="w-4 h-4 text-[#C65378]" />
-                  <span>SYSTEMATIC REGISTRATION PROTOCOL</span>
+                  <span>SYSTEMATIC REGISTRATION STEPS</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  6. Step-by-Step SOP: Online Will Filing in Amritsar
+                  6. Step-by-Step SOP: Online Will Registration in Amritsar
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Registering a Will in Amritsar through the NGDRS Punjab portal ensures seamless legal protection. Our five-step standard operating step guarantees full compliance with the Filing Act and Punjab Revenue office standards:
+                  Registering a Will in Amritsar through the NGDRS Punjab portal ensures smooth legal protection. Our five-step standard operating process guarantees full compliance with the Registration Act and Punjab Revenue office standards:
                 </p>
               </div>
 
@@ -1270,10 +1270,10 @@ export default function AmritsarLocationClient({ faqs }: Props) {
                   </div>
                   <div className="space-y-2 flex-1">
                     <h3 className="font-extrabold text-base sm:text-lg text-slate-900">
-                      Asset Inventory &amp; NRI Asset Compilation
+                      Asset Inventory &amp; NRI Property Compilation
                     </h3>
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Compile an exhaustive schedule of all land and cash assets. For Amritsar assets, gather ADA plot allotment numbers, MCA asset tax assessments, and computerized Jamabandi fards with Khasra/Khewat numbers from plrs.org.in. Designate specific heirs and an independent executor.
+                      Compile an exhaustive schedule of all immovable and movable assets. For Amritsar properties, gather ADA plot allotment numbers, MCA property tax assessments, and digital Jamabandi fards with Khasra/Khewat numbers from plrs.org.in. Designate specific beneficiaries and an independent executor.
                     </p>
                   </div>
                 </div>
@@ -1288,7 +1288,7 @@ export default function AmritsarLocationClient({ faqs }: Props) {
                       High Court Lawyer Will Drafting &amp; Review
                     </h3>
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Our senior Punjab &amp; Haryana High Court lawyers draft your customized Will. The draft incorporates clear revocation of previous wills, clear survivorship clauses, minor child care rules under Section 60 of the Indian Succession Act, and anti-court fights no-contest clauses.
+                      Our senior Punjab &amp; Haryana High Court lawyers draft your customized Will. The draft incorporates clear revocation of previous wills, clear survivorship clauses, minor guardianship rules under Section 60 of the Indian Succession Act, and anti-court fights no-contest clauses.
                     </p>
                   </div>
                 </div>
@@ -1300,10 +1300,10 @@ export default function AmritsarLocationClient({ faqs }: Props) {
                   </div>
                   <div className="space-y-2 flex-1">
                     <h3 className="font-extrabold text-base sm:text-lg text-slate-900">
-                      Witness Signing by Two Independent Adult Witnesses
+                      Witness Signing by Two Neutral Adult Witnesses
                     </h3>
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Print the final Will on standard white A4 sheets. The Will maker signs or affixes thumb impressions on every page in the simultaneous presence of two independent adult witnesses. Under Section 67, witnesses must have zero beneficial interest in the bequeathed assets.
+                      Print the final Will on standard white A4 sheets. The Will maker signs or affixes thumb impressions on every page in front of two neutral adult witnesses. Under Section 67, witnesses must have zero beneficial interest in the left properties.
                     </p>
                   </div>
                 </div>
@@ -1333,7 +1333,7 @@ export default function AmritsarLocationClient({ faqs }: Props) {
                       Biometric SRO Signing &amp; Book III Certified Copy
                     </h3>
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      The Will maker and both witnesses appear before the Amritsar SRO. Following verbal witness signing, live digital webcam photos and biometric thumbprints are captured. The Will receives its Book III filing seal, and certified true copies are delivered to your residence.
+                      The Will maker and both witnesses appear before the Amritsar SRO. Following verbal witness signing, live digital webcam photos and biometric thumbprints are captured. The Will receives its Book III registration seal, and certified true copies are delivered to your home.
                     </p>
                   </div>
                 </div>
@@ -1351,7 +1351,7 @@ export default function AmritsarLocationClient({ faqs }: Props) {
                   7. Section 31 Doorstep Registry: Senior Citizen Home Visits
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Visiting the busy Kachehri or Majitha Road SRO offices can be physically challenging for elderly Will makers, ailing people, or persons with mobility restrictions. Section 31 of the Filing Act, 1908 provides a legal mechanism for official home visits across Amritsar.
+                  Visiting the busy Kachehri or Majitha Road SRO offices can be physically challenging for older Will makers, ailing people, or persons with mobility restrictions. Section 31 of the Registration Act, 1908 provides a legal mechanism for official home visits across Amritsar.
                 </p>
               </div>
 
@@ -1359,13 +1359,13 @@ export default function AmritsarLocationClient({ faqs }: Props) {
                 <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
                   <div className="space-y-2">
                     <span className="text-xs font-bold text-[#C65378] uppercase tracking-wider">
-                      Medical Paper
+                      Medical Certificate
                     </span>
                     <h3 className="font-bold text-base text-slate-900">
-                      Doctor Fitness Sworn Note
+                      Doctor Fitness Affidavit
                     </h3>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      A filed medical practitioner (MBBS/MD) issues a paper confirming the Will maker&apos;s physical inability to visit the SRO while affirming complete Will soundness of mind.
+                      A registered medical practitioner (MBBS/MD) issues a certificate confirming the Will maker&apos;s physical inability to visit the SRO while affirming complete Will soundness of mind.
                     </p>
                   </div>
 
@@ -1377,7 +1377,7 @@ export default function AmritsarLocationClient({ faqs }: Props) {
                       SRO Order
                     </h3>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Our lawyers draft and file the formal Section 31 form along with the legal government visit fee, getting prior approval from the Amritsar SRO.
+                      Our lawyers draft and file the formal Section 31 application along with the legal government visit fee, getting prior approval from the Amritsar SRO.
                     </p>
                   </div>
 
@@ -1389,7 +1389,7 @@ export default function AmritsarLocationClient({ faqs }: Props) {
                       Doorstep Signing
                     </h3>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      The SRO visits your residence in Ranjit Avenue, Civil Lines, or Mall Road with mobile biometric scanners and digital cameras to complete Book III filing at home.
+                      The SRO visits your home in Ranjit Avenue, Civil Lines, or Mall Road with mobile biometric scanners and digital cameras to complete Book III registration at home.
                     </p>
                   </div>
                 </div>
@@ -1404,10 +1404,10 @@ export default function AmritsarLocationClient({ faqs }: Props) {
                   <span>INTERACTIVE DOCUMENT AUDIT</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  8. Amritsar Will Paper Checklist: Check Protocol
+                  8. Amritsar Will Paper Checklist: Check Steps
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Before booking your NGDRS Punjab appointment, make sure you have all needed original papers and checked copies ready. Check off each item below:
+                  Before booking your NGDRS Punjab appointment, ensure you have all mandatory original papers and checked copies ready. Check off each item below:
                 </p>
               </div>
 
@@ -1467,10 +1467,10 @@ export default function AmritsarLocationClient({ faqs }: Props) {
                   <span>ASSET CLASSIFICATIONS &amp; CLAUSE DRAFTING</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  9. Amritsar Asset Bequests: ADA, MCA &amp; Farmlands
+                  9. Amritsar Property Bequests: ADA, MCA &amp; Farmlands
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Estate assets in Amritsar represent varied legal ownership structures. Each asset category requires custom legal clauses to make sure clean transfer:
+                  Estate assets in Amritsar represent varied legal ownership structures. Each property category requires custom legal clauses to ensure clean transmission:
                 </p>
               </div>
 
@@ -1478,26 +1478,26 @@ export default function AmritsarLocationClient({ faqs }: Props) {
                 <div className="p-5 rounded-3xl bg-white border border-slate-200/90 shadow-xs space-y-2.5">
                   <div className="flex items-center gap-2 text-xs font-bold text-[#C65378] uppercase">
                     <Building className="w-4 h-4" />
-                    <span>ADA Home &amp; Shop Schemes</span>
+                    <span>ADA Home &amp; Commercial Schemes</span>
                   </div>
                   <h3 className="font-extrabold text-base text-slate-900">
-                    Amritsar Development Office Plots
+                    Amritsar Development Authority Plots
                   </h3>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                    ADA urban estates in Ranjit Avenue and surrounding sectors require specific reference to the original allotment letter, transfer permissions, and dues clearance. Filed Wills allow direct name change under ADA policy without needed public notice delays.
+                    ADA urban estates in Ranjit Avenue and surrounding sectors require specific reference to the original allotment letter, transfer permissions, and dues clearance. Registered Wills allow direct mutation under ADA policy without mandatory public notice delays.
                   </p>
                 </div>
 
                 <div className="p-5 rounded-3xl bg-white border border-slate-200/90 shadow-xs space-y-2.5">
                   <div className="flex items-center gap-2 text-xs font-bold text-[#C65378] uppercase">
                     <Landmark className="w-4 h-4" />
-                    <span>Walled City Family Havelis</span>
+                    <span>Walled City Ancestral Havelis</span>
                   </div>
                   <h3 className="font-extrabold text-base text-slate-900">
-                    Historic Home &amp; Trade Assets
+                    Historic Home &amp; Trade Properties
                   </h3>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                    Multi-generational havelis inside the 12 historic gates of Amritsar often feature undivided joint family shares. A legally drafted Will specifies the exact partitioned floors, access easements, and rooftop rights, preventing family split suits.
+                    Multi-generational havelis inside the 12 historic gates of Amritsar often feature undivided coparcenary shares. A legally drafted Will specifies the exact partitioned floors, access easements, and rooftop rights, preventing family partition suits.
                   </p>
                 </div>
 
@@ -1507,23 +1507,23 @@ export default function AmritsarLocationClient({ faqs }: Props) {
                     <span>Farm Farmlands &amp; Jamabandi</span>
                   </div>
                   <h3 className="font-extrabold text-base text-slate-900">
-                    Farmland Estate in Ajnala &amp; Majitha
+                    Farmland Succession in Ajnala &amp; Majitha
                   </h3>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                    Farm land estate follows Section 34 of the Punjab Land Revenue Act. Bequests must identify Murabba, Khasra, and Khewat numbers. A filed Will enables the Patwari to record Inteqal in Parat Patwar and update the digital Jamabandi fard on plrs.org.in.
+                    Farm land succession follows Section 34 of the Punjab Land Revenue Act. Bequests must identify Murabba, Khasra, and Khewat numbers. A registered Will enables the Patwari to record Inteqal in Parat Patwar and update the digital Jamabandi fard on plrs.org.in.
                   </p>
                 </div>
 
                 <div className="p-5 rounded-3xl bg-white border border-slate-200/90 shadow-xs space-y-2.5">
                   <div className="flex items-center gap-2 text-xs font-bold text-[#C65378] uppercase">
                     <Factory className="w-4 h-4" />
-                    <span>Plant &amp; Business Assets</span>
+                    <span>Industrial &amp; Business Assets</span>
                   </div>
                   <h3 className="font-extrabold text-base text-slate-900">
-                    Manufacturing Units &amp; Shop Firms
+                    Manufacturing Units &amp; Commercial Firms
                   </h3>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                    Estate for plant units in Focal Point or Verka involves private limited share transfers, machinery ownership, and partnership capital distributions. Appointing an executor ensures business continuity without frozen operational bank accounts.
+                    Succession for industrial units in Focal Point or Verka involves private limited share transfers, machinery ownership, and partnership capital distributions. Appointing an executor ensures business continuity without frozen operational bank accounts.
                   </p>
                 </div>
               </div>
@@ -1534,20 +1534,20 @@ export default function AmritsarLocationClient({ faqs }: Props) {
               <div className="space-y-2">
                 <div className="flex items-center gap-2 text-xs font-black uppercase tracking-wider text-[#C65378]">
                   <Stamp className="w-4 h-4 text-[#C65378]" />
-                  <span>TRANSPARENT PUNJAB REVENUE SCHEDULE</span>
+                  <span>CLEAR PUNJAB REVENUE SCHEDULE</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  10. Government Fees: Punjab Filing &amp; Stamp Exemption
+                  10. Government Fees: Punjab Registration &amp; Stamp Exemption
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Unlike sale deeds or gift deeds that attract 5% to 7% stamp duty in Punjab, Will Wills are completely exempt from ad-valorem stamp duty under the Indian Stamp Act, 1899.
+                  Unlike sale deeds or gift deeds that attract 5% to 7% stamp duty in Punjab, Wills are fully exempt from ad-valorem stamp duty under the Indian Stamp Act, 1899.
                 </p>
               </div>
 
               <div className="rounded-3xl bg-white border border-slate-200/90 overflow-hidden shadow-xs">
                 <div className="p-5 sm:p-6 bg-slate-50 border-b border-slate-200/80">
                   <h3 className="font-extrabold text-base sm:text-lg text-slate-900">
-                    Official Fee Schedule for Will Filing in Amritsar
+                    Official Fee Schedule for Will Registration in Amritsar
                   </h3>
                   <p className="text-xs text-slate-500 mt-1">
                     Applicable across all Amritsar SRO Offices under NGDRS Punjab
@@ -1567,7 +1567,7 @@ export default function AmritsarLocationClient({ faqs }: Props) {
 
                   <div className="p-4 sm:p-5 flex items-center justify-between">
                     <div>
-                      <span className="font-bold text-slate-900 block">Legal Filing Fee</span>
+                      <span className="font-bold text-slate-900 block">Legal Registration Fee</span>
                       <span className="text-xs text-slate-500">Government fee deposited via Cyber Treasury</span>
                     </div>
                     <span className="font-mono font-extrabold text-slate-900 text-sm sm:text-base">
@@ -1587,8 +1587,8 @@ export default function AmritsarLocationClient({ faqs }: Props) {
 
                   <div className="p-4 sm:p-5 flex items-center justify-between">
                     <div>
-                      <span className="font-bold text-slate-900 block">Section 31 Doorstep Visit Fee (A Choice)</span>
-                      <span className="text-xs text-slate-500">Home attendance fee for senior citizens</span>
+                      <span className="font-bold text-slate-900 block">Section 31 Doorstep Visit Fee (Optional)</span>
+                      <span className="text-xs text-slate-500">Home attendance fee for seniors</span>
                     </div>
                     <span className="font-mono font-bold text-slate-700 text-sm sm:text-base">
                       Legal SRO Tariffs
@@ -1603,10 +1603,10 @@ export default function AmritsarLocationClient({ faqs }: Props) {
               <div className="space-y-2">
                 <div className="flex items-center gap-2 text-xs font-black uppercase tracking-wider text-[#C65378]">
                   <Award className="w-4 h-4 text-[#C65378]" />
-                  <span>TRANSPARENT LEGAL ASSISTANCE PLANS</span>
+                  <span>CLEAR LEGAL ASSISTANCE PLANS</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  11. Transparent Pricing: Amritsar Will Drafting Plans
+                  11. Clear Pricing: Amritsar Will Drafting Plans
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
                   Choose the plan that suits your family&apos;s estate planning needs. No hidden charges, no percentage-based commissions:
@@ -1624,11 +1624,11 @@ export default function AmritsarLocationClient({ faqs }: Props) {
                       Lawyer-Drafted Will
                     </h3>
                     <div className="flex items-baseline gap-1">
-                      <span className="text-3xl font-black text-slate-900">₹1,990</span>
+                      <span className="text-3xl font-black text-slate-900">₹2,490</span>
                       <span className="text-xs text-slate-500">/ one-time</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Ideal for single homeowners in Ranjit Avenue, Green Avenue, or Basant Avenue bequeathing standard home and financial assets.
+                      Ideal for individual homeowners in Ranjit Avenue, Green Avenue, or Basant Avenue leaving standard home and financial assets.
                     </p>
                     <ul className="space-y-2 text-xs text-slate-600 pt-2 border-t border-slate-100">
                       <li className="flex items-center gap-2">
@@ -1637,7 +1637,7 @@ export default function AmritsarLocationClient({ faqs }: Props) {
                       </li>
                       <li className="flex items-center gap-2">
                         <Check className="w-4 h-4 text-emerald-600 shrink-0" />
-                        <span>ADA plot &amp; MCA asset clauses</span>
+                        <span>ADA plot &amp; MCA property clauses</span>
                       </li>
                       <li className="flex items-center gap-2">
                         <Check className="w-4 h-4 text-emerald-600 shrink-0" />
@@ -1661,7 +1661,7 @@ export default function AmritsarLocationClient({ faqs }: Props) {
                   </span>
                   <div className="space-y-4">
                     <span className="text-xs font-bold uppercase tracking-wider text-[#C65378]">
-                      Lawyer Talk
+                      Lawyer Consultation
                     </span>
                     <h3 className="font-extrabold text-xl text-slate-900">
                       Senior Counsel Review
@@ -1671,7 +1671,7 @@ export default function AmritsarLocationClient({ faqs }: Props) {
                       <span className="text-xs text-slate-500">/ one-time</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Recommended for NRIs with family farmlands, business owners in Katra Ahluwalia, or families with multiple heirs.
+                      Recommended for NRIs with ancestral farmlands, business owners in Katra Ahluwalia, or families with multiple heirs.
                     </p>
                     <ul className="space-y-2 text-xs text-slate-600 pt-2 border-t border-slate-100">
                       <li className="flex items-center gap-2">
@@ -1684,7 +1684,7 @@ export default function AmritsarLocationClient({ faqs }: Props) {
                       </li>
                       <li className="flex items-center gap-2">
                         <Check className="w-4 h-4 text-emerald-600 shrink-0" />
-                        <span>Life-interest &amp; minor child care</span>
+                        <span>Life-interest &amp; minor guardianship</span>
                       </li>
                       <li className="flex items-center gap-2">
                         <Check className="w-4 h-4 text-emerald-600 shrink-0" />
@@ -1715,16 +1715,16 @@ export default function AmritsarLocationClient({ faqs }: Props) {
                       <span className="text-xs text-slate-500">/ one-time</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Full end-to-end service including physical lawyer accompaniment at Amritsar SRO or Section 31 home visits.
+                      Full end-to-end service including physical lawyer support at Amritsar SRO or Section 31 home visits.
                     </p>
                     <ul className="space-y-2 text-xs text-slate-600 pt-2 border-t border-slate-100">
                       <li className="flex items-center gap-2">
                         <Check className="w-4 h-4 text-emerald-600 shrink-0" />
-                        <span>Lawyer physical accompaniment at SRO</span>
+                        <span>Lawyer physical support at SRO</span>
                       </li>
                       <li className="flex items-center gap-2">
                         <Check className="w-4 h-4 text-emerald-600 shrink-0" />
-                        <span>Section 31 doorstep visit coordination</span>
+                        <span>Section 31 doorstep visit support</span>
                       </li>
                       <li className="flex items-center gap-2">
                         <Check className="w-4 h-4 text-emerald-600 shrink-0" />
@@ -1758,7 +1758,7 @@ export default function AmritsarLocationClient({ faqs }: Props) {
                   12. Frequently Asked Questions: Amritsar Will Services
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Essential legal answers regarding Will drafting, Punjab filing, probate non-needed status, and NRI estate:
+                  Essential legal answers about Will drafting, Punjab registration, probate non-mandatory status, and NRI succession:
                 </p>
               </div>
 
@@ -1805,10 +1805,10 @@ export default function AmritsarLocationClient({ faqs }: Props) {
                   <span>AUTHORITATIVE STATUTES &amp; CODES</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  13. Legal Rules: Governing Estate in Punjab
+                  13. Legal Rules: Governing Succession in Punjab
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Every Will drafted by our legal team is constructed strictly in accordance with Indian testamentary jurisprudence and Punjab State land codes:
+                  Every Will drafted by our legal team is constructed strictly under Indian testamentary jurisprudence and Punjab State land codes:
                 </p>
               </div>
 
@@ -1818,16 +1818,16 @@ export default function AmritsarLocationClient({ faqs }: Props) {
                     The Indian Succession Act, 1925 (Act No. 39 of 1925)
                   </span>
                   <p>
-                    Sections 59 (sound mind), 63 (signing &amp; witness signing), 67 (void bequests to witnesses), 70 (revocation), 213 &amp; 57 (presidency town probate limitations confirming non-needed status in Punjab).
+                    Sections 59 (sound mind), 63 (signing &amp; witness signing), 67 (void bequests to witnesses), and 70 (revocation). Section 213, the old probate rule, was removed in December 2025.
                   </p>
                 </div>
 
                 <div className="space-y-1 pt-3 border-t border-slate-100">
                   <span className="font-bold text-slate-900 block">
-                    The Filing Act, 1908 (Act No. 16 of 1908)
+                    The Registration Act, 1908 (Act No. 16 of 1908)
                   </span>
                   <p>
-                    Sections 18(e) (a choice filing of Wills), 31 (filing at private residence in special cases), 32 (persons to present papers), 40 (persons entitled to present Wills), 51 (Book III registry custody).
+                    Sections 18(e) (optional registration of Wills), 31 (registration at private home in special cases), 32 (persons to present papers), 40 (persons entitled to present Wills), 51 (Book III registry custody).
                   </p>
                 </div>
 
@@ -1836,7 +1836,7 @@ export default function AmritsarLocationClient({ faqs }: Props) {
                     The Punjab Land Revenue Act, 1887 (Act No. 17 of 1887)
                   </span>
                   <p>
-                    Section 34 (making of that part of annual record which relates to landowners, Inteqal name change entries by Halqa Patwari based on filed testament).
+                    Section 34 (making of that part of annual record which relates to landowners, Inteqal mutation entries by Halqa Patwari based on registered testament).
                   </p>
                 </div>
 
@@ -1845,7 +1845,7 @@ export default function AmritsarLocationClient({ faqs }: Props) {
                     The Bharatiya Sakshya Adhiniyam, 2023 (BSA 2023)
                   </span>
                   <p>
-                    Section 68 read with Section 114 (proof of signing of paper required by law to be attested; judicial presumption of filed papers).
+                    Section 68 read with Section 114 (proof of signing of paper required by law to be attested; judicial presumption of registered papers).
                   </p>
                 </div>
               </div>
@@ -1858,10 +1858,10 @@ export default function AmritsarLocationClient({ faqs }: Props) {
                 Amritsar Estate Planning Desk
               </span>
               <h3 className="text-2xl sm:text-3xl md:text-4xl font-extrabold tracking-tight">
-                Protect Your Amritsar Assets &amp; Family Legacy
+                Protect Your Amritsar Properties &amp; Family Legacy
               </h3>
               <p className="text-sm sm:text-base text-slate-200 max-w-2xl mx-auto leading-relaxed">
-                Do not leave your hard-earned Amritsar plots, shop assets, or family farmlands to office gridlock and fights. Draft a legally binding Will online today or consult our senior Punjab &amp; Haryana High Court lawyers.
+                Do not leave your hard-earned Amritsar plots, commercial assets, or ancestral farmlands to office gridlock and fights. Draft a legally binding Will online today or consult our senior Punjab &amp; Haryana High Court lawyers.
               </p>
               <div className="pt-3 flex flex-col sm:flex-row items-center justify-center gap-4">
                 <a
@@ -1875,7 +1875,7 @@ export default function AmritsarLocationClient({ faqs }: Props) {
                   href="/contact"
                   className="w-full sm:w-auto px-6 py-3.5 rounded-full bg-white/10 text-white font-bold text-sm sm:text-base hover:bg-white/20 transition-all border border-white/20"
                 >
-                  Book Lawyer Talk
+                  Book Lawyer Consultation
                 </a>
               </div>
             </section>
@@ -1921,7 +1921,7 @@ export default function AmritsarLocationClient({ faqs }: Props) {
           >
             <div className="flex items-center justify-between pb-3 border-b border-slate-200">
               <span className="font-bold text-sm text-slate-900">
-                Visual Blueprint: Amritsar Will Drafting &amp; Asset Estate Framework
+                Visual Blueprint: Amritsar Will Drafting &amp; Property Succession Framework
               </span>
               <button
                 onClick={() => setShowHighResModal(false)}
@@ -1940,7 +1940,7 @@ export default function AmritsarLocationClient({ faqs }: Props) {
               />
             </div>
             <div className="pt-3 flex items-center justify-between text-xs text-slate-500">
-              <span>Amritsar SRO Filed &amp; ADA Name Change Compliant</span>
+              <span>Amritsar SRO Registered &amp; ADA Mutation Compliant</span>
               <a
                 href="/start"
                 onClick={(e) => {

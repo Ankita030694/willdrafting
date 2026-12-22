@@ -78,20 +78,20 @@ export const metadata: Metadata = {
 
 const GHAZIABAD_FAQS = [
   {
-    q: "Is Will filing needed by law in Ghaziabad?",
-    a: "No. Under Section 18(e) of the Act of 1908, filing a Will is your choice in Ghaziabad and all of UP. A Will on plain white paper is valid if you sign it in front of two adult witnesses. Still, filing your Will at a local SRO puts it in safe Book III state records. This stops fraud claims and speeds up name change with the GDA, Nagar Nigam, and flat groups.",
+    q: "Is Will registration needed by law in Ghaziabad?",
+    a: "No. Under Section 18(e) of the Act of 1908, registering a Will is your choice in Ghaziabad and all of UP. A Will on plain white paper is valid if you sign it in front of two adult witnesses. Still, registering your Will at a local SRO puts it in safe Book III state records. This stops fraud claims and speeds up name change with the GDA, Nagar Nigam, and flat groups.",
   },
   {
     q: "Is court probate needed for a Will in Ghaziabad?",
-    a: "No. Under Section 213 and Section 57 of the Act of 1925, probate is needed only in Mumbai, Kolkata, and Chennai. Ghaziabad falls under the High Court in UP, outside those three old towns. Court probate is not needed in UP for Hindu, Sikh, Jain, and Buddhist Wills. Your heirs can claim the flat or plot directly with a valid Will.",
+    a: "No. Probate is no longer mandatory anywhere in India. The Repealing and Amending Act, 2025 removed Section 213, the old rule for Mumbai, Kolkata, and Chennai. Ghaziabad falls under the High Court in UP, outside those three old towns. Court probate is not needed in UP for Hindu, Sikh, Jain, and Buddhist Wills. Your heirs can claim the flat or plot directly with a valid Will.",
   },
   {
     q: "How do GDA flats and society homes in Indirapuram and Vaishali pass by Will?",
     a: "Flats under the UP Apartment Act, 2010 and GDA plots pass to your named heirs when they show the Will, death slip, heir note, and bond to the GDA office and flat board. This updates the owner name and maintenance records.",
   },
   {
-    q: "What is the state fee to file a Will on the UP IGRSUP portal?",
-    a: "Wills have zero stamp duty in UP. At Ghaziabad SRO offices, you only pay a flat ₹100 filing fee plus small scan fees of about ₹100 to ₹200 on the UP portal (igrsup.gov.in). There is no tax based on house market price.",
+    q: "What is the state fee to register a Will on the UP IGRSUP portal?",
+    a: "Wills have zero stamp duty in UP. At Ghaziabad SRO offices, you only pay a flat ₹100 registration fee plus small scan fees of about ₹100 to ₹200 on the UP portal (igrsup.gov.in). There is no tax based on house market price.",
   },
   {
     q: "Does a flat nominee become the real owner in Ghaziabad?",
@@ -102,12 +102,12 @@ const GHAZIABAD_FAQS = [
     a: "You can book a slot online on the UP Stamps portal (igrsup.gov.in). Pick Ghaziabad district and your local SRO office (such as Raj Nagar, Sahibabad, or Modi Nagar). Fill in the ID details of the Will maker and two witnesses, pay the ₹100 fee online, and print your slot slip.",
   },
   {
-    q: "Can senior citizens in Ghaziabad file a Will from home under Section 31?",
-    a: "Yes. Under Section 31 of the Act of 1908, old or sick residents in Indirapuram, Vaishali, Vasundhara, or Raj Nagar can ask for a home visit. An MBBS doctor gives a health note, and the SRO officer comes to your home with thumb scan tools.",
+    q: "Can senior citizens in Ghaziabad register a Will from home under Section 31?",
+    a: "Yes. Under Section 31 of the Act of 1908, old or sick residents in Indirapuram, Vaishali, Vasundhara, or Raj Nagar can ask for a home visit. An MBBS doctor gives a health certificate, and the SRO officer comes to your home with thumb scan tools.",
   },
   {
-    q: "How does a filed Will help with Ghaziabad Nagar Nigam house tax change?",
-    a: "The Nagar Nigam asks for proof of heir rights before changing the name on house tax bills. A filed Will serves as strong legal proof of your wishes. It speeds up city tax record changes without long civil court cases.",
+    q: "How does a registered Will help with Ghaziabad Nagar Nigam house tax change?",
+    a: "The Nagar Nigam asks for proof of heir rights before changing the name on house tax bills. A registered Will serves as strong legal proof of your wishes. It speeds up city tax record changes without long civil court cases.",
   },
   {
     q: "Who can sign as valid witnesses at Ghaziabad SRO offices?",
@@ -144,7 +144,7 @@ export default function GhaziabadLocationPage() {
         url: canonicalUrl,
         name: "Will Drafting in Ghaziabad: Online Will Services in NCR",
         description:
-          "Secure family asset in Ghaziabad. Expert online Will drafting, GDA apartment transfer support, and SRO filing guidance.",
+          "Secure family property in Ghaziabad. Expert online Will drafting, GDA apartment transfer support, and SRO registration guidance.",
         isPartOf: {
           "@type": "WebSite",
           "@id": "https://www.willdrafting.in/#website",
@@ -191,7 +191,7 @@ export default function GhaziabadLocationPage() {
         "@id": `${canonicalUrl}#legalservice`,
         name: "WillDrafting Ghaziabad - Estate Planning & SRO Registration",
         description:
-          "Professional Will drafting, lawyer check, UP IGRSUP filing, and doorstep signing support across Ghaziabad, Indirapuram.",
+          "Professional Will drafting, lawyer check, UP IGRSUP registration, and doorstep signing support across Ghaziabad, Indirapuram.",
         url: canonicalUrl,
         image: imageUrl,
         email: "hello@willdrafting.in",
@@ -217,14 +217,14 @@ export default function GhaziabadLocationPage() {
           { "@type": "City", name: "Loni" },
           { "@type": "City", name: "Tronica City" },
         ],
-        priceRange: "₹1,990 - ₹9,990",
+        priceRange: "₹2,490 - ₹9,990",
         hasOfferCatalog: {
           "@type": "OfferCatalog",
           name: "Ghaziabad Will Drafting & Registration Services",
           itemListElement: [
             {
               "@type": "Offer",
-              price: "1990",
+              price: "2490",
               priceCurrency: "INR",
               itemOffered: {
                 "@type": "Service",
@@ -264,31 +264,31 @@ export default function GhaziabadLocationPage() {
             "@type": "HowToStep",
             position: 1,
             name: "Compile Asset Inventory and Successors",
-            text: "List your Ghaziabad real estate including GDA flats, high-rise society apartments in Indirapuram or Vaishali, plant plots, and financial investments. Designate heirs and an executor.",
+            text: "List your Ghaziabad real estate including GDA flats, high-rise society apartments in Indirapuram or Vaishali, industrial plots, and financial investments. Designate beneficiaries and an executor.",
           },
           {
             "@type": "HowToStep",
             position: 2,
             name: "Draft Customized Legal Clauses",
-            text: "Draft your Will using checked legal clauses for clear asset split, survivorship, guardian appointments for minors, and revocation of prior instruments.",
+            text: "Draft your Will using checked legal clauses for clear asset distribution, survivorship, guardian appointments for minors, and revocation of prior instruments.",
           },
           {
             "@type": "HowToStep",
             position: 3,
             name: "Execute Before Two Independent Witnesses",
-            text: "Print the paper on standard A4 paper and sign each page in the presence of two adult witnesses who hold no beneficial interest under the Will.",
+            text: "Print the document on standard A4 paper and sign each page in the presence of two adult witnesses who hold no beneficial interest under the Will.",
           },
           {
             "@type": "HowToStep",
             position: 4,
             name: "Book UP IGRSUP Appointment Slot",
-            text: "Schedule your filing appointment on the UP Stamps and Filing portal (igrsup.gov.in) for your relevant Ghaziabad SRO and remit the flat ₹100 filing fee online.",
+            text: "Schedule your registration appointment on the UP Stamps and Registration portal (igrsup.gov.in) for your relevant Ghaziabad SRO and remit the flat ₹100 registration fee online.",
           },
           {
             "@type": "HowToStep",
             position: 5,
             name: "Complete Biometrics at Ghaziabad SRO",
-            text: "Visit the SRO office with both witnesses for verbal witness signing, photo capture, and biometric thumbprinting to complete Book III filing.",
+            text: "Visit the SRO office with both witnesses for verbal attestation, photo capture, and biometric thumbprinting to complete Book III registration.",
           },
         ],
       },

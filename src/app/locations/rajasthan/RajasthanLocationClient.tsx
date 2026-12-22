@@ -134,20 +134,20 @@ const INITIAL_CHECKLIST = [
   },
   {
     id: "item-2",
-    label: "Original Aadhaar Card & PAN of the Will maker",
-    detail: "Needed for biometric thumbprint check and live photo capture on the ePanjiyan Rajasthan portal.",
+    label: "Aadhaar Card & PAN of the Will maker",
+    detail: "Mandatory for biometric thumbprint check and live photo capture on the ePanjiyan Rajasthan portal.",
     checked: true,
   },
   {
     id: "item-3",
-    label: "Two Independent Adult Witnesses with Aadhaar",
-    detail: "Both witnesses must carry original photo IDs and must not be heirs receiving assets under the Will.",
+    label: "Two Neutral Adult Witnesses with Aadhaar",
+    detail: "Both witnesses must carry original photo IDs and must not be beneficiaries receiving assets under the Will.",
     checked: true,
   },
   {
     id: "item-4",
-    label: "Doctor's Mental Capacity Paper (For Seniors)",
-    detail: "Issued by a filed MBBS practitioner certifying sound sound mind to eliminate cognitive fight claims.",
+    label: "Doctor's Mental Capacity Certificate (For Seniors)",
+    detail: "Issued by a registered MBBS practitioner certifying sound mind to end cognitive fight claims.",
     checked: false,
   },
   {
@@ -158,14 +158,14 @@ const INITIAL_CHECKLIST = [
   },
   {
     id: "item-6",
-    label: "Asset Chain Papers (JDA / UIT Patta / Apna Khata)",
-    detail: "Copies of filed lease deeds, JDA/UIT allotment letters, registry deeds, or Apna Khata Jamabandi land records.",
+    label: "Property Chain Papers (JDA / UIT Patta / Apna Khata)",
+    detail: "Copies of registered lease deeds, JDA/UIT allotment letters, registry deeds, or Apna Khata Jamabandi land records.",
     checked: false,
   },
   {
     id: "item-7",
     label: "Two Recent Color Passport Photos Each",
-    detail: "Clear passport photographs of the Will maker and both witnesses to paste into SRO Book III registers.",
+    detail: "Clear passport photos of the Will maker and both witnesses to paste into SRO Book III registers.",
     checked: false,
   },
 ];
@@ -262,8 +262,8 @@ export default function RajasthanLocationClient({ faqs }: Props) {
               </h1>
 
               <p className="text-base sm:text-lg text-slate-200 leading-relaxed font-normal max-w-2xl">
-                Draft a legally binding Will for your JDA and UIT plots, family Havelis, Apna Khata farm land, mutual funds, and demat assets.
-                Get lawyer drafting, ePanjiyan portal filing support, and doorstep signing for senior citizens across Rajasthan.
+                Draft a binding Will for your JDA and UIT plots, ancestral Havelis, Apna Khata farm land, mutual funds, and demat assets.
+                Get lawyer drafting, ePanjiyan portal filing support, and doorstep signing for seniors across Rajasthan.
               </p>
 
               <div className="pt-2 flex flex-col sm:flex-row items-stretch sm:items-center gap-4">
@@ -280,7 +280,7 @@ export default function RajasthanLocationClient({ faqs }: Props) {
                   className="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-full bg-white/10 text-white font-bold text-sm sm:text-base hover:bg-white/15 transition-all border border-white/20 text-center"
                 >
                   <MapPin className="w-4 h-4 text-rose-300" />
-                  <span>Rajasthan SRO Directory</span>
+                  <span>Rajasthan SRO List</span>
                 </a>
               </div>
 
@@ -351,7 +351,7 @@ export default function RajasthanLocationClient({ faqs }: Props) {
             {/* Stat 3 */}
             <div className="bg-white/70 sm:bg-transparent rounded-xl sm:rounded-none p-2.5 sm:p-3 border border-[#172228]/10 sm:border-0 md:border-l md:border-[#172228]/10 shadow-2xs sm:shadow-none flex flex-col items-center justify-center">
               <span className="block text-sm min-[390px]:text-base sm:text-xl lg:text-2xl font-extrabold text-[#172228] tracking-tight leading-tight whitespace-nowrap">
-                Non-Needed
+                Non-Compulsory
               </span>
               <span className="text-[9px] min-[390px]:text-[10px] sm:text-xs font-bold uppercase tracking-wider text-[#55636D] mt-1 leading-tight">
                 Probate in Rajasthan
@@ -503,20 +503,20 @@ export default function RajasthanLocationClient({ faqs }: Props) {
                   <div className="p-4 rounded-2xl bg-slate-50/70 border border-slate-100 space-y-1.5">
                     <div className="flex items-center gap-2 font-bold text-sm text-slate-900">
                       <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0" />
-                      <span>A Choice SRO Filing</span>
+                      <span>Optional SRO Registration</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Registering a Will is a choice under Section 18(e) of the Filing Act, 1908. A handwritten or typed Will on plain paper is legally valid if signed before two independent witnesses.
+                      Registering a Will is optional under Section 18(e) of the Registration Act, 1908. A handwritten or typed Will on plain paper is valid if signed before two neutral witnesses.
                     </p>
                   </div>
 
                   <div className="p-4 rounded-2xl bg-slate-50/70 border border-slate-100 space-y-1.5">
                     <div className="flex items-center gap-2 font-bold text-sm text-slate-900">
                       <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0" />
-                      <span>Probate Non-Needed</span>
+                      <span>Probate Non-Compulsory</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Rajasthan is a non-presidency state under Section 213 of the Indian Succession Act. Heirs inherit real estate without getting costly court probate decrees unless contested.
+                      Probate is not needed in Rajasthan. Beneficiaries inherit real estate without getting costly court probate decrees unless contested.
                     </p>
                   </div>
 
@@ -526,7 +526,7 @@ export default function RajasthanLocationClient({ faqs }: Props) {
                       <span>₹0 Rajasthan Stamp Duty</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Wills carry zero stamp duty across Rajasthan under the Rajasthan Stamp Act, 1998. Will makers pay only a flat one hundred rupee fee plus nominal scanning charges at local Sub-Registrars.
+                      Wills carry zero stamp duty across Rajasthan under the Rajasthan Stamp Act, 1998. Will makers pay only a flat one hundred rupee fee plus small scanning charges at local Sub-Registrars.
                     </p>
                   </div>
 
@@ -536,7 +536,7 @@ export default function RajasthanLocationClient({ faqs }: Props) {
                       <span>Fast JDA &amp; Apna Khata Name Change</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      A filed Will expedites leasehold and patta transfers across JDA and UITs, alongside smooth Jamabandi land revenue name change (Namantran) on the Apna Khata portal.
+                      A registered Will speeds up leasehold and patta transfers across JDA and UITs, alongside smooth Jamabandi land revenue name change (Namantran) on the Apna Khata portal.
                     </p>
                   </div>
                 </div>
@@ -551,16 +551,16 @@ export default function RajasthanLocationClient({ faqs }: Props) {
                   <span>STATUTORY PROVISIONS</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  1. Will Drafting &amp; Estate Laws Across Rajasthan
+                  1. Will Drafting &amp; Succession Laws Across Rajasthan
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Making a Will in Rajasthan is regulated by the <strong>Indian Succession Act, 1925</strong>, the <strong>Filing Act, 1908</strong>, and the <strong>Rajasthan Land Revenue Act, 1956</strong>.
-                  Any single of sound mind who has attained 18 years of age can make a Will to distribute self-acquired real estate, bank deposits, mutual funds, and business holdings.
+                  Making a Will in Rajasthan is regulated by the <strong>Indian Succession Act, 1925</strong>, the <strong>Registration Act, 1908</strong>, and the <strong>Rajasthan Land Revenue Act, 1956</strong>.
+                  Any individual of sound mind who has attained 18 years of age can make a Will to distribute self-acquired real estate, bank deposits, mutual funds, and business holdings.
                 </p>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
                   Rajasthan presents unique estate structures.
-                  Families hold historic family Havelis in Jaipur and Shekhawati, JDA home plots, farm farmland recorded in Apna Khata Jamabandis, and modern plant units in Bhiwadi.
-                  Under Section 30 of the Hindu Succession Act, 1956, a Will maker can lawfully bequeath their single undivided Mitakshara joint family interest alongside self-acquired assets.
+                  Families hold historic ancestral Havelis in Jaipur and Shekhawati, JDA housing plots, farmland recorded in Apna Khata Jamabandis, and modern industrial units in Bhiwadi.
+                  Under Section 30 of the Hindu Succession Act, 1956, a Will maker can lawfully leave their individual undivided Mitakshara coparcenary interest alongside self-acquired assets.
                 </p>
               </div>
 
@@ -581,7 +581,7 @@ export default function RajasthanLocationClient({ faqs }: Props) {
                   </span>
                   <h3 className="font-bold text-sm text-slate-900">Free Consent</h3>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    The Will must be made voluntarily without coercion, undue influence, or fraud (Section 61).
+                    The Will must be made by choice without coercion, undue influence, or fraud (Section 61).
                   </p>
                 </div>
 
@@ -601,7 +601,7 @@ export default function RajasthanLocationClient({ faqs }: Props) {
                   </span>
                   <h3 className="font-bold text-sm text-slate-900">Independent</h3>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    Witnesses must not be heirs receiving any asset under the Will (Section 67).
+                    Witnesses must not be beneficiaries receiving any asset under the Will (Section 67).
                   </p>
                 </div>
               </div>
@@ -615,14 +615,14 @@ export default function RajasthanLocationClient({ faqs }: Props) {
                   <span>REGISTRATION STATUS</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  2. Will Filing in Rajasthan: Rules &amp; Legal Value
+                  2. Will Registration in Rajasthan: Rules &amp; Legal Value
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Under Section 18(e) of the Filing Act, 1908, registering a Will is <strong>a choice</strong>.
-                  A Will written on plain white paper is legally enforceable across Indian courts if attested by two independent witnesses.
+                  Under Section 18(e) of the Registration Act, 1908, registering a Will is <strong>optional</strong>.
+                  A Will written on plain white paper is valid across Indian courts if attested by two neutral witnesses.
                 </p>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  However, registering your Will at a Rajasthan SRO office provides undeniable proof advantages.
+                  Still, registering your Will at a Rajasthan SRO office provides undeniable legal advantages.
                   The paper is preserved in government Book III registers, preventing claims of forgery or unlawful suppression:
                 </p>
               </div>
@@ -632,15 +632,15 @@ export default function RajasthanLocationClient({ faqs }: Props) {
                 <table className="w-full text-left border-collapse text-xs sm:text-sm">
                   <thead>
                     <tr className="bg-slate-100/80 border-b border-slate-200 text-slate-800">
-                      <th className="p-4 font-bold">Estate Factor</th>
-                      <th className="p-4 font-bold text-rose-900 bg-rose-50/60">Filed Will (Rajasthan SRO)</th>
-                      <th className="p-4 font-bold text-slate-800 bg-slate-50/60">Plain Will (Plain Paper)</th>
+                      <th className="p-4 font-bold">Succession Factor</th>
+                      <th className="p-4 font-bold text-rose-900 bg-rose-50/60">Registered Will (Rajasthan SRO)</th>
+                      <th className="p-4 font-bold text-slate-800 bg-slate-50/60">Unregistered Will (Plain Paper)</th>
                     </tr>
                   </thead>
                   <tbody className="divide-y divide-slate-100 text-slate-700">
                     <tr>
                       <td className="p-4 font-semibold">Government Archival</td>
-                      <td className="p-4 bg-rose-50/20">Stored permanently in Book III archives of Rajasthan Filing &amp; Stamps Dept</td>
+                      <td className="p-4 bg-rose-50/20">Stored permanently in Book III archives of Rajasthan Registration &amp; Stamps Dept</td>
                       <td className="p-4 bg-slate-50/20">Held in private custody; exposed to physical loss, damage, or concealment</td>
                     </tr>
                     <tr>
@@ -650,17 +650,17 @@ export default function RajasthanLocationClient({ faqs }: Props) {
                     </tr>
                     <tr>
                       <td className="p-4 font-semibold">JDA &amp; UIT Plot Transfer</td>
-                      <td className="p-4 bg-rose-50/20">Accepted directly for leasehold patta transfer and city name change</td>
-                      <td className="p-4 bg-slate-50/20">Offices may demand civil court estate papers or family indemnity bonds</td>
+                      <td className="p-4 bg-rose-50/20">Accepted straight for leasehold patta transfer and city name change</td>
+                      <td className="p-4 bg-slate-50/20">Offices may demand civil court succession certificates or family indemnity bonds</td>
                     </tr>
                     <tr>
                       <td className="p-4 font-semibold">Apna Khata Land Name Change</td>
-                      <td className="p-4 bg-rose-50/20">Expedites Patwari and Tehsildar Namantran in Jamabandi revenue records</td>
-                      <td className="p-4 bg-slate-50/20">Revenue officials often require prolonged family hearings and consensus sworn notes</td>
+                      <td className="p-4 bg-rose-50/20">Speeds up Patwari and Tehsildar Namantran in Jamabandi revenue records</td>
+                      <td className="p-4 bg-slate-50/20">Revenue officials often require prolonged family hearings and consensus affidavits</td>
                     </tr>
                     <tr>
                       <td className="p-4 font-semibold">Legal Government Fee</td>
-                      <td className="p-4 bg-rose-50/20 font-bold text-[#C65378]">Flat ₹100 filing fee plus nominal scanning</td>
+                      <td className="p-4 bg-rose-50/20 font-bold text-[#C65378]">Flat ₹100 filing fee plus small scanning</td>
                       <td className="p-4 bg-slate-50/20 font-bold text-slate-700">₹0 government fee</td>
                     </tr>
                   </tbody>
@@ -676,15 +676,15 @@ export default function RajasthanLocationClient({ faqs }: Props) {
                   <span>JURISDICTION RULES</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  3. Is Probate Needed for Assets in Rajasthan?
+                  3. Is Probate Mandatory for Properties in Rajasthan?
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
                   Probate is a court certification issued by a competent civil court establishing the validity of a Will.
-                  It confers official legal office upon the designated executor to administer the estate.
+                  It confers official legal office upon the named executor to administer the estate.
                 </p>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Under <strong>Section 213(2) read with Section 57 of the Indian Succession Act, 1925</strong>, probate is needed only for Wills signed within Mumbai, Kolkata, and Chennai, or where land and flats falls within those historical presidency boundaries.
-                  <strong> Rajasthan is a non-presidency state.</strong>
+                  Probate is no longer mandatory anywhere in India. The Repealing and Amending Act, 2025 removed Section 213, the old rule for Mumbai, Kolkata, and Chennai.
+                  <strong> Heirs in Rajasthan do not need it to use a valid Will.</strong>
                 </p>
               </div>
 
@@ -694,10 +694,10 @@ export default function RajasthanLocationClient({ faqs }: Props) {
                     Rajasthan Legal Exemption
                   </span>
                   <h3 className="font-bold text-base text-slate-900">
-                    Probate Non-Needed Across Rajasthan
+                    Probate Non-Compulsory Across Rajasthan
                   </h3>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                    The Rajasthan High Court (Principal Seat at Jodhpur and Bench at Jaipur) has consistently affirmed that for Hindu, Sikh, Jain, and Buddhist Wills in Rajasthan, court probate is not needed to claim ownership over local real estate or bank balances.
+                    The Rajasthan High Court (Principal Seat at Jodhpur and Bench at Jaipur) has consistently affirmed that for Hindu, Sikh, Jain, and Buddhist Wills in Rajasthan, court probate is not mandatory to claim ownership over local real estate or bank balances.
                   </p>
                   <div className="pt-2 text-xs text-slate-500 flex items-center gap-1.5">
                     <Check className="w-3.5 h-3.5 text-emerald-600" />
@@ -710,14 +710,14 @@ export default function RajasthanLocationClient({ faqs }: Props) {
                     When Court Intervention Arises
                   </span>
                   <h3 className="font-bold text-base text-slate-900">
-                    When Court Probate or Estate Advice Arises
+                    When Court Probate or Succession Advice Arises
                   </h3>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                    While probate is non-needed in Rajasthan, families may file for probate or Letters of Care if an estranged legal heir files a split suit, or if nationalized banks demand court confirmation for large without a Will balances.
+                    While probate is non-compulsory in Rajasthan, families may file for probate or Letters of Administration if an estranged legal heir files a partition suit, or if nationalized banks demand court confirmation for large without a Will balances.
                   </p>
                   <div className="pt-2 text-xs text-slate-500 flex items-center gap-1.5">
                     <AlertTriangle className="w-3.5 h-3.5 text-[#C65378]" />
-                    <span>A filed Will drastically minimizes fight risks</span>
+                    <span>A registered Will drastically minimizes fight risks</span>
                   </div>
                 </div>
               </div>
@@ -726,10 +726,10 @@ export default function RajasthanLocationClient({ faqs }: Props) {
               <div className="p-5 rounded-2xl bg-white border border-slate-200/90 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 shadow-xs">
                 <div>
                   <h4 className="font-bold text-sm text-slate-900">
-                    Do you also hold asset in Mumbai, Kolkata, or Chennai?
+                    Do you also hold property in Mumbai, Kolkata, or Chennai?
                   </h4>
                   <p className="text-xs text-slate-600 mt-1">
-                    If your Rajasthan Will bequeaths real estate situated in historical presidency limits, High Court probate rules may apply to those specific assets.
+                    Probate is now optional in Mumbai, Kolkata, and Chennai too. A bank, housing society, or buyer there may still ask for it on high-value assets.
                   </p>
                 </div>
                 <Link
@@ -747,14 +747,14 @@ export default function RajasthanLocationClient({ faqs }: Props) {
               <div className="space-y-2">
                 <div className="flex items-center gap-2 text-xs font-black uppercase tracking-wider text-[#C65378]">
                   <MapPin className="w-4 h-4 text-[#C65378]" />
-                  <span>SRO JURISDICTION DIRECTORY</span>
+                  <span>SRO JURISDICTION LIST</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
                   4. Rajasthan SRO Offices &amp; ePanjiyan Circles
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Will filing across Rajasthan is administered by the Filing and Stamps Office, Government of Rajasthan.
-                  Under Section 32 of the Filing Act, you can present your Will at the SRO office having area over your residence.
+                  Will registration across Rajasthan is administered by the Registration and Stamps Department, Government of Rajasthan.
+                  Under Section 32 of the Registration Act, you can present your Will at the SRO office having jurisdiction over your home.
                 </p>
               </div>
 
@@ -862,7 +862,7 @@ export default function RajasthanLocationClient({ faqs }: Props) {
                   5. Regional Cities &amp; District Will Drafting Services
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Looking for legally checked <strong>Will drafting services in Jaipur, Jodhpur, Udaipur, or Kota</strong>? Our senior estate planning lawyers provide full legal drafting, ePanjiyan Rajasthan portal slot scheduling, and SRO accompaniment tailored to the specific asset dynamics across Rajasthan:
+                  Looking for legally checked <strong>Will drafting services in Jaipur, Jodhpur, Udaipur, or Kota</strong>? Our senior estate planning lawyers provide full legal drafting, ePanjiyan Rajasthan portal slot booking, and SRO support tailored to the specific property dynamics across Rajasthan:
                 </p>
               </div>
 
@@ -893,7 +893,7 @@ export default function RajasthanLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Specialized <strong>Will drafting services in Jaipur</strong> for JDA leasehold and freehold plots, multistory society apartments, family Havelis, and demat portfolios, preventing costly legal battles among family members.
+                      Expert <strong>Will drafting services in Jaipur</strong> for JDA leasehold and freehold plots, multistory society flats, ancestral Havelis, and demat holdings, preventing costly legal battles among family members.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -902,7 +902,7 @@ export default function RajasthanLocationClient({ faqs }: Props) {
                         <span>SRO Hub: District Collectorate, Bani Park &amp; JDA Complex</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        ePanjiyan Rajasthan token scheduling, lawyer representation, and Section 31 home visits for senior citizens across Jaipur.
+                        ePanjiyan Rajasthan token booking, lawyer representation, and Section 31 home visits for seniors across Jaipur.
                       </p>
                     </div>
                   </div>
@@ -947,7 +947,7 @@ export default function RajasthanLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Authoritative <strong>Will drafting services in Jodhpur</strong> under the direct area of the Rajasthan High Court Principal Seat. Protects joint Mitakshara joint family interests, handicraft export units, and stone quarry assets.
+                      Trusted <strong>Will drafting services in Jodhpur</strong> under the direct area of the Rajasthan High Court Principal Seat. Protects joint Mitakshara coparcenary interests, handicraft export units, and stone quarry assets.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -956,7 +956,7 @@ export default function RajasthanLocationClient({ faqs }: Props) {
                         <span>SRO Hub: Collectorate Compound, Near High Court, Paota</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Jodhpur Development Office patta transfer help, ePanjiyan fee payment, and seamless Book III filing.
+                        Jodhpur Development Authority patta transfer help, ePanjiyan fee payment, and smooth Book III filing.
                       </p>
                     </div>
                   </div>
@@ -1001,7 +1001,7 @@ export default function RajasthanLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Custom <strong>Will drafting services in Udaipur</strong> for heritage hotels, marble processing leases, UIT home plots, and tourism enterprises, making sure conflict-free intergenerational estate.
+                      Custom <strong>Will drafting services in Udaipur</strong> for heritage hotels, marble processing leases, UIT housing plots, and tourism enterprises, ensuring conflict-free intergenerational succession.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1010,7 +1010,7 @@ export default function RajasthanLocationClient({ faqs }: Props) {
                         <span>SRO Hub: UIT Complex, Saheli Marg, Udaipur</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        UIT Udaipur name change coordination, NRI estate structuring, and local SRO signing.
+                        UIT Udaipur name change support, NRI inheritance structuring, and local SRO signing.
                       </p>
                     </div>
                   </div>
@@ -1035,7 +1035,7 @@ export default function RajasthanLocationClient({ faqs }: Props) {
                     <div className="flex items-center justify-between gap-2">
                       <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-rose-50 text-[#C65378] border border-rose-100">
                         <MapPin className="w-3.5 h-3.5" />
-                        Hadoti Education &amp; Shop Hub
+                        Hadoti Education &amp; Commercial Hub
                       </span>
                       <span className="text-[11px] font-semibold text-slate-500 bg-slate-100 px-2.5 py-1 rounded-lg">
                         SRO Kota 1 &amp; 2 (CAD Circle)
@@ -1055,7 +1055,7 @@ export default function RajasthanLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Full <strong>Will drafting services in Kota</strong> for student hostel shop assets, coaching infrastructure, KDA home plots, and farm land along the Chambal river basin.
+                      Full <strong>Will drafting services in Kota</strong> for student hostel commercial properties, coaching infrastructure, KDA housing plots, and farm land along the Chambal river basin.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1064,7 +1064,7 @@ export default function RajasthanLocationClient({ faqs }: Props) {
                         <span>SRO Hub: Mini Secretariat Complex, CAD Circle, Kota</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        KDA asset name change advisory, hostel shop asset protection, and doorstep filing for seniors.
+                        KDA property name change advisory, hostel commercial asset protection, and doorstep filing for seniors.
                       </p>
                     </div>
                   </div>
@@ -1109,7 +1109,7 @@ export default function RajasthanLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Trusted <strong>Will drafting services in Ajmer</strong> and Pushkar for home freeholds, ADA development plots, institutional trusts, and family shop shops around the historic bazaars.
+                      Trusted <strong>Will drafting services in Ajmer</strong> and Pushkar for home freeholds, ADA development plots, institutional trusts, and ancestral commercial shops around the historic bazaars.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1118,7 +1118,7 @@ export default function RajasthanLocationClient({ faqs }: Props) {
                         <span>SRO Hub: District Collectorate Complex, Civil Lines, Ajmer</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Ajmer Development Office single-window support and ePanjiyan Book III filing.
+                        Ajmer Development Authority single-window support and ePanjiyan Book III filing.
                       </p>
                     </div>
                   </div>
@@ -1163,7 +1163,7 @@ export default function RajasthanLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Expert <strong>Will drafting services in Bikaner</strong> for heritage family Havelis, Indira Gandhi Canal irrigated farm land, ceramic industries, and confectionery business assets.
+                      Expert <strong>Will drafting services in Bikaner</strong> for heritage ancestral Havelis, Indira Gandhi Canal irrigated farm land, ceramic industries, and confectionery business assets.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1209,7 +1209,7 @@ export default function RajasthanLocationClient({ faqs }: Props) {
                     </h3>
 
                     <div className="flex flex-wrap gap-1.5 text-[11px] text-slate-600">
-                      <span className="px-2 py-0.5 rounded-md bg-slate-100 font-medium">Bhiwadi Plant Area</span>
+                      <span className="px-2 py-0.5 rounded-md bg-slate-100 font-medium">Bhiwadi Industrial Area</span>
                       <span className="px-2 py-0.5 rounded-md bg-slate-100 font-medium">Neemrana Japanese Zone</span>
                       <span className="px-2 py-0.5 rounded-md bg-slate-100 font-medium">Alwar Schemes 1-8</span>
                       <span className="px-2 py-0.5 rounded-md bg-slate-100 font-medium">Tapukara</span>
@@ -1217,7 +1217,7 @@ export default function RajasthanLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Strategic <strong>Will drafting services in Bhiwadi</strong> and Neemrana tailored for factory promoters, MSME manufacturing units, RIICO plant plots, and modern NCR home apartments.
+                      Strategic <strong>Will drafting services in Bhiwadi</strong> and Neemrana tailored for factory promoters, MSME factory units, RIICO industrial plots, and modern NCR flats.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1226,7 +1226,7 @@ export default function RajasthanLocationClient({ faqs }: Props) {
                         <span>SRO Hub: Mini Secretariat Alwar &amp; RIICO Complex Bhiwadi</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        RIICO plot transfer structuring, partnership estate clauses, and prompt SRO signing.
+                        RIICO plot transfer structuring, partnership succession clauses, and prompt SRO signing.
                       </p>
                     </div>
                   </div>
@@ -1271,7 +1271,7 @@ export default function RajasthanLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Dedicated <strong>Will drafting services in Bhilwara</strong> and Sikar for textile weaving mills, trading businesses, family Shekhawati frescoes and Havelis, alongside farm farms in Apna Khata.
+                      Dedicated <strong>Will drafting services in Bhilwara</strong> and Sikar for textile weaving mills, trading businesses, ancestral Shekhawati frescoes and Havelis, alongside farm farms in Apna Khata.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1280,7 +1280,7 @@ export default function RajasthanLocationClient({ faqs }: Props) {
                         <span>SRO Hub: District Collectorate Compounds, Bhilwara &amp; Sikar</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Doorstep filing under Section 31 for elderly family heads and business estate advice.
+                        Doorstep registration under Section 31 for older family heads and business succession advice.
                       </p>
                     </div>
                   </div>
@@ -1312,7 +1312,7 @@ export default function RajasthanLocationClient({ faqs }: Props) {
                   6. Step-by-Step SOP: Will Drafting to Filing
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Follow this checked standard operating step to prepare, execute, and optionally register your Will in Rajasthan:
+                  Follow this checked standard operating process to prepare, execute, and optionally register your Will in Rajasthan:
                 </p>
               </div>
 
@@ -1324,7 +1324,7 @@ export default function RajasthanLocationClient({ faqs }: Props) {
                   </span>
                   <div className="space-y-1">
                     <h3 className="font-bold text-sm sm:text-base text-slate-900">
-                      Inventory Assets &amp; Identify Heirs
+                      Inventory Assets &amp; Identify Beneficiaries
                     </h3>
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
                       Compile a full inventory of your real estate and financial assets in Rajasthan. Include JDA and UIT plot lease deeds, Apna Khata Khasra and Jamabandi details, bank accounts, and demat accounts. Appoint a trustworthy executor to administer the estate.
@@ -1339,10 +1339,10 @@ export default function RajasthanLocationClient({ faqs }: Props) {
                   </span>
                   <div className="space-y-1">
                     <h3 className="font-bold text-sm sm:text-base text-slate-900">
-                      Draft Legal Will with Estate Lawyer
+                      Draft Legal Will with Succession Lawyer
                     </h3>
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Work with our specialized estate lawyers to structure customized clauses. Clearly distinguish between self-acquired assets and single undivided shares in Mitakshara joint family asset, and include explicit revocation and residual bequest clauses.
+                      Work with our expert succession lawyers to structure custom clauses. Clearly distinguish between self-acquired properties and individual undivided shares in Mitakshara coparcenary property, and include explicit revocation and residual bequest clauses.
                     </p>
                   </div>
                 </div>
@@ -1357,7 +1357,7 @@ export default function RajasthanLocationClient({ faqs }: Props) {
                       Execute &amp; Attest Before Two Witnesses
                     </h3>
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Print the Will on plain A4 paper. Sign or place your thumb impression on each page in the continuous presence of two independent adult witnesses. Both witnesses then sign and record their complete names, home addresses, and Aadhaar numbers.
+                      Print the Will on plain A4 paper. Sign or place your thumb impression on each page in the continuous presence of two neutral adult witnesses. Both witnesses then sign and record their complete names, home addresses, and Aadhaar numbers.
                     </p>
                   </div>
                 </div>
@@ -1372,7 +1372,7 @@ export default function RajasthanLocationClient({ faqs }: Props) {
                       Book ePanjiyan Rajasthan Appointment Online
                     </h3>
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Log in to the ePanjiyan Rajasthan portal (epanjiyan.rajasthan.gov.in) and navigate to the online appointment booking section. Select your designated district SRO circle, input party details, pay the nominal ₹100 filing fee through e-GRAS, and print the appointment receipt.
+                      Log in to the ePanjiyan Rajasthan portal (epanjiyan.rajasthan.gov.in) and navigate to the online appointment booking section. Select your named district SRO circle, input party details, pay the small ₹100 filing fee through e-GRAS, and print the appointment receipt.
                     </p>
                   </div>
                 </div>
@@ -1387,7 +1387,7 @@ export default function RajasthanLocationClient({ faqs }: Props) {
                       Complete Biometric Check at Rajasthan SRO
                     </h3>
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Visit the SRO office during your allotted slot with both witnesses, original Aadhaar cards, and passport photos. The SRO records biometric fingerprints and digital webcam photos, registers the Will into official Book III records, and returns the original paper.
+                      Visit the SRO office during your allotted slot with both witnesses, Aadhaar cards, and passport photos. The SRO records biometric fingerprints and digital webcam photos, registers the Will into official Book III records, and returns the original paper.
                     </p>
                   </div>
                 </div>
@@ -1402,11 +1402,11 @@ export default function RajasthanLocationClient({ faqs }: Props) {
                   <span>DOORSTEP CONVENIENCE</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  7. Section 31 Doorstep SRO Filing in Rajasthan
+                  7. Section 31 Doorstep SRO Registration in Rajasthan
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Visiting government filing offices can be difficult for senior citizens, ailing people, or persons with mobility constraints.
-                  <strong> Section 31 of the Filing Act, 1908</strong> authorizes the SRO to visit the Will maker&apos;s residence or hospital in special cases.
+                  Visiting government filing offices can be difficult for seniors, ailing people, or persons with mobility constraints.
+                  <strong> Section 31 of the Registration Act, 1908</strong> authorizes the SRO to visit the Will maker&apos;s residence or hospital in special cases.
                 </p>
               </div>
 
@@ -1420,9 +1420,9 @@ export default function RajasthanLocationClient({ faqs }: Props) {
                     <span className="w-7 h-7 rounded-lg bg-rose-100 text-[#C65378] flex items-center justify-center font-bold text-xs">
                       1
                     </span>
-                    <h4 className="font-bold text-sm text-slate-900">Doctor Fitness Paper</h4>
+                    <h4 className="font-bold text-sm text-slate-900">Doctor Fitness Certificate</h4>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      A filed MBBS practitioner examines the Will maker and issues a medical paper stating they possess sound mental capacity but are physically unable to travel.
+                      A registered MBBS practitioner examines the Will maker and issues a medical certificate stating they possess sound mental capacity but are physically unable to travel.
                     </p>
                   </div>
 
@@ -1430,9 +1430,9 @@ export default function RajasthanLocationClient({ faqs }: Props) {
                     <span className="w-7 h-7 rounded-lg bg-rose-100 text-[#C65378] flex items-center justify-center font-bold text-xs">
                       2
                     </span>
-                    <h4 className="font-bold text-sm text-slate-900">SRO Commission Form</h4>
+                    <h4 className="font-bold text-sm text-slate-900">SRO Commission Application</h4>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Our legal team files a formal Section 31 petition before the local Rajasthan SRO along with the doctor&apos;s paper and pays the official government commission visit fee.
+                      Our legal team files a formal Section 31 petition before the local Rajasthan SRO along with the doctor&apos;s certificate and pays the official government commission visit fee.
                     </p>
                   </div>
 
@@ -1442,7 +1442,7 @@ export default function RajasthanLocationClient({ faqs }: Props) {
                     </span>
                     <h4 className="font-bold text-sm text-slate-900">Officer Home Visit</h4>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      The SRO attends your residence or hospital room with portable biometric equipment, verifies witnesses, records fingerprints, and registers the Will into Book III records.
+                      The SRO attends your home or hospital room with portable biometric equipment, verifies witnesses, records fingerprints, and registers the Will into Book III records.
                     </p>
                   </div>
                 </div>
@@ -1450,7 +1450,7 @@ export default function RajasthanLocationClient({ faqs }: Props) {
                 <div className="p-4 rounded-2xl bg-rose-50/50 border border-rose-100 flex items-center gap-3 text-xs text-rose-950">
                   <CheckCircle2 className="w-4 h-4 text-[#C65378] shrink-0" />
                   <span>
-                    Our Rajasthan legal associates provide full help with medical paper formats, petition drafting, and SRO appointment scheduling.
+                    Our Rajasthan legal associates provide full help with medical certificate formats, petition drafting, and SRO slot booking.
                   </span>
                 </div>
               </div>
@@ -1464,7 +1464,7 @@ export default function RajasthanLocationClient({ faqs }: Props) {
                   <span>PREPARATION CHECKLIST</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  8. Needed Paper Checklist for Rajasthan Wills
+                  8. Mandatory Paper Checklist for Rajasthan Wills
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
                   Keep these checked records ready before signing and registering your Will in Rajasthan:
@@ -1523,7 +1523,7 @@ export default function RajasthanLocationClient({ faqs }: Props) {
                   9. Estate Asset Split: JDA, UIT &amp; Apna Khata
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  A legally robust Will must accurately address the distinct categories of land and cash assets situated across Rajasthan:
+                  A legally robust Will must accurately address the distinct categories of immovable and movable assets situated across Rajasthan:
                 </p>
               </div>
 
@@ -1534,7 +1534,7 @@ export default function RajasthanLocationClient({ faqs }: Props) {
                     JDA &amp; UIT Leasehold and Freehold Plots
                   </h3>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                    Plots allotted by the Jaipur Development Office (JDA) or Urban Improvement Trusts (UITs in Jodhpur, Udaipur, Kota, Ajmer) under 99-year leases require clear Will devolution. A filed Will facilitates direct name substitution in development office registers without civil court intervention.
+                    Plots allotted by the Jaipur Development Authority (JDA) or Urban Improvement Trusts (UITs in Jodhpur, Udaipur, Kota, Ajmer) under 99-year leases require clear Will devolution. A registered Will facilitates direct name substitution in development office registers without civil court intervention.
                   </p>
                 </div>
 
@@ -1544,17 +1544,17 @@ export default function RajasthanLocationClient({ faqs }: Props) {
                     Farm Land &amp; Apna Khata Name Change (Namantran)
                   </h3>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                    Farm land recorded on the Apna Khata portal requires name change (Namantran) in the Jamabandi under the Rajasthan Land Revenue Act, 1956. A filed Will accompanied by a death paper allows the local Patwari and Tehsildar to update revenue records smoothly.
+                    Farm land recorded on the Apna Khata portal requires name change (Namantran) in the Jamabandi under the Rajasthan Land Revenue Act, 1956. A registered Will accompanied by a death certificate allows the local Patwari and Tehsildar to update revenue records smoothly.
                   </p>
                 </div>
 
                 {/* ASSET 3 */}
                 <div className="bg-white rounded-2xl border border-slate-200/90 p-5 shadow-xs space-y-2">
                   <h3 className="font-bold text-sm sm:text-base text-slate-900">
-                    Family Havelis &amp; Mitakshara Joint family Interests
+                    Ancestral Havelis &amp; Mitakshara Coparcenary Interests
                   </h3>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                    Under Mitakshara joint family law prevalent across Rajasthan, family Havelis belong collectively to all coparceners. While the whole estate cannot be willed away unilaterally, Section 30 of the Hindu Succession Act, 1956 permits the Will maker to bequeath their single undivided joint family share.
+                    Under Mitakshara coparcenary law prevalent across Rajasthan, ancestral Havelis belong collectively to all coparceners. While the whole estate cannot be willed away unilaterally, Section 30 of the Hindu Succession Act, 1956 permits the Will maker to leave their individual undivided coparcenary share.
                   </p>
                 </div>
 
@@ -1564,7 +1564,7 @@ export default function RajasthanLocationClient({ faqs }: Props) {
                     Financial Securities, Mutual Funds &amp; Bank Deposits
                   </h3>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                    Bank accounts, fixed deposits, demat shares, and gold jewellery must be clearly bequeathed. Under Indian law, bank nominees serve solely as fiduciary trustees for the heirs designated in the Will. A precise Will ensures immediate transfer without inter-family conflict.
+                    Bank accounts, fixed deposits, demat shares, and gold jewellery must be clearly left. Under Indian law, bank nominees serve solely as fiduciary trustees for the beneficiaries named in the Will. A precise Will ensures immediate transmission without inter-family conflict.
                   </p>
                 </div>
               </div>
@@ -1581,7 +1581,7 @@ export default function RajasthanLocationClient({ faqs }: Props) {
                   10. Filing Charges &amp; Zero Stamp Duty in Rajasthan
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Unlike sale deeds that attract significant stamp duty across Rajasthan, Will filing is exempt from asset price check tax:
+                  Unlike sale deeds that attract major stamp duty across Rajasthan, Will registration is exempt from property valuation tax:
                 </p>
               </div>
 
@@ -1594,14 +1594,14 @@ export default function RajasthanLocationClient({ faqs }: Props) {
 
                 <div className="bg-white rounded-2xl border border-slate-200/90 p-5 shadow-xs text-center space-y-1">
                   <span className="text-2xl font-black text-slate-900">₹100</span>
-                  <h4 className="font-bold text-xs uppercase tracking-wider text-slate-800">SRO Filing Fee</h4>
+                  <h4 className="font-bold text-xs uppercase tracking-wider text-slate-800">SRO Registration Fee</h4>
                   <p className="text-[11px] text-slate-500">Fixed legal government fee paid via e-GRAS challan</p>
                 </div>
 
                 <div className="bg-white rounded-2xl border border-slate-200/90 p-5 shadow-xs text-center space-y-1">
                   <span className="text-2xl font-black text-slate-900">₹100 - ₹200</span>
                   <h4 className="font-bold text-xs uppercase tracking-wider text-slate-800">CSI &amp; Scanning Fee</h4>
-                  <p className="text-[11px] text-slate-500">Nominal computer scanning charges for official Book III archives</p>
+                  <p className="text-[11px] text-slate-500">Small computer scanning charges for official Book III archives</p>
                 </div>
               </div>
             </section>
@@ -1614,7 +1614,7 @@ export default function RajasthanLocationClient({ faqs }: Props) {
                   <span>PLANS &amp; PRICING</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  11. Transparent Pricing: Rajasthan Will Making Plans
+                  11. Clear Pricing: Rajasthan Will Making Plans
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
                   Select the level of professional estate planning support tailored to your family&apos;s assets across Rajasthan:
@@ -1627,9 +1627,9 @@ export default function RajasthanLocationClient({ faqs }: Props) {
                   <div className="space-y-4">
                     <span className="text-xs font-bold uppercase tracking-wider text-slate-500">Standard</span>
                     <h3 className="font-extrabold text-xl text-slate-900">Online Will Drafting</h3>
-                    <div className="text-3xl font-black text-slate-900">₹1,990</div>
+                    <div className="text-3xl font-black text-slate-900">₹2,490</div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Ideal for people with straightforward assets such as a single home plot, bank deposits, and mutual funds.
+                      Ideal for people with straightforward assets such as a single housing plot, bank deposits, and mutual funds.
                     </p>
                     <ul className="text-xs text-slate-600 space-y-2 pt-2 border-t border-slate-100">
                       <li className="flex items-center gap-2">
@@ -1665,24 +1665,24 @@ export default function RajasthanLocationClient({ faqs }: Props) {
                     MOST POPULAR
                   </span>
                   <div className="space-y-4">
-                    <span className="text-xs font-bold uppercase tracking-wider text-[#C65378]">Professional</span>
-                    <h3 className="font-extrabold text-xl text-slate-900">Lawyer Talk &amp; Review</h3>
+                    <span className="text-xs font-bold uppercase tracking-wider text-[#C65378]">Expert</span>
+                    <h3 className="font-extrabold text-xl text-slate-900">Lawyer Consult &amp; Review</h3>
                     <div className="text-3xl font-black text-slate-900">₹4,990</div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Recommended for families with multiple JDA/UIT plots, Apna Khata farm land, or family joint family assets.
+                      Recommended for families with multiple JDA/UIT plots, Apna Khata farm land, or ancestral coparcenary properties.
                     </p>
                     <ul className="text-xs text-slate-600 space-y-2 pt-2 border-t border-slate-100">
                       <li className="flex items-center gap-2">
                         <Check className="w-3.5 h-3.5 text-emerald-600 shrink-0" />
-                        <span>1-on-1 Senior Lawyer Talk</span>
+                        <span>1-on-1 Senior Lawyer Consult</span>
                       </li>
                       <li className="flex items-center gap-2">
                         <Check className="w-3.5 h-3.5 text-emerald-600 shrink-0" />
-                        <span>Mitakshara &amp; joint family share clarity</span>
+                        <span>Mitakshara &amp; coparcenary share clarity</span>
                       </li>
                       <li className="flex items-center gap-2">
                         <Check className="w-3.5 h-3.5 text-emerald-600 shrink-0" />
-                        <span>Doctor paper format included</span>
+                        <span>Doctor certificate format included</span>
                       </li>
                       <li className="flex items-center gap-2">
                         <Check className="w-3.5 h-3.5 text-emerald-600 shrink-0" />
@@ -1702,7 +1702,7 @@ export default function RajasthanLocationClient({ faqs }: Props) {
                 <div className="rounded-3xl bg-white border border-slate-200/90 p-6 shadow-xs flex flex-col justify-between">
                   <div className="space-y-4">
                     <span className="text-xs font-bold uppercase tracking-wider text-slate-500">Full</span>
-                    <h3 className="font-extrabold text-xl text-slate-900">Complete SRO Filing</h3>
+                    <h3 className="font-extrabold text-xl text-slate-900">Complete SRO Registration</h3>
                     <div className="text-3xl font-black text-slate-900">₹9,990</div>
                     <p className="text-xs text-slate-600 leading-relaxed">
                       Full turnkey service including ePanjiyan portal token booking, fee challan generation, and doorstep filing.
@@ -1747,7 +1747,7 @@ export default function RajasthanLocationClient({ faqs }: Props) {
                   Frequently Asked Questions: Will Drafting in Rajasthan
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Clear answers to key estate, filing, and asset transfer questions for Rajasthan residents:
+                  Clear answers to key succession, filing, and property transfer questions for Rajasthan residents:
                 </p>
               </div>
 
@@ -1797,26 +1797,26 @@ export default function RajasthanLocationClient({ faqs }: Props) {
                   12. Legal Citations &amp; Legal Precedents in Rajasthan
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Every Will drafted through WillDrafting.in is constructed in strict adherence to authoritative Indian statutes and judicial rulings:
+                  Every Will drafted through WillDrafting.in is constructed in strict adherence to trusted Indian statutes and judicial rulings:
                 </p>
               </div>
 
               <div className="bg-white rounded-3xl border border-slate-200/90 p-6 shadow-xs space-y-4 text-xs sm:text-sm text-slate-700">
                 <div className="space-y-1">
                   <span className="font-bold text-slate-900 block">
-                    Indian Succession Act, 1925 (Sections 59, 61, 63, 67, 213):
+                    Indian Succession Act, 1925 (Sections 59, 61, 63, 67):
                   </span>
                   <p className="text-slate-600 leading-relaxed">
-                    Governs sound sound mind, voluntary consent, two-witness signing, and specifies that court probate is non-needed outside historical presidency limits.
+                    Governs sound mind, voluntary consent, two-witness signing, and signing rules. Section 213, the old probate rule, was removed in December 2025.
                   </p>
                 </div>
 
                 <div className="space-y-1 pt-2 border-t border-slate-100">
                   <span className="font-bold text-slate-900 block">
-                    Filing Act, 1908 (Sections 18(e), 31, 32, 51):
+                    Registration Act, 1908 (Sections 18(e), 31, 32, 51):
                   </span>
                   <p className="text-slate-600 leading-relaxed">
-                    Establishes that Will filing is a choice, authorizes Section 31 home visits for infirm or senior Will makers, and mandates permanent custody in Book III archives.
+                    Establishes that Will registration is optional, authorizes Section 31 home visits for infirm or senior Will makers, and mandates permanent custody in Book III archives.
                   </p>
                 </div>
 
@@ -1834,16 +1834,16 @@ export default function RajasthanLocationClient({ faqs }: Props) {
                     Rajasthan Land Revenue Act, 1956 &amp; Apna Khata Rules:
                   </span>
                   <p className="text-slate-600 leading-relaxed">
-                    Regulates estate name change (Namantran) for farm and rural land holdings in village Jamabandis based on filed or attested Will bequests.
+                    Regulates succession name change (Namantran) for farm and rural land holdings in village Jamabandis based on registered or attested Will bequests.
                   </p>
                 </div>
 
                 <div className="space-y-1 pt-2 border-t border-slate-100">
                   <span className="font-bold text-slate-900 block">
-                    Rajasthan High Court Judgments on Non-Presidency Probate:
+                    Rajasthan High Court Judgments on Probate:
                   </span>
                   <p className="text-slate-600 leading-relaxed">
-                    Multiple Rajasthan High Court rulings affirm that for assets situated in Jaipur, Jodhpur, and across Rajasthan, a heir can set up ownership rights without getting formal court probate decrees.
+                    Multiple Rajasthan High Court rulings affirm that for properties situated in Jaipur, Jodhpur, and across Rajasthan, a beneficiary can establish ownership rights without getting formal court probate decrees.
                   </p>
                 </div>
               </div>
@@ -1889,7 +1889,7 @@ export default function RajasthanLocationClient({ faqs }: Props) {
           >
             <div className="flex items-center justify-between pb-3 border-b border-slate-200">
               <span className="font-bold text-sm text-slate-900">
-                Visual Blueprint: Rajasthan Will Drafting &amp; SRO Filing Architecture
+                Visual Blueprint: Rajasthan Will Drafting &amp; SRO Registration Architecture
               </span>
               <button
                 type="button"

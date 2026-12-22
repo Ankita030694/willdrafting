@@ -11,7 +11,7 @@ export const metadata: Metadata = {
     absolute: "Will Drafting in Amaravati: Online Will Making Guide",
   },
   description:
-    "Draft a legally valid Will in Amaravati. Guidance on AP IGRS registration, CRDA plot transfer, and Meebhoomi succession planning with lawyer.",
+    "Draft a valid Will in Amaravati. Guidance on AP IGRS registration, CRDA plot transfer, and Meebhoomi succession planning with lawyer.",
   keywords: [
     "will drafting in amaravati",
     "will registration ap igrs amaravati",
@@ -42,7 +42,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Will Drafting in Amaravati: Online Will Making Guide",
     description:
-      "Draft a legally valid Will in Amaravati. Guidance on AP IGRS registration, CRDA plot transfer, and Meebhoomi succession planning with lawyer.",
+      "Draft a valid Will in Amaravati. Guidance on AP IGRS registration, CRDA plot transfer, and Meebhoomi succession planning with lawyer.",
     url: "https://www.willdrafting.in/locations/amaravati",
     siteName: "WillDrafting.in",
     locale: "en_IN",
@@ -60,7 +60,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Will Drafting in Amaravati: Online Will Making Guide",
     description:
-      "Draft a legally valid Will in Amaravati. Guidance on AP IGRS registration, CRDA plot transfer, and Meebhoomi succession planning with lawyer.",
+      "Draft a valid Will in Amaravati. Guidance on AP IGRS registration, CRDA plot transfer, and Meebhoomi succession planning with lawyer.",
     images: ["https://www.willdrafting.in/images/will-drafting-in-amaravati-og.jpg"],
   },
   robots: {
@@ -75,19 +75,19 @@ export const metadata: Metadata = {
 const AMARAVATI_FAQS = [
   {
     q: "Is court probate mandatory for a Will in Amaravati under Andhra Pradesh High Court rules?",
-    a: "No. Under Section 213 read with Section 57 of the Indian Succession Act, 1925, probate is compulsory only within the historical presidential territories of Mumbai, Kolkata, and Chennai. Amaravati is governed under the jurisdiction of the High Court of Andhra Pradesh at Nelapadu, Amaravati. Landmark Supreme Court rulings such as Clarence Pais v. Union of India and consistent Andhra Pradesh High Court precedents confirm that probate is non-mandatory for Hindu, Jain, Sikh, and Buddhist Wills. A registered Will guarantees undisputed property transfer and revenue record mutation without burdensome civil court probate litigation.",
+    a: "No. Probate is no longer mandatory anywhere in India. The Repealing and Amending Act, 2025 removed Section 213, the old rule for Mumbai, Kolkata, and Chennai. Amaravati is governed under the jurisdiction of the High Court of Andhra Pradesh at Nelapadu, Amaravati. Landmark Supreme Court rulings such as Clarence Pais v. Union of India and consistent Andhra Pradesh High Court precedents confirm that probate is non-mandatory for Hindu, Jain, Sikh, and Buddhist Wills. A registered Will guarantees undisputed property transfer and revenue record mutation without burdensome civil court probate litigation.",
   },
   {
     q: "Is Will registration mandatory under Andhra Pradesh IGRS rules?",
-    a: "No. Under Section 18(e) of the Registration Act, 1908, registering a Will is optional throughout Andhra Pradesh. An unregistered Will signed on standard white paper before two independent adult witnesses is legally valid. However, registering your Will through the AP IGRS portal (registration.ap.gov.in) places the document into permanent Book III government repository custody. This prevents forged claims by estranged relatives, establishes testamentary authenticity, and ensures immediate recognition during APCRDA plot succession and Meebhoomi revenue mutations.",
+    a: "No. Under Section 18(e) of the Registration Act, 1908, registering a Will is optional throughout Andhra Pradesh. An unregistered Will signed on standard white paper before two neutral adult witnesses is valid. Still, registering your Will through the AP IGRS portal (registration.ap.gov.in) places the document into permanent Book III government repository custody. This prevents forged claims by estranged relatives, establishes testamentary authenticity, and ensures immediate recognition during APCRDA plot succession and Meebhoomi revenue mutations.",
   },
   {
     q: "How are APCRDA land pooling scheme (LPS) returnable plots transferred through a Will?",
-    a: "Landowners in the Amaravati capital region who surrendered agricultural land under the Land Pooling Scheme (LPS) hold returnable residential and commercial reconstituted plots with Land Pooling Ownership Certificates (LPOC). A testator can explicitly bequeath these LPOC rights, annuity entitlements, and developed plot allocations in their Will. After the testator's demise, the named beneficiary presents the certified registered Will, original death certificate, and Tahsildar Family Member Certificate to the APCRDA Land Administration Wing for formal transmission.",
+    a: "Landowners in the Amaravati capital region who surrendered agricultural land under the Land Pooling Scheme (LPS) hold returnable residential and commercial reconstituted plots with Land Pooling Ownership Certificates (LPOC). A testator can explicitly leave these LPOC rights, annuity entitlements, and developed plot allocations in their Will. After the testator's demise, the named beneficiary presents the certified registered Will, original death certificate, and Tahsildar Family Member Certificate to the APCRDA Land Administration Wing for formal transmission.",
   },
   {
-    q: "What is the official government fee to register a Will in Amaravati?",
-    a: "Wills are 100% exempt from ad-valorem stamp duty across Andhra Pradesh and India under the Indian Stamp Act, 1899. At Amaravati Sub-Registrar offices (such as SRO Tullur, SRO Mangalagiri, or SRO Tadepalli), you only pay a flat statutory registration fee of ₹1,000 for Book III registration, plus nominal computer scanning and user charges of approximately ₹100 to ₹200. You do not pay any percentage-based market value stamp duty.",
+    q: "What is the government fee to register a Will in Amaravati?",
+    a: "Wills are 100% exempt from ad-valorem stamp duty across Andhra Pradesh and India under the Indian Stamp Act, 1899. At Amaravati Sub-Registrar offices (such as SRO Tullur, SRO Mangalagiri, or SRO Tadepalli), you only pay a flat statutory registration fee of ₹1,000 for Book III registration, plus small computer scanning and user charges of about ₹100 to ₹200. You do not pay any percentage-based market value stamp duty.",
   },
   {
     q: "How does a registered Will help in Meebhoomi revenue record mutation in Andhra Pradesh?",
@@ -98,20 +98,20 @@ const AMARAVATI_FAQS = [
     a: "Appointments are scheduled digitally via the Registration and Stamps Department of Andhra Pradesh portal (registration.ap.gov.in). You select the relevant Sub-Registrar Office (such as SRO Tullur, SRO Mangalagiri, or SRO Tadepalli), upload identity verification details of the testator and two witnesses, generate the e-Challan through the CFMS payment gateway for the ₹1,000 statutory fee, and confirm your preferred appointment time slot.",
   },
   {
-    q: "Can senior citizens in Amaravati register their Will from home under Section 31?",
-    a: "Yes. Under Section 31 of the Registration Act, 1908, elderly, bedridden, or medically restricted citizens residing in Velagapudi, Tullur, Mangalagiri, Tadepalli, or Guntur can request a doorstep visit. An MBBS doctor provides a medical fitness certificate verifying clear testamentary mental capacity. Upon paying the official government commission fee through the CFMS portal, the Sub-Registrar attends your residence with portable biometric equipment to complete Book III registration.",
+    q: "Can seniors in Amaravati register their Will from home under Section 31?",
+    a: "Yes. Under Section 31 of the Registration Act, 1908, older, bedridden, or medically restricted citizens residing in Velagapudi, Tullur, Mangalagiri, Tadepalli, or Guntur can request a doorstep visit. An MBBS doctor provides a medical fitness certificate verifying clear testamentary mental capacity. Upon paying the government commission fee through the CFMS portal, the Sub-Registrar attends your home with portable biometric equipment to complete Book III registration.",
   },
   {
     q: "Who can serve as valid attesting witnesses at Amaravati Sub-Registrar offices?",
-    a: "Any two adult individuals of sound mind carrying valid Aadhaar cards or government photo IDs can act as attesting witnesses. Crucially, under Section 67 of the Indian Succession Act, witnesses must not be beneficiaries receiving any asset, plot, or bequest under the Will. Family physicians, longtime family friends, or respected community members who have no financial interest in your estate are ideal attesting witnesses.",
+    a: "Any two adult people of sound mind carrying valid Aadhaar cards or government photo IDs can act as attesting witnesses. Crucially, under Section 67 of the Indian Succession Act, witnesses must not be beneficiaries receiving any asset, plot, or bequest under the Will. Family physicians, longtime family friends, or respected community members who have no financial interest in your estate are ideal attesting witnesses.",
   },
   {
     q: "How can business owners and agro-entrepreneurs in the Amaravati belt structure succession?",
-    a: "The Amaravati capital region, spanning the Guntur and Vijayawada commercial zones, is home to leading agribusinesses, cold storage units, commercial complexes, and real estate ventures. A customized Will allows founders to clearly designate commercial shop freeholds, private limited company shares, partnership equities, agricultural machinery, and bank credit facilities, preventing operational deadlock and safeguarding enterprise continuity.",
+    a: "The Amaravati capital region, spanning the Guntur and Vijayawada commercial zones, is home to leading agribusinesses, cold storage units, commercial complexes, and real estate ventures. A custom Will allows founders to clearly designate commercial freeholds, private limited company shares, partnership equities, agricultural machinery, and bank credit facilities, preventing operational deadlock and safeguarding enterprise continuity.",
   },
   {
     q: "Can Non-Resident Indians (NRIs) make an online Will for plots and flats in Amaravati?",
-    a: "Yes. Many NRIs residing in the USA, UK, Canada, Australia, and the Gulf hold high-value APCRDA residential plots and apartments in Amaravati and Mangalagiri. NRIs can draft a comprehensive Will online through our platform. They can execute it before two witnesses abroad and have it notarized or apostilled, or complete Book III registration before an Amaravati Sub-Registrar during their visit to Andhra Pradesh.",
+    a: "Yes. Many NRIs residing in the USA, UK, Canada, Australia, and the Gulf hold high-value APCRDA residential plots and flats in Amaravati and Mangalagiri. NRIs can draft a full Will online through our platform. They can execute it before two witnesses abroad and have it notarized or apostilled, or complete Book III registration before an Amaravati Sub-Registrar during their visit to Andhra Pradesh.",
   },
 ];
 
@@ -140,7 +140,7 @@ export default function AmaravatiLocationPage() {
         url: canonicalUrl,
         name: "Will Drafting in Amaravati: Online Will Making Guide",
         description:
-          "Draft a legally valid Will in Amaravati. Guidance on AP IGRS signing, CRDA plot transfer, and Meebhoomi estate planning with lawyer.",
+          "Draft a valid Will in Amaravati. Guidance on AP IGRS signing, CRDA plot transfer, and Meebhoomi succession planning with lawyer.",
         isPartOf: {
           "@type": "WebSite",
           "@id": "https://www.willdrafting.in/#website",
@@ -152,7 +152,7 @@ export default function AmaravatiLocationPage() {
           url: imageUrl,
           width: 1200,
           height: 630,
-          caption: "Legal Will Drafting and Asset Estate in Amaravati Andhra Pradesh",
+          caption: "Legal Will Drafting and Property Succession in Amaravati Andhra Pradesh",
         },
         breadcrumb: {
           "@id": `${canonicalUrl}#breadcrumb`,
@@ -187,7 +187,7 @@ export default function AmaravatiLocationPage() {
         "@id": `${canonicalUrl}#legalservice`,
         name: "WillDrafting Amaravati - Estate Planning & SRO Registration",
         description:
-          "Professional Will drafting, lawyer talk, AP IGRS signing, APCRDA plot estate, and Section 31 doorstep signing support.",
+          "Expert Will drafting, lawyer consultation, AP IGRS signing, APCRDA plot succession, and Section 31 doorstep signing support.",
         url: canonicalUrl,
         image: imageUrl,
         email: "hello@willdrafting.in",
@@ -215,14 +215,14 @@ export default function AmaravatiLocationPage() {
           { "@type": "City", name: "Ibrahimpatnam" },
           { "@type": "City", name: "Gannavaram" },
         ],
-        priceRange: "₹1,990 - ₹9,990",
+        priceRange: "₹2,490 - ₹9,990",
         hasOfferCatalog: {
           "@type": "OfferCatalog",
           name: "Amaravati Will Drafting & Registration Services",
           itemListElement: [
             {
               "@type": "Offer",
-              price: "1990",
+              price: "2490",
               priceCurrency: "INR",
               itemOffered: {
                 "@type": "Service",
@@ -261,8 +261,8 @@ export default function AmaravatiLocationPage() {
           {
             "@type": "HowToStep",
             position: 1,
-            name: "Compile Asset Inventory and Heir Allocations",
-            text: "List your Amaravati real estate including APCRDA home and shop returnable plots, farm land in Tullur or Mangalagiri, bank accounts, and demat holdings. Designate heirs and an executor.",
+            name: "Compile Asset Inventory and Beneficiary Allocations",
+            text: "List your Amaravati real estate including APCRDA home and commercial returnable plots, farm land in Tullur or Mangalagiri, bank accounts, and demat holdings. Designate beneficiaries and an executor.",
           },
           {
             "@type": "HowToStep",
@@ -274,19 +274,19 @@ export default function AmaravatiLocationPage() {
             "@type": "HowToStep",
             position: 3,
             name: "Execute Before Two Independent Witnesses",
-            text: "Print the paper on standard A4 paper and sign each page in the physical presence of two independent adult witnesses who hold no beneficial interest under the Will.",
+            text: "Print the document on standard A4 paper and sign each page in front of two neutral adult witnesses who hold no beneficial interest under the Will.",
           },
           {
             "@type": "HowToStep",
             position: 4,
             name: "Book AP IGRS Appointment Slot",
-            text: "Schedule your signing appointment on the AP IGRS portal (signing.ap.gov.in) for your areaal Amaravati SRO and pay the flat ₹1,000 legal signing fee via CFMS.",
+            text: "Book your signing appointment on the AP IGRS portal (registration.ap.gov.in) for your local Amaravati SRO and pay the flat ₹1,000 legal signing fee via CFMS.",
           },
           {
             "@type": "HowToStep",
             position: 5,
             name: "Complete Biometrics at Amaravati SRO",
-            text: "Visit the SRO office with both witnesses for verbal witness signing, photo capture, and biometric thumbprinting to complete official Book III signing.",
+            text: "Visit the SRO office with both witnesses for verbal attestation, photo capture, and biometric thumbprinting to complete official Book III signing.",
           },
         ],
       },

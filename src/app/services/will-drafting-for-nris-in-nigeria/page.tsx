@@ -359,7 +359,7 @@ const COMPARISON_ROWS = [
   {
     feature: "Court Probate Requirement",
     nigeriaLaw: "High Court probate required in Lagos or Abuja for Nigerian estate",
-    indianLaw: "Probate mandatory only in Mumbai, Kolkata, Chennai (Section 57/213)",
+    indianLaw: "Probate is optional across India since December 2025",
     ringFenced: "Parallel settlement in Nigeria and India without reciprocal court delays",
   },
 ];
@@ -755,7 +755,7 @@ export default function WillDraftingForNrisInNigeriaPage() {
                   Operating Companies &amp; Plants
                 </h4>
                 <p className="text-xs sm:text-[13.5px] leading-[1.65] text-[#49585F] mb-4">
-                  Governed under Nigerian company rules and local state wills laws. Company shares and plant assets stay separate. This stops court delays in India.
+                  Governed under Nigerian company rules and local state wills laws. Company shares and industrial assets stay separate. This stops court delays in India.
                 </p>
               </div>
               <div className="text-[11px] font-semibold text-[#047857] flex items-center gap-1.5 pt-3 border-t border-[#172228]/10">

@@ -11,7 +11,7 @@ export const metadata: Metadata = {
     absolute: "Will Drafting in Gandhinagar: Online Will Making Guide",
   },
   description:
-    "Draft a legally valid Will in Gandhinagar. Clear guidance on Garvi Gujarat SRO registration, GUDA sector plot transfer, and business.",
+    "Draft a valid Will in Gandhinagar. Clear guidance on Garvi Gujarat SRO registration, GUDA sector plot transfer, and business.",
   keywords: [
     "will drafting in gandhinagar",
     "will registration garvi gujarat gandhinagar",
@@ -49,7 +49,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Will Drafting in Gandhinagar: Online Will Making Guide",
     description:
-      "Draft a legally valid Will in Gandhinagar. Clear guidance on Garvi Gujarat SRO registration, GUDA sector plot transfer, and business.",
+      "Draft a valid Will in Gandhinagar. Clear guidance on Garvi Gujarat SRO registration, GUDA sector plot transfer, and business.",
     url: "https://www.willdrafting.in/locations/gandhinagar",
     siteName: "WillDrafting.in",
     locale: "en_IN",
@@ -67,7 +67,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Will Drafting in Gandhinagar: Online Will Making Guide",
     description:
-      "Draft a legally valid Will in Gandhinagar. Clear guidance on Garvi Gujarat SRO registration, GUDA sector plot transfer, and business.",
+      "Draft a valid Will in Gandhinagar. Clear guidance on Garvi Gujarat SRO registration, GUDA sector plot transfer, and business.",
     images: ["https://www.willdrafting.in/images/will-drafting-in-gandhinagar-og.jpg"],
   },
   robots: {
@@ -82,39 +82,39 @@ export const metadata: Metadata = {
 const GANDHINAGAR_FAQS = [
   {
     q: "Is Will registration mandatory in Gandhinagar and Gujarat?",
-    a: "No. Under Section 18(e) of the Registration Act, 1908, registering a Will is optional in Gujarat. An unregistered Will drafted on plain white paper and signed before two independent witnesses is legally enforceable. However, registering your Will before a Gandhinagar Sub-Registrar through the Garvi Gujarat portal places it into Book III government custody. This prevents legal heir disputes and ensures smooth property mutation with GUDA and Gandhinagar Municipal Corporation (GMC).",
+    a: "No. Under Section 18(e) of the Registration Act, 1908, registering a Will is optional in Gujarat. An unregistered Will drafted on plain white paper and signed before two neutral witnesses is valid. Still, registering your Will before a Gandhinagar Sub-Registrar through the Garvi Gujarat portal places it into Book III government custody. This prevents legal heir disputes and ensures smooth property mutation with GUDA and Gandhinagar Municipal Corporation (GMC).",
   },
   {
     q: "Is court probate required for a Will in Gandhinagar under Gujarat High Court rules?",
-    a: "No. Under Section 213 read with Section 57 of the Indian Succession Act, 1925, probate is compulsory only for Wills executed within or properties situated within the presidency towns of Mumbai, Kolkata, and Chennai. Gandhinagar is outside presidency limits. The Gujarat High Court has established that obtaining probate or letters of administration is non-compulsory for Hindu, Jain, Sikh, and Buddhist Wills in Gandhinagar, enabling direct asset transfer with a registered Will.",
+    a: "No. Probate is no longer mandatory anywhere in India. The Repealing and Amending Act, 2025 removed Section 213, the old rule for Mumbai, Kolkata, and Chennai. The Gujarat High Court has established that obtaining probate or letters of administration is non-compulsory for Hindu, Jain, Sikh, and Buddhist Wills in Gandhinagar, enabling direct asset transfer with a registered Will.",
   },
   {
     q: "How are GUDA residential sector plots and GMC properties transferred via Will?",
-    a: "Gandhinagar Urban Development Authority (GUDA) and Gandhinagar Municipal Corporation (GMC) manage residential plots across Sectors 1 to 30 and surrounding growth corridors. Upon the testator's demise, the named beneficiary presents a certified copy of the registered Will, death certificate, legal heir affidavit, and indemnity bond. GMC executes ownership mutation (Varasdar Nond) without requiring lengthy civil court succession decrees.",
+    a: "Gandhinagar Urban Development Authority (GUDA) and Gandhinagar Municipal Corporation (GMC) manage residential plots across Sectors 1 to 30 and surrounding growth belts. Upon the testator's demise, the named beneficiary presents a certified copy of the registered Will, death certificate, legal heir affidavit, and indemnity bond. GMC executes ownership mutation (Varasdar Nond) without requiring lengthy civil court succession decrees.",
   },
   {
-    q: "What is the official government fee to register a Will in Gujarat via Garvi Gujarat?",
-    a: "Wills are 100% exempt from stamp duty across Gujarat under the Gujarat Stamp Act, 1958. At Gandhinagar Sub-Registrar offices, testators only pay a flat statutory registration fee of ₹100, plus nominal computerized scanning and data charges of approximately ₹100 to ₹200. There are zero property market-value charges or ad-valorem taxes.",
+    q: "What is the government fee to register a Will in Gujarat via Garvi Gujarat?",
+    a: "Wills are 100% exempt from stamp duty across Gujarat under the Gujarat Stamp Act, 1958. At Gandhinagar Sub-Registrar offices, testators only pay a flat statutory registration fee of ₹100, plus small digital scanning and data charges of about ₹100 to ₹200. There are zero property market-value charges or ad-valorem taxes.",
   },
   {
     q: "How are agricultural lands and farmhouses in Gandhinagar district transferred via Will?",
     a: "Farmland and agricultural holdings in Mansa, Kalol, Dahegam, or Pethapur can be bequeathed under a Will subject to Gujarat agrarian statutes. The beneficiary submits the registered Will and death certificate to the Talathi. A Village Form 6 Ferfar entry (Hakk Patrak) is recorded and verified on the AnyRoR portal (anyror.gujarat.gov.in), updating the 7/12 Satbara and 8A extracts transparently.",
   },
   {
-    q: "Can senior citizens in Gandhinagar register a Will from home under Section 31?",
-    a: "Yes. Under Section 31 of the Registration Act, 1908, elderly citizens, bedridden testators, or persons with medical mobility restrictions can request a doorstep visit. An MBBS doctor issues a medical fitness certificate stating mental testamentary soundness and travel inability. The Sub-Registrar attends the testator's residence in Sectors 1 to 30, Kudasan, or Koba with portable biometric scanners.",
+    q: "Can seniors in Gandhinagar register a Will from home under Section 31?",
+    a: "Yes. Under Section 31 of the Registration Act, 1908, older people, bedridden testators, or persons with medical mobility restrictions can request a doorstep visit. An MBBS doctor issues a medical fitness certificate stating mental testamentary soundness and travel inability. The Sub-Registrar attends the testator's home in Sectors 1 to 30, Kudasan, or Koba with portable biometric scanners.",
   },
   {
     q: "How do I book an appointment on the Garvi Gujarat portal for Gandhinagar SRO?",
     a: "Appointments are scheduled online via the official Inspector General of Registration Gujarat portal (garvi.gujarat.gov.in). You log in, select the Gandhinagar registration district and relevant Sub-Registrar Office, enter testator and witness identification details, generate the e-Challan for the ₹100 registration fee via Cyber Treasury Gujarat, and confirm your preferred time slot.",
   },
   {
-    q: "How does a Will protect modern assets in GIFT City and Infocity tech corridors?",
-    a: "Gandhinagar houses Gujarat International Finance Tec-City (GIFT City) and Infocity, featuring multi-currency bank accounts, domestic and SEZ residential apartments, private equity shares, and fintech investments. A comprehensive Will provides clear digital asset clauses, designated nominees, and corporate executor powers to prevent freeze of financial instruments.",
+    q: "How does a Will protect modern assets in GIFT City and Infocity tech belts?",
+    a: "Gandhinagar houses Gujarat International Finance Tec-City (GIFT City) and Infocity, featuring multi-currency bank accounts, domestic and SEZ residential flats, private equity shares, and fintech investments. A full Will provides clear digital asset clauses, designated nominees, and corporate executor powers to prevent freeze of financial instruments.",
   },
   {
     q: "Who can serve as valid attesting witnesses at Gandhinagar Sub-Registrar offices?",
-    a: "Any two adult individuals of sound mind holding valid Aadhaar cards or government photo IDs can act as attesting witnesses. Crucially, under Section 67 of the Indian Succession Act, witnesses must not be beneficiaries receiving any property or legacy under the Will. Family doctors, trusted colleagues, or long-time friends are ideal witnesses.",
+    a: "Any two adult people of sound mind holding valid Aadhaar cards or government photo IDs can act as attesting witnesses. Crucially, under Section 67 of the Indian Succession Act, witnesses must not be beneficiaries receiving any property or legacy under the Will. Family doctors, trusted colleagues, or long-time friends are ideal witnesses.",
   },
   {
     q: "Can Non-Resident Indians (NRIs) make a Will for properties located in Gandhinagar?",
@@ -147,7 +147,7 @@ export default function GandhinagarLocationPage() {
         url: canonicalUrl,
         name: "Will Drafting in Gandhinagar: Online Will Making Guide",
         description:
-          "Draft a legally valid Will in Gandhinagar. Clear guidance on Garvi Gujarat SRO filing, GUDA sector plot transfer, and business.",
+          "Draft a valid Will in Gandhinagar. Clear guidance on Garvi Gujarat SRO registration, GUDA sector plot transfer, and business.",
         isPartOf: {
           "@type": "WebSite",
           "@id": "https://www.willdrafting.in/#website",
@@ -194,7 +194,7 @@ export default function GandhinagarLocationPage() {
         "@id": `${canonicalUrl}#legalservice`,
         name: "WillDrafting Gandhinagar - Estate Planning & SRO Registration",
         description:
-          "Professional Will drafting, lawyer check, Garvi Gujarat SRO filing, and doorstep signing support across Gandhinagar, GIFT.",
+          "Expert Will drafting, lawyer check, Garvi Gujarat SRO registration, and doorstep signing support across Gandhinagar, GIFT.",
         url: canonicalUrl,
         image: imageUrl,
         email: "hello@willdrafting.in",
@@ -220,14 +220,14 @@ export default function GandhinagarLocationPage() {
           { "@type": "City", name: "Pethapur" },
           { "@type": "City", name: "Chiloda" },
         ],
-        priceRange: "₹1,990 - ₹9,990",
+        priceRange: "₹2,490 - ₹9,990",
         hasOfferCatalog: {
           "@type": "OfferCatalog",
           name: "Gandhinagar Will Drafting & Registration Services",
           itemListElement: [
             {
               "@type": "Offer",
-              price: "1990",
+              price: "2490",
               priceCurrency: "INR",
               itemOffered: {
                 "@type": "Service",
@@ -267,7 +267,7 @@ export default function GandhinagarLocationPage() {
             "@type": "HowToStep",
             position: 1,
             name: "Compile Asset Inventory and Successors",
-            text: "List your Gandhinagar real estate including GUDA home sector plots, GIFT City apartments, farm land in Kalol or Mansa, and financial portfolios. Designate heirs and an executor.",
+            text: "List your Gandhinagar real estate including GUDA housing sector plots, GIFT City flats, farm land in Kalol or Mansa, and financial portfolios. Designate beneficiaries and an executor.",
           },
           {
             "@type": "HowToStep",
@@ -291,7 +291,7 @@ export default function GandhinagarLocationPage() {
             "@type": "HowToStep",
             position: 5,
             name: "Complete Biometrics at Gandhinagar SRO",
-            text: "Visit the SRO office with both witnesses for verbal witness signing, photo capture, and biometric thumbprinting to complete Book III filing.",
+            text: "Visit the SRO office with both witnesses for verbal attestation, photo capture, and biometric thumbprinting to complete Book III filing.",
           },
         ],
       },

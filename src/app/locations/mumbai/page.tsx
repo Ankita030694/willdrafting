@@ -89,7 +89,7 @@ const MUMBAI_FAQS = [
   },
   {
     q: "When is probate required for a Will in Mumbai?",
-    a: "Probate is an official court order certifying a Will. Under Section 213 of the Indian Succession Act, 1925, probate rules historically applied to certain Wills in Mumbai. Today, probate is essential if any legal heir disputes the Will. It is also needed when housing societies, banks, or buyers demand court approval before transferring property.",
+    a: "Probate is no longer mandatory in Mumbai. The Repealing and Amending Act, 2025 removed Section 213 of the Indian Succession Act in December 2025. Heirs can now rely on a valid Will without it. Probate is a court order that certifies a Will. It still helps if an heir disputes the Will, or if a housing society, bank, or buyer asks for a court order before a transfer. If the person died before 20 December 2025, ask a lawyer first, as the old rule may still matter.",
   },
   {
     q: "Does a nominee automatically become the owner of a Mumbai flat?",
@@ -142,7 +142,7 @@ export default function MumbaiLocationPage() {
         url: canonicalUrl,
         name: "Will Drafting in Mumbai: Registration & Probate Law Guide",
         description:
-          "Draft and register your Will in Mumbai. Expert Bombay High Court probate guidance, asset split, and lawyer talk across Mumbai.",
+          "Draft and register your Will in Mumbai. Expert Bombay High Court probate guidance, asset distribution, and lawyer consultation across Mumbai.",
         isPartOf: {
           "@type": "WebSite",
           "@id": "https://www.willdrafting.in/#website",
@@ -189,7 +189,7 @@ export default function MumbaiLocationPage() {
         "@id": `${canonicalUrl}#legalservice`,
         name: "WillDrafting Mumbai - Estate Planning, Registration & Probate Guidance",
         description:
-          "Professional Will drafting, lawyer check, Maharashtra IGR SRO filing, and Bombay High Court probate guidance across.",
+          "Professional Will drafting, lawyer check, Maharashtra IGR SRO registration, and Bombay High Court probate guidance across.",
         url: canonicalUrl,
         image: imageUrl,
         telephone: "+91-8700343611",
@@ -216,14 +216,14 @@ export default function MumbaiLocationPage() {
           { "@type": "City", name: "Mira Bhayandar" },
           { "@type": "City", name: "Kalyan-Dombivli" },
         ],
-        priceRange: "₹1,990 - ₹9,990",
+        priceRange: "₹2,490 - ₹9,990",
         hasOfferCatalog: {
           "@type": "OfferCatalog",
           name: "Mumbai Will Drafting & Registration Services",
           itemListElement: [
             {
               "@type": "Offer",
-              price: "1990",
+              price: "2490",
               priceCurrency: "INR",
               itemOffered: {
                 "@type": "Service",
@@ -263,7 +263,7 @@ export default function MumbaiLocationPage() {
             "@type": "HowToStep",
             position: 1,
             name: "List Your Mumbai Assets and Beneficiaries",
-            text: "Itemize your Mumbai assets including CHS apartments, shop units, demat portfolios, and bank accounts. Appoint your heirs and a trusted executor.",
+            text: "Itemize your Mumbai assets including CHS apartments, commercial units, demat portfolios, and bank accounts. Appoint your beneficiaries and a trusted executor.",
           },
           {
             "@type": "HowToStep",
@@ -275,19 +275,19 @@ export default function MumbaiLocationPage() {
             "@type": "HowToStep",
             position: 3,
             name: "Execute Before Two Independent Witnesses",
-            text: "Print the Will on plain A4 sheets and sign each page before two independent adult witnesses who are not heirs under the paper.",
+            text: "Print the Will on plain A4 sheets and sign each page before two independent adult witnesses who are not beneficiaries under the document.",
           },
           {
             "@type": "HowToStep",
             position: 4,
             name: "Book Appointment on IGR Maharashtra e-Stepin",
-            text: "Schedule an e-appointment on igrmaharashtra.gov.in for your local SRO office and pay the nominal ₹100 filing fee online.",
+            text: "Schedule an e-appointment on igrmaharashtra.gov.in for your jurisdictional SRO office and pay the nominal ₹100 registration fee online.",
           },
           {
             "@type": "HowToStep",
             position: 5,
             name: "Complete Biometric Verification at Sub-Registrar Office",
-            text: "Attend the SRO office with both witnesses and original IDs for biometric thumbprinting, web-camera photo capture, and official Book III filing.",
+            text: "Attend the SRO office with both witnesses and original IDs for biometric thumbprinting, web-camera photo capture, and official Book III registration.",
           },
         ],
       },

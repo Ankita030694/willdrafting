@@ -118,20 +118,20 @@ const INITIAL_CHECKLIST = [
   },
   {
     id: "item-2",
-    label: "Original Aadhaar Card & PAN of Will maker",
-    detail: "Needed for biometric thumbprint scanning and live web-camera photography before the Gujarat SRO.",
+    label: "Aadhaar Card & PAN of Will maker",
+    detail: "Mandatory for biometric thumbprint scanning and live web-camera photography before the Gujarat SRO.",
     checked: true,
   },
   {
     id: "item-3",
-    label: "Two Independent Adult Witnesses with Aadhaar",
-    detail: "Both witnesses must carry original photo IDs and must not be named heirs or their spouses.",
+    label: "Two Neutral Adult Witnesses with Aadhaar",
+    detail: "Both witnesses must carry photo IDs and must not be named beneficiaries or their spouses.",
     checked: true,
   },
   {
     id: "item-4",
-    label: "Doctor's Mental Fitness Paper (For Seniors)",
-    detail: "Signed by an active MBBS practitioner. Certifies sound mind and sound mind to eliminate fight grounds.",
+    label: "Doctor's Mental Fitness Certificate (For Seniors)",
+    detail: "Signed by an active MBBS practitioner. Certifies sound mind and sound mind to end fight grounds.",
     checked: false,
   },
   {
@@ -143,13 +143,13 @@ const INITIAL_CHECKLIST = [
   {
     id: "item-6",
     label: "Asset Chain Papers (VMC / VUDA / GIDC / 7/12)",
-    detail: "Copies of filed allotment deeds, share papers, or AnyROR 7/12 extracts for precise asset ID.",
+    detail: "Copies of registered allotment deeds, share certificates, or AnyROR 7/12 extracts for precise asset ID.",
     checked: false,
   },
   {
     id: "item-7",
-    label: "Two Passport-Sized Photographs Each",
-    detail: "Recent color photographs of the Will maker and both witnesses for pasting in official Book III records.",
+    label: "Two Passport-Sized Photos Each",
+    detail: "Recent color photos of the Will maker and both witnesses for pasting in official Book III records.",
     checked: false,
   },
 ];
@@ -241,8 +241,8 @@ export default function VadodaraLocationClient({ faqs }: Props) {
               </h1>
 
               <p className="text-base sm:text-lg text-slate-200 leading-relaxed font-normal max-w-2xl">
-                Draft a legally binding Will for your VMC home assets, VUDA plots, and chemical MSME shares.
-                Get expert lawyer drafting, Garvi Gujarat portal filing guidance, and doorstep signing for senior citizens across Vadodara.
+                Draft a binding Will for your VMC home assets, VUDA plots, and chemical MSME shares.
+                Get expert lawyer drafting, Garvi Gujarat portal filing guidance, and doorstep signing for seniors across Vadodara.
               </p>
 
               <div className="pt-2 flex flex-col sm:flex-row items-stretch sm:items-center gap-4">
@@ -259,7 +259,7 @@ export default function VadodaraLocationClient({ faqs }: Props) {
                   className="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-full bg-white/10 text-white font-bold text-sm sm:text-base hover:bg-white/15 transition-all border border-white/20 text-center"
                 >
                   <MapPin className="w-4 h-4 text-rose-300" />
-                  <span>Vadodara SRO Directory</span>
+                  <span>Vadodara SRO List</span>
                 </a>
               </div>
 
@@ -330,7 +330,7 @@ export default function VadodaraLocationClient({ faqs }: Props) {
             {/* Stat 3 */}
             <div className="bg-white/70 sm:bg-transparent rounded-xl sm:rounded-none p-2.5 sm:p-3 border border-[#172228]/10 sm:border-0 md:border-l md:border-[#172228]/10 shadow-2xs sm:shadow-none flex flex-col items-center justify-center">
               <span className="block text-sm min-[390px]:text-base sm:text-xl lg:text-2xl font-extrabold text-[#172228] tracking-tight leading-tight whitespace-nowrap">
-                A Choice Probate
+                Optional Probate
               </span>
               <span className="text-[9px] min-[390px]:text-[10px] sm:text-xs font-bold uppercase tracking-wider text-[#55636D] mt-1 leading-tight">
                 Gujarat High Court Rules
@@ -470,7 +470,7 @@ export default function VadodaraLocationClient({ faqs }: Props) {
                   <span>NEED EXPERT GUIDANCE?</span>
                 </div>
                 <p className="text-xs text-slate-300 leading-relaxed">
-                  Connect with our Gujarat High Court estate lawyers for customized business estate or doorstep SRO signing in Vadodara.
+                  Connect with our Gujarat High Court estate lawyers for custom business succession or doorstep SRO signing in Vadodara.
                 </p>
                 <a
                   href="/start"
@@ -496,28 +496,28 @@ export default function VadodaraLocationClient({ faqs }: Props) {
                   <CheckCircle2 className="w-5 h-5 text-emerald-600 shrink-0 mt-0.5" />
                   <div>
                     <strong className="text-slate-900 block font-bold mb-0.5">Gujarat High Court Rules</strong>
-                    <span className="text-slate-600">Probate is a choice for Hindu, Sikh, Jain, and Buddhist Will makers in Vadodara.</span>
+                    <span className="text-slate-600">Probate is optional for Hindu, Sikh, Jain, and Buddhist Will makers in Vadodara.</span>
                   </div>
                 </div>
                 <div className="flex items-start gap-3 bg-white/80 p-3.5 rounded-2xl border border-rose-100">
                   <CheckCircle2 className="w-5 h-5 text-emerald-600 shrink-0 mt-0.5" />
                   <div>
                     <strong className="text-slate-900 block font-bold mb-0.5">₹0 Stamp Duty Exemption</strong>
-                    <span className="text-slate-600">Article 64 of the Gujarat Stamp Act 1958 exempts Wills from stamp duty completely.</span>
+                    <span className="text-slate-600">Article 64 of the Gujarat Stamp Act 1958 exempts Wills from stamp duty fully.</span>
                   </div>
                 </div>
                 <div className="flex items-start gap-3 bg-white/80 p-3.5 rounded-2xl border border-rose-100">
                   <CheckCircle2 className="w-5 h-5 text-emerald-600 shrink-0 mt-0.5" />
                   <div>
                     <strong className="text-slate-900 block font-bold mb-0.5">Garvi Gujarat Digital Booking</strong>
-                    <span className="text-slate-600">Seamless e-appointment booking and e-Challan payment on garvi.gujarat.gov.in.</span>
+                    <span className="text-slate-600">Smooth e-appointment booking and e-Challan payment on garvi.gujarat.gov.in.</span>
                   </div>
                 </div>
                 <div className="flex items-start gap-3 bg-white/80 p-3.5 rounded-2xl border border-rose-100">
                   <CheckCircle2 className="w-5 h-5 text-emerald-600 shrink-0 mt-0.5" />
                   <div>
                     <strong className="text-slate-900 block font-bold mb-0.5">VMC &amp; VUDA Name Change Protection</strong>
-                    <span className="text-slate-600">Filed Wills enable immediate asset record mutations without court delays.</span>
+                    <span className="text-slate-600">Registered Wills enable immediate asset record mutations without court delays.</span>
                   </div>
                 </div>
               </div>
@@ -533,7 +533,7 @@ export default function VadodaraLocationClient({ faqs }: Props) {
                   1. Will Drafting &amp; Legal Framework in Vadodara
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Vadodara (historically known as Baroda) is recognized as the cultural and educational capital of Gujarat, while simultaneously hosting massive petrochemical, pharmaceutical, and engineering plant hubs. From family home assets in the historic walled city pols of Mandvi and Dandia Bazar, to sprawling bungalows in Alkapuri and Old Padra Road, and contemporary high-rise townships across Gotri, Vasna-Bhayli, and Sevasi, estate planning in Vadodara demands nuanced legal attention.
+                  Vadodara (historically known as Baroda) is recognized as the cultural and educational capital of Gujarat, while at the same time hosting massive petrochemical, pharmaceutical, and engineering industrial hubs. From ancestral home assets in the historic walled city pols of Mandvi and Dandia Bazar, to sprawling bungalows in Alkapuri and Old Padra Road, and contemporary high-rise townships across Gotri, Vasna-Bhayli, and Sevasi, estate planning in Vadodara demands nuanced legal attention.
                 </p>
               </div>
 
@@ -542,19 +542,19 @@ export default function VadodaraLocationClient({ faqs }: Props) {
                   <Building className="w-5 h-5 text-[#C65378]" />
                   <h3 className="font-extrabold text-sm text-slate-900">VMC &amp; VUDA Estates</h3>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    Clear Will bequest prevents stalled title name change before Vadodara City City Board and VUDA Town Planning schemes.
+                    Clear Will bequest prevents stalled title name change before Vadodara Municipal Corporation and VUDA Town Planning schemes.
                   </p>
                 </div>
                 <div className="p-4 rounded-2xl bg-slate-50 border border-slate-200/80 space-y-2">
                   <Scale className="w-5 h-5 text-[#C65378]" />
-                  <h3 className="font-extrabold text-sm text-slate-900">Plant &amp; MSME Assets</h3>
+                  <h3 className="font-extrabold text-sm text-slate-900">Industrial &amp; MSME Assets</h3>
                   <p className="text-xs text-slate-600 leading-relaxed">
                     Direct transfer of equity, partnership interests, and factory leases across Makarpura GIDC, Nandesari GIDC, and Savli clusters.
                   </p>
                 </div>
                 <div className="p-4 rounded-2xl bg-slate-50 border border-slate-200/80 space-y-2">
                   <ShieldCheck className="w-5 h-5 text-[#C65378]" />
-                  <h3 className="font-extrabold text-sm text-slate-900">Cross-Border NRI Portfolios</h3>
+                  <h3 className="font-extrabold text-sm text-slate-900">Cross-Border NRI Holdings</h3>
                   <p className="text-xs text-slate-600 leading-relaxed">
                     Harmonized estate structuring for Baroda families with non-resident heirs residing across the USA, UK, Canada, Australia, and the UAE.
                   </p>
@@ -569,10 +569,10 @@ export default function VadodaraLocationClient({ faqs }: Props) {
                   SECTION 02
                 </span>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  2. Is Will Filing Needed in Vadodara?
+                  2. Is Will Registration Mandatory in Vadodara?
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Under Indian jurisprudence, making and registering a Will is governed by the Indian Succession Act, 1925 and the Filing Act, 1908. In Vadodara, filing is legally a choice under Section 18(e) of the Filing Act, 1908. A handwritten or typed Will signed on standard A4 paper, signed by the Will maker in the physical presence of two independent adult witnesses, is legally enforceable from the day of signing.
+                  Under Indian jurisprudence, making and registering a Will is governed by the Indian Succession Act, 1925 and the Registration Act, 1908. In Vadodara, filing is optional under Section 18(e) of the Registration Act, 1908. A handwritten or typed Will signed on standard A4 paper, signed by the Will maker in front of two neutral adult witnesses, is valid from the day of signing.
                 </p>
               </div>
 
@@ -581,8 +581,8 @@ export default function VadodaraLocationClient({ faqs }: Props) {
                   <thead>
                     <tr className="bg-slate-100 text-slate-800 font-bold border-b border-slate-200">
                       <th className="p-3 sm:p-4">Legal Parameter</th>
-                      <th className="p-3 sm:p-4">Filed Will (Garvi Gujarat)</th>
-                      <th className="p-3 sm:p-4">Plain White-Paper Will</th>
+                      <th className="p-3 sm:p-4">Registered Will (Garvi Gujarat)</th>
+                      <th className="p-3 sm:p-4">Unregistered White-Paper Will</th>
                     </tr>
                   </thead>
                   <tbody className="divide-y divide-slate-100 text-slate-700">
@@ -599,7 +599,7 @@ export default function VadodaraLocationClient({ faqs }: Props) {
                     <tr>
                       <td className="p-3 sm:p-4 font-bold text-slate-900">VMC &amp; VUDA Name Change</td>
                       <td className="p-3 sm:p-4 text-emerald-700 font-semibold">Expedited; accepted by revenue officers</td>
-                      <td className="p-3 sm:p-4 text-amber-700">Requires extensive indemnity bonds &amp; sworn notes</td>
+                      <td className="p-3 sm:p-4 text-amber-700">Requires extensive indemnity bonds &amp; affidavits</td>
                     </tr>
                     <tr>
                       <td className="p-3 sm:p-4 font-bold text-slate-900">Safety &amp; Archival</td>
@@ -608,7 +608,7 @@ export default function VadodaraLocationClient({ faqs }: Props) {
                     </tr>
                     <tr>
                       <td className="p-3 sm:p-4 font-bold text-slate-900">Stamp Duty in Gujarat</td>
-                      <td className="p-3 sm:p-4 text-emerald-700 font-semibold">₹0 (Completely Exempt under Art. 64)</td>
+                      <td className="p-3 sm:p-4 text-emerald-700 font-semibold">₹0 (Fully Exempt under Art. 64)</td>
                       <td className="p-3 sm:p-4 text-emerald-700">₹0 (Zero stamp paper required)</td>
                     </tr>
                   </tbody>
@@ -623,23 +623,23 @@ export default function VadodaraLocationClient({ faqs }: Props) {
                   SECTION 03
                 </span>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  3. Vadodara Probate Rules: Non-Presidency Town Law
+                  3. Vadodara Probate Rules: Now Optional Across India
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  A common misconception among asset owners in Vadodara is that every Will must be probated by a court before assets can be transferred. Under Indian law, probate is the formal process by which a competent civil court certifies the authenticity of a Will. However, legal rules strictly distinguish historical presidential cities from other territories.
+                  A common misconception among property owners in Vadodara is that every Will must be probated by a court before assets can be transferred. Under Indian law, probate is the formal process by which a competent civil court certifies the authenticity of a Will. It is no longer a must in any Indian city.
                 </p>
               </div>
 
               <div className="rounded-2xl bg-amber-50/80 border border-amber-200 p-5 sm:p-6 space-y-3">
                 <div className="flex items-center gap-2.5 text-amber-900 font-bold text-sm">
                   <AlertTriangle className="w-5 h-5 text-amber-600 shrink-0" />
-                  <span>Sections 57 &amp; 213 of the Indian Succession Act, 1925</span>
+                  <span>Repealing and Amending Act, 2025</span>
                 </div>
                 <p className="text-xs sm:text-sm text-slate-700 leading-relaxed">
-                  Under Section 213(1) read with Section 57(a) and 57(b), needed probate applies <strong>exclusively</strong> to Wills signed by Hindus, Buddhists, Sikhs, or Jains within the historical Presidency Towns of <strong>Mumbai (Bombay), Kolkata (Calcutta), and Chennai (Madras)</strong>, or where land and flats covered under the Will is situated within those three territorial limits.
+                  Probate is no longer mandatory anywhere in India. The Repealing and Amending Act, 2025 removed Section 213, the old rule for Mumbai, Kolkata, and Chennai.
                 </p>
                 <p className="text-xs sm:text-sm text-slate-700 leading-relaxed">
-                  The <strong>Gujarat High Court</strong> has reaffirmed in landmark decisions (including <em>Minaxiben Shashikantbhai Patel v. Anand Patel</em> and subsequent judgments) that Vadodara, Ahmedabad, Surat, and Rajkot fall strictly outside presidency areas. So, getting probate from a District Court or the Gujarat High Court is <strong>completely a choice</strong> for estates located in Vadodara.
+                  The <strong>Gujarat High Court</strong> has reaffirmed in landmark decisions (including <em>Minaxiben Shashikantbhai Patel v. Anand Patel</em> and subsequent judgments) that Wills in Vadodara, Ahmedabad, Surat, and Rajkot do not need probate. So, getting probate from a District Court or the Gujarat High Court is <strong>optional</strong> for estates located in Vadodara.
                 </p>
               </div>
 
@@ -647,13 +647,13 @@ export default function VadodaraLocationClient({ faqs }: Props) {
                 <div className="p-4 rounded-2xl bg-emerald-50/70 border border-emerald-200 space-y-1.5">
                   <strong className="text-emerald-950 block font-bold">Financial &amp; Time Savings</strong>
                   <p className="text-emerald-900 leading-relaxed">
-                    By eliminating needed probate, families in Vadodara save between ₹75,000 and ₹3,00,000 in court fees, ad valorem stamp duties, and 12 to 24 months of procedural court fights delays.
+                    By ending mandatory probate, families in Vadodara save between ₹75,000 and ₹3,00,000 in court fees, ad valorem stamp duties, and 12 to 24 months of procedural court fights delays.
                   </p>
                 </div>
                 <div className="p-4 rounded-2xl bg-sky-50/70 border border-sky-200 space-y-1.5">
                   <strong className="text-sky-950 block font-bold">When Probate May Still Be Sought</strong>
                   <p className="text-sky-900 leading-relaxed">
-                    Probate becomes advisable only when hostile legal heirs fight sound mind, allege undue influence, or fight land and flats through split suits in the Vadodara District Court.
+                    Probate becomes advisable only when hostile legal heirs fight sound mind, allege undue influence, or fight land and flats through partition suits in the Vadodara District Court.
                   </p>
                 </div>
               </div>
@@ -666,10 +666,10 @@ export default function VadodaraLocationClient({ faqs }: Props) {
                   SECTION 04
                 </span>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  4. HUF Assets &amp; Chemical MSME Estate in Vadodara
+                  4. HUF Assets &amp; Chemical MSME Succession in Vadodara
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Vadodara is celebrated for its multi-generational shop and plant prosperity. Managing the estate of family-owned chemical processing plants, pharmaceutical formulations, engineering workshops, and family Hindu Undivided Family (HUF) estates requires specialized Will drafting.
+                  Vadodara is celebrated for its long-held commercial and industrial prosperity. Managing the succession of family-owned chemical processing plants, pharmaceutical formulations, engineering workshops, and ancestral Hindu Undivided Family (HUF) estates requires expert Will drafting.
                 </p>
               </div>
 
@@ -677,10 +677,10 @@ export default function VadodaraLocationClient({ faqs }: Props) {
                 <div className="p-5 sm:p-6 rounded-2xl bg-slate-50 border border-slate-200 space-y-3">
                   <div className="flex items-center gap-2 text-slate-900 font-bold text-sm">
                     <Building className="w-5 h-5 text-[#C65378]" />
-                    <span>Chemical &amp; Plant MSME Clusters</span>
+                    <span>Chemical &amp; Industrial MSME Clusters</span>
                   </div>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                    Will makers owning manufacturing units across <strong>Makarpura GIDC, Nandesari GIDC, Waghodia GIDC, and Savli</strong> must structure explicit bequests covering:
+                    Will makers owning factory units across <strong>Makarpura GIDC, Nandesari GIDC, Waghodia GIDC, and Savli</strong> must structure clear bequests covering:
                   </p>
                   <ul className="text-xs text-slate-700 space-y-2 list-disc list-inside">
                     <li>Private limited company equity shareholdings &amp; board voting rights.</li>
@@ -693,16 +693,16 @@ export default function VadodaraLocationClient({ faqs }: Props) {
                 <div className="p-5 sm:p-6 rounded-2xl bg-slate-50 border border-slate-200 space-y-3">
                   <div className="flex items-center gap-2 text-slate-900 font-bold text-sm">
                     <Scale className="w-5 h-5 text-[#C65378]" />
-                    <span>HUF Joint family &amp; Section 30 HSA</span>
+                    <span>HUF Coparcenary &amp; Section 30 HSA</span>
                   </div>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                    Under Section 30 of the Hindu Succession Act, 1956 (amended 2005), a Hindu testator can bequeath <strong>only their single undivided share</strong> in family joint family asset:
+                    Under Section 30 of the Hindu Succession Act, 1956 (amended 2005), a Hindu testator can leave <strong>only their individual undivided share</strong> in ancestral coparcenary asset:
                   </p>
                   <ul className="text-xs text-slate-700 space-y-2 list-disc list-inside">
-                    <li>Family homes in Mandvi, Dandia Bazar, and Karelibaug Pols.</li>
-                    <li>Distinguishing single self-acquired wealth from HUF funds.</li>
-                    <li>Daughter joint family equality under <em>Vineeta Sharma v. Rakesh Sharma</em>.</li>
-                    <li>Designation of next Karta or consensual split signing.</li>
+                    <li>Ancestral homes in Mandvi, Dandia Bazar, and Karelibaug Pols.</li>
+                    <li>Distinguishing individual self-acquired wealth from HUF funds.</li>
+                    <li>Daughter coparcenary equality under <em>Vineeta Sharma v. Rakesh Sharma</em>.</li>
+                    <li>Designation of next Karta or consensual partition signing.</li>
                   </ul>
                 </div>
               </div>
@@ -715,10 +715,10 @@ export default function VadodaraLocationClient({ faqs }: Props) {
                   SECTION 05
                 </span>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  5. Vadodara SRO Offices: District Directory
+                  5. Vadodara SRO Offices: District List
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Will filing in Vadodara is administered by the Inspector General of Filing Gujarat. You can register your Will at any SRO office having territorial area over your permanent residence or where your primary land and flats is situated.
+                  Will registration in Vadodara is run by the Inspector General of Registration Gujarat. You can register your Will at any SRO office having territorial jurisdiction over your permanent home or where your primary land and flats is situated.
                 </p>
               </div>
 
@@ -817,11 +817,11 @@ export default function VadodaraLocationClient({ faqs }: Props) {
                   SECTION 06
                 </span>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  6. Area-Wise Will Drafting Across Vadodara Localities
+                  6. Area-Wise Will Drafting Across Vadodara Areas
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Looking for legally checked <strong>Will drafting services in Alkapuri, Gotri, Manjalpur, or Karelibaug</strong>? Asset categories across Vadodara range from luxury bungalows and gated villa schemes to heritage pol residences, VUDA plotted layouts, and GIDC plant plots.
-                  Our senior lawyers provide checked legal drafting, Garvi Gujarat portal slot booking, and SRO accompaniment across all key home and plant clusters:
+                  Looking for legally checked <strong>Will drafting services in Alkapuri, Gotri, Manjalpur, or Karelibaug</strong>? Asset categories across Vadodara range from high-end bungalows and gated villa schemes to heritage pol homes, VUDA plotted layouts, and GIDC industrial plots.
+                  Our senior lawyers provide checked legal drafting, Garvi Gujarat portal slot booking, and SRO support across all key home and plant clusters:
                 </p>
               </div>
 
@@ -852,7 +852,7 @@ export default function VadodaraLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Looking for premier <strong>Will drafting services in Alkapuri &amp; Old Padra Road</strong>? Alkapuri and Old Padra Road represent Vadodara&apos;s most affluent home and shop corridor, home to prominent industrialist families, doctors, and multi-generational business leaders. Our lawyers draft tailored bequests for luxury bungalows, shop retail spaces, and multi-currency foreign accounts for non-resident family members.
+                      Looking for top <strong>Will drafting services in Alkapuri &amp; Old Padra Road</strong>? Alkapuri and Old Padra Road represent Vadodara&apos;s most affluent home and commercial corridor, home to top industrialist families, doctors, and long-held business leaders. Our lawyers draft tailored bequests for luxury bungalows, shop retail spaces, and multi-currency foreign accounts for non-resident kin.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -861,7 +861,7 @@ export default function VadodaraLocationClient({ faqs }: Props) {
                         <span>SRO Hub: Jilla Seva Sadan 1, Akota</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        High-net-worth portfolio bequeathal, cross-border NRI asset split, and expedited Book III filing.
+                        High-net-worth portfolio bequeathal, cross-border NRI asset split, and faster Book III filing.
                       </p>
                     </div>
                   </div>
@@ -906,7 +906,7 @@ export default function VadodaraLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Access specialized <strong>Will drafting services in Gotri, Sevasi &amp; Vasna-Bhayli</strong>. As Vadodara&apos;s fastest-growing western luxury expansion zone, this sector features gated villa townships, duplexes, and premium high-rise apartments under VUDA Town Planning schemes. Our legal team drafts airtight clauses making sure seamless single-window name change at the VUDA and VMC offices without probate.
+                      Access expert <strong>Will drafting services in Gotri, Sevasi &amp; Vasna-Bhayli</strong>. As Vadodara&apos;s fastest-growing western luxury expansion zone, this sector features gated villa townships, duplexes, and premium high-rise apartments under VUDA Town Planning schemes. Our legal team drafts airtight clauses ensuring seamless single-window name change at the VUDA and VMC offices without probate.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -960,7 +960,7 @@ export default function VadodaraLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Opt for expert <strong>Will drafting services in Akota, Fatehgunj &amp; Sayajigunj</strong>. Covering Vadodara&apos;s civic, judicial, and academic heartland near The Maharaja Sayajirao University (MSU), this area houses retired judges, professors, civil servants, and senior citizens. We incorporate medical fitness certifications, executor powers, and specific joint family split safeguards.
+                      Opt for expert <strong>Will drafting services in Akota, Fatehgunj &amp; Sayajigunj</strong>. Covering Vadodara&apos;s civic, judicial, and academic heartland near The Maharaja Sayajirao University (MSU), this area houses retired judges, professors, civil servants, and senior citizens. We incorporate medical fitness certifications, executor powers, and specific coparcenary partition safeguards.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1007,7 +1007,7 @@ export default function VadodaraLocationClient({ faqs }: Props) {
 
                     <div className="flex flex-wrap gap-1.5 text-[11px] text-slate-600">
                       <span className="px-2 py-0.5 rounded-md bg-slate-100 font-medium">Manjalpur Naka</span>
-                      <span className="px-2 py-0.5 rounded-md bg-slate-100 font-medium">Makarpura GIDC Plant Area</span>
+                      <span className="px-2 py-0.5 rounded-md bg-slate-100 font-medium">Makarpura GIDC Industrial Area</span>
                       <span className="px-2 py-0.5 rounded-md bg-slate-100 font-medium">Tarsali Ring Road</span>
                       <span className="px-2 py-0.5 rounded-md bg-slate-100 font-medium">Maneja</span>
                       <span className="px-2 py-0.5 rounded-md bg-slate-100 font-medium">Vadsar Road</span>
@@ -1023,13 +1023,13 @@ export default function VadodaraLocationClient({ faqs }: Props) {
                         <span>SRO Hub: Taluka Seva Sadan, Manjalpur</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Makarpura GIDC 99-year lease transfer protocols, MSME partner estate, and Taluka Seva Sadan filing.
+                        Makarpura GIDC 99-year lease transfer steps, MSME partner succession, and Taluka Seva Sadan filing.
                       </p>
                     </div>
                   </div>
 
                   <div className="pt-4 mt-4 border-t border-slate-100 flex items-center justify-between">
-                    <span className="text-xs font-bold text-slate-500">Southern Plant Belt</span>
+                    <span className="text-xs font-bold text-slate-500">Southern Industrial Belt</span>
                     <Link
                       href="/start"
                       onClick={handleStartDraft}
@@ -1068,7 +1068,7 @@ export default function VadodaraLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Consult expert lawyers for <strong>Will drafting services in Karelibaug, Mandvi &amp; Heritage Pols</strong>. Eastern Vadodara features centuries-old family pol assets, joint family business shops, and Hindu Undivided Family (HUF) estates. We draft specialized clauses strictly aligned with Section 30 of the Hindu Succession Act, distinguishing joint family rights from self-acquired assets.
+                      Consult expert lawyers for <strong>Will drafting services in Karelibaug, Mandvi &amp; Heritage Pols</strong>. Eastern Vadodara features centuries-old ancestral pol assets, joint family business shops, and Hindu Undivided Family (HUF) estates. We draft expert clauses strictly aligned with Section 30 of the Hindu Succession Act, distinguishing coparcenary rights from self-acquired assets.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1077,7 +1077,7 @@ export default function VadodaraLocationClient({ faqs }: Props) {
                         <span>SRO Hub: Old Collector Office, Kothi Compound</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        HUF joint family asset bequeathal, VMC family tenement name change, and Kothi Compound Book III filing.
+                        HUF coparcenary asset bequeathal, VMC ancestral tenement name change, and Kothi Compound Book III filing.
                       </p>
                     </div>
                   </div>
@@ -1122,7 +1122,7 @@ export default function VadodaraLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Avail corporate and plant <strong>Will drafting services in Nandesari, Waghodia &amp; Savli GIDC</strong>. Home to Gujarat&apos;s prominent chemical manufacturing, pharmaceutical formulation, and heavy engineering facilities. Our corporate estate team drafts estate instruments for promoter equity, director loan recovery, and environmental legal continuity.
+                      Avail corporate and plant <strong>Will drafting services in Nandesari, Waghodia &amp; Savli GIDC</strong>. Home to Gujarat&apos;s top chemical manufacturing, pharmaceutical formulation, and heavy engineering facilities. Our corporate estate team drafts succession instruments for promoter equity, director loan recovery, and environmental legal continuity.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1131,20 +1131,20 @@ export default function VadodaraLocationClient({ faqs }: Props) {
                         <span>SRO Hub: Waghodia Taluka Seva Sadan</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Chemical MSME enterprise equity transfer, plant plot lease estate, and Cyber Treasury e-Challan filing.
+                        Chemical MSME firm equity transmission, industrial plot lease succession, and Cyber Treasury e-Challan filing.
                       </p>
                     </div>
                   </div>
 
                   <div className="pt-4 mt-4 border-t border-slate-100 flex items-center justify-between">
-                    <span className="text-xs font-bold text-slate-500">Chemical &amp; Plant Zone</span>
+                    <span className="text-xs font-bold text-slate-500">Chemical &amp; Industrial Zone</span>
                     <Link
                       href="/start"
                       onClick={handleStartDraft}
                       aria-label="Will Drafting Services in Nandesari"
                       className="inline-flex items-center gap-1.5 text-xs font-bold text-[#C65378] hover:text-[#a13c5d] group-hover:translate-x-0.5 transition-all"
                     >
-                      <span>Draft Plant Will</span>
+                      <span>Draft Industrial Will</span>
                       <ArrowRight className="w-3.5 h-3.5" />
                     </Link>
                   </div>
@@ -1159,10 +1159,10 @@ export default function VadodaraLocationClient({ faqs }: Props) {
                   SECTION 07
                 </span>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  7. Step-by-Step Garvi Gujarat Portal Will Filing
+                  7. Step-by-Step Garvi Gujarat Portal Will Registration
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Registering a Will in Vadodara is performed through the Gujarat government&apos;s digital land and asset registry portal (Garvi Gujarat). Follow this tested 5-step Standard Operating Step:
+                  Registering a Will in Vadodara is performed through the Gujarat government&apos;s digital land and asset registry portal (Garvi Gujarat). Follow this tested 5-step Standard Operating Process:
                 </p>
               </div>
 
@@ -1174,10 +1174,10 @@ export default function VadodaraLocationClient({ faqs }: Props) {
                   </div>
                   <div className="space-y-1">
                     <h3 className="font-extrabold text-sm text-slate-900">
-                      Asset Inventory &amp; Heir Designation
+                      Asset Inventory &amp; Beneficiary Designation
                     </h3>
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Compile a detailed schedule of all land assets (VMC home units, VUDA plots, farm farmlands) and movables (bank fixed deposits, mutual funds, demat shares, company equity, gold jewellery). Appoint primary heirs, contingent alternates, and a trustworthy executor.
+                      Compile a detailed schedule of all immovable assets (VMC home units, VUDA plots, farmlands) and movables (bank fixed deposits, mutual funds, demat shares, company equity, gold jewellery). Appoint primary beneficiaries, contingent alternates, and a trustworthy executor.
                     </p>
                   </div>
                 </div>
@@ -1189,10 +1189,10 @@ export default function VadodaraLocationClient({ faqs }: Props) {
                   </div>
                   <div className="space-y-1">
                     <h3 className="font-extrabold text-sm text-slate-900">
-                      Drafting with Custom Legal &amp; Estate Clauses
+                      Drafting with Custom Legal &amp; Succession Clauses
                     </h3>
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Draft the Will incorporating needed legal clauses: express revocation of prior wills, sound mental health affirmation, executor powers, debt clearance directives, and specific asset bequeathals. Our senior lawyers review each clause for clear legal precision.
+                      Draft the Will incorporating mandatory legal clauses: express revocation of prior wills, sound mental health affirmation, executor powers, debt clearance directives, and specific asset bequeathals. Our senior lawyers review each clause for clear legal precision.
                     </p>
                   </div>
                 </div>
@@ -1204,10 +1204,10 @@ export default function VadodaraLocationClient({ faqs }: Props) {
                   </div>
                   <div className="space-y-1">
                     <h3 className="font-extrabold text-sm text-slate-900">
-                      Physical Witness Signing Before Two Independent Witnesses
+                      Physical Witness Signing Before Two Neutral Witnesses
                     </h3>
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Print the Will on plain A4 paper. The Will maker signs each page in the physical presence of two independent adult witnesses who then sign the witness signing clause. Witnesses must not be heirs or spouses of heirs. For Will makers aged 60+, attach an MBBS doctor&apos;s mental fitness paper.
+                      Print the Will on plain A4 paper. The Will maker signs each page in the presence of two neutral adult witnesses who then sign the witness signing clause. Witnesses must not be beneficiaries or spouses of beneficiaries. For Will makers aged 60+, attach an MBBS doctor&apos;s mental fitness certificate.
                     </p>
                   </div>
                 </div>
@@ -1222,7 +1222,7 @@ export default function VadodaraLocationClient({ faqs }: Props) {
                       Garvi Gujarat Portal Token &amp; e-Challan Generation
                     </h3>
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Visit <strong>garvi.gujarat.gov.in</strong>. Select Vadodara district and the appropriate SRO office (Kothi, Akota, Manjalpur, etc.). Enter party KYC details, upload the Will copy, generate an online Cyber Treasury e-Challan for the nominal ₹100 filing fee, and download the e-appointment token slip.
+                      Visit <strong>garvi.gujarat.gov.in</strong>. Select Vadodara district and the appropriate SRO office (Kothi, Akota, Manjalpur, etc.). Enter party KYC details, upload the Will copy, generate an online Cyber Treasury e-Challan for the small ₹100 filing fee, and download the e-appointment token slip.
                     </p>
                   </div>
                 </div>
@@ -1237,7 +1237,7 @@ export default function VadodaraLocationClient({ faqs }: Props) {
                       Biometric Appearance &amp; Official Book III Filing
                     </h3>
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      On the appointed date, the Will maker and both witnesses appear before the Vadodara SRO with original Aadhaar cards and passport photos. The officer captures digital thumbprints and web-camera photographs, verifies mental volition, enters the Will into confidential Book III records, and issues the filed paper with the official government seal.
+                      On the appointed date, the Will maker and both witnesses appear before the Vadodara SRO with Aadhaar cards and passport photos. The officer captures digital thumbprints and web-camera photos, verifies mental volition, enters the Will into confidential Book III records, and issues the registered paper with the government seal.
                     </p>
                   </div>
                 </div>
@@ -1254,26 +1254,26 @@ export default function VadodaraLocationClient({ faqs }: Props) {
                   8. Section 31 Doorstep Filing for Seniors
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  For senior citizens, bedridden people, hospitalized Will makers, or business executives unable to navigate crowded government offices, Indian law provides a legal remedy for filing at personal residences.
+                  For seniors, bedridden people, in hospital Will makers, or business executives unable to navigate crowded state offices, Indian law provides a legal remedy for filing at personal homes.
                 </p>
               </div>
 
               <div className="p-5 sm:p-6 rounded-2xl bg-rose-50/50 border border-rose-100 space-y-4">
                 <div className="flex items-center gap-2 text-[#C65378] font-bold text-sm">
                   <Home className="w-5 h-5 shrink-0" />
-                  <span>Doorstep Commission by Vadodara Sub-Registrars</span>
+                  <span>Doorstep Commission by Vadodara SROs</span>
                 </div>
                 <p className="text-xs sm:text-sm text-slate-700 leading-relaxed">
-                  Under <strong>Section 31 of the Filing Act, 1908</strong>, the SRO may, upon special cause shown (such as bodily infirmity, advanced age, or medical confinement), attend at the private residence of any person desiring to present a paper for filing.
+                  Under <strong>Section 31 of the Registration Act, 1908</strong>, the SRO may, upon special cause shown (such as bodily infirmity, advanced age, or medical confinement), attend at the private home of any person desiring to present a paper for filing.
                 </p>
                 <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 text-xs">
                   <div className="p-3 bg-white rounded-xl border border-rose-100">
-                    <strong className="block font-bold text-slate-900 mb-1">Medical Paper</strong>
-                    <span className="text-slate-600">Fitness paper issued by an MBBS doctor confirming testation capacity.</span>
+                    <strong className="block font-bold text-slate-900 mb-1">Medical Certificate</strong>
+                    <span className="text-slate-600">Fitness certificate issued by an MBBS doctor confirming testation capacity.</span>
                   </div>
                   <div className="p-3 bg-white rounded-xl border border-rose-100">
                     <strong className="block font-bold text-slate-900 mb-1">Government Commission Fee</strong>
-                    <span className="text-slate-600">Nominal official commission and travel allowance paid via Cyber Treasury.</span>
+                    <span className="text-slate-600">Small official commission and travel allowance paid via Cyber Treasury.</span>
                   </div>
                   <div className="p-3 bg-white rounded-xl border border-rose-100">
                     <strong className="block font-bold text-slate-900 mb-1">Full Mobile Kit</strong>
@@ -1359,7 +1359,7 @@ export default function VadodaraLocationClient({ faqs }: Props) {
                 <div className="p-4 rounded-2xl bg-slate-50 border border-slate-200 space-y-2">
                   <strong className="text-slate-900 block font-bold">VMC Assessed Home Flats &amp; Bungalows</strong>
                   <p className="text-slate-600 leading-relaxed">
-                    Include the Tenement Number, Ward Name, and latest VMC asset tax assessment receipt. A filed Will enables immediate name change in the VMC ward register without estate paper delays.
+                    Include the Tenement Number, Ward Name, and latest VMC property tax assessment receipt. A registered Will enables immediate name change in the VMC ward register without succession certificate delays.
                   </p>
                 </div>
                 <div className="p-4 rounded-2xl bg-slate-50 border border-slate-200 space-y-2">
@@ -1369,7 +1369,7 @@ export default function VadodaraLocationClient({ faqs }: Props) {
                   </p>
                 </div>
                 <div className="p-4 rounded-2xl bg-slate-50 border border-slate-200 space-y-2">
-                  <strong className="text-slate-900 block font-bold">GIDC Plant Plots &amp; Factory Leases</strong>
+                  <strong className="text-slate-900 block font-bold">GIDC Industrial Plots &amp; Factory Leases</strong>
                   <p className="text-slate-600 leading-relaxed">
                     Makarpura, Nandesari, and Savli plots are held under 99-year GIDC leases. The Will must designate who succeeds to the leasehold rights, subject to GIDC transfer fee policies.
                   </p>
@@ -1377,7 +1377,7 @@ export default function VadodaraLocationClient({ faqs }: Props) {
                 <div className="p-4 rounded-2xl bg-slate-50 border border-slate-200 space-y-2">
                   <strong className="text-slate-900 block font-bold">Farm Farmlands (7/12 &amp; 8A AnyROR)</strong>
                   <p className="text-slate-600 leading-relaxed">
-                    Gujarat Tenancy and Farm Lands Act restrictions apply: farm land can be bequeathed only to recognized legal agriculturists. Delineate survey numbers and Khata numbers accurately.
+                    Gujarat Tenancy and Farm Lands Act restrictions apply: farm land can be left only to recognized legal agriculturists. Delineate survey numbers and Khata numbers accurately.
                   </p>
                 </div>
               </div>
@@ -1393,7 +1393,7 @@ export default function VadodaraLocationClient({ faqs }: Props) {
                   11. Official Gujarat Stamp Duty &amp; Filing Fees
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Unlike sale deeds or gift deeds which attract substantial ad valorem stamp duty (4.9% plus local surcharges in Gujarat), Wills are treated with total legal exemption to promote voluntary family estate.
+                  Unlike sale deeds or gift deeds which attract large ad valorem stamp duty (4.9% plus local surcharges in Gujarat), Wills are treated with total legal exemption to promote voluntary family succession.
                 </p>
               </div>
 
@@ -1411,7 +1411,7 @@ export default function VadodaraLocationClient({ faqs }: Props) {
                 <div className="p-5 rounded-2xl bg-slate-50 border border-slate-200 text-center space-y-1">
                   <span className="text-xs font-mono uppercase tracking-wider text-slate-500 font-bold">SCANNING &amp; SERVICE</span>
                   <div className="text-2xl font-extrabold text-slate-900">₹100 - ₹200</div>
-                  <p className="text-[11px] text-slate-600">Official Garvi Gujarat computerized processing</p>
+                  <p className="text-[11px] text-slate-600">Official Garvi Gujarat digital processing</p>
                 </div>
               </div>
             </section>
@@ -1435,7 +1435,7 @@ export default function VadodaraLocationClient({ faqs }: Props) {
                 <div className="rounded-2xl border border-slate-200 p-6 flex flex-col justify-between bg-white hover:border-slate-300 transition-all">
                   <div className="space-y-4">
                     <span className="text-xs font-mono uppercase tracking-wider text-slate-500 font-bold">ONLINE ESSENTIAL</span>
-                    <div className="text-3xl font-extrabold text-slate-900">₹1,990</div>
+                    <div className="text-3xl font-extrabold text-slate-900">₹2,490</div>
                     <p className="text-xs text-slate-600">Ideal for straightforward home and bank asset bequeathal.</p>
                     <ul className="text-xs text-slate-700 space-y-2 pt-2 border-t border-slate-100">
                       <li className="flex items-center gap-2">
@@ -1485,7 +1485,7 @@ export default function VadodaraLocationClient({ faqs }: Props) {
                       </li>
                       <li className="flex items-center gap-2">
                         <Check className="w-3.5 h-3.5 text-emerald-600 shrink-0" />
-                        <span>Doctor paper &amp; witness check</span>
+                        <span>Doctor certificate &amp; witness check</span>
                       </li>
                     </ul>
                   </div>
@@ -1503,11 +1503,11 @@ export default function VadodaraLocationClient({ faqs }: Props) {
                   <div className="space-y-4">
                     <span className="text-xs font-mono uppercase tracking-wider text-slate-500 font-bold">COMPLETE SRO &amp; DOORSTEP</span>
                     <div className="text-3xl font-extrabold text-slate-900">₹9,990</div>
-                    <p className="text-xs text-slate-600">Full concierge support from drafting to SRO filing.</p>
+                    <p className="text-xs text-slate-600">Full concierge support from drafting to SRO registration.</p>
                     <ul className="text-xs text-slate-700 space-y-2 pt-2 border-t border-slate-100">
                       <li className="flex items-center gap-2">
                         <Check className="w-3.5 h-3.5 text-emerald-600 shrink-0" />
-                        <span>Everything in Lawyer Assisted plan</span>
+                        <span>All of it in Lawyer Assisted plan</span>
                       </li>
                       <li className="flex items-center gap-2">
                         <Check className="w-3.5 h-3.5 text-emerald-600 shrink-0" />
@@ -1519,7 +1519,7 @@ export default function VadodaraLocationClient({ faqs }: Props) {
                       </li>
                       <li className="flex items-center gap-2">
                         <Check className="w-3.5 h-3.5 text-emerald-600 shrink-0" />
-                        <span>Section 31 home visit coordination</span>
+                        <span>Section 31 home visit support</span>
                       </li>
                     </ul>
                   </div>
@@ -1544,7 +1544,7 @@ export default function VadodaraLocationClient({ faqs }: Props) {
                   13. Frequently Asked Questions: Vadodara Wills
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Answers to common legal questions regarding Will drafting, HUF assets, and Garvi Gujarat SRO filing:
+                  Answers to common legal questions about Will drafting, HUF assets, and Garvi Gujarat SRO registration:
                 </p>
               </div>
 
@@ -1590,7 +1590,7 @@ export default function VadodaraLocationClient({ faqs }: Props) {
                   14. Legal References &amp; Gujarat Revenue Portals
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Authoritative legislative acts, judicial precedents, and government web portals governing Will signing in Gujarat:
+                  Trusted legislative acts, judicial precedents, and government web portals governing Will signing in Gujarat:
                 </p>
               </div>
 
@@ -1600,15 +1600,15 @@ export default function VadodaraLocationClient({ faqs }: Props) {
                     Indian Succession Act, 1925
                   </strong>
                   <p className="text-slate-600">
-                    Section 59 (sound mind capacity), Section 63 (signing &amp; two witnesses), Section 213 &amp; 57 (non-presidency probate exemption).
+                    Section 59 (sound mind) and Section 63 (signing &amp; two witnesses). Section 213, the old probate rule, was removed in December 2025.
                   </p>
                 </div>
                 <div className="p-4 rounded-xl bg-slate-50 border border-slate-200 space-y-1">
                   <strong className="text-slate-900 block font-bold">
-                    Filing Act, 1908
+                    Registration Act, 1908
                   </strong>
                   <p className="text-slate-600">
-                    Section 18(e) (a choice filing of wills), Section 31 (doorstep filing commission), Section 51 (confidential Book III registry).
+                    Section 18(e) (optional filing of wills), Section 31 (doorstep filing commission), Section 51 (confidential Book III registry).
                   </p>
                 </div>
                 <div className="p-4 rounded-xl bg-slate-50 border border-slate-200 space-y-1">
@@ -1616,7 +1616,7 @@ export default function VadodaraLocationClient({ faqs }: Props) {
                     Gujarat Stamp Act, 1958
                   </strong>
                   <p className="text-slate-600">
-                    Schedule I, Article 64 explicitly exempts Will Wills from state stamp duty across Gujarat.
+                    Schedule I, Article 64 clearly exempts Wills from state stamp duty across Gujarat.
                   </p>
                 </div>
                 <div className="p-4 rounded-xl bg-slate-50 border border-slate-200 space-y-1">

@@ -101,7 +101,7 @@ export async function POST(request: NextRequest) {
         : `WillDrafting ${PLANS[planId].name}`).slice(0, 100),
       firstName: (accountDoc.name || "Customer").replace(/[^\p{L}\p{N} .'-]/gu, "").slice(0, 60) || "Customer",
       email: accountDoc.email,
-      phone: accountDoc.phone || "9999999999",
+      phone: (accountDoc.phone || "9999999999").replace(/\D/g, ""),
       orderRef: order._id.toHexString(),
       successUrl: `${base}/api/payment/payu/return`,
       failureUrl: `${base}/api/payment/payu/return`,

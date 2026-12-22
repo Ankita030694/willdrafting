@@ -11,7 +11,7 @@ export const metadata: Metadata = {
     absolute: "Will Drafting in Delhi NCT: Registration & Succession",
   },
   description:
-    "Draft a valid Will in NCT of Delhi. Complete DORIS portal registration support, DDA/MCD property mutation, and non-presidency probate advice.",
+    "Draft a valid Will in NCT of Delhi. Complete DORIS portal registration support, DDA/MCD property mutation, and probate advice.",
   keywords: [
     "will drafting in delhi nct",
     "will registration doris delhi",
@@ -45,7 +45,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Will Drafting in Delhi NCT: Registration & Succession",
     description:
-      "Draft a valid Will in NCT of Delhi. Complete DORIS portal registration support, DDA/MCD property mutation, and non-presidency probate advice.",
+      "Draft a valid Will in NCT of Delhi. Complete DORIS portal registration support, DDA/MCD property mutation, and probate advice.",
     url: "https://www.willdrafting.in/locations/delhi-nct",
     siteName: "WillDrafting.in",
     locale: "en_IN",
@@ -63,7 +63,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Will Drafting in Delhi NCT: Registration & Succession",
     description:
-      "Draft a valid Will in NCT of Delhi. Complete DORIS portal registration support, DDA/MCD property mutation, and non-presidency probate advice.",
+      "Draft a valid Will in NCT of Delhi. Complete DORIS portal registration support, DDA/MCD property mutation, and probate advice.",
     images: ["https://www.willdrafting.in/images/will-drafting-in-delhi-nct-og.jpg"],
   },
   robots: {
@@ -82,7 +82,7 @@ const DELHI_NCT_FAQS = [
   },
   {
     q: "Is probate required for a Will in Delhi NCT?",
-    a: "No. Under Section 213 read with Section 57 of the Indian Succession Act, 1925, probate is mandatory only in the historical presidency towns of Mumbai, Kolkata, and Chennai. Delhi is a non-presidency territory. The Delhi High Court has consistently confirmed that obtaining court probate is not mandatory for Hindu, Sikh, Jain, and Buddhist Wills in Delhi.",
+    a: "No. Probate is no longer mandatory anywhere in India. The Repealing and Amending Act, 2025 removed Section 213, the old rule for Mumbai, Kolkata, and Chennai. The Delhi High Court has consistently confirmed that obtaining court probate is not mandatory for Hindu, Sikh, Jain, and Buddhist Wills in Delhi.",
   },
   {
     q: "What is the official government fee to register a Will in Delhi?",
@@ -135,7 +135,7 @@ export default function DelhiNCTLocationPage() {
         url: canonicalUrl,
         name: "Will Drafting in Delhi NCT: Registration & Succession",
         description:
-          "Draft a valid Will in NCT of Delhi. Complete DORIS portal filing support, DDA/MCD asset name change, and non-presidency probate advice.",
+          "Draft a valid Will in NCT of Delhi. Complete DORIS portal registration support, DDA/MCD property mutation, and probate advice.",
         isPartOf: {
           "@type": "WebSite",
           "@id": "https://www.willdrafting.in/#website",
@@ -182,7 +182,7 @@ export default function DelhiNCTLocationPage() {
         "@id": `${canonicalUrl}#legalservice`,
         name: "WillDrafting Delhi NCT - Legal Estate Planning & DORIS Registration",
         description:
-          "Professional Will drafting, lawyer check, DORIS portal filing, and doorstep signing support across all 11 revenue districts.",
+          "Professional Will drafting, lawyer check, DORIS portal registration, and doorstep signing support across all 11 revenue districts.",
         url: canonicalUrl,
         image: imageUrl,
         telephone: "+91-8700343611",
@@ -215,14 +215,14 @@ export default function DelhiNCTLocationPage() {
           { "@type": "City", name: "Janakpuri" },
           { "@type": "City", name: "Pitampura" },
         ],
-        priceRange: "₹1,990 - ₹9,990",
+        priceRange: "₹2,490 - ₹9,990",
         hasOfferCatalog: {
           "@type": "OfferCatalog",
           name: "Delhi NCT Will Drafting & Registration Services",
           itemListElement: [
             {
               "@type": "Offer",
-              price: "1990",
+              price: "2490",
               priceCurrency: "INR",
               itemOffered: {
                 "@type": "Service",
@@ -262,7 +262,7 @@ export default function DelhiNCTLocationPage() {
             "@type": "HowToStep",
             position: 1,
             name: "List Your Delhi Assets and Beneficiaries",
-            text: "List your Delhi assets including DDA flats, builder floors, bank deposits, mutual funds, and demat shares. Name your heirs and an executor.",
+            text: "List your Delhi properties including DDA flats, builder floors, bank deposits, mutual funds, and demat shares. Name your beneficiaries and an executor.",
           },
           {
             "@type": "HowToStep",
@@ -274,19 +274,19 @@ export default function DelhiNCTLocationPage() {
             "@type": "HowToStep",
             position: 3,
             name: "Execute Before Two Witnesses",
-            text: "Print the Will on plain A4 paper and sign each page in the presence of two independent adult witnesses who are not heirs.",
+            text: "Print the Will on plain A4 paper and sign each page in the presence of two independent adult witnesses who are not beneficiaries.",
           },
           {
             "@type": "HowToStep",
             position: 4,
             name: "Book Delhi SRO Appointment on DORIS Portal",
-            text: "Book an e-appointment on the DORIS portal (doris.delhiservices.gov.in) for your local SRO office and pay the nominal ₹100 filing fee.",
+            text: "Book an e-appointment on the DORIS portal (doris.delhiservices.gov.in) for your local SRO office and pay the nominal ₹100 registration fee.",
           },
           {
             "@type": "HowToStep",
             position: 5,
             name: "Complete Biometric Verification at Delhi SRO",
-            text: "Visit the SRO office with your two witnesses and original IDs for biometric fingerprinting, digital photo capture, and official Book III filing.",
+            text: "Visit the SRO office with your two witnesses and original IDs for biometric fingerprinting, digital photo capture, and official Book III registration.",
           },
         ],
       },

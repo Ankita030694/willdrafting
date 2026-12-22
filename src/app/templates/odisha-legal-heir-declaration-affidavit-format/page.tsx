@@ -229,7 +229,7 @@ export default function OdishaLegalHeirAffidavitPage() {
             name: "Is probate of a Will compulsory in Odisha for Bhulekh RoR mutation?",
             acceptedAnswer: {
               "@type": "Answer",
-              text: "No. Under Section 213 and Section 57 of the Indian Succession Act, 1925, probate is not compulsory in Odisha. Heirs can present a valid registered Will and death certificate directly before the Tahasildar for RoR name transfer.",
+              text: "No. Probate is not compulsory in Odisha. Since December 2025, it is optional across India. Heirs can present a valid registered Will and death certificate directly before the Tahasildar for RoR name transfer.",
             },
           },
         ],

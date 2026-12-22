@@ -115,31 +115,31 @@ const INITIAL_CHECKLIST = [
   {
     id: "item-3",
     label: "Two Independent Adult Witnesses with Aadhaar",
-    detail: "Must carry original photo IDs and must not be heirs receiving any asset under the Will.",
+    detail: "Must carry original photo IDs and must not be beneficiaries receiving any asset under the Will.",
     checked: true,
   },
   {
     id: "item-4",
-    label: "Doctor Sound Mind Note (MBBS / MD)",
-    detail: "Strongly advised for senior citizens aged 60+. Certifies Will mental soundness and lucidity.",
+    label: "Doctor Mental Fitness Certificate (MBBS / MD)",
+    detail: "Strongly advised for seniors aged 60+. Certifies Will mental soundness and lucidity.",
     checked: false,
   },
   {
     id: "item-5",
     label: "UP IGRSUP e-Appointment Slot & Challan Receipt",
-    detail: "Official time-slot booking receipt and ₹100 filing fee e-Challan from igrsup.gov.in portal.",
+    detail: "Official time-slot booking receipt and ₹100 registration fee e-Challan from igrsup.gov.in portal.",
     checked: false,
   },
   {
     id: "item-6",
     label: "MDA Allotment Letter & Nagar Nigam Tax Receipts",
-    detail: "Copy of Meerut Development Office allotment or Meerut Nagar Nigam asset tax assessment papers.",
+    detail: "Copy of Meerut Development Authority allotment or Meerut Nagar Nigam property tax assessment papers.",
     checked: false,
   },
   {
     id: "item-7",
     label: "UP Bhulekh Khatauni & Farmland Records (If Applicable)",
-    detail: "Recent computerized land records for farm holdings in Mawana, Sardhana, or Daurala.",
+    detail: "Recent digital land records for farm holdings in Mawana, Sardhana, or Daurala.",
     checked: false,
   },
 ];
@@ -236,7 +236,7 @@ export default function MeerutLocationClient({ faqs }: Props) {
               </h1>
 
               <p className="text-base sm:text-lg text-slate-200 leading-relaxed font-normal max-w-2xl">
-                Draft a legally watertight Will for your MDA home plots, Shastri Nagar bungalows, sports manufacturing enterprises, and Mawana farm farmland. Senior lawyer drafting, UP IGRSUP e-Appointment help, and Section 31 doorstep signing.
+                Draft a legally watertight Will for your MDA housing plots, Shastri Nagar bungalows, sports factory enterprises, and Mawana farmland. Senior lawyer drafting, UP IGRSUP e-Appointment help, and Section 31 doorstep signing.
               </p>
 
               <div className="pt-2 flex flex-col sm:flex-row items-stretch sm:items-center gap-4">
@@ -292,7 +292,7 @@ export default function MeerutLocationClient({ faqs }: Props) {
               <div className="mt-3 flex items-center justify-between px-2 text-xs text-slate-300">
                 <span className="flex items-center gap-1.5 font-medium text-slate-300">
                   <Sparkles className="w-3.5 h-3.5 text-[#C65378]" />
-                  Meerut Estate &amp; Shop Estate Blueprint
+                  Meerut Estate &amp; Commercial Succession Blueprint
                 </span>
                 <button
                   onClick={() => setShowHighResModal(true)}
@@ -337,7 +337,7 @@ export default function MeerutLocationClient({ faqs }: Props) {
             {/* Stat 3 */}
             <div className="bg-white/70 sm:bg-transparent rounded-xl sm:rounded-none p-2.5 sm:p-3 border border-[#172228]/10 sm:border-0 md:border-l md:border-[#172228]/10 shadow-2xs sm:shadow-none flex flex-col items-center justify-center">
               <span className="block text-sm min-[390px]:text-base sm:text-xl lg:text-2xl font-extrabold text-[#172228] tracking-tight leading-tight whitespace-nowrap">
-                A Choice Probate
+                Optional Probate
               </span>
               <span className="text-[9px] min-[390px]:text-[10px] sm:text-xs font-bold uppercase tracking-wider text-[#55636D] mt-1 leading-tight">
                 Allahabad High Court Rule
@@ -473,26 +473,26 @@ export default function MeerutLocationClient({ faqs }: Props) {
                   <span>MEERUT ESTATE SUCCESSION BRIEF</span>
                 </div>
                 <h2 className="text-xl md:text-2xl font-extrabold text-slate-900 tracking-tight leading-snug mb-6">
-                  Key Highlights: Will Making &amp; Filing in Meerut
+                  Key Highlights: Will Making &amp; Registration in Meerut
                 </h2>
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                   <div className="p-4 rounded-2xl bg-slate-50/70 border border-slate-100 space-y-1.5">
                     <div className="flex items-center gap-2 font-bold text-sm text-slate-900">
                       <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0" />
-                      <span>A Choice Filing</span>
+                      <span>Optional Registration</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Will filing is a choice under Section 18(e) of the Filing Act, 1908. An plain Will signed before two witnesses is valid, but official Book III SRO filing provides absolute authenticity against asset fights.
+                      Will registration is optional under Section 18(e) of the Registration Act, 1908. An unregistered Will signed before two witnesses is valid, but official Book III SRO registration provides absolute authenticity against property fights.
                     </p>
                   </div>
 
                   <div className="p-4 rounded-2xl bg-slate-50/70 border border-slate-100 space-y-1.5">
                     <div className="flex items-center gap-2 font-bold text-sm text-slate-900">
                       <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0" />
-                      <span>Probate Strictly A Choice</span>
+                      <span>Probate Strictly Optional</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Meerut lies in Uttar Pradesh under the Allahabad High Court. Under Section 213 of the Indian Succession Act, court probate is strictly non-needed in UP, enabling direct asset title name change with a filed Will.
+                      Meerut lies in Uttar Pradesh under the Allahabad High Court. Court probate is strictly non-compulsory in UP, enabling direct property title mutation with a registered Will.
                     </p>
                   </div>
 
@@ -502,17 +502,17 @@ export default function MeerutLocationClient({ faqs }: Props) {
                       <span>Zero UP Stamp Duty</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Will Wills are completely exempt from stamp duty across Uttar Pradesh. You only pay a flat ₹100 filing fee plus nominal scanning charges at the SRO office via the IGRSUP portal.
+                      Wills are fully exempt from stamp duty across Uttar Pradesh. You only pay a flat ₹100 registration fee plus nominal scanning charges at the SRO office via the IGRSUP portal.
                     </p>
                   </div>
 
                   <div className="p-4 rounded-2xl bg-slate-50/70 border border-slate-100 space-y-1.5">
                     <div className="flex items-center gap-2 font-bold text-sm text-slate-900">
                       <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0" />
-                      <span>MDA &amp; Farmland Name Change</span>
+                      <span>MDA &amp; Farmland Mutation</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      A filed Will accelerates plot ownership substitution with Meerut Development Office (MDA), Meerut Nagar Nigam records, and Section 108 UP Revenue Code farmland estate in UP Bhulekh.
+                      A registered Will accelerates plot ownership substitution with Meerut Development Authority (MDA), Meerut Nagar Nigam records, and Section 108 UP Revenue Code farmland succession in UP Bhulekh.
                     </p>
                   </div>
                 </div>
@@ -530,10 +530,10 @@ export default function MeerutLocationClient({ faqs }: Props) {
                   1. Will Drafting &amp; Legal Framework in Meerut
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Will drafting and estate planning across Meerut district are governed by the <strong>Indian Succession Act, 1925</strong>, the <strong>Filing Act, 1908</strong>, and the <strong>Uttar Pradesh Revenue Code, 2006</strong>. Any adult of sound Will mind can legally bequeath self-acquired home asset, farm holdings, shop business equity, and financial assets.
+                  Will drafting and succession planning across Meerut district are governed by the <strong>Indian Succession Act, 1925</strong>, the <strong>Registration Act, 1908</strong>, and the <strong>Uttar Pradesh Revenue Code, 2006</strong>. Any adult of sound Will mind can legally bequeath self-acquired home property, farm holdings, commercial business equity, and financial assets.
                 </p>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Meerut features a distinctive convergence of asset types. Families often hold MDA plotted residences in Shastri Nagar or Ganga Nagar, high-value sports goods manufacturing enterprises in Partapur and Mohkampur, Cantonment leasehold bungalows along Mall Road, and farm sugarcane acreage in Mawana and Sardhana. Without an clear, legally vetted Will, surviving successors face protracted office delays across MDA asset desks, Nagar Nigam registers, and rural revenue Tehsils.
+                  Meerut features a distinctive convergence of asset types. Families often hold MDA plotted homes in Shastri Nagar or Ganga Nagar, high-value sports goods factory enterprises in Partapur and Mohkampur, Cantonment leasehold bungalows along Mall Road, and farm sugarcane acreage in Mawana and Sardhana. Without a clear, legally vetted Will, surviving successors face protracted office delays across MDA property desks, Nagar Nigam registers, and rural revenue Tehsils.
                 </p>
               </div>
 
@@ -554,7 +554,7 @@ export default function MeerutLocationClient({ faqs }: Props) {
                   </span>
                   <h3 className="font-bold text-sm text-slate-900">Free Consent</h3>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    Signed voluntarily without undue influence, fraudulent misrepresentations, or family coercion (Section 61).
+                    Signed by choice without undue influence, fraudulent misrepresentations, or family coercion (Section 61).
                   </p>
                 </div>
 
@@ -572,9 +572,9 @@ export default function MeerutLocationClient({ faqs }: Props) {
                   <span className="w-8 h-8 rounded-xl bg-rose-50 text-[#C65378] flex items-center justify-center font-bold text-sm">
                     <ShieldCheck className="w-4 h-4" />
                   </span>
-                  <h3 className="font-bold text-sm text-slate-900">Non-Heir</h3>
+                  <h3 className="font-bold text-sm text-slate-900">Non-Beneficiary</h3>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    Witnesses and their spouses must not receive any legacy or asset under the Will (Section 67).
+                    Witnesses and their spouses must not receive any legacy or property under the Will (Section 67).
                   </p>
                 </div>
               </div>
@@ -588,13 +588,13 @@ export default function MeerutLocationClient({ faqs }: Props) {
                   <span>REGISTRATION STATUS</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  2. Is Will Filing Needed in Meerut?
+                  2. Is Will Registration Mandatory in Meerut?
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Under Section 18(e) of the Filing Act, 1908, the filing of a Will Will is strictly <strong>a choice</strong> in Uttar Pradesh. An plain Will signed on standard white paper before two independent witnesses possesses full legal validity.
+                  Under Section 18(e) of the Registration Act, 1908, the registration of a Will is strictly <strong>optional</strong> in Uttar Pradesh. An unregistered Will signed on standard white paper before two independent witnesses possesses full legal validity.
                 </p>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  However, given rapidly increasing asset values across Shastri Nagar, Saket, and Delhi-Meerut Expressway growth zones, legal experts strongly recommend formal filing at the Meerut SRO office. Official Book III filing preserves the paper in permanent state archives, negates allegations of forged signatures, and facilitates immediate ownership substitution.
+                  However, given rapidly increasing property values across Shastri Nagar, Saket, and Delhi-Meerut Expressway growth zones, legal experts strongly recommend formal registration at the Meerut SRO office. Official Book III registration preserves the paper in permanent state archives, negates allegations of forged signatures, and facilitates immediate ownership substitution.
                 </p>
               </div>
 
@@ -603,9 +603,9 @@ export default function MeerutLocationClient({ faqs }: Props) {
                 <table className="w-full text-left border-collapse text-xs sm:text-sm">
                   <thead>
                     <tr className="bg-slate-100/80 border-b border-slate-200 text-slate-800">
-                      <th className="p-4 font-bold">Estate Parameter</th>
-                      <th className="p-4 font-bold text-rose-900 bg-rose-50/60">Filed Will (Meerut SRO)</th>
-                      <th className="p-4 font-bold text-slate-800 bg-slate-50/60">Plain Will (Plain Paper)</th>
+                      <th className="p-4 font-bold">Succession Parameter</th>
+                      <th className="p-4 font-bold text-rose-900 bg-rose-50/60">Registered Will (Meerut SRO)</th>
+                      <th className="p-4 font-bold text-slate-800 bg-slate-50/60">Unregistered Will (Plain Paper)</th>
                     </tr>
                   </thead>
                   <tbody className="divide-y divide-slate-100 text-slate-700">
@@ -620,22 +620,22 @@ export default function MeerutLocationClient({ faqs }: Props) {
                       <td className="p-4 bg-slate-50/20">Easily challenged for alleged fraud, forgery, or coercion</td>
                     </tr>
                     <tr>
-                      <td className="p-4 font-semibold">MDA Plot &amp; Flat Name Change</td>
+                      <td className="p-4 font-semibold">MDA Plot &amp; Flat Mutation</td>
                       <td className="p-4 bg-rose-50/20">Prompt title transfer on presenting certified copy</td>
                       <td className="p-4 bg-slate-50/20">MDA officials routinely insist on indemnities or family NOCs</td>
                     </tr>
                     <tr>
                       <td className="p-4 font-semibold">Nagar Nigam Assessment Transfer</td>
-                      <td className="p-4 bg-rose-50/20">Fast name substitution on city tax registers</td>
-                      <td className="p-4 bg-slate-50/20">Lengthy public notice periods and objection steps</td>
+                      <td className="p-4 bg-rose-50/20">Fast name substitution on municipal tax registers</td>
+                      <td className="p-4 bg-slate-50/20">Lengthy public notice periods and objection processes</td>
                     </tr>
                     <tr>
-                      <td className="p-4 font-semibold">UP Bhulekh Land Name Change (Dakhil Kharij)</td>
+                      <td className="p-4 font-semibold">UP Bhulekh Land Mutation (Dakhil Kharij)</td>
                       <td className="p-4 bg-rose-50/20">Accepted by Revenue Tehsildar for swift Khatauni update</td>
                       <td className="p-4 bg-slate-50/20">Frequent rival claims and objections from legal heirs</td>
                     </tr>
                     <tr>
-                      <td className="p-4 font-semibold">Government Filing Fee</td>
+                      <td className="p-4 font-semibold">Government Registration Fee</td>
                       <td className="p-4 bg-rose-50/20 font-bold text-[#C65378]">Flat ₹100 fee + scanning charges</td>
                       <td className="p-4 bg-slate-50/20 font-bold text-slate-700">₹0 cost</td>
                     </tr>
@@ -655,39 +655,39 @@ export default function MeerutLocationClient({ faqs }: Props) {
                   3. Meerut Probate Law: Exemption in Uttar Pradesh
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  A widespread misconception among Meerut residents is whether an executor must get court probate before inheriting real estate or cash asset. Under established Indian succession jurisprudence, the answer is <strong>strictly no</strong>.
+                  A widespread misconception among Meerut residents is whether an executor must get court probate before inheriting real estate or movable property. Under established Indian succession jurisprudence, the answer is <strong>strictly no</strong>.
                 </p>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Under Section 213 read in conjunction with Section 57(a) and 57(b) of the Indian Succession Act, 1925, probate is needed solely for Wills signed within or concerning assets located within the historic presidency towns of Mumbai, Kolkata, and Chennai. The Allahabad High Court has consistently ruled that probate is non-needed in Uttar Pradesh.
+                  Probate is no longer mandatory anywhere in India. The Repealing and Amending Act, 2025 removed Section 213, the old rule for Mumbai, Kolkata, and Chennai. The Allahabad High Court has consistently ruled that probate is non-mandatory in Uttar Pradesh.
                 </p>
               </div>
 
               <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                 <div className="bg-white rounded-3xl border border-slate-200/90 p-6 shadow-xs space-y-3">
                   <span className="px-3 py-1 rounded-full bg-emerald-100 text-emerald-800 text-xs font-extrabold uppercase">
-                    Settled Law: Non-Needed in UP
+                    Settled Law: Non-Compulsory in UP
                   </span>
                   <h3 className="font-bold text-base text-slate-900">
                     Allahabad High Court Jurisprudence
                   </h3>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                    The Allahabad High Court has reaffirmed that Section 213(1) does not bar an executor or legatee from establishing title under an unprobated Will in Uttar Pradesh. A filed Will serves as strong documentary evidence for MDA asset transfer, city records, banking assets, and business equity without lengthy civil court delays.
+                    The Allahabad High Court has reaffirmed that an executor or heir can claim title under a Will in Uttar Pradesh without probate. A registered Will serves as strong documentary evidence for MDA property transfer, municipal records, banking assets, and business equity without lengthy civil court delays.
                   </p>
                   <div className="pt-2 text-xs text-slate-500 flex items-center gap-1.5">
                     <Check className="w-3.5 h-3.5 text-emerald-600" />
-                    <span>Enables immediate asset transfer without High Court delays</span>
+                    <span>Enables immediate asset transmission without High Court delays</span>
                   </div>
                 </div>
 
                 <div className="bg-white rounded-3xl border border-rose-200 p-6 shadow-xs space-y-3 bg-rose-50/30">
                   <span className="px-3 py-1 rounded-full bg-rose-100 text-[#C65378] text-xs font-extrabold uppercase">
-                    Voluntary Filings: High-Value Fights
+                    Voluntary Filings: High-Value Disputes
                   </span>
                   <h3 className="font-bold text-base text-slate-900">
                     When is Probate Filed in Meerut District Court?
                   </h3>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                    An executor may voluntarily petition for probate or letters of management before the District Judge at Meerut Kutchery only when hostile legal heirs initiate split lawsuits or contest Will mental soundness. A grant of probate provides an undisputed judgment <em>in rem</em> that conclusively settles ownership.
+                    An executor may by choice petition for probate or letters of administration before the District Judge at Meerut Kutchery only when hostile legal heirs initiate partition lawsuits or contest Will mental soundness. A grant of probate provides an undisputed judgment <em>in rem</em> that clearly settles ownership.
                   </p>
                   <div className="pt-2 text-xs text-slate-500 flex items-center gap-1.5">
                     <AlertTriangle className="w-3.5 h-3.5 text-[#C65378]" />
@@ -708,7 +708,7 @@ export default function MeerutLocationClient({ faqs }: Props) {
                   4. Meerut SRO Offices: SRO Area Directory
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Meerut district operates dedicated SRO Offices under the Stamps and Filing Office Uttar Pradesh (IGRSUP). Under Section 32 of the Filing Act, your Will can be filed at the SRO office having area over your primary residence or where any portion of your land and flats is located.
+                  Meerut district operates dedicated SRO Offices under the Stamps and Registration Department Uttar Pradesh (IGRSUP). Under Section 32 of the Registration Act, your Will can be registered at the SRO office having jurisdiction over your primary home or where any portion of your immovable property is located.
                 </p>
               </div>
 
@@ -757,7 +757,7 @@ export default function MeerutLocationClient({ faqs }: Props) {
                   <div className="flex flex-wrap items-center justify-between gap-3 pb-3 border-b border-slate-200">
                     <div>
                       <span className="text-xs font-bold uppercase tracking-wider text-[#C65378] block">
-                        Meerut Filing District
+                        Meerut Registration District
                       </span>
                       <h3 className="text-lg font-extrabold text-slate-900">
                         {activeHubData.sro}
@@ -778,7 +778,7 @@ export default function MeerutLocationClient({ faqs }: Props) {
                       <p className="text-slate-600">{activeHubData.timings}</p>
                     </div>
                     <div className="md:col-span-2 space-y-1">
-                      <span className="font-bold text-slate-900 block">Key Localities in Area:</span>
+                      <span className="font-bold text-slate-900 block">Key Areas in Area:</span>
                       <p className="text-slate-600 leading-relaxed">{activeHubData.areas}</p>
                     </div>
                   </div>
@@ -810,7 +810,7 @@ export default function MeerutLocationClient({ faqs }: Props) {
                   5. Local Areas: Area-Wise Will Drafting in Meerut
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Estate assets in Meerut district encompass upscale MDA home colonies in Shastri Nagar and Saket, historic bungalows in Meerut Cantonment, sports goods factories along Delhi Road, high-growth university zones in Ganga Nagar, and farm sugarcane farmland in the regional cities of Mawana and Sardhana. Our legal experts deliver customized Will drafting, UP IGRSUP slot booking, and SRO accompaniment across all key micro-markets:
+                  Estate assets in Meerut district encompass upscale MDA housing colonies in Shastri Nagar and Saket, historic bungalows in Meerut Cantonment, sports goods factories along Delhi Road, high-growth university zones in Ganga Nagar, and farm sugarcane farmland in the regional cities of Mawana and Sardhana. Our legal experts deliver custom Will drafting, UP IGRSUP slot booking, and SRO support across all key micro-markets:
                 </p>
               </div>
 
@@ -840,7 +840,7 @@ export default function MeerutLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Specialized <strong>Will drafting services in Shastri Nagar</strong> and Jagriti Vihar for premium MDA plotted houses, doctor clinics, and multi-storey residences. Formulates clear share allocations, mutual fund bequests, and fast MDA name change under the UP Urban Planning and Development Act, 1973.
+                      Expert <strong>Will drafting services in Shastri Nagar</strong> and Jagriti Vihar for premium MDA plotted houses, doctor clinics, and multi-storey homes. Formulates clear share allocations, mutual fund bequests, and fast MDA mutation under the UP Urban Planning and Development Act, 1973.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -849,7 +849,7 @@ export default function MeerutLocationClient({ faqs }: Props) {
                         <span>SRO Hub: Collectorate Compound, Kutchery</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        UP IGRSUP e-Appointment scheduling at Kutchery SRO, lawyer accompaniment, and Section 31 home visits for seniors.
+                        UP IGRSUP e-Appointment booking at Kutchery SRO, lawyer support, and Section 31 home visits for seniors.
                       </p>
                     </div>
                   </div>
@@ -893,7 +893,7 @@ export default function MeerutLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Customized <strong>Will drafting services in Saket</strong> and Civil Lines for distinguished families, senior lawyers, and civil dignitaries. Provides full life-interest clauses for surviving spouses, sole ownership allocation for freehold plots, and doctor-certified mental capacity attestations.
+                      Custom <strong>Will drafting services in Saket</strong> and Civil Lines for distinguished families, senior lawyers, and civil dignitaries. Provides full life-interest clauses for surviving spouses, sole ownership allocation for freehold plots, and doctor-certified mental capacity attestations.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -902,7 +902,7 @@ export default function MeerutLocationClient({ faqs }: Props) {
                         <span>SRO Hub: SRO I Kutchery Complex</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        High-net-worth estate structuring, private family asset mapping, and expedited Book III government custody.
+                        High-net-worth estate structuring, private family asset mapping, and faster Book III government custody.
                       </p>
                     </div>
                   </div>
@@ -941,12 +941,12 @@ export default function MeerutLocationClient({ faqs }: Props) {
                     <div className="flex flex-wrap gap-1.5 text-[11px] text-slate-600">
                       <span className="px-2 py-0.5 rounded-md bg-slate-100 font-medium">Mall Road Bungalows</span>
                       <span className="px-2 py-0.5 rounded-md bg-slate-100 font-medium">Cariappa Marg</span>
-                      <span className="px-2 py-0.5 rounded-md bg-slate-100 font-medium">Sadar Bazaar Shop</span>
+                      <span className="px-2 py-0.5 rounded-md bg-slate-100 font-medium">Sadar Bazaar Commercial</span>
                       <span className="px-2 py-0.5 rounded-md bg-slate-100 font-medium">Gandhi Bagh Belts</span>
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Expert <strong>Will drafting services in Meerut Cantonment</strong> for retired armed forces officers, veterans, and Cantonment leasehold bungalow owners. Addresses Cantonment Board leasehold estate under the Cantonments Act 2006, defence pensions, and asset transfer without court probate.
+                      Expert <strong>Will drafting services in Meerut Cantonment</strong> for retired armed forces officers, veterans, and Cantonment leasehold bungalow owners. Addresses Cantonment Board leasehold succession under the Cantonments Act 2006, defence pensions, and property transfer without court probate.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -955,7 +955,7 @@ export default function MeerutLocationClient({ faqs }: Props) {
                         <span>SRO Hub: Near Cantt Board Office, Tehsil</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Doorstep filing for elderly veterans and pensioners, IGRSUP booking, and lawyer accompaniment.
+                        Doorstep registration for elderly veterans and pensioners, IGRSUP booking, and lawyer support.
                       </p>
                     </div>
                   </div>
@@ -999,7 +999,7 @@ export default function MeerutLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Full <strong>Will drafting services in Ganga Nagar</strong> for MDA home plots, independent builder duplexes, and educational corridor assets. Guarantees clear share split among legal heirs, nominee clarity, and swift Nagar Nigam name change.
+                      Full <strong>Will drafting services in Ganga Nagar</strong> for MDA housing plots, independent builder duplexes, and educational corridor properties. Guarantees clear share split among legal heirs, nominee clarity, and swift Nagar Nigam mutation.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1046,13 +1046,13 @@ export default function MeerutLocationClient({ faqs }: Props) {
 
                     <div className="flex flex-wrap gap-1.5 text-[11px] text-slate-600">
                       <span className="px-2 py-0.5 rounded-md bg-slate-100 font-medium">Mohkampur Phase I &amp; II</span>
-                      <span className="px-2 py-0.5 rounded-md bg-slate-100 font-medium">Partapur Plant Area</span>
+                      <span className="px-2 py-0.5 rounded-md bg-slate-100 font-medium">Partapur Industrial Area</span>
                       <span className="px-2 py-0.5 rounded-md bg-slate-100 font-medium">Delhi-Meerut Expressway</span>
-                      <span className="px-2 py-0.5 rounded-md bg-slate-100 font-medium">Rithani Plant Belt</span>
+                      <span className="px-2 py-0.5 rounded-md bg-slate-100 font-medium">Rithani Industrial Belt</span>
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Specialized <strong>Will drafting services in Mohkampur and Partapur</strong> for sports goods manufacturers, cricket bat exporters, and manufacturing entrepreneurs. Governs transfer of UPSIDA factory leases, partnership capital, export machinery, and shop trademarks.
+                      Expert <strong>Will drafting services in Mohkampur and Partapur</strong> for sports goods manufacturers, cricket bat exporters, and factory entrepreneurs. Governs transfer of UPSIDA factory leases, partnership capital, export machinery, and commercial trademarks.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1061,7 +1061,7 @@ export default function MeerutLocationClient({ faqs }: Props) {
                         <span>SRO Hub: SRO II Kutchery / Delhi Road</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Plant asset inventory, cross-director share estate, and UPSIDA compliance.
+                        Industrial asset inventory, cross-director share succession, and UPSIDA compliance.
                       </p>
                     </div>
                   </div>
@@ -1074,7 +1074,7 @@ export default function MeerutLocationClient({ faqs }: Props) {
                       aria-label="Will Drafting Services in Mohkampur Partapur"
                       className="inline-flex items-center gap-1.5 text-xs font-bold text-[#C65378] hover:text-[#a13c5d] group-hover:translate-x-0.5 transition-all"
                     >
-                      <span>Draft Plant Will</span>
+                      <span>Draft Industrial Will</span>
                       <ArrowRight className="w-3.5 h-3.5" />
                     </Link>
                   </div>
@@ -1105,7 +1105,7 @@ export default function MeerutLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Dedicated <strong>Will drafting services in Mawana and Hastinapur</strong> for shop establishments, sugar processing units, and farm farmland. Structures bequests compliant with Section 108 of the Uttar Pradesh Revenue Code, 2006, preventing rural landholding fragmentation.
+                      Dedicated <strong>Will drafting services in Mawana and Hastinapur</strong> for commercial establishments, sugar processing units, and farmland. Structures bequests compliant with Section 108 of the Uttar Pradesh Revenue Code, 2006, preventing rural landholding fragmentation.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1114,7 +1114,7 @@ export default function MeerutLocationClient({ faqs }: Props) {
                         <span>SRO Hub: Tehsil Compound, Mawana-Meerut Road</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        UP Bhulekh Khatauni name change guidance, Section 108 compliance, and Book III filing.
+                        UP Bhulekh Khatauni mutation guidance, Section 108 compliance, and Book III registration.
                       </p>
                     </div>
                   </div>
@@ -1158,7 +1158,7 @@ export default function MeerutLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Specialized <strong>Will drafting services in Sardhana and Daurala</strong> for family estates, mango orchards, shop shops, and farm acreage. Protects multi-generational family land against rival claims and ensures prompt Tehsildar Dakhil Kharij name change.
+                      Expert <strong>Will drafting services in Sardhana and Daurala</strong> for ancestral estates, mango orchards, commercial shops, and farm acreage. Protects multi-generational family land against rival claims and ensures prompt Tehsildar Dakhil Kharij mutation.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1167,7 +1167,7 @@ export default function MeerutLocationClient({ faqs }: Props) {
                         <span>SRO Hub: Tehsil Karyalaya Compound, Sardhana</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Farm estate, family split papers, and SRO Sardhana appointment support.
+                        Farm succession, ancestral partition papers, and SRO Sardhana appointment support.
                       </p>
                     </div>
                   </div>
@@ -1211,7 +1211,7 @@ export default function MeerutLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Tailored <strong>Will drafting services in Modipuram</strong> and Pallavpuram for MDA home colonies, shop complexes on Roorkee Road, and Delhi commuter apartments. Eliminates without a Will legal entanglements and secures smooth title name change in MDA records.
+                      Tailored <strong>Will drafting services in Modipuram</strong> and Pallavpuram for MDA housing colonies, commercial complexes on Roorkee Road, and Delhi commuter apartments. Ends without a Will legal entanglements and secures smooth title mutation in MDA records.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1220,7 +1220,7 @@ export default function MeerutLocationClient({ faqs }: Props) {
                         <span>SRO Hub: SRO II Collectorate / Roorkee Road</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        MDA title check, IGRSUP token generation, and SRO accompaniment.
+                        MDA title check, IGRSUP token generation, and SRO support.
                       </p>
                     </div>
                   </div>
@@ -1249,10 +1249,10 @@ export default function MeerutLocationClient({ faqs }: Props) {
                   <span>PROCEDURAL ROADMAP</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  6. Step-by-Step SOP: Drafting to IGRSUP Filing
+                  6. Step-by-Step SOP: Drafting to IGRSUP Registration
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Follow this checked 5-stage legal operating step to draft, execute, and register your Will before the SRO in Meerut:
+                  Follow this checked 5-stage legal operating process to draft, execute, and register your Will before the SRO in Meerut:
                 </p>
               </div>
 
@@ -1280,7 +1280,7 @@ export default function MeerutLocationClient({ faqs }: Props) {
                       Lawyer Drafting
                     </h3>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Draft customized legal clauses covering revocation of prior wills, survivorship, executor powers, and minor guardianships.
+                      Draft custom legal clauses covering revocation of prior wills, survivorship, executor powers, and minor guardianships.
                     </p>
                   </div>
                 </div>
@@ -1294,7 +1294,7 @@ export default function MeerutLocationClient({ faqs }: Props) {
                       Valid Signing
                     </h3>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Print on A4 paper and sign each page in the physical presence of two independent non-heir adult witnesses.
+                      Print on A4 paper and sign each page in the physical presence of two independent non-beneficiary adult witnesses.
                     </p>
                   </div>
                 </div>
@@ -1308,7 +1308,7 @@ export default function MeerutLocationClient({ faqs }: Props) {
                       IGRSUP Booking
                     </h3>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Schedule your slot on the UP IGRSUP portal (igrsup.gov.in) and pay the ₹100 filing fee online via e-Challan.
+                      Schedule your slot on the UP IGRSUP portal (igrsup.gov.in) and pay the ₹100 registration fee online via e-Challan.
                     </p>
                   </div>
                 </div>
@@ -1337,23 +1337,23 @@ export default function MeerutLocationClient({ faqs }: Props) {
                   <span>DOORSTEP REGISTRATION FOR SENIORS</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  7. Section 31 Doorstep SRO Filing for Senior Citizens
+                  7. Section 31 Doorstep SRO Registration for Seniors
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  For elderly, infirm, or medically restricted citizens residing in Shastri Nagar, Saket, Civil Lines, or rural residences, visiting the SRO office can be a physical fight. Under <strong>Section 31 of the Filing Act, 1908</strong>, the SRO possesses legal office to attend a private residence or medical care facility to register a Will.
+                  For elderly, infirm, or medically restricted citizens residing in Shastri Nagar, Saket, Civil Lines, or rural homes, visiting the SRO office can be a physical fight. Under <strong>Section 31 of the Registration Act, 1908</strong>, the SRO possesses legal power to attend a private home or medical care facility to register a Will.
                 </p>
               </div>
 
               <div className="bg-white rounded-3xl border border-slate-200/90 p-6 md:p-8 shadow-xs space-y-4">
                 <h3 className="font-bold text-base text-slate-900">
-                  How Doorstep SRO Filing Operates in Meerut District:
+                  How Doorstep SRO Registration Operates in Meerut District:
                 </h3>
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs sm:text-sm text-slate-700">
                   <div className="flex items-start gap-3 p-4 rounded-2xl bg-slate-50 border border-slate-100">
                     <CheckCircle2 className="w-5 h-5 text-emerald-600 shrink-0 mt-0.5" />
                     <div>
-                      <strong className="text-slate-900 block">Doctor Medical Paper</strong>
-                      <span className="text-slate-600">A filed MBBS or MD doctor certifies that the senior citizen is of sound Will mind but physically advised against travel.</span>
+                      <strong className="text-slate-900 block">Doctor Medical Certificate</strong>
+                      <span className="text-slate-600">A registered MBBS or MD doctor certifies that the senior citizen is of sound Will mind but physically advised against travel.</span>
                     </div>
                   </div>
 
@@ -1377,7 +1377,7 @@ export default function MeerutLocationClient({ faqs }: Props) {
                     <CheckCircle2 className="w-5 h-5 text-emerald-600 shrink-0 mt-0.5" />
                     <div>
                       <strong className="text-slate-900 block">Portable Biometric Hardware</strong>
-                      <span className="text-slate-600">The SRO attends your residence with portable biometric thumb scanners and webcams to capture checked identity records.</span>
+                      <span className="text-slate-600">The SRO attends your home with portable biometric thumb scanners and webcams to capture checked identity records.</span>
                     </div>
                   </div>
                 </div>
@@ -1440,23 +1440,23 @@ export default function MeerutLocationClient({ faqs }: Props) {
                   <span>PROPERTY DYNAMICS</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  9. Meerut Asset Types: MDA Plots, Cantt &amp; Farmland
+                  9. Meerut Property Types: MDA Plots, Cantt &amp; Farmland
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Estate steps across Meerut vary depending on asset classifications and governing office offices:
+                  Succession processes across Meerut vary depending on property classifications and governing office offices:
                 </p>
               </div>
 
               <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
                 <div className="bg-white rounded-3xl border border-slate-200/90 p-6 shadow-xs space-y-3">
                   <span className="px-3 py-1 rounded-full bg-rose-100 text-[#C65378] text-xs font-bold uppercase">
-                    Development Office
+                    Development Authority
                   </span>
                   <h3 className="font-bold text-base text-slate-900">
                     MDA Plots &amp; Duplexes
                   </h3>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                    Under the UP Urban Planning and Development Act, 1973, MDA home plots in Shastri Nagar and Ganga Nagar require official substitution. Presenting a filed Will enables direct transfer in MDA records without court estate decrees.
+                    Under the UP Urban Planning and Development Act, 1973, MDA housing plots in Shastri Nagar and Ganga Nagar require official substitution. Presenting a registered Will enables direct transfer in MDA records without court succession decrees.
                   </p>
                 </div>
 
@@ -1468,7 +1468,7 @@ export default function MeerutLocationClient({ faqs }: Props) {
                     Farm Khatauni Land
                   </h3>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                    Farm land across Mawana and Sardhana is governed by Section 108 of the UP Revenue Code, 2006. Will bequests must respect legal ceiling limits. A filed Will facilitates swift Dakhil Kharij name change in UP Bhulekh records.
+                    Farm land across Mawana and Sardhana is governed by Section 108 of the UP Revenue Code, 2006. Will bequests must respect legal ceiling limits. A registered Will facilitates swift Dakhil Kharij mutation in UP Bhulekh records.
                   </p>
                 </div>
 
@@ -1480,7 +1480,7 @@ export default function MeerutLocationClient({ faqs }: Props) {
                     Partapur &amp; Mohkampur Units
                   </h3>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                    For sports equipment and manufacturing factories along Delhi Road, leasehold transfer with UPSIDA and firm partnership shares require clear Will bequeathal of lease rights, capital balances, and filed trademarks.
+                    For sports equipment and factory factories along Delhi Road, leasehold transfer with UPSIDA and firm partnership shares require clear Will bequeathal of lease rights, capital balances, and registered trademarks.
                   </p>
                 </div>
               </div>
@@ -1494,10 +1494,10 @@ export default function MeerutLocationClient({ faqs }: Props) {
                   <span>STATUTORY CHARGES</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  10. Official IGRSUP Filing Fees &amp; Charges in UP
+                  10. Official IGRSUP Registration Fees &amp; Charges in UP
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Unlike asset conveyance deeds or gift instruments that attract 5% to 7% stamp duty in Uttar Pradesh, Will Wills are completely exempt from stamp duty. Government filing charges in Meerut are purely nominal:
+                  Unlike property conveyance deeds or gift instruments that attract 5% to 7% stamp duty in Uttar Pradesh, Wills are fully exempt from stamp duty. Government registration charges in Meerut are purely nominal:
                 </p>
               </div>
 
@@ -1507,17 +1507,17 @@ export default function MeerutLocationClient({ faqs }: Props) {
                     <tr className="bg-slate-100/80 border-b border-slate-200 text-slate-800">
                       <th className="p-4 font-bold">Fee Component</th>
                       <th className="p-4 font-bold">Legal Amount</th>
-                      <th className="p-4 font-bold">Remittance Office</th>
+                      <th className="p-4 font-bold">Remittance Authority</th>
                     </tr>
                   </thead>
                   <tbody className="divide-y divide-slate-100 text-slate-700">
                     <tr>
                       <td className="p-4 font-semibold">Uttar Pradesh Stamp Duty on Will</td>
-                      <td className="p-4 text-emerald-700 font-bold">₹0 (Completely Exempt under UP Stamp Act)</td>
+                      <td className="p-4 text-emerald-700 font-bold">₹0 (Fully Exempt under UP Stamp Act)</td>
                       <td className="p-4">Government of Uttar Pradesh</td>
                     </tr>
                     <tr>
-                      <td className="p-4 font-semibold">SRO Book III Filing Fee</td>
+                      <td className="p-4 font-semibold">SRO Book III Registration Fee</td>
                       <td className="p-4 font-bold text-[#C65378]">₹100 (Flat Legal Fee)</td>
                       <td className="p-4">IGRSUP via e-Challan Portal</td>
                     </tr>
@@ -1541,7 +1541,7 @@ export default function MeerutLocationClient({ faqs }: Props) {
               <div className="space-y-2">
                 <div className="flex items-center gap-2 text-xs font-black uppercase tracking-wider text-[#C65378]">
                   <Award className="w-4 h-4 text-[#C65378]" />
-                  <span>TRANSPARENT PLANS</span>
+                  <span>CLEAR PLANS</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
                   11. Transparent Will Packages &amp; Legal Fees in Meerut
@@ -1562,10 +1562,10 @@ export default function MeerutLocationClient({ faqs }: Props) {
                       Online Will Drafting
                     </h3>
                     <div className="text-3xl font-black text-slate-900">
-                      ₹1,990
+                      ₹2,490
                     </div>
                     <p className="text-xs text-slate-600">
-                      Ideal for single homeowners with MDA home plots, bank accounts, and demat assets.
+                      Ideal for individual homeowners with MDA housing plots, bank accounts, and demat assets.
                     </p>
                     <ul className="space-y-2.5 text-xs text-slate-700 pt-3 border-t border-slate-100">
                       <li className="flex items-center gap-2">
@@ -1601,7 +1601,7 @@ export default function MeerutLocationClient({ faqs }: Props) {
                       Full
                     </span>
                     <h3 className="font-extrabold text-xl text-slate-900">
-                      Lawyer Talk
+                      Lawyer Consult
                     </h3>
                     <div className="text-3xl font-black text-slate-900">
                       ₹4,990
@@ -1643,13 +1643,13 @@ export default function MeerutLocationClient({ faqs }: Props) {
                       Doorstep SRO
                     </span>
                     <h3 className="font-extrabold text-xl text-slate-900">
-                      Complete SRO Filing
+                      Complete SRO Registration
                     </h3>
                     <div className="text-3xl font-black text-slate-900">
                       ₹9,990
                     </div>
                     <p className="text-xs text-slate-600">
-                      End-to-end filing coordination across any Meerut SRO office or home visit.
+                      End-to-end registration support across any Meerut SRO office or home visit.
                     </p>
                     <ul className="space-y-2.5 text-xs text-slate-700 pt-3 border-t border-slate-100">
                       <li className="flex items-center gap-2">
@@ -1662,7 +1662,7 @@ export default function MeerutLocationClient({ faqs }: Props) {
                       </li>
                       <li className="flex items-center gap-2">
                         <Check className="w-4 h-4 text-emerald-600 shrink-0" />
-                        <span>Section 31 doorstep visit coordination</span>
+                        <span>Section 31 doorstep visit support</span>
                       </li>
                       <li className="flex items-center gap-2">
                         <Check className="w-4 h-4 text-emerald-600 shrink-0" />
@@ -1685,13 +1685,13 @@ export default function MeerutLocationClient({ faqs }: Props) {
               <div className="space-y-2">
                 <div className="flex items-center gap-2 text-xs font-black uppercase tracking-wider text-[#C65378]">
                   <HelpCircle className="w-4 h-4 text-[#C65378]" />
-                  <span>FREQUENTLY ASKED QUESTIONS</span>
+                  <span>OFTEN ASKED QUESTIONS</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
                   12. Frequently Asked Questions: Will Drafting in Meerut
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Authoritative answers to common legal questions regarding Will drafting and asset filing in Meerut:
+                  Trusted answers to common legal questions about Will drafting and property registration in Meerut:
                 </p>
               </div>
 
@@ -1735,7 +1735,7 @@ export default function MeerutLocationClient({ faqs }: Props) {
                   13. Legal Citations &amp; Uttar Pradesh Legal Portals
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Our drafting protocols comply strictly with codified Indian statutes and Uttar Pradesh state filing systems:
+                  Our drafting steps comply strictly with codified Indian statutes and Uttar Pradesh state registration systems:
                 </p>
               </div>
 
@@ -1745,16 +1745,16 @@ export default function MeerutLocationClient({ faqs }: Props) {
                     Indian Succession Act 1925
                   </span>
                   <p className="text-xs text-slate-600">
-                    Sections 59, 61, 63, and Section 213 (Non-Presidency Town Probate Exemption in UP).
+                    Sections 59, 61, and 63. Section 213, the old probate rule, was removed in December 2025.
                   </p>
                 </div>
 
                 <div className="bg-white rounded-2xl border border-slate-200/80 p-5 space-y-1.5 shadow-xs">
                   <span className="font-bold text-xs text-slate-900 block">
-                    Filing Act 1908
+                    Registration Act 1908
                   </span>
                   <p className="text-xs text-slate-600">
-                    Section 18(e) (A Choice Filing) and Section 31 (Special Commission Home Visit).
+                    Section 18(e) (Optional Registration) and Section 31 (Special Commission Home Visit).
                   </p>
                 </div>
 
@@ -1763,7 +1763,7 @@ export default function MeerutLocationClient({ faqs }: Props) {
                     UP Revenue Code 2006
                   </span>
                   <p className="text-xs text-slate-600">
-                    Section 108 (Estate and Will Bequest of Farm Farmland in UP).
+                    Section 108 (Succession and Will Bequest of Farm Farmland in UP).
                   </p>
                 </div>
 
@@ -1781,7 +1781,7 @@ export default function MeerutLocationClient({ faqs }: Props) {
             {/* BOTTOM CONVERSION CTA BANNER */}
             <section className="rounded-3xl bg-gradient-to-br from-[#172228] to-[#212F35] text-white p-8 sm:p-12 text-center space-y-5 shadow-xl">
               <h3 className="text-2xl sm:text-3xl md:text-4xl font-extrabold text-white">
-                Protect Your Meerut Assets &amp; Family Legacy
+                Protect Your Meerut Properties &amp; Family Legacy
               </h3>
               <p className="text-sm sm:text-base text-slate-200 max-w-2xl mx-auto leading-relaxed">
                 Do not leave your hard-earned Meerut plots, business units, or farm lands to contentious fights. Draft a legally binding Will online today or consult our senior Allahabad High Court lawyers.
@@ -1798,7 +1798,7 @@ export default function MeerutLocationClient({ faqs }: Props) {
                   href="/contact"
                   className="w-full sm:w-auto px-6 py-3.5 rounded-full bg-white/10 text-white font-bold text-sm sm:text-base hover:bg-white/20 transition-all border border-white/20"
                 >
-                  Book Lawyer Talk
+                  Book Lawyer Consult
                 </a>
               </div>
             </section>
@@ -1844,7 +1844,7 @@ export default function MeerutLocationClient({ faqs }: Props) {
           >
             <div className="flex items-center justify-between pb-3 border-b border-slate-200">
               <span className="font-bold text-sm text-slate-900">
-                Visual Blueprint: Meerut Will Drafting &amp; Asset Estate Framework
+                Visual Blueprint: Meerut Will Drafting &amp; Property Succession Framework
               </span>
               <button
                 onClick={() => setShowHighResModal(false)}
@@ -1863,7 +1863,7 @@ export default function MeerutLocationClient({ faqs }: Props) {
               />
             </div>
             <div className="pt-3 flex items-center justify-between text-xs text-slate-500">
-              <span>Meerut SRO Filed &amp; MDA Name Change Compliant</span>
+              <span>Meerut SRO Registered &amp; MDA Mutation Compliant</span>
               <a
                 href="/start"
                 onClick={(e) => {

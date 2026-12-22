@@ -2,6 +2,7 @@
 
 import React, { useEffect, useState, useCallback } from "react";
 import Link from "next/link";
+import { displayPhone } from "@/lib/authValidation";
 
 interface OverviewStats {
   totalAccounts: number;
@@ -381,7 +382,7 @@ export default function AuthorityOverviewPage() {
                         <div style={{ fontWeight: 600, color: "#172228" }}>{d.name}</div>
                         <div style={{ fontSize: "0.72rem", color: "#55636D" }}>
                           {d.email || (d.sessionId ? `Session: ${d.sessionId.slice(0, 14)}…` : "No email")}
-                          {d.phone ? ` • +91 ${d.phone}` : ""}
+                          {d.phone ? ` • ${displayPhone(d.phone)}` : ""}
                         </div>
                       </td>
 
@@ -493,7 +494,7 @@ export default function AuthorityOverviewPage() {
                     <td style={{ padding: "0.6rem 0.35rem" }}>
                       <div style={{ fontWeight: 600, color: "#172228" }}>{u.name}</div>
                       <div style={{ fontSize: "0.72rem", color: "#55636D" }}>
-                        {u.email || (u.phone ? `+91 ${u.phone}` : "-")}
+                        {u.email || (u.phone ? displayPhone(u.phone) : "-")}
                       </div>
                     </td>
                     <td style={{ padding: "0.6rem 0.35rem", fontSize: "0.75rem", color: "#49585F" }}>

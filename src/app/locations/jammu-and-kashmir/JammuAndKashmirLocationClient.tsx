@@ -120,7 +120,7 @@ const INITIAL_CHECKLIST = [
   {
     id: "item-1",
     label: "Two Printed Copies of the Will Paper",
-    detail: "Printed on standard white A4 sheets. Under Central Filing Act rules, non-judicial stamp paper is not required.",
+    detail: "Printed on standard white A4 sheets. Under Central Registration Act rules, non-judicial stamp paper is not required.",
     checked: true,
   },
   {
@@ -132,25 +132,25 @@ const INITIAL_CHECKLIST = [
   {
     id: "item-3",
     label: "Two Independent Adult Witnesses with Aadhaar",
-    detail: "Must carry original photo IDs and must not be heirs receiving any asset or legacy under the Will.",
+    detail: "Must carry original photo IDs and must not be beneficiaries receiving any asset or legacy under the Will.",
     checked: true,
   },
   {
     id: "item-4",
-    label: "Doctor Sound Mind Note (MBBS / MD)",
+    label: "Doctor Mental Fitness Certificate (MBBS / MD)",
     detail: "Strongly recommended for senior citizens aged 60+. Certifies Will mental capacity, soundness, and lucidity.",
     checked: false,
   },
   {
     id: "item-5",
     label: "NGDRS J&K Appointment Slip & e-Challan",
-    detail: "Official slot booking receipt downloaded from the ngdrs.jk.gov.in portal alongside the legal filing fee challan.",
+    detail: "Official slot booking receipt downloaded from the ngdrs.jk.gov.in portal alongside the legal registration fee challan.",
     checked: false,
   },
   {
     id: "item-6",
-    label: "City Asset Tax / Ownership Deeds",
-    detail: "Copies of Srinagar City City Board (SMC) or Jammu City City Board (JMC) assessment papers and title deeds.",
+    label: "City Property Tax / Ownership Deeds",
+    detail: "Copies of Srinagar Municipal Corporation (SMC) or Jammu Municipal Corporation (JMC) assessment papers and title deeds.",
     checked: false,
   },
   {
@@ -249,11 +249,11 @@ export default function JammuAndKashmirLocationClient({ faqs }: Props) {
 
               {/* Strictly 1 H1 Tag: Length 60 characters (Within 30-65 chars limit) */}
               <h1 className="text-3xl sm:text-4xl md:text-5xl font-extrabold tracking-tight leading-tight text-white drop-shadow-xs">
-                Will Drafting Services in Jammu and Kashmir: Estate Guide
+                Will Drafting Services in Jammu and Kashmir: Succession Guide
               </h1>
 
               <p className="text-base sm:text-lg text-slate-200 leading-relaxed font-normal max-w-2xl">
-                Draft a legally sound Will for your home freeholds in Srinagar and Jammu, Dal Lake shop hotels and houseboats, apple orchards in Sopore, and financial portfolios. Get senior lawyer drafting, NGDRS J&amp;K portal booking, and Section 31 doorstep signing.
+                Draft a legally sound Will for your home freeholds in Srinagar and Jammu, Dal Lake commercial hotels and houseboats, apple orchards in Sopore, and financial portfolios. Get senior lawyer drafting, NGDRS J&amp;K portal booking, and Section 31 doorstep signing.
               </p>
 
               <div className="pt-2 flex flex-col sm:flex-row items-stretch sm:items-center gap-4">
@@ -309,7 +309,7 @@ export default function JammuAndKashmirLocationClient({ faqs }: Props) {
               <div className="mt-3 flex items-center justify-between px-2 text-xs text-slate-300">
                 <span className="flex items-center gap-1.5 font-medium text-slate-300">
                   <Sparkles className="w-3.5 h-3.5 text-[#C65378]" />
-                  J&amp;K Estate &amp; Orchard Estate Blueprint
+                  J&amp;K Estate &amp; Orchard Succession Blueprint
                 </span>
                 <button
                   onClick={() => setShowHighResModal(true)}
@@ -354,10 +354,10 @@ export default function JammuAndKashmirLocationClient({ faqs }: Props) {
             {/* Stat 3 */}
             <div className="bg-white/70 sm:bg-transparent rounded-xl sm:rounded-none p-2.5 sm:p-3 border border-[#172228]/10 sm:border-0 md:border-l md:border-[#172228]/10 flex flex-col items-center justify-center">
               <span className="block text-sm min-[390px]:text-base sm:text-xl lg:text-2xl font-extrabold text-[#172228] tracking-tight leading-tight whitespace-nowrap">
-                A Choice Probate
+                Optional Probate
               </span>
               <span className="text-[9px] min-[390px]:text-[10px] sm:text-xs font-bold uppercase tracking-wider text-[#55636D] mt-1 leading-tight">
-                Section 213 ISA Exemption
+                Probate Now Optional
               </span>
             </div>
 
@@ -495,26 +495,26 @@ export default function JammuAndKashmirLocationClient({ faqs }: Props) {
                   <span>JAMMU &amp; KASHMIR ESTATE SUCCESSION BRIEF</span>
                 </div>
                 <h2 className="text-xl md:text-2xl font-extrabold text-slate-900 tracking-tight leading-snug mb-6">
-                  Key Highlights: Will Making &amp; Estate in Jammu &amp; Kashmir
+                  Key Highlights: Will Making &amp; Succession in Jammu &amp; Kashmir
                 </h2>
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                   <div className="p-4 rounded-2xl bg-slate-50/70 border border-slate-100 space-y-1.5">
                     <div className="flex items-center gap-2 font-bold text-sm text-slate-900">
                       <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0" />
-                      <span>A Choice Filing</span>
+                      <span>Optional Registration</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Will filing is a choice under Section 18(e) of the Filing Act, 1908. An plain Will signed before two witnesses is valid, but official Book III filing via NGDRS J&amp;K gives unmatched authenticity against fights.
+                      Will registration is optional under Section 18(e) of the Registration Act, 1908. An unregistered Will signed before two witnesses is valid, but official Book III registration via NGDRS J&amp;K gives unmatched authenticity against fights.
                     </p>
                   </div>
 
                   <div className="p-4 rounded-2xl bg-slate-50/70 border border-slate-100 space-y-1.5">
                     <div className="flex items-center gap-2 font-bold text-sm text-slate-900">
                       <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0" />
-                      <span>Probate Non-Needed</span>
+                      <span>Probate Non-Compulsory</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Jammu and Kashmir lies outside historical presidency towns. Under Section 213 of the Indian Succession Act, court probate is non-needed, allowing direct title transfer and city name change with a filed Will.
+                      Court probate is non-compulsory, allowing direct title transfer and city mutation with a registered Will.
                     </p>
                   </div>
 
@@ -524,17 +524,17 @@ export default function JammuAndKashmirLocationClient({ faqs }: Props) {
                       <span>Central Acts Applicable</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Post the Jammu and Kashmir Reorganisation Act, 2019, central legal frameworks including the Indian Succession Act, 1925 and the Filing Act, 1908 apply uniformly across all 20 districts of the Union Territory.
+                      Post the Jammu and Kashmir Reorganisation Act, 2019, central legal frameworks including the Indian Succession Act, 1925 and the Registration Act, 1908 apply uniformly across all 20 districts of the Union Territory.
                     </p>
                   </div>
 
                   <div className="p-4 rounded-2xl bg-slate-50/70 border border-slate-100 space-y-1.5">
                     <div className="flex items-center gap-2 font-bold text-sm text-slate-900">
                       <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0" />
-                      <span>SMC, JMC &amp; Orchard Name Change</span>
+                      <span>SMC, JMC &amp; Orchard Mutation</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      A filed Will expedites name change with city corporations in Srinagar and Jammu, and streamlines land revenue name change (Intiqal) for apple and walnut orchards before the Tehsildar.
+                      A registered Will expedites mutation with city corporations in Srinagar and Jammu, and streamlines land revenue mutation (Intiqal) for apple and walnut orchards before the Tehsildar.
                     </p>
                   </div>
                 </div>
@@ -552,7 +552,7 @@ export default function JammuAndKashmirLocationClient({ faqs }: Props) {
                   1. Will Drafting &amp; Legal Framework in Jammu &amp; Kashmir
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Estate planning and Will estate across Jammu and Kashmir are governed by the <strong>Indian Succession Act, 1925</strong>, the <strong>Filing Act, 1908</strong>, and the <strong>Jammu and Kashmir Reorganisation Act, 2019</strong>. Any single of sound mind can legally bequeath self-acquired home real estate, shop hotels, farm orchards, and financial investments.
+                  Estate planning and testamentary succession across Jammu and Kashmir are governed by the <strong>Indian Succession Act, 1925</strong>, the <strong>Registration Act, 1908</strong>, and the <strong>Jammu and Kashmir Reorganisation Act, 2019</strong>. Any individual of sound mind can legally bequeath self-acquired home real estate, commercial hotels, farm orchards, and financial investments.
                 </p>
               </div>
 
@@ -563,7 +563,7 @@ export default function JammuAndKashmirLocationClient({ faqs }: Props) {
                   </div>
                   <h3 className="font-bold text-base text-slate-900">Indian Succession Act 1925</h3>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    Following the 2019 Reorganisation Act, the Indian Succession Act 1925 governs Will for Hindus, Sikhs, Buddhists, Jains, and Christians across J&amp;K, making sure complete Will freedom over self-acquired assets.
+                    Following the 2019 Reorganisation Act, the Indian Succession Act 1925 governs Will for Hindus, Sikhs, Buddhists, Jains, and Christians across J&amp;K, ensuring complete Will freedom over self-acquired assets.
                   </p>
                 </div>
 
@@ -583,7 +583,7 @@ export default function JammuAndKashmirLocationClient({ faqs }: Props) {
                   </div>
                   <h3 className="font-bold text-base text-slate-900">J&amp;K Land Revenue Laws</h3>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    Under the Jammu &amp; Kashmir Land Revenue Act, Samvat 1996 and Agrarian Reforms regulations, name change (Intiqal) of apple orchards, walnut groves, and farm farmlands requires filed Will papers for smooth revenue entry.
+                    Under the Jammu &amp; Kashmir Land Revenue Act, Samvat 1996 and Agrarian Reforms regulations, mutation (Intiqal) of apple orchards, walnut groves, and farmlands requires registered Will papers for smooth revenue entry.
                   </p>
                 </div>
               </div>
@@ -597,10 +597,10 @@ export default function JammuAndKashmirLocationClient({ faqs }: Props) {
                   <span>REGISTRATION ADVISORY</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  2. Is Will Filing Needed in Jammu &amp; Kashmir?
+                  2. Is Will Registration Mandatory in Jammu &amp; Kashmir?
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Under Section 18(e) of the Filing Act, 1908, the filing of a Will is legally a choice throughout Jammu and Kashmir. An plain Will signed on plain white paper before two independent witnesses is recognized by courts. However, official filing through NGDRS J&amp;K provides crucial legal safeguards.
+                  Under Section 18(e) of the Registration Act, 1908, the registration of a Will is legally optional throughout Jammu and Kashmir. An unregistered Will signed on plain white paper before two independent witnesses is recognized by courts. However, official registration through NGDRS J&amp;K provides crucial legal safeguards.
                 </p>
               </div>
 
@@ -609,8 +609,8 @@ export default function JammuAndKashmirLocationClient({ faqs }: Props) {
                   <thead>
                     <tr className="bg-slate-100/80 border-b border-slate-200 text-slate-800">
                       <th className="p-3.5 sm:p-4 font-extrabold">Evaluation Factor</th>
-                      <th className="p-3.5 sm:p-4 font-extrabold text-amber-900 bg-amber-50/50">Plain Will in J&amp;K</th>
-                      <th className="p-3.5 sm:p-4 font-extrabold text-emerald-900 bg-emerald-50/50">Filed Will (Book III SRO)</th>
+                      <th className="p-3.5 sm:p-4 font-extrabold text-amber-900 bg-amber-50/50">Unregistered Will in J&amp;K</th>
+                      <th className="p-3.5 sm:p-4 font-extrabold text-emerald-900 bg-emerald-50/50">Registered Will (Book III SRO)</th>
                     </tr>
                   </thead>
                   <tbody className="divide-y divide-slate-100 text-slate-700">
@@ -620,12 +620,12 @@ export default function JammuAndKashmirLocationClient({ faqs }: Props) {
                       <td className="p-3.5 sm:p-4 bg-emerald-50/20 font-semibold text-emerald-800">Presumed authentic under Section 114 BSA</td>
                     </tr>
                     <tr>
-                      <td className="p-3.5 sm:p-4 font-semibold text-slate-900">SMC &amp; JMC Name Change</td>
+                      <td className="p-3.5 sm:p-4 font-semibold text-slate-900">SMC &amp; JMC Mutation</td>
                       <td className="p-3.5 sm:p-4 bg-amber-50/20">Requires indemnity bonds &amp; family NOCs</td>
-                      <td className="p-3.5 sm:p-4 bg-emerald-50/20 font-semibold text-emerald-800">Direct name change on asset tax registers</td>
+                      <td className="p-3.5 sm:p-4 bg-emerald-50/20 font-semibold text-emerald-800">Direct mutation on property tax registers</td>
                     </tr>
                     <tr>
-                      <td className="p-3.5 sm:p-4 font-semibold text-slate-900">Revenue Name Change (Intiqal)</td>
+                      <td className="p-3.5 sm:p-4 font-semibold text-slate-900">Revenue Mutation (Intiqal)</td>
                       <td className="p-3.5 sm:p-4 bg-amber-50/20">High risk of objection by disinherited heirs</td>
                       <td className="p-3.5 sm:p-4 bg-emerald-50/20 font-semibold text-emerald-800">Smooth Patwari &amp; Tehsildar check</td>
                     </tr>
@@ -635,8 +635,8 @@ export default function JammuAndKashmirLocationClient({ faqs }: Props) {
                       <td className="p-3.5 sm:p-4 bg-emerald-50/20 font-semibold text-emerald-800">Permanent archival in government Book III custody</td>
                     </tr>
                     <tr>
-                      <td className="p-3.5 sm:p-4 font-semibold text-slate-900">Bank &amp; Demat Transfer</td>
-                      <td className="p-3.5 sm:p-4 bg-amber-50/20">Banks may demand estate papers</td>
+                      <td className="p-3.5 sm:p-4 font-semibold text-slate-900">Bank &amp; Demat Transmission</td>
+                      <td className="p-3.5 sm:p-4 bg-amber-50/20">Banks may demand succession certificates</td>
                       <td className="p-3.5 sm:p-4 bg-emerald-50/20 font-semibold text-emerald-800">Fast-track asset release by J&amp;K Bank, SBI, PNB</td>
                     </tr>
                   </tbody>
@@ -652,10 +652,10 @@ export default function JammuAndKashmirLocationClient({ faqs }: Props) {
                   <span>JUDICIAL PRECEDENTS</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  3. J&amp;K Probate Law: High Court Exemption &amp; Estate Rules
+                  3. J&amp;K Probate Law: High Court Exemption &amp; Succession Rules
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Under Section 213 read with Section 57 of the Indian Succession Act, 1925, getting court probate is needed only for Wills signed within or concerning land and flats located in the historical presidency towns of Mumbai, Kolkata, and Chennai. The <strong>High Court of Jammu &amp; Kashmir and Ladakh</strong> has affirmed that probate is strictly non-needed in J&amp;K.
+                  Probate is no longer mandatory anywhere in India. The Repealing and Amending Act, 2025 removed Section 213, the old rule for Mumbai, Kolkata, and Chennai. The <strong>High Court of Jammu &amp; Kashmir and Ladakh</strong> has affirmed that probate is strictly non-compulsory in J&amp;K.
                 </p>
               </div>
 
@@ -664,10 +664,10 @@ export default function JammuAndKashmirLocationClient({ faqs }: Props) {
                   <ShieldCheck className="w-5 h-5 text-emerald-600 shrink-0 mt-0.5" />
                   <div className="space-y-1">
                     <h3 className="font-bold text-slate-900 text-sm sm:text-base">
-                      No Needed Probate for J&amp;K Assets
+                      No Compulsory Probate for J&amp;K Properties
                     </h3>
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Neither the Srinagar City City Board, Jammu City City Board, nor local revenue Tehsildars can insist on probate before substituting names of heirs under a validly signed and filed Will.
+                      Neither the Srinagar Municipal Corporation, Jammu Municipal Corporation, nor local revenue Tehsildars can insist on probate before substituting names of beneficiaries under a validly signed and registered Will.
                     </p>
                   </div>
                 </div>
@@ -679,7 +679,7 @@ export default function JammuAndKashmirLocationClient({ faqs }: Props) {
                       When Is Voluntary Probate Beneficial?
                     </h3>
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      While not needed, Will makers bequeathing high-value shop assets along Boulevard Road, large plant units in SIDCO estates, or estates with estranged legal heirs may opt for voluntary probate to get a strong court decree binding the entire world.
+                      While not mandatory, Will makers bequeathing high-value commercial properties along Boulevard Road, large industrial units in SIDCO estates, or estates with estranged legal heirs may opt for voluntary probate to get a strong court decree binding the entire world.
                     </p>
                   </div>
                 </div>
@@ -694,10 +694,10 @@ export default function JammuAndKashmirLocationClient({ faqs }: Props) {
                   <span>REGISTRATION HUBS</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  4. J&amp;K SRO Offices: NGDRS Filing Directory
+                  4. J&amp;K SRO Offices: NGDRS Registration Directory
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Will filing across the Union Territory of Jammu and Kashmir is conducted through the National Generic Paper Filing System (NGDRS J&amp;K). Explore key SRO Offices serving both Kashmir and Jammu divisions:
+                  Will registration across the Union Territory of Jammu and Kashmir is conducted through the National Generic Paper Registration System (NGDRS J&amp;K). Explore key SRO Offices serving both Kashmir and Jammu divisions:
                 </p>
               </div>
 
@@ -782,7 +782,7 @@ export default function JammuAndKashmirLocationClient({ faqs }: Props) {
                   5. Regional Cities: Will Drafting Across Jammu &amp; Kashmir
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Estate assets in Jammu and Kashmir encompass urban freeholds in Srinagar and Jammu, shop hotels and Dal Lake houseboats, world-famous apple orchards in Sopore and Shopian, saffron fields in Pampore, and plant units in Bari Brahmana and Rangreth. Our legal team provides customized drafting and NGDRS J&amp;K coordination across all regional cities:
+                  Estate assets in Jammu and Kashmir encompass urban freeholds in Srinagar and Jammu, commercial hotels and Dal Lake houseboats, world-famous apple orchards in Sopore and Shopian, saffron fields in Pampore, and industrial units in Bari Brahmana and Rangreth. Our legal team provides customized drafting and NGDRS J&amp;K coordination across all regional cities:
                 </p>
               </div>
 
@@ -813,7 +813,7 @@ export default function JammuAndKashmirLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Specialized <strong>Will drafting services in Srinagar</strong> for freehold bungalows, heritage residences in Rajbagh, shop showrooms along Residency Road, and houseboats on Dal Lake. Formulates clear estate shares, executor appointments, and smooth Srinagar City City Board (SMC) name change.
+                      Specialized <strong>Will drafting services in Srinagar</strong> for freehold bungalows, heritage residences in Rajbagh, commercial showrooms along Residency Road, and houseboats on Dal Lake. Formulates clear inheritance shares, executor appointments, and smooth Srinagar Municipal Corporation (SMC) mutation.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -867,7 +867,7 @@ export default function JammuAndKashmirLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Full <strong>Will drafting services in Jammu</strong> for home bungalows, shop spaces in Bahu Plaza, and Jammu Development Office (JDA) leaseholds. Protects equal estate rights, incorporates bank locker nominations, and accelerates JMC asset tax substitution.
+                      Full <strong>Will drafting services in Jammu</strong> for bungalows, commercial spaces in Bahu Plaza, and Jammu Development Authority (JDA) leaseholds. Protects equal inheritance rights, incorporates bank locker nominations, and accelerates JMC property tax substitution.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -882,7 +882,7 @@ export default function JammuAndKashmirLocationClient({ faqs }: Props) {
                   </div>
 
                   <div className="pt-4 mt-4 border-t border-slate-100 flex items-center justify-between">
-                    <span className="text-xs font-bold text-slate-500">Home &amp; Shop</span>
+                    <span className="text-xs font-bold text-slate-500">Home &amp; Commercial</span>
                     <Link
                       href="/start"
                       onClick={handleStartDraft}
@@ -921,7 +921,7 @@ export default function JammuAndKashmirLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Expert <strong>Will drafting services in Anantnag</strong> for shop establishments, apple orchards, and family home homes. Provides legally checked parcel descriptions under the J&amp;K Land Revenue Act, making sure clear revenue name change (Intiqal) before the Tehsildar.
+                      Expert <strong>Will drafting services in Anantnag</strong> for commercial establishments, apple orchards, and ancestral homes. Provides legally checked parcel descriptions under the J&amp;K Land Revenue Act, ensuring clear revenue mutation (Intiqal) before the Tehsildar.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -975,7 +975,7 @@ export default function JammuAndKashmirLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Trusted <strong>Will drafting services in Baramulla and Sopore</strong> for major fruit orchardists, cold storage operators, and shop trade entities. Formulates estate plans that maintain business continuity and prevent land split fights among multiple generations.
+                      Trusted <strong>Will drafting services in Baramulla and Sopore</strong> for major fruit orchardists, cold storage operators, and commercial trade entities. Formulates succession plans that maintain business continuity and prevent land partition disputes among multiple generations.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -984,7 +984,7 @@ export default function JammuAndKashmirLocationClient({ faqs }: Props) {
                         <span>SRO Hub: Tehsil Office Complex, Baramulla</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Horticultural asset scheduling, business partnership estate, and NGDRS J&amp;K filing support.
+                        Horticultural asset scheduling, business partnership succession, and NGDRS J&amp;K registration support.
                       </p>
                     </div>
                   </div>
@@ -1009,7 +1009,7 @@ export default function JammuAndKashmirLocationClient({ faqs }: Props) {
                     <div className="flex items-center justify-between gap-2">
                       <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-rose-50 text-[#C65378] border border-rose-100">
                         <MapPin className="w-3.5 h-3.5" />
-                        Foothills Shop Belt
+                        Foothills Commercial Belt
                       </span>
                       <span className="text-[11px] font-semibold text-slate-500 bg-slate-100 px-2.5 py-1 rounded-lg">
                         SRO Udhampur
@@ -1029,7 +1029,7 @@ export default function JammuAndKashmirLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Professional <strong>Will drafting services in Udhampur and Katra</strong> for shop hotels, guesthouses catering to Vaishno Devi pilgrims, and highway roadside shop assets. Protects business continuity and secures family wealth split.
+                      Professional <strong>Will drafting services in Udhampur and Katra</strong> for commercial hotels, guesthouses catering to Vaishno Devi pilgrims, and highway roadside commercial assets. Protects business continuity and secures family wealth split.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1044,7 +1044,7 @@ export default function JammuAndKashmirLocationClient({ faqs }: Props) {
                   </div>
 
                   <div className="pt-4 mt-4 border-t border-slate-100 flex items-center justify-between">
-                    <span className="text-xs font-bold text-slate-500">Hotels &amp; Shop</span>
+                    <span className="text-xs font-bold text-slate-500">Hotels &amp; Commercial</span>
                     <Link
                       href="/start"
                       onClick={handleStartDraft}
@@ -1063,7 +1063,7 @@ export default function JammuAndKashmirLocationClient({ faqs }: Props) {
                     <div className="flex items-center justify-between gap-2">
                       <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-rose-50 text-[#C65378] border border-rose-100">
                         <MapPin className="w-3.5 h-3.5" />
-                        Plant Gateway Corridor
+                        Industrial Gateway Corridor
                       </span>
                       <span className="text-[11px] font-semibold text-slate-500 bg-slate-100 px-2.5 py-1 rounded-lg">
                         SRO Kathua &amp; Samba
@@ -1076,14 +1076,14 @@ export default function JammuAndKashmirLocationClient({ faqs }: Props) {
 
                     <div className="flex flex-wrap gap-1.5 text-[11px] text-slate-600">
                       <span className="px-2 py-0.5 rounded-md bg-slate-100 font-medium">Bari Brahmana</span>
-                      <span className="px-2 py-0.5 rounded-md bg-slate-100 font-medium">Samba Plant Area</span>
+                      <span className="px-2 py-0.5 rounded-md bg-slate-100 font-medium">Samba Industrial Area</span>
                       <span className="px-2 py-0.5 rounded-md bg-slate-100 font-medium">Kathua Town</span>
                       <span className="px-2 py-0.5 rounded-md bg-slate-100 font-medium">Govindsar</span>
                       <span className="px-2 py-0.5 rounded-md bg-slate-100 font-medium">Vijaypur</span>
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Strategic <strong>Will drafting services in Kathua and Samba</strong> for SICOP and SIDCO plant leaseholds, factory units, farm lands, and home assets. Ensures uninterrupted factory operations and clear share allocations.
+                      Strategic <strong>Will drafting services in Kathua and Samba</strong> for SICOP and SIDCO industrial leaseholds, factory units, farm lands, and home properties. Ensures uninterrupted factory operations and clear share allocations.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1092,13 +1092,13 @@ export default function JammuAndKashmirLocationClient({ faqs }: Props) {
                         <span>SRO Hub: DC Office Complexes, Kathua &amp; Samba</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Plant lease transfer clauses, manufacturing asset planning, and SRO accompaniment.
+                        Industrial lease transfer clauses, manufacturing asset planning, and SRO accompaniment.
                       </p>
                     </div>
                   </div>
 
                   <div className="pt-4 mt-4 border-t border-slate-100 flex items-center justify-between">
-                    <span className="text-xs font-bold text-slate-500">Plant &amp; Manufacturing</span>
+                    <span className="text-xs font-bold text-slate-500">Industrial &amp; Manufacturing</span>
                     <Link
                       href="/start"
                       onClick={handleStartDraft}
@@ -1137,7 +1137,7 @@ export default function JammuAndKashmirLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Specialized farm <strong>Will drafting in Pulwama and Shopian</strong> for protected saffron cultivation lands and high-density apple orchards. Ensures revenue split compliance under the J&amp;K Agrarian Reforms Act and preserves family legacy.
+                      Specialized farm <strong>Will drafting in Pulwama and Shopian</strong> for protected saffron cultivation lands and high-density apple orchards. Ensures revenue partition compliance under the J&amp;K Agrarian Reforms Act and preserves family legacy.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1146,7 +1146,7 @@ export default function JammuAndKashmirLocationClient({ faqs }: Props) {
                         <span>SRO Hub: Tehsil &amp; Mini Secretariat Complexes</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Saffron land estate clauses, orchard demarcation mapping, and NGDRS J&amp;K booking.
+                        Saffron land succession clauses, orchard demarcation mapping, and NGDRS J&amp;K booking.
                       </p>
                     </div>
                   </div>
@@ -1191,7 +1191,7 @@ export default function JammuAndKashmirLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Regional <strong>Will drafting in Rajouri and Poonch</strong> for town home houses, shop retail businesses, and terraced farmlands across the Pir Panjal range. Ensures airtight estate and prevents multi-party civil court fights.
+                      Regional <strong>Will drafting in Rajouri and Poonch</strong> for town houses, commercial retail businesses, and terraced farmlands across the Pir Panjal range. Ensures airtight succession and prevents multi-party civil court cases.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1229,7 +1229,7 @@ export default function JammuAndKashmirLocationClient({ faqs }: Props) {
                   <span>PROCEDURAL ROADMAP</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  6. Step-by-Step SOP: Drafting to NGDRS Filing in J&amp;K
+                  6. Step-by-Step SOP: Drafting to NGDRS Registration in J&amp;K
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
                   Signing an enforceable Will in Jammu and Kashmir follows five standardized procedural milestones from asset collation to Book III SRO biometric thumbprinting:
@@ -1247,7 +1247,7 @@ export default function JammuAndKashmirLocationClient({ faqs }: Props) {
                       Asset Mapping &amp; Executor Nomination
                     </h3>
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Compile a detailed schedule of all land and flats (Srinagar/Jammu houses, orchards, hotels) with survey and Khasra numbers, alongside cash wealth (J&amp;K Bank deposits, demat shares, gold). Nominate an executor of sound integrity to administer the estate.
+                      Compile a detailed schedule of all immovable properties (Srinagar/Jammu houses, orchards, hotels) with survey and Khasra numbers, alongside movable wealth (J&amp;K Bank deposits, demat shares, gold). Nominate an executor of sound integrity to administer the estate.
                     </p>
                   </div>
                 </div>
@@ -1262,7 +1262,7 @@ export default function JammuAndKashmirLocationClient({ faqs }: Props) {
                       Drafting Legal Clauses &amp; Doctor Certification
                     </h3>
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Draft customized legal clauses under the Indian Succession Act 1925 or Muslim Personal Law, including clear share allocations, survivorship clauses, and revocation of prior wills. Senior citizens should procure an MBBS doctor fitness paper certifying sound mind.
+                      Draft customized legal clauses under the Indian Succession Act 1925 or Muslim Personal Law, including clear share allocations, survivorship clauses, and revocation of prior wills. Senior citizens should procure an MBBS doctor fitness certificate certifying sound mind.
                     </p>
                   </div>
                 </div>
@@ -1292,7 +1292,7 @@ export default function JammuAndKashmirLocationClient({ faqs }: Props) {
                       NGDRS J&amp;K Data Entry &amp; Slot Reservation
                     </h3>
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Upload party details, draft paper, and witness identities onto the NGDRS J&amp;K portal (ngdrs.jk.gov.in). Generate the government e-Challan for the legal filing and scanning fee, and reserve a confirmed time slot at your designated SRO.
+                      Upload party details, draft paper, and witness identities onto the NGDRS J&amp;K portal (ngdrs.jk.gov.in). Generate the government e-Challan for the legal registration and scanning fee, and reserve a confirmed time slot at your designated SRO.
                     </p>
                   </div>
                 </div>
@@ -1307,7 +1307,7 @@ export default function JammuAndKashmirLocationClient({ faqs }: Props) {
                       Biometrics &amp; Book III Archival at SRO
                     </h3>
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Attend the SRO counter with both witnesses carrying original Aadhaar cards. Complete electronic fingerprinting and live web-camera photography. The SRO enters the Will into Book III government archives and issues the filed paper.
+                      Attend the SRO counter with both witnesses carrying original Aadhaar cards. Complete electronic fingerprinting and live web-camera photography. The SRO enters the Will into Book III government archives and issues the registered paper.
                     </p>
                   </div>
                 </div>
@@ -1322,10 +1322,10 @@ export default function JammuAndKashmirLocationClient({ faqs }: Props) {
                   <span>DOORSTEP REGISTRATION</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  7. Section 31 Doorstep SRO Filing for Senior Citizens
+                  7. Section 31 Doorstep SRO Registration for Senior Citizens
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Under Section 31 of the Filing Act, 1908, elderly, bedridden, or hospitalized Will makers residing across Jammu and Kashmir are legally entitled to request doorstep filing. An authorized SRO visits your private residence or healthcare facility.
+                  Under Section 31 of the Registration Act, 1908, elderly, bedridden, or hospitalized Will makers residing across Jammu and Kashmir are legally entitled to request doorstep registration. An authorized SRO visits your private residence or healthcare facility.
                 </p>
               </div>
 
@@ -1334,10 +1334,10 @@ export default function JammuAndKashmirLocationClient({ faqs }: Props) {
                   <div className="space-y-2">
                     <div className="text-[#C65378] font-bold text-xs uppercase tracking-wider flex items-center gap-1.5">
                       <Sparkles className="w-4 h-4" />
-                      <span>Step 1: Medical Paper</span>
+                      <span>Step 1: Medical Certificate</span>
                     </div>
                     <p className="text-slate-300 leading-relaxed">
-                      Obtain a medical paper from a filed MBBS/MD physician certifying that the Will maker is physically unable to travel to the SRO counter while affirming full Will mental lucidity.
+                      Obtain a medical certificate from a registered MBBS/MD physician certifying that the Will maker is physically unable to travel to the SRO counter while affirming full Will mental lucidity.
                     </p>
                   </div>
 
@@ -1347,7 +1347,7 @@ export default function JammuAndKashmirLocationClient({ faqs }: Props) {
                       <span>Step 2: SRO Home Petition</span>
                     </div>
                     <p className="text-slate-300 leading-relaxed">
-                      Submit an form under Section 31 to the relevant SRO in Srinagar, Jammu, or district headquarters, paying the prescribed official home visit conveyance fee.
+                      Submit an application under Section 31 to the relevant SRO in Srinagar, Jammu, or district headquarters, paying the prescribed official home visit conveyance fee.
                     </p>
                   </div>
 
@@ -1427,10 +1427,10 @@ export default function JammuAndKashmirLocationClient({ faqs }: Props) {
                   <span>ASSET CLASSIFICATION</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  9. J&amp;K Asset Types: Freeholds, Apple Orchards &amp; Hotels
+                  9. J&amp;K Property Types: Freeholds, Apple Orchards &amp; Hotels
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Jammu and Kashmir presents a diverse portfolio of asset classes. Here is how distinct asset holdings are bequeathed and legally transferred under an enforceable Will:
+                  Jammu and Kashmir presents a diverse portfolio of asset classes. Here is how distinct property holdings are bequeathed and legally transferred under an enforceable Will:
                 </p>
               </div>
 
@@ -1443,7 +1443,7 @@ export default function JammuAndKashmirLocationClient({ faqs }: Props) {
                     Home Freeholds &amp; Flats
                   </h3>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    Private bungalows, SDA plots, JDA colony houses, and home apartments. Upon presenting the filed Will, city corporations (SMC &amp; JMC) update asset tax records without requiring estate papers.
+                    Private bungalows, SDA plots, JDA colony houses, and apartments. Upon presenting the registered Will, city corporations (SMC &amp; JMC) update property tax records without requiring succession certificates.
                   </p>
                 </div>
 
@@ -1455,7 +1455,7 @@ export default function JammuAndKashmirLocationClient({ faqs }: Props) {
                     Apple &amp; Walnut Orchards
                   </h3>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    Farm orchards in Shopian, Sopore, Baramulla, and saffron tracts in Pampore. Bequests are recorded through revenue name change (Intiqal) by the Tehsildar under the J&amp;K Land Revenue Act, updating Jamabandi records.
+                    Farm orchards in Shopian, Sopore, Baramulla, and saffron tracts in Pampore. Bequests are recorded through revenue mutation (Intiqal) by the Tehsildar under the J&amp;K Land Revenue Act, updating Jamabandi records.
                   </p>
                 </div>
 
@@ -1467,7 +1467,7 @@ export default function JammuAndKashmirLocationClient({ faqs }: Props) {
                     Hotels, Houseboats &amp; SIDCO Plots
                   </h3>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    Hotels along Boulevard Road, Dal Lake filed houseboats, and plant leaseholds in SICOP/SIDCO complexes. Wills codify business share devolution and operational management continuity.
+                    Hotels along Boulevard Road, Dal Lake registered houseboats, and industrial leaseholds in SICOP/SIDCO complexes. Wills codify business share devolution and operational management continuity.
                   </p>
                 </div>
               </div>
@@ -1481,10 +1481,10 @@ export default function JammuAndKashmirLocationClient({ faqs }: Props) {
                   <span>GOVERNMENT STATUTORY LEVIES</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  10. Official NGDRS J&amp;K Filing Fees &amp; Stamp Duties
+                  10. Official NGDRS J&amp;K Registration Fees &amp; Stamp Duties
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  In Jammu and Kashmir, Will Wills are completely exempt from ad-valorem stamp duty based on asset market price check. Filing fees are charged at flat government rates:
+                  In Jammu and Kashmir, Wills are completely exempt from ad-valorem stamp duty based on property market valuation. Registration fees are charged at flat government rates:
                 </p>
               </div>
 
@@ -1500,7 +1500,7 @@ export default function JammuAndKashmirLocationClient({ faqs }: Props) {
 
                   <div className="p-4 rounded-2xl bg-slate-50 border border-slate-100">
                     <span className="text-[10px] font-bold uppercase tracking-wider text-slate-400 block mb-1">
-                      SRO Filing Fee
+                      SRO Registration Fee
                     </span>
                     <span className="text-2xl font-black text-[#172228] block">Flat Fee</span>
                     <span className="text-xs text-slate-600">Nominal legal fee via e-Challan</span>
@@ -1546,7 +1546,7 @@ export default function JammuAndKashmirLocationClient({ faqs }: Props) {
                       <h3 className="text-lg font-extrabold text-slate-900">Online Drafted Will</h3>
                     </div>
                     <div className="flex items-baseline gap-1">
-                      <span className="text-3xl font-black text-slate-900">₹1,990</span>
+                      <span className="text-3xl font-black text-slate-900">₹2,490</span>
                       <span className="text-xs text-slate-500">all inclusive</span>
                     </div>
                     <ul className="space-y-2.5 text-xs text-slate-600">
@@ -1560,7 +1560,7 @@ export default function JammuAndKashmirLocationClient({ faqs }: Props) {
                       </li>
                       <li className="flex items-center gap-2">
                         <Check className="w-4 h-4 text-emerald-600 shrink-0" />
-                        <span>Signing &amp; witness signing instructions</span>
+                        <span>Signing &amp; attestation instructions</span>
                       </li>
                       <li className="flex items-center gap-2">
                         <Check className="w-4 h-4 text-emerald-600 shrink-0" />
@@ -1602,11 +1602,11 @@ export default function JammuAndKashmirLocationClient({ faqs }: Props) {
                       </li>
                       <li className="flex items-center gap-2">
                         <Check className="w-4 h-4 text-emerald-600 shrink-0" />
-                        <span>Apple orchard, hotel &amp; business estate clauses</span>
+                        <span>Apple orchard, hotel &amp; business succession clauses</span>
                       </li>
                       <li className="flex items-center gap-2">
                         <Check className="w-4 h-4 text-emerald-600 shrink-0" />
-                        <span>Doctor mental fitness paper format</span>
+                        <span>Doctor mental fitness certificate format</span>
                       </li>
                       <li className="flex items-center gap-2">
                         <Check className="w-4 h-4 text-emerald-600 shrink-0" />
@@ -1620,7 +1620,7 @@ export default function JammuAndKashmirLocationClient({ faqs }: Props) {
                     onClick={handleStartDraft}
                     className="w-full py-3 rounded-full bg-[#C65378] text-white font-bold text-xs text-center hover:bg-[#a13c5d] transition-colors cursor-pointer shadow-md shadow-[#C65378]/25"
                   >
-                    Select Lawyer Talk
+                    Select Lawyer Consultation
                   </Link>
                 </div>
 
@@ -1631,7 +1631,7 @@ export default function JammuAndKashmirLocationClient({ faqs }: Props) {
                       <span className="text-xs font-bold uppercase tracking-wider text-slate-500">
                         End-to-End
                       </span>
-                      <h3 className="text-lg font-extrabold text-slate-900">SRO Filing Concierge</h3>
+                      <h3 className="text-lg font-extrabold text-slate-900">SRO Registration Concierge</h3>
                     </div>
                     <div className="flex items-baseline gap-1">
                       <span className="text-3xl font-black text-slate-900">₹9,990</span>
@@ -1652,7 +1652,7 @@ export default function JammuAndKashmirLocationClient({ faqs }: Props) {
                       </li>
                       <li className="flex items-center gap-2">
                         <Check className="w-4 h-4 text-emerald-600 shrink-0" />
-                        <span>Section 31 doorstep filing support</span>
+                        <span>Section 31 doorstep registration support</span>
                       </li>
                     </ul>
                   </div>
@@ -1679,7 +1679,7 @@ export default function JammuAndKashmirLocationClient({ faqs }: Props) {
                   12. Frequently Asked Questions: Will Drafting in J&amp;K
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Clear answers to key legal, filing, and estate queries concerning estate planning across Jammu and Kashmir:
+                  Clear answers to key legal, registration, and succession queries concerning estate planning across Jammu and Kashmir:
                 </p>
               </div>
 
@@ -1729,7 +1729,7 @@ export default function JammuAndKashmirLocationClient({ faqs }: Props) {
                   13. Legal Citations &amp; J&amp;K Legal Government Portals
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Key legislation and official government portals governing estate estate, asset records, and paper filing in Jammu and Kashmir:
+                  Key legislation and official government portals governing estate succession, property records, and paper registration in Jammu and Kashmir:
                 </p>
               </div>
 
@@ -1740,16 +1740,16 @@ export default function JammuAndKashmirLocationClient({ faqs }: Props) {
                       Indian Succession Act, 1925
                     </span>
                     <p className="text-slate-600">
-                      Sections 57, 59, 63, and 213 governing sound mind, witness signing by two witnesses, and non-needed probate outside historical presidency towns.
+                      Sections 57, 59, and 63 on sound mind and signing before two witnesses. Section 213, the old probate rule, was removed in December 2025.
                     </p>
                   </div>
 
                   <div className="p-3.5 rounded-xl bg-slate-50 border border-slate-100 space-y-1">
                     <span className="font-extrabold text-slate-900 block">
-                      Filing Act, 1908
+                      Registration Act, 1908
                     </span>
                     <p className="text-slate-600">
-                      Section 18(e) (a choice filing of wills), Section 31 (doorstep filing visits), and Section 32 (presentation before SRO).
+                      Section 18(e) (optional registration of wills), Section 31 (doorstep registration visits), and Section 32 (presentation before SRO).
                     </p>
                   </div>
 
@@ -1758,13 +1758,13 @@ export default function JammuAndKashmirLocationClient({ faqs }: Props) {
                       J&amp;K Reorganisation Act, 2019
                     </span>
                     <p className="text-slate-600">
-                      Act No. 34 of 2019 making Central Indian statutory frameworks and estate enactments applicable throughout Jammu &amp; Kashmir.
+                      Act No. 34 of 2019 making Central Indian statutory frameworks and succession enactments applicable throughout Jammu &amp; Kashmir.
                     </p>
                   </div>
 
                   <div className="p-3.5 rounded-xl bg-slate-50 border border-slate-100 space-y-1">
                     <span className="font-extrabold text-slate-900 block">
-                      NGDRS J&amp;K Filing Portal
+                      NGDRS J&amp;K Registration Portal
                     </span>
                     <p className="text-slate-600">
                       Official portal at ngdrs.jk.gov.in for online citizen paper data entry, e-challan treasury payment, and SRO appointment scheduling.
@@ -1783,7 +1783,7 @@ export default function JammuAndKashmirLocationClient({ faqs }: Props) {
                     Protect Your Jammu &amp; Kashmir Legacy Today
                   </h3>
                   <p className="text-xs sm:text-sm text-slate-300 leading-relaxed">
-                    Prevent bitter family estate conflicts and make sure effortless asset name change across Srinagar, Jammu, and regional districts. Draft your legally watertight Will online with senior lawyer vetting.
+                    Prevent bitter family inheritance conflicts and ensure effortless property mutation across Srinagar, Jammu, and regional districts. Draft your legally watertight Will online with senior lawyer vetting.
                   </p>
                 </div>
                 <div className="shrink-0 flex flex-col sm:flex-row items-center gap-3 w-full sm:w-auto">
@@ -1847,7 +1847,7 @@ export default function JammuAndKashmirLocationClient({ faqs }: Props) {
             </div>
             <div className="p-4 flex items-center justify-between text-xs text-white">
               <span className="font-bold">
-                Jammu &amp; Kashmir Legal Will Drafting &amp; Estate Blueprint
+                Jammu &amp; Kashmir Legal Will Drafting &amp; Succession Blueprint
               </span>
               <button
                 onClick={() => setShowHighResModal(false)}

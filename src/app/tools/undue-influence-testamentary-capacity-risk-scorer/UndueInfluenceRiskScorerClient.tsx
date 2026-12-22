@@ -348,7 +348,7 @@ export default function UndueInfluenceRiskScorerClient() {
           {/* Subtitle Paragraph */}
           <p className="text-sm sm:text-base md:text-lg text-white/90 leading-relaxed max-w-3xl mx-auto mb-8">
             Assess contested Will risks under Section 61 of the Indian Succession Act. Evaluate
-            fiduciary dominance, caregiver suspicion, cognitive illness, and court proof weight.
+            fiduciary dominance, caregiver suspicion, cognitive illness, and weight in court.
           </p>
 
           {/* Action CTAs in Hero */}
@@ -366,7 +366,7 @@ export default function UndueInfluenceRiskScorerClient() {
               className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-full bg-white text-[#172228] hover:bg-slate-100 font-extrabold text-sm sm:text-base transition-transform hover:-translate-y-0.5 shadow-md"
             >
               <Sparkles className="w-4 h-4 text-[#C65378]" />
-              <span>Draft Fight-Proof Will</span>
+              <span>Draft Dispute-Proof Will</span>
             </button>
           </div>
         </div>
@@ -1069,7 +1069,7 @@ export default function UndueInfluenceRiskScorerClient() {
                     className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3 rounded-xl bg-white/10 hover:bg-white/20 text-white font-bold text-xs sm:text-sm border border-white/20 transition-all"
                   >
                     <Sparkles className="w-4 h-4 text-[#C65378]" />
-                    <span>Draft Fight-Proof Will</span>
+                    <span>Draft Dispute-Proof Will</span>
                   </button>
                 </div>
               </div>
@@ -1690,7 +1690,7 @@ export default function UndueInfluenceRiskScorerClient() {
                 <span>PREVENT FUTURE CONTESTS</span>
               </div>
               <h4 className="text-sm font-bold text-slate-900">
-                Draft a Fight-Proof, Legally Water-Tight Will
+                Draft a Dispute-Proof, Legally Water-Tight Will
               </h4>
               <p className="text-xs text-slate-600 leading-relaxed">
                 Our guided online Will drafting platform includes medical attestation protocols, Section 30

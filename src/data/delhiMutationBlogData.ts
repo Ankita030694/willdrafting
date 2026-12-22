@@ -18,7 +18,7 @@ export const DELHI_MUTATION_DESCRIPTION =
 
 export const DELHI_MUTATION_SHORT_VERSION = [
   "Delhi has three main land bodies: MCD for tax mutation, DDA for flats and plots, and L&DO for central leases.",
-  "Under Section 213(2) of the Indian Succession Act, court probate of a Will is NOT required in Delhi.",
+  "Court probate of a Will is NOT required in Delhi. Since December 2025, it is optional across India.",
   "Without a Will, legal heirs must apply for a Surviving Member Certificate (SMC) online on edistrict.delhigovt.nic.in.",
   "An SMC is issued by the Revenue SDM or Tehsildar in 14 to 21 days and confirms surviving Class I heirs.",
   "MCD property tax e-Mutation updates taxpayer records. It does not decide or transfer property ownership title.",
@@ -38,7 +38,7 @@ export const DELHI_MUTATION_ACTION_STEPS = [
 export const DELHI_MUTATION_FAQS = [
   {
     question: "Is probate of a Will mandatory for property mutation in Delhi?",
-    answer: "No. Under Section 213(2) of the Indian Succession Act, 1925, court probate is not mandatory in Delhi. Both MCD and DDA accept registered Wills with an affidavit and indemnity bond when heirs do not dispute the Will."
+    answer: "No. Court probate is not mandatory in Delhi. Since December 2025, it is optional across India. Both MCD and DDA accept registered Wills with an affidavit and indemnity bond when heirs do not dispute the Will."
   },
   {
     question: "What is the difference between an SMC and a Succession Certificate in Delhi?",
@@ -101,7 +101,7 @@ export const DELHI_MUTATION_REFERENCES = [
     url: "https://edistrict.delhigovt.nic.in"
   },
   {
-    title: "Indian Succession Act, 1925 - Section 213 (Territorial Exemption for Delhi and North India)",
+    title: "Repealing and Amending Act, 2025 - Removal of Section 213, Indian Succession Act, 1925",
     url: "https://legislative.gov.in/"
   }
 ];
@@ -114,7 +114,7 @@ export const DELHI_MUTATION_CONTENT_HTML = `
     <div class="text-base font-bold text-[#172228] uppercase tracking-wider mb-3">Key Legal Takeaways: Delhi Property Mutation &amp; SMC</div>
     <ul class="space-y-2 text-sm text-[#374151]">
       <li><strong>Three Land Bodies:</strong> Delhi has three main land offices. MCD updates tax rolls. DDA manages flats and plots. L&DO manages central leases.</li>
-      <li><strong>Probate Is NOT Mandatory:</strong> Under Section 213(2) of the Indian Succession Act, court probate of a Will is not required in Delhi.</li>
+      <li><strong>Probate Is NOT Mandatory:</strong> Court probate of a Will is not required in Delhi. Since December 2025, it is optional across India.</li>
       <li><strong>Surviving Member Certificate:</strong> Apply online on edistrict.delhigovt.nic.in to prove surviving Class I heirs.</li>
       <li><strong>Tax Mutation vs Ownership:</strong> MCD e-Mutation only updates tax records under Section 128 of DMC Act, 1957. It does not decide title.</li>
       <li><strong>Relinquishment Deed:</strong> If siblings give up their share, a registered Relinquishment Deed before the Sub-Registrar is required.</li>
@@ -211,13 +211,13 @@ export const DELHI_MUTATION_CONTENT_HTML = `
 
   <p>Many families in Delhi believe they must get court probate before mutating property under a Will. This common misunderstanding causes needless court costs and long delays.</p>
 
-  <p>Under Section 213(1) of the Indian Succession Act, 1925, court probate is often required to establish Will rights. However, <strong>Section 213(2) limits this rule</strong>. The mandatory probate requirement applies only to Wills made in Bengal, Madras, or Bombay, or for properties located in those cities.</p>
+  <p>Until December 2025, Section 213 of the Indian Succession Act, 1925 made probate compulsory for most Wills in Mumbai, Chennai, and Kolkata. It never applied to Wills made in Delhi for Delhi property. <strong>The Repealing and Amending Act, 2025 then removed Section 213</strong>, so probate is now a choice across India.</p>
 
   <div class="my-6 p-5 rounded-2xl bg-white border border-[#172228]/12 shadow-xs">
     <div class="text-xs font-bold uppercase tracking-wider text-[#C65378] mb-2">Landmark Delhi Precedent</div>
     <div class="text-base font-semibold text-[#111827] mb-2">Delhi High Court in Kanta v. State &amp; Clarified Precedents</div>
     <p class="text-sm leading-relaxed text-[#374151]">
-      The Delhi High Court has ruled many times that Section 213 does not apply in Delhi. A Hindu, Sikh, Jain, or Buddhist who makes a Will in Delhi for local property does not need court probate. You can update municipal and development authority records directly with an undisputed Will.
+      The Delhi High Court has ruled many times that the old Section 213 did not apply in Delhi. A Hindu, Sikh, Jain, or Buddhist who makes a Will in Delhi for local property does not need court probate. You can update municipal and development authority records directly with an undisputed Will.
     </p>
   </div>
 
@@ -292,7 +292,7 @@ export const DELHI_MUTATION_CONTENT_HTML = `
         </tr>
         <tr class="bg-white">
           <td class="p-3 border border-[#172228]/15 font-semibold">Probate Required?</td>
-          <td class="p-3 border border-[#172228]/15">No (Sec 213 exempt in Delhi)</td>
+          <td class="p-3 border border-[#172228]/15">No (A choice)</td>
           <td class="p-3 border border-[#172228]/15">No (Affidavit + Indemnity acceptable)</td>
           <td class="p-3 border border-[#172228]/15">No for undisputed registered Wills</td>
         </tr>

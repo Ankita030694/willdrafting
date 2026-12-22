@@ -131,13 +131,13 @@ const INITIAL_CHECKLIST = [
   {
     id: "item-3",
     label: "Two Independent Adult Witnesses with Aadhaar",
-    detail: "Must carry original photo IDs and must not be heirs receiving any asset or bequest under the Will.",
+    detail: "Must carry original photo IDs and must not be beneficiaries receiving any asset or bequest under the Will.",
     checked: true,
   },
   {
     id: "item-4",
-    label: "Doctor Sound Mind Note (MBBS / MD)",
-    detail: "Strongly recommended for senior citizens aged 60+. Certifies Will mental capacity and lucidity.",
+    label: "Doctor Mental Fitness Certificate (MBBS / MD)",
+    detail: "Strongly recommended for seniors aged 60+. Certifies Will mental capacity and lucidity.",
     checked: false,
   },
   {
@@ -149,13 +149,13 @@ const INITIAL_CHECKLIST = [
   {
     id: "item-6",
     label: "IDA, BDA, or JDA Allotment / City Tax Papers",
-    detail: "Copy of development office lease deed, asset tax receipt, or MP Housing Board allotment paper.",
+    detail: "Copy of development office lease deed, property tax receipt, or MP Housing Board allotment certificate.",
     checked: false,
   },
   {
     id: "item-7",
     label: "MP Bhulekh Khasra & Khatauni Records (For Farmland)",
-    detail: "Recent computerized land records for farm acreage or rural farmhouses across Madhya Pradesh tehsils.",
+    detail: "Recent digital land records for farm acreage or rural farmhouses across Madhya Pradesh tehsils.",
     checked: false,
   },
 ];
@@ -248,11 +248,11 @@ export default function MadhyaPradeshLocationClient({ faqs }: Props) {
 
               {/* Strictly 1 H1 Tag: Length 59 characters */}
               <h1 className="text-3xl sm:text-4xl md:text-5xl font-extrabold tracking-tight leading-tight text-white drop-shadow-xs">
-                Will Drafting Services in Madhya Pradesh: Online Estate
+                Will Drafting Services in Madhya Pradesh: Online Succession
               </h1>
 
               <p className="text-base sm:text-lg text-slate-200 leading-relaxed font-normal max-w-2xl">
-                Draft a legally valid Will for your IDA and BDA plots, Bhopal lakeview residences, shop assets in Indore, and MP Bhulekh farm land. Get senior lawyer drafting, MP Sampada 2.0 filing guidance, and Section 31 doorstep signing.
+                Draft a legally valid Will for your IDA and BDA plots, Bhopal lakeview homes, commercial assets in Indore, and MP Bhulekh farm land. Get senior lawyer drafting, MP Sampada 2.0 registration guidance, and Section 31 doorstep signing.
               </p>
 
               <div className="pt-2 flex flex-col sm:flex-row items-stretch sm:items-center gap-4">
@@ -354,13 +354,13 @@ export default function MadhyaPradeshLocationClient({ faqs }: Props) {
                 ₹0 Stamp Duty
               </span>
               <span className="text-[9px] min-[390px]:text-[10px] sm:text-xs font-bold uppercase tracking-wider text-[#55636D] mt-1 leading-tight">
-                Nominal Filing Fee
+                Nominal Registration Fee
               </span>
             </div>
             {/* Stat 4 */}
             <div className="bg-white/70 sm:bg-transparent rounded-xl sm:rounded-none p-2.5 sm:p-3 border border-[#172228]/10 sm:border-0 shadow-2xs sm:shadow-none flex flex-col items-center justify-center">
               <span className="block text-sm min-[390px]:text-base sm:text-xl lg:text-2xl font-extrabold text-[#172228] tracking-tight leading-tight">
-                Non-Presidency
+                Probate Now Optional
               </span>
               <span className="text-[9px] min-[390px]:text-[10px] sm:text-xs font-bold uppercase tracking-wider text-[#55636D] mt-1 leading-tight">
                 Probate Exemption in MP
@@ -415,7 +415,7 @@ export default function MadhyaPradeshLocationClient({ faqs }: Props) {
                   <span>MP Lawyer Support</span>
                 </div>
                 <div className="text-sm font-extrabold text-white leading-snug">
-                  Need Help with MP Sampada Filing?
+                  Need Help with MP Sampada Registration?
                 </div>
                 <p className="text-xs text-slate-300 leading-relaxed">
                   Our estate lawyers draft your Will, schedule your SRO slot, and guide you every step.
@@ -478,13 +478,13 @@ export default function MadhyaPradeshLocationClient({ faqs }: Props) {
               <div className="space-y-2">
                 <div className="flex items-center gap-2 text-xs font-black uppercase tracking-wider text-[#C65378]">
                   <Sparkles className="w-4 h-4 text-[#C65378]" />
-                  <span>COMPREHENSIVE SUCCESSION BLUEPRINT</span>
+                  <span>FULL SUCCESSION BLUEPRINT</span>
                 </div>
                 <h2 className="text-xl md:text-2xl font-extrabold text-slate-900 tracking-tight leading-snug mb-6">
-                  Key Highlights: Will Making &amp; Filing in MP
+                  Key Highlights: Will Making &amp; Registration in MP
                 </h2>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Making a Will in Madhya Pradesh protects your family from bitter estate battles and expensive asset name change delays. Under the Indian Succession Act, 1925, every adult of sound mind can bequeath their self-acquired assets, development office leaseholds, and their single joint family share in family estates. Whether you reside in Indore, Bhopal, Jabalpur, Gwalior, or manage assets from abroad as an NRI, this guide covers the complete legal step in Madhya Pradesh.
+                  Making a Will in Madhya Pradesh protects your family from bitter succession battles and expensive property mutation delays. Under the Indian Succession Act, 1925, every adult of sound mind can bequeath their self-acquired assets, development office leaseholds, and their individual coparcenary share in ancestral estates. Whether you reside in Indore, Bhopal, Jabalpur, Gwalior, or manage assets from abroad as an NRI, this guide covers the complete legal process in Madhya Pradesh.
                 </p>
               </div>
 
@@ -496,7 +496,7 @@ export default function MadhyaPradeshLocationClient({ faqs }: Props) {
                     <span>MP High Court Probate Exemption</span>
                   </div>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    Madhya Pradesh is a non-presidency state. Under Section 213 of the Indian Succession Act, court probate is strictly non-needed for Hindu, Sikh, Jain, and Buddhist Wills across MP.
+                    Court probate is strictly non-compulsory for Hindu, Sikh, Jain, and Buddhist Wills across MP.
                   </p>
                 </div>
 
@@ -506,17 +506,17 @@ export default function MadhyaPradeshLocationClient({ faqs }: Props) {
                     <span>MP Sampada 2.0 Portal</span>
                   </div>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    Filing slots are booked digitally via the Shop Tax Office portal (sampada.mpigr.gov.in) with cyber challan generation and nominal filing charges.
+                    Registration slots are booked digitally via the Commercial Tax Department portal (sampada.mpigr.gov.in) with cyber challan generation and nominal registration charges.
                   </p>
                 </div>
 
                 <div className="p-5 rounded-2xl bg-white border border-slate-200/80 shadow-2xs space-y-2">
                   <div className="flex items-center gap-2.5 text-slate-900 font-extrabold text-sm">
                     <Building className="w-4 h-4 text-[#C65378]" />
-                    <span>IDA, BDA &amp; City Name Change</span>
+                    <span>IDA, BDA &amp; City Mutation</span>
                   </div>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    A filed Will enables direct name substitution in Indore Development Office (IDA), Bhopal Development Office (BDA), and MP Housing Board records without civil fights.
+                    A registered Will enables direct name substitution in Indore Development Authority (IDA), Bhopal Development Authority (BDA), and MP Housing Board records without civil disputes.
                   </p>
                 </div>
 
@@ -526,7 +526,7 @@ export default function MadhyaPradeshLocationClient({ faqs }: Props) {
                     <span>MP Bhulekh Farmland Transfer</span>
                   </div>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    Farm land estate follows Section 109 and Section 110 of the MP Land Revenue Code, 1959. Namantran is recorded smoothly in Khasra and Khatauni land registers.
+                    Farm land succession follows Section 109 and Section 110 of the MP Land Revenue Code, 1959. Namantran is recorded smoothly in Khasra and Khatauni land registers.
                   </p>
                 </div>
               </div>
@@ -543,7 +543,7 @@ export default function MadhyaPradeshLocationClient({ faqs }: Props) {
                   1. Will Drafting &amp; Legal Framework in Madhya Pradesh
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Will estate across Madhya Pradesh is governed by central statutes and state revenue laws. Understanding how these acts interact guarantees that your Will remains valid, contest-proof, and smoothly enforceable upon demise:
+                  Testamentary succession across Madhya Pradesh is governed by central statutes and state revenue laws. Understanding how these acts interact guarantees that your Will remains valid, contest-proof, and smoothly enforceable upon demise:
                 </p>
               </div>
 
@@ -561,10 +561,10 @@ export default function MadhyaPradeshLocationClient({ faqs }: Props) {
                 <div className="p-5 rounded-2xl bg-white border border-slate-200/80 space-y-2">
                   <h3 className="font-extrabold text-sm text-slate-900 flex items-center gap-2">
                     <Building className="w-4 h-4 text-[#C65378]" />
-                    <span>Filing Act, 1908 (Section 18e)</span>
+                    <span>Registration Act, 1908 (Section 18e)</span>
                   </h3>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    Section 18(e) classifies Wills under a choice filing. However, registering before an MP SRO deposits the original instrument into permanent Book III government custody, eliminating allegations of tampering or fraud.
+                    Section 18(e) classifies Wills under optional registration. However, registering before an MP SRO deposits the original instrument into permanent Book III government custody, ending allegations of tampering or fraud.
                   </p>
                 </div>
 
@@ -574,7 +574,7 @@ export default function MadhyaPradeshLocationClient({ faqs }: Props) {
                     <span>MP Land Revenue Code, 1959</span>
                   </h3>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    Under Section 109 and Section 110 of the MPLRC, every person acquiring an interest in land by Will estate must report it to the Patwari or Tehsildar for online Namantran on the MP Bhulekh portal.
+                    Under Section 109 and Section 110 of the MPLRC, every person acquiring an interest in land by testamentary succession must report it to the Patwari or Tehsildar for online Namantran on the MP Bhulekh portal.
                   </p>
                 </div>
 
@@ -584,7 +584,7 @@ export default function MadhyaPradeshLocationClient({ faqs }: Props) {
                     <span>Hindu Succession Act, 1956 (Section 30)</span>
                   </h3>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    Under Mitakshara joint family law, a Hindu testator can bequeath their single undivided interest in joint family asset, alongside 100% of their self-acquired real estate and personal wealth.
+                    Under Mitakshara coparcenary law, a Hindu testator can bequeath their individual undivided interest in joint family property, alongside 100% of their self-acquired real estate and personal wealth.
                   </p>
                 </div>
               </div>
@@ -593,7 +593,7 @@ export default function MadhyaPradeshLocationClient({ faqs }: Props) {
               <div className="rounded-2xl border border-slate-200 bg-white overflow-hidden shadow-xs">
                 <div className="p-4 bg-slate-50 border-b border-slate-200">
                   <h3 className="text-sm font-extrabold text-slate-900">
-                    Comparative Overview: Plain vs. Filed Will in MP
+                    Comparative Overview: Unregistered vs. Registered Will in MP
                   </h3>
                 </div>
                 <div className="overflow-x-auto">
@@ -601,8 +601,8 @@ export default function MadhyaPradeshLocationClient({ faqs }: Props) {
                     <thead className="bg-slate-100 text-slate-900 font-extrabold border-b border-slate-200">
                       <tr>
                         <th className="p-3 sm:p-3.5">Parameter</th>
-                        <th className="p-3 sm:p-3.5">Plain Will (White Paper)</th>
-                        <th className="p-3 sm:p-3.5">Filed Will (MP Sampada 2.0)</th>
+                        <th className="p-3 sm:p-3.5">Unregistered Will (White Paper)</th>
+                        <th className="p-3 sm:p-3.5">Registered Will (MP Sampada 2.0)</th>
                       </tr>
                     </thead>
                     <tbody className="divide-y divide-slate-100">
@@ -617,12 +617,12 @@ export default function MadhyaPradeshLocationClient({ faqs }: Props) {
                         <td className="p-3 sm:p-3.5 text-emerald-700 font-bold">Stored permanently in SRO Book III records</td>
                       </tr>
                       <tr>
-                        <td className="p-3 sm:p-3.5 font-bold text-slate-900">IDA / BDA Name Change</td>
+                        <td className="p-3 sm:p-3.5 font-bold text-slate-900">IDA / BDA Mutation</td>
                         <td className="p-3 sm:p-3.5">May demand family NOCs &amp; court declarations</td>
                         <td className="p-3 sm:p-3.5 text-emerald-700 font-bold">Accepted as primary proof for lease transfer</td>
                       </tr>
                       <tr>
-                        <td className="p-3 sm:p-3.5 font-bold text-slate-900">MP Bhulekh Name Change</td>
+                        <td className="p-3 sm:p-3.5 font-bold text-slate-900">MP Bhulekh Mutation</td>
                         <td className="p-3 sm:p-3.5">Tehsildar may order lengthy inquiry if contested</td>
                         <td className="p-3 sm:p-3.5 text-emerald-700 font-bold">Streamlined Namantran under MPLRC Section 110</td>
                       </tr>
@@ -645,10 +645,10 @@ export default function MadhyaPradeshLocationClient({ faqs }: Props) {
                   <span>SECTION 18(e) REGISTRATION ACT ANALYSIS</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  2. Is Will Filing Needed in Madhya Pradesh?
+                  2. Is Will Registration Mandatory in Madhya Pradesh?
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Under Section 18(e) of the Filing Act, 1908, Will filing is strictly <strong>a choice</strong> across Madhya Pradesh. A Will written or typed on plain A4 paper is legally enforceable if properly signed. However, legal advisors strongly encourage filing for several practical reasons:
+                  Under Section 18(e) of the Registration Act, 1908, Will registration is strictly <strong>optional</strong> across Madhya Pradesh. A Will written or typed on plain A4 paper is legally enforceable if properly signed. However, legal advisors strongly encourage registration for several practical reasons:
                 </p>
               </div>
 
@@ -659,7 +659,7 @@ export default function MadhyaPradeshLocationClient({ faqs }: Props) {
                   </div>
                   <h3 className="font-extrabold text-sm text-slate-900">Government Record</h3>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    When filed, the SRO scans and archives the Will in Book III. If physical copies are misplaced, certified copies can be retrieved from the district registry.
+                    When registered, the SRO scans and archives the Will in Book III. If physical copies are misplaced, certified copies can be retrieved from the district registry.
                   </p>
                 </div>
 
@@ -669,7 +669,7 @@ export default function MadhyaPradeshLocationClient({ faqs }: Props) {
                   </div>
                   <h3 className="font-extrabold text-sm text-slate-900">Biometric Authenticity</h3>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    The Will maker and witnesses provide digital fingerprints and live photographs before the SRO, rendering false signature claims legally unsustainable.
+                    The Will maker and witnesses provide digital fingerprints and live photos before the SRO, rendering false signature claims legally unsustainable.
                   </p>
                 </div>
 
@@ -677,9 +677,9 @@ export default function MadhyaPradeshLocationClient({ faqs }: Props) {
                   <div className="w-8 h-8 rounded-xl bg-rose-50 text-[#C65378] flex items-center justify-center font-black text-sm">
                     3
                   </div>
-                  <h3 className="font-extrabold text-sm text-slate-900">Fast Name Change</h3>
+                  <h3 className="font-extrabold text-sm text-slate-900">Fast Mutation</h3>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    City offices like IMC, BMC, and development offices process name name change swiftly without requiring prolonged court declarations or family sworn notes.
+                    City offices like IMC, BMC, and development offices process name mutation swiftly without requiring prolonged court declarations or family affidavits.
                   </p>
                 </div>
               </div>
@@ -696,23 +696,23 @@ export default function MadhyaPradeshLocationClient({ faqs }: Props) {
                   3. MP Probate Law: Complete Exemption in Madhya Pradesh
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  One of the most common legal questions from asset owners in Madhya Pradesh is whether their executors must get a court probate before transferring assets. The legal answer under MP High Court precedents is clear and definitive:
+                  One of the most common legal questions from property owners in Madhya Pradesh is whether their executors must get a court probate before transferring properties. The legal answer under MP High Court precedents is clear and definitive:
                 </p>
               </div>
 
               <div className="p-6 rounded-3xl bg-[#172228] text-white space-y-4">
                 <div className="flex items-center gap-2 text-rose-300 text-xs font-bold uppercase tracking-wider">
                   <CheckCircle2 className="w-4 h-4" />
-                  <span>SECTION 213 READ WITH SECTION 57 ISA EXEMPTION</span>
+                  <span>PROBATE NOW OPTIONAL ACROSS INDIA</span>
                 </div>
                 <h3 className="text-lg sm:text-xl font-extrabold text-white">
-                  Court Probate is Non-Needed Across All 55 Districts of MP
+                  Court Probate is Non-Compulsory Across All 55 Districts of MP
                 </h3>
                 <p className="text-xs sm:text-sm text-slate-300 leading-relaxed">
-                  Under Section 213(2) read with Section 57 of the Indian Succession Act, 1925, probate is needed only for Wills signed within or concerning land and flats located in the historical presidency towns of Mumbai, Kolkata, and Chennai. 
+                  Probate is no longer mandatory anywhere in India. The Repealing and Amending Act, 2025 removed Section 213, the old rule for Mumbai, Kolkata, and Chennai. 
                 </p>
                 <p className="text-xs sm:text-sm text-slate-300 leading-relaxed">
-                  The High Court of Madhya Pradesh (through its Principal Seat at Jabalpur and Benches at Indore and Gwalior) has repeatedly held that a Hindu, Sikh, Jain, or Buddhist Will takes full legal effect right away upon the Will maker&apos;s demise. An executor does not need an expensive probate decree to apply for city name change or bank account transfers.
+                  The High Court of Madhya Pradesh (through its Principal Seat at Jabalpur and Benches at Indore and Gwalior) has repeatedly held that a Hindu, Sikh, Jain, or Buddhist Will takes full legal effect right away upon the Will maker&apos;s demise. An executor does not need an expensive probate decree to apply for city mutation or bank account transfers.
                 </p>
                 <div className="pt-2 flex flex-wrap gap-2 text-xs text-rose-200">
                   <span className="px-2.5 py-1 rounded-full bg-white/10 border border-white/15">Principal Seat Jabalpur</span>
@@ -811,7 +811,7 @@ export default function MadhyaPradeshLocationClient({ faqs }: Props) {
                   5. Regional Cities: District-Wise Will Drafting in MP
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Estate assets in Madhya Pradesh span shop hubs and IDA townships in Indore, government office colonies in Bhopal, legal and military cantonments in Jabalpur, historic Havelis in Gwalior, and extensive farm acreage on MP Bhulekh. Our estate lawyers deliver customized legal drafting, MP Sampada 2.0 slot booking, and SRO accompaniment across all key regional cities:
+                  Estate assets in Madhya Pradesh span commercial hubs and IDA townships in Indore, government office colonies in Bhopal, legal and military cantonments in Jabalpur, historic Havelis in Gwalior, and extensive farm acreage on MP Bhulekh. Our estate lawyers deliver custom legal drafting, MP Sampada 2.0 slot booking, and SRO support across all key regional cities:
                 </p>
               </div>
 
@@ -822,7 +822,7 @@ export default function MadhyaPradeshLocationClient({ faqs }: Props) {
                     <div className="flex items-center justify-between gap-2">
                       <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-rose-50 text-[#C65378] border border-rose-100">
                         <MapPin className="w-3.5 h-3.5" />
-                        Shop Capital &amp; IT Hub
+                        Commercial Capital &amp; IT Hub
                       </span>
                       <span className="text-[11px] font-semibold text-slate-500 bg-slate-100 px-2.5 py-1 rounded-lg">
                         SRO Indore 1 &amp; 4
@@ -842,7 +842,7 @@ export default function MadhyaPradeshLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Specialized <strong>Will drafting services in Indore</strong> for premium high-rise apartments, IDA home plots, plant units in Pithampur, and shop showrooms along AB Road. Codifies Indore City City Board (IMC) tax transfer protocols, mutual fund portfolios, and business estate structures.
+                      Expert <strong>Will drafting services in Indore</strong> for premium high-rise apartments, IDA housing plots, industrial units in Pithampur, and commercial showrooms along AB Road. Codifies Indore Municipal Corporation (IMC) tax transfer steps, mutual fund portfolios, and business succession structures.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -851,7 +851,7 @@ export default function MadhyaPradeshLocationClient({ faqs }: Props) {
                         <span>SRO Hub: Moti Bungalow &amp; Scheme 78</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        MP Sampada 2.0 digital booking, senior lawyer physical attendance, and Section 31 doorstep signing for senior citizens.
+                        MP Sampada 2.0 digital booking, senior lawyer physical attendance, and Section 31 doorstep signing for seniors.
                       </p>
                     </div>
                   </div>
@@ -896,7 +896,7 @@ export default function MadhyaPradeshLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Customized <strong>Will drafting services in Bhopal</strong> for Bhopal Development Office (BDA) 99-year leasehold plots, MP Housing Board duplexes, lakeview bungalows, and shop office suites in MP Nagar. Clear clauses for surviving spouses and life-interest protection.
+                      Custom <strong>Will drafting services in Bhopal</strong> for Bhopal Development Authority (BDA) 99-year leasehold plots, MP Housing Board duplexes, lakeview bungalows, and commercial office suites in MP Nagar. Clear clauses for surviving spouses and life-interest protection.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -905,13 +905,13 @@ export default function MadhyaPradeshLocationClient({ faqs }: Props) {
                         <span>SRO Hub: Zone 1 MP Nagar &amp; Pari Bazar</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        High-net-worth estate structuring, private family asset mapping, and expedited Book III filing.
+                        High-net-worth estate structuring, private family asset mapping, and faster Book III registration.
                       </p>
                     </div>
                   </div>
 
                   <div className="pt-4 mt-4 border-t border-slate-100 flex items-center justify-between">
-                    <span className="text-xs font-bold text-slate-500">Shop &amp; Home</span>
+                    <span className="text-xs font-bold text-slate-500">Commercial &amp; Home</span>
                     <Link
                       href="/start"
                       onClick={handleStartDraft}
@@ -950,7 +950,7 @@ export default function MadhyaPradeshLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Full <strong>Will drafting services in Jabalpur</strong> for defense personnel, retired judicial officers, and civil service families. Addresses Jabalpur Development Office (JDA) schemes, cantonment estates, and farm land in surrounding Mahakoshal tehsils.
+                      Full <strong>Will drafting services in Jabalpur</strong> for defense personnel, retired judicial officers, and civil service families. Addresses Jabalpur Development Authority (JDA) schemes, cantonment estates, and farm land in surrounding Mahakoshal tehsils.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -959,7 +959,7 @@ export default function MadhyaPradeshLocationClient({ faqs }: Props) {
                         <span>SRO Hub: District Collectorate, Civil Lines</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        High Court lawyer drafting, Section 31 doorstep filing, and JDA name change support.
+                        High Court lawyer drafting, Section 31 doorstep registration, and JDA mutation support.
                       </p>
                     </div>
                   </div>
@@ -1004,7 +1004,7 @@ export default function MadhyaPradeshLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Reliable <strong>Will drafting services in Gwalior</strong> for family heritage Havelis and Kothis in Lashkar, shop establishments in Maharaj Bada, and GDA home plots in City Center and Morar. Protects multi-generational assets from estate claims.
+                      Reliable <strong>Will drafting services in Gwalior</strong> for ancestral heritage Havelis and Kothis in Lashkar, commercial establishments in Maharaj Bada, and GDA housing plots in City Center and Morar. Protects multi-generational assets from succession claims.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1013,7 +1013,7 @@ export default function MadhyaPradeshLocationClient({ faqs }: Props) {
                         <span>SRO Hub: New Collectorate, City Center</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Family haveli asset mapping, e-filing booking, and Gwalior Development Office transfer.
+                        Ancestral haveli asset mapping, e-filing booking, and Gwalior Development Authority transfer.
                       </p>
                     </div>
                   </div>
@@ -1038,7 +1038,7 @@ export default function MadhyaPradeshLocationClient({ faqs }: Props) {
                     <div className="flex items-center justify-between gap-2">
                       <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-rose-50 text-[#C65378] border border-rose-100">
                         <MapPin className="w-3.5 h-3.5" />
-                        Heritage &amp; Plant Belt
+                        Heritage &amp; Industrial Belt
                       </span>
                       <span className="text-[11px] font-semibold text-slate-500 bg-slate-100 px-2.5 py-1 rounded-lg">
                         SRO Ujjain &amp; Dewas
@@ -1054,11 +1054,11 @@ export default function MadhyaPradeshLocationClient({ faqs }: Props) {
                       <span className="px-2 py-0.5 rounded-md bg-slate-100 font-medium">Nanakheda</span>
                       <span className="px-2 py-0.5 rounded-md bg-slate-100 font-medium">Dewas Road</span>
                       <span className="px-2 py-0.5 rounded-md bg-slate-100 font-medium">Mahakal Belt</span>
-                      <span className="px-2 py-0.5 rounded-md bg-slate-100 font-medium">Dewas Plant</span>
+                      <span className="px-2 py-0.5 rounded-md bg-slate-100 font-medium">Dewas Industrial</span>
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Expert <strong>Will drafting services in Ujjain and Dewas</strong> covering Ujjain Development Office (UDA) plots, hospitality assets near the Mahakal Corridor, and plant manufacturing plants in Dewas. Seamless Will integration for family business enterprises.
+                      Expert <strong>Will drafting services in Ujjain and Dewas</strong> covering Ujjain Development Authority (UDA) plots, hospitality assets near the Mahakal Corridor, and industrial manufacturing plants in Dewas. Smooth Will integration for family business enterprises.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1067,13 +1067,13 @@ export default function MadhyaPradeshLocationClient({ faqs }: Props) {
                         <span>SRO Hub: Kothi Palace Campus, Dewas Road</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Shop enterprise structuring, hospital and trust bequests, and district registry coordination.
+                        Commercial enterprise structuring, hospital and trust bequests, and district registry support.
                       </p>
                     </div>
                   </div>
 
                   <div className="pt-4 mt-4 border-t border-slate-100 flex items-center justify-between">
-                    <span className="text-xs font-bold text-slate-500">Shop &amp; Agro-Plant</span>
+                    <span className="text-xs font-bold text-slate-500">Commercial &amp; Agro-Industrial</span>
                     <Link
                       href="/start"
                       onClick={handleStartDraft}
@@ -1112,7 +1112,7 @@ export default function MadhyaPradeshLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Strategic <strong>Will drafting services in Sagar</strong> for university faculty estates, Makronia home assets, Bina plant assets, and extensive Bundelkhand farmland. Complete guidance on revenue records and Patwari Namantran on MP Bhulekh.
+                      Strategic <strong>Will drafting services in Sagar</strong> for university faculty estates, Makronia home properties, Bina industrial assets, and extensive Bundelkhand farmland. Complete guidance on revenue records and Patwari Namantran on MP Bhulekh.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1146,7 +1146,7 @@ export default function MadhyaPradeshLocationClient({ faqs }: Props) {
                     <div className="flex items-center justify-between gap-2">
                       <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-rose-50 text-[#C65378] border border-rose-100">
                         <MapPin className="w-3.5 h-3.5" />
-                        Vindhya Plant Corridor
+                        Vindhya Industrial Corridor
                       </span>
                       <span className="text-[11px] font-semibold text-slate-500 bg-slate-100 px-2.5 py-1 rounded-lg">
                         SRO Satna &amp; Rewa
@@ -1166,7 +1166,7 @@ export default function MadhyaPradeshLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Customized <strong>Will drafting services in Satna and Rewa</strong> for cement and limestone business owners, traders, and farm landholders. Prevents complex joint-family court fights through clear asset allocation and executor appointments.
+                      Custom <strong>Will drafting services in Satna and Rewa</strong> for cement and limestone business owners, traders, and farm landholders. Prevents complex joint-family court fights through clear asset allocation and executor appointments.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1175,13 +1175,13 @@ export default function MadhyaPradeshLocationClient({ faqs }: Props) {
                         <span>SRO Hub: Satna &amp; Rewa District Collectorates</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Mineral rights clarity, joint-family business shares, and MP Sampada online filing.
+                        Mineral rights clarity, joint-family business shares, and MP Sampada online registration.
                       </p>
                     </div>
                   </div>
 
                   <div className="pt-4 mt-4 border-t border-slate-100 flex items-center justify-between">
-                    <span className="text-xs font-bold text-slate-500">Plant &amp; Mineral Belts</span>
+                    <span className="text-xs font-bold text-slate-500">Industrial &amp; Mineral Belts</span>
                     <Link
                       href="/start"
                       onClick={handleStartDraft}
@@ -1220,7 +1220,7 @@ export default function MadhyaPradeshLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Focused <strong>Will drafting services in Ratlam and Western Malwa</strong> for gold jewelry traders, shop mandi merchants, and farm landholders across Jaora and Mandsaur. Guarantees safe transfer of gold inventories, financial securities, and family farmland.
+                      Focused <strong>Will drafting services in Ratlam and Western Malwa</strong> for gold jewelry traders, commercial mandi merchants, and farm landholders across Jaora and Mandsaur. Guarantees safe transfer of gold inventories, financial securities, and ancestral farmland.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1229,13 +1229,13 @@ export default function MadhyaPradeshLocationClient({ faqs }: Props) {
                         <span>SRO Hub: Ratlam Collectorate Campus</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Gold jewelry inventory estate, shop shop deeds, and Book III filing.
+                        Gold jewelry inventory succession, commercial shop deeds, and Book III registration.
                       </p>
                     </div>
                   </div>
 
                   <div className="pt-4 mt-4 border-t border-slate-100 flex items-center justify-between">
-                    <span className="text-xs font-bold text-slate-500">Shop &amp; Agro-Holdings</span>
+                    <span className="text-xs font-bold text-slate-500">Commercial &amp; Agro-Holdings</span>
                     <Link
                       href="/start"
                       onClick={handleStartDraft}
@@ -1258,10 +1258,10 @@ export default function MadhyaPradeshLocationClient({ faqs }: Props) {
                   <span>STANDARD OPERATING PROCEDURE</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  6. Step-by-Step SOP: Drafting to MP Sampada Filing
+                  6. Step-by-Step SOP: Drafting to MP Sampada Registration
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Follow this five-step standard operating step to prepare, execute, and register an enforceable Will before any SRO across Madhya Pradesh:
+                  Follow this five-step standard operating process to prepare, execute, and register an enforceable Will before any SRO across Madhya Pradesh:
                 </p>
               </div>
 
@@ -1273,10 +1273,10 @@ export default function MadhyaPradeshLocationClient({ faqs }: Props) {
                   </div>
                   <div className="space-y-1.5 flex-1">
                     <h3 className="font-extrabold text-base text-slate-900">
-                      Compile Asset Inventory &amp; Heir Allocations
+                      Compile Asset Inventory &amp; Beneficiary Allocations
                     </h3>
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      List all land assets across Madhya Pradesh including IDA, BDA, or JDA plots, MP Housing Board apartments, and MP Bhulekh farm land. Enumerate cash assets like bank deposits, demat portfolios, family jewelry, and motor vehicles. Designate heirs and an executor clearly.
+                      List all immovable assets across Madhya Pradesh including IDA, BDA, or JDA plots, MP Housing Board apartments, and MP Bhulekh farm land. Enumerate movable assets like bank deposits, demat portfolios, family jewelry, and motor vehicles. Designate beneficiaries and an executor clearly.
                     </p>
                   </div>
                 </div>
@@ -1288,10 +1288,10 @@ export default function MadhyaPradeshLocationClient({ faqs }: Props) {
                   </div>
                   <div className="space-y-1.5 flex-1">
                     <h3 className="font-extrabold text-sm sm:text-base text-slate-900">
-                      Draft Customized Clauses with Lawyer Review
+                      Draft Custom Clauses with Lawyer Review
                     </h3>
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Our senior estate lawyers draft your paper incorporating explicit revocation of previous wills, alternate heirs in case of simultaneous death, Will guardian appointments for minor children, and clear life-interest rules.
+                      Our senior succession lawyers draft your paper incorporating explicit revocation of previous wills, alternate beneficiaries in case of simultaneous death, testamentary guardian appointments for minor children, and clear life-interest rules.
                     </p>
                   </div>
                 </div>
@@ -1306,7 +1306,7 @@ export default function MadhyaPradeshLocationClient({ faqs }: Props) {
                       Execute Before Two Independent Witnesses
                     </h3>
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Print the final draft on standard white A4 sheets. Sign or place your thumb impression at the foot of every page in the presence of two independent adult witnesses. Crucially, under Section 67 of the Indian Succession Act, witnesses must not be heirs under the Will.
+                      Print the final draft on standard white A4 sheets. Sign or place your thumb impression at the foot of every page in the presence of two independent adult witnesses. Crucially, under Section 67 of the Indian Succession Act, witnesses must not be beneficiaries under the Will.
                     </p>
                   </div>
                 </div>
@@ -1321,7 +1321,7 @@ export default function MadhyaPradeshLocationClient({ faqs }: Props) {
                       Book MP Sampada 2.0 Slot &amp; Remit Nominal Fees
                     </h3>
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Access the MP Shop Tax &amp; Filing Office portal (sampada.mpigr.gov.in). Select your district SRO office, enter KYC details for the Will maker and witnesses, upload the draft, generate the cyber challan for nominal filing fees, and secure a confirmed time slot.
+                      Access the MP Commercial Tax &amp; Registration Department portal (sampada.mpigr.gov.in). Select your district SRO office, enter KYC details for the Will maker and witnesses, upload the draft, generate the cyber challan for nominal registration fees, and secure a confirmed time slot.
                     </p>
                   </div>
                 </div>
@@ -1333,10 +1333,10 @@ export default function MadhyaPradeshLocationClient({ faqs }: Props) {
                   </div>
                   <div className="space-y-1.5 flex-1">
                     <h3 className="font-extrabold text-sm sm:text-base text-slate-900">
-                      Complete Biometrics &amp; Obtain Book III Paper
+                      Complete Biometrics &amp; Obtain Book III Certificate
                     </h3>
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Appear before the SRO with both witnesses carrying original Aadhaar cards. Complete live photography and digital biometric thumbprints. The SRO registers the instrument in Book III, stamps the filing endorsement, and returns the original filed Will.
+                      Appear before the SRO with both witnesses carrying original Aadhaar cards. Complete live photography and digital biometric thumbprints. The SRO registers the instrument in Book III, stamps the registration endorsement, and returns the original registered Will.
                     </p>
                   </div>
                 </div>
@@ -1351,10 +1351,10 @@ export default function MadhyaPradeshLocationClient({ faqs }: Props) {
                   <span>DOORSTEP SUB-REGISTRAR EXECUTION</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  7. Section 31 Doorstep SRO Filing for Senior Citizens
+                  7. Section 31 Doorstep SRO Registration for Seniors
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Visiting crowded government registry offices can be strenuous for elderly, bedridden, or medically unwell people. Section 31 of the Filing Act, 1908 provides a legal mechanism for doorstep filing:
+                  Visiting crowded government registry offices can be strenuous for elderly, bedridden, or medically unwell people. Section 31 of the Registration Act, 1908 provides a legal mechanism for doorstep registration:
                 </p>
               </div>
 
@@ -1368,28 +1368,28 @@ export default function MadhyaPradeshLocationClient({ faqs }: Props) {
                       Doorstep SRO Commission Across All MP Districts
                     </h3>
                     <p className="text-xs text-slate-500">
-                      Legal home and hospital filing under Section 31 of the Filing Act, 1908
+                      Legal home and hospital registration under Section 31 of the Registration Act, 1908
                     </p>
                   </div>
                 </div>
 
                 <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 text-xs">
                   <div className="p-4 rounded-xl bg-slate-50 space-y-1.5 border border-slate-100">
-                    <span className="font-bold text-slate-900 block">1. Medical Paper</span>
+                    <span className="font-bold text-slate-900 block">1. Medical Certificate</span>
                     <p className="text-slate-600">
-                      A filed MBBS or MD doctor issues a fitness paper confirming Will mental soundness and inability to travel.
+                      A registered MBBS or MD doctor issues a fitness certificate confirming Will mental soundness and inability to travel.
                     </p>
                   </div>
                   <div className="p-4 rounded-xl bg-slate-50 space-y-1.5 border border-slate-100">
                     <span className="font-bold text-slate-900 block">2. Commission Petition</span>
                     <p className="text-slate-600">
-                      Our lawyer files an official commission request with the SRO attaching the medical paper and doctor&apos;s report.
+                      Our lawyer files an official commission request with the SRO attaching the medical certificate and doctor&apos;s report.
                     </p>
                   </div>
                   <div className="p-4 rounded-xl bg-slate-50 space-y-1.5 border border-slate-100">
                     <span className="font-bold text-slate-900 block">3. Home Visit &amp; Biometrics</span>
                     <p className="text-slate-600">
-                      The SRO attends the residence with portable biometric equipment to record signatures, thumbprints, and photos.
+                      The SRO attends the home with portable biometric equipment to record signatures, thumbprints, and photos.
                     </p>
                   </div>
                 </div>
@@ -1403,7 +1403,7 @@ export default function MadhyaPradeshLocationClient({ faqs }: Props) {
                     onClick={handleStartDraft}
                     className="font-bold text-[#C65378] hover:underline flex items-center gap-1"
                   >
-                    <span>Request Home Filing Visit</span>
+                    <span>Request Home Registration Visit</span>
                     <ArrowRight className="w-3.5 h-3.5" />
                   </a>
                 </div>
@@ -1421,7 +1421,7 @@ export default function MadhyaPradeshLocationClient({ faqs }: Props) {
                   8. Paper Checklist for MP SRO Offices
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Ensure you carry all needed papers to prevent delays during your MP Sampada appointment. Use our free checklist to track your preparation:
+                  Ensure you carry all mandatory papers to prevent delays during your MP Sampada appointment. Use our free checklist to track your preparation:
                 </p>
               </div>
 
@@ -1481,10 +1481,10 @@ export default function MadhyaPradeshLocationClient({ faqs }: Props) {
                   <span>MADHYA PRADESH ASSET CATEGORIES</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  9. MP Asset Types: IDA, BDA Plots &amp; Farmland
+                  9. MP Property Types: IDA, BDA Plots &amp; Farmland
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Real estate in Madhya Pradesh comprises distinct legal tenures. Your Will should address each asset category according to its specific estate dynamics:
+                  Real estate in Madhya Pradesh comprises distinct legal tenures. Your Will should address each property category according to its specific succession dynamics:
                 </p>
               </div>
 
@@ -1492,10 +1492,10 @@ export default function MadhyaPradeshLocationClient({ faqs }: Props) {
                 <div className="p-5 rounded-2xl bg-white border border-slate-200/80 space-y-2">
                   <h3 className="font-extrabold text-sm text-slate-900 flex items-center gap-2">
                     <Building className="w-4 h-4 text-[#C65378]" />
-                    <span>Development Office Plots (IDA / BDA / JDA)</span>
+                    <span>Development Authority Plots (IDA / BDA / JDA)</span>
                   </h3>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    Allotment letters and 99-year leasehold deeds from IDA (Indore), BDA (Bhopal), or JDA (Jabalpur) require clear Will proof. An executor presents the filed Will to execute the tripartite lease assignment without court fights.
+                    Allotment letters and 99-year leasehold deeds from IDA (Indore), BDA (Bhopal), or JDA (Jabalpur) require clear Will proof. An executor presents the registered Will to execute the tripartite lease assignment without court fights.
                   </p>
                 </div>
 
@@ -1505,7 +1505,7 @@ export default function MadhyaPradeshLocationClient({ faqs }: Props) {
                     <span>MP Housing Board &amp; Private Apartments</span>
                   </h3>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    Flats and duplexes built by the MP Housing &amp; Infrastructure Development Board or private builders require city tax name change. Nominations only transfer custody; lawful title requires a valid Will.
+                    Flats and duplexes built by the MP Housing &amp; Infrastructure Development Board or private builders require city tax mutation. Nominations only transfer custody; lawful title requires a valid Will.
                   </p>
                 </div>
 
@@ -1515,17 +1515,17 @@ export default function MadhyaPradeshLocationClient({ faqs }: Props) {
                     <span>Farm Farmland (MP Bhulekh)</span>
                   </h3>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    Farm land estate follows Section 109 and Section 110 of the MP Land Revenue Code. Filed Wills allow Patwaris and Tehsildars to update the Khasra and Khatauni land extracts directly.
+                    Farm land succession follows Section 109 and Section 110 of the MP Land Revenue Code. Registered Wills allow Patwaris and Tehsildars to update the Khasra and Khatauni land extracts directly.
                   </p>
                 </div>
 
                 <div className="p-5 rounded-2xl bg-white border border-slate-200/80 space-y-2">
                   <h3 className="font-extrabold text-sm text-slate-900 flex items-center gap-2">
                     <Factory className="w-4 h-4 text-[#C65378]" />
-                    <span>Shop Units &amp; Financial Holdings</span>
+                    <span>Commercial Units &amp; Financial Holdings</span>
                   </h3>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    Shop plots in plant parks (Pithampur, Mandideep, Govindpura), family business shares, demat accounts, and fixed deposits are structured with specific residual clauses.
+                    Commercial plots in industrial parks (Pithampur, Mandideep, Govindpura), family business shares, demat accounts, and fixed deposits are structured with specific residual clauses.
                   </p>
                 </div>
               </div>
@@ -1539,7 +1539,7 @@ export default function MadhyaPradeshLocationClient({ faqs }: Props) {
                   <span>GOVERNMENT CHARGES &amp; STAMP EXEMPTION</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  10. Official MP Sampada Filing Fees &amp; Charges
+                  10. Official MP Sampada Registration Fees &amp; Charges
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
                   Unlike sale deeds or gift deeds, signing and registering a Will in Madhya Pradesh does not attract ad-valorem stamp duty. The government charges are purely nominal:
@@ -1562,7 +1562,7 @@ export default function MadhyaPradeshLocationClient({ faqs }: Props) {
                       <td className="p-3 sm:p-3.5">Not Applicable</td>
                     </tr>
                     <tr>
-                      <td className="p-3 sm:p-3.5 font-bold text-slate-900">SRO Filing Fee</td>
+                      <td className="p-3 sm:p-3.5 font-bold text-slate-900">SRO Registration Fee</td>
                       <td className="p-3 sm:p-3.5 font-semibold text-slate-900">₹200 to ₹500 (Nominal fixed fee)</td>
                       <td className="p-3 sm:p-3.5">MP Treasury Cyber Challan</td>
                     </tr>
@@ -1586,7 +1586,7 @@ export default function MadhyaPradeshLocationClient({ faqs }: Props) {
               <div className="space-y-2">
                 <div className="flex items-center gap-2 text-xs font-black uppercase tracking-wider text-[#C65378]">
                   <Award className="w-4 h-4 text-[#C65378]" />
-                  <span>TRANSPARENT VALUE-BASED PACKAGES</span>
+                  <span>CLEAR VALUE-BASED PACKAGES</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
                   11. Transparent Will Packages &amp; Legal Fees in MP
@@ -1605,7 +1605,7 @@ export default function MadhyaPradeshLocationClient({ faqs }: Props) {
                     </span>
                     <h3 className="text-xl font-extrabold text-slate-900">Online Drafted Will</h3>
                     <div className="flex items-baseline gap-1">
-                      <span className="text-3xl font-black text-slate-900">₹1,990</span>
+                      <span className="text-3xl font-black text-slate-900">₹2,490</span>
                       <span className="text-xs text-slate-500">/ one-time</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
@@ -1654,12 +1654,12 @@ export default function MadhyaPradeshLocationClient({ faqs }: Props) {
                       <span className="text-xs text-slate-300">/ one-time</span>
                     </div>
                     <p className="text-xs text-slate-300 leading-relaxed">
-                      Direct talk with a senior estate lawyer for complex urban and farm holdings.
+                      Direct talk with a senior succession lawyer for complex urban and farm holdings.
                     </p>
                     <ul className="space-y-2 text-xs text-slate-200 pt-2 border-t border-white/10">
                       <li className="flex items-center gap-2">
                         <Check className="w-3.5 h-3.5 text-emerald-400 shrink-0" />
-                        <span>1-on-1 Senior Lawyer Talk</span>
+                        <span>1-on-1 Senior Lawyer Consultation</span>
                       </li>
                       <li className="flex items-center gap-2">
                         <Check className="w-3.5 h-3.5 text-emerald-400 shrink-0" />
@@ -1667,7 +1667,7 @@ export default function MadhyaPradeshLocationClient({ faqs }: Props) {
                       </li>
                       <li className="flex items-center gap-2">
                         <Check className="w-3.5 h-3.5 text-emerald-400 shrink-0" />
-                        <span>Doctor mental paper format</span>
+                        <span>Doctor mental certificate format</span>
                       </li>
                       <li className="flex items-center gap-2">
                         <Check className="w-3.5 h-3.5 text-emerald-400 shrink-0" />
@@ -1688,15 +1688,15 @@ export default function MadhyaPradeshLocationClient({ faqs }: Props) {
                 <div className="rounded-3xl bg-white border border-slate-200 p-6 flex flex-col justify-between shadow-2xs hover:shadow-md transition-shadow">
                   <div className="space-y-4">
                     <span className="text-xs font-bold text-slate-500 uppercase tracking-wider">
-                      Full SRO Filing
+                      Full SRO Registration
                     </span>
-                    <h3 className="text-xl font-extrabold text-slate-900">Done-For-You Filing</h3>
+                    <h3 className="text-xl font-extrabold text-slate-900">Done-For-You Registration</h3>
                     <div className="flex items-baseline gap-1">
                       <span className="text-3xl font-black text-slate-900">₹9,990</span>
                       <span className="text-xs text-slate-500">/ one-time</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Complete end-to-end support including MP Sampada 2.0 booking and lawyer accompaniment at the SRO.
+                      Complete end-to-end support including MP Sampada 2.0 booking and lawyer support at the SRO.
                     </p>
                     <ul className="space-y-2 text-xs text-slate-700 pt-2 border-t border-slate-100">
                       <li className="flex items-center gap-2">
@@ -1705,7 +1705,7 @@ export default function MadhyaPradeshLocationClient({ faqs }: Props) {
                       </li>
                       <li className="flex items-center gap-2">
                         <Check className="w-3.5 h-3.5 text-emerald-600 shrink-0" />
-                        <span>MP Sampada 2.0 slot scheduling</span>
+                        <span>MP Sampada 2.0 slot booking</span>
                       </li>
                       <li className="flex items-center gap-2">
                         <Check className="w-3.5 h-3.5 text-emerald-600 shrink-0" />
@@ -1722,7 +1722,7 @@ export default function MadhyaPradeshLocationClient({ faqs }: Props) {
                     onClick={handleStartDraft}
                     className="mt-6 w-full py-3 rounded-2xl bg-slate-900 text-white text-xs font-extrabold hover:bg-slate-800 transition-colors text-center cursor-pointer"
                   >
-                    Select Filing Plan
+                    Select Registration Plan
                   </a>
                 </div>
               </div>
@@ -1739,7 +1739,7 @@ export default function MadhyaPradeshLocationClient({ faqs }: Props) {
                   12. Frequently Asked Questions: Will Drafting in MP
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Clear answers to key legal questions about Will drafting, MP Sampada filing, probate exemption, and asset transfers in Madhya Pradesh:
+                  Clear answers to key legal questions about Will drafting, MP Sampada registration, probate exemption, and property transfers in Madhya Pradesh:
                 </p>
               </div>
 
@@ -1786,7 +1786,7 @@ export default function MadhyaPradeshLocationClient({ faqs }: Props) {
                   13. Legal Citations &amp; MP Legal Framework
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Our estate planning services strictly adhere to applicable central statutes, state enactments, and authoritative online government portals across Madhya Pradesh:
+                  Our estate planning services strictly adhere to applicable central statutes, state enactments, and trusted online government portals across Madhya Pradesh:
                 </p>
               </div>
 
@@ -1795,10 +1795,10 @@ export default function MadhyaPradeshLocationClient({ faqs }: Props) {
                   <div className="space-y-1.5">
                     <span className="font-extrabold text-slate-900">Primary Statutes:</span>
                     <ul className="space-y-1 text-slate-600 list-disc list-inside">
-                      <li>Indian Succession Act, 1925 (Sections 59, 63, &amp; 213)</li>
-                      <li>Filing Act, 1908 (Sections 18e, 31, &amp; Book III)</li>
+                      <li>Indian Succession Act, 1925 (Sections 59 &amp; 63)</li>
+                      <li>Registration Act, 1908 (Sections 18e, 31, &amp; Book III)</li>
                       <li>Madhya Pradesh Land Revenue Code, 1959 (Sections 109 &amp; 110)</li>
-                      <li>Hindu Succession Act, 1956 (Section 30 joint family wills)</li>
+                      <li>Hindu Succession Act, 1956 (Section 30 coparcenary wills)</li>
                       <li>Indian Stamp Act (Schedule 1-A MP adaptations)</li>
                     </ul>
                   </div>
@@ -1806,17 +1806,17 @@ export default function MadhyaPradeshLocationClient({ faqs }: Props) {
                   <div className="space-y-1.5">
                     <span className="font-extrabold text-slate-900">Official Government Portals:</span>
                     <ul className="space-y-1 text-slate-600 list-disc list-inside">
-                      <li>MP Shop Tax &amp; Filing: <code>sampada.mpigr.gov.in</code></li>
+                      <li>MP Commercial Tax &amp; Registration: <code>sampada.mpigr.gov.in</code></li>
                       <li>MP Revenue &amp; Land Records: <code>mpbhulekh.gov.in</code></li>
                       <li>High Court of Madhya Pradesh: <code>mphc.gov.in</code></li>
-                      <li>Indore Development Office: <code>idaindore.org</code></li>
-                      <li>Bhopal Development Office: <code>bda.nic.in</code></li>
+                      <li>Indore Development Authority: <code>idaindore.org</code></li>
+                      <li>Bhopal Development Authority: <code>bda.nic.in</code></li>
                     </ul>
                   </div>
                 </div>
 
                 <div className="pt-3 border-t border-slate-100 text-[11px] text-slate-500 leading-relaxed">
-                  Disclaimer: Legal information presented on this portal is for educational and procedural guidance regarding Will estate in Madhya Pradesh. Talk with an lawyer ensures single facts and family dynamics are addressed effectively.
+                  Disclaimer: Legal information presented on this portal is for educational and procedural guidance about testamentary succession in Madhya Pradesh. Talk with a lawyer ensures individual facts and family dynamics are addressed effectively.
                 </div>
               </div>
             </section>

@@ -125,14 +125,14 @@ const KERALA_SRO_HUBS = [
 const INITIAL_CHECKLIST = [
   {
     id: "item-1",
-    label: "Two Printed Copies of the Will Paper",
+    label: "Two Printed Copies of the Will Document",
     detail: "Print on plain white A4 sheets. Under Kerala law, stamp paper is not needed for a Will.",
     checked: true,
   },
   {
     id: "item-2",
     label: "Original Aadhaar Card & PAN of Owner (or Passport for NRIs)",
-    detail: "Needed for thumb scans, ID checks, and live photos at the SRO PEARLS desk.",
+    detail: "Mandatory for thumb scans, ID checks, and live photos at the SRO PEARLS desk.",
     checked: true,
   },
   {
@@ -150,7 +150,7 @@ const INITIAL_CHECKLIST = [
   {
     id: "item-5",
     label: "PEARLS Portal e-Token Slip & Fee Slip",
-    detail: "Time-slot booking slip and e-Treasury fee receipt printed from keralasigning.gov.in.",
+    detail: "Time-slot booking slip and e-Treasury fee receipt printed from keralaregistration.gov.in.",
     checked: false,
   },
   {
@@ -259,7 +259,7 @@ export default function KeralaLocationClient({ faqs }: Props) {
               </h1>
 
               <p className="text-base sm:text-lg text-slate-200 leading-relaxed font-normal max-w-2xl">
-                Draft a legally binding Will for your Kerala apartments, family family tharavads, rubber plantations, and cross-border Gulf NRI assets. Benefit from expert legal drafting, PEARLS portal SRO signing, and Section 31 doorstep signing.
+                Draft a legally binding Will for your Kerala apartments, ancestral family tharavads, rubber plantations, and cross-border Gulf NRI assets. Benefit from expert legal drafting, PEARLS portal SRO registration, and Section 31 doorstep signing.
               </p>
 
               <div className="pt-2 flex flex-col sm:flex-row items-stretch sm:items-center gap-4">
@@ -315,7 +315,7 @@ export default function KeralaLocationClient({ faqs }: Props) {
               <div className="mt-3 flex items-center justify-between px-2 text-xs text-slate-300">
                 <span className="flex items-center gap-1.5 font-medium text-slate-300">
                   <Sparkles className="w-3.5 h-3.5 text-[#C65378]" />
-                  Kerala Legal &amp; NRI Estate Estate Blueprint
+                  Kerala Legal &amp; NRI Estate Succession Blueprint
                 </span>
                 <button
                   onClick={() => setShowHighResModal(true)}
@@ -360,10 +360,10 @@ export default function KeralaLocationClient({ faqs }: Props) {
             {/* Stat 3 */}
             <div className="bg-white/70 sm:bg-transparent rounded-xl sm:rounded-none p-2.5 sm:p-3 border border-[#172228]/10 sm:border-0 md:border-l md:border-[#172228]/10 shadow-2xs sm:shadow-none flex flex-col items-center justify-center">
               <span className="block text-sm min-[390px]:text-base sm:text-xl lg:text-2xl font-extrabold text-[#172228] tracking-tight leading-tight whitespace-nowrap">
-                A Choice Probate
+                Optional Probate
               </span>
               <span className="text-[9px] min-[390px]:text-[10px] sm:text-xs font-bold uppercase tracking-wider text-[#55636D] mt-1 leading-tight">
-                Non-Presidency Town Rule
+                Probate Now Optional
               </span>
             </div>
 
@@ -501,16 +501,16 @@ export default function KeralaLocationClient({ faqs }: Props) {
                   <span>KERALA QUICK GUIDE</span>
                 </div>
                 <h2 className="text-xl md:text-2xl font-extrabold text-slate-900 tracking-tight leading-snug mb-6">
-                  Key Highlights: Will Making &amp; Filing in Kerala
+                  Key Highlights: Will Making &amp; Registration in Kerala
                 </h2>
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                   <div className="p-4 rounded-2xl bg-slate-50/70 border border-slate-100 space-y-1.5">
                     <div className="flex items-center gap-2 font-bold text-sm text-slate-900">
                       <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0" />
-                      <span>A Choice Filing</span>
+                      <span>Optional Registration</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Filing a Will at the SRO is a choice under Section 18(e) of the Filing Act, 1908. While a Will signed on plain paper before two witnesses is valid, Book III SRO filing on the PEARLS portal gives strong proof against family fights.
+                      Registering a Will at the SRO is optional under Section 18(e) of the Registration Act, 1908. While a Will signed on plain paper before two witnesses is valid, Book III SRO registration on the PEARLS portal gives strong proof against family fights.
                     </p>
                   </div>
 
@@ -520,7 +520,7 @@ export default function KeralaLocationClient({ faqs }: Props) {
                       <span>No Court Probate Needed</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Kerala is a non-presidency state under the Kerala High Court. Under Section 213 of the Indian Succession Act, court probate is not required in Kerala, letting heirs complete direct title transfers and Pokkuvaravu with a filed Will.
+                      Court probate is not required in Kerala, letting heirs complete direct title transfers and Pokkuvaravu with a registered Will.
                     </p>
                   </div>
 
@@ -540,7 +540,7 @@ export default function KeralaLocationClient({ faqs }: Props) {
                       <span>Thandapper &amp; Pokkuvaravu</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      A filed Will speeds up Thandapper account transfers and Pokkuvaravu (name change) at local Village Offices under the Kerala Transfer of Registry Rules, 1966, without a slow court case.
+                      A registered Will speeds up Thandapper account transfers and Pokkuvaravu (mutation) at local Village Offices under the Kerala Transfer of Registry Rules, 1966, without a slow court case.
                     </p>
                   </div>
                 </div>
@@ -574,10 +574,10 @@ export default function KeralaLocationClient({ faqs }: Props) {
                   1. Will Drafting &amp; Legal Framework in Kerala
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Making a Will in Kerala follows the <strong>Indian Succession Act, 1925</strong>, the <strong>Filing Act, 1908</strong>, and state land rules like the <strong>Kerala Transfer of Registry Rules, 1966</strong>. Any adult of sound mind can pass self-earned homes, family land, and bank funds to chosen heirs without legal limits.
+                  Making a Will in Kerala follows the <strong>Indian Succession Act, 1925</strong>, the <strong>Registration Act, 1908</strong>, and state land rules like the <strong>Kerala Transfer of Registry Rules, 1966</strong>. Any adult of sound mind can pass self-earned homes, family land, and bank funds to chosen heirs without legal limits.
                 </p>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Kerala has unique family laws. After the landmark Supreme Court ruling in <em>Mary Roy v. State of Kerala (1986)</em>, Christian estate in Kerala follows Part V of the Indian Succession Act, giving equal rights to daughters and sons. For Hindu families, the <em>Kerala Joint Hindu Family System (Abolition) Act, 1975</em> ended the old joint birthright system and turned family land into clear personal shares. A well-written Will make sures smooth transfers across flats in Kochi, villas in Trivandrum, and spice farms in Central Travancore.
+                  Kerala has unique family laws. After the landmark Supreme Court ruling in <em>Mary Roy v. State of Kerala (1986)</em>, Christian inheritance in Kerala follows Part V of the Indian Succession Act, giving equal rights to daughters and sons. For Hindu families, the <em>Kerala Joint Hindu Family System (Abolition) Act, 1975</em> ended the old joint birthright system and turned family land into clear personal shares. A well-written Will ensures smooth transfers across flats in Kochi, villas in Trivandrum, and spice farms in Central Travancore.
                 </p>
               </div>
 
@@ -632,13 +632,13 @@ export default function KeralaLocationClient({ faqs }: Props) {
                   <span>FILING RULES</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  2. Is Will Filing Needed in Kerala?
+                  2. Is Will Registration Mandatory in Kerala?
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Under Section 18(e) of the Filing Act, 1908, filing a Will at the SRO is <strong>a choice</strong>. An plain Will signed on plain white paper before two witnesses is valid and accepted by law.
+                  Under Section 18(e) of the Registration Act, 1908, registering a Will at the SRO is <strong>optional</strong>. An unregistered Will signed on plain white paper before two witnesses is valid and accepted by law.
                 </p>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Still, with many Kerala families living abroad and land values rising across towns and coastal belts, senior lawyers strongly advise filing your Will on the PEARLS portal. Book III SRO filing keeps the sealed copy in state hands, stops fake signature claims, and speeds up Pokkuvaravu with Village Officers and city offices.
+                  Still, with many Kerala families living abroad and land values rising across towns and coastal belts, senior lawyers strongly advise registering your Will on the PEARLS portal. Book III SRO registration keeps the sealed copy in state hands, stops fake signature claims, and speeds up Pokkuvaravu with Village Officers and city offices.
                 </p>
               </div>
 
@@ -648,8 +648,8 @@ export default function KeralaLocationClient({ faqs }: Props) {
                   <thead>
                     <tr className="bg-slate-100/80 border-b border-slate-200 text-slate-800">
                       <th className="p-4 font-bold">Feature</th>
-                      <th className="p-4 font-bold text-rose-900 bg-rose-50/60">Filed Will (Kerala PEARLS SRO)</th>
-                      <th className="p-4 font-bold text-slate-800 bg-slate-50/60">Plain Will (Plain Paper)</th>
+                      <th className="p-4 font-bold text-rose-900 bg-rose-50/60">Registered Will (Kerala PEARLS SRO)</th>
+                      <th className="p-4 font-bold text-slate-800 bg-slate-50/60">Unregistered Will (Plain Paper)</th>
                     </tr>
                   </thead>
                   <tbody className="divide-y divide-slate-100 text-slate-700">
@@ -664,7 +664,7 @@ export default function KeralaLocationClient({ faqs }: Props) {
                       <td className="p-4 bg-slate-50/20">Open to claims of fraud, force, or poor health</td>
                     </tr>
                     <tr>
-                      <td className="p-4 font-semibold">Village Office Pokkuvaravu (Name Change)</td>
+                      <td className="p-4 font-semibold">Village Office Pokkuvaravu (Mutation)</td>
                       <td className="p-4 bg-rose-50/20">Direct transfer of Thandapper account</td>
                       <td className="p-4 bg-slate-50/20">Officers often ask for slow court orders</td>
                     </tr>
@@ -674,7 +674,7 @@ export default function KeralaLocationClient({ faqs }: Props) {
                       <td className="p-4 bg-slate-50/20">Long checks and extra indemnity bonds</td>
                     </tr>
                     <tr>
-                      <td className="p-4 font-semibold">Gulf NRI Asset Transfer</td>
+                      <td className="p-4 font-semibold">Gulf NRI Asset Transmission</td>
                       <td className="p-4 bg-rose-50/20">Trusted by Indian banks, funds &amp; embassies</td>
                       <td className="p-4 bg-slate-50/20">Can face family objections and bank delays</td>
                     </tr>
@@ -702,7 +702,7 @@ export default function KeralaLocationClient({ faqs }: Props) {
                   Many Kerala land owners and Gulf NRIs ask if court probate from the Kerala High Court or District Court is required by law before heirs can claim asset. The clear legal answer is <strong>no</strong>.
                 </p>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Under Section 213 and Section 57 of the Indian Succession Act, 1925, court probate is required only for Wills signed inside or covering asset in the old presidency cities of Mumbai, Kolkata, and Chennai. Kerala is a non-presidency state. The Kerala High Court has ruled again and again that probate is a choice for Hindu, Christian, Muslim, Buddhist, Sikh, and Jain Wills signed in Kerala.
+                  Probate is no longer mandatory anywhere in India. The Repealing and Amending Act, 2025 removed Section 213, the old rule for Mumbai, Kolkata, and Chennai. The Kerala High Court has ruled again and again that probate is a choice for Hindu, Christian, Muslim, Buddhist, Sikh, and Jain Wills signed in Kerala.
                 </p>
               </div>
 
@@ -715,17 +715,17 @@ export default function KeralaLocationClient({ faqs }: Props) {
                     Kerala High Court Rulings
                   </h3>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                    Division Bench rulings of the Kerala High Court state clearly that Section 213(1) does not apply to Wills signed outside old presidency cities. Village Offices, city corporations, and banks cannot force heirs to get court probate before updating land records or paying out bank deposits.
+                    Division Bench rulings of the Kerala High Court state clearly that Wills signed in Kerala do not need probate. Since December 2025, this is the rule across India. Village Offices, city corporations, and banks cannot force heirs to get court probate before updating land records or paying out bank deposits.
                   </p>
                   <div className="pt-2 text-xs text-slate-500 flex items-center gap-1.5">
                     <Check className="w-3.5 h-3.5 text-emerald-600" />
-                    <span>Allows fast asset transfer without High Court delays</span>
+                    <span>Allows fast asset transmission without High Court delays</span>
                   </div>
                 </div>
 
                 <div className="bg-white rounded-3xl border border-rose-200 p-6 shadow-xs space-y-3 bg-rose-50/30">
                   <span className="px-3 py-1 rounded-full bg-rose-100 text-[#C65378] text-xs font-extrabold uppercase">
-                    A Choice Filing: Family Fights
+                    Voluntary Filing: Family Disputes
                   </span>
                   <h3 className="font-bold text-base text-slate-900">
                     When is Probate Filed in Kerala District Courts?
@@ -749,10 +749,10 @@ export default function KeralaLocationClient({ faqs }: Props) {
                   <span>SRO JURISDICTION DIRECTORY</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  4. Kerala SRO offices: SRO Area Directory
+                  4. Kerala SRO offices: SRO Jurisdiction Directory
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Kerala operates over 300 SRO offices across 14 revenue districts under the Filing Office, Government of Kerala. Under Section 32 of the Filing Act, 1908, your Will can be filed at the SRO office having area over your permanent residence or where any parcel of your land and flats is situated.
+                  Kerala operates over 300 SRO offices across 14 revenue districts under the Registration Department, Government of Kerala. Under Section 32 of the Registration Act, 1908, your Will can be registered at the SRO office having jurisdiction over your permanent residence or where any parcel of your immovable property is situated.
                 </p>
               </div>
 
@@ -803,7 +803,7 @@ export default function KeralaLocationClient({ faqs }: Props) {
                   <div className="flex flex-wrap items-center justify-between gap-3 pb-3 border-b border-slate-200">
                     <div>
                       <span className="text-xs font-bold uppercase tracking-wider text-[#C65378] block">
-                        Kerala Filing Office
+                        Kerala Registration Department
                       </span>
                       <h3 className="text-lg font-extrabold text-slate-900">
                         {activeHubData.sro}
@@ -824,14 +824,14 @@ export default function KeralaLocationClient({ faqs }: Props) {
                       <p className="text-slate-600">{activeHubData.timings}</p>
                     </div>
                     <div className="md:col-span-2 space-y-1">
-                      <span className="font-bold text-slate-900 block">Key Localities in Area:</span>
+                      <span className="font-bold text-slate-900 block">Key Localities in Jurisdiction:</span>
                       <p className="text-slate-600 leading-relaxed">{activeHubData.areas}</p>
                     </div>
                   </div>
 
                   <div className="pt-3 flex flex-wrap gap-4 items-center justify-between border-t border-slate-200/70 text-xs">
                     <span className="text-slate-500">
-                      Official PEARLS Portal: <strong>keralasigning.gov.in</strong>
+                      Official PEARLS Portal: <strong>keralaregistration.gov.in</strong>
                     </span>
                     <Link
                       href="/contact"
@@ -856,7 +856,7 @@ export default function KeralaLocationClient({ faqs }: Props) {
                   5. Regional Cities: Will Drafting Across Kerala
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Kerala possesses diverse regional wealth profiles, from maritime commerce and IT penthouses in Kochi to office estates in Trivandrum, trading enterprises in Calicut, and sprawling spice plantations in Central Travancore. Our legal team provides customized drafting, PEARLS portal slot scheduling, and SRO accompaniment across all primary regional cities:
+                  Kerala possesses diverse regional wealth profiles, from maritime commerce and IT penthouses in Kochi to administrative estates in Trivandrum, trading enterprises in Calicut, and sprawling spice plantations in Central Travancore. Our legal team provides customized drafting, PEARLS portal slot scheduling, and SRO accompaniment across all primary regional cities:
                 </p>
               </div>
 
@@ -867,7 +867,7 @@ export default function KeralaLocationClient({ faqs }: Props) {
                     <div className="flex items-center justify-between gap-2">
                       <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-rose-50 text-[#C65378] border border-rose-100">
                         <MapPin className="w-3.5 h-3.5" />
-                        Shop &amp; Maritime Capital
+                        Commercial &amp; Maritime Capital
                       </span>
                       <span className="text-[11px] font-semibold text-slate-500 bg-slate-100 px-2.5 py-1 rounded-lg">
                         SRO Ernakulam &amp; Thrikkakara
@@ -887,7 +887,7 @@ export default function KeralaLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Specialized <strong>Will drafting services in Kochi</strong> for luxury waterfront apartments, GCDA home layouts, tech startup equity, and family trading firms. Formulates clear clauses for cooperative society transfers, shared car park allocations, and Gulf NRI cross-border estate coordination.
+                      Specialized <strong>Will drafting services in Kochi</strong> for luxury waterfront apartments, GCDA housing layouts, tech startup equity, and family trading firms. Formulates clear clauses for cooperative society transfers, shared car park allocations, and Gulf NRI cross-border estate coordination.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -941,7 +941,7 @@ export default function KeralaLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Customized <strong>Will drafting services in Thiruvananthapuram</strong> for senior civil servants, Technopark IT professionals, and traditional home estates. Handles TRIDA plot transfers, family family home bequests, and bank deposit nominations with precision.
+                      Customized <strong>Will drafting services in Thiruvananthapuram</strong> for senior civil servants, Technopark IT professionals, and traditional housing estates. Handles TRIDA plot transfers, ancestral family home bequests, and bank deposit nominations with precision.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -950,7 +950,7 @@ export default function KeralaLocationClient({ faqs }: Props) {
                         <span>SRO Hub: District Court Road, Vanchiyoor &amp; Kazhakkoottam Bypass</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Doorstep signing for retired officials and seniors across Kowdiar and Sasthamangalam, with PEARLS token booking.
+                        Doorstep registration for retired officials and seniors across Kowdiar and Sasthamangalam, with PEARLS token booking.
                       </p>
                     </div>
                   </div>
@@ -975,7 +975,7 @@ export default function KeralaLocationClient({ faqs }: Props) {
                     <div className="flex items-center justify-between gap-2">
                       <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-rose-50 text-[#C65378] border border-rose-100">
                         <MapPin className="w-3.5 h-3.5" />
-                        Malabar Shop Hub
+                        Malabar Commercial Hub
                       </span>
                       <span className="text-[11px] font-semibold text-slate-500 bg-slate-100 px-2.5 py-1 rounded-lg">
                         SRO Kozhikode Civil Station
@@ -995,7 +995,7 @@ export default function KeralaLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Full <strong>Will drafting services in Kozhikode</strong> for prominent trading business houses, timber and export enterprises, and Gulf Malayali families. Structures bequests compliant with secular and Muslim estate norms, preventing title clouding on prime shop land.
+                      Full <strong>Will drafting services in Kozhikode</strong> for prominent trading business houses, timber and export enterprises, and Gulf Malayali families. Structures bequests compliant with secular and Muslim succession norms, preventing title clouding on prime commercial land.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1004,7 +1004,7 @@ export default function KeralaLocationClient({ faqs }: Props) {
                         <span>SRO Hub: Collectorate Civil Station, Wayanad Road</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Seamless PEARLS signing, Calicut City Board name change help, and cross-border Gulf estate harmonization.
+                        Seamless PEARLS registration, Calicut Corporation mutation help, and cross-border Gulf estate harmonization.
                       </p>
                     </div>
                   </div>
@@ -1049,7 +1049,7 @@ export default function KeralaLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Tailored <strong>Will drafting services in Thrissur</strong> for gold jewellery merchants, private bankers, and NRI asset investors. Features clear asset inventory schedules for physical gold sovereigns, bank locker access, shop showrooms, and family temple-town assets.
+                      Tailored <strong>Will drafting services in Thrissur</strong> for gold jewellery merchants, private bankers, and NRI property investors. Features clear asset inventory schedules for physical gold sovereigns, bank locker access, commercial showrooms, and ancestral temple-town properties.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1058,7 +1058,7 @@ export default function KeralaLocationClient({ faqs }: Props) {
                         <span>SRO Hub: Civil Station Complex, Ayyanthole</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Complete papers review, Ayyanthole SRO appointment booking, and certified Book III delivery.
+                        Complete documentation review, Ayyanthole SRO appointment booking, and certified Book III delivery.
                       </p>
                     </div>
                   </div>
@@ -1103,7 +1103,7 @@ export default function KeralaLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Dedicated <strong>Will drafting services in Kollam</strong> for cashew processing entrepreneurs, seafood exporters, and backwater resort assets. Formulates estate plans that secure shop operational continuity and resolve multi-heir coastal land partitions.
+                      Dedicated <strong>Will drafting services in Kollam</strong> for cashew processing entrepreneurs, seafood exporters, and backwater resort properties. Formulates succession plans that secure commercial operational continuity and resolve multi-heir coastal land partitions.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1157,7 +1157,7 @@ export default function KeralaLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Expert <strong>Will drafting services in Kannur</strong> and Thalassery for Gulf non-resident Malayalis and handloom business proprietors. Resolves Marumakkathayam family asset split legacies and make sures clean title transfer of independent houses and airport-belt shop plots.
+                      Expert <strong>Will drafting services in Kannur</strong> and Thalassery for Gulf non-resident Malayalis and handloom business proprietors. Resolves Marumakkathayam ancestral property partition legacies and ensures clean title transfer of independent houses and airport-belt commercial plots.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1166,7 +1166,7 @@ export default function KeralaLocationClient({ faqs }: Props) {
                         <span>SRO Hub: Civil Station, Kannur &amp; Sub-Registry, Thalassery</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Overseas NRI online talk, PEARLS appointment booking, and local lawyer accompaniment.
+                        Overseas NRI online consultation, PEARLS appointment booking, and local lawyer accompaniment.
                       </p>
                     </div>
                   </div>
@@ -1220,7 +1220,7 @@ export default function KeralaLocationClient({ faqs }: Props) {
                         <span>SRO Hub: Mini Civil Station, Collectorate, Kottayam &amp; Pala SRO</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Christian estate compliance, estate inventory mapping, and Thandapper name change support.
+                        Christian succession compliance, estate inventory mapping, and Thandapper mutation support.
                       </p>
                     </div>
                   </div>
@@ -1245,7 +1245,7 @@ export default function KeralaLocationClient({ faqs }: Props) {
                     <div className="flex items-center justify-between gap-2">
                       <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-rose-50 text-[#C65378] border border-rose-100">
                         <Building className="w-3.5 h-3.5" />
-                        Agro-Plant &amp; Granary Belt
+                        Agro-Industrial &amp; Granary Belt
                       </span>
                       <span className="text-[11px] font-semibold text-slate-500 bg-slate-100 px-2.5 py-1 rounded-lg">
                         SRO Palakkad &amp; Chittur
@@ -1259,13 +1259,13 @@ export default function KeralaLocationClient({ faqs }: Props) {
                     <div className="flex flex-wrap gap-1.5 text-[11px] text-slate-600">
                       <span className="px-2 py-0.5 rounded-md bg-slate-100 font-medium">Palakkad Town</span>
                       <span className="px-2 py-0.5 rounded-md bg-slate-100 font-medium">Ottapalam</span>
-                      <span className="px-2 py-0.5 rounded-md bg-slate-100 font-medium">Kanjikode Plant</span>
+                      <span className="px-2 py-0.5 rounded-md bg-slate-100 font-medium">Kanjikode Industrial</span>
                       <span className="px-2 py-0.5 rounded-md bg-slate-100 font-medium">Chittur</span>
                       <span className="px-2 py-0.5 rounded-md bg-slate-100 font-medium">Alathur</span>
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Customized <strong>Will drafting services in Palakkad</strong> for farm paddy landholders, family agraharam assets, and Kanjikode plant manufacturing units. Ensures seamless revenue record transitions under the Kerala Land Reforms Act and state revenue rules.
+                      Customized <strong>Will drafting services in Palakkad</strong> for farm paddy landholders, ancestral agraharam properties, and Kanjikode industrial manufacturing units. Ensures seamless revenue record transitions under the Kerala Land Reforms Act and state revenue rules.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1274,13 +1274,13 @@ export default function KeralaLocationClient({ faqs }: Props) {
                         <span>SRO Hub: Civil Station, Palakkad &amp; Sub-District Registry, Ottapalam</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Farmland survey scheduling, Kanjikode leasehold transfer, and PEARLS portal signing.
+                        Farmland survey scheduling, Kanjikode leasehold transmission, and PEARLS portal registration.
                       </p>
                     </div>
                   </div>
 
                   <div className="pt-4 mt-4 border-t border-slate-100 flex items-center justify-between">
-                    <span className="text-xs font-bold text-slate-500">Paddy Land &amp; Plant Units</span>
+                    <span className="text-xs font-bold text-slate-500">Paddy Land &amp; Industrial Units</span>
                     <Link
                       href="/start"
                       onClick={handleStartDraft}
@@ -1303,7 +1303,7 @@ export default function KeralaLocationClient({ faqs }: Props) {
                   <span>STEP-BY-STEP GUIDE</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  6. Step-by-Step SOP: Drafting to PEARLS Portal Filing
+                  6. Step-by-Step SOP: Drafting to PEARLS Portal Registration
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
                   Follow this clear 5-step process to write, sign, and record your Will before the SRO in Kerala:
@@ -1362,7 +1362,7 @@ export default function KeralaLocationClient({ faqs }: Props) {
                       PEARLS Slot Booking
                     </h3>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Book your time slot on the PEARLS portal (keralasigning.gov.in) and pay the flat ₹100 state fee online.
+                      Book your time slot on the PEARLS portal (keralaregistration.gov.in) and pay the flat ₹100 state fee online.
                     </p>
                   </div>
                 </div>
@@ -1391,10 +1391,10 @@ export default function KeralaLocationClient({ faqs }: Props) {
                   <span>HOME VISIT FOR SENIORS</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  7. Section 31 Doorstep SRO Filing for Senior Citizens
+                  7. Section 31 Doorstep SRO Registration for Senior Citizens
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  For senior, unwell, or bedridden owners living across Kochi, Trivandrum, Kozhikode, or family tharavads, a trip to the SRO desk can be hard. Under <strong>Section 31 of the Filing Act, 1908</strong>, the SRO officer has the legal right to visit a private home, care home, or hospital room to record a Will.
+                  For senior, unwell, or bedridden owners living across Kochi, Trivandrum, Kozhikode, or ancestral tharavads, a trip to the SRO desk can be hard. Under <strong>Section 31 of the Registration Act, 1908</strong>, the SRO officer has the legal right to visit a private home, care home, or hospital room to record a Will.
                 </p>
               </div>
 
@@ -1446,7 +1446,7 @@ export default function KeralaLocationClient({ faqs }: Props) {
                   <span>PAPER CHECKLIST</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  8. Paper Checklist for Kerala SRO offices
+                  8. Document Checklist for Kerala SRO offices
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
                   Keep your papers ready before you book your SRO slot. You have checked <strong>{checkedCount} of {checklist.length}</strong> needed items:
@@ -1496,7 +1496,7 @@ export default function KeralaLocationClient({ faqs }: Props) {
                   <span>LAND AND HOMES</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  9. Kerala Asset Types: Urban Flats, Farmland &amp; Gulf Assets
+                  9. Kerala Property Types: Urban Flats, Farmland &amp; Gulf Assets
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
                   Asset transfer rules in Kerala depend on the type of land and local office records:
@@ -1550,10 +1550,10 @@ export default function KeralaLocationClient({ faqs }: Props) {
                   <span>STATE FEE TABLE</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  10. Official Kerala Filing Fees &amp; PEARLS Charges
+                  10. Official Kerala Registration Fees &amp; PEARLS Charges
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  While sale deeds charge 8% stamp duty and filing fees in Kerala, Wills pay zero stamp duty. State charges on the PEARLS portal are very small:
+                  While sale deeds charge 8% stamp duty and registration fees in Kerala, Wills pay zero stamp duty. State charges on the PEARLS portal are very small:
                 </p>
               </div>
 
@@ -1573,7 +1573,7 @@ export default function KeralaLocationClient({ faqs }: Props) {
                       <td className="p-4">State of Kerala</td>
                     </tr>
                     <tr>
-                      <td className="p-4 font-semibold">SRO Book III Filing Fee</td>
+                      <td className="p-4 font-semibold">SRO Book III Registration Fee</td>
                       <td className="p-4 font-bold text-[#C65378]">₹100 (Flat State Fee)</td>
                       <td className="p-4">PEARLS Portal via e-Treasury</td>
                     </tr>
@@ -1618,7 +1618,7 @@ export default function KeralaLocationClient({ faqs }: Props) {
                       Online Will Drafting
                     </h3>
                     <div className="text-3xl font-black text-slate-900">
-                      ₹1,990
+                      ₹2,490
                     </div>
                     <p className="text-xs text-slate-600">
                       Best for single owners with flats, bank savings, and mutual funds.
@@ -1657,7 +1657,7 @@ export default function KeralaLocationClient({ faqs }: Props) {
                       Complete Plan
                     </span>
                     <h3 className="font-extrabold text-xl text-slate-900">
-                      Lawyer Talk
+                      Lawyer Consultation
                     </h3>
                     <div className="text-3xl font-black text-slate-900">
                       ₹4,990
@@ -1699,7 +1699,7 @@ export default function KeralaLocationClient({ faqs }: Props) {
                       Doorstep SRO
                     </span>
                     <h3 className="font-extrabold text-xl text-slate-900">
-                      Complete SRO Filing
+                      Complete SRO Registration
                     </h3>
                     <div className="text-3xl font-black text-slate-900">
                       ₹9,990
@@ -1747,7 +1747,7 @@ export default function KeralaLocationClient({ faqs }: Props) {
                   12. Frequently Asked Questions: Will Drafting in Kerala
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Simple, clear answers to common questions on writing a Will, Christian estate, and SRO filing in Kerala:
+                  Simple, clear answers to common questions on writing a Will, Christian succession, and SRO registration in Kerala:
                 </p>
               </div>
 
@@ -1789,7 +1789,7 @@ export default function KeralaLocationClient({ faqs }: Props) {
                   <span>LAW REFERENCES</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  13. Legal Citations &amp; Kerala Filing Portals
+                  13. Legal Citations &amp; Kerala Registration Portals
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
                   Our Will formats follow all central Indian laws and Kerala state land rules:
@@ -1802,16 +1802,16 @@ export default function KeralaLocationClient({ faqs }: Props) {
                     Indian Succession Act 1925
                   </span>
                   <p className="text-xs text-slate-600">
-                    Part V (Christian Law), Sections 59, 61, 63, and Section 213 (No Court Probate Needed).
+                    Part V (Christian Law), Sections 59, 61, and 63. Section 213, the old probate rule, was removed in December 2025.
                   </p>
                 </div>
 
                 <div className="bg-white rounded-2xl border border-slate-200/80 p-5 space-y-1.5 shadow-xs">
                   <span className="font-bold text-xs text-slate-900 block">
-                    Filing Act 1908
+                    Registration Act 1908
                   </span>
                   <p className="text-xs text-slate-600">
-                    Section 18(e) (A Choice Filing) and Section 31 (Home Visit by SRO).
+                    Section 18(e) (Optional Registration) and Section 31 (Home Visit by SRO).
                   </p>
                 </div>
 
@@ -1829,7 +1829,7 @@ export default function KeralaLocationClient({ faqs }: Props) {
                     Kerala PEARLS Portal
                   </span>
                   <p className="text-xs text-slate-600">
-                    State SRO booking website: <code>keralasigning.gov.in</code>.
+                    State SRO booking website: <code>keralaregistration.gov.in</code>.
                   </p>
                 </div>
               </div>
@@ -1838,7 +1838,7 @@ export default function KeralaLocationClient({ faqs }: Props) {
             {/* BOTTOM CONVERSION CTA BANNER */}
             <section className="rounded-3xl bg-gradient-to-br from-[#172228] to-[#212F35] text-white p-8 sm:p-12 text-center space-y-5 shadow-xl">
               <h3 className="text-2xl sm:text-3xl md:text-4xl font-extrabold text-white">
-                Protect Your Kerala Assets &amp; NRI Family Legacy
+                Protect Your Kerala Properties &amp; NRI Family Legacy
               </h3>
               <p className="text-sm sm:text-base text-slate-200 max-w-2xl mx-auto leading-relaxed">
                 Do not leave your hard-earned Kerala flats, family farms, or Gulf savings to court delays. Draft a valid Will online today or speak with our senior Kerala High Court lawyers.
@@ -1855,7 +1855,7 @@ export default function KeralaLocationClient({ faqs }: Props) {
                   href="/contact"
                   className="w-full sm:w-auto px-6 py-3.5 rounded-full bg-white/10 text-white font-bold text-sm sm:text-base hover:bg-white/20 transition-all border border-white/20"
                 >
-                  Book Lawyer Talk
+                  Book Lawyer Consultation
                 </Link>
               </div>
             </section>
@@ -1901,7 +1901,7 @@ export default function KeralaLocationClient({ faqs }: Props) {
           >
             <div className="flex items-center justify-between pb-3 border-b border-slate-200">
               <span className="font-bold text-sm text-slate-900">
-                Visual Blueprint: Kerala Will Drafting &amp; Asset Estate Framework
+                Visual Blueprint: Kerala Will Drafting &amp; Property Succession Framework
               </span>
               <button
                 onClick={() => setShowHighResModal(false)}
@@ -1920,7 +1920,7 @@ export default function KeralaLocationClient({ faqs }: Props) {
               />
             </div>
             <div className="pt-3 flex items-center justify-between text-xs text-slate-500">
-              <span>Kerala SRO Filed &amp; PEARLS Portal Compliant</span>
+              <span>Kerala SRO Registered &amp; PEARLS Portal Compliant</span>
               <Link
                 href="/start"
                 onClick={(e) => {

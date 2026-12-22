@@ -84,8 +84,8 @@ export default function ToolsClient({ initialTools }: ToolsClientProps) {
 
           {/* Subtitle */}
           <p className="max-w-2xl mx-auto text-[0.98rem] sm:text-[1.08rem] leading-[1.65] text-[#49585F] font-normal">
-            Explore free free diagnostic tools for Indian inheritance, state-wise
-            estate court fee tools, NRI Will checkers, and probate readiness.
+            Explore free diagnostic tools for Indian inheritance, state-wise
+            succession court fee tools, NRI Will checkers, and probate readiness.
           </p>
 
           {/* Search Bar matching Sitemap */}
@@ -244,7 +244,7 @@ export default function ToolsClient({ initialTools }: ToolsClientProps) {
             </h3>
             <p className="text-xs sm:text-sm text-[#49585F] mt-1 max-w-xl">
               Download lawyer-drafted plain paper Wills, Hindi wasiyatnama, codicils,
-              and release deeds compliant with the Indian Succession Act.
+              and relinquishment deeds compliant with the Indian Succession Act.
             </p>
           </div>
           <Link
@@ -297,7 +297,7 @@ export default function ToolsClient({ initialTools }: ToolsClientProps) {
                   Lawyer Vetted Algorithms
                 </h3>
                 <p className="text-xs sm:text-sm text-[#49585F] leading-relaxed">
-                  Engineered and checked by estate lawyers at AMA Legal Solutions
+                  Engineered and checked by succession lawyers at AMA Legal Solutions
                   for real-world validity across all Indian High Courts.
                 </p>
               </div>

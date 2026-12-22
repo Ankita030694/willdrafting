@@ -54,7 +54,7 @@ const NRI_SRI_LANKA_SCENARIOS: NriSriLankaScenario[] = [
     legalMechanism:
       "Under Section 5 of the Indian Succession Act 1925, Indian flats follow Indian law. An Indian Will naming an executor enables fast transfer of society shares and property tax records.",
     statutoryPrecedent:
-      "Indian Succession Act 1925 ss. 5 & 213 (Probate rules)",
+      "Indian Succession Act 1925 s. 5",
     recommendedInstrument:
       "Indian Will with Housing Society & Municipal Khata Directives",
     checklist: [

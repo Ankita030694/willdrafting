@@ -1,3 +1,5 @@
+import { displayPhone } from "@/lib/authValidation";
+
 function getAppBaseUrl(): string {
   if (process.env.APP_URL) return process.env.APP_URL.replace(/\/+$/, "");
   if (process.env.NEXT_PUBLIC_APP_URL) return process.env.NEXT_PUBLIC_APP_URL.replace(/\/+$/, "");
@@ -156,7 +158,8 @@ export async function sendNewLeadAlertEmail(lead: {
   if (recipients.length === 0) return;
 
   const name = lead.name?.trim() || "Name not given";
-  const phone = (lead.phone || "").replace(/\D/g, "").slice(-10);
+  const phone = lead.phone ? displayPhone(lead.phone) : "";
+  const phoneDigits = phone.replace(/\D/g, "");
   const source = LEAD_SOURCE_LABELS[lead.source] || lead.source;
   const when = new Date().toLocaleString("en-IN", { timeZone: "Asia/Kolkata", dateStyle: "medium", timeStyle: "short" });
   const adminUrl = `${getAppBaseUrl()}/authority/users`;
@@ -165,9 +168,9 @@ export async function sendNewLeadAlertEmail(lead: {
     ["Name", name, escapeHtml(name)],
     [
       "Mobile",
-      phone ? `+91 ${phone}` : "Not given",
+      phone || "Not given",
       phone
-        ? `<a href="tel:+91${phone}">+91 ${phone}</a> &middot; <a href="https://wa.me/91${phone}">WhatsApp</a>`
+        ? `<a href="tel:+${phoneDigits}">${escapeHtml(phone)}</a> &middot; <a href="https://wa.me/${phoneDigits}">WhatsApp</a>`
         : "Not given",
     ],
     [

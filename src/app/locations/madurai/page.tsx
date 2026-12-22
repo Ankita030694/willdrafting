@@ -78,7 +78,7 @@ export const metadata: Metadata = {
 const MADURAI_FAQS = [
   {
     q: "Is court probate mandatory for a Will in Madurai?",
-    a: "No. Under Section 213 read with Section 57 of the Indian Succession Act, 1925, probate is mandatory only within the historical presidency towns of Chennai, Mumbai, and Kolkata. Madurai lies outside the original civil jurisdiction of Chennai. The Madras High Court and Supreme Court have established that probate is not compulsory for Hindu, Jain, Sikh, and Buddhist Wills in Madurai. A registered Will provides full authority for direct property and bank transmission.",
+    a: "No. Probate is no longer mandatory anywhere in India. The Repealing and Amending Act, 2025 removed Section 213, the old rule for Mumbai, Kolkata, and Chennai. Madurai lies outside the original civil jurisdiction of Chennai. The Madras High Court and Supreme Court have established that probate is not compulsory for Hindu, Jain, Sikh, and Buddhist Wills in Madurai. A registered Will provides full authority for direct property and bank transmission.",
   },
   {
     q: "Is Will registration mandatory under Tamil Nadu Registration Department rules?",
@@ -90,7 +90,7 @@ const MADURAI_FAQS = [
   },
   {
     q: "What is the official government fee to register a Will in Madurai?",
-    a: "Wills are completely exempt from stamp duty across Tamil Nadu under the Indian Stamp Act, 1899. At Madurai Sub-Registrar offices via TNREGINET, you only pay a flat government registration fee of ₹100, plus nominal computer scanning and user charges of approximately ₹100 to ₹150. You do not pay any percentage-based stamp duty or property transfer tax.",
+    a: "Wills are fully exempt from stamp duty across Tamil Nadu under the Indian Stamp Act, 1899. At Madurai Sub-Registrar offices via TNREGINET, you only pay a flat government registration fee of ₹100, plus nominal computer scanning and user charges of about ₹100 to ₹150. You do not pay any percentage-based stamp duty or property transfer tax.",
   },
   {
     q: "How does a registered Will help in transferring Patta on the Tamil Nilam portal?",
@@ -135,7 +135,7 @@ export default function MaduraiLocationPage() {
         url: canonicalUrl,
         name: "Will Drafting in Madurai: Registration & Probate Law Guide",
         description:
-          "Draft and register your Will in Madurai. Expert Madras High Court probate advice, asset split, and lawyer talk in Madurai and.",
+          "Draft and register your Will in Madurai. Expert Madras High Court probate advice, asset split, and lawyer consultation in Madurai and.",
         isPartOf: {
           "@type": "WebSite",
           "@id": "https://www.willdrafting.in/#website",
@@ -182,7 +182,7 @@ export default function MaduraiLocationPage() {
         "@id": `${canonicalUrl}#legalservice`,
         name: "WillDrafting Madurai - Estate Planning, Registration & Probate Guidance",
         description:
-          "Professional Will drafting, lawyer check, Tamil Nadu TNREGINET SRO filing, and Madras High Court Madurai Bench probate.",
+          "Expert Will drafting, lawyer check, Tamil Nadu TNREGINET SRO registration, and Madras High Court Madurai Bench probate.",
         url: canonicalUrl,
         image: imageUrl,
         telephone: "+91-8700343611",
@@ -209,14 +209,14 @@ export default function MaduraiLocationPage() {
           { "@type": "City", name: "Avaniyapuram" },
           { "@type": "City", name: "Thirumangalam" },
         ],
-        priceRange: "₹1,990 - ₹9,990",
+        priceRange: "₹2,490 - ₹9,990",
         hasOfferCatalog: {
           "@type": "OfferCatalog",
           name: "Madurai Will Drafting & Registration Services",
           itemListElement: [
             {
               "@type": "Offer",
-              price: "1990",
+              price: "2490",
               priceCurrency: "INR",
               itemOffered: {
                 "@type": "Service",
@@ -256,7 +256,7 @@ export default function MaduraiLocationPage() {
             "@type": "HowToStep",
             position: 1,
             name: "List Your Madurai Assets and Beneficiaries",
-            text: "Itemize your Madurai assets including home plots, family assets, shop shops, bank deposits, and demat accounts. Appoint your heirs and a trusted executor.",
+            text: "Itemize your Madurai assets including housing plots, ancestral properties, commercial shops, bank deposits, and demat accounts. Appoint your beneficiaries and a trusted executor.",
           },
           {
             "@type": "HowToStep",
@@ -268,19 +268,19 @@ export default function MaduraiLocationPage() {
             "@type": "HowToStep",
             position: 3,
             name: "Execute Before Two Independent Witnesses",
-            text: "Print the Will on plain A4 sheets and sign each page before two independent adult witnesses who are not heirs under the paper.",
+            text: "Print the Will on plain A4 sheets and sign each page before two independent adult witnesses who are not beneficiaries under the document.",
           },
           {
             "@type": "HowToStep",
             position: 4,
             name: "Book Appointment on TNREGINET Portal",
-            text: "Schedule an appointment on tnreginet.gov.in for your local Madurai SRO office and pay the nominal ₹100 filing fee online.",
+            text: "Schedule an appointment on tnreginet.gov.in for your jurisdictional Madurai SRO office and pay the nominal ₹100 registration fee online.",
           },
           {
             "@type": "HowToStep",
             position: 5,
             name: "Complete Biometric Verification at Sub-Registrar Office",
-            text: "Attend the SRO office with both witnesses and original Aadhaar cards for biometric thumbprinting, web-camera photo capture, and official Book III filing.",
+            text: "Attend the SRO office with both witnesses and original Aadhaar cards for biometric thumbprinting, web-camera photo capture, and official Book III registration.",
           },
         ],
       },

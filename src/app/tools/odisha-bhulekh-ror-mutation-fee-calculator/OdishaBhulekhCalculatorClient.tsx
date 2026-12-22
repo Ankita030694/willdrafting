@@ -70,7 +70,7 @@ const FAQS = [
   },
   {
     q: "Is probate of a Will mandatory in Odisha for RoR land mutation?",
-    a: "No. Under Section 213 read with Section 57 of the Indian Succession Act, probate is not mandatory for Wills executed by Hindus in the State of Odisha outside the Presidency towns. A registered Will can be submitted directly before the Tahasildar for RoR correction, provided no contentious civil dispute arises.",
+    a: "No. Probate is not mandatory in Odisha. Since December 2025, it is optional across India. A registered Will can be submitted directly before the Tahasildar for RoR correction, provided no contentious civil dispute arises.",
   },
   {
     q: "What documents are required to mutate inherited land before an Odisha Tahasildar?",
@@ -1084,11 +1084,9 @@ Under the ruling of the Hon'ble High Court of Orissa, probate is not mandatory f
                   <strong> This is legally incorrect in Odisha.</strong>
                 </p>
                 <p>
-                  Under <strong>Section 213(2) read with Section 57 of the Indian Succession Act, 1925</strong>,
-                  the requirement of obtaining probate or Letters of Administration applies only to Wills
-                  executed within the local limits of the ordinary original civil jurisdiction of the High
-                  Courts at Calcutta, Madras, and Bombay, or Wills relating to immovable property situated
-                  within those Presidency towns.
+                  The <strong>Repealing and Amending Act, 2025</strong> removed Section 213 of the Indian
+                  Succession Act in December 2025. That section had made probate compulsory for most Wills in
+                  Mumbai, Chennai, and Kolkata. Probate is now a choice across India.
                 </p>
                 <p>
                   The <strong>Hon&rsquo;ble High Court of Orissa</strong> has repeatedly reaffirmed (including
@@ -1340,7 +1338,7 @@ Under the ruling of the Hon'ble High Court of Orissa, probate is not mandatory f
                     <strong>Challenge:</strong> Tahasil clerk insisted on High Court probate certificate.
                   </p>
                   <p className="text-slate-600 leading-relaxed">
-                    <strong>Resolution:</strong> Counsel cited Section 213(2) of Indian Succession Act and
+                    <strong>Resolution:</strong> Counsel cited the law on optional probate and
                     Orissa High Court precedents. The Tahasildar verified the registered Will with attesting
                     witness affidavits and passed Form 13 order without demanding probate.
                   </p>
@@ -1611,7 +1609,7 @@ Under the ruling of the Hon'ble High Court of Orissa, probate is not mandatory f
                 <p className="text-xs font-bold text-slate-900 mb-1">Why Write a Will Now?</p>
                 <p className="text-xs text-slate-600 leading-relaxed">
                   A clear Will protects your family from long Tahasildar disputes. You decide exactly who
-                  gets your agricultural plots and homestead land. It stops partition fights among relatives.
+                  gets your agricultural plots and homestead land. It stops partition disputes among relatives.
                 </p>
               </div>
               <div className="p-4 rounded-xl bg-white/80 border border-slate-200">
@@ -1624,7 +1622,7 @@ Under the ruling of the Hon'ble High Court of Orissa, probate is not mandatory f
               <div className="p-4 rounded-xl bg-white/80 border border-slate-200">
                 <p className="text-xs font-bold text-slate-900 mb-1">How Our Legal Team Helps</p>
                 <p className="text-xs text-slate-600 leading-relaxed">
-                  Our advocates draft fight-proof Wills with exact Hal Khata and Plot numbers. We also guide
+                  Our advocates draft dispute-proof Wills with exact Hal Khata and Plot numbers. We also guide
                   you through Tahasildar Form 3 notices and ensure smooth digital Khatiyan updates.
                 </p>
               </div>
@@ -1650,7 +1648,7 @@ Under the ruling of the Hon'ble High Court of Orissa, probate is not mandatory f
               </div>
               <p className="text-xs text-slate-600 leading-relaxed">
                 Expert in state revenue laws, Record of Rights mutation disputes, Tahasildar appeals,
-                and fight-proof Will structuring for Indian landowners.
+                and dispute-proof Will structuring for Indian landowners.
               </p>
               <div className="pt-2 border-t border-slate-100 flex items-center justify-between text-[11px] font-bold text-slate-700">
                 <span>AMA Legal Solutions</span>
@@ -1707,7 +1705,7 @@ Under the ruling of the Hon'ble High Court of Orissa, probate is not mandatory f
                   className="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-full bg-slate-900 hover:bg-slate-800 text-white font-bold text-xs transition-colors"
                 >
                   <PhoneCall className="w-3.5 h-3.5" />
-                  <span>Schedule Lawyer Talk</span>
+                  <span>Schedule Lawyer Consultation</span>
                 </Link>
               </div>
 

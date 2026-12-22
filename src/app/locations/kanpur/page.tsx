@@ -11,7 +11,7 @@ export const metadata: Metadata = {
     absolute: "Will Drafting in Kanpur: Online Will Registration Guide",
   },
   description:
-    "Secure your family assets in Kanpur. Professional lawyer drafting, UP IGRS registration assistance, and KDA property succession support online.",
+    "Secure your family assets in Kanpur. Expert lawyer drafting, UP IGRS registration assistance, and KDA property succession support online.",
   keywords: [
     "will drafting in kanpur",
     "will registration up igrs kanpur",
@@ -50,7 +50,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Will Drafting in Kanpur: Online Will Registration Guide",
     description:
-      "Secure your family assets in Kanpur. Professional lawyer drafting, UP IGRS registration assistance, and KDA property succession support online.",
+      "Secure your family assets in Kanpur. Expert lawyer drafting, UP IGRS registration assistance, and KDA property succession support online.",
     url: "https://www.willdrafting.in/locations/kanpur",
     siteName: "WillDrafting.in",
     locale: "en_IN",
@@ -68,7 +68,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Will Drafting in Kanpur: Online Will Registration Guide",
     description:
-      "Secure your family assets in Kanpur. Professional lawyer drafting, UP IGRS registration assistance, and KDA property succession support online.",
+      "Secure your family assets in Kanpur. Expert lawyer drafting, UP IGRS registration assistance, and KDA property succession support online.",
     images: ["https://www.willdrafting.in/images/will-drafting-in-kanpur-og.jpg"],
   },
   robots: {
@@ -86,8 +86,8 @@ export const KANPUR_FAQS = [
     a: "No. Under Section 18(e) of the Registration Act, 1908, registering a Will is optional across Uttar Pradesh. A Will written on plain paper and attested by two independent witnesses is legally binding. However, for Kanpur Development Authority (KDA) plots, Kanpur Nagar Nigam municipal mutations, and industrial asset transfers, registering the Will on IGRSUP provides official authenticity and prevents probate or title challenges.",
   },
   {
-    q: "Why is a registered Will essential for KDA property mutation in Kanpur?",
-    a: "The Kanpur Development Authority (KDA) at Moti Jheel governs residential and commercial plots across Kanpur. In cases involving unregistered Wills, KDA typically requires public notices in local newspapers, a mandatory 30-day objection window, and heavy indemnity bonds. A registered Will drastically accelerates property substitution, allowing legitimate legal heirs to mutate leasehold or freehold titles promptly.",
+    q: "Why is a registered Will key for KDA property mutation in Kanpur?",
+    a: "The Kanpur Development Authority (KDA) at Moti Jheel governs residential and commercial plots across Kanpur. In cases involving unregistered Wills, KDA often requires public notices in local newspapers, a mandatory 30-day objection window, and heavy indemnity bonds. A registered Will drastically accelerates property substitution, allowing legitimate legal heirs to mutate leasehold or freehold titles promptly.",
   },
   {
     q: "Can agricultural land in Kanpur district be willed under the UP Revenue Code 2006?",
@@ -95,11 +95,11 @@ export const KANPUR_FAQS = [
   },
   {
     q: "Is court probate required for a Will in Kanpur?",
-    a: "No. Under Section 213 read with Section 57 of the Indian Succession Act, 1925, court probate is compulsory only for properties in the presidency towns of Mumbai, Kolkata, and Chennai. Kanpur is a non-presidency city under the Allahabad High Court. Multiple High Court rulings confirm that obtaining probate is strictly optional in Uttar Pradesh, allowing banks and municipal authorities to act on registered Wills.",
+    a: "No. Probate is no longer mandatory anywhere in India. The Repealing and Amending Act, 2025 removed Section 213, the old rule for Mumbai, Kolkata, and Chennai. Multiple High Court rulings confirm that obtaining probate is strictly optional in Uttar Pradesh, allowing banks and municipal authorities to act on registered Wills.",
   },
   {
     q: "What is the official government fee to register a Will in Kanpur on IGRSUP?",
-    a: "Wills are completely exempt from stamp duty across Uttar Pradesh under Article 64 of Schedule I-B of the Indian Stamp Act, 1899. On the UP IGRSUP portal (igrsup.gov.in), you pay only a flat government registration fee of ₹100, plus an official document scanning fee of ₹100 to ₹200. There are zero percentage-based property taxes or stamp duties.",
+    a: "Wills are fully exempt from stamp duty across Uttar Pradesh under Article 64 of Schedule I-B of the Indian Stamp Act, 1899. On the UP IGRSUP portal (igrsup.gov.in), you pay only a flat government registration fee of ₹100, plus an official document scanning fee of ₹100 to ₹200. There are zero percentage-based property taxes or stamp duties.",
   },
   {
     q: "How do I book an online appointment for Will registration in Kanpur on igrsup.gov.in?",
@@ -110,8 +110,8 @@ export const KANPUR_FAQS = [
     a: "Yes. Under Section 31 of the Registration Act, 1908, elderly, bedridden, or medically infirm testators can request a home or hospital visit by the Sub-Registrar. You must submit an application with an MBBS doctor's medical fitness certificate and pay the prescribed government commission travel fee. Our Kanpur legal team manages the entire doorstep registration process.",
   },
   {
-    q: "How are family business assets and manufacturing units in Panki or Dada Nagar willed?",
-    a: "Industrial and business succession requires clear structuring in your Will. You can bequeath proprietary manufacturing assets, partnership shares, factory premises in Panki or Dada Nagar, commercial shops in General Ganj, and corporate bank accounts with specific survivorship and executive powers to prevent operational standstills.",
+    q: "How are family business assets and factory units in Panki or Dada Nagar willed?",
+    a: "Industrial and business succession requires clear structuring in your Will. You can bequeath proprietary factory assets, partnership shares, factory premises in Panki or Dada Nagar, commercial shops in General Ganj, and corporate bank accounts with specific survivorship and executive powers to prevent operational standstills.",
   },
   {
     q: "Can Non-Resident Indians (NRIs) make a Will for their Kanpur properties?",
@@ -144,7 +144,7 @@ export default function KanpurLocationPage() {
         url: canonicalUrl,
         name: "Will Drafting in Kanpur: Online Will Registration Guide",
         description:
-          "Secure your family assets in Kanpur. Professional lawyer drafting, UP IGRS filing help, and KDA asset estate support online.",
+          "Secure your family assets in Kanpur. Expert lawyer drafting, UP IGRS registration help, and KDA property succession support online.",
         isPartOf: {
           "@type": "WebSite",
           "@id": "https://www.willdrafting.in/#website",
@@ -191,7 +191,7 @@ export default function KanpurLocationPage() {
         "@id": `${canonicalUrl}#legalservice`,
         name: "WillDrafting Kanpur - Estate Planning & SRO Registration",
         description:
-          "Professional Will drafting, lawyer check, and SRO office e-filing support across Kanpur Nagar district.",
+          "Expert Will drafting, lawyer check, and SRO office e-filing support across Kanpur Nagar district.",
         url: canonicalUrl,
         image: imageUrl,
         telephone: "+91-8700343611",
@@ -220,14 +220,14 @@ export default function KanpurLocationPage() {
           { "@type": "City", name: "Bilhaur" },
           { "@type": "City", name: "Ghatampur" },
         ],
-        priceRange: "₹1,990 - ₹9,990",
+        priceRange: "₹2,490 - ₹9,990",
         hasOfferCatalog: {
           "@type": "OfferCatalog",
           name: "Kanpur Will Drafting & Registration Services",
           itemListElement: [
             {
               "@type": "Offer",
-              price: "1990",
+              price: "2490",
               priceCurrency: "INR",
               itemOffered: {
                 "@type": "Service",
@@ -267,7 +267,7 @@ export default function KanpurLocationPage() {
             "@type": "HowToStep",
             position: 1,
             name: "Catalog Assets and Choose Beneficiaries",
-            text: "List your Kanpur assets including KDA plots, shop units in Panki, home flats, bank accounts, and demat holdings. Designate heirs and an executor.",
+            text: "List your Kanpur properties including KDA plots, commercial units in Panki, flats, bank accounts, and demat holdings. Designate beneficiaries and an executor.",
           },
           {
             "@type": "HowToStep",
@@ -279,19 +279,19 @@ export default function KanpurLocationPage() {
             "@type": "HowToStep",
             position: 3,
             name: "Execute Before Two Independent Witnesses",
-            text: "Print the Will on durable paper and sign every page in the presence of two adult witnesses who are not heirs under the paper.",
+            text: "Print the Will on durable paper and sign every page in the presence of two adult witnesses who are not beneficiaries under the paper.",
           },
           {
             "@type": "HowToStep",
             position: 4,
             name: "Book Kanpur SRO Appointment on IGRSUP",
-            text: "Schedule an e-appointment on the UP Stamps & Filing portal (igrsup.gov.in) for your tehsil SRO (Sadar, Kalyanpur, or Govind Nagar) and pay the ₹100 fee.",
+            text: "Schedule an e-appointment on the UP Stamps & Registration portal (igrsup.gov.in) for your tehsil SRO (Sadar, Kalyanpur, or Govind Nagar) and pay the ₹100 fee.",
           },
           {
             "@type": "HowToStep",
             position: 5,
             name: "Complete Biometric Registration at Sub-Registrar Office",
-            text: "Visit the Kanpur SRO office with your two witnesses, original Aadhaar cards, and PAN to complete biometric check, photography, and Book III filing.",
+            text: "Visit the Kanpur SRO office with your two witnesses, original Aadhaar cards, and PAN to complete biometric check, photography, and Book III registration.",
           },
         ],
       },

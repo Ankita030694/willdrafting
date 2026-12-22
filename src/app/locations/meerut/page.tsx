@@ -11,7 +11,7 @@ export const metadata: Metadata = {
     absolute: "Will Drafting in Meerut: Online Will Registration Guide",
   },
   description:
-    "Draft a legally compliant Will in Meerut. Professional lawyer drafting, UP IGRS registration help, and MDA residential property transfer.",
+    "Draft a legally compliant Will in Meerut. Expert lawyer drafting, UP IGRS registration help, and MDA residential property transfer.",
   keywords: [
     "will drafting in meerut",
     "will drafting services in meerut",
@@ -44,7 +44,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Will Drafting in Meerut: Online Will Registration Guide",
     description:
-      "Draft a legally compliant Will in Meerut. Professional lawyer drafting, UP IGRS registration help, and MDA residential property transfer.",
+      "Draft a legally compliant Will in Meerut. Expert lawyer drafting, UP IGRS registration help, and MDA residential property transfer.",
     url: "https://www.willdrafting.in/locations/meerut",
     siteName: "WillDrafting.in",
     locale: "en_IN",
@@ -62,7 +62,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Will Drafting in Meerut: Online Will Registration Guide",
     description:
-      "Draft a legally compliant Will in Meerut. Professional lawyer drafting, UP IGRS registration help, and MDA residential property transfer.",
+      "Draft a legally compliant Will in Meerut. Expert lawyer drafting, UP IGRS registration help, and MDA residential property transfer.",
     images: ["https://www.willdrafting.in/images/will-drafting-in-meerut-og.jpg"],
   },
   robots: {
@@ -81,11 +81,11 @@ const MEERUT_FAQS = [
   },
   {
     q: "Is probate required for a Will in Meerut under Allahabad High Court rules?",
-    a: "No. Under Section 213 read with Section 57 of the Indian Succession Act, 1925, probate is compulsory only within the historical presidency towns of Mumbai, Kolkata, and Chennai. Meerut is situated in Uttar Pradesh under the jurisdiction of the Allahabad High Court, where probate is strictly optional. A registered Will allows direct mutation of MDA plots, houses, and ancestral lands.",
+    a: "No. Probate is no longer mandatory anywhere in India. The Repealing and Amending Act, 2025 removed Section 213, the old rule for Mumbai, Kolkata, and Chennai. Meerut is situated in Uttar Pradesh under the jurisdiction of the Allahabad High Court, where probate is strictly optional. A registered Will allows direct mutation of MDA plots, houses, and ancestral lands.",
   },
   {
     q: "What is the official government fee to register a Will in Meerut?",
-    a: "Wills are 100% exempt from stamp duty across Uttar Pradesh. At Meerut Sub-Registrar offices in Kutchery, Mawana, and Sardhana, you only pay a flat ₹100 registration fee plus nominal government scanning and data charges of approximately ₹100 to ₹300. There are no percentage-based property valuation fees.",
+    a: "Wills are 100% exempt from stamp duty across Uttar Pradesh. At Meerut Sub-Registrar offices in Kutchery, Mawana, and Sardhana, you only pay a flat ₹100 registration fee plus nominal government scanning and data charges of about ₹100 to ₹300. There are no percentage-based property valuation fees.",
   },
   {
     q: "How is an MDA (Meerut Development Authority) plot transferred through a Will?",
@@ -96,20 +96,20 @@ const MEERUT_FAQS = [
     a: "Farmland and agricultural holdings across Mawana, Sardhana, Daurala, and Hastinapur are governed by Section 108 of the Uttar Pradesh Revenue Code, 2006. Testamentary bequests of agricultural land must comply with statutory ceiling restrictions. The beneficiary presents the registered Will to the Tehsildar to record ownership in UP Bhulekh Khatauni records.",
   },
   {
-    q: "How can sports goods and manufacturing enterprises in Meerut be bequeathed?",
-    a: "As India's sports goods and musical instruments capital, enterprises located in Partapur and Mohkampur Industrial Areas require structured testamentary succession. A watertight Will specifies distribution of factory leasehold rights, partnership shares, export machinery, and intellectual property trademarks, ensuring seamless business continuity.",
+    q: "How can sports goods and factory enterprises in Meerut be bequeathed?",
+    a: "As India's sports goods and musical instruments capital, enterprises located in Partapur and Mohkampur Industrial Areas require structured testamentary succession. A watertight Will specifies distribution of factory leasehold rights, partnership shares, export machinery, and intellectual property trademarks, ensuring smooth business continuity.",
   },
   {
     q: "How do I book an e-Appointment on the UP IGRSUP portal for Meerut SRO?",
     a: "Appointments are scheduled online via the Uttar Pradesh Stamps and Registration Department portal (igrsup.gov.in). You select the relevant Meerut Sub-Registrar Office (SRO I, SRO II, Mawana, or Sardhana), enter testator and witness KYC details, generate the ₹100 fee e-Challan, and download your confirmed appointment token.",
   },
   {
-    q: "Can senior citizens in Meerut register a Will at home under Section 31?",
-    a: "Yes. Under Section 31 of the Registration Act, 1908, elderly individuals or residents with medical mobility limitations across Shastri Nagar, Saket, or Civil Lines can request a home visit. Upon receiving an MBBS doctor's fitness and disability certificate, the Sub-Registrar visits your home with biometric recording devices.",
+    q: "Can seniors in Meerut register a Will at home under Section 31?",
+    a: "Yes. Under Section 31 of the Registration Act, 1908, elderly people or residents with medical mobility limitations across Shastri Nagar, Saket, or Civil Lines can request a home visit. Upon receiving an MBBS doctor's fitness and disability certificate, the Sub-Registrar visits your home with biometric recording devices.",
   },
   {
     q: "Who can serve as valid attesting witnesses at Meerut Sub-Registrar offices?",
-    a: "Any two adult individuals of sound mind holding valid Aadhaar cards or government photo IDs can act as witnesses. Under Section 67 of the Indian Succession Act, witnesses must not be beneficiaries receiving any property or bequest under the Will. Family doctors, trusted neighbors, or long-time friends are ideal.",
+    a: "Any two adult people of sound mind holding valid Aadhaar cards or government photo IDs can act as witnesses. Under Section 67 of the Indian Succession Act, witnesses must not be beneficiaries receiving any property or bequest under the Will. Family doctors, trusted neighbors, or long-time friends are ideal.",
   },
   {
     q: "Can Meerut Cantonment leasehold properties be passed through a Will?",
@@ -142,7 +142,7 @@ export default function MeerutLocationPage() {
         url: canonicalUrl,
         name: "Will Drafting in Meerut: Online Will Registration Guide",
         description:
-          "Draft a legally compliant Will in Meerut. Professional lawyer drafting, UP IGRS filing help, and MDA home asset transfer.",
+          "Draft a legally compliant Will in Meerut. Expert lawyer drafting, UP IGRS registration help, and MDA home property transfer.",
         isPartOf: {
           "@type": "WebSite",
           "@id": "https://www.willdrafting.in/#website",
@@ -189,7 +189,7 @@ export default function MeerutLocationPage() {
         "@id": `${canonicalUrl}#legalservice`,
         name: "WillDrafting Meerut - Estate Planning & SRO Registration",
         description:
-          "Professional Will drafting, lawyer check, UP IGRSUP e-Challan appointment booking, and doorstep signing support across Meerut.",
+          "Expert Will drafting, lawyer check, UP IGRSUP e-Challan appointment booking, and doorstep signing support across Meerut.",
         url: canonicalUrl,
         image: imageUrl,
         email: "hello@willdrafting.in",
@@ -215,14 +215,14 @@ export default function MeerutLocationPage() {
           { "@type": "City", name: "Hastinapur" },
           { "@type": "City", name: "Daurala" },
         ],
-        priceRange: "₹1,990 - ₹9,990",
+        priceRange: "₹2,490 - ₹9,990",
         hasOfferCatalog: {
           "@type": "OfferCatalog",
           name: "Meerut Will Drafting & Registration Services",
           itemListElement: [
             {
               "@type": "Offer",
-              price: "1990",
+              price: "2490",
               priceCurrency: "INR",
               itemOffered: {
                 "@type": "Service",
@@ -262,13 +262,13 @@ export default function MeerutLocationPage() {
             "@type": "HowToStep",
             position: 1,
             name: "Compile Asset Inventory and Successors",
-            text: "List your Meerut real estate including MDA plots, home bungalows, sports manufacturing units, Mawana farmland, and financial investments. Designate heirs and an executor.",
+            text: "List your Meerut real estate including MDA plots, bungalows, sports factory units, Mawana farmland, and financial investments. Designate beneficiaries and an executor.",
           },
           {
             "@type": "HowToStep",
             position: 2,
             name: "Draft Customized Legal Clauses",
-            text: "Draft your Will using checked legal clauses for clear asset split, survivorship, minor child care, and explicit revocation of prior instruments.",
+            text: "Draft your Will using checked legal clauses for clear asset split, survivorship, minor guardianship, and explicit revocation of prior instruments.",
           },
           {
             "@type": "HowToStep",
@@ -280,13 +280,13 @@ export default function MeerutLocationPage() {
             "@type": "HowToStep",
             position: 4,
             name: "Book UP IGRSUP e-Appointment Slot",
-            text: "Schedule your filing appointment on the Stamps and Filing UP portal (igrsup.gov.in) for your relevant Meerut SRO and remit the flat ₹100 filing fee via e-Challan.",
+            text: "Schedule your registration appointment on the Stamps and Registration UP portal (igrsup.gov.in) for your relevant Meerut SRO and remit the flat ₹100 registration fee via e-Challan.",
           },
           {
             "@type": "HowToStep",
             position: 5,
             name: "Complete Biometrics at Meerut SRO",
-            text: "Visit the SRO office at Kutchery Collectorate, Mawana, or Sardhana with both witnesses for verbal witness signing, photo capture, and biometric thumbprinting to complete Book III filing.",
+            text: "Visit the SRO office at Kutchery Collectorate, Mawana, or Sardhana with both witnesses for verbal attestation, photo capture, and biometric thumbprinting to complete Book III registration.",
           },
         ],
       },

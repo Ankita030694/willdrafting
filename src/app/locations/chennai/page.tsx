@@ -77,7 +77,7 @@ export const metadata: Metadata = {
 const CHENNAI_FAQS = [
   {
     q: "Is probate compulsory for a Will in Chennai?",
-    a: "Yes, under Section 213 read with Section 57 of the Indian Succession Act, 1925, probate is mandatory for Wills executed by Hindus, Buddhists, Sikhs, and Jains within the Ordinary Original Civil Jurisdiction of the Madras High Court, or where the Will relates to immovable property situated within Chennai city limits. If your property is inside Chennai municipal limits, an executor must obtain probate from the Madras High Court or City Civil Court to establish legal title.",
+    a: "No, not since December 2025. The Repealing and Amending Act, 2025 removed Section 213 of the Indian Succession Act, which had made probate compulsory for most Wills in Chennai. Heirs can now rely on a valid Will without probate. You may still apply to the Madras High Court or City Civil Court by choice, for example if the Will is disputed or a bank or buyer asks for a court order. If the person died before 20 December 2025, ask a lawyer first, as the old rule may still matter.",
   },
   {
     q: "Is Will registration mandatory in Chennai under Tamil Nadu law?",
@@ -134,7 +134,7 @@ export default function ChennaiLocationPage() {
         url: canonicalUrl,
         name: "Will Drafting in Chennai: Registration & Probate Guide",
         description:
-          "Draft your Will in Chennai with expert legal talk. Complete Madras High Court probate guidance and SRO office filing help.",
+          "Draft your Will in Chennai with expert legal consultation. Complete Madras High Court probate guidance and SRO office registration help.",
         isPartOf: {
           "@type": "WebSite",
           "@id": "https://www.willdrafting.in/#website",
@@ -181,7 +181,7 @@ export default function ChennaiLocationPage() {
         "@id": `${canonicalUrl}#legalservice`,
         name: "WillDrafting Chennai - Estate Planning, Probate & SRO Registration",
         description:
-          "Professional Will drafting, Madras High Court probate advisory, and TNREGINET SRO office filing support across Chennai and.",
+          "Professional Will drafting, Madras High Court probate advisory, and TNREGINET SRO office registration support across Chennai and.",
         url: canonicalUrl,
         image: imageUrl,
         telephone: "+91-8700343611",
@@ -217,14 +217,14 @@ export default function ChennaiLocationPage() {
           { "@type": "City", name: "Ambattur" },
           { "@type": "City", name: "Medavakkam" },
         ],
-        priceRange: "₹1,990 - ₹9,990",
+        priceRange: "₹2,490 - ₹9,990",
         hasOfferCatalog: {
           "@type": "OfferCatalog",
           name: "Chennai Will Drafting, Registration & Probate Services",
           itemListElement: [
             {
               "@type": "Offer",
-              price: "1990",
+              price: "2490",
               priceCurrency: "INR",
               itemOffered: {
                 "@type": "Service",
@@ -264,25 +264,25 @@ export default function ChennaiLocationPage() {
             "@type": "HowToStep",
             position: 1,
             name: "List Your Chennai Assets & Appoint an Executor",
-            text: "List your Chennai real estate (GCC apartments, CMDA plots, TNHB homes), bank deposits, and demat accounts. Appoint a trustworthy executor, which is crucial for Madras High Court probate proceedings under Section 213 of the Indian Succession Act.",
+            text: "List your Chennai real estate (GCC apartments, CMDA plots, TNHB homes), bank deposits, and demat accounts. Appoint a trustworthy executor, who can manage the estate and seek probate from the Madras High Court if anyone disputes the Will.",
           },
           {
             "@type": "HowToStep",
             position: 2,
             name: "Draft Will with Specific Devise and Revocation Clauses",
-            text: "Draft your Will using our online legal engine or consult a senior estate lawyer to incorporate essential legal clauses, survivorship rights, and clear split barriers.",
+            text: "Draft your Will using our online legal engine or consult a senior estate lawyer to incorporate essential legal clauses, survivorship rights, and clear partition barriers.",
           },
           {
             "@type": "HowToStep",
             position: 3,
             name: "Execute Before Two Non-Beneficiary Witnesses",
-            text: "Print the Will on standard white A4 sheets. Sign each page in the simultaneous presence of two independent adult witnesses who do not inherit any asset under the Will.",
+            text: "Print the Will on standard white A4 sheets. Sign each page in the simultaneous presence of two independent adult witnesses who do not inherit any property under the Will.",
           },
           {
             "@type": "HowToStep",
             position: 4,
             name: "Book TNREGINET Appointment & Pay Official Fee",
-            text: "Generate an online token on the Tamil Nadu filing portal (tnreginet.gov.in) for your local SRO office and pay the nominal ₹100 filing fee online.",
+            text: "Generate an online token on the Tamil Nadu registration portal (tnreginet.gov.in) for your jurisdictional SRO office and pay the nominal ₹100 registration fee online.",
           },
           {
             "@type": "HowToStep",

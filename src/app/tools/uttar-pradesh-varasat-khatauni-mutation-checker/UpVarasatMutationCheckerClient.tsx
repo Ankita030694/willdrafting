@@ -301,7 +301,7 @@ export default function UpVarasatMutationCheckerClient() {
     legalRationale =
       "If a Revenue Inspector's Varasat order left out your name, apply to the Tehsildar under Section 33(3). If the Tehsildar passed a wrong order under Section 35(1), file an appeal before the SDM within 30 days under Section 35(2).";
     actionRecommendation =
-      "Obtain a certified copy of the wrong Khatauni order at once. File an application before the Tehsildar or an SDM appeal within 30 days. For major title fights, Section 39 preserves your right to file a Section 144 declaratory suit.";
+      "Obtain a certified copy of the wrong Khatauni order at once. File an application before the Tehsildar or an SDM appeal within 30 days. For major title disputes, Section 39 preserves your right to file a Section 144 declaratory suit.";
     customDocs = [
       "Certified copy of the wrong PA-11 / Tehsildar mutation order",
       "Updated Khatauni extract showing the omitted or wrong entry",

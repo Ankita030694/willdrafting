@@ -1488,7 +1488,7 @@ Under no circumstances shall the residual trust property devolve under general i
                   <span>PREVENT RELATIVE MISAPPROPRIATION</span>
                 </div>
                 <h3 className="text-lg sm:text-xl font-extrabold text-white leading-snug">
-                  Draft a Fight-Proof Will for Your Child
+                  Draft a Dispute-Proof Will for Your Child
                 </h3>
                 <p className="text-xs text-white/80 leading-relaxed">
                   A comprehensive Will with an integrated private trust clause protects your special needs child for

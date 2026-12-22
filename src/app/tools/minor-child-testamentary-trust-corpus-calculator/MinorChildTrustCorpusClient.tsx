@@ -1840,7 +1840,7 @@ export default function MinorChildTrustCorpusClient() {
                   </li>
                   <li>
                     <strong>Indian Succession Act, 1925:</strong> Section 63 (Execution of unprivileged
-                    Wills) and Section 213 (Probate requirements in Kolkata, Chennai, and Mumbai).
+                    Wills) and the Repealing and Amending Act, 2025 (probate made optional).
                   </li>
                 </ul>
               </div>

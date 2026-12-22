@@ -83,23 +83,23 @@ const SHIMLA_FAQS = [
   },
   {
     q: "Is probate compulsory for a Will in Shimla under High Court rules?",
-    a: "No. Under Section 213 read with Section 57 of the Indian Succession Act, 1925, probate is compulsory solely within the historical presidency towns of Mumbai, Kolkata, and Chennai. Shimla is a non-presidency jurisdiction. The High Court of Himachal Pradesh in Shimla has consistently upheld that probate is not mandatory for Hindu, Sikh, Jain, and Buddhist Wills, enabling direct property transfer upon registering the Will.",
+    a: "No. Probate is no longer mandatory anywhere in India. The Repealing and Amending Act, 2025 removed Section 213, the old rule for Mumbai, Kolkata, and Chennai. The High Court of Himachal Pradesh in Shimla has consistently upheld that probate is not mandatory for Hindu, Sikh, Jain, and Buddhist Wills, enabling direct property transfer upon registering the Will.",
   },
   {
     q: "What is the official government fee to register a Will in Shimla?",
-    a: "Testamentary Wills are completely exempt from ad valorem stamp duty across Himachal Pradesh under the Indian Stamp Act, 1899 as applicable to the state. At Shimla Sub-Registrar offices, testators pay only a flat nominal registration fee of approximately ₹100 to ₹500 plus modest computer scanning charges. There is zero percentage-based market value stamp duty.",
+    a: "Testamentary Wills are fully exempt from ad valorem stamp duty across Himachal Pradesh under the Indian Stamp Act, 1899 as applicable to the state. At Shimla Sub-Registrar offices, testators pay only a flat nominal registration fee of about ₹100 to ₹500 plus modest computer scanning charges. There is zero percentage-based market value stamp duty.",
   },
   {
     q: "How does a registered Will help with Shimla Municipal Corporation (SMC) mutation?",
-    a: "Shimla Municipal Corporation requires clear documentary evidence of succession before substituting ownership on the property tax assessment register for core area and green belt properties. A registered Will provides conclusive proof of the deceased testator's intentions, eliminating the need for expensive civil court succession certificates or contentious legal heir disputes.",
+    a: "Shimla Municipal Corporation requires clear documentary evidence of succession before substituting ownership on the property tax assessment register for core area and green belt properties. A registered Will provides conclusive proof of the deceased testator's intentions, ending the need for expensive civil court succession certificates or contentious legal heir disputes.",
   },
   {
     q: "How is Intiqal mutation carried out for apple orchards in HimBhoomi?",
     a: "Following the testator's demise, the nominated successor submits the registered Will and certified death certificate to the Halqa Patwari. The Patwari enters the Intiqal (mutation entry) in the revenue register under the Himachal Pradesh Land Revenue Act, 1954. Once reviewed and sanctioned by the Revenue Tehsildar, the updated Jamabandi is published on the official HimBhoomi digital portal.",
   },
   {
-    q: "Can senior citizens in Shimla register a Will from home under Section 31?",
-    a: "Yes. Given Shimla's steep hilly terrain and stepped walkways, senior citizens, bedridden individuals, or persons facing physical mobility constraints can request a home visit under Section 31 of the Registration Act, 1908. Supported by a medical practitioner's certificate, the Sub-Registrar visits the residence in Chotta Shimla, Sanjauli, New Shimla, or rural tehsils with portable biometric devices.",
+    q: "Can seniors in Shimla register a Will from home under Section 31?",
+    a: "Yes. Given Shimla's steep hilly terrain and stepped walkways, seniors, bedridden people, or persons facing physical mobility constraints can request a home visit under Section 31 of the Registration Act, 1908. Supported by a medical practitioner's certificate, the Sub-Registrar visits the home in Chotta Shimla, Sanjauli, New Shimla, or rural tehsils with portable biometric devices.",
   },
   {
     q: "How does a Will impact HIMUDA flat and plot transfers in New Shimla?",
@@ -107,11 +107,11 @@ const SHIMLA_FAQS = [
   },
   {
     q: "Who can serve as valid attesting witnesses at Shimla Sub-Registrar offices?",
-    a: "Any two adult individuals of sound mind holding valid Aadhaar cards or government photo IDs can act as witnesses. Under Section 67 of the Indian Succession Act, witnesses must not be beneficiaries receiving any asset, orchard parcel, or monetary bequest under the Will. Family physicians, longtime neighbors, or family friends are ideal witnesses.",
+    a: "Any two adult people of sound mind holding valid Aadhaar cards or government photo IDs can act as witnesses. Under Section 67 of the Indian Succession Act, witnesses must not be beneficiaries receiving any asset, orchard parcel, or monetary bequest under the Will. Family physicians, longtime neighbors, or family friends are ideal witnesses.",
   },
   {
     q: "Can non-resident Himachalis or NRIs make a Will for property situated in Shimla?",
-    a: "Yes. Himachalis working across Chandigarh, Delhi NCR, overseas, or serving in the armed forces can draft a customized Will online specifying their Shimla assets. They can execute the Will before two independent witnesses wherever they reside. To ensure seamless revenue mutation, they can complete formal Book III registration before a Shimla Sub-Registrar during their visit home.",
+    a: "Yes. Himachalis working across Chandigarh, Delhi NCR, overseas, or serving in the armed forces can draft a custom Will online specifying their Shimla assets. They can execute the Will before two independent witnesses wherever they reside. To ensure smooth revenue mutation, they can complete formal Book III registration before a Shimla Sub-Registrar during their visit home.",
   },
 ];
 
@@ -140,7 +140,7 @@ export default function ShimlaLocationPage() {
         url: canonicalUrl,
         name: "Will Drafting in Shimla: Online Will & Property Guide",
         description:
-          "Draft a valid Will in Shimla. Complete guidance on Section 118 HP Tenancy Act, apple orchard estate, Shimla MC name change, and SRO.",
+          "Draft a valid Will in Shimla. Complete guidance on Section 118 HP Tenancy Act, apple orchard succession, Shimla MC mutation, and SRO.",
         isPartOf: {
           "@type": "WebSite",
           "@id": "https://www.willdrafting.in/#website",
@@ -187,7 +187,7 @@ export default function ShimlaLocationPage() {
         "@id": `${canonicalUrl}#legalservice`,
         name: "WillDrafting Shimla - Estate Planning & SRO Registration",
         description:
-          "Professional Will drafting, lawyer check, Section 118 HP Tenancy Act compliance, e-Himsugam filing, and doorstep signing.",
+          "Expert Will drafting, lawyer check, Section 118 HP Tenancy Act compliance, e-Himsugam filing, and doorstep signing.",
         url: canonicalUrl,
         image: imageUrl,
         email: "hello@willdrafting.in",
@@ -215,14 +215,14 @@ export default function ShimlaLocationPage() {
           { "@type": "City", name: "Mashobra" },
           { "@type": "City", name: "Shoghi" },
         ],
-        priceRange: "₹1,990 - ₹9,990",
+        priceRange: "₹2,490 - ₹9,990",
         hasOfferCatalog: {
           "@type": "OfferCatalog",
           name: "Shimla Will Drafting & Registration Services",
           itemListElement: [
             {
               "@type": "Offer",
-              price: "1990",
+              price: "2490",
               priceCurrency: "INR",
               itemOffered: {
                 "@type": "Service",
@@ -262,13 +262,13 @@ export default function ShimlaLocationPage() {
             "@type": "HowToStep",
             position: 1,
             name: "Compile Asset Inventory and Successors",
-            text: "List your Shimla assets including Shimla City City Board assets, HIMUDA flats, apple orchards in Theog or Kotkhai with HimBhoomi Khasra numbers, and financial savings. Designate heirs and an executor.",
+            text: "List your Shimla assets including Shimla Municipal Corporation properties, HIMUDA flats, apple orchards in Theog or Kotkhai with HimBhoomi Khasra numbers, and financial savings. Designate beneficiaries and an executor.",
           },
           {
             "@type": "HowToStep",
             position: 2,
             name: "Draft Section 118 Compliant Clauses",
-            text: "Draft your Will using checked legal clauses that comply with Section 118 of the HP Tenancy Act, clear orchard estate, survivorship, and revocation of prior instruments.",
+            text: "Draft your Will using checked legal clauses that comply with Section 118 of the HP Tenancy Act, clear orchard succession, survivorship, and revocation of prior instruments.",
           },
           {
             "@type": "HowToStep",
@@ -286,7 +286,7 @@ export default function ShimlaLocationPage() {
             "@type": "HowToStep",
             position: 5,
             name: "Complete Biometrics at Shimla SRO",
-            text: "Visit the SRO office with both witnesses for verbal witness signing, photo capture, and biometric thumbprinting to complete Book III filing.",
+            text: "Visit the SRO office with both witnesses for verbal attestation, photo capture, and biometric thumbprinting to complete Book III filing.",
           },
         ],
       },

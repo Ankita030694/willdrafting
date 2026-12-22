@@ -84,31 +84,31 @@ export const metadata: Metadata = {
 const MYSURU_FAQS = [
   {
     q: "Is Will registration mandatory in Mysuru?",
-    a: "No. Under Section 18(e) of the Registration Act, 1908, registering a Will is optional across Karnataka. A Will written on plain paper is legally valid if signed before two independent witnesses. However, registering your Will via Karnataka's Kaveri 2.0 portal stores it permanently in government Book III records. This prevents future inheritance disputes and proves authenticity.",
+    a: "No. Under Section 18(e) of the Registration Act, 1908, registering a Will is optional across Karnataka. A Will written on plain paper is valid if signed before two neutral witnesses. Still, registering your Will via Karnataka's Kaveri 2.0 portal stores it permanently in government Book III records. This prevents future inheritance disputes and proves authenticity.",
   },
   {
     q: "Is probate compulsory for a Will in Mysuru?",
-    a: "No. Under Section 213 read with Section 57 of the Indian Succession Act, 1925, probate is compulsory only in the historic presidency towns of Mumbai, Kolkata, and Chennai. Mysuru is a non-presidency city. The Karnataka High Court has settled that Hindus, Sikhs, Jains, and Buddhists do not need mandatory probate to execute a Will in Mysuru.",
+    a: "No. Probate is no longer mandatory anywhere in India. The Repealing and Amending Act, 2025 removed Section 213, the old rule for Mumbai, Kolkata, and Chennai. The Karnataka High Court has settled that Hindus, Sikhs, Jains, and Buddhists do not need mandatory probate to execute a Will in Mysuru.",
   },
   {
     q: "How does Karnataka's Kaveri 2.0 portal work for Mysuru Wills?",
-    a: "Kaveri 2.0 (kaveri.karnataka.gov.in) is Karnataka's unified registration system. You set up a citizen account, input testator and witness information, upload your draft Will, pay the nominal government fee online, and schedule an appointment at your local Mysuru Sub-Registrar Office. You then attend the SRO once for biometric authentication.",
+    a: "Kaveri 2.0 (kaveri.karnataka.gov.in) is Karnataka's unified registration system. You set up a citizen account, input testator and witness information, upload your draft Will, pay the small state fee online, and schedule an appointment at your local Mysuru Sub-Registrar Office. You then attend the SRO once for biometric authentication.",
   },
   {
-    q: "What is the official government fee to register a Will in Mysuru?",
-    a: "Under the Karnataka Stamp Act, 1957, Wills are completely exempt from stamp duty. At Mysuru Sub-Registrar offices, you only pay a flat registration fee of ₹200 along with standard scanning and data processing charges of approximately ₹100 to ₹300. There are no percentage-based property charges.",
+    q: "What is the state fee to register a Will in Mysuru?",
+    a: "Under the Karnataka Stamp Act, 1957, Wills are fully exempt from stamp duty. At Mysuru SRO offices, you only pay a flat registration fee of ₹200 along with standard scanning and data processing charges of about ₹100 to ₹300. There are no percentage-based property charges.",
   },
   {
     q: "How does a registered Will help transfer MUDA plots and MCC Khata?",
-    a: "A registered Will provides unimpeachable legal title evidence. It enables your beneficiaries to apply directly to the Mysuru Urban Development Authority (MUDA) for site transfer and to the Mysuru City Corporation (MCC) for e-Aasthi Khata mutation, eliminating the need for an expensive civil court succession certificate.",
+    a: "A registered Will provides unimpeachable legal title evidence. It enables your beneficiaries to apply straight to the Mysuru Urban Development Authority (MUDA) for site transfer and to the Mysuru City Corporation (MCC) for e-Aasthi Khata mutation, ending the need for an expensive civil court succession certificate.",
   },
   {
-    q: "Can senior citizens register a Will from home in Mysuru under Section 31?",
-    a: "Yes. Under Section 31 of the Registration Act, 1908, the Sub-Registrar can conduct a home or hospital visit for senior citizens or unwell testators. An MBBS doctor issues a medical fitness certificate confirming sound mental capacity. Upon paying the official government commission fee, the officer visits with portable biometric equipment.",
+    q: "Can seniors register a Will from home in Mysuru under Section 31?",
+    a: "Yes. Under Section 31 of the Registration Act, 1908, the SRO can conduct a home or hospital visit for seniors or unwell testators. An MBBS doctor issues a fitness certificate confirming sound mental capacity. Upon paying the government commission fee, the officer visits with portable biometric equipment.",
   },
   {
     q: "How are ancestral and heritage family homes in Mysuru passed via a Will?",
-    a: "You can bequeath your self-acquired property and your defined ancestral coparcenary share under the Hindu Succession Act, 1956. For heritage homes in Gokulam, Saraswathipuram, or Nazarbad, clearly identifying the schedule of property, boundaries, and chain title deeds ensures uninterrupted transfer across generations.",
+    a: "You can leave your self-acquired property and your defined ancestral coparcenary share under the Hindu Succession Act, 1956. For old homes in Gokulam, Saraswathipuram, or Nazarbad, clearly identifying the schedule of property, boundaries, and chain title deeds ensures smooth transfer across generations.",
   },
   {
     q: "Can Non-Resident Indians (NRIs) make a Will for Mysuru properties?",
@@ -141,7 +141,7 @@ export default function MysuruLocationPage() {
         url: canonicalUrl,
         name: "Will Drafting in Mysuru: Registration & Probate Law Guide",
         description:
-          "Draft and register your Will in Mysuru. Expert Karnataka High Court probate guidance, MUDA asset split, and lawyer talk.",
+          "Draft and register your Will in Mysuru. Expert Karnataka High Court probate guidance, MUDA asset split, and lawyer consult.",
         isPartOf: {
           "@type": "WebSite",
           "@id": "https://www.willdrafting.in/#website",
@@ -188,7 +188,7 @@ export default function MysuruLocationPage() {
         "@id": `${canonicalUrl}#legalservice`,
         name: "WillDrafting Mysuru - Estate Planning, Registration & Probate Guidance",
         description:
-          "Professional Will drafting, lawyer check, Karnataka Kaveri 2.0 SRO filing, and Karnataka High Court probate guidance.",
+          "Expert Will drafting, lawyer check, Karnataka Kaveri 2.0 SRO registration, and Karnataka High Court probate guidance.",
         url: canonicalUrl,
         image: imageUrl,
         telephone: "+91-8700343611",
@@ -215,14 +215,14 @@ export default function MysuruLocationPage() {
           { "@type": "City", name: "Nazarbad" },
           { "@type": "City", name: "Vani Vilas Mohalla" },
         ],
-        priceRange: "₹1,990 - ₹9,990",
+        priceRange: "₹2,490 - ₹9,990",
         hasOfferCatalog: {
           "@type": "OfferCatalog",
           name: "Mysuru Will Drafting & Registration Services",
           itemListElement: [
             {
               "@type": "Offer",
-              price: "1990",
+              price: "2490",
               priceCurrency: "INR",
               itemOffered: {
                 "@type": "Service",
@@ -255,14 +255,14 @@ export default function MysuruLocationPage() {
         "@id": `${canonicalUrl}#howto`,
         name: "How to Draft and Register a Will in Mysuru",
         description:
-          "Five clear steps to create a legally binding Will and register it before the SRO in Karnataka.",
+          "Five clear steps to create a binding Will and register it before the SRO in Karnataka.",
         totalTime: "P3D",
         step: [
           {
             "@type": "HowToStep",
             position: 1,
             name: "List Your Mysuru Assets and Beneficiaries",
-            text: "Itemize your Mysuru assets including MUDA plots, family homes, bank accounts, demat investments, and pension benefits. Appoint your heirs and a trusted executor.",
+            text: "Itemize your Mysuru assets including MUDA plots, ancestral homes, bank accounts, demat investments, and pension benefits. Appoint your beneficiaries and a trusted executor.",
           },
           {
             "@type": "HowToStep",
@@ -274,13 +274,13 @@ export default function MysuruLocationPage() {
             "@type": "HowToStep",
             position: 3,
             name: "Execute Before Two Independent Witnesses",
-            text: "Print the Will on plain A4 sheets and sign each page before two independent adult witnesses who are not heirs under the paper.",
+            text: "Print the Will on plain A4 sheets and sign each page before two neutral adult witnesses who are not beneficiaries under the paper.",
           },
           {
             "@type": "HowToStep",
             position: 4,
             name: "Book Appointment on Karnataka Kaveri 2.0 Portal",
-            text: "Schedule an appointment on kaveri.karnataka.gov.in for your local SRO office in Mysuru and pay the nominal ₹200 filing fee online.",
+            text: "Schedule an appointment on kaveri.karnataka.gov.in for your local SRO office in Mysuru and pay the small ₹200 filing fee online.",
           },
           {
             "@type": "HowToStep",

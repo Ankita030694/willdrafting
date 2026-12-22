@@ -363,7 +363,7 @@ const COMPARISON_ROWS = [
   {
     feature: "Court Probate Requirement",
     spainLaw: "Spanish notarial certificate of heirs for Spanish estate",
-    indianLaw: "Probate mandatory only in Mumbai, Kolkata, Chennai (Section 57/213)",
+    indianLaw: "Probate is optional across India since December 2025",
     ringFenced: "Parallel settlement in Spain and India without reciprocal court delays",
   },
 ];

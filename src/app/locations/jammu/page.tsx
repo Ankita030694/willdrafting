@@ -84,7 +84,7 @@ const JAMMU_FAQS = [
   },
   {
     q: "Is probate required for a Will in Jammu under High Court rules?",
-    a: "No. Under Section 213(2) read with Section 57 of the Indian Succession Act, 1925, probate is compulsory only for Wills executed within or concerning properties located in the historical presidency towns of Mumbai, Kolkata, and Chennai. For Jammu, probate is completely non-mandatory for Hindu, Sikh, Jain, and Buddhist testators. Beneficiaries can directly apply for title mutation with JDA, JMC, and revenue authorities using a registered Will. Probate or Letters of Administration is only needed if there is a severe title contest among legal heirs in the District Court, Jammu.",
+    a: "No. Probate is no longer mandatory anywhere in India. The Repealing and Amending Act, 2025 removed Section 213, the old rule for Mumbai, Kolkata, and Chennai. For Jammu, probate is completely non-mandatory for Hindu, Sikh, Jain, and Buddhist testators. Beneficiaries can directly apply for title mutation with JDA, JMC, and revenue authorities using a registered Will. Probate or Letters of Administration is only needed if there is a severe title contest among legal heirs in the District Court, Jammu.",
   },
   {
     q: "What is the official government fee to register a Will on NGDRS in Jammu?",
@@ -145,7 +145,7 @@ export default function JammuLocationPage() {
         url: canonicalUrl,
         name: "Will Drafting in Jammu: Online Will Registration Guide",
         description:
-          "Draft a legally valid Will in Jammu. Complete NGDRS token booking, JDA plot transfer guidance, and family estate estate advice with.",
+          "Draft a legally valid Will in Jammu. Complete NGDRS token booking, JDA plot transfer guidance, and family estate succession advice with.",
         isPartOf: {
           "@type": "WebSite",
           "@id": "https://www.willdrafting.in/#website",
@@ -192,7 +192,7 @@ export default function JammuLocationPage() {
         "@id": `${canonicalUrl}#legalservice`,
         name: "WillDrafting Jammu - Estate Planning & NGDRS Registration",
         description:
-          "Professional Will drafting, lawyer check, NGDRS J&K filing, JDA plot name change guidance, and doorstep signing support across.",
+          "Professional Will drafting, lawyer check, NGDRS J&K registration, JDA plot mutation guidance, and doorstep signing support across.",
         url: canonicalUrl,
         image: imageUrl,
         email: "hello@willdrafting.in",
@@ -222,14 +222,14 @@ export default function JammuLocationPage() {
           { "@type": "City", name: "RS Pura" },
           { "@type": "City", name: "Bishnah" },
         ],
-        priceRange: "₹1,990 - ₹9,990",
+        priceRange: "₹2,490 - ₹9,990",
         hasOfferCatalog: {
           "@type": "OfferCatalog",
           name: "Jammu Will Drafting & Registration Services",
           itemListElement: [
             {
               "@type": "Offer",
-              price: "1990",
+              price: "2490",
               priceCurrency: "INR",
               itemOffered: {
                 "@type": "Service",
@@ -269,7 +269,7 @@ export default function JammuLocationPage() {
             "@type": "HowToStep",
             position: 1,
             name: "Compile Asset Inventory and Successors",
-            text: "List your Jammu assets including JDA home plots, JMC freehold houses, farm land in RS Pura or Bishnah, and financial investments. Designate heirs and an executor.",
+            text: "List your Jammu properties including JDA housing plots, JMC freehold houses, farm land in RS Pura or Bishnah, and financial investments. Designate beneficiaries and an executor.",
           },
           {
             "@type": "HowToStep",
@@ -287,13 +287,13 @@ export default function JammuLocationPage() {
             "@type": "HowToStep",
             position: 4,
             name: "Book NGDRS J&K Portal Appointment",
-            text: "Schedule your filing appointment on the NGDRS J&K portal for your relevant Jammu SRO office and remit the nominal filing fee online.",
+            text: "Schedule your registration appointment on the NGDRS J&K portal for your relevant Jammu SRO office and remit the nominal registration fee online.",
           },
           {
             "@type": "HowToStep",
             position: 5,
             name: "Complete Biometrics at Jammu SRO",
-            text: "Visit the SRO office with both witnesses for verbal witness signing, photo capture, and biometric thumbprinting to complete Book III filing.",
+            text: "Visit the SRO office with both witnesses for verbal witness signing, photo capture, and biometric thumbprinting to complete Book III registration.",
           },
         ],
       },

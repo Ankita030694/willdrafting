@@ -77,11 +77,11 @@ export const metadata: Metadata = {
 const TIRUCHIRAPPALLI_FAQS = [
   {
     q: "Is Will registration mandatory in Tiruchirappalli?",
-    a: "No. Under Section 18(e) of the Registration Act, 1908, filing a Will is optional in Trichy. A Will on plain white paper signed in front of two witnesses is valid. Still, filing it on TNREGINET and keeping it in Book III at a Trichy SRO gives strong proof. It stops fake claims and speeds up City tax and Patta updates.",
+    a: "No. Under Section 18(e) of the Registration Act, 1908, registering a Will is optional in Trichy. A Will on plain white paper signed in front of two witnesses is valid. Still, filing it on TNREGINET and keeping it in Book III at a Trichy SRO gives strong proof. It stops fake claims and speeds up City tax and Patta updates.",
   },
   {
     q: "Is probate required for a Will in Tiruchirappalli under Madras High Court rules?",
-    a: "No. Under Section 213 and Section 57 of the Indian Succession Act, 1925, probate is needed only in Chennai, Mumbai, and Kolkata. Trichy is outside those old zones and falls under the Madurai Bench of the Madras High Court. Probate is optional for Hindu, Sikh, Jain, and Buddhist Wills in Trichy.",
+    a: "No. Probate is no longer mandatory anywhere in India. The Repealing and Amending Act, 2025 removed Section 213, the old rule for Mumbai, Kolkata, and Chennai. Probate is optional for Hindu, Sikh, Jain, and Buddhist Wills in Trichy.",
   },
   {
     q: "What is the official government fee to register a Will in Tiruchirappalli?",
@@ -89,14 +89,14 @@ const TIRUCHIRAPPALLI_FAQS = [
   },
   {
     q: "How is Patta transferred after death using a registered Will in Tiruchirappalli?",
-    a: "For plots and delta farm land, the heir applies on the Tamil Nilam portal (eservices.tn.gov.in). You upload the registered Will, death certificate, heir certificate, and EC. The local Tahsildar checks the files and issues a new Patta and Chitta in the heir's name.",
+    a: "For plots and delta farm land, the beneficiary applies on the Tamil Nilam portal (eservices.tn.gov.in). You upload the registered Will, death certificate, heir certificate, and EC. The local Tahsildar checks the files and issues a new Patta and Chitta in the heir's name.",
   },
   {
     q: "How do I book an online appointment on TNREGINET for Will registration in Trichy?",
     a: "You book a slot on the TNREGINET site (tnreginet.gov.in). Log in, pick your SRO (like Court Compound, Thillai Nagar, or Srirangam), enter ID details, print the token slip, and visit the office at your booked time.",
   },
   {
-    q: "Can senior citizens in Srirangam or Thillai Nagar register a Will from home under Section 31?",
+    q: "Can seniors in Srirangam or Thillai Nagar register a Will from home under Section 31?",
     a: "Yes. Under Section 31 of the Registration Act, 1908, elders or sick people who cannot travel can ask for a home visit. An MBBS doctor writes a note saying the person has a clear mind. The officer then comes to your home with a thumb scan kit.",
   },
   {
@@ -142,7 +142,7 @@ export default function TiruchirappalliLocationPage() {
         url: canonicalUrl,
         name: "Will Drafting in Tiruchirappalli: Legal Online Will Guide",
         description:
-          "Draft a legally valid Will in Tiruchirappalli. Expert lawyer drafting, TNREGINET signing guidance, and hassle-free City City Board Patta.",
+          "Draft a legally valid Will in Tiruchirappalli. Expert lawyer drafting, TNREGINET registration guidance, and hassle-free City Corporation Patta.",
         isPartOf: {
           "@type": "WebSite",
           "@id": "https://www.willdrafting.in/#website",
@@ -189,7 +189,7 @@ export default function TiruchirappalliLocationPage() {
         "@id": `${canonicalUrl}#legalservice`,
         name: "WillDrafting Tiruchirappalli - Estate Planning & TNREGINET Registration",
         description:
-          "Professional Will drafting, lawyer check, TNREGINET online token booking, and Section 31 doorstep signing support across.",
+          "Expert Will drafting, lawyer check, TNREGINET online token booking, and Section 31 doorstep signing support across.",
         url: canonicalUrl,
         image: imageUrl,
         email: "hello@willdrafting.in",
@@ -214,14 +214,14 @@ export default function TiruchirappalliLocationPage() {
           { "@type": "City", name: "Woraiyur" },
           { "@type": "City", name: "Tennur" },
         ],
-        priceRange: "₹1,990 - ₹9,990",
+        priceRange: "₹2,490 - ₹9,990",
         hasOfferCatalog: {
           "@type": "OfferCatalog",
           name: "Tiruchirappalli Will Drafting & Registration Services",
           itemListElement: [
             {
               "@type": "Offer",
-              price: "1990",
+              price: "2490",
               priceCurrency: "INR",
               itemOffered: {
                 "@type": "Service",
@@ -261,7 +261,7 @@ export default function TiruchirappalliLocationPage() {
             "@type": "HowToStep",
             position: 1,
             name: "Compile Asset Inventory and Successors",
-            text: "List your Tiruchirappalli real estate including City City Board apartments, Srirangam heritage assets, BHEL plant units, Kaveri delta farmland, and financial assets. Designate heirs and an executor.",
+            text: "List your Tiruchirappalli real estate including City Corporation apartments, Srirangam heritage properties, BHEL industrial units, Kaveri delta farmland, and financial assets. Designate beneficiaries and an executor.",
           },
           {
             "@type": "HowToStep",
@@ -273,19 +273,19 @@ export default function TiruchirappalliLocationPage() {
             "@type": "HowToStep",
             position: 3,
             name: "Execute Before Two Independent Witnesses",
-            text: "Print the paper on standard A4 paper and sign each page in the presence of two adult witnesses who hold no beneficial interest under the Will.",
+            text: "Print the document on standard A4 paper and sign each page in the presence of two adult witnesses who hold no beneficial interest under the Will.",
           },
           {
             "@type": "HowToStep",
             position: 4,
             name: "Book TNREGINET Appointment Token",
-            text: "Schedule your signing appointment on the TNREGINET portal for your relevant Tiruchirappalli SRO and remit the flat ₹100 signing fee online.",
+            text: "Schedule your registration appointment on the TNREGINET portal for your relevant Tiruchirappalli SRO and remit the flat ₹100 registration fee online.",
           },
           {
             "@type": "HowToStep",
             position: 5,
             name: "Complete Biometrics at Tiruchirappalli SRO",
-            text: "Visit the SRO office with both witnesses for verbal witness signing, photo capture, and biometric thumbprinting to complete Book III signing.",
+            text: "Visit the SRO office with both witnesses for verbal attestation, photo capture, and biometric thumbprinting to complete Book III registration.",
           },
         ],
       },

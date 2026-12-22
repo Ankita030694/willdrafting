@@ -2,6 +2,7 @@ import React from "react";
 import type { Metadata } from "next";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
+import ServiceEnquiry from "@/components/ServiceEnquiry";
 import CorporateSuccessionClient from "./CorporateSuccessionClient";
 
 // Screaming Frog SEO Rules: Title strictly 50-60 chars, Meta Description strictly 140-155 chars, 0 em-dashes
@@ -272,6 +273,7 @@ export default function CorporateBusinessSuccessionPage() {
       <div className="min-h-screen bg-[#FAF7F0] text-[#172228] antialiased">
         <Navbar />
         <CorporateSuccessionClient />
+        <ServiceEnquiry topic="business succession planning" />
         <Footer />
       </div>
     </>

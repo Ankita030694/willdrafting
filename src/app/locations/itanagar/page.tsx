@@ -23,7 +23,7 @@ export const metadata: Metadata = {
     "will drafting naharlagun",
     "will drafting nirjuli",
     "will drafting papum pare",
-    "dc office capital complex itanagar registration",
+    "dc administrative capital complex itanagar registration",
     "customary tribal succession arunachal pradesh",
     "section 31 registration act home visit itanagar",
     "is probate mandatory in itanagar",
@@ -77,15 +77,15 @@ export const metadata: Metadata = {
 const ITANAGAR_FAQS = [
   {
     q: "Is Will registration mandatory in Itanagar?",
-    a: "No. Under Section 18(e) of the Registration Act, 1908, registering a Will is optional in Itanagar. A Will written on plain white paper signed before two independent witnesses is legally enforceable. However, registering your Will at the Deputy Commissioner (DC) Capital Complex or Sub-Registrar Office in Itanagar or Naharlagun places it in permanent Book III government custody, preventing fraudulent challenges and expediting mutation with the Directorate of Land Management.",
+    a: "No. Under Section 18(e) of the Registration Act, 1908, registering a Will is optional in Itanagar. A Will written on plain white paper signed before two neutral witnesses is valid. Still, registering your Will at the Deputy Commissioner (DC) Capital Complex or Sub-Registrar Office in Itanagar or Naharlagun places it in permanent Book III government custody, preventing fraudulent challenges and expediting mutation with the Directorate of Land Management.",
   },
   {
     q: "How does customary tribal law influence Will drafting in Arunachal Pradesh?",
-    a: "Arunachal Pradesh is home to diverse indigenous communities including Nyishi, Adi, Galo, and Apatani with deep-rooted customary inheritance traditions. Under customary law, ancestral tribal land is preserved within the clan or community. A Will cannot unlawfully alienate customary tribal community land to non-indigenous persons. However, self-acquired assets, bank deposits, businesses, and residential properties with valid Land Holding Certificates (LHC) can be bequeathed freely.",
+    a: "Arunachal Pradesh is home to diverse indigenous communities including Nyishi, Adi, Galo, and Apatani with deep-rooted customary inheritance traditions. Under customary law, ancestral tribal land is preserved within the clan or community. A Will cannot unlawfully alienate customary tribal community land to non-indigenous persons. Still, self-acquired assets, bank deposits, businesses, and residential properties with valid Land Holding Certificates (LHC) can be left freely.",
   },
   {
     q: "Can non-tribals inherit tribal land or Land Holding Certificates (LHC) through a Will?",
-    a: "No. Under the Bengal Eastern Frontier Regulation, 1873 and Arunachal Pradesh land laws, non-tribals or non-indigenous persons cannot acquire ownership or possessory title of tribal land. A testamentary clause purporting to bequeath tribal land or an LHC to a non-tribal is legally unenforceable and void ab initio. Non-tribals can, however, receive bequests of movable assets, corporate shares, and financial portfolios.",
+    a: "No. Under the Bengal Eastern Frontier Regulation, 1873 and Arunachal Pradesh land laws, non-tribals or non-indigenous persons cannot acquire ownership or possessory title of tribal land. A testamentary clause purporting to leave tribal land or an LHC to a non-tribal is legally unenforceable and void ab initio. Non-tribals can, still, receive bequests of movable assets, corporate shares, and financial holdings.",
   },
   {
     q: "What is a Land Holding Certificate (LHC) and how is it transferred under a Will?",
@@ -93,7 +93,7 @@ const ITANAGAR_FAQS = [
   },
   {
     q: "Is probate compulsory for a Will executed in Itanagar?",
-    a: "No. Under Section 213 read with Section 57 of the Indian Succession Act, 1925, probate is compulsory only for Wills executed within or covering properties in the historical presidency towns of Mumbai, Kolkata, and Chennai. The Gauhati High Court Permanent Bench at Naharlagun has established that probate is non-mandatory in Arunachal Pradesh, enabling direct asset transfer and municipal mutation upon producing a validly registered Will.",
+    a: "No. Probate is no longer mandatory anywhere in India. The Repealing and Amending Act, 2025 removed Section 213, the old rule for Mumbai, Kolkata, and Chennai. The Gauhati High Court Permanent Bench at Naharlagun has established that probate is non-mandatory in Arunachal Pradesh, enabling direct asset transfer and municipal mutation upon producing a validly registered Will.",
   },
   {
     q: "Where do residents of Itanagar Capital Complex register a Will?",
@@ -101,19 +101,19 @@ const ITANAGAR_FAQS = [
   },
   {
     q: "What are the government registration fees for a Will in Itanagar?",
-    a: "Wills are exempt from percentage-based ad valorem stamp duty based on property valuation. In Itanagar, registering a Will requires only nominal statutory registration fees and documentation service fees prescribed under the Arunachal Pradesh Registration Rules (typically around ₹100 to ₹500). There are no expensive transfer duty charges on testamentary gifts.",
+    a: "Wills are exempt from percentage-based ad valorem stamp duty based on property valuation. In Itanagar, registering a Will requires only small statutory registration fees and documentation service fees prescribed under the Arunachal Pradesh Registration Rules (often around ₹100 to ₹500). There are no expensive transfer duty charges on testamentary gifts.",
   },
   {
-    q: "Can elderly or physically restricted testators register a Will from home in Itanagar?",
-    a: "Yes. Under Section 31 of the Registration Act, 1908, elderly, bedridden, or medically restricted testators residing in Bank Tinali, Niti Vihar, Naharlagun, or Nirjuli can request a home visit (commission). Upon submitting an MBBS doctor's medical fitness certificate, the Sub-Registrar visits the residence to complete identity verification and biometric capture.",
+    q: "Can older or physically restricted testators register a Will from home in Itanagar?",
+    a: "Yes. Under Section 31 of the Registration Act, 1908, older, bedridden, or medically restricted testators residing in Bank Tinali, Niti Vihar, Naharlagun, or Nirjuli can request a home visit (commission). Upon submitting an MBBS doctor's medical fitness certificate, the Sub-Registrar visits the home to complete identity verification and biometric capture.",
   },
   {
     q: "Who can act as valid attesting witnesses for an Itanagar Will?",
-    a: "Any two competent adult individuals of sound mind holding valid government identification (such as Aadhaar Card or Voter ID) can act as attesting witnesses. In accordance with Section 67 of the Indian Succession Act, 1925, attesting witnesses must not be beneficiaries or spouses of beneficiaries named in the Will. Respected community members, family physicians, or trusted colleagues are recommended.",
+    a: "Any two competent adult people of sound mind holding valid government identification (such as Aadhaar Card or Voter ID) can act as attesting witnesses. Under Section 67 of the Indian Succession Act, 1925, attesting witnesses must not be beneficiaries or spouses of beneficiaries named in the Will. Respected community members, family physicians, or trusted colleagues are recommended.",
   },
   {
     q: "How are bank deposits, government pensions, and mutual funds distributed in Itanagar?",
-    a: "Financial assets including State Bank of India deposits, pension accumulations, GPF/NPS accounts, and equity mutual funds pass strictly to the legal beneficiary named in the Will. While a bank nomination designates a custodian to receive funds upon death, Supreme Court precedents confirm that true testamentary ownership is determined by the Will, overriding nominal nominee claims.",
+    a: "Financial assets including State Bank of India deposits, pension accumulations, GPF/NPS accounts, and equity mutual funds pass strictly to the legal beneficiary named in the Will. While a bank nomination designates a custodian to receive funds upon death, Supreme Court precedents confirm that true testamentary ownership is determined by the Will, overriding small nominee claims.",
   },
 ];
 
@@ -142,7 +142,7 @@ export default function ItanagarLocationPage() {
         url: canonicalUrl,
         name: "Will Drafting in Itanagar: Online Will & Asset Guide",
         description:
-          "Draft a valid Will in Itanagar. Clear guidance on customary tribal estate, Land Holding Papers (LHC), and Itanagar DC office.",
+          "Draft a valid Will in Itanagar. Clear guidance on customary tribal inheritance, Land Holding Certificates (LHC), and Itanagar DC office.",
         isPartOf: {
           "@type": "WebSite",
           "@id": "https://www.willdrafting.in/#website",
@@ -189,7 +189,7 @@ export default function ItanagarLocationPage() {
         "@id": `${canonicalUrl}#legalservice`,
         name: "WillDrafting Itanagar - Tribal Estate Planning & DC Office Registration",
         description:
-          "Professional Will drafting, lawyer check, Land Holding Paper (LHC) estate, DC Office Capital Complex filing, and.",
+          "Expert Will drafting, lawyer check, Land Holding Certificate (LHC) succession, DC Office Capital Complex filing, and.",
         url: canonicalUrl,
         image: imageUrl,
         email: "hello@willdrafting.in",
@@ -213,14 +213,14 @@ export default function ItanagarLocationPage() {
           { "@type": "City", name: "Vivek Vihar" },
           { "@type": "City", name: "Chimpu" },
         ],
-        priceRange: "₹1,990 - ₹9,990",
+        priceRange: "₹2,490 - ₹9,990",
         hasOfferCatalog: {
           "@type": "OfferCatalog",
           name: "Itanagar Will Drafting & Registration Services",
           itemListElement: [
             {
               "@type": "Offer",
-              price: "1990",
+              price: "2490",
               priceCurrency: "INR",
               itemOffered: {
                 "@type": "Service",
@@ -260,13 +260,13 @@ export default function ItanagarLocationPage() {
             "@type": "HowToStep",
             position: 1,
             name: "Compile Asset Inventory and LHC Records",
-            text: "List your Itanagar and Capital Complex real estate including Land Holding Papers (LHC), shop establishments, bank deposits, GPF/pensions, and vehicle titles. Designate heirs and an executor.",
+            text: "List your Itanagar and Capital Complex real estate including Land Holding Certificates (LHC), commercial establishments, bank deposits, GPF/pensions, and vehicle titles. Designate beneficiaries and an executor.",
           },
           {
             "@type": "HowToStep",
             position: 2,
             name: "Draft Customized Legal Clauses",
-            text: "Draft your Will using checked legal clauses respecting customary tribal protections, clear asset bequests, minor child care clauses, and unequivocal revocation of prior instruments.",
+            text: "Draft your Will using checked legal clauses respecting customary tribal safeguards, clear asset bequests, minor guardianship clauses, and unequivocal revocation of prior instruments.",
           },
           {
             "@type": "HowToStep",
@@ -278,13 +278,13 @@ export default function ItanagarLocationPage() {
             "@type": "HowToStep",
             position: 4,
             name: "Schedule Appointment with DC Office / Sub-Registrar",
-            text: "Book your filing slot with the Office of the Deputy Commissioner, Capital Complex, Itanagar or SDO Naharlagun and remit the nominal legal filing fee.",
+            text: "Book your filing slot with the Office of the Deputy Commissioner, Capital Complex, Itanagar or SDO Naharlagun and remit the small legal filing fee.",
           },
           {
             "@type": "HowToStep",
             position: 5,
             name: "Complete Biometrics & Official Attestation",
-            text: "Attend the SRO office with both witnesses for oral witness signing, identity validation, and biometric recording to secure permanent Book III government filing.",
+            text: "Attend the SRO office with both witnesses for oral attestation, identity validation, and biometric recording to secure permanent Book III government filing.",
           },
         ],
       },

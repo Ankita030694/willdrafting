@@ -77,15 +77,15 @@ export const metadata: Metadata = {
 const UDAIPUR_FAQS = [
   {
     q: "Is Will registration mandatory in Udaipur?",
-    a: "No. Under Section 18(e) of the Registration Act, 1908, registering a Will is optional in Udaipur and throughout Rajasthan. A Will written on standard paper is legally enforceable if signed by the testator before two competent witnesses. However, registering your Will at an Udaipur Sub-Registrar Office enters it into permanent Book III government records. This provides strong legal evidentiary value against disputes and accelerates property mutation with the Udaipur Development Authority (UDA) and Nagar Nigam.",
+    a: "No. Under Section 18(e) of the Registration Act, 1908, registering a Will is optional in Udaipur and throughout Rajasthan. A Will written on standard paper is valid if signed by the testator before two competent witnesses. Still, registering your Will at an Udaipur Sub-Registrar Office enters it into permanent Book III government records. This provides strong legal evidentiary value against disputes and accelerates property mutation with the Udaipur Development Authority (UDA) and Nagar Nigam.",
   },
   {
     q: "Is probate required for a Will in Udaipur under Rajasthan High Court rules?",
-    a: "No. Under Section 213 read with Section 57 of the Indian Succession Act, 1925, probate is compulsory only within the historical presidency towns of Mumbai, Kolkata, and Chennai. Udaipur is a non-presidency district under the jurisdiction of the Rajasthan High Court. The High Court has consistently held that court probate is non-mandatory for Hindu, Jain, Sikh, and Buddhist Wills in Rajasthan, allowing direct property transmission with a registered Will.",
+    a: "No. Probate is no longer mandatory anywhere in India. The Repealing and Amending Act, 2025 removed Section 213, the old rule for Mumbai, Kolkata, and Chennai. The High Court has consistently held that court probate is non-mandatory for Hindu, Jain, Sikh, and Buddhist Wills in Rajasthan, allowing direct property transmission with a registered Will.",
   },
   {
-    q: "What is the official government fee to register a Will in Udaipur?",
-    a: "Testamentary Wills are completely exempt from ad-valorem stamp duty across Rajasthan. At Udaipur Sub-Registrar offices, you do not pay any percentage-based property market value charges. You only pay a flat nominal registration fee of ₹100 along with computer scanning and data entry fees of approximately ₹150 to ₹300 on the ePanjiyan Rajasthan portal.",
+    q: "What is the government fee to register a Will in Udaipur?",
+    a: "Testamentary Wills are fully exempt from ad-valorem stamp duty across Rajasthan. At Udaipur Sub-Registrar offices, you do not pay any percentage-based property market value charges. You only pay a flat small registration fee of ₹100 along with computer scanning and data entry fees of about ₹150 to ₹300 on the ePanjiyan Rajasthan portal.",
   },
   {
     q: "How does a registered Will help with Udaipur Development Authority (UDA) plot mutation?",
@@ -93,7 +93,7 @@ const UDAIPUR_FAQS = [
   },
   {
     q: "Can heritage havelis, boutique resorts, and homestays in Udaipur be bequeathed through a Will?",
-    a: "Yes. Centuries-old heritage havelis near Lake Pichola, Fatehsagar, and the Old City often have joint family lineage. A customized Will accurately defines your specific self-acquired or partitioned ownership shares, commercial boutique resort operating licenses, and partnership equity, preventing bitter partition litigation among co-heirs.",
+    a: "Yes. Centuries-old heritage havelis near Lake Pichola, Fatehsagar, and the Old City often have joint family lineage. A custom Will accurately defines your specific self-acquired or partitioned ownership shares, commercial boutique resort operating licenses, and partnership equity, preventing bitter partition litigation among co-heirs.",
   },
   {
     q: "How are marble mining leases and processing units in Sukher bequeathed?",
@@ -101,19 +101,19 @@ const UDAIPUR_FAQS = [
   },
   {
     q: "How do I book an ePanjiyan Rajasthan appointment in Udaipur?",
-    a: "Appointments are scheduled online through the Registration and Stamps Department Rajasthan portal (epanjiyan.rajasthan.gov.in). You select the relevant Udaipur Sub-Registrar Office, enter testator and witness KYC information, generate the e-Challan for the nominal registration fee via e-GRAS, and select a confirmed appointment time slot.",
+    a: "Appointments are scheduled online through the Registration and Stamps Department Rajasthan portal (epanjiyan.rajasthan.gov.in). You select the relevant Udaipur Sub-Registrar Office, enter testator and witness KYC information, generate the e-Challan for the small registration fee via e-GRAS, and select a confirmed appointment time slot.",
   },
   {
-    q: "Can senior citizens in Udaipur register a Will from home under Section 31?",
-    a: "Yes. Under Section 31 of the Registration Act, 1908, senior citizens, bedridden persons, or individuals with mobility restrictions can request a doorstep SRO visit. A registered MBBS doctor issues a medical certificate verifying travel inability. The Sub-Registrar attends the testator residence in Panchwati, Saheli Nagar, or Hiran Magri with portable biometric hardware.",
+    q: "Can seniors in Udaipur register a Will from home under Section 31?",
+    a: "Yes. Under Section 31 of the Registration Act, 1908, seniors, bedridden persons, or people with mobility restrictions can request a doorstep SRO visit. A registered MBBS doctor issues a medical certificate verifying travel inability. The Sub-Registrar attends the testator home in Panchwati, Saheli Nagar, or Hiran Magri with portable biometric hardware.",
   },
   {
     q: "Who can serve as valid attesting witnesses for an Udaipur Will?",
-    a: "Any two adult individuals of sound mind carrying valid Aadhaar cards or government photo IDs can act as witnesses. Under Section 67 of the Indian Succession Act, witnesses must not be beneficiaries receiving any property or bequest under the Will. Family doctors, trusted long-term neighbors, or family accountants are ideal attesting witnesses.",
+    a: "Any two adult people of sound mind carrying valid Aadhaar cards or government photo IDs can act as witnesses. Under Section 67 of the Indian Succession Act, witnesses must not be beneficiaries receiving any property or bequest under the Will. Family doctors, trusted long-term neighbors, or family accountants are ideal attesting witnesses.",
   },
   {
     q: "Can Non-Resident Indians (NRIs) make a Will for properties located in Udaipur?",
-    a: "Yes. Many NRIs residing in the Gulf, USA, UK, or Singapore hold ancestral havelis, villas, or commercial investments in Udaipur. An NRI can draft a customized Indian Will online. The Will can be executed before two witnesses abroad and authenticated at an Indian Consulate, or registered before an Udaipur Sub-Registrar during their visit to India.",
+    a: "Yes. Many NRIs residing in the Gulf, USA, UK, or Singapore hold ancestral havelis, villas, or commercial investments in Udaipur. An NRI can draft a custom Indian Will online. The Will can be executed before two witnesses abroad and authenticated at an Indian Consulate, or registered before an Udaipur Sub-Registrar during their visit to India.",
   },
 ];
 
@@ -142,7 +142,7 @@ export default function UdaipurLocationPage() {
         url: canonicalUrl,
         name: "Will Drafting in Udaipur: Online Will & Succession Guide",
         description:
-          "Protect family asset in Udaipur. Expert lawyer drafting, ePanjiyan Rajasthan filing guidance, and heritage asset estate without.",
+          "Protect family property in Udaipur. Expert lawyer drafting, ePanjiyan Rajasthan filing guidance, and heritage asset succession without.",
         isPartOf: {
           "@type": "WebSite",
           "@id": "https://www.willdrafting.in/#website",
@@ -189,7 +189,7 @@ export default function UdaipurLocationPage() {
         "@id": `${canonicalUrl}#legalservice`,
         name: "WillDrafting Udaipur - Heritage Estate Planning & SRO Registration",
         description:
-          "Professional Will drafting, lawyer check, ePanjiyan Rajasthan filing support, and doorstep signing across Udaipur, Hiran.",
+          "Expert Will drafting, lawyer check, ePanjiyan Rajasthan filing support, and doorstep signing across Udaipur, Hiran.",
         url: canonicalUrl,
         image: imageUrl,
         email: "hello@willdrafting.in",
@@ -215,14 +215,14 @@ export default function UdaipurLocationPage() {
           { "@type": "City", name: "Mavli" },
           { "@type": "City", name: "Vallabhnagar" },
         ],
-        priceRange: "₹1,990 - ₹9,990",
+        priceRange: "₹2,490 - ₹9,990",
         hasOfferCatalog: {
           "@type": "OfferCatalog",
           name: "Udaipur Will Drafting & Registration Services",
           itemListElement: [
             {
               "@type": "Offer",
-              price: "1990",
+              price: "2490",
               priceCurrency: "INR",
               itemOffered: {
                 "@type": "Service",
@@ -262,7 +262,7 @@ export default function UdaipurLocationPage() {
             "@type": "HowToStep",
             position: 1,
             name: "Compile Mewar Asset Inventory and Successors",
-            text: "List your Udaipur real estate including UDA home plots, heritage havelis, Sukher marble processing units, bank deposits, and demat accounts. Appoint clear heirs and an executor.",
+            text: "List your Udaipur real estate including UDA housing plots, heritage havelis, Sukher marble processing units, bank deposits, and demat accounts. Appoint clear beneficiaries and an executor.",
           },
           {
             "@type": "HowToStep",
@@ -280,7 +280,7 @@ export default function UdaipurLocationPage() {
             "@type": "HowToStep",
             position: 4,
             name: "Book ePanjiyan Rajasthan Appointment Slot",
-            text: "Schedule your filing appointment on the ePanjiyan Rajasthan portal for your relevant Udaipur SRO and remit the nominal filing fee online via e-GRAS.",
+            text: "Schedule your filing appointment on the ePanjiyan Rajasthan portal for your relevant Udaipur SRO and remit the small filing fee online via e-GRAS.",
           },
           {
             "@type": "HowToStep",

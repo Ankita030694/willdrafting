@@ -146,7 +146,7 @@ export default function SeniorCitizenGiftRevocationPage() {
             name: "Can parents cancel a registered gift deed given to their child in India?",
             acceptedAnswer: {
               "@type": "Answer",
-              text: "Yes. Under Section 23(1) of the Maintenance and Welfare of Parents and Senior Citizens Act, 2007, an elderly parent who transferred asset by gift deed can petition the Maintenance Tribunal to declare the transfer void if the child fails or refuses to provide basic amenities and physical needs.",
+              text: "Yes. Under Section 23(1) of the Maintenance and Welfare of Parents and Senior Citizens Act, 2007, an elderly parent who transferred property by gift deed can petition the Maintenance Tribunal to declare the transfer void if the child fails or refuses to provide basic amenities and physical needs.",
             },
           },
           {
@@ -162,7 +162,7 @@ export default function SeniorCitizenGiftRevocationPage() {
             name: "What did the Supreme Court decide in Urmila Dixit v. Sunil Sharan Dixit (2025)?",
             acceptedAnswer: {
               "@type": "Answer",
-              text: "In Urmila Dixit v. Sunil Sharan Dixit (2025 INSC 20), the Supreme Court ruled that the Senior Citizens Act is beneficial social legislation that must be interpreted purposively. The Court held that even if the filed gift deed itself lacks an express maintenance clause, contemporaneous papers such as a promissory note (vachan patra) or undertaking establish the conditional transfer under Section 23.",
+              text: "In Urmila Dixit v. Sunil Sharan Dixit (2025 INSC 20), the Supreme Court ruled that the Senior Citizens Act is beneficial social legislation that must be interpreted purposively. The Court held that even if the registered gift deed itself lacks an express maintenance clause, contemporaneous documents such as a promissory note (vachan patra) or undertaking establish the conditional transfer under Section 23.",
             },
           },
           {

@@ -126,7 +126,7 @@ const TELANGANA_SRO_HUBS = [
 const INITIAL_CHECKLIST = [
   {
     id: "item-1",
-    label: "Two Printed Copies of the Will Paper",
+    label: "Two Printed Copies of the Will Document",
     detail: "Print on plain white A4 sheets. Under Telangana law, stamp paper is not needed for a Will.",
     checked: true,
   },
@@ -151,7 +151,7 @@ const INITIAL_CHECKLIST = [
   {
     id: "item-5",
     label: "IGRS Telangana Slot & Fee Slip",
-    detail: "Time-slot booking slip printed from signing.telangana.gov.in with Cyber Treasury receipt.",
+    detail: "Time-slot booking slip printed from registration.telangana.gov.in with Cyber Treasury receipt.",
     checked: false,
   },
   {
@@ -260,7 +260,7 @@ export default function TelanganaLocationClient({ faqs }: Props) {
               </h1>
 
               <p className="text-base sm:text-lg text-slate-200 leading-relaxed font-normal max-w-2xl">
-                Draft a legally robust Will for your GHMC apartments, HMDA gated community villas, Dharani farm land records, and shop assets. Benefit from experienced lawyer review, IGRS Telangana slot scheduling, and Section 31 doorstep home visits.
+                Draft a legally robust Will for your GHMC apartments, HMDA gated community villas, Dharani farm land records, and commercial assets. Benefit from experienced lawyer review, IGRS Telangana slot booking, and Section 31 doorstep home visits.
               </p>
 
               <div className="pt-2 flex flex-col sm:flex-row items-stretch sm:items-center gap-4">
@@ -289,7 +289,7 @@ export default function TelanganaLocationClient({ faqs }: Props) {
                 </div>
                 <div className="flex items-center gap-2">
                   <Check className="w-4 h-4 text-emerald-400 shrink-0" />
-                  <span>Dharani Land Estate</span>
+                  <span>Dharani Land Succession</span>
                 </div>
                 <div className="flex items-center gap-2">
                   <Check className="w-4 h-4 text-emerald-400 shrink-0" />
@@ -316,7 +316,7 @@ export default function TelanganaLocationClient({ faqs }: Props) {
               <div className="mt-3 flex items-center justify-between px-2 text-xs text-slate-300">
                 <span className="flex items-center gap-1.5 font-medium text-slate-300">
                   <Sparkles className="w-3.5 h-3.5 text-[#C65378]" />
-                  Telangana Estate &amp; Land Estate Blueprint
+                  Telangana Estate &amp; Land Succession Blueprint
                 </span>
                 <button
                   onClick={() => setShowHighResModal(true)}
@@ -361,10 +361,10 @@ export default function TelanganaLocationClient({ faqs }: Props) {
             {/* Stat 3 */}
             <div className="bg-white/70 sm:bg-transparent rounded-xl sm:rounded-none p-2.5 sm:p-3 border border-[#172228]/10 sm:border-0 md:border-l md:border-[#172228]/10 shadow-2xs sm:shadow-none flex flex-col items-center justify-center">
               <span className="block text-sm min-[390px]:text-base sm:text-xl lg:text-2xl font-extrabold text-[#172228] tracking-tight leading-tight whitespace-nowrap">
-                A Choice Probate
+                Optional Probate
               </span>
               <span className="text-[9px] min-[390px]:text-[10px] sm:text-xs font-bold uppercase tracking-wider text-[#55636D] mt-1 leading-tight">
-                Non-Presidency State Rule
+                Probate Now Optional
               </span>
             </div>
 
@@ -480,10 +480,10 @@ export default function TelanganaLocationClient({ faqs }: Props) {
 
               <div className="mt-8 pt-6 border-t border-slate-100 space-y-3">
                 <div className="text-xs font-bold text-slate-800">
-                  Telangana Estate Desk
+                  Telangana Succession Desk
                 </div>
                 <p className="text-[11px] text-slate-500 leading-relaxed">
-                  Lawyer drafting, Dharani land name change, and IGRS signing across all 33 districts.
+                  Lawyer drafting, Dharani land mutation, and IGRS registration across all 33 districts.
                 </p>
                 <a
                   href="/start"
@@ -508,7 +508,7 @@ export default function TelanganaLocationClient({ faqs }: Props) {
                   <span>CLEAR LEGAL HELP FOR TELANGANA FAMILIES</span>
                 </div>
                 <h2 className="text-xl md:text-2xl font-extrabold text-slate-900 tracking-tight leading-snug mb-6">
-                  Key Highlights: Will Making &amp; Filing in Telangana
+                  Key Highlights: Will Making &amp; Registration in Telangana
                 </h2>
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs sm:text-sm text-slate-600">
                   <div className="flex items-start gap-3">
@@ -570,7 +570,7 @@ export default function TelanganaLocationClient({ faqs }: Props) {
                   1. Will Drafting &amp; Legal Framework in Telangana
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Wills in Telangana follow the <strong>Indian Succession Act, 1925</strong>, the <strong>Filing Act, 1908</strong>, and the <strong>Telangana Rights in Land and Pattadar Pass Books Act, 2020</strong>. A well-written Will gives you full legal power to pass your own house, shares, and farm land to the heirs you choose.
+                  Wills in Telangana follow the <strong>Indian Succession Act, 1925</strong>, the <strong>Registration Act, 1908</strong>, and the <strong>Telangana Rights in Land and Pattadar Pass Books Act, 2020</strong>. A well-written Will gives you full legal power to pass your own house, shares, and farm land to the heirs you choose.
                 </p>
               </div>
 
@@ -595,7 +595,7 @@ export default function TelanganaLocationClient({ faqs }: Props) {
                     Safe Book III Storage
                   </h3>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    Filed Wills stay locked in Book III at the SRO office. This keeps your Will safe from loss, theft, or fake edits.
+                    Registered Wills stay locked in Book III at the SRO office. This keeps your Will safe from loss, theft, or fake edits.
                   </p>
                 </div>
 
@@ -621,10 +621,10 @@ export default function TelanganaLocationClient({ faqs }: Props) {
                   <span>FILING GUIDE</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  2. Is Will Filing Needed in Telangana?
+                  2. Is Will Registration Mandatory in Telangana?
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Under <strong>Section 18(e) of the Filing Act, 1908</strong>, filing a Will at the SRO is a choice in Telangana. A Will written on plain white paper is valid if you sign it in front of two witnesses. Still, an unfiled Will brings real risks when your family visits land offices:
+                  Under <strong>Section 18(e) of the Registration Act, 1908</strong>, registering a Will at the SRO is optional in Telangana. A Will written on plain white paper is valid if you sign it in front of two witnesses. Still, an unregistered Will brings real risks when your family visits land offices:
                 </p>
               </div>
 
@@ -633,8 +633,8 @@ export default function TelanganaLocationClient({ faqs }: Props) {
                   <thead>
                     <tr className="bg-slate-100/80 border-b border-slate-200 text-slate-800">
                       <th className="p-4 font-bold">Key Factor</th>
-                      <th className="p-4 font-bold text-slate-900">Filed Will (IGRS Telangana)</th>
-                      <th className="p-4 font-bold text-slate-500">Plain Will (Plain Paper)</th>
+                      <th className="p-4 font-bold text-slate-900">Registered Will (IGRS Telangana)</th>
+                      <th className="p-4 font-bold text-slate-500">Unregistered Will (Plain Paper)</th>
                     </tr>
                   </thead>
                   <tbody className="divide-y divide-slate-100 text-slate-700">
@@ -644,7 +644,7 @@ export default function TelanganaLocationClient({ faqs }: Props) {
                       <td className="p-4 text-slate-500">Faced with doubt; easy to claim it is fake</td>
                     </tr>
                     <tr>
-                      <td className="p-4 font-semibold">Dharani Farm Name Change</td>
+                      <td className="p-4 font-semibold">Dharani Farm Mutation</td>
                       <td className="p-4 text-emerald-700 font-bold">Done quickly once the Tahsildar checks it</td>
                       <td className="p-4 text-slate-500">Often blocked or sent to civil court</td>
                     </tr>
@@ -679,7 +679,7 @@ export default function TelanganaLocationClient({ faqs }: Props) {
                   3. Telangana Probate Law: Exemption Under High Court Rules
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Many home owners in Hyderabad and Telangana think court probate is required by law. Under <strong>Section 213 read with Section 57 of the Indian Succession Act, 1925</strong>, probate is needed only in the old presidency towns of Mumbai, Kolkata, and Chennai.
+                  Many home owners in Hyderabad and Telangana think court probate is required by law. Probate is no longer mandatory anywhere in India. The Repealing and Amending Act, 2025 removed Section 213, the old rule for Mumbai, Kolkata, and Chennai.
                 </p>
               </div>
 
@@ -688,7 +688,7 @@ export default function TelanganaLocationClient({ faqs }: Props) {
                   <CheckCircle2 className="w-5 h-5 text-emerald-600 shrink-0 mt-0.5" />
                   <div>
                     <strong className="text-slate-900 text-sm block">No Probate Needed in Telangana:</strong>
-                    <span>Telangana is outside the old presidency zones. The Telangana High Court in Hyderabad has ruled many times that probate is not needed for Hindus, Buddhists, Sikhs, and Jains leaving asset in Telangana.</span>
+                    <span>The Telangana High Court in Hyderabad has ruled many times that probate is not needed for Hindus, Buddhists, Sikhs, and Jains leaving asset in Telangana.</span>
                   </div>
                 </div>
 
@@ -696,7 +696,7 @@ export default function TelanganaLocationClient({ faqs }: Props) {
                   <CheckCircle2 className="w-5 h-5 text-emerald-600 shrink-0 mt-0.5" />
                   <div>
                     <strong className="text-slate-900 text-sm block">Direct Town &amp; Land Transfers:</strong>
-                    <span>GHMC, HMDA, TSIIC, and village offices do not ask for court probate to change names. Your heirs only need a filed Will and a death paper.</span>
+                    <span>GHMC, HMDA, TSIIC, and village offices do not ask for court probate to change names. Your heirs only need a registered Will and a death certificate.</span>
                   </div>
                 </div>
 
@@ -718,10 +718,10 @@ export default function TelanganaLocationClient({ faqs }: Props) {
                   <span>REGISTRATION JURISDICTIONS</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  4. Telangana SRO offices: SRO Area Guide
+                  4. Telangana SRO offices: SRO Jurisdiction Guide
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Under <strong>Section 31 &amp; Section 32 of the Filing Act</strong>, a Will can be presented at any SRO office within Telangana or at the office of the District Registrar. Locate your nearest registry hub:
+                  Under <strong>Section 31 &amp; Section 32 of the Registration Act</strong>, a Will can be presented at any SRO office within Telangana or at the office of the District Registrar. Locate your nearest registry hub:
                 </p>
               </div>
 
@@ -760,7 +760,7 @@ export default function TelanganaLocationClient({ faqs }: Props) {
                         <strong>Address:</strong> {hub.address}
                       </div>
                       <div className="text-xs text-slate-500 leading-relaxed">
-                        <strong>Area Areas:</strong> {hub.areas}
+                        <strong>Jurisdiction Areas:</strong> {hub.areas}
                       </div>
                       <div className="text-[11px] text-slate-400">
                         <strong>Timings:</strong> {hub.timings}
@@ -795,7 +795,7 @@ export default function TelanganaLocationClient({ faqs }: Props) {
                   5. Regional Cities: Area-Wise Will Drafting in Telangana
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Estate assets in Telangana span upscale gated communities and high-rise apartments in Hyderabad and Cyberabad, urban plotted developments in Warangal and Nizamabad, plant and granite enterprises in Karimnagar, and fertile farmlands on the Dharani portal across Mahabubnagar and Nalgonda. Our estate lawyers provide customized legal drafting, IGRS Telangana slot scheduling, and SRO accompaniment across all key regions:
+                  Estate assets in Telangana span upscale gated communities and high-rise apartments in Hyderabad and Cyberabad, urban plotted developments in Warangal and Nizamabad, industrial and granite enterprises in Karimnagar, and fertile farmlands on the Dharani portal across Mahabubnagar and Nalgonda. Our estate lawyers provide custom legal drafting, IGRS Telangana slot booking, and SRO support across all key regions:
                 </p>
               </div>
 
@@ -826,7 +826,7 @@ export default function TelanganaLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Specialized <strong>Will drafting services in Hyderabad &amp; Secunderabad</strong> for luxury high-rise apartments, gated villas, shop showrooms, and global tech equity portfolios. Streamlines GHMC asset tax name change, share transfer, and corporate shareholding estate.
+                      Expert <strong>Will drafting services in Hyderabad &amp; Secunderabad</strong> for luxury high-rise apartments, gated villas, commercial showrooms, and global tech equity portfolios. Streamlines GHMC property tax mutation, share transmission, and corporate shareholding succession.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -835,7 +835,7 @@ export default function TelanganaLocationClient({ faqs }: Props) {
                         <span>SRO Hub: Banjara Hills, Serilingampally &amp; Chikkadpally</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Cyber Treasury e-Challan generation, lawyer accompaniment, and Section 31 doorstep signing across Hyderabad.
+                        Cyber Treasury e-Challan generation, lawyer support, and Section 31 doorstep signing across Hyderabad.
                       </p>
                     </div>
                   </div>
@@ -880,7 +880,7 @@ export default function TelanganaLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Customized <strong>Will drafting services in Warangal &amp; Hanamkonda</strong> for home plots under KUDA (Kakatiya Urban Development Office), educational institutions, retail shop set upments, and family family assets.
+                      Custom <strong>Will drafting services in Warangal &amp; Hanamkonda</strong> for housing plots under KUDA (Kakatiya Urban Development Authority), educational institutions, retail shop establishments, and family ancestral assets.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -889,13 +889,13 @@ export default function TelanganaLocationClient({ faqs }: Props) {
                         <span>SRO Hub: Subedari Office Complex</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Fast slot booking, full asset mapping, and expedited Book III signing for tricity residents.
+                        Fast slot booking, full asset mapping, and faster Book III registration for tricity residents.
                       </p>
                     </div>
                   </div>
 
                   <div className="pt-4 mt-4 border-t border-slate-100 flex items-center justify-between">
-                    <span className="text-xs font-bold text-slate-500">Home &amp; Shop</span>
+                    <span className="text-xs font-bold text-slate-500">Home &amp; Commercial</span>
                     <Link
                       href="/start"
                       onClick={handleStartDraft}
@@ -914,7 +914,7 @@ export default function TelanganaLocationClient({ faqs }: Props) {
                     <div className="flex items-center justify-between gap-2">
                       <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-rose-50 text-[#C65378] border border-rose-100">
                         <MapPin className="w-3.5 h-3.5" />
-                        North Agro-Shop Hub
+                        North Agro-Commercial Hub
                       </span>
                       <span className="text-[11px] font-semibold text-slate-500 bg-slate-100 px-2.5 py-1 rounded-lg">
                         SRO Nizamabad &amp; Bodhan
@@ -934,7 +934,7 @@ export default function TelanganaLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Authoritative <strong>Will drafting services in Nizamabad &amp; Bodhan</strong> covering major turmeric processing businesses, shop trading firms, and farm farmlands. Seamless Dharani integration prevents multi-generational split court fightss.
+                      Trusted <strong>Will drafting services in Nizamabad &amp; Bodhan</strong> covering major turmeric processing businesses, commercial trading firms, and farmlands. Smooth Dharani integration prevents multi-generational split court disputes.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -943,7 +943,7 @@ export default function TelanganaLocationClient({ faqs }: Props) {
                         <span>SRO Hub: Collectorate Road &amp; Bodhan Tehsil</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Full family asset audits, doctor papers for senior Will makers, and checked Book III custody.
+                        Full family asset audits, doctor certificates for senior Will makers, and checked Book III custody.
                       </p>
                     </div>
                   </div>
@@ -968,7 +968,7 @@ export default function TelanganaLocationClient({ faqs }: Props) {
                     <div className="flex items-center justify-between gap-2">
                       <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-rose-50 text-[#C65378] border border-rose-100">
                         <MapPin className="w-3.5 h-3.5" />
-                        Granite &amp; Plant Power Belt
+                        Granite &amp; Industrial Power Belt
                       </span>
                       <span className="text-[11px] font-semibold text-slate-500 bg-slate-100 px-2.5 py-1 rounded-lg">
                         SRO Karimnagar &amp; Ramagundam
@@ -988,7 +988,7 @@ export default function TelanganaLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Dedicated <strong>Will drafting services in Karimnagar &amp; Ramagundam</strong> for granite quarry businesses, plant employee savings, home plots, and farm orchards along the Manair river basin.
+                      Dedicated <strong>Will drafting services in Karimnagar &amp; Ramagundam</strong> for granite quarry businesses, industrial employee savings, housing plots, and farm orchards along the Manair river basin.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -997,13 +997,13 @@ export default function TelanganaLocationClient({ faqs }: Props) {
                         <span>SRO Hub: Court Complex &amp; Ramagundam Sub-Tehsil</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Plant asset bequeathal, retirement provident fund estate, and local SRO accompaniment.
+                        Industrial asset bequeathal, retirement provident fund succession, and local SRO support.
                       </p>
                     </div>
                   </div>
 
                   <div className="pt-4 mt-4 border-t border-slate-100 flex items-center justify-between">
-                    <span className="text-xs font-bold text-slate-500">Plant &amp; Granite Estates</span>
+                    <span className="text-xs font-bold text-slate-500">Industrial &amp; Granite Estates</span>
                     <Link
                       href="/start"
                       onClick={handleStartDraft}
@@ -1022,7 +1022,7 @@ export default function TelanganaLocationClient({ faqs }: Props) {
                     <div className="flex items-center justify-between gap-2">
                       <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-rose-50 text-[#C65378] border border-rose-100">
                         <MapPin className="w-3.5 h-3.5" />
-                        Eastern Agro-Plant Gateway
+                        Eastern Agro-Industrial Gateway
                       </span>
                       <span className="text-[11px] font-semibold text-slate-500 bg-slate-100 px-2.5 py-1 rounded-lg">
                         SRO Khammam &amp; Kothagudem
@@ -1042,7 +1042,7 @@ export default function TelanganaLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Strategic <strong>Will drafting services in Khammam &amp; Kothagudem</strong> for chili trading estates, coal mining belt employees, shop real estate, and extensive mango and cotton plantations requiring Dharani passbook updates.
+                      Strategic <strong>Will drafting services in Khammam &amp; Kothagudem</strong> for chili trading estates, coal mining belt employees, commercial real estate, and extensive mango and cotton plantations requiring Dharani passbook updates.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1051,7 +1051,7 @@ export default function TelanganaLocationClient({ faqs }: Props) {
                         <span>SRO Hub: Khammam District Complex</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Clear farm estate protocols, life-interest rights for spouses, and seamless SRO signing.
+                        Clear farm succession steps, life-interest rights for spouses, and smooth SRO registration.
                       </p>
                     </div>
                   </div>
@@ -1096,7 +1096,7 @@ export default function TelanganaLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Full <strong>Will drafting services in Mahabubnagar &amp; Jadcherla</strong> targeting pharmaceutical SEZ enterprises, high-value farm layouts on NH-44, and multi-heir family estates across Palamuru.
+                      Full <strong>Will drafting services in Mahabubnagar &amp; Jadcherla</strong> targeting pharmaceutical SEZ enterprises, high-value farm layouts on NH-44, and multi-heir ancestral estates across Palamuru.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1105,7 +1105,7 @@ export default function TelanganaLocationClient({ faqs }: Props) {
                         <span>SRO Hub: Mahabubnagar Collectorate &amp; Jadcherla</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Online slot booking on IGRS Telangana, revenue name change help, and senior citizen doorstep signing.
+                        Online slot booking on IGRS Telangana, revenue mutation help, and senior citizen doorstep signing.
                       </p>
                     </div>
                   </div>
@@ -1150,7 +1150,7 @@ export default function TelanganaLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Expert <strong>Will drafting services in Nalgonda &amp; Suryapet</strong> covering prime shop plots along the Hyderabad-Vijayawada highway, rice milling businesses, and vast wetland and dryland farm parcels.
+                      Expert <strong>Will drafting services in Nalgonda &amp; Suryapet</strong> covering prime commercial plots along the Hyderabad-Vijayawada highway, rice milling businesses, and vast wetland and dryland farm parcels.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1204,7 +1204,7 @@ export default function TelanganaLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Customized <strong>Will drafting services in Medchal &amp; Sangareddy</strong> for gated luxury villa townships along Outer Ring Road (ORR), plant manufacturing factories, and suburban investment plots.
+                      Custom <strong>Will drafting services in Medchal &amp; Sangareddy</strong> for gated luxury villa townships along Outer Ring Road (ORR), industrial factory factories, and suburban investment plots.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1213,7 +1213,7 @@ export default function TelanganaLocationClient({ faqs }: Props) {
                         <span>SRO Hub: Medchal Highway &amp; Sangareddy Town</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        High-growth asset estate planning, digital share bequeathal, and streamlined Book III signing.
+                        High-growth asset estate planning, digital share bequeathal, and streamlined Book III registration.
                       </p>
                     </div>
                   </div>
@@ -1242,10 +1242,10 @@ export default function TelanganaLocationClient({ faqs }: Props) {
                   <span>PROCEDURAL ROADMAP</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  6. Step-by-Step SOP: Drafting to IGR Filing in Telangana
+                  6. Step-by-Step SOP: Drafting to IGR Registration in Telangana
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Follow this checked 5-stage legal operating step to create, execute, and register your Will before the SRO in Telangana:
+                  Follow this checked 5-stage legal operating process to create, execute, and register your Will before the SRO in Telangana:
                 </p>
               </div>
 
@@ -1273,7 +1273,7 @@ export default function TelanganaLocationClient({ faqs }: Props) {
                       Lawyer Drafting
                     </h3>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Draft customized legal clauses covering revocation of past wills, survivorship, executor powers, and minor guardianships.
+                      Draft custom legal clauses covering revocation of past wills, survivorship, executor powers, and minor guardianships.
                     </p>
                   </div>
                 </div>
@@ -1287,7 +1287,7 @@ export default function TelanganaLocationClient({ faqs }: Props) {
                       Valid Signing
                     </h3>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Print on A4 paper and sign each page in the physical presence of two independent non-heir adult witnesses.
+                      Print on A4 paper and sign each page in the physical presence of two independent non-beneficiary adult witnesses.
                     </p>
                   </div>
                 </div>
@@ -1301,7 +1301,7 @@ export default function TelanganaLocationClient({ faqs }: Props) {
                       IGRS Slot Booking
                     </h3>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Schedule your slot on the IGRS Telangana portal (signing.telangana.gov.in) and pay the nominal fee online via Cyber Treasury.
+                      Schedule your slot on the IGRS Telangana portal (registration.telangana.gov.in) and pay the nominal fee online via Cyber Treasury.
                     </p>
                   </div>
                 </div>
@@ -1330,31 +1330,31 @@ export default function TelanganaLocationClient({ faqs }: Props) {
                   <span>DOORSTEP REGISTRATION FOR SENIORS</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  7. Section 31 Doorstep SRO Filing for Senior Citizens
+                  7. Section 31 Doorstep SRO Registration for Seniors
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  For elderly, unwell, or bedridden citizens residing in Banjara Hills, Jubilee Hills, Secunderabad, Warangal, or regional towns, traveling to the SRO office can be a physical hardship. Under <strong>Section 31 of the Filing Act, 1908</strong>, the SRO possesses legal office to attend a private home or hospital room to complete signing.
+                  For elderly, unwell, or bedridden citizens residing in Banjara Hills, Jubilee Hills, Secunderabad, Warangal, or regional towns, traveling to the SRO office can be a physical hardship. Under <strong>Section 31 of the Registration Act, 1908</strong>, the SRO possesses legal power to attend a private home or hospital room to complete registration.
                 </p>
               </div>
 
               <div className="bg-white rounded-3xl border border-slate-200/90 p-6 md:p-8 shadow-xs space-y-4">
                 <h3 className="font-bold text-base text-slate-900">
-                  How Doorstep SRO Filing Operates Across Telangana:
+                  How Doorstep SRO Registration Operates Across Telangana:
                 </h3>
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs sm:text-sm text-slate-700">
                   <div className="flex items-start gap-3 p-4 rounded-2xl bg-slate-50 border border-slate-100">
                     <CheckCircle2 className="w-5 h-5 text-emerald-600 shrink-0 mt-0.5" />
                     <div>
-                      <strong className="text-slate-900 block">Doctor Medical Paper</strong>
-                      <span className="text-slate-600">A filed MBBS or MD doctor certifies that the senior citizen possesses full sound mind but is medically advised against traveling.</span>
+                      <strong className="text-slate-900 block">Doctor Medical Certificate</strong>
+                      <span className="text-slate-600">A registered MBBS or MD doctor certifies that the senior citizen possesses full sound mind but is medically advised against traveling.</span>
                     </div>
                   </div>
 
                   <div className="flex items-start gap-3 p-4 rounded-2xl bg-slate-50 border border-slate-100">
                     <CheckCircle2 className="w-5 h-5 text-emerald-600 shrink-0 mt-0.5" />
                     <div>
-                      <strong className="text-slate-900 block">Commission Form</strong>
-                      <span className="text-slate-600">Our legal team prepares and submits the formal Section 31 special commission petition before the areaal Telangana SRO.</span>
+                      <strong className="text-slate-900 block">Commission Application</strong>
+                      <span className="text-slate-600">Our legal team prepares and submits the formal Section 31 special commission petition before the local Telangana SRO.</span>
                     </div>
                   </div>
 
@@ -1385,10 +1385,10 @@ export default function TelanganaLocationClient({ faqs }: Props) {
                   <span>INTERACTIVE CHECKLIST</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  8. Paper Checklist for Telangana SRO offices
+                  8. Document Checklist for Telangana SRO offices
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Prepare your papers before scheduling your SRO appointment. You have organized <strong>{checkedCount} of {checklist.length}</strong> required papers:
+                  Prepare your documentation before booking your SRO appointment. You have organized <strong>{checkedCount} of {checklist.length}</strong> required documents:
                 </p>
               </div>
 
@@ -1435,23 +1435,23 @@ export default function TelanganaLocationClient({ faqs }: Props) {
                   <span>PROPERTY DYNAMICS</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  9. Telangana Asset Types: GHMC Flats, Dharani &amp; Plots
+                  9. Telangana Property Types: GHMC Flats, Dharani &amp; Plots
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Estate steps in Telangana vary considerably depending on whether the estate encompasses urban city assets or rural farm parcels:
+                  Succession processes in Telangana vary far depending on whether the estate encompasses urban municipal assets or rural farm parcels:
                 </p>
               </div>
 
               <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
                 <div className="bg-white rounded-3xl border border-slate-200/90 p-6 shadow-xs space-y-3">
                   <span className="px-3 py-1 rounded-full bg-rose-100 text-[#C65378] text-xs font-bold uppercase">
-                    Urban City Assets
+                    Urban Municipal Assets
                   </span>
                   <h3 className="font-bold text-base text-slate-900">
                     GHMC Flats &amp; HMDA Gated Villas
                   </h3>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                    For apartments in HITEC City, Gachibowli, and Secunderabad, the filed Will serves as strong evidence for GHMC asset tax name change and apartment owners association share transfer without fight.
+                    For apartments in HITEC City, Gachibowli, and Secunderabad, the registered Will serves as strong evidence for GHMC property tax mutation and apartment owners association share transfer without fight.
                   </p>
                 </div>
 
@@ -1463,19 +1463,19 @@ export default function TelanganaLocationClient({ faqs }: Props) {
                     Dharani Farmland &amp; e-Pattadar Passbooks
                   </h3>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                    Farm lands across Mahabubnagar, Nalgonda, and Nizamabad require accurate Khata and survey numbers in the Will. Upon death, the Tahsildar processes name change directly on the Dharani portal.
+                    Farm lands across Mahabubnagar, Nalgonda, and Nizamabad require accurate Khata and survey numbers in the Will. Upon death, the Tahsildar processes mutation directly on the Dharani portal.
                   </p>
                 </div>
 
                 <div className="bg-white rounded-3xl border border-slate-200/90 p-6 shadow-xs space-y-3">
                   <span className="px-3 py-1 rounded-full bg-emerald-100 text-emerald-800 text-xs font-bold uppercase">
-                    Shop &amp; Financial Wealth
+                    Commercial &amp; Financial Wealth
                   </span>
                   <h3 className="font-bold text-base text-slate-900">
                     Retail Units, Demat Shares &amp; RSUs
                   </h3>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                    For tech professionals and family businesses, clear clauses govern multinational stock units (RSUs), demat holdings, shop lease rentals, and proprietary partnership estate.
+                    For tech professionals and family businesses, clear clauses govern multinational stock units (RSUs), demat holdings, commercial lease rentals, and proprietary partnership succession.
                   </p>
                 </div>
               </div>
@@ -1489,10 +1489,10 @@ export default function TelanganaLocationClient({ faqs }: Props) {
                   <span>STATUTORY CHARGES</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  10. Official IGRS Telangana Filing Fees &amp; Charges
+                  10. Official IGRS Telangana Registration Fees &amp; Charges
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Unlike shop sale deeds or gift transfers that incur high ad-valorem stamp duty in Telangana, Will Wills are completely exempt from stamp duty. Government signing fees are purely nominal:
+                  Unlike commercial sale deeds or gift transfers that incur high ad-valorem stamp duty in Telangana, Wills are fully exempt from stamp duty. Government registration fees are purely nominal:
                 </p>
               </div>
 
@@ -1502,22 +1502,22 @@ export default function TelanganaLocationClient({ faqs }: Props) {
                     <tr className="bg-slate-100/80 border-b border-slate-200 text-slate-800">
                       <th className="p-4 font-bold">Fee Component</th>
                       <th className="p-4 font-bold">Legal Amount</th>
-                      <th className="p-4 font-bold">Remittance Office</th>
+                      <th className="p-4 font-bold">Remittance Authority</th>
                     </tr>
                   </thead>
                   <tbody className="divide-y divide-slate-100 text-slate-700">
                     <tr>
                       <td className="p-4 font-semibold">Telangana Stamp Duty on Will</td>
-                      <td className="p-4 text-emerald-700 font-bold">₹0 (Completely Exempt)</td>
+                      <td className="p-4 text-emerald-700 font-bold">₹0 (Fully Exempt)</td>
                       <td className="p-4">Government of Telangana</td>
                     </tr>
                     <tr>
-                      <td className="p-4 font-semibold">SRO Book III Filing Fee</td>
+                      <td className="p-4 font-semibold">SRO Book III Registration Fee</td>
                       <td className="p-4 font-bold text-[#C65378]">₹100 – ₹200 (Nominal Fee)</td>
                       <td className="p-4">IGRS Telangana via Cyber Treasury</td>
                     </tr>
                     <tr>
-                      <td className="p-4 font-semibold">User Charges &amp; Paper Scanning</td>
+                      <td className="p-4 font-semibold">User Charges &amp; Document Scanning</td>
                       <td className="p-4 font-bold">₹100 – ₹300</td>
                       <td className="p-4">SRO Service Counter</td>
                     </tr>
@@ -1536,13 +1536,13 @@ export default function TelanganaLocationClient({ faqs }: Props) {
               <div className="space-y-2">
                 <div className="flex items-center gap-2 text-xs font-black uppercase tracking-wider text-[#C65378]">
                   <Award className="w-4 h-4 text-[#C65378]" />
-                  <span>TRANSPARENT PLANS</span>
+                  <span>CLEAR PLANS</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
                   11. Transparent Will Packages &amp; Legal Fees in Telangana
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Choose the legal help package tailored to your family&apos;s estate planning and asset portfolio across Telangana:
+                  Choose the legal help package tailored to your family&apos;s estate planning and property portfolio across Telangana:
                 </p>
               </div>
 
@@ -1557,10 +1557,10 @@ export default function TelanganaLocationClient({ faqs }: Props) {
                       Online Will Drafting
                     </h3>
                     <div className="text-3xl font-black text-slate-900">
-                      ₹1,990
+                      ₹2,490
                     </div>
                     <p className="text-xs text-slate-600">
-                      Ideal for single homeowners with GHMC flats, bank accounts, and demat assets.
+                      Ideal for individual homeowners with GHMC flats, bank accounts, and demat assets.
                     </p>
                     <ul className="space-y-2.5 text-xs text-slate-700 pt-3 border-t border-slate-100">
                       <li className="flex items-center gap-2">
@@ -1596,7 +1596,7 @@ export default function TelanganaLocationClient({ faqs }: Props) {
                       Full
                     </span>
                     <h3 className="font-extrabold text-xl text-slate-900">
-                      Lawyer Talk
+                      Lawyer Consultation
                     </h3>
                     <div className="text-3xl font-black text-slate-900">
                       ₹4,990
@@ -1611,7 +1611,7 @@ export default function TelanganaLocationClient({ faqs }: Props) {
                       </li>
                       <li className="flex items-center gap-2">
                         <Check className="w-4 h-4 text-emerald-600 shrink-0" />
-                        <span>1-on-1 talk with senior lawyer</span>
+                        <span>1-on-1 consultation with senior lawyer</span>
                       </li>
                       <li className="flex items-center gap-2">
                         <Check className="w-4 h-4 text-emerald-600 shrink-0" />
@@ -1638,18 +1638,18 @@ export default function TelanganaLocationClient({ faqs }: Props) {
                       Doorstep SRO
                     </span>
                     <h3 className="font-extrabold text-xl text-slate-900">
-                      Complete SRO Filing
+                      Complete SRO Registration
                     </h3>
                     <div className="text-3xl font-black text-slate-900">
                       ₹9,990
                     </div>
                     <p className="text-xs text-slate-600">
-                      End-to-end signing coordination across any Telangana SRO office or home visit.
+                      End-to-end registration support across any Telangana SRO office or home visit.
                     </p>
                     <ul className="space-y-2.5 text-xs text-slate-700 pt-3 border-t border-slate-100">
                       <li className="flex items-center gap-2">
                         <Check className="w-4 h-4 text-emerald-600 shrink-0" />
-                        <span>IGRS Telangana appointment scheduling</span>
+                        <span>IGRS Telangana appointment booking</span>
                       </li>
                       <li className="flex items-center gap-2">
                         <Check className="w-4 h-4 text-emerald-600 shrink-0" />
@@ -1657,7 +1657,7 @@ export default function TelanganaLocationClient({ faqs }: Props) {
                       </li>
                       <li className="flex items-center gap-2">
                         <Check className="w-4 h-4 text-emerald-600 shrink-0" />
-                        <span>Section 31 doorstep visit coordination</span>
+                        <span>Section 31 doorstep visit support</span>
                       </li>
                       <li className="flex items-center gap-2">
                         <Check className="w-4 h-4 text-emerald-600 shrink-0" />
@@ -1680,13 +1680,13 @@ export default function TelanganaLocationClient({ faqs }: Props) {
               <div className="space-y-2">
                 <div className="flex items-center gap-2 text-xs font-black uppercase tracking-wider text-[#C65378]">
                   <HelpCircle className="w-4 h-4 text-[#C65378]" />
-                  <span>FREQUENTLY ASKED QUESTIONS</span>
+                  <span>OFTEN ASKED QUESTIONS</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
                   12. Frequently Asked Questions: Will Drafting in Telangana
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Authoritative answers to common legal questions regarding Will drafting, Dharani land transfer, and signing in Telangana:
+                  Trusted answers to common legal questions about Will drafting, Dharani land transfer, and registration in Telangana:
                 </p>
               </div>
 
@@ -1731,7 +1731,7 @@ export default function TelanganaLocationClient({ faqs }: Props) {
                   13. Legal Citations &amp; Telangana Legal Portals
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Our drafting protocols comply strictly with codified Indian statutes and Telangana state signing systems:
+                  Our drafting steps comply strictly with codified Indian statutes and Telangana state registration systems:
                 </p>
               </div>
 
@@ -1741,16 +1741,16 @@ export default function TelanganaLocationClient({ faqs }: Props) {
                     Indian Succession Act 1925
                   </span>
                   <p className="text-xs text-slate-600">
-                    Sections 59, 61, 63, and Section 213 (Non-Presidency Town Probate Exemption).
+                    Sections 59, 61, and 63. Section 213, the old probate rule, was removed in December 2025.
                   </p>
                 </div>
 
                 <div className="bg-white rounded-2xl border border-slate-200/80 p-5 space-y-1.5 shadow-xs">
                   <span className="font-bold text-xs text-slate-900 block">
-                    Filing Act 1908
+                    Registration Act 1908
                   </span>
                   <p className="text-xs text-slate-600">
-                    Section 18(e) (A Choice Filing) and Section 31 (Special Commission Home Visit).
+                    Section 18(e) (Optional Registration) and Section 31 (Special Commission Home Visit).
                   </p>
                 </div>
 
@@ -1759,7 +1759,7 @@ export default function TelanganaLocationClient({ faqs }: Props) {
                     Telangana ROR Act 2020
                   </span>
                   <p className="text-xs text-slate-600">
-                    Dharani digital land portal estate and e-Pattadar passbook transfer rules.
+                    Dharani digital land portal succession and e-Pattadar passbook transfer rules.
                   </p>
                 </div>
 
@@ -1768,7 +1768,7 @@ export default function TelanganaLocationClient({ faqs }: Props) {
                     IGRS Telangana Portal
                   </span>
                   <p className="text-xs text-slate-600">
-                    Official e-Challan &amp; slot scheduling portal: <code>signing.telangana.gov.in</code>.
+                    Official e-Challan &amp; slot scheduling portal: <code>registration.telangana.gov.in</code>.
                   </p>
                 </div>
               </div>
@@ -1777,10 +1777,10 @@ export default function TelanganaLocationClient({ faqs }: Props) {
             {/* BOTTOM CONVERSION CTA BANNER */}
             <section className="rounded-3xl bg-gradient-to-br from-[#172228] to-[#212F35] text-white p-8 sm:p-12 text-center space-y-5 shadow-xl">
               <h3 className="text-2xl sm:text-3xl md:text-4xl font-extrabold text-white">
-                Protect Your Telangana Assets &amp; Family Legacy
+                Protect Your Telangana Properties &amp; Family Legacy
               </h3>
               <p className="text-sm sm:text-base text-slate-200 max-w-2xl mx-auto leading-relaxed">
-                Do not leave your hard-earned Hyderabad apartments, shop assets, or farmlands to office uncertainty. Draft a legally binding Will online today or consult our senior lawyers.
+                Do not leave your hard-earned Hyderabad apartments, commercial assets, or farmlands to office uncertainty. Draft a legally binding Will online today or consult our senior lawyers.
               </p>
               <div className="pt-3 flex flex-col sm:flex-row items-center justify-center gap-4">
                 <a
@@ -1794,7 +1794,7 @@ export default function TelanganaLocationClient({ faqs }: Props) {
                   href="/contact"
                   className="w-full sm:w-auto px-6 py-3.5 rounded-full bg-white/10 text-white font-bold text-sm sm:text-base hover:bg-white/20 transition-all border border-white/20"
                 >
-                  Book Lawyer Talk
+                  Book Lawyer Consultation
                 </a>
               </div>
             </section>
@@ -1818,7 +1818,7 @@ export default function TelanganaLocationClient({ faqs }: Props) {
           >
             <div className="flex items-center justify-between pb-3 border-b border-slate-200">
               <span className="font-bold text-sm text-slate-900">
-                Visual Blueprint: Telangana Will Drafting &amp; Asset Estate Framework
+                Visual Blueprint: Telangana Will Drafting &amp; Property Succession Framework
               </span>
               <button
                 onClick={() => setShowHighResModal(false)}
@@ -1837,7 +1837,7 @@ export default function TelanganaLocationClient({ faqs }: Props) {
               />
             </div>
             <div className="pt-3 flex items-center justify-between text-xs text-slate-500">
-              <span>Telangana SRO Filed &amp; Dharani Portal Compliant</span>
+              <span>Telangana SRO Registered &amp; Dharani Portal Compliant</span>
               <a
                 href="/start"
                 onClick={(e) => {

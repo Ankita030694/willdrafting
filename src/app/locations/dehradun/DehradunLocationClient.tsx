@@ -134,37 +134,37 @@ const INITIAL_CHECKLIST = [
   {
     id: "item-2",
     label: "Original Aadhaar Card & PAN of the Will maker",
-    detail: "Needed for biometric thumbprint scanning and live webcam photo capture on the Uttarakhand e-Prerna portal.",
+    detail: "Mandatory for biometric thumbprint scanning and live webcam photo capture on the Uttarakhand e-Prerna portal.",
     checked: true,
   },
   {
     id: "item-3",
-    label: "Two Independent Adult Signing Witnesses",
-    detail: "Must be adults of sound mind who are not heirs or spouses of heirs under the Will.",
+    label: "Two Independent Adult Attesting Witnesses",
+    detail: "Must be adults of sound mind who are not beneficiaries or spouses of beneficiaries under the Will.",
     checked: true,
   },
   {
     id: "item-4",
-    label: "Original KYC Papers for Both Witnesses",
+    label: "Original KYC Documents for Both Witnesses",
     detail: "Aadhaar Card, Voter ID, or Passport copies for both witnesses to satisfy SRO identity check.",
     checked: true,
   },
   {
     id: "item-5",
-    label: "Filed MBBS Doctor Sound Mind Note",
+    label: "Registered MBBS Doctor Mental Fitness Certificate",
     detail: "Recommended for Will makers aged 60 and above, confirming sound disposing state of mind and sound mind.",
     checked: false,
   },
   {
     id: "item-6",
     label: "MDDA Allotment Deeds & Revenue Khatauni Records",
-    detail: "Copies of sale deeds, MDDA allotment papers, cantonment leases, or Bhulekh Khatauni for accurate asset schedules.",
+    detail: "Copies of sale deeds, MDDA allotment papers, cantonment leases, or Bhulekh Khatauni for accurate property schedules.",
     checked: false,
   },
   {
     id: "item-7",
     label: "Confirmed Uttarakhand e-Prerna Appointment Slip",
-    detail: "Digital appointment token downloaded from the Uttarakhand filing portal with official fee receipt.",
+    detail: "Digital appointment token downloaded from the Uttarakhand registration portal with official fee receipt.",
     checked: false,
   },
 ];
@@ -255,7 +255,7 @@ export default function DehradunLocationClient({ faqs }: Props) {
               </h1>
 
               <p className="text-base sm:text-lg text-slate-200 leading-relaxed font-normal max-w-2xl">
-                Protect your home, MDDA plots, and army pensions across Dehradun. Get expert lawyer help, easy online filing, and home visits for elderly parents.
+                Protect your home, MDDA plots, and army pensions across Dehradun. Get expert lawyer help, easy online registration, and home visits for elderly parents.
               </p>
 
               <div className="pt-2 flex flex-col sm:flex-row items-stretch sm:items-center gap-4">
@@ -288,7 +288,7 @@ export default function DehradunLocationClient({ faqs }: Props) {
                 </div>
                 <div className="flex items-center gap-2">
                   <Check className="w-4 h-4 text-emerald-400 shrink-0" />
-                  <span>Non-Needed Probate</span>
+                  <span>Non-Mandatory Probate</span>
                 </div>
               </div>
             </div>
@@ -343,10 +343,10 @@ export default function DehradunLocationClient({ faqs }: Props) {
             {/* Stat 3 */}
             <div className="bg-white/70 sm:bg-transparent rounded-xl sm:rounded-none p-2.5 sm:p-3 border border-[#172228]/10 sm:border-0 md:border-l md:border-[#172228]/10 shadow-2xs sm:shadow-none flex flex-col items-center justify-center">
               <span className="block text-sm min-[390px]:text-base sm:text-xl lg:text-2xl font-extrabold text-[#172228] tracking-tight leading-tight whitespace-nowrap">
-                A Choice Probate
+                Optional Probate
               </span>
               <span className="text-[9px] min-[390px]:text-[10px] sm:text-xs font-bold uppercase tracking-wider text-[#55636D] mt-1 leading-tight">
-                Section 213 UK Exemption
+                Probate Now Optional
               </span>
             </div>
 
@@ -356,7 +356,7 @@ export default function DehradunLocationClient({ faqs }: Props) {
                 Section 31 Visit
               </span>
               <span className="text-[9px] min-[390px]:text-[10px] sm:text-xs font-bold uppercase tracking-wider text-[#55636D] mt-1 leading-tight">
-                Home SRO Filing
+                Home SRO Registration
               </span>
             </div>
           </div>
@@ -446,7 +446,7 @@ export default function DehradunLocationClient({ faqs }: Props) {
                 </h2>
 
                 <p className="text-slate-700 leading-relaxed text-sm sm:text-base">
-                  Dehradun is the capital of Uttarakhand. It sits in the peaceful Doon Valley. Many army veterans and families live here. Making a Will prevents family fights. It also ensures smooth transfer of your asset.
+                  Dehradun is the capital of Uttarakhand. It sits in the peaceful Doon Valley. Many army veterans and families live here. Making a Will prevents family fights. It also ensures smooth transfer of your property.
                 </p>
 
                 <div className="grid grid-cols-1 md:grid-cols-3 gap-4 pt-2">
@@ -454,9 +454,9 @@ export default function DehradunLocationClient({ faqs }: Props) {
                     <div className="w-8 h-8 rounded-lg bg-rose-100 flex items-center justify-center text-[#C65378]">
                       <Scale className="w-4 h-4" />
                     </div>
-                    <div className="font-extrabold text-slate-900 text-sm">No Needed Probate</div>
+                    <div className="font-extrabold text-slate-900 text-sm">No Mandatory Probate</div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Wills in Dehradun do not need court probate under Section 213. This saves you months of court visits.
+                      Wills in Dehradun do not need court probate. This saves you months of court visits.
                     </p>
                   </div>
 
@@ -484,7 +484,7 @@ export default function DehradunLocationClient({ faqs }: Props) {
                 <div className="p-4 rounded-2xl bg-amber-50/70 border border-amber-200/80 flex items-start gap-3 text-xs sm:text-sm text-amber-900">
                   <AlertTriangle className="w-5 h-5 text-amber-600 shrink-0 mt-0.5" />
                   <div>
-                    <span className="font-bold">Uttarakhand Land Purchase Restrictions:</span> Section 154 limits outsider land purchases. However, inheriting land through a Will is protected by law. A filed Will keeps family farms and orchards safe.
+                    <span className="font-bold">Uttarakhand Land Purchase Restrictions:</span> Section 154 limits outsider land purchases. However, inheriting land through a Will is protected by law. A registered Will keeps family farms and orchards safe.
                   </div>
                 </div>
               </div>
@@ -506,7 +506,7 @@ export default function DehradunLocationClient({ faqs }: Props) {
                 </h3>
 
                 <p className="text-slate-700 leading-relaxed text-sm sm:text-base">
-                  Will drafting in Dehradun follows the Indian Succession Act, 1925. Section 2(h) defines a Will. It is a legal declaration of your wishes for your asset after death. Any adult of sound mind can make a valid Will. You can bequeath your homes, plots, savings, and personal assets.
+                  Will drafting in Dehradun follows the Indian Succession Act, 1925. Section 2(h) defines a Will. It is a legal declaration of your wishes for your property after death. Any adult of sound mind can make a valid Will. You can bequeath your homes, plots, savings, and personal assets.
                 </p>
 
                 <p className="text-slate-700 leading-relaxed text-sm sm:text-base">
@@ -531,13 +531,13 @@ export default function DehradunLocationClient({ faqs }: Props) {
                   <div className="flex items-start gap-3 p-3.5 rounded-xl bg-slate-50 border border-slate-200/70">
                     <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
                     <div className="text-xs sm:text-sm text-slate-700">
-                      <strong>No Heir Witnesses:</strong> Under Section 67, a witness cannot be a heir. Their spouse also cannot be a heir. If a witness receives a gift, that gift becomes void.
+                      <strong>No Beneficiary Witnesses:</strong> Under Section 67, a witness cannot be a beneficiary. Their spouse also cannot be a beneficiary. If a witness receives a gift, that gift becomes void.
                     </div>
                   </div>
                 </div>
 
                 <p className="text-slate-700 leading-relaxed text-sm sm:text-base">
-                  In Uttarakhand, estate to family farmland connects with state land reforms. Our legal team drafts your Will so city flats, bank funds, and farmland match state revenue rules.
+                  In Uttarakhand, succession to ancestral farmland connects with state land reforms. Our legal team drafts your Will so city flats, bank funds, and farmland match state revenue rules.
                 </p>
               </div>
             </section>
@@ -554,15 +554,15 @@ export default function DehradunLocationClient({ faqs }: Props) {
 
                 {/* H2 #3: Length 46 chars */}
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  2. Is Will Filing Needed in Dehradun?
+                  2. Is Will Registration Compulsory in Dehradun?
                 </h3>
 
                 <p className="text-slate-700 leading-relaxed text-sm sm:text-base">
-                  Many people in Dehradun ask if Will filing is needed. Under Section 18(e) of the Filing Act, 1908, filing is a choice in India. A Will written on plain paper is legally valid if properly signed and witnessed.
+                  Many people in Dehradun ask if Will registration is mandatory. Under Section 18(e) of the Registration Act, 1908, registration is optional in India. A Will written on plain paper is legally valid if properly signed and witnessed.
                 </p>
 
                 <p className="text-slate-700 leading-relaxed text-sm sm:text-base">
-                  Even so, lawyers strongly recommend registering your Will. Here is why filing gives you peace of mind:
+                  Even so, lawyers strongly recommend registering your Will. Here is why registration gives you peace of mind:
                 </p>
 
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
@@ -572,7 +572,7 @@ export default function DehradunLocationClient({ faqs }: Props) {
                       <span>Official Book III Record</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Filing saves a permanent copy in government Book III. Nobody can steal, hide, or destroy the paper.
+                      Registration saves a permanent copy in government Book III. Nobody can steal, hide, or destroy the document.
                     </p>
                   </div>
 
@@ -589,10 +589,10 @@ export default function DehradunLocationClient({ faqs }: Props) {
                   <div className="p-4 rounded-2xl bg-slate-50 border border-slate-200/80 space-y-2">
                     <div className="font-bold text-slate-900 text-sm flex items-center gap-2">
                       <ShieldCheck className="w-4 h-4 text-emerald-600" />
-                      <span>Faster MDDA Name Change</span>
+                      <span>Faster MDDA Mutation</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      MDDA and Nagar Nigam process asset transfers faster with a filed Will. This avoids court delays.
+                      MDDA and Nagar Nigam process property transfers faster with a registered Will. This avoids court delays.
                     </p>
                   </div>
 
@@ -602,7 +602,7 @@ export default function DehradunLocationClient({ faqs }: Props) {
                       <span>Legal Presumption</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Courts trust official government records. A filed Will shifts the burden of proof to anyone contesting it.
+                      Courts trust official government records. A registered Will shifts the burden of proof to anyone contesting it.
                     </p>
                   </div>
                 </div>
@@ -621,24 +621,24 @@ export default function DehradunLocationClient({ faqs }: Props) {
 
                 {/* H2 #4: Length 50 chars */}
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  3. Uttarakhand Probate Rules: Section 213 Exemption
+                  3. Uttarakhand Probate Rules: Now Optional Across India
                 </h3>
 
                 <p className="text-slate-700 leading-relaxed text-sm sm:text-base">
-                  Probate is a court order certifying that a Will is genuine. Under Section 213 and Section 57 of the Indian Succession Act, probate is needed only in Mumbai, Kolkata, and Chennai. These are the historical presidency towns.
+                  Probate is a court order certifying that a Will is genuine. Probate is no longer mandatory anywhere in India. The Repealing and Amending Act, 2025 removed Section 213, the old rule for Mumbai, Kolkata, and Chennai.
                 </p>
 
                 <p className="text-slate-700 leading-relaxed text-sm sm:text-base">
-                  Dehradun lies outside presidency areas. For that reason, court probate is strictly a choice in Uttarakhand. The Supreme Court confirmed this in Clarence Pais v. Union of India. You save substantial time and high court fees.
+                  Court probate is a choice in Uttarakhand. The Supreme Court confirmed this in Clarence Pais v. Union of India. You save substantial time and high court fees.
                 </p>
 
                 <div className="p-5 rounded-2xl bg-emerald-50/60 border border-emerald-200/80 space-y-2">
                   <div className="font-bold text-emerald-950 text-sm flex items-center gap-2">
                     <CheckCircle2 className="w-4 h-4 text-emerald-700" />
-                    <span>Direct Asset Transfer Without Probate</span>
+                    <span>Direct Property Transfer Without Probate</span>
                   </div>
                   <p className="text-xs sm:text-sm text-emerald-900 leading-relaxed">
-                    Heirs in Dehradun can transfer asset directly. You only need the filed Will, death paper, and heir sworn note. You do not need to file long court petitions.
+                    Beneficiaries in Dehradun can transfer property directly. You only need the registered Will, death certificate, and heir affidavit. You do not need to file long court petitions.
                   </p>
                 </div>
 
@@ -646,7 +646,7 @@ export default function DehradunLocationClient({ faqs }: Props) {
                   <div className="font-bold text-slate-900">When Might an Uttarakhand Court Probate Be Desirable?</div>
                   <ul className="list-disc list-inside space-y-1 text-xs text-slate-600">
                     <li>If surviving class-I legal heirs actively contest the Will alleging undue influence, coercion, or fraud.</li>
-                    <li>If the Will maker owned high-value assets situated in Mumbai, Kolkata, or Chennai where local city bodies mandate probate under Section 213.</li>
+                    <li>If a bank, housing society, or buyer in Mumbai, Kolkata, or Chennai asks for a court order on a high-value asset.</li>
                     <li>When dealing with complex overseas assets or foreign bank accounts requiring an ancillary grant of probate through the High Court.</li>
                   </ul>
                 </div>
@@ -665,7 +665,7 @@ export default function DehradunLocationClient({ faqs }: Props) {
 
                 {/* H2 #5: Length 48 chars decoded, 52 chars raw */}
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  4. Dehradun SRO office Directory &amp; SROs
+                  4. Dehradun SRO Directory &amp; SROs
                 </h3>
 
                 <p className="text-slate-700 leading-relaxed text-sm sm:text-base">
@@ -796,7 +796,7 @@ export default function DehradunLocationClient({ faqs }: Props) {
                       </div>
 
                       <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                        We draft <strong>Wills for colonial bungalows</strong>, litchi estates, and prime plots in Dalanwala. We mark exact boundary lines and private driveways. This keeps family asset safe from fights.
+                        We draft <strong>Wills for colonial bungalows</strong>, litchi estates, and prime plots in Dalanwala. We mark exact boundary lines and private driveways. This keeps family property safe from disputes.
                       </p>
 
                       <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -805,7 +805,7 @@ export default function DehradunLocationClient({ faqs }: Props) {
                           <span>SRO Hub: District Court Compound, Rajpur Road</span>
                         </div>
                         <p className="text-[11px] text-slate-500">
-                          e-Prerna online slot booking, senior lawyer physical accompaniment, and Book III filing.
+                          e-Prerna online slot booking, senior lawyer physical accompaniment, and Book III registration.
                         </p>
                       </div>
                     </div>
@@ -856,7 +856,7 @@ export default function DehradunLocationClient({ faqs }: Props) {
                       <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
                         <div className="flex items-center gap-2 font-bold text-slate-900">
                           <Building className="w-3.5 h-3.5 text-[#C65378]" />
-                          <span>SRO Hub: Chakrata Road Office Annex</span>
+                          <span>SRO Hub: Chakrata Road Administrative Annex</span>
                         </div>
                         <p className="text-[11px] text-slate-500">
                           Expedited biometric scanning, senior lawyer vetting, and Section 31 doorstep signing for elderly Will makers.
@@ -913,7 +913,7 @@ export default function DehradunLocationClient({ faqs }: Props) {
                           <span>SRO Hub: Prem Nagar &amp; Western Sub-Division</span>
                         </div>
                         <p className="text-[11px] text-slate-500">
-                          Defense pension nomination harmonization, AWHO society bylaws coordination, and doorstep filing.
+                          Defense pension nomination harmonization, AWHO society bylaws coordination, and doorstep registration.
                         </p>
                       </div>
                     </div>
@@ -967,7 +967,7 @@ export default function DehradunLocationClient({ faqs }: Props) {
                           <span>SRO Hub: IT Park Tehsil Sadar Registry Wing</span>
                         </div>
                         <p className="text-[11px] text-slate-500">
-                          Online token booking, biometric check, and cooperative apartment share transfer support.
+                          Online token booking, biometric check, and cooperative apartment share transmission support.
                         </p>
                       </div>
                     </div>
@@ -992,7 +992,7 @@ export default function DehradunLocationClient({ faqs }: Props) {
                       <div className="flex items-center justify-between gap-2">
                         <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-rose-50 text-[#C65378] border border-rose-100">
                           <MapPin className="w-3.5 h-3.5" />
-                          Shop &amp; Business Hub
+                          Commercial &amp; Business Hub
                         </span>
                         <span className="text-[11px] font-semibold text-slate-500 bg-slate-100 px-2.5 py-1 rounded-lg">
                           SRO Dehradun Sadar 2
@@ -1012,7 +1012,7 @@ export default function DehradunLocationClient({ faqs }: Props) {
                       </div>
 
                       <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                        We assist business owners, traders, and families with <strong>shop estate estate</strong>. We protect shop freeholds, partnership shares, warehouse leases, and business bank accounts.
+                        We assist business owners, traders, and families with <strong>commercial estate succession</strong>. We protect commercial freeholds, partnership shares, warehouse leases, and business bank accounts.
                       </p>
 
                       <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1021,13 +1021,13 @@ export default function DehradunLocationClient({ faqs }: Props) {
                           <span>SRO Hub: Transport Nagar Phase-1, Saharanpur Road</span>
                         </div>
                         <p className="text-[11px] text-slate-500">
-                          Shop title check, Book III Will filing, and city trade name change support.
+                          Commercial title check, Book III Will registration, and municipal trade mutation support.
                         </p>
                       </div>
                     </div>
 
                     <div className="pt-4 mt-4 border-t border-slate-100 flex items-center justify-between">
-                      <span className="text-xs font-bold text-slate-500">Shop &amp; Home</span>
+                      <span className="text-xs font-bold text-slate-500">Commercial &amp; Home</span>
                       <Link
                         href="/start"
                         onClick={handleStartDraft}
@@ -1066,7 +1066,7 @@ export default function DehradunLocationClient({ faqs }: Props) {
                       </div>
 
                       <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                        We handle <strong>farm and farmhouse estate</strong> across Doiwala and the airport corridor. Our Wills match state land records and protect family farm plots.
+                        We handle <strong>farm and farmhouse succession</strong> across Doiwala and the airport corridor. Our Wills match state land records and protect family farm plots.
                       </p>
 
                       <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1075,7 +1075,7 @@ export default function DehradunLocationClient({ faqs }: Props) {
                           <span>SRO Hub: Tehsil Doiwala Campus, Haridwar Highway</span>
                         </div>
                         <p className="text-[11px] text-slate-500">
-                          Revenue Khatauni name change guidance, zero stamp duty filing, and Tehsildar representation.
+                          Revenue Khatauni mutation guidance, zero stamp duty filing, and Tehsildar representation.
                         </p>
                       </div>
                     </div>
@@ -1120,7 +1120,7 @@ export default function DehradunLocationClient({ faqs }: Props) {
                       </div>
 
                       <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                        We assist families with home homes, guest houses, and retreat assets in Rishikesh. We include trust gifts, life-interest rights, and bank account bequests.
+                        We assist families with homes, guest houses, and retreat properties in Rishikesh. We include trust gifts, life-interest rights, and bank account bequests.
                       </p>
 
                       <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1129,7 +1129,7 @@ export default function DehradunLocationClient({ faqs }: Props) {
                           <span>SRO Hub: Tehsil Rishikesh Campus, Railway Road</span>
                         </div>
                         <p className="text-[11px] text-slate-500">
-                          e-Prerna slot booking, Ganga valley asset name change, and senior citizen home visit coordination.
+                          e-Prerna slot booking, Ganga valley property mutation, and senior citizen home visit coordination.
                         </p>
                       </div>
                     </div>
@@ -1174,16 +1174,16 @@ export default function DehradunLocationClient({ faqs }: Props) {
                       </div>
 
                       <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                        We draft specialized <strong>Wills in Mussoorie and Landour</strong> for historic hill cottages, homestays, and mountain estates. We secure complex lease deeds, city records, and private access roads.
+                        We draft specialized <strong>Wills in Mussoorie and Landour</strong> for historic hill cottages, homestays, and mountain estates. We secure complex lease deeds, municipal records, and private access roads.
                       </p>
 
                       <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
                         <div className="flex items-center gap-2 font-bold text-slate-900">
                           <Building className="w-3.5 h-3.5 text-[#C65378]" />
-                          <span>SRO Hub: Tehsil Mussoorie Office Block</span>
+                          <span>SRO Hub: Tehsil Mussoorie Administrative Block</span>
                         </div>
                         <p className="text-[11px] text-slate-500">
-                          Heritage lease transfer, Cantonment Board Landour coordination, and Book III filing.
+                          Heritage lease transmission, Cantonment Board Landour coordination, and Book III registration.
                         </p>
                       </div>
                     </div>
@@ -1217,7 +1217,7 @@ export default function DehradunLocationClient({ faqs }: Props) {
 
                 {/* H2 #7: Length 48 chars */}
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  6. Step-by-Step Will Filing in Uttarakhand
+                  6. Step-by-Step Will Registration in Uttarakhand
                 </h3>
 
                 <p className="text-slate-700 leading-relaxed text-sm sm:text-base">
@@ -1233,7 +1233,7 @@ export default function DehradunLocationClient({ faqs }: Props) {
                     <div className="space-y-1">
                       <div className="font-bold text-slate-900 text-sm">List Your Assets and Heirs</div>
                       <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                        Make a list of your homes, bank accounts, funds, and land. Choose your heirs and a trusted executor.
+                        Make a list of your homes, bank accounts, funds, and land. Choose your beneficiaries and a trusted executor.
                       </p>
                     </div>
                   </div>
@@ -1246,7 +1246,7 @@ export default function DehradunLocationClient({ faqs }: Props) {
                     <div className="space-y-1">
                       <div className="font-bold text-slate-900 text-sm">Lawyer Drafts the Will</div>
                       <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                        Our senior lawyers draft your Will. We include non-presidency clauses, specific gifts, and executor powers.
+                        Our senior lawyers draft your Will. We include clear gifts, backup heirs, and executor powers.
                       </p>
                     </div>
                   </div>
@@ -1285,7 +1285,7 @@ export default function DehradunLocationClient({ faqs }: Props) {
                     <div className="space-y-1">
                       <div className="font-bold text-slate-900 text-sm">Visit the SRO office</div>
                       <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                        Visit the SRO with your witnesses and Aadhaar cards. Complete fingerprint scanning and receive your filed Will.
+                        Visit the SRO with your witnesses and Aadhaar cards. Complete fingerprint scanning and receive your registered Will.
                       </p>
                     </div>
                   </div>
@@ -1305,7 +1305,7 @@ export default function DehradunLocationClient({ faqs }: Props) {
 
                 {/* H2 #8: Length 48 chars */}
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  7. Doorstep Will Filing for Senior Citizens
+                  7. Doorstep Will Registration for Senior Citizens
                 </h3>
 
                 <p className="text-slate-700 leading-relaxed text-sm sm:text-base">
@@ -1316,7 +1316,7 @@ export default function DehradunLocationClient({ faqs }: Props) {
                   <div className="p-4 rounded-2xl bg-slate-50 border border-slate-200/80 space-y-2">
                     <div className="font-bold text-slate-900 text-sm flex items-center gap-2">
                       <FileText className="w-4 h-4 text-[#C65378]" />
-                      <span>Doctor Medical Paper</span>
+                      <span>Doctor Medical Certificate</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
                       A simple note from an MBBS doctor confirms the Will maker cannot travel easily, while being of sound mind.
@@ -1368,7 +1368,7 @@ export default function DehradunLocationClient({ faqs }: Props) {
 
                 {/* H2 #9: Length 46 chars */}
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  8. Papers Checklist for Dehradun Will Making
+                  8. Documents Checklist for Dehradun Will Making
                 </h3>
 
                 <p className="text-slate-700 leading-relaxed text-sm sm:text-base">
@@ -1429,7 +1429,7 @@ export default function DehradunLocationClient({ faqs }: Props) {
                 </h3>
 
                 <p className="text-slate-700 leading-relaxed text-sm sm:text-base">
-                  Real estate in Dehradun includes different types of asset. Each category requires clear words in your Will:
+                  Real estate in Dehradun includes different types of property. Each category requires clear words in your Will:
                 </p>
 
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
@@ -1440,7 +1440,7 @@ export default function DehradunLocationClient({ faqs }: Props) {
                       <span>MDDA Allotted Plots &amp; Housing Schemes</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Homes in MDDA schemes need exact allotment numbers. A filed Will allows direct lease transfer without civil court cases.
+                      Homes in MDDA schemes need exact allotment numbers. A registered Will allows direct lease transfer without civil court cases.
                     </p>
                   </div>
 
@@ -1473,7 +1473,7 @@ export default function DehradunLocationClient({ faqs }: Props) {
                       <span>Farm Lands &amp; Litchi Orchards</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Farms and orchards in Doon Valley follow state land laws. Estate through a Will is protected from outsider land buy curbs.
+                      Farms and orchards in Doon Valley follow state land laws. Succession through a Will is protected from outsider land buy curbs.
                     </p>
                   </div>
                 </div>
@@ -1492,7 +1492,7 @@ export default function DehradunLocationClient({ faqs }: Props) {
 
                 {/* H2 #11: Length 52 chars decoded, 56 chars raw */}
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  10. Official Stamp Duty &amp; Filing Fees: Dehradun
+                  10. Official Stamp Duty &amp; Registration Fees: Dehradun
                 </h3>
 
                 <p className="text-slate-700 leading-relaxed text-sm sm:text-base">
@@ -1505,7 +1505,7 @@ export default function DehradunLocationClient({ faqs }: Props) {
                       <tr className="bg-slate-100 text-slate-800 font-extrabold">
                         <th className="p-3 border border-slate-200">Legal Fee Component</th>
                         <th className="p-3 border border-slate-200">Applicable Charge (Uttarakhand)</th>
-                        <th className="p-3 border border-slate-200">Legal Office</th>
+                        <th className="p-3 border border-slate-200">Legal Authority</th>
                       </tr>
                     </thead>
                     <tbody className="divide-y divide-slate-200 text-slate-700">
@@ -1515,26 +1515,26 @@ export default function DehradunLocationClient({ faqs }: Props) {
                         <td className="p-3 border border-slate-200">Indian Stamp Act (Article 64 Exemption)</td>
                       </tr>
                       <tr className="bg-slate-50/50">
-                        <td className="p-3 border border-slate-200 font-bold">SRO Book III Filing Fee</td>
+                        <td className="p-3 border border-slate-200 font-bold">SRO Book III Registration Fee</td>
                         <td className="p-3 border border-slate-200 font-bold">₹100 (Flat legal fee)</td>
-                        <td className="p-3 border border-slate-200">Uttarakhand Filing Rules</td>
+                        <td className="p-3 border border-slate-200">Uttarakhand Registration Rules</td>
                       </tr>
                       <tr>
                         <td className="p-3 border border-slate-200 font-bold">Biometric &amp; Scanning Charges</td>
                         <td className="p-3 border border-slate-200 font-bold">Approx. ₹100 - ₹200</td>
-                        <td className="p-3 border border-slate-200">e-Prerna Digital Paper Charges</td>
+                        <td className="p-3 border border-slate-200">e-Prerna Digital Document Charges</td>
                       </tr>
                       <tr className="bg-slate-50/50">
                         <td className="p-3 border border-slate-200 font-bold">Section 31 Home Visit Commission</td>
                         <td className="p-3 border border-slate-200 font-bold">Official Treasury Commission</td>
-                        <td className="p-3 border border-slate-200">Section 31 &amp; 33 Filing Act</td>
+                        <td className="p-3 border border-slate-200">Section 31 &amp; 33 Registration Act</td>
                       </tr>
                     </tbody>
                   </table>
                 </div>
 
                 <p className="text-xs text-slate-600 leading-relaxed italic">
-                  Note: Official fees go directly to the state portal. Lawyer talk fees are billed separately.
+                  Note: Official fees go directly to the state portal. Lawyer consultation fees are billed separately.
                 </p>
               </div>
             </section>
@@ -1563,7 +1563,7 @@ export default function DehradunLocationClient({ faqs }: Props) {
                   <div className="rounded-2xl border border-slate-200 bg-white p-6 space-y-4 flex flex-col justify-between shadow-2xs">
                     <div className="space-y-3">
                       <span className="text-[10px] uppercase font-bold tracking-wider text-slate-500">ESSENTIAL WILL</span>
-                      <div className="text-2xl font-extrabold text-slate-900">₹1,990</div>
+                      <div className="text-2xl font-extrabold text-slate-900">₹2,490</div>
                       <p className="text-xs text-slate-600 leading-relaxed">
                         Best for basic estates. Covers flat transfer, bank savings, and simple shares.
                       </p>
@@ -1574,7 +1574,7 @@ export default function DehradunLocationClient({ faqs }: Props) {
                         </li>
                         <li className="flex items-center gap-2">
                           <Check className="w-3.5 h-3.5 text-emerald-600" />
-                          <span>Non-Presidency Probate Clarity</span>
+                          <span>Probate Now Optional</span>
                         </li>
                         <li className="flex items-center gap-2">
                           <Check className="w-3.5 h-3.5 text-emerald-600" />
@@ -1604,12 +1604,12 @@ export default function DehradunLocationClient({ faqs }: Props) {
                       <span className="text-[10px] uppercase font-bold tracking-wider text-[#C65378]">ADVOCATE ASSISTED</span>
                       <div className="text-2xl font-extrabold text-slate-900">₹4,990</div>
                       <p className="text-xs text-slate-600 leading-relaxed">
-                        Includes phone talk with a senior lawyer. We review MDDA terms and family clauses.
+                        Includes phone consultation with a senior lawyer. We review MDDA terms and family clauses.
                       </p>
                       <ul className="text-xs text-slate-700 space-y-2 pt-2 border-t border-slate-100">
                         <li className="flex items-center gap-2">
                           <Check className="w-3.5 h-3.5 text-emerald-600" />
-                          <span>Senior Lawyer 1-on-1 Talk</span>
+                          <span>Senior Lawyer 1-on-1 Consultation</span>
                         </li>
                         <li className="flex items-center gap-2">
                           <Check className="w-3.5 h-3.5 text-emerald-600" />
@@ -1746,21 +1746,21 @@ export default function DehradunLocationClient({ faqs }: Props) {
                   <div className="p-4 rounded-xl bg-slate-50 border border-slate-200/70 space-y-1.5">
                     <div className="font-bold text-slate-900">Indian Succession Act, 1925</div>
                     <p className="text-slate-600 leading-relaxed">
-                      Section 63 explains how to sign and witness a Will. Section 213 confirms that court probate is not needed in Uttarakhand.
+                      Section 63 explains how to sign and witness a Will. Section 213, the old probate rule, was removed in December 2025.
                     </p>
                   </div>
 
                   <div className="p-4 rounded-xl bg-slate-50 border border-slate-200/70 space-y-1.5">
-                    <div className="font-bold text-slate-900">Filing Act, 1908</div>
+                    <div className="font-bold text-slate-900">Registration Act, 1908</div>
                     <p className="text-slate-600 leading-relaxed">
-                      Section 18(e) makes Will filing a choice. Section 31 allows the SRO to visit homes of senior Will makers.
+                      Section 18(e) makes Will registration optional. Section 31 allows the SRO to visit homes of senior Will makers.
                     </p>
                   </div>
 
                   <div className="p-4 rounded-xl bg-slate-50 border border-slate-200/70 space-y-1.5">
                     <div className="font-bold text-slate-900">Clarence Pais v. Union of India (2001)</div>
                     <p className="text-slate-600 leading-relaxed">
-                      The Supreme Court ruled that probate is a choice in non-presidency states. You do not need court probate to claim assets in Dehradun.
+                      The Supreme Court ruled that probate is a choice. You do not need court probate to claim assets in Dehradun.
                     </p>
                   </div>
 
@@ -1836,7 +1836,7 @@ export default function DehradunLocationClient({ faqs }: Props) {
               />
             </div>
             <div className="p-4 bg-[#172228] border-t border-white/10 flex items-center justify-between text-white text-xs">
-              <span>Will Drafting &amp; Filing Guide - Dehradun, Uttarakhand</span>
+              <span>Will Drafting &amp; Registration Guide - Dehradun, Uttarakhand</span>
               <button
                 onClick={() => setShowHighResModal(false)}
                 className="px-3 py-1 rounded-lg bg-white/10 hover:bg-white/20 font-bold"

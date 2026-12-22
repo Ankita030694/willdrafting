@@ -2,6 +2,7 @@ import React from "react";
 import type { Metadata } from "next";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
+import ServiceEnquiry from "@/components/ServiceEnquiry";
 import MirrorWillsForCouplesClient from "./MirrorWillsForCouplesClient";
 
 export const metadata: Metadata = {
@@ -155,7 +156,7 @@ export default function MirrorWillsForCouplesPage() {
             priceCurrency: "INR",
             availability: "https://schema.org/InStock",
             url: "https://www.willdrafting.in/start",
-            description: "High Court lawyer vetting of cross-bequests, joint tenancy clauses, and child care terms.",
+            description: "High Court lawyer vetting of cross-bequests, joint tenancy clauses, and guardianship terms.",
           },
           {
             "@type": "Offer",
@@ -164,7 +165,7 @@ export default function MirrorWillsForCouplesPage() {
             priceCurrency: "INR",
             availability: "https://schema.org/InStock",
             url: "https://www.willdrafting.in/start",
-            description: "Dedicated estate lawyer talk for complex family arrangements, NRI assets, and trust structures.",
+            description: "Dedicated succession lawyer consultation for complex family arrangements, NRI assets, and trust structures.",
           },
         ],
       },
@@ -177,7 +178,7 @@ export default function MirrorWillsForCouplesPage() {
             name: "What is the fundamental difference between a Mirror Will and a Joint Will in India?",
             acceptedAnswer: {
               "@type": "Answer",
-              text: "A Mirror Will consists of two separate, independent legal papers signed individually by each spouse with matching cross-bequests. A Joint Will is a single physical paper signed by both spouses disposing of their combined asset. In India, Mirror Wills are strongly recommended because they allow clean probate, independent filing, and clear revocability under Section 62 of the Indian Succession Act, 1925.",
+              text: "A Mirror Will consists of two separate, independent legal documents signed individually by each spouse with matching cross-bequests. A Joint Will is a single physical document signed by both spouses disposing of their combined property. In India, Mirror Wills are strongly recommended because they allow clean probate, independent registration, and clear revocability under Section 62 of the Indian Succession Act, 1925.",
             },
           },
           {
@@ -185,7 +186,7 @@ export default function MirrorWillsForCouplesPage() {
             name: "Are Joint Wills legal under the Indian Succession Act, 1925?",
             acceptedAnswer: {
               "@type": "Answer",
-              text: "While Indian courts recognize that joint wills can operate as the separate will of each Will maker with respect to their own asset, joint wills create severe practical complications. Sub-Registrars often raise indexing objections, probate courts struggle with partial probate on the first spouse's death, and court fights frequently arises over whether the surviving spouse has the right to amend the paper.",
+              text: "While Indian courts recognize that joint wills can operate as the separate will of each Will maker with respect to their own property, joint wills create severe practical complications. Sub-Registrars often raise indexing objections, probate courts struggle with partial probate on the first spouse's death, and litigation frequently arises over whether the surviving spouse has the right to amend the document.",
             },
           },
           {
@@ -193,7 +194,7 @@ export default function MirrorWillsForCouplesPage() {
             name: "Can a surviving spouse change their Mirror Will after the first spouse dies?",
             acceptedAnswer: {
               "@type": "Answer",
-              text: "Yes. Under Section 62 of the Indian Succession Act, 1925, every competent Will maker retains the absolute legal right to revoke or alter their Will at any time during their lifetime. Because Mirror Wills are two separate papers, the surviving spouse retains complete Will freedom to adapt to new life circumstances unless an explicit, enforceable mutual trust covenant was established.",
+              text: "Yes. Under Section 62 of the Indian Succession Act, 1925, every competent Will maker retains the absolute legal right to revoke or alter their Will at any time during their lifetime. Because Mirror Wills are two separate documents, the surviving spouse retains complete testamentary freedom to adapt to new life circumstances unless an explicit, enforceable mutual trust covenant was established.",
             },
           },
           {
@@ -201,7 +202,7 @@ export default function MirrorWillsForCouplesPage() {
             name: "What is a 30-day survivorship clause and why is it essential for couples?",
             acceptedAnswer: {
               "@type": "Answer",
-              text: "A 30-day survivorship clause specifies that a spouse must survive the deceased spouse by a defined period (usually 30 days) to inherit the estate. If both spouses pass away simultaneously or within days in a common accident, the estate bypasses the deceased spouse and passes directly to named contingent heirs, avoiding double probate, double stamp duty, and office gridlock.",
+              text: "A 30-day survivorship clause specifies that a spouse must survive the deceased spouse by a defined period (usually 30 days) to inherit the estate. If both spouses pass away simultaneously or within days in a common accident, the estate bypasses the deceased spouse and passes directly to named contingent beneficiaries, avoiding double probate, double stamp duty, and administrative gridlock.",
             },
           },
           {
@@ -209,7 +210,7 @@ export default function MirrorWillsForCouplesPage() {
             name: "How do Mirror Wills handle minor children and legal guardianship?",
             acceptedAnswer: {
               "@type": "Answer",
-              text: "Both parents designate the exact same primary and alternate legal guardians in their respective Mirror Wills under Section 60 of the Indian Succession Act and the Guardians and Wards Act, 1890. This guarantees that if both parents pass away together, there is zero ambiguity or custody fights among relatives regarding who will raise the children.",
+              text: "Both parents designate the exact same primary and alternate legal guardians in their respective Mirror Wills under Section 60 of the Indian Succession Act and the Guardians and Wards Act, 1890. This guarantees that if both parents pass away together, there is zero ambiguity or custody disputes among relatives regarding who will raise the children.",
             },
           },
           {
@@ -217,7 +218,7 @@ export default function MirrorWillsForCouplesPage() {
             name: "Do husband and wife need separate witnesses or the same witnesses?",
             acceptedAnswer: {
               "@type": "Answer",
-              text: "Both spouses may use the same two trusted witnesses (such as long-time family friends or family physicians), but each Will must be signed and attested as a distinct legal act under Section 63(c). Crucially, neither spouse nor any named child heir can act as an signing witness, as Section 67 voids bequests made to signing witnesses.",
+              text: "Both spouses may use the same two trusted witnesses (such as long-time family friends or family physicians), but each Will must be signed and attested as a distinct legal act under Section 63(c). Crucially, neither spouse nor any named child beneficiary can act as an attesting witness, as Section 67 voids bequests made to attesting witnesses.",
             },
           },
           {
@@ -225,7 +226,7 @@ export default function MirrorWillsForCouplesPage() {
             name: "Do Mirror Wills need to be registered at the Sub-Registrar Office?",
             acceptedAnswer: {
               "@type": "Answer",
-              text: "Filing is a choice under Section 18(e) of the Filing Act, 1908. A Mirror Will signed on plain white paper with two witnesses is 100% legally valid. However, registering both Wills at the SRO office provides permanent government custody, verifiable date stamps, and shields the estate against allegations of forgery or undue influence.",
+              text: "Registration is optional under Section 18(e) of the Registration Act, 1908. A Mirror Will signed on plain white paper with two witnesses is 100% legally valid. However, registering both Wills at the SRO office provides permanent government custody, verifiable date stamps, and shields the estate against allegations of forgery or undue influence.",
             },
           },
           {
@@ -233,7 +234,7 @@ export default function MirrorWillsForCouplesPage() {
             name: "What happens if a couple divorces after executing Mirror Wills?",
             acceptedAnswer: {
               "@type": "Answer",
-              text: "Unlike some Western areas where divorce automatically revokes spousal bequests, under Indian succession law, divorce does NOT automatically revoke a Will. Therefore, upon legal separation or divorce, each party must actively execute a new Will explicitly revoking the former Mirror Will under Section 62 and Section 70 of the Indian Succession Act, 1925.",
+              text: "Unlike some Western jurisdictions where divorce automatically revokes spousal bequests, under Indian succession law, divorce does NOT automatically revoke a Will. Therefore, upon legal separation or divorce, each party must actively execute a new Will explicitly revoking the former Mirror Will under Section 62 and Section 70 of the Indian Succession Act, 1925.",
             },
           },
           {
@@ -249,7 +250,7 @@ export default function MirrorWillsForCouplesPage() {
             name: "Does a nominee on joint bank accounts or property override a Mirror Will?",
             acceptedAnswer: {
               "@type": "Answer",
-              text: "No. The Supreme Court of India has repeatedly held (including in Ram Chander Talwar and Sarbati Devi) that a nominee is merely a temporary custodian or trustee who receives funds to hold them on behalf of the lawful legal heirs. A valid Will supersedes nomination, ensuring that the intentions expressed in your Mirror Will prevail over bank or asset nominee records.",
+              text: "No. The Supreme Court of India has repeatedly held (including in Ram Chander Talwar and Sarbati Devi) that a nominee is merely a temporary custodian or trustee who receives funds to hold them on behalf of the lawful legal heirs. A valid Will supersedes nomination, ensuring that the intentions expressed in your Mirror Will prevail over bank or property nominee records.",
             },
           },
         ],
@@ -265,6 +266,7 @@ export default function MirrorWillsForCouplesPage() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(schemaGraph) }}
       />
       <MirrorWillsForCouplesClient />
+      <ServiceEnquiry topic="Wills for couples" />
       <Footer />
     </>
   );

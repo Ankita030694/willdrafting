@@ -6,9 +6,27 @@ import { track } from "@vercel/analytics";
 import LeadNextStepModal, { type LeadDetails } from "@/components/LeadNextStepModal";
 import { Star, Loader2 } from "lucide-react";
 import { INDIAN_STATES_AND_UTS } from "@/lib/pincode";
+import DialCodeSelect from "@/components/ui/DialCodeSelect";
+import {
+  HOME_COUNTRY,
+  OUTSIDE_INDIA,
+  isLocalNumberComplete,
+  leadState,
+  maxLocalDigits,
+  toContactPhone,
+} from "@/lib/dialCodes";
 
-export default function ContactForm() {
+interface ContactFormProps {
+  /** Service the visitor is reading about; put in front of the message so the team sees it. */
+  topic?: string;
+  /** Keeps element ids unique when the form sits on a page with other inputs. */
+  idPrefix?: string;
+  showReviews?: boolean;
+}
+
+export default function ContactForm({ topic, idPrefix = "", showReviews = true }: ContactFormProps) {
   const [savedLead, setSavedLead] = useState<LeadDetails | null>(null);
+  const [country, setCountry] = useState(HOME_COUNTRY);
   const [formData, setFormData] = useState({
     name: "",
     phone: "",
@@ -27,9 +45,27 @@ export default function ContactForm() {
     if (errorMessage) setErrorMessage("");
   };
 
-  // Number: only 10 digit numerics allowed nothing else
+  const phoneComplete = isLocalNumberComplete(country, formData.phone);
+
+  // Country code: visitors abroad have no Indian state to pick, so fill that in for them
+  const handleCountryChange = (next: string) => {
+    setCountry(next);
+    setFormData((prev) => ({
+      ...prev,
+      phone: prev.phone.slice(0, maxLocalDigits(next)),
+      state:
+        next !== HOME_COUNTRY
+          ? prev.state || OUTSIDE_INDIA
+          : prev.state === OUTSIDE_INDIA
+            ? ""
+            : prev.state,
+    }));
+    if (errorMessage) setErrorMessage("");
+  };
+
+  // Number: digits only (10 for India, up to the international limit elsewhere)
   const handlePhoneChange = (e: React.ChangeEvent<HTMLInputElement>) => {
-    const val = e.target.value.replace(/\D/g, "").slice(0, 10);
+    const val = e.target.value.replace(/\D/g, "").slice(0, maxLocalDigits(country));
     setFormData((prev) => ({ ...prev, phone: val }));
     if (errorMessage) setErrorMessage("");
   };
@@ -60,8 +96,12 @@ export default function ContactForm() {
       return;
     }
 
-    if (!formData.phone || formData.phone.length !== 10) {
-      setErrorMessage("Please enter a valid 10-digit mobile number.");
+    if (!phoneComplete) {
+      setErrorMessage(
+        country === HOME_COUNTRY
+          ? "Please enter a valid 10-digit mobile number, or change +91 to your country code."
+          : "Please enter your full mobile number without the country code."
+      );
       return;
     }
 
@@ -72,12 +112,15 @@ export default function ContactForm() {
     }
 
     if (!formData.state) {
-      setErrorMessage("Please select your state or union territory.");
+      setErrorMessage("Please select your state, or choose Outside India.");
       return;
     }
 
     setIsSubmitting(true);
     setErrorMessage("");
+    const phone = toContactPhone(country, formData.phone);
+    const state = leadState(formData.state, country);
+    const message = [topic && `Service: ${topic}`, formData.message.trim()].filter(Boolean).join("\n");
 
     try {
       const landingPage =
@@ -85,7 +128,7 @@ export default function ContactForm() {
       const res = await fetch("/api/leads", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ ...formData, source: "contact_form", landingPage }),
+        body: JSON.stringify({ ...formData, phone, state, message, source: "contact_form", landingPage }),
       });
 
       if (res.ok) {
@@ -93,7 +136,7 @@ export default function ContactForm() {
           track("lead_captured", {
             source: "contact_form",
             page: landingPage || "/contact",
-            state: formData.state,
+            state,
           });
         } catch {
           // ignore analytics error
@@ -101,7 +144,7 @@ export default function ContactForm() {
         setSavedLead({
           name: formData.name.trim(),
           email: formData.email.trim(),
-          phone: formData.phone,
+          phone,
         });
         setIsSubmitting(false);
       } else {
@@ -126,13 +169,13 @@ export default function ContactForm() {
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-7 sm:gap-8">
           <div className="flex flex-col">
             <label
-              htmlFor="name"
+              htmlFor={`${idPrefix}name`}
               className="text-[11px] font-bold tracking-[0.14em] uppercase text-[#6B7280] mb-1.5"
             >
               Your Name *
             </label>
             <input
-              id="name"
+              id={`${idPrefix}name`}
               name="name"
               type="text"
               required
@@ -146,7 +189,7 @@ export default function ContactForm() {
           <div className="flex flex-col">
             <div className="flex items-center justify-between mb-1.5">
               <label
-                htmlFor="phone"
+                htmlFor={`${idPrefix}phone`}
                 className="text-[11px] font-bold tracking-[0.14em] uppercase text-[#6B7280]"
               >
                 Phone Number *
@@ -154,26 +197,34 @@ export default function ContactForm() {
               {formData.phone.length > 0 && (
                 <span
                   className={`text-[10px] font-semibold ${
-                    formData.phone.length === 10 ? "text-emerald-600" : "text-amber-600"
+                    phoneComplete ? "text-emerald-600" : "text-amber-600"
                   }`}
                 >
-                  {formData.phone.length === 10 ? "✓ 10 digits valid" : `${formData.phone.length}/10 digits`}
+                  {country !== HOME_COUNTRY
+                    ? `${formData.phone.length} digits`
+                    : phoneComplete
+                      ? "✓ 10 digits valid"
+                      : `${formData.phone.length}/10 digits`}
                 </span>
               )}
             </div>
-            <input
-              id="phone"
-              name="phone"
-              type="tel"
-              inputMode="numeric"
-              pattern="[0-9]*"
-              maxLength={10}
-              required
-              value={formData.phone}
-              onChange={handlePhoneChange}
-              placeholder="Enter 10-digit number"
-              className="w-full bg-transparent border-0 border-b border-[#D1D5DB] focus:border-[#111827] focus:ring-0 px-0 py-2 text-base text-[#111827] placeholder:text-[#9CA3AF] placeholder:font-light outline-none transition-colors"
-            />
+            <div className="flex items-center gap-3 border-b border-[#D1D5DB] focus-within:border-[#111827] text-base text-[#111827] transition-colors">
+              <DialCodeSelect id={`${idPrefix}phone-country`} value={country} onChange={handleCountryChange} />
+              <input
+                id={`${idPrefix}phone`}
+                name="phone"
+                type="tel"
+                inputMode="numeric"
+                pattern="[0-9]*"
+                autoComplete="tel-national"
+                maxLength={maxLocalDigits(country)}
+                required
+                value={formData.phone}
+                onChange={handlePhoneChange}
+                placeholder={country === HOME_COUNTRY ? "Enter 10-digit number" : "Enter your number"}
+                className="w-full min-w-0 bg-transparent border-0 focus:ring-0 px-0 py-2 text-base text-[#111827] placeholder:text-[#9CA3AF] placeholder:font-light outline-none"
+              />
+            </div>
           </div>
         </div>
 
@@ -181,13 +232,13 @@ export default function ContactForm() {
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-7 sm:gap-8">
           <div className="flex flex-col">
             <label
-              htmlFor="email"
+              htmlFor={`${idPrefix}email`}
               className="text-[11px] font-bold tracking-[0.14em] uppercase text-[#6B7280] mb-1.5"
             >
               Email Address *
             </label>
             <input
-              id="email"
+              id={`${idPrefix}email`}
               name="email"
               type="email"
               required
@@ -200,13 +251,13 @@ export default function ContactForm() {
 
           <div className="flex flex-col">
             <label
-              htmlFor="state"
+              htmlFor={`${idPrefix}state`}
               className="text-[11px] font-bold tracking-[0.14em] uppercase text-[#6B7280] mb-1.5"
             >
               State / UT *
             </label>
             <select
-              id="state"
+              id={`${idPrefix}state`}
               name="state"
               required
               value={formData.state}
@@ -215,6 +266,9 @@ export default function ContactForm() {
             >
               <option value="" disabled className="text-gray-400">
                 Select State / UT
+              </option>
+              <option value={OUTSIDE_INDIA} className="text-[#111827] bg-white">
+                {OUTSIDE_INDIA} (NRI / OCI)
               </option>
               {INDIAN_STATES_AND_UTS.map((st) => (
                 <option key={st} value={st} className="text-[#111827] bg-white">
@@ -228,13 +282,13 @@ export default function ContactForm() {
         {/* Row 3: Optional Message */}
         <div className="flex flex-col">
           <label
-            htmlFor="message"
+            htmlFor={`${idPrefix}message`}
             className="text-[11px] font-bold tracking-[0.14em] uppercase text-[#6B7280] mb-1.5"
           >
             Message <span className="font-normal lowercase text-[#9CA3AF]">(optional)</span>
           </label>
           <textarea
-            id="message"
+            id={`${idPrefix}message`}
             name="message"
             rows={3}
             value={formData.message}
@@ -270,6 +324,7 @@ export default function ContactForm() {
         </div>
 
         {/* Social Proof / Reviews */}
+        {showReviews && (
         <div className="pt-4 flex flex-wrap items-center gap-3.5 sm:gap-4 select-none">
           {/* Avatars */}
           <div className="flex items-center -space-x-2 overflow-hidden">
@@ -323,6 +378,7 @@ export default function ContactForm() {
             4.9 From 212 Client Reviews
           </span>
         </div>
+        )}
       </form>
     </div>
   );

@@ -51,16 +51,16 @@ const TOC_ITEMS = [
   { id: "common-drafting-mistakes", label: "10. Common Mistakes & How to Prevent Them" },
   { id: "institutional-profile", label: "11. Legal Excellence by AMA Legal Solutions" },
   { id: "frequently-asked-questions", label: "12. Frequently Asked Questions" },
-  { id: "statutory-citations", label: "13. Legal Citations & Offices" },
+  { id: "statutory-citations", label: "13. Legal Citations & Authorities" },
 ];
 
 const FAQS = [
   {
-    q: "Can a Muslim in India write a Will for their entire asset?",
-    a: "No. Under the Muslim Personal Law (Shariat) Form Act, 1937 and Section 118 of Mulla's Mahomedan Law, a Muslim can bequeath at most one-third (1/3rd) of their net estate after debts and funeral costs. The remaining two-thirds (2/3rds) must compulsorily go to legal Quranic heirs under Faraid. Any bequest exceeding one-third is void unless all legal heirs consent after the Will maker's death.",
+    q: "Can a Muslim in India write a Will for their entire property?",
+    a: "No. Under the Muslim Personal Law (Shariat) Application Act, 1937 and Section 118 of Mulla's Mahomedan Law, a Muslim can bequeath at most one-third (1/3rd) of their net estate after debts and funeral costs. The remaining two-thirds (2/3rds) must compulsorily go to legal Quranic heirs under Faraid. Any bequest exceeding one-third is void unless all legal heirs consent after the Will maker's death.",
   },
   {
-    q: "Can a Sunni Muslim leave asset to one of their legal heirs in a Will?",
+    q: "Can a Sunni Muslim leave property to one of their legal heirs in a Will?",
     a: "Under Sunni jurisprudence (Hanafi, Shafii, Maliki, Hanbali), a bequest to a legal heir who already inherits under Faraid is void from the start. It becomes valid only if all other surviving heirs consent to it AFTER the Will maker dies. As held by the Privy Council in Ghulam Mohammad v. Ghulam Husain, consent given while the Will maker is alive has zero legal effect under Sunni law.",
   },
   {
@@ -68,12 +68,12 @@ const FAQS = [
     a: "Under Shia law (Ithna-Ashari / Imami), a person can validly bequeath up to one-third of their net estate to an heir without needing consent from other heirs. In addition, if a bequest exceeds one-third, heir consent can be validly granted either during the Will maker's lifetime or after death, unlike Sunni law which requires post-death consent.",
   },
   {
-    q: "Does a Muslim Will (Wasiyatnama) require stamp paper or filing in India?",
-    a: "No stamp paper is needed. Under Indian law, a Wasiyatnama can be signed on plain white A4 paper with zero stamp duty. Filing is voluntary under Section 18(e) of the Filing Act, 1908. While an plain written Wasiyat attested by two competent witnesses is legally valid, registering it before the SRO provides strong evidential protection against future fights.",
+    q: "Does a Muslim Will (Wasiyatnama) require stamp paper or registration in India?",
+    a: "No stamp paper is needed. Under Indian law, a Wasiyatnama can be signed on plain white A4 paper with zero stamp duty. Registration is voluntary under Section 18(e) of the Registration Act, 1908. While an unregistered written Wasiyat attested by two competent witnesses is legally valid, registering it before the SRO provides strong evidential protection against future challenges.",
   },
   {
     q: "Does the Indian Succession Act, 1925 apply to Muslim Wills in India?",
-    a: "Generally, no. Sections 57 and 58 of the Indian Succession Act, 1925 expressly exempt Muslims from Will estate rules. Muslim wills follow personal law preserved by the Muslim Personal Law (Shariat) Form Act, 1937. However, procedural rules for probate or letters of care under Section 213 apply optionally.",
+    a: "Generally, no. Sections 57 and 58 of the Indian Succession Act, 1925 expressly exempt Muslims from testamentary succession rules. Muslim wills follow personal law preserved by the Muslim Personal Law (Shariat) Application Act, 1937. However, procedural rules for probate or letters of administration apply optionally.",
   },
   {
     q: "What happens if a Muslim bequeaths more than one-third and heirs refuse consent?",
@@ -81,15 +81,15 @@ const FAQS = [
   },
   {
     q: "What debts must be settled before calculating the one-third disposable estate?",
-    a: "Estate liabilities follow a strict legal priority: (1) Funeral and burial costs, (2) Court fees and care charges, (3) All personal debts, shop loans, and unpaid prompt or deferred Mahr (dower) owed to the surviving wife. Only after deducting these payments from the gross estate is the net distributable estate determined.",
+    a: "Estate liabilities follow a strict legal priority: (1) Funeral and burial costs, (2) Court fees and administration charges, (3) All personal debts, commercial loans, and unpaid prompt or deferred Mahr (dower) owed to the surviving wife. Only after deducting these payments from the gross estate is the net distributable estate determined.",
   },
   {
     q: "Can an oral (verbal) Wasiyat be legally recognized by Indian civil courts?",
-    a: "Yes, Mahomedan law recognizes an oral Will made before witnesses, as upheld in Abdul Manan Khan v. Mirtaza Khan. However, Indian courts require strict, clear proof of an oral will. Claimants must prove the exact date, time, words spoken, and the Will maker's sound mind. Drafting a signed and witnessed written Wasiyatnama is essential to avoid court fights.",
+    a: "Yes, Mahomedan law recognizes an oral Will made before witnesses, as upheld in Abdul Manan Khan v. Mirtaza Khan. However, Indian courts require strict, clear proof of an oral will. Claimants must prove the exact date, time, words spoken, and the Will maker's sound mind. Drafting a signed and witnessed written Wasiyatnama is essential to avoid court disputes.",
   },
   {
-    q: "Can a Muslim woman execute a Wasiyatnama for her own asset?",
-    a: "Yes. An adult Muslim woman has absolute legal ownership of her self-acquired assets, inherited assets, and Mahr. She possesses full Will capacity to execute a Wasiyatnama bequeathing up to one-third of her net estate to non-heirs or charities, completely independent of her husband, father, or brothers.",
+    q: "Can a Muslim woman execute a Wasiyatnama for her own property?",
+    a: "Yes. An adult Muslim woman has absolute legal ownership of her self-acquired assets, inherited properties, and Mahr. She possesses full testamentary capacity to execute a Wasiyatnama bequeathing up to one-third of her net estate to non-heirs or charities, completely independent of her husband, father, or brothers.",
   },
   {
     q: "Can a non-Muslim be appointed as an Executor (Wasi) of a Muslim Will in India?",
@@ -311,7 +311,7 @@ WITNESSES:
           <p className="text-sm sm:text-base md:text-lg text-white/90 leading-relaxed max-w-3xl mx-auto mb-8">
             Download a checked, plain paper <strong>Sharia-compliant Wasiyatnama format</strong> under
             the Muslim Personal Law (Shariat) Application Act, 1937. Accurately separate the{" "}
-            <strong>1/3rd discretionary bequest</strong> from needed 2/3rd Quranic Faraid shares with
+            <strong>1/3rd discretionary bequest</strong> from mandatory 2/3rd Quranic Faraid shares with
             a post-death legal heir consent annex.
           </p>
 
@@ -408,10 +408,10 @@ WITNESSES:
             <div className="bg-white rounded-2xl border border-slate-200/90 shadow-xs p-4 text-xs text-slate-600 space-y-2">
               <div className="flex items-center gap-2 font-bold text-[#172228]">
                 <ShieldCheck className="w-4 h-4 text-[#5F7E75]" />
-                <span>Legal Office</span>
+                <span>Legal Authority</span>
               </div>
               <p className="leading-relaxed text-[11px]">
-                Governed under Muslim Personal Law (Shariat) Form Act, 1937, Mulla&rsquo;s Principles
+                Governed under Muslim Personal Law (Shariat) Application Act, 1937, Mulla&rsquo;s Principles
                 of Mahomedan Law (ss. 115&ndash;133), Indian Majority Act, 1875, and landmark precedents
                 Ghulam Mohammad (1932) and Khajoorunissa (1876).
               </p>
@@ -441,7 +441,7 @@ WITNESSES:
                   <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
                   <span>
                     <strong>Sunni Bequests to Legal Heirs are Void Without Post-Death Consent:</strong> A Sunni cannot
-                    leave extra asset to a legal heir unless all other heirs consent AFTER the Will maker dies.
+                    leave extra property to a legal heir unless all other heirs consent AFTER the Will maker dies.
                     Consent given during the Will maker&rsquo;s lifetime is legally ineffective.
                   </span>
                 </li>
@@ -456,7 +456,7 @@ WITNESSES:
                   <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
                   <span>
                     <strong>Zero Stamp Duty on Plain Paper:</strong> A Wasiyatnama requires no stamp paper and can
-                    be drafted on plain white A4 sheets with two witnesses. Filing is voluntary but recommended.
+                    be drafted on plain white A4 sheets with two witnesses. Registration is voluntary but recommended.
                   </span>
                 </li>
               </ul>
@@ -490,24 +490,24 @@ WITNESSES:
               </h2>
               <div className="space-y-3 text-slate-700 leading-relaxed text-sm md:text-base">
                 <p>
-                  In India, estate and Will gifts are not uniform across all citizens.
+                  In India, succession and testamentary gifts are not uniform across all citizens.
                   While Hindus, Christians, and Parsis are governed by the Indian Succession Act, 1925,
-                  Muslims are expressly excluded from its Will rules by virtue of Sections 57 and 58.
-                  Instead, a Muslim&rsquo;s Will capacity is governed by uncodified Islamic jurisprudence
-                  enforced through the <strong>Muslim Personal Law (Shariat) Form Act, 1937</strong>.
+                  Muslims are expressly excluded from its testamentary rules by virtue of Sections 57 and 58.
+                  Instead, a Muslim&rsquo;s testamentary capacity is governed by uncodified Islamic jurisprudence
+                  enforced through the <strong>Muslim Personal Law (Shariat) Application Act, 1937</strong>.
                 </p>
                 <p>
                   Under Mahomedan Law (codified by Sir Dinshaw Mulla in <em>Principles of Mahomedan Law</em>,
-                  Sections 115&ndash;133), a Will is termed a <strong>Wasiyat</strong>, and the paper is known
+                  Sections 115&ndash;133), a Will is termed a <strong>Wasiyat</strong>, and the document is known
                   as a <strong>Wasiyatnama</strong>. The person making the Will is the <em>Musi</em> (Will maker),
-                  the heir is the <em>Musa lahu</em> (legatee), and the appointed executor is the{" "}
+                  the beneficiary is the <em>Musa lahu</em> (legatee), and the appointed executor is the{" "}
                   <em>Wasi</em>.
                 </p>
                 <p>
                   To execute a valid Wasiyatnama in India, the Will maker must be of sound mind and must have
                   attained majority under <strong>Section 3 of the Indian Majority Act, 1875</strong> (18 years of
                   age). While classical Sharia recognized puberty as the threshold of capacity, Indian civil
-                  courts strictly apply the 18-year legal age rule for signing a asset Will.
+                  courts strictly apply the 18-year legal age rule for signing a property Will.
                 </p>
               </div>
             </section>
@@ -524,8 +524,8 @@ WITNESSES:
               <div className="space-y-3 text-slate-700 leading-relaxed text-sm md:text-base">
                 <p>
                   The most critical legal rule governing Muslim wills is the <strong>One-Third Rule (Al-Thuluth)</strong>.
-                  Unlike a non-Muslim who can bequeath 100% of self-acquired asset to anyone, a Muslim has
-                  Will freedom over only <strong>one-third (1/3rd)</strong> of their net estate.
+                  Unlike a non-Muslim who can bequeath 100% of self-acquired property to anyone, a Muslim has
+                  testamentary freedom over only <strong>one-third (1/3rd)</strong> of their net estate.
                 </p>
                 <p>
                   This restriction traces back to the historic Hadith of the Prophet Muhammad (peace be upon him)
@@ -562,7 +562,7 @@ WITNESSES:
                     </div>
                     <div className="font-extrabold text-xs text-slate-900">Net Distributable Estate</div>
                     <p className="text-[11px] text-slate-600">
-                      Max 1/3rd to discretionary legatees; needed 2/3rds to Quranic Faraid heirs.
+                      Max 1/3rd to discretionary legatees; compulsory 2/3rds to Quranic Faraid heirs.
                     </p>
                   </div>
                 </div>
@@ -582,7 +582,7 @@ WITNESSES:
                 <p>
                   Indian courts recognize crucial jurisprudential differences between the Sunni school (Hanafi,
                   Shafii, Maliki, Hanbali) and the Shia school (Ithna-Ashari / Imami). Failing to account for these
-                  differences is the #1 cause of Wasiyat fights in Indian High Courts.
+                  differences is the #1 cause of Wasiyat challenges in Indian High Courts.
                 </p>
 
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
@@ -598,7 +598,7 @@ WITNESSES:
                       <li className="flex items-start gap-2">
                         <X className="w-3.5 h-3.5 text-rose-600 shrink-0 mt-0.5" />
                         <span>
-                          <strong>Bequest to an Heir is VOID ab initio:</strong> A Sunni cannot bequeath asset to a
+                          <strong>Bequest to an Heir is VOID ab initio:</strong> A Sunni cannot bequeath property to a
                           person who is already an heir under Faraid (e.g., favoring one son or wife).
                         </span>
                       </li>
@@ -667,7 +667,7 @@ WITNESSES:
               </h3>
               <p className="text-slate-700 leading-relaxed text-sm md:text-base">
                 Use our diagnostic tool to verify whether your planned bequests comply with the 1/3rd
-                discretionary limit or trigger the needed legal heir consent rule under Indian law.
+                discretionary limit or trigger the mandatory legal heir consent rule under Indian law.
               </p>
 
               {/* Calculator Box */}
@@ -709,7 +709,7 @@ WITNESSES:
                   <div className="space-y-1.5">
                     <label className="text-xs font-bold text-slate-800 uppercase tracking-wider flex items-center gap-1.5">
                       <UserCheck className="w-3.5 h-3.5 text-[#C65378]" />
-                      <span>Legatee / Heir Type</span>
+                      <span>Legatee / Beneficiary Type</span>
                     </label>
                     <div className="grid grid-cols-2 gap-2">
                       <button
@@ -806,7 +806,7 @@ WITNESSES:
                     <div className="text-[10px] text-slate-500">Al-Thuluth discretionary allowance</div>
                   </div>
                   <div className="space-y-1">
-                    <div className="text-[11px] font-bold uppercase text-slate-500">Needed 2/3rd Faraid Share</div>
+                    <div className="text-[11px] font-bold uppercase text-slate-500">Mandatory 2/3rd Faraid Share</div>
                     <div className="text-lg font-black text-emerald-800">{formatINR(compulsoryTwoThirdsReserve)}</div>
                     <div className="text-[10px] text-slate-500">Strictly reserved for Quranic heirs</div>
                   </div>
@@ -853,7 +853,7 @@ WITNESSES:
               </h3>
               <p className="text-slate-700 leading-relaxed text-sm md:text-base">
                 Below is a lawyer-vetted Indian Wasiyatnama format drafted in accordance with the Shariat
-                Form Act, 1937. Use the tabs below to copy the full paper or single clauses.
+                Application Act, 1937. Use the tabs below to copy the full document or individual clauses.
               </p>
 
               {/* Template Container */}
@@ -960,7 +960,7 @@ WITNESSES:
                 </p>
                 <p>
                   This post-death <strong>Iqrar-Nama (Deed of Declaration and Consent)</strong> must be signed
-                  by all surviving Quranic heirs and produced before the SRO during asset name change
+                  by all surviving Quranic heirs and produced before the SRO during property mutation
                   to prevent protracted civil title suits.
                 </p>
               </div>
@@ -1006,7 +1006,7 @@ WITNESSES:
               </h3>
               <div className="space-y-4 text-slate-700 leading-relaxed text-sm md:text-base">
                 <p>
-                  In Islamic Will jurisprudence, an executor is known as <strong>Al-Wasi</strong>.
+                  In Islamic testamentary jurisprudence, an executor is known as <strong>Al-Wasi</strong>.
                   The executor occupies a fiduciary position of supreme trust, tasked with collecting debts,
                   discharging liabilities, and allocating the 1/3rd and 2/3rd shares.
                 </p>
@@ -1026,11 +1026,10 @@ WITNESSES:
                   <div className="p-4 rounded-xl bg-white border border-slate-200/90 shadow-2xs space-y-2">
                     <div className="font-extrabold text-sm text-slate-900 flex items-center gap-2">
                       <CheckCircle2 className="w-4 h-4 text-emerald-600" />
-                      <span>Is Probate Needed for Muslims?</span>
+                      <span>Is Probate Mandatory for Muslims?</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      No. Under Section 213(2) of the Indian Succession Act, 1925, probate is <strong>not needed</strong>{" "}
-                      for a Muslim Will, even in Presidency towns (Mumbai, Kolkata, Chennai). The executor derives
+                      No. Probate is <strong>not mandatory</strong> for a Muslim Will anywhere in India. The executor derives
                       direct legal power from the Wasiyatnama itself upon the testator&rsquo;s death.
                     </p>
                   </div>
@@ -1049,7 +1048,7 @@ WITNESSES:
               </h3>
               <p className="text-slate-700 leading-relaxed text-sm md:text-base">
                 Understanding how an Islamic Wasiyatnama differs from a standard Indian Will under the Indian
-                Estate Act is vital to drafting an unchallengeable paper.
+                Succession Act is vital to drafting an unchallengeable document.
               </p>
 
               {/* Table Container */}
@@ -1068,12 +1067,12 @@ WITNESSES:
                       <td className="p-3.5 font-bold text-slate-900">Governing Act</td>
                       <td className="p-3.5 font-semibold text-[#C65378]">Shariat Act, 1937</td>
                       <td className="p-3.5">Indian Succession Act, 1925</td>
-                      <td className="p-3.5 text-slate-500">Exempt from ISA Will rules</td>
+                      <td className="p-3.5 text-slate-500">Exempt from ISA testamentary rules</td>
                     </tr>
                     <tr className="hover:bg-slate-50/70">
                       <td className="p-3.5 font-bold text-slate-900">Disposable Quota</td>
                       <td className="p-3.5 font-semibold text-[#C65378]">Max 1/3rd (Al-Thuluth)</td>
-                      <td className="p-3.5">100% of self-acquired asset</td>
+                      <td className="p-3.5">100% of self-acquired property</td>
                       <td className="p-3.5 text-slate-500">2/3rds compulsorily protected for Faraid heirs</td>
                     </tr>
                     <tr className="hover:bg-slate-50/70">
@@ -1089,9 +1088,9 @@ WITNESSES:
                       <td className="p-3.5 text-slate-500">Written draft recommended to avoid court delays</td>
                     </tr>
                     <tr className="hover:bg-slate-50/70">
-                      <td className="p-3.5 font-bold text-slate-900">Needed Probate</td>
-                      <td className="p-3.5 font-semibold text-emerald-700">Not needed anywhere in India</td>
-                      <td className="p-3.5">Needed in Mumbai, Kolkata, Chennai</td>
+                      <td className="p-3.5 font-bold text-slate-900">Mandatory Probate</td>
+                      <td className="p-3.5 font-semibold text-emerald-700">Not mandatory anywhere in India</td>
+                      <td className="p-3.5">Mandatory in Mumbai, Kolkata, Chennai</td>
                       <td className="p-3.5 text-slate-500">Saves massive court fees and legal delay</td>
                     </tr>
                   </tbody>
@@ -1170,7 +1169,7 @@ WITNESSES:
                 <div className="p-5 rounded-2xl bg-white border border-rose-200 shadow-xs space-y-2">
                   <div className="font-extrabold text-sm text-rose-900 flex items-center gap-2">
                     <X className="w-4 h-4 text-rose-600" />
-                    <span>Attempting to Bequeath 100% of Asset</span>
+                    <span>Attempting to Bequeath 100% of Property</span>
                   </div>
                   <p className="text-xs text-slate-600 leading-relaxed">
                     A Muslim Will maker cannot leave their entire estate to a single favorite son or outsider.
@@ -1204,7 +1203,7 @@ WITNESSES:
                     <span>Attempting to Disinherit Daughters</span>
                   </div>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    A Muslim father cannot exclude his daughters from inheriting their needed Quranic share.
+                    A Muslim father cannot exclude his daughters from inheriting their compulsory Quranic share.
                     Any clause disinheriting a daughter is completely void under Indian personal law.
                   </p>
                 </div>
@@ -1232,10 +1231,10 @@ WITNESSES:
                   </div>
                 </div>
                 <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                  WillDrafting.in is led by senior estate litigators and estate planning counsel at AMA Legal
-                  Solutions. Our bench possesses deep expertise in the Muslim Personal Law (Shariat) Form Act,
-                  1937, High Court letters of care petitions, SRO Wasiyat registrations, and
-                  fight-free cross-generational asset transfer across India.
+                  WillDrafting.in is led by senior succession litigators and estate planning counsel at AMA Legal
+                  Solutions. Our bench possesses deep expertise in the Muslim Personal Law (Shariat) Application Act,
+                  1937, High Court letters of administration petitions, SRO Wasiyat registrations, and
+                  dispute-free cross-generational property transmission across India.
                 </p>
                 <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 pt-2 text-xs font-bold text-slate-700">
                   <div className="p-3 bg-slate-50 rounded-xl flex items-center gap-2">
@@ -1301,7 +1300,7 @@ WITNESSES:
                 <span>PRIMARY LEGAL SOURCES</span>
               </div>
               <h3 className="text-xl sm:text-2xl md:text-3xl font-extrabold text-slate-900 tracking-tight">
-                13. Legal Citations &amp; Islamic Legal Offices
+                13. Legal Citations &amp; Islamic Legal Authorities
               </h3>
               <div className="bg-white rounded-2xl border border-slate-200/90 p-5 sm:p-6 shadow-xs space-y-4 text-xs">
                 <div className="space-y-2">
@@ -1310,19 +1309,18 @@ WITNESSES:
                   </div>
                   <ul className="list-disc pl-5 space-y-1 text-slate-600 leading-relaxed">
                     <li>
-                      <strong>Muslim Personal Law (Shariat) Form Act, 1937 (Act No. 26 of 1937):</strong> Section
-                      2 mandates the form of Muslim personal law in Will estate, gifts, and trusts.
+                      <strong>Muslim Personal Law (Shariat) Application Act, 1937 (Act No. 26 of 1937):</strong> Section
+                      2 mandates the application of Muslim personal law in testamentary succession, gifts, and trusts.
                     </li>
                     <li>
                       <strong>Indian Majority Act, 1875:</strong> Section 3 fixes the legal age of majority at 18
-                      years for Will capacity in Indian civil courts.
+                      years for testamentary capacity in Indian civil courts.
                     </li>
                     <li>
-                      <strong>Indian Registration Act, 1908:</strong> Section 18(e) classifies Will filing as a choice.
+                      <strong>Indian Registration Act, 1908:</strong> Section 18(e) classifies Will registration as optional.
                     </li>
                     <li>
-                      <strong>Indian Succession Act, 1925:</strong> Sections 57 &amp; 58 (exemption of Muslims); Section 213
-                      (probate a choice for Muslims).
+                      <strong>Indian Succession Act, 1925:</strong> Sections 57 &amp; 58 (exemption of Muslims).
                     </li>
                     <li>
                       <strong>Ghulam Mohammad v. Ghulam Husain (1932) 59 IA 74:</strong> Landmark Privy Council ruling
@@ -1346,7 +1344,7 @@ WITNESSES:
                     rel="noopener noreferrer"
                     className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-blue-50 text-blue-800 hover:bg-blue-100 font-semibold"
                   >
-                    <span>India Code: Shariat Form Act 1937</span>
+                    <span>India Code: Shariat Application Act 1937</span>
                     <ExternalLink className="w-3 h-3" />
                   </a>
                   <a
@@ -1362,20 +1360,20 @@ WITNESSES:
 
                 <div className="pt-3 border-t border-slate-100 space-y-2">
                   <div className="font-bold text-slate-900 uppercase tracking-wider text-[11px]">
-                    Related WillDrafting Estate Tools &amp; Legal Guides
+                    Related WillDrafting Succession Tools &amp; Legal Guides
                   </div>
                   <div className="flex flex-wrap gap-2">
                     <Link
                       href="/tools/capital-gains-tax-calculator-inherited-property"
                       className="px-3 py-1.5 rounded-lg bg-rose-50 text-rose-800 hover:bg-rose-100 font-bold"
                     >
-                      Inherited Asset Tax Tool
+                      Inherited Property Tax Tool
                     </Link>
                     <Link
                       href="/tools/succession-calculator"
                       className="px-3 py-1.5 rounded-lg bg-slate-100 text-slate-800 hover:bg-rose-50 hover:text-rose-800 font-bold"
                     >
-                      Estate Share Tool
+                      Succession Share Tool
                     </Link>
                     <Link
                       href="/tools/probate-checker"
@@ -1387,7 +1385,7 @@ WITNESSES:
                       href="/tools/will-checklist"
                       className="px-3 py-1.5 rounded-lg bg-slate-100 text-slate-800 hover:bg-rose-50 hover:text-rose-800 font-bold"
                     >
-                      Will Paper Checklist
+                      Will Document Checklist
                     </Link>
                     <Link
                       href="/templates/will-format-india"
@@ -1399,7 +1397,7 @@ WITNESSES:
                       href="/services/will-registration"
                       className="px-3 py-1.5 rounded-lg bg-slate-100 text-slate-800 hover:bg-rose-50 hover:text-rose-800 font-bold"
                     >
-                      SRO Will Filing Service
+                      SRO Will Registration Service
                     </Link>
                   </div>
                 </div>
@@ -1442,7 +1440,7 @@ WITNESSES:
                 <div>
                   <div className="font-extrabold text-slate-900 text-sm">Lawyer Anuj Anand Malik</div>
                   <div className="text-[11px] font-bold text-[#C65378] uppercase tracking-wider">
-                    Senior Estate Counsel
+                    Senior Succession Counsel
                   </div>
                 </div>
               </div>
@@ -1471,7 +1469,7 @@ WITNESSES:
                   Draft a Sharia-Compliant Wasiyatnama Online
                 </h3>
                 <p className="text-xs text-white/80 leading-relaxed">
-                  Our guided wizard automatically enforces the 1/3rd discretionary limit and protects needed
+                  Our guided wizard automatically enforces the 1/3rd discretionary limit and protects mandatory
                   Faraid shares for your lawful heirs.
                 </p>
                 <button
@@ -1494,18 +1492,18 @@ WITNESSES:
                   <span>SHARIAT SUCCESSION DESK</span>
                 </div>
                 <h4 className="font-black text-slate-900 text-sm leading-snug">
-                  Complex Muslim Estate or High-Value Asset?
+                  Complex Muslim Estate or High-Value Property?
                 </h4>
                 <p className="text-xs text-slate-600 leading-relaxed">
-                  Consult experienced High Court estate lawyers for legal heir consent papers,
-                  Wasiyat filing, and family title check.
+                  Consult experienced High Court succession lawyers for legal heir consent documentation,
+                  Wasiyat registration, and ancestral title check.
                 </p>
                 <Link
                   href="/contact"
                   className="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-full bg-slate-900 hover:bg-slate-800 text-white font-bold text-xs transition-colors"
                 >
                   <FileCheck className="w-3.5 h-3.5" />
-                  <span>Schedule Lawyer Talk</span>
+                  <span>Schedule Lawyer Consultation</span>
                 </Link>
               </div>
 

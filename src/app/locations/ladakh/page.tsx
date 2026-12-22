@@ -77,7 +77,7 @@ export const metadata: Metadata = {
 const LADAKH_FAQS = [
   {
     q: "Is Will registration mandatory in Ladakh?",
-    a: "No. Under Section 18(e) of the Registration Act, 1908, registering a Will is optional in Ladakh. An unregistered Will executed on plain paper and signed before two independent witnesses is legally valid. However, registering your Will before the Sub-Registrar in Leh or Kargil places it into permanent Book III government custody. This prevents forged claims and ensures smooth revenue mutation with LAHDC authorities.",
+    a: "No. Under Section 18(e) of the Registration Act, 1908, registering a Will is optional in Ladakh. An unregistered Will executed on plain paper and signed before two neutral witnesses is valid. Still, registering your Will before the Sub-Registrar in Leh or Kargil places it into permanent Book III government custody. This prevents forged claims and ensures smooth revenue mutation with LAHDC authorities.",
   },
   {
     q: "How did the J&K Reorganisation Act 2019 affect Will drafting in Ladakh?",
@@ -85,7 +85,7 @@ const LADAKH_FAQS = [
   },
   {
     q: "Is court probate mandatory for property succession in Ladakh?",
-    a: "No. Under Section 213 read with Section 57 of the Indian Succession Act, 1925, court probate is compulsory only within the historical presidency towns of Mumbai, Kolkata, and Chennai. The High Court of Jammu & Kashmir and Ladakh has held that probate is non-mandatory in Ladakh. Legal heirs can mutate revenue records directly using a registered Will.",
+    a: "No. Probate is no longer mandatory anywhere in India. The Repealing and Amending Act, 2025 removed Section 213, the old rule for Mumbai, Kolkata, and Chennai. The High Court of Jammu & Kashmir and Ladakh has held that probate is non-mandatory in Ladakh. Legal heirs can mutate revenue records directly using a registered Will.",
   },
   {
     q: "How are ancestral farmlands and orchards in Ladakh transferred by Will?",
@@ -97,7 +97,7 @@ const LADAKH_FAQS = [
   },
   {
     q: "How does traditional Buddhist customary succession interact with a written Will?",
-    a: "Traditional Ladakhi Buddhist families historically practiced customary family arrangements like the Khangchen-Khangchung system. However, under the Indian Succession Act, 1925, any person of sound mind can execute a written testamentary Will that legally supersedes uncodified customary practices, ensuring clear, enforceable asset division among children.",
+    a: "Traditional Ladakhi Buddhist families historically practiced customary family arrangements like the Khangchen-Khangchung system. Still, under the Indian Succession Act, 1925, any person of sound mind can execute a written testamentary Will that legally supersedes uncodified customary practices, ensuring clear, enforceable asset division among children.",
   },
   {
     q: "How are Muslim family estates in Kargil governed under testamentary law?",
@@ -105,11 +105,11 @@ const LADAKH_FAQS = [
   },
   {
     q: "What are the government registration fees for a Will in Ladakh?",
-    a: "Wills are testamentary instruments and do not attract ad valorem stamp duty in Ladakh (₹0 stamp duty on Wills). At Leh and Kargil Sub-Registrar offices, testators only pay nominal registration charges and computerized scanning fees of approximately ₹100 to ₹300. There are no percentage-based property market value charges.",
+    a: "Wills are testamentary instruments and do not attract ad valorem stamp duty in Ladakh (₹0 stamp duty on Wills). At Leh and Kargil Sub-Registrar offices, testators only pay small registration charges and digital scanning fees of about ₹100 to ₹300. There are no percentage-based property market value charges.",
   },
   {
-    q: "Can senior citizens in Ladakh register a Will from home under Section 31?",
-    a: "Yes. Under Section 31 of the Registration Act, 1908, senior citizens, bedridden individuals, or persons with medical mobility restrictions can request a doorstep visit. An MBBS doctor certifies physical inability to travel. The Sub-Registrar attends your residence in Leh, Choglamsar, or Kargil with portable biometric equipment.",
+    q: "Can seniors in Ladakh register a Will from home under Section 31?",
+    a: "Yes. Under Section 31 of the Registration Act, 1908, seniors, bedridden people, or persons with medical mobility restrictions can request a doorstep visit. An MBBS doctor certifies physical inability to travel. The Sub-Registrar attends your home in Leh, Choglamsar, or Kargil with portable biometric equipment.",
   },
   {
     q: "How can hotel, guesthouse, and homestay owners in Ladakh bequeath their business?",
@@ -142,7 +142,7 @@ export default function LadakhLocationPage() {
         url: canonicalUrl,
         name: "Will Drafting in Ladakh: Online Will & Succession Guide",
         description:
-          "Draft a valid Will in Ladakh. Expert guidance on local land estate practices, Leh and Kargil revenue records, and family asset split.",
+          "Draft a valid Will in Ladakh. Expert guidance on local land inheritance practices, Leh and Kargil revenue records, and family asset split.",
         isPartOf: {
           "@type": "WebSite",
           "@id": "https://www.willdrafting.in/#website",
@@ -189,7 +189,7 @@ export default function LadakhLocationPage() {
         "@id": `${canonicalUrl}#legalservice`,
         name: "WillDrafting Ladakh - Estate Planning & SRO Registration",
         description:
-          "Professional Will drafting, lawyer check, Leh & Kargil revenue land records compliance, LAHDC estate, and Section 31 doorstep.",
+          "Expert Will drafting, lawyer check, Leh & Kargil revenue land records compliance, LAHDC succession, and Section 31 doorstep.",
         url: canonicalUrl,
         image: imageUrl,
         email: "hello@willdrafting.in",
@@ -216,14 +216,14 @@ export default function LadakhLocationPage() {
           { "@type": "City", name: "Shey" },
           { "@type": "City", name: "Thiksey" },
         ],
-        priceRange: "₹1,990 - ₹9,990",
+        priceRange: "₹2,490 - ₹9,990",
         hasOfferCatalog: {
           "@type": "OfferCatalog",
           name: "Ladakh Will Drafting & Registration Services",
           itemListElement: [
             {
               "@type": "Offer",
-              price: "1990",
+              price: "2490",
               priceCurrency: "INR",
               itemOffered: {
                 "@type": "Service",
@@ -263,7 +263,7 @@ export default function LadakhLocationPage() {
             "@type": "HowToStep",
             position: 1,
             name: "Compile Asset Inventory and Successors",
-            text: "List your Ladakh assets including Leh and Kargil town plots, family farm terraces, hotels or homestays, and bank deposits. Designate heirs and an executor.",
+            text: "List your Ladakh properties including Leh and Kargil town plots, ancestral farm terraces, hotels or homestays, and bank deposits. Designate beneficiaries and an executor.",
           },
           {
             "@type": "HowToStep",
@@ -281,13 +281,13 @@ export default function LadakhLocationPage() {
             "@type": "HowToStep",
             position: 4,
             name: "Schedule Sub-Registrar Appointment",
-            text: "Coordinate your filing appointment with the local SRO or Tehsildar office in Leh, Kargil, Nubra, or Zanskar.",
+            text: "Coordinate your registration appointment with the jurisdictional SRO or Tehsildar office in Leh, Kargil, Nubra, or Zanskar.",
           },
           {
             "@type": "HowToStep",
             position: 5,
             name: "Complete Biometrics at Ladakh SRO",
-            text: "Visit the SRO office with both witnesses for identity check, photograph capture, and thumb impression to complete Book III filing.",
+            text: "Visit the SRO office with both witnesses for identity check, photo capture, and thumb impression to complete Book III registration.",
           },
         ],
       },

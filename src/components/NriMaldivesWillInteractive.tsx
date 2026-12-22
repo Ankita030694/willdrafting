@@ -154,7 +154,7 @@ export default function NriMaldivesWillInteractive() {
       "For ancestral homes and joint family land in Kerala, Tamil Nadu, or elsewhere in India, your Will must ring-fence your distinct share.";
     actionPoints = [
       "Collect land revenue papers, patta records, and mutation extracts",
-      "Confirm shares of Class-I legal heirs to prevent court partition fights",
+      "Confirm shares of Class-I legal heirs to prevent court partition disputes",
       "Sign the Will before two adult witnesses who are not heirs in the Will",
     ];
   }

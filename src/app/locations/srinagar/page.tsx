@@ -80,7 +80,7 @@ const SRINAGAR_FAQS = [
   },
   {
     q: "Is probate required for a Will in Srinagar under the Indian Succession Act?",
-    a: "No. Under Section 213 read with Section 57 of the Indian Succession Act, 1925, probate is compulsory only for properties or Wills executed within the historical presidency towns of Mumbai, Kolkata, and Chennai. Since Srinagar lies outside these presidency limits, probate is strictly non-compulsory. Beneficiaries can mutate real estate and claim bank deposits directly using a registered Will.",
+    a: "No. Probate is no longer mandatory anywhere in India. The Repealing and Amending Act, 2025 removed Section 213, the old rule for Mumbai, Kolkata, and Chennai. Probate is strictly non-compulsory. Beneficiaries can mutate real estate and claim bank deposits directly using a registered Will.",
   },
   {
     q: "How are apple orchards and agricultural lands in Srinagar transferred by Will?",
@@ -92,23 +92,23 @@ const SRINAGAR_FAQS = [
   },
   {
     q: "Does a registered Will help with Srinagar Municipal Corporation (SMC) mutation?",
-    a: "Yes. Srinagar Municipal Corporation requires verified documentary proof before updating ownership records on the municipal property tax assessment register. A registered Will provides conclusive proof of the deceased testator intentions, eliminating delays, multiple legal heir affidavits, or expensive civil court disputes.",
+    a: "Yes. Srinagar Municipal Corporation requires verified documentary proof before updating ownership records on the municipal property tax assessment register. A registered Will provides conclusive proof of the deceased testator intentions, ending delays, multiple legal heir affidavits, or expensive civil court disputes.",
   },
   {
     q: "How does succession work for Dal Lake houseboats and tourism hotels in Srinagar?",
-    a: "Houseboats on Dal Lake and Nigeen Lake operate under water surface permits and Kashmir Tourism Department registration certificates. A customized Will details the transmission of physical houseboat shares, hotel leasehold rights, and tourism operating licenses, preventing disruptive disputes among surviving business heirs.",
+    a: "Houseboats on Dal Lake and Nigeen Lake operate under water surface permits and Kashmir Tourism Department registration certificates. A custom Will details the transmission of physical houseboat shares, hotel leasehold rights, and tourism operating licenses, preventing disruptive disputes among surviving business heirs.",
   },
   {
-    q: "Can senior citizens in Srinagar register a Will from home under Section 31?",
-    a: "Yes. Under Section 31 of the Registration Act, 1908, senior citizens, bedridden testators, or persons with mobility issues can request a doorstep visit. An MBBS doctor issues a medical fitness certificate. The Srinagar Sub-Registrar visits your residence in Rajbagh, Hyderpora, or Sanat Nagar with portable biometric devices under a special commission.",
+    q: "Can seniors in Srinagar register a Will from home under Section 31?",
+    a: "Yes. Under Section 31 of the Registration Act, 1908, seniors, bedridden testators, or persons with mobility issues can request a doorstep visit. An MBBS doctor issues a medical fitness certificate. The Srinagar Sub-Registrar visits your home in Rajbagh, Hyderpora, or Sanat Nagar with portable biometric devices under a special commission.",
   },
   {
     q: "What is the official government fee to register a Will in Srinagar?",
-    a: "Testamentary Wills are completely exempt from commercial ad-valorem stamp duty across Jammu and Kashmir. At Srinagar Sub-Registrar offices, you only pay a nominal statutory registration fee plus standard computer scanning charges via the NGDRS portal. There are no percentage-based property market value charges.",
+    a: "Testamentary Wills are fully exempt from commercial ad-valorem stamp duty across Jammu and Kashmir. At Srinagar Sub-Registrar offices, you only pay a nominal statutory registration fee plus standard computer scanning charges via the NGDRS portal. There are no percentage-based property market value charges.",
   },
   {
     q: "Who can serve as valid attesting witnesses at Srinagar Sub-Registrar offices?",
-    a: "Any two adult individuals of sound mind holding valid Aadhaar cards or government photo IDs can act as witnesses. Under Section 67 of the Indian Succession Act, witnesses must not be beneficiaries receiving any asset or bequest under the Will. Family doctors, trusted neighbors, or colleagues are ideal choices.",
+    a: "Any two adult people of sound mind holding valid Aadhaar cards or government photo IDs can act as witnesses. Under Section 67 of the Indian Succession Act, witnesses must not be beneficiaries receiving any asset or bequest under the Will. Family doctors, trusted neighbors, or colleagues are ideal choices.",
   },
   {
     q: "How did the J&K Reorganisation Act 2019 affect Will drafting in Srinagar?",
@@ -141,7 +141,7 @@ export default function SrinagarLocationPage() {
         url: canonicalUrl,
         name: "Will Drafting in Srinagar: Online Will & Property Guide",
         description:
-          "Draft a valid Will in Srinagar. Guidance on NGDRS J&K filing, apple orchard and hotel estate, SMC name change, and Indian Succession.",
+          "Draft a valid Will in Srinagar. Guidance on NGDRS J&K registration, apple orchard and hotel succession, SMC mutation, and Indian Succession.",
         isPartOf: {
           "@type": "WebSite",
           "@id": "https://www.willdrafting.in/#website",
@@ -188,7 +188,7 @@ export default function SrinagarLocationPage() {
         "@id": `${canonicalUrl}#legalservice`,
         name: "WillDrafting Srinagar - Estate Planning & NGDRS Registration",
         description:
-          "Professional Will drafting, lawyer check, NGDRS J&K filing, and doorstep signing support across Srinagar, Rajbagh, Lal Chowk.",
+          "Expert Will drafting, lawyer check, NGDRS J&K registration, and doorstep signing support across Srinagar, Rajbagh, Lal Chowk.",
         url: canonicalUrl,
         image: imageUrl,
         email: "hello@willdrafting.in",
@@ -217,14 +217,14 @@ export default function SrinagarLocationPage() {
           { "@type": "City", name: "Bemina" },
           { "@type": "City", name: "Pantha Chowk" },
         ],
-        priceRange: "₹1,990 - ₹9,990",
+        priceRange: "₹2,490 - ₹9,990",
         hasOfferCatalog: {
           "@type": "OfferCatalog",
           name: "Srinagar Will Drafting & Registration Services",
           itemListElement: [
             {
               "@type": "Offer",
-              price: "1990",
+              price: "2490",
               priceCurrency: "INR",
               itemOffered: {
                 "@type": "Service",
@@ -264,7 +264,7 @@ export default function SrinagarLocationPage() {
             "@type": "HowToStep",
             position: 1,
             name: "Compile Asset Inventory and Successors",
-            text: "List your Srinagar real estate including SMC home houses, Dal Lake houseboats, shop hotels, apple orchards in Harwan or Nishat, and financial investments. Designate heirs and an executor.",
+            text: "List your Srinagar real estate including SMC houses, Dal Lake houseboats, commercial hotels, apple orchards in Harwan or Nishat, and financial investments. Designate beneficiaries and an executor.",
           },
           {
             "@type": "HowToStep",
@@ -282,13 +282,13 @@ export default function SrinagarLocationPage() {
             "@type": "HowToStep",
             position: 4,
             name: "Book NGDRS J&K Appointment Slot",
-            text: "Schedule your filing appointment on the NGDRS J&K portal (ngdrs.jk.gov.in) for your relevant Srinagar SRO and remit nominal fees via J&K GRAS.",
+            text: "Schedule your registration appointment on the NGDRS J&K portal (ngdrs.jk.gov.in) for your relevant Srinagar SRO and remit nominal fees via J&K GRAS.",
           },
           {
             "@type": "HowToStep",
             position: 5,
             name: "Complete Biometrics at Srinagar SRO",
-            text: "Visit the SRO office with both witnesses for verbal witness signing, photo capture, and biometric thumbprinting to complete Book III filing.",
+            text: "Visit the SRO office with both witnesses for verbal attestation, photo capture, and biometric thumbprinting to complete Book III registration.",
           },
         ],
       },

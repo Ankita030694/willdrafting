@@ -109,7 +109,7 @@ const GURGAON_DISTRICTS = [
 const INITIAL_CHECKLIST = [
   {
     id: "item-1",
-    label: "Original Will Paper (Plain A4 Paper)",
+    label: "Original Will Document (Plain A4 Paper)",
     detail: "Printed clearly on durable paper with explicit revocation clause and full asset schedule.",
     checked: true,
   },
@@ -122,7 +122,7 @@ const INITIAL_CHECKLIST = [
   {
     id: "item-3",
     label: "Two Independent Adult Witnesses",
-    detail: "Two witnesses aged 18+ with original Aadhaar cards who are not heirs in the Will.",
+    detail: "Two witnesses aged 18+ with original Aadhaar cards who are not beneficiaries in the Will.",
     checked: true,
   },
   {
@@ -139,7 +139,7 @@ const INITIAL_CHECKLIST = [
   },
   {
     id: "item-6",
-    label: "MBBS Doctor Fitness Paper",
+    label: "MBBS Doctor Fitness Certificate",
     detail: "Recommended for Will makers aged 60+ certifying sound mind, memory, and understanding.",
     checked: false,
   },
@@ -152,7 +152,7 @@ const INITIAL_CHECKLIST = [
   {
     id: "item-8",
     label: "Demat / Bank Asset Schedule",
-    detail: "Annexure detailing bank accounts, mutual funds, demat account folios, and shop assets.",
+    detail: "Annexure detailing bank accounts, mutual funds, demat account folios, and commercial assets.",
     checked: false,
   },
 ];
@@ -284,7 +284,7 @@ export default function GurgaonLocationClient({ faqs }: Props) {
                 </div>
                 <div className="flex items-center gap-2">
                   <Check className="w-4 h-4 text-emerald-400 shrink-0" />
-                  <span>HSVP Floor Name Change Ready</span>
+                  <span>HSVP Floor Mutation Ready</span>
                 </div>
               </div>
             </div>
@@ -342,7 +342,7 @@ export default function GurgaonLocationClient({ faqs }: Props) {
                 HSVP &amp; Floors
               </span>
               <span className="text-[9px] min-[390px]:text-[10px] sm:text-xs font-bold uppercase tracking-wider text-[#55636D] mt-1 leading-tight">
-                Direct Estate Name Change
+                Direct Estate Mutation
               </span>
             </div>
 
@@ -352,7 +352,7 @@ export default function GurgaonLocationClient({ faqs }: Props) {
                 Section 31
               </span>
               <span className="text-[9px] min-[390px]:text-[10px] sm:text-xs font-bold uppercase tracking-wider text-[#55636D] mt-1 leading-tight">
-                Doorstep SRO Filing
+                Doorstep SRO Registration
               </span>
             </div>
           </div>
@@ -485,16 +485,16 @@ export default function GurgaonLocationClient({ faqs }: Props) {
                 </div>
                 {/* H2 tag: 53 characters */}
                 <h2 className="text-xl md:text-2xl font-extrabold text-slate-900 tracking-tight leading-snug mb-6">
-                  Key Highlights: Will Making &amp; Filing in Gurgaon
+                  Key Highlights: Will Making &amp; Registration in Gurgaon
                 </h2>
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                   <div className="p-4 rounded-2xl bg-slate-50/70 border border-slate-100 space-y-1.5">
                     <div className="flex items-center gap-2 font-bold text-sm text-slate-900">
                       <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0" />
-                      <span>A Choice Filing</span>
+                      <span>Optional Registration</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Will filing is a choice in Haryana under Section 18(e) of the Filing Act, 1908. A handwritten or typed Will signed before two witnesses is legally binding.
+                      Will registration is optional in Haryana under Section 18(e) of the Registration Act, 1908. A handwritten or typed Will signed before two witnesses is legally binding.
                     </p>
                   </div>
 
@@ -504,7 +504,7 @@ export default function GurgaonLocationClient({ faqs }: Props) {
                       <span>Probate Exemption in Haryana</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Haryana is a non-presidency state. Under Punjab &amp; Haryana High Court rulings, getting court probate is not needed for Hindu, Sikh, Jain, or Buddhist Wills.
+                      Haryana is a non-presidency state. Under Punjab &amp; Haryana High Court rulings, getting court probate is not mandatory for Hindu, Sikh, Jain, or Buddhist Wills.
                     </p>
                   </div>
 
@@ -514,17 +514,17 @@ export default function GurgaonLocationClient({ faqs }: Props) {
                       <span>Zero Stamp Duty</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Wills attract ₹0 stamp duty in Haryana. At Tehsil offices, Will makers only pay a flat ₹100 filing fee plus nominal HALRIS computerization charges.
+                      Wills attract ₹0 stamp duty in Haryana. At Tehsil offices, Will makers only pay a flat ₹100 registration fee plus nominal HALRIS computerization charges.
                     </p>
                   </div>
 
                   <div className="p-4 rounded-2xl bg-slate-50/70 border border-slate-100 space-y-1.5">
                     <div className="flex items-center gap-2 font-bold text-sm text-slate-900">
                       <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0" />
-                      <span>Direct HSVP Floor Name Change</span>
+                      <span>Direct HSVP Floor Mutation</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      A filed Will expedites re-allotment of HSVP plots and independent builder floors before Estate Officers without cumbersome newspaper advertisements.
+                      A registered Will expedites re-allotment of HSVP plots and independent builder floors before Estate Officers without cumbersome newspaper advertisements.
                     </p>
                   </div>
                 </div>
@@ -543,13 +543,13 @@ export default function GurgaonLocationClient({ faqs }: Props) {
                   1. Will Drafting &amp; Legal Framework in Gurgaon NCR
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Estate estate across Gurgaon and Haryana is governed by the <strong>Indian Succession Act, 1925</strong>, the <strong>Filing Act, 1908</strong>, and the <strong>Haryana Apartment Ownership Act, 1983</strong>.
+                  Estate succession across Gurgaon and Haryana is governed by the <strong>Indian Succession Act, 1925</strong>, the <strong>Registration Act, 1908</strong>, and the <strong>Haryana Apartment Ownership Act, 1983</strong>.
                   Any competent adult possessing sound mental faculties can execute a Will to dispose of self-acquired plots, builder floors, demat shares, and bank balances.
                 </p>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Gurgaon presents specific asset ownership patterns.
-                  A single family might hold an HSVP home plot in Sector 14, an independent builder floor in Sector 57, a luxury condominium in DLF Phase 5, and shop office units near Cyber City.
-                  Without an clear Will, transfer of ownership often gets stalled before the HSVP Estate Office and local city bodies.
+                  Gurgaon presents specific property ownership patterns.
+                  A single family might hold an HSVP housing plot in Sector 14, an independent builder floor in Sector 57, a luxury condominium in DLF Phase 5, and commercial office units near Cyber City.
+                  Without a clear Will, transfer of ownership often gets stalled before the HSVP Estate Office and local municipal bodies.
                 </p>
               </div>
 
@@ -590,7 +590,7 @@ export default function GurgaonLocationClient({ faqs }: Props) {
                   </span>
                   <h3 className="font-bold text-sm text-slate-900">Independent Heirs</h3>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    Witnesses must not be heirs or spouses of heirs in the Will (Section 67).
+                    Witnesses must not be beneficiaries or spouses of beneficiaries in the Will (Section 67).
                   </p>
                 </div>
               </div>
@@ -605,15 +605,15 @@ export default function GurgaonLocationClient({ faqs }: Props) {
                 </div>
                 {/* H2 tag: 46 characters */}
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  2. Is Will Filing Needed in Gurugram?
+                  2. Is Will Registration Mandatory in Gurugram?
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Under Section 18(e) of the Filing Act, 1908, registering a Will is strictly <strong>a choice</strong>.
-                  An plain Will signed on plain white paper is legally valid in Indian courts if it fulfills legal signature and witness signing rules.
+                  Under Section 18(e) of the Registration Act, 1908, registering a Will is strictly <strong>optional</strong>.
+                  An unregistered Will signed on plain white paper is legally valid in Indian courts if it fulfills legal signature and attestation rules.
                 </p>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
                   However, in high-value real estate micro-markets like Gurgaon, registering your Will at the Tehsil office offers substantial legal protection.
-                  Compare filed Wills with plain papers below:
+                  Compare registered Wills with unregistered documents below:
                 </p>
               </div>
 
@@ -622,9 +622,9 @@ export default function GurgaonLocationClient({ faqs }: Props) {
                 <table className="w-full text-left border-collapse text-xs sm:text-sm">
                   <thead>
                     <tr className="bg-slate-100/80 border-b border-slate-200 text-slate-800">
-                      <th className="p-4 font-bold">Estate Parameter</th>
-                      <th className="p-4 font-bold text-rose-900 bg-rose-50/60">Filed Will (Tehsil SRO)</th>
-                      <th className="p-4 font-bold text-slate-800 bg-slate-50/60">Plain Will (Plain Paper)</th>
+                      <th className="p-4 font-bold">Succession Parameter</th>
+                      <th className="p-4 font-bold text-rose-900 bg-rose-50/60">Registered Will (Tehsil SRO)</th>
+                      <th className="p-4 font-bold text-slate-800 bg-slate-50/60">Unregistered Will (Plain Paper)</th>
                     </tr>
                   </thead>
                   <tbody className="divide-y divide-slate-100 text-slate-700">
@@ -641,16 +641,16 @@ export default function GurgaonLocationClient({ faqs }: Props) {
                     <tr>
                       <td className="p-4 font-semibold">HSVP Plot &amp; Floor Transfer</td>
                       <td className="p-4 bg-rose-50/20">Prompt re-allotment by Estate Officer using certified SRO copy</td>
-                      <td className="p-4 bg-slate-50/20">Requires sworn notes from all legal heirs, public ads, and indemnity bonds</td>
+                      <td className="p-4 bg-slate-50/20">Requires affidavits from all legal heirs, public ads, and indemnity bonds</td>
                     </tr>
                     <tr>
                       <td className="p-4 font-semibold">Presumption of Genuineness</td>
-                      <td className="p-4 bg-rose-50/20">Carries official proof presumption under Section 60 of the Act</td>
-                      <td className="p-4 bg-slate-50/20">Heir must independently prove sound mental health in court</td>
+                      <td className="p-4 bg-rose-50/20">Carries official legal presumption under Section 60 of the Act</td>
+                      <td className="p-4 bg-slate-50/20">Beneficiary must independently prove sound mental health in court</td>
                     </tr>
                     <tr>
                       <td className="p-4 font-semibold">Haryana Government Fee</td>
-                      <td className="p-4 bg-rose-50/20 font-bold text-[#C65378]">Nominal ₹100 filing fee</td>
+                      <td className="p-4 bg-rose-50/20 font-bold text-[#C65378]">Nominal ₹100 registration fee</td>
                       <td className="p-4 bg-slate-50/20 font-bold text-slate-700">₹0 government fee</td>
                     </tr>
                   </tbody>
@@ -667,48 +667,48 @@ export default function GurgaonLocationClient({ faqs }: Props) {
                 </div>
                 {/* H2 tag: 50 characters */}
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  3. HSVP Plot &amp; Builder Floor Estate in Gurgaon
+                  3. HSVP Plot &amp; Builder Floor Succession in Gurgaon
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Home plots developed by the <strong>Haryana Shehri Vikas Pradhikaran (HSVP)</strong> and independent builder floors constructed on them are subject to specialized transfer rules upon the owner&apos;s death.
-                  Haryana allows the filing of independent home floors with single conveyance deeds.
+                  Housing plots developed by the <strong>Haryana Shehri Vikas Pradhikaran (HSVP)</strong> and independent builder floors constructed on them are subject to specialized transfer rules upon the owner&apos;s death.
+                  Haryana allows the registration of independent home floors with individual conveyance deeds.
                 </p>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
                   Transferring an independent floor or HSVP plot after demise requires compliance with HSVP Estate Office guidelines (EO-I and EO-II Gurugram).
-                  Here is how estate differs with and without a filed Will:
+                  Here is how succession differs with and without a registered Will:
                 </p>
               </div>
 
               <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                 <div className="bg-white rounded-3xl border border-slate-200/90 p-6 shadow-xs space-y-3">
                   <span className="px-3 py-1 rounded-full bg-emerald-100 text-emerald-800 text-xs font-extrabold uppercase">
-                    With Filed Will: Direct Transfer
+                    With Registered Will: Direct Transfer
                   </span>
                   <h3 className="font-bold text-base text-slate-900">
                     Single-Window HSVP Re-Allotment
                   </h3>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                    The designated heir submits the certified copy of the filed Will from the SRO along with the original death paper. The Estate Officer sanctions transfer of the plot or floor without requiring non-objection papers (NOCs) from other family members.
+                    The designated beneficiary submits the certified copy of the registered Will from the SRO along with the original death certificate. The Estate Officer sanctions transfer of the plot or floor without requiring non-objection certificates (NOCs) from other family members.
                   </p>
                   <div className="pt-2 text-xs text-slate-500 flex items-center gap-1.5">
                     <Check className="w-3.5 h-3.5 text-emerald-600" />
-                    <span>Eliminates family fights over terrace and stilt car parking</span>
+                    <span>Eliminates family disputes over terrace and stilt car parking</span>
                   </div>
                 </div>
 
                 <div className="bg-white rounded-3xl border border-rose-200 p-6 shadow-xs space-y-3 bg-rose-50/30">
                   <span className="px-3 py-1 rounded-full bg-rose-100 text-[#C65378] text-xs font-extrabold uppercase">
-                    Without Filed Will: Lengthy Hurdles
+                    Without Registered Will: Lengthy Hurdles
                   </span>
                   <h3 className="font-bold text-base text-slate-900">
                     Complicated Without a Will Name Change
                   </h3>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                    In the absence of a filed Will, HSVP mandates public notices in two newspapers (English and Hindi) with a 30-day objection period, sworn notes from all surviving legal heirs, and high-value indemnity bonds before processing title name change.
+                    In the absence of a registered Will, HSVP mandates public notices in two newspapers (English and Hindi) with a 30-day objection period, affidavits from all surviving legal heirs, and high-value indemnity bonds before processing title mutation.
                   </p>
                   <div className="pt-2 text-xs text-slate-500 flex items-center gap-1.5">
                     <AlertTriangle className="w-3.5 h-3.5 text-[#C65378]" />
-                    <span>Any objection freezes asset transfer for years in civil court</span>
+                    <span>Any objection freezes property transfer for years in civil court</span>
                   </div>
                 </div>
               </div>
@@ -726,12 +726,12 @@ export default function GurgaonLocationClient({ faqs }: Props) {
                   4. Punjab &amp; Haryana HC Probate Rules in Gurgaon
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  A frequent question from Gurgaon asset owners is whether they must secure court probate before transferring estate assets.
+                  A frequent question from Gurgaon property owners is whether they must secure court probate before transferring estate assets.
                   In Haryana, the legal answer is <strong>no</strong>.
                 </p>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Under Section 213 read with Section 57(a) and 57(b) of the Indian Succession Act, 1925, probate is needed only if the Will is made within or involves assets in the historical presidency towns of Mumbai, Kolkata, or Chennai.
-                  Because Haryana was never a presidency town, this rule does not apply in Gurugram.
+                  Probate is no longer mandatory anywhere in India. The Repealing and Amending Act, 2025 removed Section 213, the old rule for Mumbai, Kolkata, and Chennai.
+                  The old probate rule never applied here, and Parliament removed it for all cities in December 2025.
                 </p>
               </div>
 
@@ -744,11 +744,11 @@ export default function GurgaonLocationClient({ faqs }: Props) {
                     Punjab &amp; Haryana High Court Rulings
                   </h3>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                    In landmark decisions including <em>Ram Chand v. Raghbir Singh</em> and <em>Kanta v. State of Haryana</em>, the Hon&apos;ble High Court affirmed that an executor or heir of a Hindu, Sikh, Jain, or Buddhist Will in Haryana does not need probate to assert asset rights.
+                    In landmark decisions including <em>Ram Chand v. Raghbir Singh</em> and <em>Kanta v. State of Haryana</em>, the Hon&apos;ble High Court affirmed that an executor or beneficiary of a Hindu, Sikh, Jain, or Buddhist Will in Haryana does not need probate to assert property rights.
                   </p>
                   <div className="pt-2 text-xs text-slate-500 flex items-center gap-1.5">
                     <Check className="w-3.5 h-3.5 text-emerald-600" />
-                    <span>Direct name change with HSVP, MCG, GMDA, and private developers</span>
+                    <span>Direct mutation with HSVP, MCG, GMDA, and private developers</span>
                   </div>
                 </div>
 
@@ -760,7 +760,7 @@ export default function GurgaonLocationClient({ faqs }: Props) {
                     High-Fight Estate Scenarios
                   </h3>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                    Filing a probate petition before the District Judge at Gurugram District Court Complex is recommended when estranged family members fight the Will, or when multi-crore family holdings face split claims.
+                    Filing a probate petition before the District Judge at Gurugram District Court Complex is recommended when estranged family members challenge the Will, or when multi-crore ancestral holdings face partition claims.
                   </p>
                   <div className="pt-2 text-xs text-slate-500 flex items-center gap-1.5">
                     <AlertTriangle className="w-3.5 h-3.5 text-amber-600" />
@@ -782,8 +782,8 @@ export default function GurgaonLocationClient({ faqs }: Props) {
                   5. Gurugram SRO Directory: SRO Tehsils
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Gurugram district is divided into designated Tehsil and Sub-Tehsil filing areas.
-                  Under Section 32 of the Filing Act, your Will can be filed at the Tehsil where the Will maker resides, or where any part of the real estate is situated.
+                  Gurugram district is divided into designated Tehsil and Sub-Tehsil registration jurisdictions.
+                  Under Section 32 of the Registration Act, your Will can be registered at the Tehsil where the Will maker resides, or where any part of the real estate is situated.
                 </p>
               </div>
 
@@ -855,7 +855,7 @@ export default function GurgaonLocationClient({ faqs }: Props) {
                       <p className="text-slate-600">{activeDistrictData.timings}</p>
                     </div>
                     <div className="md:col-span-2 space-y-1">
-                      <span className="font-bold text-slate-900 block">Area Localities Covered:</span>
+                      <span className="font-bold text-slate-900 block">Jurisdiction Localities Covered:</span>
                       <p className="text-slate-600 leading-relaxed">{activeDistrictData.areas}</p>
                     </div>
                   </div>
@@ -888,7 +888,7 @@ export default function GurgaonLocationClient({ faqs }: Props) {
                   6. Area-Wise Will Drafting Services Across Gurgaon NCR
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Looking for legally checked <strong>Will drafting services in DLF Phase 1-5, Golf Course Road, Sohna Road, or New Gurgaon</strong>? Assets across Gurgaon encompass freehold plots in HSVP sectors, gated condominium towers, independent builder floors, and luxury farmhouses.
+                  Looking for legally checked <strong>Will drafting services in DLF Phase 1-5, Golf Course Road, Sohna Road, or New Gurgaon</strong>? Properties across Gurgaon encompass freehold plots in HSVP sectors, gated condominium towers, independent builder floors, and luxury farmhouses.
                   Our senior lawyers provide legally vetted drafting, Jamabandi e-token scheduling, and SRO accompaniment across all key micro-markets:
                 </p>
               </div>
@@ -919,13 +919,13 @@ export default function GurgaonLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Looking for professional <strong>Will drafting services in DLF Phase 1, 2, 4, 5 &amp; Golf Course</strong>? Encompassing luxury condominiums, independent kothis, and premium builder floors. Wills in this corridor require full clauses covering undivided land share, allocated basement/stilt parking slots, club memberships, and overseas NRI heirs.
+                      Looking for professional <strong>Will drafting services in DLF Phase 1, 2, 4, 5 &amp; Golf Course</strong>? Encompassing luxury condominiums, independent kothis, and premium builder floors. Wills in this corridor require full clauses covering undivided land share, allocated basement/stilt parking slots, club memberships, and overseas NRI beneficiaries.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
                       <div className="flex items-center gap-2 font-bold text-slate-900">
                         <Building className="w-3.5 h-3.5 text-[#C65378]" />
-                        <span>SRO Area: Sub-Tehsil Wazirabad (Sector 56)</span>
+                        <span>SRO Jurisdiction: Sub-Tehsil Wazirabad (Sector 56)</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
                         Jamabandi e-token slot booking, lawyer accompaniment at Wazirabad Tehsil, and Section 31 home visits for elderly residents.
@@ -972,7 +972,7 @@ export default function GurgaonLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Get specialized <strong>Will drafting services for HSVP Plots &amp; Builder Floors</strong>. Covering urban HSVP home plots and newly constructed independent floors. Our estate lawyers draft precise bequests detailing floor boundaries, terrace/roof access rights, and common stairwell usage to enable direct re-allotment before the HSVP Estate Officer.
+                      Get specialized <strong>Will drafting services for HSVP Plots &amp; Builder Floors</strong>. Covering urban HSVP housing plots and newly constructed independent floors. Our estate lawyers draft precise bequests detailing floor boundaries, terrace/roof access rights, and common stairwell usage to enable direct re-allotment before the HSVP Estate Officer.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -981,7 +981,7 @@ export default function GurgaonLocationClient({ faqs }: Props) {
                         <span>SRO Hubs: Civil Lines Tehsil &amp; Sector 56 Wazirabad</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        HSVP Estate Officer (EO-I &amp; EO-II) transfer guidance, name change paperwork, and Jamabandi e-filing.
+                        HSVP Estate Officer (EO-I &amp; EO-II) transfer guidance, mutation paperwork, and Jamabandi e-filing.
                       </p>
                     </div>
                   </div>
@@ -1025,16 +1025,16 @@ export default function GurgaonLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Opt for premier <strong>Will drafting services on Sohna Road &amp; Ext Road</strong>. Home to established gated villa enclaves and modern high-rise condominiums. Our Will formats make sure full compliance with the Haryana Apartment Ownership Act, clarifying condominium estate, society transfer steps, and mutual fund/demat portfolios.
+                      Opt for premier <strong>Will drafting services on Sohna Road &amp; Ext Road</strong>. Home to established gated villa enclaves and modern high-rise condominiums. Our Will formats ensure full compliance with the Haryana Apartment Ownership Act, clarifying condominium succession, society transfer processes, and mutual fund/demat portfolios.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
                       <div className="flex items-center gap-2 font-bold text-slate-900">
                         <Building className="w-3.5 h-3.5 text-[#C65378]" />
-                        <span>SRO Area: Sub-Tehsil Badshahpur (Sector 66)</span>
+                        <span>SRO Jurisdiction: Sub-Tehsil Badshahpur (Sector 66)</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Badshahpur SRO lawyer help, Jamabandi token scheduling, and senior citizen doorstep witness signing.
+                        Badshahpur SRO lawyer help, Jamabandi token scheduling, and senior citizen doorstep attestation.
                       </p>
                     </div>
                   </div>
@@ -1078,7 +1078,7 @@ export default function GurgaonLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Secure expert <strong>Will drafting services in New Gurgaon &amp; Dwarka Expressway</strong>. Features newly occupied high-rises and ongoing projects. Where developer sub-lease registry is pending, our Will drafts bequeath contractual rights under Builder-Buyer Agreements (BBAs), making sure smooth estate before DTCP Haryana and builders.
+                      Secure expert <strong>Will drafting services in New Gurgaon &amp; Dwarka Expressway</strong>. Features newly occupied high-rises and ongoing projects. Where developer sub-lease registry is pending, our Will drafts bequeath contractual rights under Builder-Buyer Agreements (BBAs), ensuring smooth succession before DTCP Haryana and builders.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1087,7 +1087,7 @@ export default function GurgaonLocationClient({ faqs }: Props) {
                         <span>SRO Hubs: Tehsil Manesar &amp; Sub-Tehsil Kadipur</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Jamabandi token generation, BBA contractual clause drafting, and filing signing at Manesar Tehsil.
+                        Jamabandi token generation, BBA contractual clause drafting, and registration signing at Manesar Tehsil.
                       </p>
                     </div>
                   </div>
@@ -1117,11 +1117,11 @@ export default function GurgaonLocationClient({ faqs }: Props) {
                 </div>
                 {/* H2 tag: 46 characters */}
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  7. Step-by-Step Will Filing on Jamabandi
+                  7. Step-by-Step Will Registration on Jamabandi
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Registering a Will in Gurugram follows the Haryana land revenue computerized filing protocol (HALRIS).
-                  Here is the 5-step filing process:
+                  Registering a Will in Gurugram follows the Haryana land revenue computerized registration protocol (HALRIS).
+                  Here is the 5-step registration process:
                 </p>
               </div>
 
@@ -1146,10 +1146,10 @@ export default function GurgaonLocationClient({ faqs }: Props) {
                       2
                     </span>
                     <h3 className="font-bold text-sm text-slate-900">
-                      Doctor Paper
+                      Doctor Certificate
                     </h3>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Procure an MBBS medical paper for Will makers aged 60+ confirming sound mental capacity.
+                      Procure an MBBS medical certificate for Will makers aged 60+ confirming sound mental capacity.
                     </p>
                   </div>
                 </div>
@@ -1188,10 +1188,10 @@ export default function GurgaonLocationClient({ faqs }: Props) {
                       5
                     </span>
                     <h3 className="font-bold text-sm text-slate-900">
-                      Book III Filed
+                      Book III Registered
                     </h3>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      HALRIS biometric photos and thumbprints recorded. Filed paper returned within 24 to 48 hours.
+                      HALRIS biometric photos and thumbprints recorded. Registered document returned within 24 to 48 hours.
                     </p>
                   </div>
                 </div>
@@ -1207,23 +1207,23 @@ export default function GurgaonLocationClient({ faqs }: Props) {
                 </div>
                 {/* H2 tag: 49 characters */}
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  8. Section 31 Doorstep SRO Filing in Gurgaon
+                  8. Section 31 Doorstep SRO Registration in Gurgaon
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
                   Many senior citizens in Gurgaon find it physically demanding to climb stairs or navigate crowded corridors at Tehsil offices.
-                  Under <strong>Section 31 of the Filing Act, 1908</strong>, the SRO possesses legal office to visit a person&apos;s home, hospital room, or nursing care facility to register a Will.
+                  Under <strong>Section 31 of the Registration Act, 1908</strong>, the SRO possesses legal authority to visit a person&apos;s home, hospital room, or nursing care facility to register a Will.
                 </p>
               </div>
 
               <div className="bg-white rounded-3xl border border-slate-200/90 p-6 md:p-8 shadow-xs space-y-4">
                 <h3 className="font-bold text-base text-slate-900">
-                  How Doorstep Will Filing Operates in Gurugram NCR:
+                  How Doorstep Will Registration Operates in Gurugram NCR:
                 </h3>
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs sm:text-sm text-slate-700">
                   <div className="flex items-start gap-3 p-4 rounded-2xl bg-slate-50 border border-slate-100">
                     <CheckCircle2 className="w-5 h-5 text-emerald-600 shrink-0 mt-0.5" />
                     <div>
-                      <strong className="text-slate-900 block">Doctor Inability Paper</strong>
+                      <strong className="text-slate-900 block">Doctor Inability Certificate</strong>
                       <span className="text-slate-600">An MBBS practitioner certifies that the senior citizen is bedridden or medically advised against travel.</span>
                     </div>
                   </div>
@@ -1264,10 +1264,10 @@ export default function GurgaonLocationClient({ faqs }: Props) {
                 </div>
                 {/* H2 tag: 48 characters */}
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  9. Papers Checklist for Gurugram SRO
+                  9. Documents Checklist for Gurugram SRO
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Prepare your papers before visiting the Tehsil office.
+                  Prepare your documents before visiting the Tehsil office.
                   You have completed <strong>{checkedCount} of {checklist.length}</strong> items:
                 </p>
               </div>
@@ -1316,10 +1316,10 @@ export default function GurgaonLocationClient({ faqs }: Props) {
                 </div>
                 {/* H2 tag: 46 characters */}
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  10. Gurgaon Asset Types: HSVP, DLF &amp; Condos
+                  10. Gurgaon Property Types: HSVP, DLF &amp; Condos
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Estate steps in Gurgaon vary depending on asset title structure and governing development offices:
+                  Succession processes in Gurgaon vary depending on property title structure and governing development authorities:
                 </p>
               </div>
 
@@ -1332,7 +1332,7 @@ export default function GurgaonLocationClient({ faqs }: Props) {
                     HSVP Home Sectors
                   </h3>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                    Sectors 14, 15, 23, 46, and 57. A filed Will allows the Estate Officer to sanction re-allotment and ownership transfer without demanding newspaper advertisements or civil court estate papers.
+                    Sectors 14, 15, 23, 46, and 57. A registered Will allows the Estate Officer to sanction re-allotment and ownership transfer without demanding newspaper advertisements or civil court succession certificates.
                   </p>
                 </div>
 
@@ -1344,7 +1344,7 @@ export default function GurgaonLocationClient({ faqs }: Props) {
                     Stilt+4 Builder Floors
                   </h3>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                    Wills must clearly define undivided impartible rights in land, exclusive roof/terrace rights, and earmarked stilt parking bays to avert multi-floor fights between occupants.
+                    Wills must clearly define undivided impartible rights in land, exclusive roof/terrace rights, and earmarked stilt parking bays to avert multi-floor disputes between occupants.
                   </p>
                 </div>
 
@@ -1374,7 +1374,7 @@ export default function GurgaonLocationClient({ faqs }: Props) {
                   11. Official Haryana Government Fees &amp; Charges
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Unlike asset conveyance deeds that incur 5% to 7% stamp duty, Wills are 100% exempt from stamp duty across Haryana under the Indian Stamp Act, 1899.
+                  Unlike property conveyance deeds that incur 5% to 7% stamp duty, Wills are 100% exempt from stamp duty across Haryana under the Indian Stamp Act, 1899.
                   Government charges at Gurgaon Tehsil offices are strictly nominal:
                 </p>
               </div>
@@ -1395,9 +1395,9 @@ export default function GurgaonLocationClient({ faqs }: Props) {
                       <td className="p-4">Government of Haryana</td>
                     </tr>
                     <tr>
-                      <td className="p-4 font-semibold">Tehsil Filing Fee</td>
+                      <td className="p-4 font-semibold">Tehsil Registration Fee</td>
                       <td className="p-4 font-bold text-[#C65378]">₹100 (Flat Fee)</td>
-                      <td className="p-4">Haryana Revenue Office / Jamabandi</td>
+                      <td className="p-4">Haryana Revenue Department / Jamabandi</td>
                     </tr>
                     <tr>
                       <td className="p-4 font-semibold">HALRIS Scanning &amp; Token Fee</td>
@@ -1441,10 +1441,10 @@ export default function GurgaonLocationClient({ faqs }: Props) {
                       Online Will Drafting
                     </h3>
                     <div className="text-3xl font-black text-slate-900">
-                      ₹1,990
+                      ₹2,490
                     </div>
                     <p className="text-xs text-slate-600">
-                      Ideal for simple estates with bank accounts, mutual funds, and home asset.
+                      Ideal for simple estates with bank accounts, mutual funds, and home property.
                     </p>
                     <ul className="space-y-2.5 text-xs text-slate-700 pt-3 border-t border-slate-100">
                       <li className="flex items-center gap-2">
@@ -1480,7 +1480,7 @@ export default function GurgaonLocationClient({ faqs }: Props) {
                       Full
                     </span>
                     <h3 className="font-extrabold text-xl text-slate-900">
-                      Lawyer Talk
+                      Lawyer Consultation
                     </h3>
                     <div className="text-3xl font-black text-slate-900">
                       ₹4,990
@@ -1522,13 +1522,13 @@ export default function GurgaonLocationClient({ faqs }: Props) {
                       Doorstep SRO
                     </span>
                     <h3 className="font-extrabold text-xl text-slate-900">
-                      Complete SRO Filing
+                      Complete SRO Registration
                     </h3>
                     <div className="text-3xl font-black text-slate-900">
                       ₹9,990
                     </div>
                     <p className="text-xs text-slate-600">
-                      End-to-end filing help at Gurugram, Wazirabad, Badshahpur, or Manesar Tehsils.
+                      End-to-end registration help at Gurugram, Wazirabad, Badshahpur, or Manesar Tehsils.
                     </p>
                     <ul className="space-y-2.5 text-xs text-slate-700 pt-3 border-t border-slate-100">
                       <li className="flex items-center gap-2">
@@ -1545,7 +1545,7 @@ export default function GurgaonLocationClient({ faqs }: Props) {
                       </li>
                       <li className="flex items-center gap-2">
                         <Check className="w-4 h-4 text-emerald-600 shrink-0" />
-                        <span>Collection of filed Book III deed</span>
+                        <span>Collection of registered Book III deed</span>
                       </li>
                     </ul>
                   </div>
@@ -1627,16 +1627,16 @@ export default function GurgaonLocationClient({ faqs }: Props) {
                     Indian Succession Act 1925
                   </span>
                   <p className="text-xs text-slate-600">
-                    Sections 59, 62, 63, and Section 213 (Probate Exemption in Non-Presidency States).
+                    Sections 59, 62, and 63. Section 213, the old probate rule, was removed in December 2025.
                   </p>
                 </div>
 
                 <div className="bg-white rounded-2xl border border-slate-200/80 p-5 space-y-1.5 shadow-xs">
                   <span className="font-bold text-xs text-slate-900 block">
-                    Filing Act 1908
+                    Registration Act 1908
                   </span>
                   <p className="text-xs text-slate-600">
-                    Section 18(e) (A Choice Filing) and Section 31 (Doorstep Commission).
+                    Section 18(e) (Optional Registration) and Section 31 (Doorstep Commission).
                   </p>
                 </div>
 
@@ -1645,7 +1645,7 @@ export default function GurgaonLocationClient({ faqs }: Props) {
                     Jamabandi Haryana Portal
                   </span>
                   <p className="text-xs text-slate-600">
-                    Official Revenue Office portal: <code>jamabandi.nic.in</code> (HALRIS).
+                    Official Revenue Department portal: <code>jamabandi.nic.in</code> (HALRIS).
                   </p>
                 </div>
 
@@ -1663,10 +1663,10 @@ export default function GurgaonLocationClient({ faqs }: Props) {
             {/* BOTTOM CONVERSION CTA BANNER */}
             <section className="rounded-3xl bg-gradient-to-br from-[#172228] to-[#212F35] text-white p-8 sm:p-12 text-center space-y-5 shadow-xl">
               <h3 className="text-2xl sm:text-3xl md:text-4xl font-extrabold text-white">
-                Protect Your Gurgaon Assets &amp; Family Today
+                Protect Your Gurgaon Properties &amp; Family Today
               </h3>
               <p className="text-sm sm:text-base text-slate-200 max-w-2xl mx-auto leading-relaxed">
-                Do not leave your HSVP plots, builder floors, or condominiums to lengthy court fights.
+                Do not leave your HSVP plots, builder floors, or condominiums to lengthy court disputes.
                 Draft a legally binding Will in minutes or consult our senior estate lawyers.
               </p>
               <div className="pt-3 flex flex-col sm:flex-row items-center justify-center gap-4">
@@ -1681,7 +1681,7 @@ export default function GurgaonLocationClient({ faqs }: Props) {
                   href="/contact"
                   className="w-full sm:w-auto px-6 py-3.5 rounded-full bg-white/10 text-white font-bold text-sm sm:text-base hover:bg-white/20 transition-all border border-white/20"
                 >
-                  Book Lawyer Talk
+                  Book Lawyer Consultation
                 </a>
               </div>
             </section>
@@ -1727,7 +1727,7 @@ export default function GurgaonLocationClient({ faqs }: Props) {
           >
             <div className="flex items-center justify-between pb-3 border-b border-slate-200">
               <span className="font-bold text-sm text-slate-900">
-                Visual Blueprint: Gurgaon NCR Will Drafting &amp; Filing Architecture
+                Visual Blueprint: Gurgaon NCR Will Drafting &amp; Registration Architecture
               </span>
               <button
                 onClick={() => setShowHighResModal(false)}

@@ -45,7 +45,7 @@ const TOC_ITEMS = [
   { id: "article-11-slabs", label: "3. Article 11 Slabs: Probate & LOA Fees" },
   { id: "article-12-slabs", label: "4. Article 12 Rates: Succession Certificate" },
   { id: "jurisdiction-rules", label: "5. District Court vs High Court Jurisdiction" },
-  { id: "probate-optional-delhi", label: "6. Is Probate Mandatory in Delhi? (Sec 213)" },
+  { id: "probate-optional-delhi", label: "6. Is Probate Mandatory in Delhi?" },
   { id: "valuation-timing", label: "7. SDM Valuation & When to Pay Court Fees" },
   { id: "comparison-table", label: "8. Legal Comparison: Probate vs Succession" },
   { id: "step-by-step-sop", label: "9. Step-by-Step Delhi Court Filing Process" },
@@ -71,7 +71,7 @@ const FAQS = [
   },
   {
     q: "Is probate of a Will legally mandatory in Delhi?",
-    a: "No. Under Sections 57 and 213 of the Indian Succession Act, 1925, probate is not mandatory in Delhi for Wills made by Hindus, Sikhs, Jains, or Buddhists for Delhi properties. The Supreme Court in Kanta Yadav v. Om Prakash Yadav confirmed this rule. However, heirs often seek probate voluntarily if a bank, society, or buyer asks for court proof.",
+    a: "No. Probate is not mandatory in Delhi. The Supreme Court in Kanta Yadav v. Om Prakash Yadav confirmed this. Since December 2025, probate is optional across India. However, heirs often seek probate voluntarily if a bank, society, or buyer asks for court proof.",
   },
   {
     q: "When do I have to pay the 4% probate court fee in Delhi?",
@@ -306,8 +306,8 @@ export default function DelhiProbateSuccessionFeeClient() {
   const probateMandatoryStatus =
     petitionType === "probate"
       ? willLocationRule === "metro_asset"
-        ? "Mandatory Under Section 213 ISA (Property/Will Linked to Mumbai, Kolkata, or Chennai)"
-        : "Optional in Delhi Under Section 213 & Kanta Yadav Ruling (Unless Demanded by Bank/Buyer)"
+        ? "Optional Since December 2025 (Ask a Lawyer if the Death Was Before 20 December 2025)"
+        : "Optional in Delhi (Unless Demanded by Bank/Buyer)"
       : petitionType === "letters_of_administration"
       ? "Required When Deceased Left No Will or No Named Executor (Sec 278 ISA)"
       : "Required by Banks/Depositories When Movable Assets Have No Nominee or High Value";
@@ -525,9 +525,7 @@ export default function DelhiProbateSuccessionFeeClient() {
                 <li className="flex items-start gap-2">
                   <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
                   <span>
-                    <strong>Probate Is Optional in Delhi:</strong> Under Sections 57 and 213 of the
-                    Indian Succession Act, Hindus, Sikhs, Jains, and Buddhists do not need probate
-                    for Delhi properties unless a Will is challenged or an agency insists on it.
+                    <strong>Probate Is Optional in Delhi:</strong> Heirs do not need probate for Delhi properties unless a Will is challenged or an agency insists on it.
                   </span>
                 </li>
               </ul>
@@ -952,7 +950,7 @@ export default function DelhiProbateSuccessionFeeClient() {
                         <strong>Uncapped Delhi Alert:</strong> Because Delhi has no Rs 75,000 cap
                         like Mumbai, your court fee is {formatINR(excessOverCap)} higher than
                         Maharashtra&rsquo;s cap. Verify first whether mutation or society transfer
-                        can proceed without probate under Section 213.
+                        can proceed without probate.
                       </div>
                     )}
                     {petitionType === "succession_extension" && (
@@ -1174,7 +1172,7 @@ export default function DelhiProbateSuccessionFeeClient() {
             <section id="probate-optional-delhi" className="scroll-target scroll-mt-28 space-y-4">
               <div className="flex items-center gap-2 text-xs font-black uppercase tracking-wider text-[#C65378]">
                 <Scale className="w-4 h-4" />
-                <span>SECTIONS 57 &amp; 213 INDIAN SUCCESSION ACT</span>
+                <span>INDIAN SUCCESSION ACT, 1925</span>
               </div>
               <h3 className="text-xl sm:text-2xl md:text-3xl font-extrabold text-slate-900 tracking-tight">
                 6. Is Probate Mandatory in Delhi? Supreme Court Law
@@ -1182,9 +1180,7 @@ export default function DelhiProbateSuccessionFeeClient() {
               <div className="space-y-3 text-slate-700 leading-relaxed text-sm md:text-base">
                 <p>
                   Before paying a 4% uncapped court fee in Delhi, check whether you legally need
-                  probate at all. Under Section 213 read with Section 57 of the Indian Succession
-                  Act, 1925, mandatory probate applies only to Wills made in or covering immovable
-                  property in Mumbai, Kolkata, or Chennai.
+                  probate at all. Probate was compulsory only for most Wills in Mumbai, Kolkata, and Chennai. The Repealing and Amending Act, 2025 ended that rule in December 2025.
                 </p>
                 <div className="p-4 sm:p-5 rounded-2xl bg-white border border-slate-200 shadow-2xs space-y-2">
                   <div className="font-extrabold text-slate-900 text-sm flex items-center gap-2">
@@ -1311,7 +1307,7 @@ export default function DelhiProbateSuccessionFeeClient() {
                     </tr>
                     <tr className="hover:bg-slate-50/60">
                       <td className="p-3.5 font-bold text-slate-900">Mandatory in Delhi?</td>
-                      <td className="p-3.5">No for Hindus/Sikhs/Jains (Sec 213)</td>
+                      <td className="p-3.5">No (A Choice)</td>
                       <td className="p-3.5">Needed if title/mutation is blocked</td>
                       <td className="p-3.5">Needed when bank/shares lack nominee</td>
                     </tr>

@@ -4,6 +4,15 @@ import React, { useState } from "react";
 import { track } from "@vercel/analytics";
 import LeadNextStepModal, { type LeadDetails } from "@/components/LeadNextStepModal";
 import { WHATSAPP_CONSENT_TEXT } from "@/lib/whatsapp/consent";
+import DialCodeSelect from "@/components/ui/DialCodeSelect";
+import {
+  HOME_COUNTRY,
+  OUTSIDE_INDIA,
+  isLocalNumberComplete,
+  leadState,
+  maxLocalDigits,
+  toContactPhone,
+} from "@/lib/dialCodes";
 
 const INDIAN_STATES = [
   "Andhra Pradesh", "Arunachal Pradesh", "Assam", "Bihar", "Chhattisgarh",
@@ -31,6 +40,8 @@ export default function IntakeForm({ onSuccess, compact = false, source = "intak
   const [loading, setLoading] = useState(false);
   const [errorMessage, setErrorMessage] = useState("");
 
+  const [country, setCountry] = useState(HOME_COUNTRY);
+
   // Form State
   const [formData, setFormData] = useState({
     fullName: "",
@@ -45,16 +56,33 @@ export default function IntakeForm({ onSuccess, compact = false, source = "intak
     setFormData({ ...formData, [e.target.name]: e.target.value });
   };
 
+  // Visitors abroad have no Indian state to pick, so fill that in for them
+  const handleCountryChange = (next: string) => {
+    setCountry(next);
+    setFormData((prev) => ({
+      ...prev,
+      phone: prev.phone.slice(0, maxLocalDigits(next)),
+      state:
+        next !== HOME_COUNTRY ? OUTSIDE_INDIA : prev.state === OUTSIDE_INDIA ? "Delhi" : prev.state,
+    }));
+    setErrorMessage("");
+  };
+
   // Submit Basic Details directly to MongoDB leads collection
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     setErrorMessage("");
 
-    const cleanPhone = formData.phone.replace(/\D/g, "");
-    if (cleanPhone.length !== 10) {
-      setErrorMessage("Please enter a valid 10-digit mobile number.");
+    if (!isLocalNumberComplete(country, formData.phone)) {
+      setErrorMessage(
+        country === HOME_COUNTRY
+          ? "Please enter a valid 10-digit mobile number, or change +91 to your country code."
+          : "Please enter your full mobile number without the country code."
+      );
       return;
     }
+    const phone = toContactPhone(country, formData.phone);
+    const state = leadState(formData.state, country);
 
     setLoading(true);
     try {
@@ -65,9 +93,9 @@ export default function IntakeForm({ onSuccess, compact = false, source = "intak
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
           fullName: formData.fullName.trim(),
-          phone: cleanPhone,
+          phone,
           email: formData.email.trim(),
-          state: formData.state,
+          state,
           source,
           landingPage,
           marketingConsent: whatsappConsent,
@@ -79,7 +107,7 @@ export default function IntakeForm({ onSuccess, compact = false, source = "intak
           track("lead_captured", {
             source,
             page: landingPage || "/",
-            state: formData.state,
+            state,
           });
         } catch {
           // ignore analytics error
@@ -87,7 +115,7 @@ export default function IntakeForm({ onSuccess, compact = false, source = "intak
         const lead = {
           name: formData.fullName.trim(),
           email: formData.email.trim(),
-          phone: cleanPhone,
+          phone,
         };
         if (onSuccess) onSuccess(lead);
         else setSavedLead(lead);
@@ -145,14 +173,14 @@ export default function IntakeForm({ onSuccess, compact = false, source = "intak
             />
           </div>
 
-          {/* WhatsApp Mobile with +91 */}
+          {/* WhatsApp Mobile with country code */}
           <div>
             <label className="form-label" htmlFor="intakePhone" style={{ fontSize: "0.82rem", marginBottom: "0.3rem" }}>
               WhatsApp Mobile Number *
             </label>
             <div className="phone-input-group" style={{ minHeight: "44px" }}>
               <div className="phone-prefix">
-                <svg
+                {country === HOME_COUNTRY && <svg
                   width="20"
                   height="14"
                   viewBox="0 0 24 16"
@@ -165,8 +193,8 @@ export default function IntakeForm({ onSuccess, compact = false, source = "intak
                   <rect y="10.667" width="24" height="5.333" fill="#138808" />
                   <circle cx="12" cy="8" r="2.2" stroke="#000080" strokeWidth="0.8" fill="none" />
                   <circle cx="12" cy="8" r="0.6" fill="#000080" />
-                </svg>
-                <span style={{ fontSize: "0.92rem" }}>+91</span>
+                </svg>}
+                <DialCodeSelect id="intakePhoneCountry" value={country} onChange={handleCountryChange} />
               </div>
               <span className="phone-divider" />
               <input
@@ -176,19 +204,20 @@ export default function IntakeForm({ onSuccess, compact = false, source = "intak
                 inputMode="numeric"
                 pattern="[0-9]*"
                 required
-                maxLength={10}
-                placeholder="Enter 10-digit number"
+                autoComplete="tel-national"
+                maxLength={maxLocalDigits(country)}
+                placeholder={country === HOME_COUNTRY ? "Enter 10-digit number" : "Enter your number"}
                 value={formData.phone}
                 onChange={(e) => {
-                  const val = e.target.value.replace(/\D/g, "").slice(0, 10);
+                  const val = e.target.value.replace(/\D/g, "").slice(0, maxLocalDigits(country));
                   setFormData({ ...formData, phone: val });
-                  if (errorMessage && val.length === 10) setErrorMessage("");
+                  if (errorMessage && isLocalNumberComplete(country, val)) setErrorMessage("");
                 }}
                 className="phone-input-field intake-input"
                 style={{ fontSize: "0.92rem" }}
               />
             </div>
-            {formData.phone && formData.phone.length > 0 && formData.phone.length < 10 && (
+            {country === HOME_COUNTRY && formData.phone.length > 0 && formData.phone.length < 10 && (
               <span style={{ fontSize: "0.75rem", color: "#DC2626", marginTop: "0.25rem", display: "block" }}>
                 Mobile number must contain exactly 10 digits.
               </span>
@@ -241,6 +270,7 @@ export default function IntakeForm({ onSuccess, compact = false, source = "intak
               className="form-input intake-input"
               style={{ fontSize: "0.92rem", padding: "0.7rem 0.85rem", cursor: "pointer", minHeight: "44px" }}
             >
+              <option value={OUTSIDE_INDIA}>{OUTSIDE_INDIA} (NRI / OCI)</option>
               {INDIAN_STATES.map((st) => (
                 <option key={st} value={st}>
                   {st}

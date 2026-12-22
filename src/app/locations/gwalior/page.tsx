@@ -79,11 +79,11 @@ export const metadata: Metadata = {
 const GWALIOR_FAQS = [
   {
     q: "Is Will registration mandatory in Gwalior and Madhya Pradesh?",
-    a: "No. Under Section 18(e) of the Registration Act, 1908, registering a Will is optional in Gwalior and across Madhya Pradesh. A Will executed on plain white paper and signed in the presence of two independent witnesses is legally enforceable. However, registering your Will at a Gwalior Sub-Registrar Office via the MP Sampada portal enters it into permanent Book III government custody, creating an unimpeachable record that prevents false claims and expedites mutation before the Gwalior Development Authority (GDA) and Gwalior Municipal Corporation.",
+    a: "No. Under Section 18(e) of the Registration Act, 1908, registering a Will is optional in Gwalior and across Madhya Pradesh. A Will executed on plain white paper and signed in the presence of two independent witnesses is legally enforceable. However, registering your Will at a Gwalior Sub-Registrar Office via the MP Sampada portal enters it into permanent Book III government custody, creating an unimpeachable record that prevents false claims and speeds up mutation before the Gwalior Development Authority (GDA) and Gwalior Municipal Corporation.",
   },
   {
     q: "Is court probate required for a Will in Gwalior under MP High Court rules?",
-    a: "No. Under Section 213 read with Section 57 of the Indian Succession Act, 1925, probate is compulsory only within the historical presidency towns of Mumbai, Kolkata, and Chennai. Gwalior is a non-presidency jurisdiction. The High Court of Madhya Pradesh (including its Gwalior Bench) has consistently held that court probate is not mandatory for Hindu, Sikh, Jain, and Buddhist Wills to inherit real estate or update municipal revenue records.",
+    a: "No. Probate is no longer mandatory anywhere in India. The Repealing and Amending Act, 2025 removed Section 213, the old rule for Mumbai, Kolkata, and Chennai. The High Court of Madhya Pradesh (including its Gwalior Bench) has consistently held that court probate is not mandatory for Hindu, Sikh, Jain, and Buddhist Wills to inherit real estate or update municipal revenue records.",
   },
   {
     q: "How do I book an online appointment for Will registration on MP Sampada in Gwalior?",
@@ -102,16 +102,16 @@ const GWALIOR_FAQS = [
     a: "Historic Havelis and Kothis across Lashkar, Maharaj Bada, and Sarafa often involve multi-generational co-parcenary rights. A properly drafted Will distinguishes between the testator's self-acquired share and ancestral coparcenary interest under the Hindu Succession Act, 1956. Incorporating clear floor-wise demarcations, easement access, and structural maintenance obligations avoids contentious partition suits among family members.",
   },
   {
-    q: "Can senior citizens in Gwalior register a Will from home under Section 31?",
+    q: "Can seniors in Gwalior register a Will from home under Section 31?",
     a: "Yes. Under Section 31 of the Registration Act, 1908, elderly, bedridden, or mobility-impaired testators can request a home visit by the Sub-Registrar. Upon providing a medical fitness certificate from a registered MBBS practitioner certifying testamentary mental clarity and physical inability to travel, the Sub-Registrar visits your home in City Center, Lashkar, Thatipur, or Morar with portable biometric authentication devices.",
   },
   {
     q: "What are the official government fees and stamp duty for registering a Will in Gwalior?",
-    a: "Wills are 100% exempt from stamp duty across Madhya Pradesh under the Indian Stamp Act, 1899. At Gwalior Sub-Registrar offices, testators pay only a flat nominal registration fee of ₹1,000 via the MP Sampada portal, along with minor portal service and scanning charges of approximately ₹100 to ₹200. There is zero percentage-based or market-value stamp duty levied on the estate.",
+    a: "Wills are 100% exempt from stamp duty across Madhya Pradesh under the Indian Stamp Act, 1899. At Gwalior Sub-Registrar offices, testators pay only a flat nominal registration fee of ₹1,000 via the MP Sampada portal, along with minor portal service and scanning charges of about ₹100 to ₹200. There is zero percentage-based or market-value stamp duty levied on the estate.",
   },
   {
     q: "How are agricultural farmlands in Dabra and Gwalior rural transferred under a Will?",
-    a: "Farmland across Dabra, Ghatigaon, Bhitarwar, and rural Gwalior is governed by the Madhya Pradesh Land Revenue Code (MPLRC), 1959. A testator holding Bhumiswami land rights can bequeath agricultural holdings through a Will. Following the testator's demise, the beneficiary files an application for revenue mutation (Fauti Namantaran) before the jurisdictional Tehsildar along with the registered Will and computerized Khasra-Khatoni records.",
+    a: "Farmland across Dabra, Ghatigaon, Bhitarwar, and rural Gwalior is governed by the Madhya Pradesh Land Revenue Code (MPLRC), 1959. A testator holding Bhumiswami land rights can bequeath agricultural holdings through a Will. Following the testator's demise, the beneficiary files an application for revenue mutation (Fauti Namantaran) before the jurisdictional Tehsildar along with the registered Will and digital Khasra-Khatoni records.",
   },
   {
     q: "Can Non-Resident Indians (NRIs) make a Will for properties located in Gwalior?",
@@ -144,7 +144,7 @@ export default function GwaliorLocationPage() {
         url: canonicalUrl,
         name: "Will Drafting in Gwalior: Online Will Registration Help",
         description:
-          "Draft your Will in Gwalior with expert lawyer review. Reliable MP Sampada filing guidance, GDA asset name change, and family wealth.",
+          "Draft your Will in Gwalior with expert lawyer review. Reliable MP Sampada registration guidance, GDA property mutation, and family wealth.",
         isPartOf: {
           "@type": "WebSite",
           "@id": "https://www.willdrafting.in/#website",
@@ -191,7 +191,7 @@ export default function GwaliorLocationPage() {
         "@id": `${canonicalUrl}#legalservice`,
         name: "WillDrafting Gwalior - Estate Planning & MP Sampada SRO Registration",
         description:
-          "Professional Will drafting, lawyer check, MP Sampada portal filing, and Section 31 doorstep signing support across Gwalior.",
+          "Expert Will drafting, lawyer check, MP Sampada portal registration, and Section 31 doorstep signing support across Gwalior.",
         url: canonicalUrl,
         image: imageUrl,
         email: "hello@willdrafting.in",
@@ -214,14 +214,14 @@ export default function GwaliorLocationPage() {
           { "@type": "City", name: "Dabra" },
           { "@type": "City", name: "Banmore" },
         ],
-        priceRange: "₹1,990 - ₹9,990",
+        priceRange: "₹2,490 - ₹9,990",
         hasOfferCatalog: {
           "@type": "OfferCatalog",
           name: "Gwalior Will Drafting & Registration Services",
           itemListElement: [
             {
               "@type": "Offer",
-              price: "1990",
+              price: "2490",
               priceCurrency: "INR",
               itemOffered: {
                 "@type": "Service",
@@ -261,7 +261,7 @@ export default function GwaliorLocationPage() {
             "@type": "HowToStep",
             position: 1,
             name: "Compile Asset Inventory and Successors",
-            text: "List your Gwalior real estate including GDA home plots, Lashkar heritage havelis, Dabra farmlands, bank accounts, and demat holdings. Designate heirs and an executor.",
+            text: "List your Gwalior real estate including GDA housing plots, Lashkar heritage havelis, Dabra farmlands, bank accounts, and demat holdings. Designate beneficiaries and an executor.",
           },
           {
             "@type": "HowToStep",
@@ -279,13 +279,13 @@ export default function GwaliorLocationPage() {
             "@type": "HowToStep",
             position: 4,
             name: "Book MP Sampada SRO Appointment",
-            text: "Schedule your filing appointment on the MP Sampada portal (sampada.mpigr.gov.in) for your relevant Gwalior SRO and remit the flat ₹1,000 filing fee online.",
+            text: "Schedule your registration appointment on the MP Sampada portal (sampada.mpigr.gov.in) for your relevant Gwalior SRO and remit the flat ₹1,000 registration fee online.",
           },
           {
             "@type": "HowToStep",
             position: 5,
             name: "Complete Biometrics at Gwalior SRO",
-            text: "Visit the SRO office with both witnesses for verbal witness signing, photo capture, and biometric thumbprinting to complete permanent Book III filing.",
+            text: "Visit the SRO office with both witnesses for verbal witness signing, photo capture, and biometric thumbprinting to complete permanent Book III registration.",
           },
         ],
       },

@@ -126,13 +126,13 @@ const INITIAL_CHECKLIST = [
   {
     id: "item-3",
     label: "Two Independent Adult Witnesses with Aadhaar",
-    detail: "Both witnesses must carry original government photo IDs and must not be heirs receiving assets under the Will.",
+    detail: "Both witnesses must carry original government photo IDs and must not be beneficiaries receiving assets under the Will.",
     checked: true,
   },
   {
     id: "item-4",
-    label: "Doctor's Mental Capacity Paper (For Seniors)",
-    detail: "Issued on the signing date by a filed MBBS physician certifying sound mind and Will understanding.",
+    label: "Doctor's Mental Capacity Certificate (For Seniors)",
+    detail: "Issued on the signing date by a registered MBBS physician certifying sound mind and Will understanding.",
     checked: true,
   },
   {
@@ -149,8 +149,8 @@ const INITIAL_CHECKLIST = [
   },
   {
     id: "item-7",
-    label: "Asset Tax Receipt (MCG / MCF / City)",
-    detail: "Demonstrates up-to-date city records for smooth Will name change after the Will maker's demise.",
+    label: "Property Tax Receipt (MCG / MCF / City)",
+    detail: "Demonstrates up-to-date city records for smooth Will mutation after the Will maker's demise.",
     checked: false,
   },
   {
@@ -337,7 +337,7 @@ export default function HaryanaLocationClient({ faqs }: Props) {
             {/* Stat 3 */}
             <div className="bg-white/70 sm:bg-transparent rounded-xl sm:rounded-none p-2.5 sm:p-3 border border-[#172228]/10 sm:border-0 md:border-l md:border-[#172228]/10 shadow-2xs sm:shadow-none flex flex-col items-center justify-center">
               <span className="block text-sm min-[390px]:text-base sm:text-xl lg:text-2xl font-extrabold text-[#172228] tracking-tight leading-tight whitespace-nowrap">
-                Non-Needed
+                Non-Mandatory
               </span>
               <span className="text-[9px] min-[390px]:text-[10px] sm:text-xs font-bold uppercase tracking-wider text-[#55636D] mt-1 leading-tight">
                 Probate Under High Court
@@ -456,7 +456,7 @@ export default function HaryanaLocationClient({ faqs }: Props) {
                 ----------------------------------------------------------------- */}
             <section id="haryana-overview" className="scroll-mt-32 space-y-6">
               <div className="inline-flex items-center gap-2 px-3 py-1 rounded-md bg-[#5F7E75]/10 text-[#5F7E75] text-xs font-bold uppercase tracking-wider">
-                Estate Estate in Haryana
+                Estate Succession in Haryana
               </div>
               <h2 className="text-2xl sm:text-3xl font-extrabold tracking-tight text-[#172228]">
                 1. Estate Planning in Haryana: Overview
@@ -464,15 +464,15 @@ export default function HaryanaLocationClient({ faqs }: Props) {
               <div className="prose prose-slate max-w-none text-slate-700 space-y-4 text-sm sm:text-base leading-relaxed">
                 <p>
                   Haryana represents a dynamic mix of prime metropolitan real estate and vast farm wealth.
-                  In urban hubs like Gurugram and Faridabad, estate planning centers on luxury condominiums, high-value shop assets, and independent builder floors.
-                  In districts like Karnal, Sonipat, Hisar, and Rohtak, family farmland and village home plots form the core of family patrimony.
+                  In urban hubs like Gurugram and Faridabad, estate planning centers on luxury condominiums, high-value commercial properties, and independent builder floors.
+                  In districts like Karnal, Sonipat, Hisar, and Rohtak, ancestral farmland and village housing plots form the core of family patrimony.
                 </p>
                 <p>
                   Without a legally drafted Will, the estate of a deceased Hindu, Sikh, Jain, or Buddhist is partitioned under Section 8 of the Hindu Succession Act, 1956.
-                  This often triggers prolonged split suits (Batwara) before civil courts and revenue tehsildars, freezing bank accounts and stalling asset mutations for decades.
+                  This often triggers prolonged partition suits (Batwara) before civil courts and revenue tehsildars, freezing bank accounts and stalling property mutations for decades.
                 </p>
                 <p>
-                  A properly drafted Will Will allows you to clearly distribute your self-acquired assets to chosen heirs.
+                  A properly drafted Will allows you to clearly distribute your self-acquired assets to chosen beneficiaries.
                   It prevents family discord and ensures seamless transfer across the <strong>Haryana Jamabandi portal</strong> and <strong>HSVP Estate Offices</strong>.
                 </p>
               </div>
@@ -482,11 +482,11 @@ export default function HaryanaLocationClient({ faqs }: Props) {
                 <AlertTriangle className="w-6 h-6 text-amber-600 shrink-0 mt-1" />
                 <div className="space-y-1.5 text-xs sm:text-sm text-slate-700">
                   <h3 className="font-bold text-slate-900">
-                    Why Haryana Asset Owners Need Clear Wills
+                    Why Haryana Property Owners Need Clear Wills
                   </h3>
                   <p>
                     HSVP (formerly HUDA) plots and independent builder floors in Haryana are governed by distinct allotment bye-laws.
-                    Ambiguous wording or handwritten notes can lead to rejection of name change requests, forcing legal heirs to file costly declaratory suits in civil court.
+                    Ambiguous wording or handwritten notes can lead to rejection of mutation requests, forcing legal heirs to file costly declaratory suits in civil court.
                   </p>
                 </div>
               </div>
@@ -500,11 +500,11 @@ export default function HaryanaLocationClient({ faqs }: Props) {
                 Legal Compliance
               </div>
               <h3 className="text-2xl sm:text-3xl font-extrabold tracking-tight text-[#172228]">
-                2. Haryana Estate Laws &amp; Legal Basis
+                2. Haryana Succession Laws &amp; Legal Basis
               </h3>
               <div className="prose prose-slate max-w-none text-slate-700 space-y-4 text-sm sm:text-base leading-relaxed">
                 <p>
-                  Will estate in Haryana is governed by the <strong>Indian Succession Act, 1925</strong>, along with state-specific land revenue and filing rules:
+                  Testamentary succession in Haryana is governed by the <strong>Indian Succession Act, 1925</strong>, along with state-specific land revenue and registration rules:
                 </p>
               </div>
 
@@ -523,10 +523,10 @@ export default function HaryanaLocationClient({ faqs }: Props) {
                 <div className="bg-white p-5 rounded-xl border border-slate-200 shadow-2xs space-y-2">
                   <div className="flex items-center gap-2 text-[#5F7E75] font-bold text-sm">
                     <FileCheck className="w-4 h-4" />
-                    <span>Section 18(e): Filing A Choice</span>
+                    <span>Section 18(e): Registration Optional</span>
                   </div>
                   <p className="text-xs sm:text-sm text-slate-600 leading-normal">
-                    Under the Filing Act, 1908, registering a Will is strictly a choice in Haryana.
+                    Under the Registration Act, 1908, registering a Will is strictly optional in Haryana.
                     A Will written on plain paper is legally binding once signed and witnessed.
                   </p>
                 </div>
@@ -547,8 +547,8 @@ export default function HaryanaLocationClient({ faqs }: Props) {
                     <span>Section 59: Will Capacity</span>
                   </div>
                   <p className="text-xs sm:text-sm text-slate-600 leading-normal">
-                    Every person of sound mind not being a minor may dispose of their asset by Will.
-                    A medical fitness paper from an MBBS doctor confirms capacity.
+                    Every person of sound mind not being a minor may dispose of their property by Will.
+                    A medical fitness certificate from an MBBS doctor confirms capacity.
                   </p>
                 </div>
               </div>
@@ -566,12 +566,12 @@ export default function HaryanaLocationClient({ faqs }: Props) {
               </h3>
               <div className="prose prose-slate max-w-none text-slate-700 space-y-4 text-sm sm:text-base leading-relaxed">
                 <p>
-                  A frequent question among Haryana residents is whether a court probate is needed before assets can be transferred.
-                  Under Section 213 read with Section 57 of the Indian Succession Act, 1925, probate is needed <strong>only in historical presidency towns</strong> (Mumbai, Kolkata, Chennai).
+                  A frequent question among Haryana residents is whether a court probate is mandatory before assets can be transferred.
+                  Probate is no longer mandatory anywhere in India. The Repealing and Amending Act, 2025 removed Section 213, the old rule for Mumbai, Kolkata, and Chennai.
                 </p>
                 <p>
-                  The Hon&apos;ble <strong>Punjab and Haryana High Court</strong> has reaffirmed in multiple landmark judgments that probate is <strong>strictly a choice</strong> in Haryana.
-                  Neither HSVP, MCG, nor banks have legal office to compel legal heirs to get probate if the Will is properly filed and unencumbered by court stay orders.
+                  The Hon&apos;ble <strong>Punjab and Haryana High Court</strong> has reaffirmed in multiple landmark judgments that probate is <strong>strictly optional</strong> in Haryana.
+                  Neither HSVP, MCG, nor banks have legal power to compel legal heirs to get probate if the Will is properly registered and unencumbered by court stay orders.
                 </p>
               </div>
 
@@ -581,8 +581,8 @@ export default function HaryanaLocationClient({ faqs }: Props) {
                   <thead>
                     <tr className="bg-[#172228] text-white">
                       <th className="p-3.5 sm:p-4 font-bold">Feature</th>
-                      <th className="p-3.5 sm:p-4 font-bold">Plain Will</th>
-                      <th className="p-3.5 sm:p-4 font-bold bg-[#C65378]">Filed Will (Tehsil SRO)</th>
+                      <th className="p-3.5 sm:p-4 font-bold">Unregistered Will</th>
+                      <th className="p-3.5 sm:p-4 font-bold bg-[#C65378]">Registered Will (Tehsil SRO)</th>
                       <th className="p-3.5 sm:p-4 font-bold">Court Probate</th>
                     </tr>
                   </thead>
@@ -594,13 +594,13 @@ export default function HaryanaLocationClient({ faqs }: Props) {
                       <td className="p-3 sm:p-4">Strong Court Order</td>
                     </tr>
                     <tr>
-                      <td className="p-3 sm:p-4 font-bold text-slate-900">HSVP Name Change</td>
+                      <td className="p-3 sm:p-4 font-bold text-slate-900">HSVP Mutation</td>
                       <td className="p-3 sm:p-4">Requires scrutiny and NOCs</td>
                       <td className="p-3 sm:p-4 bg-rose-50/40 font-semibold text-rose-950">Direct processing with public notice</td>
                       <td className="p-3 sm:p-4">Accepted automatically</td>
                     </tr>
                     <tr>
-                      <td className="p-3 sm:p-4 font-bold text-slate-900">Jamabandi Revenue Name Change</td>
+                      <td className="p-3 sm:p-4 font-bold text-slate-900">Jamabandi Revenue Mutation</td>
                       <td className="p-3 sm:p-4">Risk of Patwari objections</td>
                       <td className="p-3 sm:p-4 bg-rose-50/40 font-semibold text-rose-950">Streamlined Intiqal approval</td>
                       <td className="p-3 sm:p-4">Required only if fight exists</td>
@@ -627,14 +627,14 @@ export default function HaryanaLocationClient({ faqs }: Props) {
                 ----------------------------------------------------------------- */}
             <section id="hsvp-and-builder-floors" className="scroll-mt-32 space-y-6">
               <div className="inline-flex items-center gap-2 px-3 py-1 rounded-md bg-[#5F7E75]/10 text-[#5F7E75] text-xs font-bold uppercase tracking-wider">
-                Urban Asset Nuances
+                Urban Property Nuances
               </div>
               <h3 className="text-2xl sm:text-3xl font-extrabold tracking-tight text-[#172228]">
                 4. HSVP Plots &amp; Independent Builder Floors
               </h3>
               <div className="prose prose-slate max-w-none text-slate-700 space-y-4 text-sm sm:text-base leading-relaxed">
                 <p>
-                  Estate planning in Haryana presents unique architectural and regulatory considerations:
+                  Succession planning in Haryana presents unique architectural and regulatory considerations:
                 </p>
               </div>
 
@@ -644,11 +644,11 @@ export default function HaryanaLocationClient({ faqs }: Props) {
                     <Building className="w-5 h-5" />
                   </div>
                   <h3 className="font-bold text-base text-[#172228]">
-                    HSVP (HUDA) Home &amp; Shop Plots
+                    HSVP (HUDA) Home &amp; Commercial Plots
                   </h3>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
                     Haryana Shehri Vikas Pradhikaran requires an explicit chain of title upon the death of an allottee.
-                    The Estate Officer requires the filed Will, death paper, sworn note by the heir, indemnity bond, and NOCs from other Class-I legal heirs (or a 30-day public notice).
+                    The Estate Officer requires the registered Will, death certificate, affidavit by the beneficiary, indemnity bond, and NOCs from other Class-I legal heirs (or a 30-day public notice).
                   </p>
                 </div>
 
@@ -672,15 +672,15 @@ export default function HaryanaLocationClient({ faqs }: Props) {
                 ----------------------------------------------------------------- */}
             <section id="mandatory-vs-optional" className="scroll-mt-32 space-y-6">
               <div className="inline-flex items-center gap-2 px-3 py-1 rounded-md bg-[#C65378]/10 text-[#C65378] text-xs font-bold uppercase tracking-wider">
-                Book III Filing
+                Book III Registration
               </div>
               <h3 className="text-2xl sm:text-3xl font-extrabold tracking-tight text-[#172228]">
-                5. Will Filing: Needed vs A Choice
+                5. Will Registration: Mandatory vs Optional
               </h3>
               <div className="prose prose-slate max-w-none text-slate-700 space-y-4 text-sm sm:text-base leading-relaxed">
                 <p>
-                  While registering a Will is not legally needed, experienced estate lawyers strongly recommend registering it at your local Tehsil office.
-                  Here is why filing offers unmatched protection:
+                  While registering a Will is not legally mandatory, experienced estate lawyers strongly recommend registering it at your local Tehsil office.
+                  Here is why registration offers unmatched protection:
                 </p>
                 <ul className="list-disc pl-5 space-y-2 text-xs sm:text-sm">
                   <li>
@@ -690,10 +690,10 @@ export default function HaryanaLocationClient({ faqs }: Props) {
                     <strong>Check of Will Capacity:</strong> The SRO records biometrics and photos, preventing allegations of forgery or coercion.
                   </li>
                   <li>
-                    <strong>Expedited Name Change:</strong> Halqa Patwaris and HSVP Estate Officers process filed Wills with minimal office resistance.
+                    <strong>Expedited Mutation:</strong> Halqa Patwaris and HSVP Estate Officers process registered Wills with minimal office resistance.
                   </li>
                   <li>
-                    <strong>Bank Locker &amp; Asset Liquidation:</strong> Financial institutions release fixed deposits and mutual funds quickly upon inspecting filed papers.
+                    <strong>Bank Locker &amp; Asset Liquidation:</strong> Financial institutions release fixed deposits and mutual funds quickly upon inspecting registered papers.
                   </li>
                 </ul>
               </div>
@@ -710,7 +710,7 @@ export default function HaryanaLocationClient({ faqs }: Props) {
                 6. Haryana Tehsil &amp; SRO Directory
               </h3>
               <p className="text-sm text-slate-600">
-                Search and explore the major filing divisions across Haryana for Jamabandi token booking:
+                Search and explore the major registration divisions across Haryana for Jamabandi token booking:
               </p>
 
               {/* SEARCH INPUT */}
@@ -785,7 +785,7 @@ export default function HaryanaLocationClient({ faqs }: Props) {
                 7. Statewide Coverage Across Haryana
               </h3>
               <p className="text-sm text-slate-600">
-                AMA Legal Solutions provides full online Will drafting and Tehsil filing accompaniment across all 22 districts of Haryana:
+                AMA Legal Solutions provides full online Will drafting and Tehsil registration accompaniment across all 22 districts of Haryana:
               </p>
 
               <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3 text-xs font-bold text-slate-800">
@@ -837,7 +837,7 @@ export default function HaryanaLocationClient({ faqs }: Props) {
                 ----------------------------------------------------------------- */}
             <section id="step-by-step-haryana-sop" className="scroll-mt-32 space-y-6">
               <div className="inline-flex items-center gap-2 px-3 py-1 rounded-md bg-[#C65378]/10 text-[#C65378] text-xs font-bold uppercase tracking-wider">
-                Standard Operating Step
+                Standard Operating Process
               </div>
               <h3 className="text-2xl sm:text-3xl font-extrabold tracking-tight text-[#172228]">
                 8. Step-by-Step SOP: Haryana Will Drafting
@@ -896,12 +896,12 @@ export default function HaryanaLocationClient({ faqs }: Props) {
                 Senior Citizen Facility
               </div>
               <h3 className="text-2xl sm:text-3xl font-extrabold tracking-tight text-[#172228]">
-                9. Doorstep Home Filing: Section 31
+                9. Doorstep Home Registration: Section 31
               </h3>
               <div className="prose prose-slate max-w-none text-slate-700 space-y-4 text-sm sm:text-base leading-relaxed">
                 <p>
                   Senior citizens, ailing Will makers, and hospital-bound patients in Haryana can register their Will without physically traveling to crowded Tehsil premises.
-                  Under <strong>Section 31 of the Filing Act, 1908</strong>, the SRO has the legal power to conduct a filing commission at the Will maker&apos;s residence or hospital room.
+                  Under <strong>Section 31 of the Registration Act, 1908</strong>, the SRO has the legal power to conduct a registration commission at the Will maker&apos;s residence or hospital room.
                 </p>
                 <p>
                   AMA Legal Solutions coordinates the entire doorstep commission process across DLF Phases 1 to 5, Golf Course Road, Sushant Lok, Faridabad sectors, Panchkula, and all major cities in Haryana.
@@ -911,11 +911,11 @@ export default function HaryanaLocationClient({ faqs }: Props) {
               <div className="bg-white p-6 rounded-2xl border border-slate-200/90 shadow-2xs space-y-3">
                 <h3 className="font-bold text-sm sm:text-base text-[#172228] flex items-center gap-2">
                   <CheckCircle2 className="w-4 h-4 text-emerald-600" />
-                  <span>Rules for Section 31 Home Filing</span>
+                  <span>Rules for Section 31 Home Registration</span>
                 </h3>
                 <ul className="list-disc pl-5 space-y-1.5 text-xs sm:text-sm text-slate-600">
                   <li>Formal written requisition submitted to the local Tehsildar / SRO.</li>
-                  <li>Medical fitness and immobility paper issued by a filed MBBS doctor.</li>
+                  <li>Medical fitness and immobility certificate issued by a registered MBBS doctor.</li>
                   <li>Payment of official government commission conveyance charges.</li>
                   <li>Physical presence of the Will maker and two independent witnesses at the home or hospital.</li>
                 </ul>
@@ -980,7 +980,7 @@ export default function HaryanaLocationClient({ faqs }: Props) {
                   <span className="text-xs font-extrabold text-[#C65378] uppercase">Urban Real Estate</span>
                   <h3 className="font-bold text-sm text-[#172228]">HSVP Plots &amp; Condominiums</h3>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    Clear assignment of home plots, luxury DLF apartments, shop shops, and SCO units.
+                    Clear assignment of housing plots, luxury DLF apartments, commercial shops, and SCO units.
                   </p>
                 </div>
 
@@ -1010,12 +1010,12 @@ export default function HaryanaLocationClient({ faqs }: Props) {
                 Government Charges
               </div>
               <h3 className="text-2xl sm:text-3xl font-extrabold tracking-tight text-[#172228]">
-                12. Haryana SRO Filing Fees &amp; Duty
+                12. Haryana SRO Registration Fees &amp; Duty
               </h3>
               <div className="prose prose-slate max-w-none text-slate-700 space-y-4 text-sm sm:text-base leading-relaxed">
                 <p>
                   Registering a Will in Haryana is very affordable because Will instruments are exempt from stamp duty.
-                  There are zero percentage-based taxes on asset value:
+                  There are zero percentage-based taxes on property value:
                 </p>
               </div>
 
@@ -1035,7 +1035,7 @@ export default function HaryanaLocationClient({ faqs }: Props) {
                       <td className="p-3 sm:p-4">Execute directly on clean white A4 paper. No e-stamp required.</td>
                     </tr>
                     <tr>
-                      <td className="p-3 sm:p-4 font-bold text-slate-900">Filing Fee</td>
+                      <td className="p-3 sm:p-4 font-bold text-slate-900">Registration Fee</td>
                       <td className="p-3 sm:p-4 font-bold text-slate-900">₹100 to ₹200</td>
                       <td className="p-3 sm:p-4">Paid online or via treasury challan during Jamabandi token booking.</td>
                     </tr>
@@ -1071,11 +1071,11 @@ export default function HaryanaLocationClient({ faqs }: Props) {
                   <div className="space-y-3">
                     <span className="text-xs font-extrabold text-slate-500 uppercase tracking-wider">Basic Online</span>
                     <div className="flex items-baseline gap-1">
-                      <span className="text-3xl font-extrabold text-[#172228]">₹1,990</span>
+                      <span className="text-3xl font-extrabold text-[#172228]">₹2,490</span>
                       <span className="text-xs text-slate-500">one-time</span>
                     </div>
                     <p className="text-xs text-slate-600">
-                      Standard lawyer-drafted Will Will for simple estates with urban apartments or bank accounts.
+                      Standard lawyer-drafted Will for simple estates with urban apartments or bank accounts.
                     </p>
                     <ul className="space-y-2 text-xs text-slate-600 pt-2 border-t border-slate-100">
                       <li className="flex items-center gap-2">
@@ -1113,7 +1113,7 @@ export default function HaryanaLocationClient({ faqs }: Props) {
                       <span className="text-xs text-slate-400">one-time</span>
                     </div>
                     <p className="text-xs text-slate-300">
-                      Customized drafting with senior lawyer talk for HSVP plots, builder floors, and multi-heir split.
+                      Customized drafting with senior lawyer consultation for HSVP plots, builder floors, and multi-heir split.
                     </p>
                     <ul className="space-y-2 text-xs text-slate-300 pt-2 border-t border-white/10">
                       <li className="flex items-center gap-2">
@@ -1142,7 +1142,7 @@ export default function HaryanaLocationClient({ faqs }: Props) {
                 {/* PLAN 3 */}
                 <div className="bg-white p-6 rounded-2xl border border-slate-200/90 shadow-2xs flex flex-col justify-between space-y-6">
                   <div className="space-y-3">
-                    <span className="text-xs font-extrabold text-slate-500 uppercase tracking-wider">Tehsil Filing</span>
+                    <span className="text-xs font-extrabold text-slate-500 uppercase tracking-wider">Tehsil Registration</span>
                     <div className="flex items-baseline gap-1">
                       <span className="text-3xl font-extrabold text-[#172228]">₹9,990</span>
                       <span className="text-xs text-slate-500">one-time</span>
@@ -1169,7 +1169,7 @@ export default function HaryanaLocationClient({ faqs }: Props) {
                     href="/services/will-registration"
                     className="w-full py-3 rounded-xl bg-slate-100 text-[#172228] text-center text-xs font-bold hover:bg-slate-200 transition-colors"
                   >
-                    Explore Filing
+                    Explore Registration
                   </a>
                 </div>
               </div>
@@ -1219,7 +1219,7 @@ export default function HaryanaLocationClient({ faqs }: Props) {
                 ----------------------------------------------------------------- */}
             <section id="statutory-citations" className="scroll-mt-32 space-y-6">
               <div className="inline-flex items-center gap-2 px-3 py-1 rounded-md bg-[#5F7E75]/10 text-[#5F7E75] text-xs font-bold uppercase tracking-wider">
-                Legal Offices
+                Legal Authorities
               </div>
               <h3 className="text-2xl sm:text-3xl font-extrabold tracking-tight text-[#172228]">
                 15. Legal Citations &amp; Legal References
@@ -1229,25 +1229,25 @@ export default function HaryanaLocationClient({ faqs }: Props) {
                 <div className="flex items-start gap-3">
                   <Landmark className="w-4 h-4 text-[#C65378] shrink-0 mt-0.5" />
                   <p>
-                    <strong>Indian Succession Act, 1925:</strong> Section 59 (capacity to make Will), Section 63 (signing and witness signing rules), and Section 213 (probate applicability limited to presidency towns).
+                    <strong>Indian Succession Act, 1925:</strong> Section 59 (capacity to make Will), Section 63 (signing and witness signing rules). Section 213, the old probate rule, was removed in December 2025.
                   </p>
                 </div>
                 <div className="flex items-start gap-3">
                   <Landmark className="w-4 h-4 text-[#5F7E75] shrink-0 mt-0.5" />
                   <p>
-                    <strong>Filing Act, 1908:</strong> Section 18(e) (a choice filing of Will papers) and Section 31 (special commission filing at residence or hospital).
+                    <strong>Registration Act, 1908:</strong> Section 18(e) (optional registration of Will papers) and Section 31 (special commission registration at residence or hospital).
                   </p>
                 </div>
                 <div className="flex items-start gap-3">
                   <Landmark className="w-4 h-4 text-[#172228] shrink-0 mt-0.5" />
                   <p>
-                    <strong>Punjab &amp; Haryana High Court Jurisprudence:</strong> Confirms that getting probate of a Will is not a condition precedent to set up legal right in civil courts or revenue records in Haryana.
+                    <strong>Punjab &amp; Haryana High Court Jurisprudence:</strong> Confirms that getting probate of a Will is not a condition precedent to establish legal right in civil courts or revenue records in Haryana.
                   </p>
                 </div>
                 <div className="flex items-start gap-3">
                   <Landmark className="w-4 h-4 text-[#C65378] shrink-0 mt-0.5" />
                   <p>
-                    <strong>Haryana Shehri Vikas Pradhikaran (HSVP) Regulations:</strong> Transfer and name change policies under Haryana Urban Development Act, 1977 for home and builder floor assets.
+                    <strong>Haryana Shehri Vikas Pradhikaran (HSVP) Regulations:</strong> Transfer and mutation policies under Haryana Urban Development Act, 1977 for home and builder floor properties.
                   </p>
                 </div>
               </div>

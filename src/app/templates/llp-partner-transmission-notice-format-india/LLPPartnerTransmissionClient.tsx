@@ -1520,7 +1520,7 @@ WITNESSES:
                   className="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-full bg-slate-900 hover:bg-slate-800 text-white font-bold text-xs transition-colors"
                 >
                   <Scale className="w-3.5 h-3.5" />
-                  <span>Schedule Corporate Lawyer Talk</span>
+                  <span>Schedule Corporate Lawyer Consultation</span>
                 </Link>
               </div>
 

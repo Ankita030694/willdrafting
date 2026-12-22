@@ -81,7 +81,7 @@ const TAMIL_NADU_FAQS = [
   },
   {
     q: "Is probate compulsory for a Will in Tamil Nadu?",
-    a: "It depends on where the property is located. Under Section 213 of the Indian Succession Act, probate is compulsory only for properties situated within Chennai municipal limits (the ordinary original civil jurisdiction of the Madras High Court). Across the rest of Tamil Nadu (including Coimbatore, Madurai, Trichy, and Salem), probate is strictly optional.",
+    a: "No. Since December 2025, probate is optional across Tamil Nadu, and that includes Chennai. The Repealing and Amending Act, 2025 removed Section 213 of the Indian Succession Act, which had made probate compulsory for most Chennai Wills. In Coimbatore, Madurai, Trichy, and Salem, it was already optional. If the person died before 20 December 2025, ask a lawyer first, as the old rule may still matter.",
   },
   {
     q: "What is the government fee for Will registration on TNREGINET?",
@@ -105,7 +105,7 @@ const TAMIL_NADU_FAQS = [
   },
   {
     q: "How does a Will handle Greater Chennai Corporation (GCC) flat mutation?",
-    a: "Greater Chennai Corporation requires clear proof of title before mutating property tax records. If the apartment lies within Chennai city limits, a probated Will or registered Will with legal heir concurrence ensures immediate name transfer on the GCC property tax portal.",
+    a: "Greater Chennai Corporation requires clear proof of title before mutating property tax records. If the apartment lies within Chennai city limits, a registered Will with the consent of the other heirs helps with name transfer on the GCC property tax portal.",
   },
   {
     q: "Can Non-Resident Indians (NRIs) make a Will for Tamil Nadu properties?",
@@ -142,7 +142,7 @@ export default function TamilNaduLocationPage() {
         url: canonicalUrl,
         name: "Will Drafting in Tamil Nadu: Registration & Probate Law",
         description:
-          "Draft your Will in Tamil Nadu with lawyer help. Clear guidance on Madras High Court probate rules, TNREGINET filing, and Patta name.",
+          "Draft your Will in Tamil Nadu with lawyer help. Clear guidance on Madras High Court probate rules, TNREGINET registration, and Patta name.",
         isPartOf: {
           "@type": "WebSite",
           "@id": "https://www.willdrafting.in/#website",
@@ -218,14 +218,14 @@ export default function TamilNaduLocationPage() {
           { "@type": "City", name: "Hosur" },
           { "@type": "City", name: "Nagercoil" },
         ],
-        priceRange: "₹1,990 - ₹9,990",
+        priceRange: "₹2,490 - ₹9,990",
         hasOfferCatalog: {
           "@type": "OfferCatalog",
           name: "Tamil Nadu Will Drafting & Registration Services",
           itemListElement: [
             {
               "@type": "Offer",
-              price: "1990",
+              price: "2490",
               priceCurrency: "INR",
               itemOffered: {
                 "@type": "Service",
@@ -265,7 +265,7 @@ export default function TamilNaduLocationPage() {
             "@type": "HowToStep",
             position: 1,
             name: "Compile Asset Inventory and Successors",
-            text: "List your Tamil Nadu real estate including GCC flats, CMDA plots, Tamil Nilam farm land, and financial investments. Designate heirs and an executor.",
+            text: "List your Tamil Nadu real estate including GCC flats, CMDA plots, Tamil Nilam farm land, and financial investments. Designate beneficiaries and an executor.",
           },
           {
             "@type": "HowToStep",
@@ -277,19 +277,19 @@ export default function TamilNaduLocationPage() {
             "@type": "HowToStep",
             position: 3,
             name: "Execute Before Two Independent Witnesses",
-            text: "Print the paper on standard A4 paper and sign each page in the presence of two adult witnesses who hold no beneficial interest under the Will.",
+            text: "Print the document on standard A4 paper and sign each page in the presence of two adult witnesses who hold no beneficial interest under the Will.",
           },
           {
             "@type": "HowToStep",
             position: 4,
             name: "Book TNREGINET Appointment Token",
-            text: "Schedule your filing appointment on the TNREGINET portal (tnreginet.gov.in) for your relevant SRO and remit the flat ₹100 filing fee.",
+            text: "Schedule your registration appointment on the TNREGINET portal (tnreginet.gov.in) for your relevant SRO and remit the flat ₹100 registration fee.",
           },
           {
             "@type": "HowToStep",
             position: 5,
             name: "Complete Biometrics at Tamil Nadu SRO",
-            text: "Visit the SRO office with both witnesses for verbal witness signing, photo capture, and biometric thumbprinting to complete Book III filing.",
+            text: "Visit the SRO office with both witnesses for verbal attestation, photo capture, and biometric thumbprinting to complete Book III registration.",
           },
         ],
       },

@@ -106,38 +106,38 @@ const INITIAL_CHECKLIST = [
   },
   {
     id: "item-2",
-    label: "Original Aadhaar Card & PAN of Will maker",
+    label: "Aadhaar Card & PAN of Will maker",
     detail: "Required for biometric thumb check and web-camera digital photography at the Raipur SRO counter.",
     checked: true,
   },
   {
     id: "item-3",
-    label: "Two Independent Adult Witnesses with Aadhaar",
-    detail: "Witnesses must carry original photo IDs and must not be heirs receiving any asset under the Will.",
+    label: "Two Neutral Adult Witnesses with Aadhaar",
+    detail: "Witnesses must carry original photo IDs and must not be beneficiaries receiving any property under the Will.",
     checked: true,
   },
   {
     id: "item-4",
-    label: "Doctor's Mental Fitness Paper (For Seniors)",
-    detail: "Issued by a filed MBBS doctor. Certifies sound sound mind and prevents future allegations of incapacity.",
+    label: "Doctor's Mental Fitness Certificate (For Seniors)",
+    detail: "Issued by a registered MBBS doctor. Certifies sound mind and prevents future allegations of incapacity.",
     checked: false,
   },
   {
     id: "item-5",
     label: "Chhattisgarh NGDRS Online Appointment Slip",
-    detail: "Official e-appointment receipt downloaded from ngdrs.cg.gov.in displaying your form reference number and time slot.",
+    detail: "Official e-appointment receipt downloaded from ngdrs.cg.gov.in displaying your application reference number and time slot.",
     checked: false,
   },
   {
     id: "item-6",
     label: "RDA / NRANVP Allotment Letter or Bhuiyan Khasra Copy",
-    detail: "Copies of RDA Kamal Vihar allotment, Nava Raipur lease deed, filed sale deed, or Bhuiyan B-1/P-II Khasra land record.",
+    detail: "Copies of RDA Kamal Vihar allotment, Nava Raipur lease deed, registered sale deed, or Bhuiyan B-1/P-II Khasra land record.",
     checked: false,
   },
   {
     id: "item-7",
-    label: "Two Passport-Sized Photographs Each",
-    detail: "Recent color passport photographs of the Will maker and both witnesses for pasting in the official Book III registers.",
+    label: "Two Passport-Sized Photos Each",
+    detail: "Recent color passport photos of the Will maker and both witnesses for pasting in the official Book III registers.",
     checked: false,
   },
 ];
@@ -230,12 +230,12 @@ export default function RaipurLocationClient({ faqs }: Props) {
 
               {/* Strictly 1 H1 Tag: Length 50 characters, compliant with SEO guidelines */}
               <h1 className="text-3xl sm:text-4xl md:text-5xl font-extrabold tracking-tight leading-tight text-white drop-shadow-xs">
-                Will Drafting Services in Raipur: Legal Estate
+                Will Drafting Services in Raipur: Legal Succession
               </h1>
 
               <p className="text-base sm:text-lg text-slate-200 leading-relaxed font-normal max-w-2xl">
                 Protect your RDA plots in Kamal Vihar, Nava Raipur smart city homes, steel trading business equity, and family assets.
-                Get senior lawyer drafting, Chhattisgarh NGDRS filing advice, and Section 31 doorstep signing across Raipur.
+                Get senior lawyer drafting, Chhattisgarh NGDRS registration advice, and Section 31 doorstep signing across Raipur.
               </p>
 
               <div className="pt-2 flex flex-col sm:flex-row items-stretch sm:items-center gap-4">
@@ -252,7 +252,7 @@ export default function RaipurLocationClient({ faqs }: Props) {
                   className="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-full bg-white/10 text-white font-bold text-sm sm:text-base hover:bg-white/15 transition-all border border-white/20 text-center"
                 >
                   <MapPin className="w-4 h-4 text-rose-300" />
-                  <span>Raipur SRO Directory</span>
+                  <span>Raipur SRO List</span>
                 </a>
               </div>
 
@@ -330,7 +330,7 @@ export default function RaipurLocationClient({ faqs }: Props) {
             {/* Stat 3 */}
             <div className="bg-white/70 sm:bg-transparent rounded-xl sm:rounded-none p-2.5 sm:p-3 border border-[#172228]/10 sm:border-0 md:border-l md:border-[#172228]/10 shadow-2xs sm:shadow-none flex flex-col items-center justify-center">
               <span className="block text-sm min-[390px]:text-base sm:text-xl lg:text-2xl font-extrabold text-[#172228] tracking-tight leading-tight whitespace-nowrap">
-                A Choice Probate
+                Optional Probate
               </span>
               <span className="text-[9px] min-[390px]:text-[10px] sm:text-xs font-bold uppercase tracking-wider text-[#55636D] mt-1 leading-tight">
                 High Court Bilaspur Rules
@@ -475,26 +475,26 @@ export default function RaipurLocationClient({ faqs }: Props) {
                   <span>CHHATTISGARH SUCCESSION BRIEF</span>
                 </div>
                 <h2 className="text-xl md:text-2xl font-extrabold text-slate-900 tracking-tight leading-snug mb-6">
-                  Raipur Estate Estate &amp; Will Drafting Overview
+                  Raipur Estate Succession &amp; Will Drafting Overview
                 </h2>
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                   <div className="p-4 rounded-2xl bg-slate-50/70 border border-slate-100 space-y-1.5">
                     <div className="flex items-center gap-2 font-bold text-sm text-slate-900">
                       <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0" />
-                      <span>A Choice Filing</span>
+                      <span>Optional Registration</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Will filing is a choice in Chhattisgarh under Section 18(e) of the Filing Act, 1908. An plain Will signed before two independent witnesses is valid, though filing at Raipur SRO guarantees institutional acceptance.
+                      Will registration is optional in Chhattisgarh under Section 18(e) of the Registration Act, 1908. An unregistered Will signed before two neutral witnesses is valid, though registration at Raipur SRO guarantees institutional acceptance.
                     </p>
                   </div>
 
                   <div className="p-4 rounded-2xl bg-slate-50/70 border border-slate-100 space-y-1.5">
                     <div className="flex items-center gap-2 font-bold text-sm text-slate-900">
                       <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0" />
-                      <span>Probate Not Needed</span>
+                      <span>Probate Not Mandatory</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Raipur was never a British presidency town. Under Section 213 of the Indian Succession Act, court probate is a choice in Chhattisgarh, enabling direct asset transfer and bank claim release.
+                      Court probate is optional in Chhattisgarh, enabling direct property transfer and bank claim release.
                     </p>
                   </div>
 
@@ -504,17 +504,17 @@ export default function RaipurLocationClient({ faqs }: Props) {
                       <span>Zero Stamp Duty</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Wills incur ₹0 ad-valorem stamp duty in Chhattisgarh. At the SRO office, Will makers pay only a flat nominal filing charge and standard NGDRS portal scanning fees.
+                      Wills incur ₹0 ad-valorem stamp duty in Chhattisgarh. At the SRO office, Will makers pay only a flat small registration charge and standard NGDRS portal scanning fees.
                     </p>
                   </div>
 
                   <div className="p-4 rounded-2xl bg-slate-50/70 border border-slate-100 space-y-1.5">
                     <div className="flex items-center gap-2 font-bold text-sm text-slate-900">
                       <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0" />
-                      <span>Direct RDA &amp; NRANVP Name Change</span>
+                      <span>Direct RDA &amp; NRANVP Mutation</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      A filed Will expedites title transfer before the Raipur Development Office (RDA), Nava Raipur Atal Nagar Vikas Pradhikaran, and Raipur City City Board (RMC) tax registries.
+                      A registered Will speeds up title transfer before the Raipur Development Authority (RDA), Nava Raipur Atal Nagar Vikas Pradhikaran, and Raipur Municipal Corporation (RMC) tax registries.
                     </p>
                   </div>
                 </div>
@@ -532,13 +532,13 @@ export default function RaipurLocationClient({ faqs }: Props) {
                   1. Will Drafting &amp; Legal Framework in Raipur
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Signing a legally binding Will in Raipur is governed by two central statutes: the <strong>Indian Succession Act, 1925</strong> and the <strong>Filing Act, 1908</strong>, together with specific tenancy and name change rules under the <strong>Chhattisgarh Land Revenue Code, 1959</strong>.
-                  Any adult of sound mental gift has the unfettered legal office to dispose of their self-acquired real estate, shop assets, bank fixed deposits, mutual funds, company equity, and family shares to the extent permitted by personal law.
+                  Signing a binding Will in Raipur is governed by two central statutes: the <strong>Indian Succession Act, 1925</strong> and the <strong>Registration Act, 1908</strong>, together with specific tenancy and mutation rules under the <strong>Chhattisgarh Land Revenue Code, 1959</strong>.
+                  Any adult of sound mental gift has the unfettered legal office to dispose of their self-acquired real estate, commercial assets, bank fixed deposits, mutual funds, company equity, and ancestral shares to the extent permitted by personal law.
                 </p>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Raipur represents the plant, shop, and office core of Chhattisgarh.
-                  Local families often possess diverse asset portfolios: RDA home plots in Kamal Vihar or Indraprastha, smart city allotments in Nava Raipur Atal Nagar, wholesale textile units in Pandri, or equity in rolling mills and sponge iron complexes across Urla and Siltara.
-                  Without an clear, lawyer-vetted Will, your estate can become tangled in protracted family split suits before the Raipur Civil Court.
+                  Raipur represents the industrial, commercial, and office core of Chhattisgarh.
+                  Local families often possess diverse asset holdings: RDA housing plots in Kamal Vihar or Indraprastha, smart city allotments in Nava Raipur Atal Nagar, wholesale textile units in Pandri, or equity in rolling mills and sponge iron complexes across Urla and Siltara.
+                  Without a clear, lawyer-vetted Will, your estate can become tangled in protracted family partition suits before the Raipur Civil Court.
                 </p>
               </div>
 
@@ -569,7 +569,7 @@ export default function RaipurLocationClient({ faqs }: Props) {
                   </span>
                   <h3 className="font-bold text-sm text-slate-900">Two Witnesses</h3>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    Must be signed in the simultaneous presence of two adult witnesses (Section 63).
+                    Must be signed in front of two adult witnesses (Section 63).
                   </p>
                 </div>
 
@@ -579,7 +579,7 @@ export default function RaipurLocationClient({ faqs }: Props) {
                   </span>
                   <h3 className="font-bold text-sm text-slate-900">Independent Status</h3>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    Witnesses must not be heirs receiving any legacy under the drafted Will (Section 67).
+                    Witnesses must not be beneficiaries receiving any legacy under the drafted Will (Section 67).
                   </p>
                 </div>
               </div>
@@ -593,15 +593,15 @@ export default function RaipurLocationClient({ faqs }: Props) {
                   <span>REGISTRATION STATUS</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  2. Is Will Filing Needed in Chhattisgarh?
+                  2. Is Will Registration Mandatory in Chhattisgarh?
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Under Section 18(e) of the Filing Act, 1908, registering a Will is entirely <strong>a choice</strong> in the State of Chhattisgarh.
-                  An plain Will signed on plain white A4 paper is legally valid and admissible in evidence before revenue officers and civil judges, provided the formal rules of Section 63 of the Indian Succession Act are fulfilled.
+                  Under Section 18(e) of the Registration Act, 1908, registering a Will is entirely <strong>optional</strong> in the State of Chhattisgarh.
+                  An unregistered Will signed on plain white A4 paper is valid and admissible in evidence before revenue officers and civil judges, provided the formal rules of Section 63 of the Indian Succession Act are fulfilled.
                 </p>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
                   Still, estate lawyers in Raipur strongly urge Will makers to formally register their Will through the Chhattisgarh NGDRS system.
-                  Filing produces an immutable government record in Book III, creating a strong legal presumption of authenticity under Section 60:
+                  Registration produces an immutable government record in Book III, creating a strong legal presumption of authenticity under Section 60:
                 </p>
               </div>
 
@@ -610,9 +610,9 @@ export default function RaipurLocationClient({ faqs }: Props) {
                 <table className="w-full text-left border-collapse text-xs sm:text-sm">
                   <thead>
                     <tr className="bg-slate-100/80 border-b border-slate-200 text-slate-800">
-                      <th className="p-4 font-bold">Estate Parameter</th>
-                      <th className="p-4 font-bold text-rose-900 bg-rose-50/60">Filed Will (Raipur SRO)</th>
-                      <th className="p-4 font-bold text-slate-800 bg-slate-50/60">Plain Will (Plain Paper)</th>
+                      <th className="p-4 font-bold">Succession Parameter</th>
+                      <th className="p-4 font-bold text-rose-900 bg-rose-50/60">Registered Will (Raipur SRO)</th>
+                      <th className="p-4 font-bold text-slate-800 bg-slate-50/60">Unregistered Will (Plain Paper)</th>
                     </tr>
                   </thead>
                   <tbody className="divide-y divide-slate-100 text-slate-700">
@@ -622,23 +622,23 @@ export default function RaipurLocationClient({ faqs }: Props) {
                       <td className="p-4 bg-slate-50/20">Kept in private possession; high risk of physical loss, theft, or destruction</td>
                     </tr>
                     <tr>
-                      <td className="p-4 font-semibold">Risk of Forgery Fights</td>
+                      <td className="p-4 font-semibold">Risk of Forgery Disputes</td>
                       <td className="p-4 bg-rose-50/20">Negligible. Biometric thumb impressions and photos recorded before SRO</td>
                       <td className="p-4 bg-slate-50/20">Elevated. Discontented relatives routinely claim signature manipulation or forgery</td>
                     </tr>
                     <tr>
-                      <td className="p-4 font-semibold">RDA &amp; NRANVP Name Change</td>
-                      <td className="p-4 bg-rose-50/20">Expedited name change in Kamal Vihar or Nava Raipur with certified copy from SRO</td>
-                      <td className="p-4 bg-slate-50/20">Officers often demand non-objection sworn notes from all Class I legal heirs</td>
+                      <td className="p-4 font-semibold">RDA &amp; NRANVP Mutation</td>
+                      <td className="p-4 bg-rose-50/20">Faster mutation in Kamal Vihar or Nava Raipur with certified copy from SRO</td>
+                      <td className="p-4 bg-slate-50/20">Officers often demand non-objection affidavits from all Class I legal heirs</td>
                     </tr>
                     <tr>
                       <td className="p-4 font-semibold">Proof Presumption</td>
-                      <td className="p-4 bg-rose-50/20">Strong judicial presumption of genuine signing under Section 60 Filing Act</td>
-                      <td className="p-4 bg-slate-50/20">Heir carries full burden of proving sound mind and absence of fraud</td>
+                      <td className="p-4 bg-rose-50/20">Strong judicial presumption of genuine signing under Section 60 Registration Act</td>
+                      <td className="p-4 bg-slate-50/20">Beneficiary carries full burden of proving sound mind and absence of fraud</td>
                     </tr>
                     <tr>
                       <td className="p-4 font-semibold">Chhattisgarh SRO Fee</td>
-                      <td className="p-4 bg-rose-50/20 font-bold text-[#C65378]">Nominal flat fee (₹100 to ₹500)</td>
+                      <td className="p-4 bg-rose-50/20 font-bold text-[#C65378]">Small flat fee (₹100 to ₹500)</td>
                       <td className="p-4 bg-slate-50/20 font-bold text-slate-700">₹0 out-of-pocket cost</td>
                     </tr>
                   </tbody>
@@ -654,22 +654,22 @@ export default function RaipurLocationClient({ faqs }: Props) {
                   <span>HIGH COURT PRECEDENTS</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  3. Raipur Probate Rules: Non-Presidency Town Law
+                  3. Raipur Probate Rules: Now Optional Across India
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  A common point of confusion among asset owners in Raipur is whether getting court probate from a civil judge is legally necessary.
+                  A common point of confusion among property owners in Raipur is whether getting court probate from a civil judge is legally needed.
                   The clear legal position is <strong>no</strong>.
                 </p>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Under Section 213 read in conjunction with Section 57(a) and 57(b) of the Indian Succession Act, 1925, getting court probate is needed only if the Will was signed within, or disposes of land and flats located within, the historic presidency towns of Mumbai, Kolkata, or Chennai.
-                  Raipur and the entire state of Chhattisgarh fall under non-presidency area, governed by the High Court of Chhattisgarh at Bilaspur.
+                  Probate is no longer mandatory anywhere in India. The Repealing and Amending Act, 2025 removed Section 213, the old rule for Mumbai, Kolkata, and Chennai.
+                  Raipur and the rest of Chhattisgarh follow the same rule under the High Court of Chhattisgarh at Bilaspur.
                 </p>
               </div>
 
               <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                 <div className="bg-white rounded-3xl border border-slate-200/90 p-6 shadow-xs space-y-3">
                   <span className="px-3 py-1 rounded-full bg-emerald-100 text-emerald-800 text-xs font-extrabold uppercase">
-                    General Principle: Probate A Choice
+                    General Principle: Probate Optional
                   </span>
                   <h3 className="font-bold text-base text-slate-900">
                     Chhattisgarh High Court Jurisprudence
@@ -679,7 +679,7 @@ export default function RaipurLocationClient({ faqs }: Props) {
                   </p>
                   <div className="pt-2 text-xs text-slate-500 flex items-center gap-1.5">
                     <Check className="w-3.5 h-3.5 text-emerald-600" />
-                    <span>Permits direct RDA name change, bank claim payout, and share transfer</span>
+                    <span>Permits direct RDA mutation, bank claim payout, and share transfer</span>
                   </div>
                 </div>
 
@@ -691,7 +691,7 @@ export default function RaipurLocationClient({ faqs }: Props) {
                     When Should You Consider Probate in Raipur?
                   </h3>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                    Filing an a choice probate form before the District Judge at the Raipur District Court Complex (near Kutchery Chowk) is beneficial if legal heirs contest the Will, if substantial family plant units are involved, or if multinational banks raise objections.
+                    Filing an optional probate application before the District Judge at the Raipur District Court Complex (near Kutchery Chowk) is beneficial if legal heirs contest the Will, if large ancestral industrial units are involved, or if multinational banks raise objections.
                   </p>
                   <div className="pt-2 text-xs text-slate-500 flex items-center gap-1.5">
                     <AlertTriangle className="w-3.5 h-3.5 text-[#C65378]" />
@@ -706,14 +706,14 @@ export default function RaipurLocationClient({ faqs }: Props) {
               <div className="space-y-2">
                 <div className="flex items-center gap-2 text-xs font-black uppercase tracking-wider text-[#C65378]">
                   <MapPin className="w-4 h-4 text-[#C65378]" />
-                  <span>SRO JURISDICTION DIRECTORY</span>
+                  <span>SRO JURISDICTION LIST</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
                   4. Raipur SRO Directory: Civil Lines, Pandri &amp; Nava
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Under Section 32 of the Filing Act, 1908, a Will can be presented for filing at the SRO office within whose sub-district the Will maker resides.
-                  Select your area below to view the designated SRO office, address, and operational details:
+                  Under Section 32 of the Registration Act, 1908, a Will can be presented for registration at the SRO office within whose sub-district the Will maker resides.
+                  Select your area below to view the named SRO office, address, and operational details:
                 </p>
               </div>
 
@@ -823,7 +823,7 @@ export default function RaipurLocationClient({ faqs }: Props) {
                   5. Local Coverage: Raipur &amp; Nava Raipur Atal Nagar
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Estate assets in Raipur span upscale home residences in Shankar Nagar and Civil Lines, expansive RDA schemes like Kamal Vihar, greenfield smart city developments in Nava Raipur Atal Nagar, shop wholesale centers in Pandri, and heavy steel plant complexes in Urla and Siltara. Our estate lawyers deliver customized legal drafting, Chhattisgarh NGDRS e-Panjiyan slot scheduling, and SRO accompaniment across all key micro-markets:
+                  Estate assets in Raipur span upscale homes in Shankar Nagar and Civil Lines, expansive RDA schemes like Kamal Vihar, greenfield smart city developments in Nava Raipur Atal Nagar, commercial wholesale centers in Pandri, and heavy steel industrial complexes in Urla and Siltara. Our estate lawyers deliver custom legal drafting, Chhattisgarh NGDRS e-Panjiyan slot booking, and SRO support across all key micro-markets:
                 </p>
               </div>
 
@@ -834,7 +834,7 @@ export default function RaipurLocationClient({ faqs }: Props) {
                     <div className="flex items-center justify-between gap-2">
                       <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-rose-50 text-[#C65378] border border-rose-100">
                         <MapPin className="w-3.5 h-3.5" />
-                        North-East Luxury Belt
+                        North-East High-end Belt
                       </span>
                       <span className="text-[11px] font-semibold text-slate-500 bg-slate-100 px-2.5 py-1 rounded-lg">
                         SRO Raipur 1 (Civil Lines)
@@ -854,7 +854,7 @@ export default function RaipurLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Specialized <strong>Will drafting on Shankar Nagar and Civil Lines</strong> for premium freehold bungalows, duplex kothis, and high-rise apartments. Codifies clear title devolution for home estates, bank locker allocations, mutual funds, and precious family jewelry to prevent co-parcenary split fights.
+                      Expert <strong>Will drafting on Shankar Nagar and Civil Lines</strong> for premium freehold bungalows, duplex kothis, and high-rise flats. Codifies clear title devolution for housing estates, bank locker allocations, mutual funds, and precious family jewelry to prevent co-parcenary partition disputes.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -863,7 +863,7 @@ export default function RaipurLocationClient({ faqs }: Props) {
                         <span>SRO Hub: District Collectorate, Civil Lines</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Chhattisgarh NGDRS slot booking, lawyer physical attendance, and Section 31 doorstep signing for senior citizens.
+                        Chhattisgarh NGDRS slot booking, lawyer physical attendance, and Section 31 doorstep signing for seniors.
                       </p>
                     </div>
                   </div>
@@ -907,7 +907,7 @@ export default function RaipurLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Customized <strong>Will drafting in Kamal Vihar</strong> and Nava Raipur Atal Nagar for plotted home schemes and smart sector apartments. Includes precise clauses for NRANVP 99-year leasehold estate, RDA allotment letter transfers, and direct city tax name change without court estate papers.
+                      Custom <strong>Will drafting in Kamal Vihar</strong> and Nava Raipur Atal Nagar for plotted home schemes and smart sector flats. Includes precise clauses for NRANVP 99-year leasehold succession, RDA allotment letter transfers, and direct municipal tax mutation without court succession certificates.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -916,7 +916,7 @@ export default function RaipurLocationClient({ faqs }: Props) {
                         <span>SRO Hub: Sector 19 Mantralaya Zone &amp; Collectorate</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        RDA allotment record check, NRANVP lease estate drafting, and e-Panjiyan Book III filing.
+                        RDA allotment record check, NRANVP lease succession drafting, and e-Panjiyan Book III registration.
                       </p>
                     </div>
                   </div>
@@ -941,7 +941,7 @@ export default function RaipurLocationClient({ faqs }: Props) {
                     <div className="flex items-center justify-between gap-2">
                       <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-rose-50 text-[#C65378] border border-rose-100">
                         <MapPin className="w-3.5 h-3.5" />
-                        Prime Shop Core
+                        Prime Commercial Core
                       </span>
                       <span className="text-[11px] font-semibold text-slate-500 bg-slate-100 px-2.5 py-1 rounded-lg">
                         SRO Raipur 2 (Pandri)
@@ -961,7 +961,7 @@ export default function RaipurLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Specialized <strong>Will drafting in Pandri and Devendra Nagar</strong> for business families owning shop showrooms, textile wholesale shops, and home floors. Protects business continuity through partnership equity bequests, proprietary trade licenses, director loans, and shop asset split.
+                      Expert <strong>Will drafting in Pandri and Devendra Nagar</strong> for business families owning commercial showrooms, textile wholesale shops, and home floors. Protects business continuity through partnership equity bequests, proprietary trade licenses, director loans, and commercial asset split.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -970,13 +970,13 @@ export default function RaipurLocationClient({ faqs }: Props) {
                         <span>SRO Hub: Near Cloth Market Complex, Pandri</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Business equity transfer, shop asset papers, and expedited Book III filing.
+                        Business equity transmission, commercial property papers, and faster Book III registration.
                       </p>
                     </div>
                   </div>
 
                   <div className="pt-4 mt-4 border-t border-slate-100 flex items-center justify-between">
-                    <span className="text-xs font-bold text-slate-500">Shop &amp; Home</span>
+                    <span className="text-xs font-bold text-slate-500">Commercial &amp; Home</span>
                     <Link
                       href="/start"
                       onClick={handleStartDraft}
@@ -995,7 +995,7 @@ export default function RaipurLocationClient({ faqs }: Props) {
                     <div className="flex items-center justify-between gap-2">
                       <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-rose-50 text-[#C65378] border border-rose-100">
                         <MapPin className="w-3.5 h-3.5" />
-                        Luxury Lakeside Corridor
+                        High-end Lakeside Corridor
                       </span>
                       <span className="text-[11px] font-semibold text-slate-500 bg-slate-100 px-2.5 py-1 rounded-lg">
                         SRO Raipur 1 (Collectorate)
@@ -1014,7 +1014,7 @@ export default function RaipurLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Exclusive <strong>Will drafting on VIP Road and Telibandha</strong> for luxury gated communities, villas, penthouses, and shop plots. Formulates clear life-interest covenants for surviving spouses, structured trust bequeathals for minor grandchildren, and overseas investment transfer clauses for NRI family members.
+                      Exclusive <strong>Will drafting on VIP Road and Telibandha</strong> for high-end gated communities, villas, penthouses, and commercial plots. Formulates clear life-interest covenants for surviving spouses, structured trust bequeathals for minor grandchildren, and overseas investment transfer clauses for NRI family members.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1023,7 +1023,7 @@ export default function RaipurLocationClient({ faqs }: Props) {
                         <span>SRO Hub: Civil Lines / Katora Talab Road</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        High-net-worth estate structuring, private family asset mapping, and priority SRO coordination.
+                        High-net-worth estate structuring, private family asset mapping, and priority SRO support.
                       </p>
                     </div>
                   </div>
@@ -1048,19 +1048,19 @@ export default function RaipurLocationClient({ faqs }: Props) {
                     <div className="flex items-center justify-between gap-2">
                       <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-rose-50 text-[#C65378] border border-rose-100">
                         <MapPin className="w-3.5 h-3.5" />
-                        Plant &amp; Manufacturing
+                        Industrial &amp; Manufacturing
                       </span>
                       <span className="text-[11px] font-semibold text-slate-500 bg-slate-100 px-2.5 py-1 rounded-lg">
-                        SRO Dharsiwa (Plant)
+                        SRO Dharsiwa (Industrial)
                       </span>
                     </div>
 
                     <h3 className="font-extrabold text-lg text-slate-900 group-hover:text-[#C65378] transition-colors">
-                      Will Drafting in Urla &amp; Siltara Plant Belt
+                      Will Drafting in Urla &amp; Siltara Industrial Belt
                     </h3>
 
                     <div className="flex flex-wrap gap-1.5 text-[11px] text-slate-600">
-                      <span className="px-2 py-0.5 rounded-md bg-slate-100 font-medium">Urla Plant Area</span>
+                      <span className="px-2 py-0.5 rounded-md bg-slate-100 font-medium">Urla Industrial Area</span>
                       <span className="px-2 py-0.5 rounded-md bg-slate-100 font-medium">Siltara Growth Centre</span>
                       <span className="px-2 py-0.5 rounded-md bg-slate-100 font-medium">Bhanpuri</span>
                       <span className="px-2 py-0.5 rounded-md bg-slate-100 font-medium">Birgaon</span>
@@ -1068,7 +1068,7 @@ export default function RaipurLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Full <strong>Will drafting in Urla and Siltara</strong> for industrialists operating sponge iron plants, steel rolling mills, and logistics parks. Structures estate for CSIDC leasehold plant plots, corporate shareholdings under Companies Act 2013, factory machinery, and bank guarantees to prevent operational freeze.
+                      Full <strong>Will drafting in Urla and Siltara</strong> for industrialists operating sponge iron plants, steel rolling mills, and logistics parks. Structures succession for CSIDC leasehold industrial plots, corporate shareholdings under Companies Act 2013, factory machinery, and bank guarantees to prevent operational freeze.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1077,7 +1077,7 @@ export default function RaipurLocationClient({ faqs }: Props) {
                         <span>SRO Hub: Tehsil Office Complex, Dharsiwa</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        CSIDC plant lease transfer advisory, corporate share transfer clauses, and Book III filing.
+                        CSIDC industrial lease transfer advisory, corporate share transfer clauses, and Book III registration.
                       </p>
                     </div>
                   </div>
@@ -1090,7 +1090,7 @@ export default function RaipurLocationClient({ faqs }: Props) {
                       aria-label="Will Drafting Services in Urla Siltara"
                       className="inline-flex items-center gap-1.5 text-xs font-bold text-[#C65378] hover:text-[#a13c5d] group-hover:translate-x-0.5 transition-all"
                     >
-                      <span>Draft Plant Will</span>
+                      <span>Draft Industrial Will</span>
                       <ArrowRight className="w-3.5 h-3.5" />
                     </Link>
                   </div>
@@ -1122,7 +1122,7 @@ export default function RaipurLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Focused <strong>Will drafting in Samta Colony and Choubey Colony</strong> for multi-generational family homes, family bungalows, and clinic establishments. Resolves family versus self-acquired asset complexities, specifies clear floor-wise distributions for siblings, and secures medical sound-mind papers for elderly Will makers.
+                      Focused <strong>Will drafting in Samta Colony and Choubey Colony</strong> for multi-generational family homes, ancestral bungalows, and clinic establishments. Resolves ancestral versus self-acquired property complexities, specifies clear floor-wise distributions for siblings, and secures medical sound-mind certificates for older Will makers.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1131,13 +1131,13 @@ export default function RaipurLocationClient({ faqs }: Props) {
                         <span>SRO Hub: Pandri &amp; Civil Lines Collectorate</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Doorstep filing for senior residents, family asset estate advice, and NGDRS slot booking.
+                        Doorstep registration for senior residents, ancestral property succession advice, and NGDRS slot booking.
                       </p>
                     </div>
                   </div>
 
                   <div className="pt-4 mt-4 border-t border-slate-100 flex items-center justify-between">
-                    <span className="text-xs font-bold text-slate-500">Family Homes &amp; Modern Floors</span>
+                    <span className="text-xs font-bold text-slate-500">Ancestral Homes &amp; Modern Floors</span>
                     <Link
                       href="/start"
                       onClick={handleStartDraft}
@@ -1157,14 +1157,14 @@ export default function RaipurLocationClient({ faqs }: Props) {
               <div className="space-y-2">
                 <div className="flex items-center gap-2 text-xs font-black uppercase tracking-wider text-[#C65378]">
                   <FileCheck className="w-4 h-4 text-[#C65378]" />
-                  <span>REGISTRATION PROTOCOL</span>
+                  <span>REGISTRATION STEPS</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
                   6. Step-by-Step SOP: Chhattisgarh NGDRS Portal
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Registering a Will in Raipur is signed through the Chhattisgarh National Generic Paper Filing System (NGDRS) portal.
-                  Follow our checked 5-stage standard operating step:
+                  Registering a Will in Raipur is signed through the Chhattisgarh National Generic Paper Registration System (NGDRS) portal.
+                  Follow our checked 5-stage standard operating process:
                 </p>
               </div>
 
@@ -1175,10 +1175,10 @@ export default function RaipurLocationClient({ faqs }: Props) {
                   </span>
                   <div className="space-y-1">
                     <h3 className="font-bold text-sm sm:text-base text-slate-900">
-                      Asset Inventory &amp; Heir Structuring
+                      Asset Inventory &amp; Beneficiary Structuring
                     </h3>
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Compile complete papers for your Raipur holdings: RDA plot numbers in Kamal Vihar, Nava Raipur lease details, Bhuiyan farm Khasra numbers, bank accounts, and trading partnership shares. Appoint your primary heirs and select an honest executor.
+                      Compile complete papers for your Raipur holdings: RDA plot numbers in Kamal Vihar, Nava Raipur lease details, Bhuiyan farm Khasra numbers, bank accounts, and trading partnership shares. Appoint your primary beneficiaries and select an honest executor.
                     </p>
                   </div>
                 </div>
@@ -1189,10 +1189,10 @@ export default function RaipurLocationClient({ faqs }: Props) {
                   </span>
                   <div className="space-y-1">
                     <h3 className="font-bold text-sm sm:text-base text-slate-900">
-                      Drafting with Legal Estate Clauses
+                      Drafting with Legal Succession Clauses
                     </h3>
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Draft your Will incorporating imperative legal clauses: revocation of prior testaments, clear allocation of specific assets, residuary bequest rules, executor powers, and survivorship covenants tailored for Chhattisgarh revenue name change rules.
+                      Draft your Will incorporating imperative legal clauses: revocation of prior testaments, clear allocation of specific assets, residuary bequest rules, executor powers, and survivorship covenants tailored for Chhattisgarh revenue mutation rules.
                     </p>
                   </div>
                 </div>
@@ -1203,10 +1203,10 @@ export default function RaipurLocationClient({ faqs }: Props) {
                   </span>
                   <div className="space-y-1">
                     <h3 className="font-bold text-sm sm:text-base text-slate-900">
-                      Signing Before Two Independent Witnesses
+                      Signing Before Two Neutral Witnesses
                     </h3>
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Print the drafted Will on plain white A4 paper. The Will maker signs or affixes thumb impressions on every single page in the simultaneous presence of two independent adult witnesses who sign their names and addresses as attesters.
+                      Print the drafted Will on plain white A4 paper. The Will maker signs or affixes thumb impressions on every single page in front of two neutral adult witnesses who sign their names and addresses as attesters.
                     </p>
                   </div>
                 </div>
@@ -1220,7 +1220,7 @@ export default function RaipurLocationClient({ faqs }: Props) {
                       NGDRS Chhattisgarh Citizen Data Entry &amp; Slot Booking
                     </h3>
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Log on to <code>ngdrs.cg.gov.in</code>. Enter citizen data, party details (Will maker and witnesses), select the designated Raipur SRO office, pay the nominal government fee online, and download your official appointment slip with time slot.
+                      Log on to <code>ngdrs.cg.gov.in</code>. Enter citizen data, party details (Will maker and witnesses), select the named Raipur SRO office, pay the small government fee online, and download your official appointment slip with time slot.
                     </p>
                   </div>
                 </div>
@@ -1231,10 +1231,10 @@ export default function RaipurLocationClient({ faqs }: Props) {
                   </span>
                   <div className="space-y-1">
                     <h3 className="font-bold text-sm sm:text-base text-slate-900">
-                      Biometric Capture &amp; SRO Book III Filing
+                      Biometric Capture &amp; SRO Book III Registration
                     </h3>
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Visit the SRO office with your two witnesses and original Aadhaar cards. The SRO verifies personal identities, records digital fingerprints and photographs, and enters the paper into official Book III registers, providing a certified filed copy.
+                      Visit the SRO office with your two witnesses and Aadhaar cards. The SRO verifies personal identities, records digital fingerprints and photos, and enters the paper into official Book III registers, providing a certified registered copy.
                     </p>
                   </div>
                 </div>
@@ -1249,10 +1249,10 @@ export default function RaipurLocationClient({ faqs }: Props) {
                   <span>DOORSTEP REGISTRATION</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  7. Section 31 Home Visit: Doorstep Will Filing
+                  7. Section 31 Home Visit: Doorstep Will Registration
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Under <strong>Section 31 of the Filing Act, 1908</strong>, Will makers who are unable to travel to the SRO office due to advanced age, severe illness, paralysis, or hospitalization can request the SRO to attend their private residence or hospital room in Raipur.
+                  Under <strong>Section 31 of the Registration Act, 1908</strong>, Will makers who are unable to travel to the SRO office due to advanced age, severe illness, paralysis, or hospitalization can request the SRO to attend their private home or hospital room in Raipur.
                 </p>
               </div>
 
@@ -1264,7 +1264,7 @@ export default function RaipurLocationClient({ faqs }: Props) {
                       Eligible Situations
                     </span>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Senior citizens over 70, bedridden patients, Will makers in intensive care across Raipur hospitals (AIIMS Raipur, Ramkrishna Care, NH MMI Narayana), or hospice care.
+                      Seniors over 70, bedridden patients, Will makers in intensive care across Raipur hospitals (AIIMS Raipur, Ramkrishna Care, NH MMI Narayana), or hospice care.
                     </p>
                   </div>
 
@@ -1274,17 +1274,17 @@ export default function RaipurLocationClient({ faqs }: Props) {
                       Legal Formalities
                     </span>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      A formal commission requisition submitted to the District Registrar, backed by a medical fitness paper from a filed MBBS practitioner certifying sound mental capacity.
+                      A formal commission requisition submitted to the District Registrar, backed by a medical fitness certificate from a registered MBBS practitioner certifying sound mental capacity.
                     </p>
                   </div>
 
                   <div className="p-4 rounded-2xl bg-slate-50 border border-slate-100 space-y-1.5">
                     <span className="font-bold text-xs text-slate-900 block flex items-center gap-1.5">
                       <Stamp className="w-3.5 h-3.5 text-[#C65378]" />
-                      Doorstep Step
+                      Doorstep Process
                     </span>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      The SRO visits the residence with biometric equipment, confirms the Will maker&apos;s voluntariness, collects thumb impressions and photos, and seals the filing.
+                      The SRO visits the residence with biometric equipment, confirms the Will maker&apos;s voluntariness, collects thumb impressions and photos, and seals the registration.
                     </p>
                   </div>
                 </div>
@@ -1313,7 +1313,7 @@ export default function RaipurLocationClient({ faqs }: Props) {
                   8. Raipur Will Papers: Pre-Filing Checklist
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Review the necessary papers prior to drafting and visiting the Raipur SRO office. Use our free checklist to track your readiness:
+                  Review the needed papers before drafting and visiting the Raipur SRO office. Use our free checklist to track your readiness:
                 </p>
               </div>
 
@@ -1321,7 +1321,7 @@ export default function RaipurLocationClient({ faqs }: Props) {
               <div className="bg-white rounded-3xl border border-slate-200/90 p-6 md:p-8 shadow-xs space-y-5">
                 <div className="flex items-center justify-between pb-4 border-b border-slate-100">
                   <span className="font-extrabold text-sm sm:text-base text-slate-900">
-                    Needed Dossier Checklist
+                    Mandatory Dossier Checklist
                   </span>
                   <span className="px-3 py-1 rounded-full bg-rose-50 text-[#C65378] font-bold text-xs">
                     {checkedCount} of {checklist.length} Completed
@@ -1372,7 +1372,7 @@ export default function RaipurLocationClient({ faqs }: Props) {
                   <span>LOCAL ASSET CLASSES</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  9. Raipur Asset Types: RDA Plots &amp; Business Units
+                  9. Raipur Property Types: RDA Plots &amp; Business Units
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
                   Estate planning in Raipur requires tailored legal structuring across distinct local real estate and business classes:
@@ -1388,7 +1388,7 @@ export default function RaipurLocationClient({ faqs }: Props) {
                     RDA Allotment Plots &amp; Schemes
                   </h3>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                    Raipur Development Office (RDA) schemes like Kamal Vihar, Indraprastha, and Kaushalya Mata Vihar require specific allotment schedule references. Our drafts incorporate RDA transfer covenants, making sure smooth lease-to-freehold conversion and direct office estate without objections.
+                    Raipur Development Authority (RDA) schemes like Kamal Vihar, Indraprastha, and Kaushalya Mata Vihar require specific allotment schedule references. Our drafts incorporate RDA transfer covenants, ensuring smooth lease-to-freehold conversion and direct office succession without objections.
                   </p>
                 </div>
 
@@ -1397,10 +1397,10 @@ export default function RaipurLocationClient({ faqs }: Props) {
                     <Landmark className="w-4 h-4" />
                   </div>
                   <h3 className="font-extrabold text-base text-slate-900">
-                    Nava Raipur Atal Nagar Smart City Assets
+                    Nava Raipur Atal Nagar Smart City Properties
                   </h3>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                    Assets under Nava Raipur Atal Nagar Vikas Pradhikaran (NRANVP) operate under structured 99-year lease deeds or freehold allotments. We draft estate clauses compliant with NRANVP Estate Office protocols to prevent lease forfeiture or costly legal heir court fights.
+                    Properties under Nava Raipur Atal Nagar Vikas Pradhikaran (NRANVP) operate under structured 99-year lease deeds or freehold allotments. We draft succession clauses compliant with NRANVP Estate Department steps to prevent lease forfeiture or costly legal heir litigation.
                   </p>
                 </div>
 
@@ -1412,7 +1412,7 @@ export default function RaipurLocationClient({ faqs }: Props) {
                     Steel, Sponge Iron &amp; Trading Firm Equity
                   </h3>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                    Raipur is home to thousands of plant units in Urla and Siltara and wholesale trading firms in Pandri. We draft specific corporate bequests for private limited equity, partnership capital, trade licenses, and promoter loan accounts to maintain unbroken family control.
+                    Raipur is home to thousands of industrial units in Urla and Siltara and wholesale trading firms in Pandri. We draft specific corporate bequests for private limited equity, partnership capital, trade licenses, and promoter loan accounts to maintain unbroken family control.
                   </p>
                 </div>
 
@@ -1424,7 +1424,7 @@ export default function RaipurLocationClient({ faqs }: Props) {
                     Farm Farmland &amp; Bhuiyan Records
                   </h3>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                    Estate of rural farmlands and farmhouses in Dharsiwa, Abhanpur, and Mandir Hasaud is governed by the Chhattisgarh Land Revenue Code, 1959. A filed Will enables direct Tahsildar name change on the state Bhuiyan digital land portal (bhuiyan.cg.nic.in).
+                    Succession of rural farmlands and farmhouses in Dharsiwa, Abhanpur, and Mandir Hasaud is governed by the Chhattisgarh Land Revenue Code, 1959. A registered Will enables direct Tahsildar mutation on the state Bhuiyan digital land portal (bhuiyan.cg.nic.in).
                   </p>
                 </div>
               </div>
@@ -1438,10 +1438,10 @@ export default function RaipurLocationClient({ faqs }: Props) {
                   <span>GOVERNMENT SCHEDULE</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  10. Chhattisgarh Will Filing Fees &amp; Stamp Duty
+                  10. Chhattisgarh Will Registration Fees &amp; Stamp Duty
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Will filing in Chhattisgarh is highly affordable because Will instruments are exempt from ad-valorem asset stamp duty.
+                  Will registration in Chhattisgarh is highly affordable because Will instruments are exempt from ad-valorem property stamp duty.
                   Below is the official fee structure applicable across Raipur SRO offices:
                 </p>
               </div>
@@ -1452,19 +1452,19 @@ export default function RaipurLocationClient({ faqs }: Props) {
                     <tr className="bg-slate-100/80 border-b border-slate-200 text-slate-800">
                       <th className="p-4 font-bold">Head of Government Fee</th>
                       <th className="p-4 font-bold">Prescribed Amount (INR)</th>
-                      <th className="p-4 font-bold">Legal Office &amp; Notes</th>
+                      <th className="p-4 font-bold">Legal Authority &amp; Notes</th>
                     </tr>
                   </thead>
                   <tbody className="divide-y divide-slate-100 text-slate-700">
                     <tr>
                       <td className="p-4 font-semibold">Stamp Duty</td>
-                      <td className="p-4 font-extrabold text-emerald-700">₹0 (Completely Exempt)</td>
+                      <td className="p-4 font-extrabold text-emerald-700">₹0 (Fully Exempt)</td>
                       <td className="p-4 text-slate-600">Indian Stamp Act, 1899. Wills attract no stamp duty anywhere in India</td>
                     </tr>
                     <tr>
-                      <td className="p-4 font-semibold">Government Filing Fee</td>
+                      <td className="p-4 font-semibold">Government Registration Fee</td>
                       <td className="p-4 font-extrabold text-[#C65378]">₹100 to ₹500</td>
-                      <td className="p-4 text-slate-600">Shop Tax (Filing) Office Chhattisgarh Book III schedule</td>
+                      <td className="p-4 text-slate-600">Commercial Tax (Registration) Office Chhattisgarh Book III schedule</td>
                     </tr>
                     <tr>
                       <td className="p-4 font-semibold">NGDRS User &amp; Scanning Fee</td>
@@ -1477,9 +1477,9 @@ export default function RaipurLocationClient({ faqs }: Props) {
                       <td className="p-4 text-slate-600">Official fee for SRO home or hospital visit across Raipur district</td>
                     </tr>
                     <tr>
-                      <td className="p-4 font-semibold">Certified Copy of Filed Will</td>
+                      <td className="p-4 font-semibold">Certified Copy of Registered Will</td>
                       <td className="p-4">₹100 to ₹200</td>
-                      <td className="p-4 text-slate-600">Issued to the Will maker during lifetime or to heirs post demise</td>
+                      <td className="p-4 text-slate-600">Issued to the Will maker during lifetime or to beneficiaries post demise</td>
                     </tr>
                   </tbody>
                 </table>
@@ -1494,10 +1494,10 @@ export default function RaipurLocationClient({ faqs }: Props) {
                   <span>PLANS &amp; PRICING</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  11. Transparent Pricing: Raipur Will Drafting Plans
+                  11. Clear Pricing: Raipur Will Drafting Plans
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Choose the transparent legal plan tailored to your family estate rules in Raipur and Nava Raipur:
+                  Choose the clear legal plan tailored to your family estate rules in Raipur and Nava Raipur:
                 </p>
               </div>
 
@@ -1512,10 +1512,10 @@ export default function RaipurLocationClient({ faqs }: Props) {
                       Online Will Drafting
                     </h3>
                     <div className="text-3xl font-black text-slate-900">
-                      ₹1,990
+                      ₹2,490
                     </div>
                     <p className="text-xs text-slate-600">
-                      Ideal for single Will makers with home flats, bank savings, and simple nuclear family split.
+                      Ideal for individual Will makers with flats, bank savings, and simple nuclear family split.
                     </p>
                     <ul className="space-y-2.5 text-xs text-slate-700 pt-3 border-t border-slate-100">
                       <li className="flex items-center gap-2">
@@ -1558,13 +1558,13 @@ export default function RaipurLocationClient({ faqs }: Props) {
                       Lawyer Assisted
                     </span>
                     <h3 className="font-extrabold text-xl text-slate-900">
-                      Senior Lawyer Talk
+                      Senior Lawyer Consultation
                     </h3>
                     <div className="text-3xl font-black text-slate-900">
                       ₹4,990
                     </div>
                     <p className="text-xs text-slate-600">
-                      Designed for families with multiple RDA assets, shop shops in Pandri, or complex business estate.
+                      Designed for families with multiple RDA properties, commercial shops in Pandri, or complex business succession.
                     </p>
                     <ul className="space-y-2.5 text-xs text-slate-700 pt-3 border-t border-slate-100">
                       <li className="flex items-center gap-2">
@@ -1573,11 +1573,11 @@ export default function RaipurLocationClient({ faqs }: Props) {
                       </li>
                       <li className="flex items-center gap-2">
                         <Check className="w-3.5 h-3.5 text-emerald-600 shrink-0" />
-                        <span>Customized RDA Kamal Vihar clauses</span>
+                        <span>Custom RDA Kamal Vihar clauses</span>
                       </li>
                       <li className="flex items-center gap-2">
                         <Check className="w-3.5 h-3.5 text-emerald-600 shrink-0" />
-                        <span>Trading &amp; plant shareholding planning</span>
+                        <span>Trading &amp; industrial shareholding planning</span>
                       </li>
                       <li className="flex items-center gap-2">
                         <Check className="w-3.5 h-3.5 text-emerald-600 shrink-0" />
@@ -1590,7 +1590,7 @@ export default function RaipurLocationClient({ faqs }: Props) {
                       href="/contact"
                       className="w-full py-3 rounded-full bg-[#C65378] text-white font-bold text-xs sm:text-sm hover:bg-[#a13c5d] transition-all flex items-center justify-center gap-2 cursor-pointer shadow-md shadow-[#C65378]/25"
                     >
-                      <span>Book Lawyer Talk</span>
+                      <span>Book Lawyer Consultation</span>
                       <ArrowRight className="w-3.5 h-3.5" />
                     </a>
                   </div>
@@ -1603,7 +1603,7 @@ export default function RaipurLocationClient({ faqs }: Props) {
                       Full SRO Support
                     </span>
                     <h3 className="font-extrabold text-xl text-slate-900">
-                      Full SRO Filing &amp; Doorstep
+                      Full SRO Registration &amp; Doorstep
                     </h3>
                     <div className="text-3xl font-black text-slate-900">
                       ₹9,990
@@ -1626,7 +1626,7 @@ export default function RaipurLocationClient({ faqs }: Props) {
                       </li>
                       <li className="flex items-center gap-2">
                         <Check className="w-3.5 h-3.5 text-emerald-600 shrink-0" />
-                        <span>Physical lawyer coordination at Raipur SRO</span>
+                        <span>Physical lawyer support at Raipur SRO</span>
                       </li>
                     </ul>
                   </div>
@@ -1635,7 +1635,7 @@ export default function RaipurLocationClient({ faqs }: Props) {
                       href="/contact"
                       className="w-full py-3 rounded-full bg-slate-900 text-white font-bold text-xs sm:text-sm hover:bg-slate-800 transition-all flex items-center justify-center gap-2 cursor-pointer"
                     >
-                      <span>Request SRO Filing</span>
+                      <span>Request SRO Registration</span>
                       <ArrowRight className="w-3.5 h-3.5" />
                     </a>
                   </div>
@@ -1654,7 +1654,7 @@ export default function RaipurLocationClient({ faqs }: Props) {
                   Frequently Asked Questions: Will Drafting in Raipur
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Essential legal answers regarding Will drafting, Chhattisgarh NGDRS filing, probate optionality, and RDA asset estate:
+                  Essential legal answers about Will drafting, Chhattisgarh NGDRS registration, probate optionality, and RDA property succession:
                 </p>
               </div>
 
@@ -1699,7 +1699,7 @@ export default function RaipurLocationClient({ faqs }: Props) {
                   12. Legal References &amp; Chhattisgarh Legal Portals
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Our drafting protocols strictly follow codified Indian statutes and official Chhattisgarh government filing portals:
+                  Our drafting steps strictly follow codified Indian statutes and official Chhattisgarh government registration portals:
                 </p>
               </div>
 
@@ -1709,16 +1709,16 @@ export default function RaipurLocationClient({ faqs }: Props) {
                     Indian Succession Act 1925
                   </span>
                   <p className="text-xs text-slate-600">
-                    Sections 59, 61, 63, and Section 213 (Non-Presidency Town Probate Rules).
+                    Sections 59, 61, and 63. Section 213, the old probate rule, was removed in December 2025.
                   </p>
                 </div>
 
                 <div className="bg-white rounded-2xl border border-slate-200/80 p-5 space-y-1.5 shadow-xs">
                   <span className="font-bold text-xs text-slate-900 block">
-                    Filing Act 1908
+                    Registration Act 1908
                   </span>
                   <p className="text-xs text-slate-600">
-                    Section 18(e) (A Choice Filing) and Section 31 (Doorstep Commission).
+                    Section 18(e) (Optional Registration) and Section 31 (Doorstep Commission).
                   </p>
                 </div>
 
@@ -1736,7 +1736,7 @@ export default function RaipurLocationClient({ faqs }: Props) {
                     High Court Bilaspur Precedents
                   </span>
                   <p className="text-xs text-slate-600">
-                    Affirmed judgments exempting Chhattisgarh Wills from needed probate.
+                    Affirmed judgments exempting Chhattisgarh Wills from compulsory probate.
                   </p>
                 </div>
               </div>
@@ -1745,7 +1745,7 @@ export default function RaipurLocationClient({ faqs }: Props) {
             {/* BOTTOM CONVERSION CTA BANNER */}
             <section className="rounded-3xl bg-gradient-to-br from-[#172228] to-[#212F35] text-white p-8 sm:p-12 text-center space-y-5 shadow-xl">
               <h3 className="text-2xl sm:text-3xl md:text-4xl font-extrabold text-white">
-                Protect Your Raipur Assets &amp; Family Today
+                Protect Your Raipur Properties &amp; Family Today
               </h3>
               <p className="text-sm sm:text-base text-slate-200 max-w-2xl mx-auto leading-relaxed">
                 Do not leave your hard-earned Raipur, Kamal Vihar, and Nava Raipur assets to painful family court battles.
@@ -1763,7 +1763,7 @@ export default function RaipurLocationClient({ faqs }: Props) {
                   href="/contact"
                   className="w-full sm:w-auto px-6 py-3.5 rounded-full bg-white/10 text-white font-bold text-sm sm:text-base hover:bg-white/20 transition-all border border-white/20"
                 >
-                  Book Lawyer Talk
+                  Book Lawyer Consultation
                 </a>
               </div>
             </section>
@@ -1809,7 +1809,7 @@ export default function RaipurLocationClient({ faqs }: Props) {
           >
             <div className="flex items-center justify-between pb-3 border-b border-slate-200">
               <span className="font-bold text-xs sm:text-sm text-slate-900 truncate">
-                Visual Blueprint: Raipur Will Drafting &amp; NGDRS Filing Guide
+                Visual Blueprint: Raipur Will Drafting &amp; NGDRS Registration Guide
               </span>
               <button
                 onClick={() => setShowHighResModal(false)}

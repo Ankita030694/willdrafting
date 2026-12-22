@@ -45,11 +45,11 @@ const TOC_ITEMS = [
   { id: "interactive-calculator", label: "2. Free Fight Risk Tool" },
   { id: "suspicious-circumstances-doctrine", label: "3. Kavita Kanwar & Suspicious Circumstances" },
   { id: "grounds-for-challenging-will", label: "4. Top 6 Grounds for Challenging a Will" },
-  { id: "registered-vs-unregistered-wills", label: "5. Plain vs Filed Wills in Court" },
+  { id: "registered-vs-unregistered-wills", label: "5. Unregistered vs Registered Wills in Court" },
   { id: "section-67-witness-pitfalls", label: "6. Witness Signing Pitfalls: Section 67 Void Bequests" },
-  { id: "video-medical-fitness-protocol", label: "7. Video Recording & Doctor Paper Protocol" },
+  { id: "video-medical-fitness-protocol", label: "7. Video Recording & Doctor Certificate Steps" },
   { id: "comparison-table-grounds", label: "8. Grounds of Fight vs Standard of Proof" },
-  { id: "step-by-step-fortification-sop", label: "9. 5-Point Will Fortification Protocol" },
+  { id: "step-by-step-fortification-sop", label: "9. 5-Point Will Fortification Steps" },
   { id: "practical-court-case-studies", label: "10. Supreme Court & High Court Case Studies" },
   { id: "copy-paste-legal-templates", label: "11. Leaving Out Recitals & Fortification Checklist" },
   { id: "institutional-advocate-profile", label: "12. Legal Backing & Lawyer Profile" },
@@ -60,31 +60,31 @@ const TOC_ITEMS = [
 const FAQS = [
   {
     q: "Can my Will be challenged in court in India?",
-    a: "Yes. Any legal heir or interested person who would inherit under no-Will estate can fight a Will by filing a caveat or lawsuit in civil court. Common grounds include lack of sound mind under Section 59, undue influence or coercion under Section 61, suspicious circumstances under Kavita Kanwar (2020 SC), or failure to comply with two-witness witness signing under Section 63.",
+    a: "Yes. Any legal heir or interested person who would inherit under intestate succession can fight a Will by filing a caveat or lawsuit in civil court. Common grounds include lack of sound mind under Section 59, undue influence or coercion under Section 61, suspicious circumstances under Kavita Kanwar (2020 SC), or failure to comply with two-witness attestation under Section 63.",
   },
   {
     q: "Can I legally disinherit my married daughter or son in my Will?",
-    a: "Yes. In India, a person has complete Will freedom over self-acquired asset and can exclude any child or legal heir. However, under the Supreme Court ruling in Shivakumar v. Sharanabasappa (2020), total exclusion of natural heirs is treated as a suspicious circumstance unless the Will explicitly recites the factual, rational reasons for their exclusion.",
+    a: "Yes. In India, a person has complete Will freedom over self-acquired property and can exclude any child or legal heir. However, under the Supreme Court ruling in Shivakumar v. Sharanabasappa (2020), total exclusion of natural heirs is treated as a suspicious circumstance unless the Will explicitly recites the factual, rational reasons for their exclusion.",
   },
   {
     q: "Does registering a Will make it 100% unchallengeable?",
-    a: "No. While filing under Book 3 of the Filing Act, 1908 creates a strong legal presumption of regular signing and authentic signature, it does not bar a fight. As held by the Supreme Court in Murthy v. C. Saradambal (2022), if the Will maker lacked cognitive Will capacity or was under undue influence, even a filed Will can be declared null and void.",
+    a: "No. While registration under Book 3 of the Registration Act, 1908 creates a strong legal presumption of regular signing and authentic signature, it does not bar a fight. As held by the Supreme Court in Murthy v. C. Saradambal (2022), if the Will maker lacked cognitive Will capacity or was under undue influence, even a registered Will can be declared null and void.",
   },
   {
-    q: "What happens if a heir was present when the Will was drafted and signed?",
-    a: "Under the landmark Supreme Court decision in Kavita Kanwar v. Pamela Mehta (2020), active participation by a major heir (such as hiring the lawyer, dictating terms, arranging witnesses, or staying in the room during signing) casts a heavy cloud of judicial suspicion. The court will deny probate unless the heir proves beyond doubt that the Will maker acted with independent free will.",
+    q: "What happens if a beneficiary was present when the Will was drafted and signed?",
+    a: "Under the landmark Supreme Court decision in Kavita Kanwar v. Pamela Mehta (2020), active participation by a major beneficiary (such as hiring the lawyer, dictating terms, arranging witnesses, or staying in the room during signing) casts a heavy cloud of judicial suspicion. The court will deny probate unless the beneficiary proves beyond doubt that the Will maker acted with independent free will.",
   },
   {
-    q: "Can a heir also sign as an signing witness to the Will?",
-    a: "Never. Under Section 67 of the Indian Succession Act, 1925, if a person to whom any bequest or legacy is given signs as an signing witness, the Will remains valid but the bequest to that person (or their spouse) becomes completely void. Always use two independent witnesses who have zero financial interest in the estate.",
+    q: "Can a beneficiary also sign as an attesting witness to the Will?",
+    a: "Never. Under Section 67 of the Indian Succession Act, 1925, if a person to whom any bequest or legacy is given signs as an attesting witness, the Will remains valid but the bequest to that person (or their spouse) becomes fully void. Always use two independent witnesses who have zero financial interest in the estate.",
   },
   {
-    q: "Why is a doctor's paper essential for Will makers above age 70?",
-    a: "Under Section 59 of the Indian Succession Act, a Will maker must possess a sound disposing state of mind. When a Will is signed by a senior citizen, disinherited relatives frequently allege dementia, memory loss, or delirium. A contemporaneous paper from a filed MBBS or MD doctor issued on the day of signing provides vital court proof to defeat such allegations.",
+    q: "Why is a doctor's certificate key for Will makers above age 70?",
+    a: "Under Section 59 of the Indian Succession Act, a Will maker must possess a sound disposing state of mind. When a Will is signed by a senior citizen, disinherited relatives often allege dementia, memory loss, or delirium. A contemporaneous certificate from a registered MBBS or MD doctor issued on the day of signing provides vital court proof to defeat such allegations.",
   },
   {
     q: "How can I make my Will unchallengeable in court in India?",
-    a: "Follow the 5-point fortification protocol: (1) Obtain a same-day doctor paper of mental capacity, (2) Keep all heirs outside the room during drafting and signing, (3) Include clear recital clauses explaining unequal shares or leaving out, (4) Register the Will before the SRO office, and (5) Record a continuous video of the Will maker answering Will capacity questions.",
+    a: "Follow the 5-point fortification steps: (1) Obtain a same-day doctor certificate of mental capacity, (2) Keep all beneficiaries outside the room during drafting and signing, (3) Include clear recital clauses explaining unequal shares or leaving out, (4) Register the Will before the SRO office, and (5) Record a continuous video of the Will maker answering Will capacity questions.",
   },
 ];
 
@@ -355,8 +355,8 @@ Official Seal & Registration Stamp: [Seal]`;
 
           {/* Subtitle Paragraph */}
           <p className="text-sm sm:text-base md:text-lg text-white/90 leading-relaxed max-w-3xl mx-auto mb-8">
-            Assess whether your Will can withstand civil court fight and probate caveats in India.
-            Quantify court fights risks based on <strong>Will maker age, legal heir exclusion, heir role,
+            Assess whether your Will can withstand civil court cases and probate caveats in India.
+            Quantify court challenge risk based on <strong>Will maker age, legal heir exclusion, beneficiary role,
             and doctor certification</strong> under landmark Supreme Court rulings.
           </p>
 
@@ -375,7 +375,7 @@ Official Seal & Registration Stamp: [Seal]`;
               className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-full bg-white text-[#172228] hover:bg-slate-100 font-extrabold text-sm sm:text-base transition-transform hover:-translate-y-0.5 shadow-md"
             >
               <Sparkles className="w-4 h-4 text-[#C65378]" />
-              <span>Draft Fight-Proof Will</span>
+              <span>Draft Dispute-Proof Will</span>
             </button>
           </div>
         </div>
@@ -453,11 +453,11 @@ Official Seal & Registration Stamp: [Seal]`;
             <div className="bg-white rounded-2xl border border-slate-200/90 shadow-xs p-4 text-xs text-slate-600 space-y-2">
               <div className="flex items-center gap-2 font-bold text-[#172228]">
                 <ShieldCheck className="w-4 h-4 text-[#5F7E75]" />
-                <span>Legal Office</span>
+                <span>Legal Authority</span>
               </div>
               <p className="leading-relaxed text-[11px]">
                 Governed under Sections 59, 61, 63, 67, 276 &amp; 278 of the Indian Succession Act,
-                1925, read with Sections 18, 58 &amp; 60 of the Filing Act, 1908, and landmark
+                1925, read with Sections 18, 58 &amp; 60 of the Registration Act, 1908, and landmark
                 Supreme Court precedents <em>Kavita Kanwar (2020)</em> and <em>Shivakumar (2020)</em>.
               </p>
             </div>
@@ -479,7 +479,7 @@ Official Seal & Registration Stamp: [Seal]`;
                   <span>
                     <strong>Burden of Proof on Propounder:</strong> Under Section 68 of the Indian Evidence
                     Act (now Section 67 of BSA 2023), the person presenting the Will for probate must prove
-                    valid signing by examining at least one signing witness in court.
+                    valid signing by examining at least one attesting witness in court.
                   </span>
                 </li>
                 <li className="flex items-start gap-2">
@@ -487,23 +487,23 @@ Official Seal & Registration Stamp: [Seal]`;
                   <span>
                     <strong>Doctrine of Suspicious Circumstances:</strong> As established in <em>Venkatachala
                     Iyengar (1959 SC)</em> and reaffirmed in <em>Shivakumar (2020 SC)</em>, any unnatural
-                    gift, heir involvement, or physical infirmity casts a cloud of suspicion
+                    gift, beneficiary involvement, or physical infirmity casts a cloud of suspicion
                     that the propounder must dispel.
                   </span>
                 </li>
                 <li className="flex items-start gap-2">
                   <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
                   <span>
-                    <strong>Heir Participation Taint:</strong> The Supreme Court in <em>Kavita Kanwar
-                    (2020)</em> held that when a major heir plays an active role in drafting or
+                    <strong>Beneficiary Participation Taint:</strong> The Supreme Court in <em>Kavita Kanwar
+                    (2020)</em> held that when a major beneficiary plays an active role in drafting or
                     procuring the Will, probate will be refused unless clear explanation is recorded.
                   </span>
                 </li>
                 <li className="flex items-start gap-2">
                   <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
                   <span>
-                    <strong>Section 67 Disqualification:</strong> If a heir or their spouse signs
-                    the Will as an signing witness, the bequest to that person is entirely void under
+                    <strong>Section 67 Disqualification:</strong> If a beneficiary or their spouse signs
+                    the Will as an attesting witness, the bequest to that person is entirely void under
                     Section 67 of the Indian Succession Act, 1925.
                   </span>
                 </li>
@@ -522,13 +522,12 @@ Official Seal & Registration Stamp: [Seal]`;
               <div className="space-y-3 text-slate-700 leading-relaxed text-sm md:text-base">
                 <p>
                   In India, making a Last Will and Testament is a fundamental legal right. Under the Indian
-                  Estate Act, 1925, any adult of sound mind can bequeath self-acquired asset to any
+                  Succession Act, 1925, any adult of sound mind can bequeath self-acquired property to any
                   person, trust, or charity. However, Will makers often ask: <em>can my Will be challenged in
                   court by disgruntled children, relatives, or excluded legal heirs?</em>
                 </p>
                 <p>
-                  The answer is yes. Any legal heir who would have inherited asset under no-Will
-                  estate (such as the Hindu Succession Act, 1956 or Indian Succession Act) has the
+                  The answer is yes. Any legal heir who would have inherited property under intestate succession (such as the Hindu Succession Act, 1956 or Indian Succession Act) has the
                   legal standing to lodge a caveat or file a civil fight against the Will.
                 </p>
                 <p>
@@ -547,7 +546,7 @@ Official Seal & Registration Stamp: [Seal]`;
                     and void.
                   </li>
                   <li>
-                    <strong>Section 63 (Needed Witness Signing Formalities):</strong> The Will must be signed
+                    <strong>Section 63 (Mandatory Witness Signing Formalities):</strong> The Will must be signed
                     or marked by the Will maker and attested by <strong>two or more witnesses</strong>, each
                     of whom saw the Will maker sign or received a personal acknowledgment of signature.
                   </li>
@@ -635,7 +634,7 @@ Official Seal & Registration Stamp: [Seal]`;
                       {
                         id: "disinherit_child",
                         title: "Total Child Disinheritance",
-                        desc: "Excludes son or daughter completely with no reasons",
+                        desc: "Excludes son or daughter fully with no reasons",
                       },
                       {
                         id: "sole_outsider",
@@ -667,7 +666,7 @@ Official Seal & Registration Stamp: [Seal]`;
                   <div className="flex items-center justify-between">
                     <label className="text-xs font-bold text-slate-800 uppercase tracking-wider flex items-center gap-1.5">
                       <AlertTriangle className="w-3.5 h-3.5 text-[#C65378]" />
-                      <span>3. Heir Active Role in Signing</span>
+                      <span>3. Beneficiary Active Role in Signing</span>
                     </label>
                     <span className="text-[11px] text-slate-500 font-semibold">Kavita Kanwar Doctrine</span>
                   </div>
@@ -676,17 +675,17 @@ Official Seal & Registration Stamp: [Seal]`;
                       {
                         id: "zero",
                         title: "Zero Involvement",
-                        desc: "Heir completely absent from lawyer talk & signing",
+                        desc: "Beneficiary fully absent from lawyer consult & signing",
                       },
                       {
                         id: "in_room",
                         title: "Present in Room",
-                        desc: "Heir was physically present during signing",
+                        desc: "Beneficiary was physically present during signing",
                       },
                       {
                         id: "arranged_lawyer",
                         title: "Arranged Lawyer & Scribe",
-                        desc: "Heir hired lawyer, gave instructions & brought witnesses",
+                        desc: "Beneficiary hired lawyer, gave instructions & brought witnesses",
                       },
                       {
                         id: "secret_custody",
@@ -769,9 +768,9 @@ Official Seal & Registration Stamp: [Seal]`;
                   <div className="flex items-center justify-between">
                     <label className="text-xs font-bold text-slate-800 uppercase tracking-wider flex items-center gap-1.5">
                       <Lock className="w-3.5 h-3.5 text-[#C65378]" />
-                      <span>5. Filing &amp; Signing Setting</span>
+                      <span>5. Registration &amp; Signing Setting</span>
                     </label>
-                    <span className="text-[11px] text-slate-500 font-semibold">Filing Act Book 3</span>
+                    <span className="text-[11px] text-slate-500 font-semibold">Registration Act Book 3</span>
                   </div>
                   <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-2.5">
                     {[
@@ -783,7 +782,7 @@ Official Seal & Registration Stamp: [Seal]`;
                       {
                         id: "notarized",
                         title: "Notarized on Stamp",
-                        desc: "Signed before Notary Public (not filed)",
+                        desc: "Signed before Notary Public (not registered)",
                       },
                       {
                         id: "unregistered_typed",
@@ -839,7 +838,7 @@ Official Seal & Registration Stamp: [Seal]`;
                       {
                         id: "beneficiary_relative",
                         title: "Beneficiary In-Laws / Relatives",
-                        desc: "Close associates of the primary heir",
+                        desc: "Close associates of the primary beneficiary",
                       },
                       {
                         id: "beneficiary_himself",
@@ -910,7 +909,7 @@ Official Seal & Registration Stamp: [Seal]`;
                     <div className="grid grid-cols-3 gap-2">
                       {[
                         { id: "self_acquired", label: "100% Self-Acquired" },
-                        { id: "ancestral_coparcenary", label: "HUF Joint" },
+                        { id: "ancestral_coparcenary", label: "HUF Coparcenary" },
                         { id: "disputed_title", label: "Disputed / Litigated" },
                       ].map((item) => (
                         <button
@@ -1054,7 +1053,7 @@ Official Seal & Registration Stamp: [Seal]`;
                           className="w-4 h-4 accent-[#C65378] rounded cursor-pointer"
                         />
                         <div className="text-xs">
-                          <div className="font-bold text-slate-800">Add Same-Day Doctor Paper</div>
+                          <div className="font-bold text-slate-800">Add Same-Day Doctor Certificate</div>
                           <div className="text-[10px] text-slate-500">Defeats Section 59 capacity fight</div>
                         </div>
                       </label>
@@ -1067,7 +1066,7 @@ Official Seal & Registration Stamp: [Seal]`;
                           className="w-4 h-4 accent-[#C65378] rounded cursor-pointer"
                         />
                         <div className="text-xs">
-                          <div className="font-bold text-slate-800">Add SRO Filing</div>
+                          <div className="font-bold text-slate-800">Add SRO Registration</div>
                           <div className="text-[10px] text-slate-500">Activates Section 58/60 presumption</div>
                         </div>
                       </label>
@@ -1135,7 +1134,7 @@ Official Seal & Registration Stamp: [Seal]`;
               </h3>
               <div className="space-y-3 text-slate-700 leading-relaxed text-sm md:text-base">
                 <p>
-                  In a probate or civil suit regarding a Will, Indian courts do not act as ordinary civil
+                  In a probate or civil suit about a Will, Indian courts do not act as ordinary civil
                   courts evaluating the balance of probabilities. The Supreme Court has repeatedly held
                   that the court functions as a <strong>court of conscience</strong>. The propounder of
                   the Will must not only prove the formal compliance of Section 63, but also satisfy the
@@ -1148,7 +1147,7 @@ Official Seal & Registration Stamp: [Seal]`;
                     <span>Kavita Kanwar v. Pamela Mehta (2020) 19 SCC 508</span>
                   </div>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                    In this landmark ruling, the Supreme Court held that where a major heir plays an
+                    In this landmark ruling, the Supreme Court held that where a major beneficiary plays an
                     active role in the signing of the Will (such as drafting instructions, arranging the
                     lawyer, bringing the witnesses, or being present during signing), a thick cloud of
                     suspicion is cast. If the Will also excludes other natural heirs without plausible
@@ -1164,8 +1163,7 @@ Official Seal & Registration Stamp: [Seal]`;
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
                     A three-judge bench of the Supreme Court comprehensively analyzed suspicious circumstances.
                     The court clarified that mere exclusion of natural legal heirs is not per se invalid,
-                    because the very purpose of making a Will is to alter the normal line of no-Will
-                    estate. However, the propounder must demonstrate that the exclusion was intentional,
+                    because the very purpose of making a Will is to alter the normal line of intestate succession. However, the propounder must show that the exclusion was intentional,
                     rational, and supported by reasons, rather than being the product of coercion, fraud, or
                     Will incapacity.
                   </p>
@@ -1207,12 +1205,12 @@ Official Seal & Registration Stamp: [Seal]`;
                   {
                     num: "05",
                     title: "Beneficiary Witness Taint (Section 67)",
-                    desc: "Demonstrating that the primary heir or their spouse signed as an signing witness, triggering legal forfeiture of the entire legacy.",
+                    desc: "Demonstrating that the primary beneficiary or their spouse signed as an attesting witness, triggering legal forfeiture of the entire legacy.",
                   },
                   {
                     num: "06",
                     title: "Revocation by Subsequent Valid Will",
-                    desc: "Producing a later dated filed Will or Codicil signed by the Will maker that explicitly revokes all prior Will instruments.",
+                    desc: "Producing a later dated registered Will or Codicil signed by the Will maker that explicitly revokes all prior Will instruments.",
                   },
                 ].map((item) => (
                   <div key={item.num} className="p-4 sm:p-5 rounded-2xl bg-white border border-slate-200/90 shadow-2xs space-y-2">
@@ -1233,12 +1231,12 @@ Official Seal & Registration Stamp: [Seal]`;
                 <span>EVIDENTIARY VALUE</span>
               </div>
               <h3 className="text-xl sm:text-2xl md:text-3xl font-extrabold text-slate-900 tracking-tight">
-                5. Plain vs Filed Wills: Court Proof Weight
+                5. Unregistered vs Registered Wills: Court Proof Weight
               </h3>
               <div className="space-y-3 text-slate-700 leading-relaxed text-sm md:text-base">
                 <p>
-                  Under Section 18(e) of the Filing Act, 1908, the filing of a Will in India is
-                  a choice, not needed. An plain Will written on a simple sheet of plain paper is
+                  Under Section 18(e) of the Registration Act, 1908, the registration of a Will in India is
+                  optional, not mandatory. An unregistered Will written on a simple sheet of plain paper is
                   fully valid in law if it satisfies the signing and witness signing rules of Section 63.
                 </p>
                 <p>
@@ -1248,12 +1246,12 @@ Official Seal & Registration Stamp: [Seal]`;
                   <div className="p-5 rounded-2xl bg-white border border-slate-200 space-y-2">
                     <div className="font-bold text-slate-900 text-sm flex items-center gap-2">
                       <Check className="w-4 h-4 text-emerald-600" />
-                      <span>Filed Will (Book 3 at SRO)</span>
+                      <span>Registered Will (Book 3 at SRO)</span>
                     </div>
                     <ul className="text-xs text-slate-600 space-y-1.5 list-disc pl-4">
                       <li>Official SRO verifies identity with Aadhaar and biometrics.</li>
                       <li>Endorsement under Sections 58 &amp; 60 carries strong legal presumption of regular signing.</li>
-                      <li>Government archive retains duplicate microfilmed copy, eliminating post-death paper tampering.</li>
+                      <li>Government archive retains duplicate microfilmed copy, ending post-death certificate tampering.</li>
                       <li>Shifts heavy proof burden onto challenger to prove forgery or impersonation.</li>
                     </ul>
                   </div>
@@ -1261,13 +1259,13 @@ Official Seal & Registration Stamp: [Seal]`;
                   <div className="p-5 rounded-2xl bg-white border border-slate-200 space-y-2">
                     <div className="font-bold text-slate-900 text-sm flex items-center gap-2">
                       <AlertTriangle className="w-4 h-4 text-rose-600" />
-                      <span>Plain Will (Plain / Stamp Paper)</span>
+                      <span>Unregistered Will (Plain / Stamp Paper)</span>
                     </div>
                     <ul className="text-xs text-slate-600 space-y-1.5 list-disc pl-4">
                       <li>Challengers routinely allege the paper was created after the Will maker passed away.</li>
                       <li>No government third-party record verifies signing date or physical presence.</li>
-                      <li>Propounder bears 100% burden to summon and examine signing witnesses under BSA Section 67.</li>
-                      <li>Vulnerable to probate caveators seeking interim injunctions on bank accounts and asset.</li>
+                      <li>Propounder bears 100% burden to summon and examine attesting witnesses under BSA Section 67.</li>
+                      <li>Vulnerable to probate caveators seeking interim injunctions on bank accounts and property.</li>
                     </ul>
                   </div>
                 </div>
@@ -1295,14 +1293,13 @@ Official Seal & Registration Stamp: [Seal]`;
                 </div>
                 <p>
                   This means that if a father bequeaths his apartment to his son, and that son (or the son&rsquo;s
-                  wife) signs the Will as an signing witness, the Will is not thrown out, but the <strong>bequest to
-                  the son is declared 100% void by operation of law</strong>! The apartment falls back into no-Will
-                  estate, and all other siblings inherit equal legal shares.
+                  wife) signs the Will as an attesting witness, the Will is not thrown out, but the <strong>bequest to
+                  the son is declared 100% void by operation of law</strong>! The apartment falls back into intestate succession, and all other siblings inherit equal legal shares.
                 </p>
                 <p>
                   Also, under Section 67 of Bharatiya Sakshya Adhiniyam, 2023 (former Section 68 of the
-                  Indian Evidence Act), at least one signing witness must appear in court to depose in the witness
-                  box. If you choose elderly or untraceable witnesses, your heirs will face insurmountable
+                  Indian Evidence Act), at least one attesting witness must appear in court to depose in the witness
+                  box. If you choose elderly or untraceable witnesses, your beneficiaries will face insurmountable
                   delays proving the Will.
                 </p>
               </div>
@@ -1319,8 +1316,8 @@ Official Seal & Registration Stamp: [Seal]`;
               </h3>
               <div className="space-y-3 text-slate-700 leading-relaxed text-sm md:text-base">
                 <p>
-                  To make a Will practically unchallengeable in court, estate litigators recommend combining
-                  a same-day medical paper with an uninterrupted audio-visual recording.
+                  To make a Will practically unchallengeable in court, succession litigators recommend combining
+                  a same-day medical certificate with an uninterrupted audio-visual recording.
                 </p>
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-4 pt-1">
                   <div className="p-5 rounded-2xl bg-white border border-slate-200 space-y-2">
@@ -1330,8 +1327,8 @@ Official Seal & Registration Stamp: [Seal]`;
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
                       An MBBS or MD physician conducts a brief Mini-Mental State Examination (MMSE). The doctor
-                      asks questions regarding orientation, date, names of family members, and extent of assets,
-                      then signs a medical paper on their official letterhead certifying sound disposing
+                      asks questions about orientation, date, names of family members, and extent of assets,
+                      then signs a medical certificate on their official letterhead certifying sound disposing
                       mind under Section 59.
                     </p>
                   </div>
@@ -1339,13 +1336,13 @@ Official Seal & Registration Stamp: [Seal]`;
                   <div className="p-5 rounded-2xl bg-white border border-slate-200 space-y-2">
                     <div className="font-bold text-slate-900 text-sm flex items-center gap-2">
                       <Video className="w-4 h-4 text-[#C65378]" />
-                      <span>Video Witness Signing Protocol (BSA Section 63)</span>
+                      <span>Video Witness Signing Steps (BSA Section 63)</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
                       Record a continuous, unedited video of the signing session. The Will maker states their name,
                       confirms they have read or had the Will read to them, explains why certain heirs are excluded,
                       and signs in the presence of both witnesses. The file hash is preserved with a Section 63
-                      BSA electronic paper.
+                      BSA electronic certificate.
                     </p>
                   </div>
                 </div>
@@ -1379,7 +1376,7 @@ Official Seal & Registration Stamp: [Seal]`;
                     <tr>
                       <td className="py-3 px-4 font-bold text-slate-900">Lack of Sound Mind (Sec 59)</td>
                       <td className="py-3 px-4">Hospital discharge summaries, psychiatric records</td>
-                      <td className="py-3 px-4 font-bold text-emerald-700">Same-day doctor fitness paper</td>
+                      <td className="py-3 px-4 font-bold text-emerald-700">Same-day doctor fitness certificate</td>
                       <td className="py-3 px-4">Murthy v. C. Saradambal (2022 SC)</td>
                     </tr>
                     <tr>
@@ -1389,8 +1386,8 @@ Official Seal & Registration Stamp: [Seal]`;
                       <td className="py-3 px-4">Afsar Shaikh v. Soleman Bibi (1976 SC)</td>
                     </tr>
                     <tr>
-                      <td className="py-3 px-4 font-bold text-slate-900">Heir Taint</td>
-                      <td className="py-3 px-4">Evidence of heir procuring scribe/lawyer</td>
+                      <td className="py-3 px-4 font-bold text-slate-900">Beneficiary Taint</td>
+                      <td className="py-3 px-4">Evidence of beneficiary procuring scribe/lawyer</td>
                       <td className="py-3 px-4 font-bold text-rose-700">Dispelling all suspicion beyond doubt</td>
                       <td className="py-3 px-4">Kavita Kanwar v. Pamela Mehta (2020 SC)</td>
                     </tr>
@@ -1403,7 +1400,7 @@ Official Seal & Registration Stamp: [Seal]`;
                     <tr>
                       <td className="py-3 px-4 font-bold text-slate-900">Defective Witness Signing (Sec 63)</td>
                       <td className="py-3 px-4">Cross-examination of witness in court box</td>
-                      <td className="py-3 px-4">Examining signing witness under BSA Sec 67</td>
+                      <td className="py-3 px-4">Examining attesting witness under BSA Sec 67</td>
                       <td className="py-3 px-4">Janki Narayan Bhoir (2003 SC)</td>
                     </tr>
                   </tbody>
@@ -1418,29 +1415,29 @@ Official Seal & Registration Stamp: [Seal]`;
                 <span>ACTIONABLE SOP</span>
               </div>
               <h3 className="text-xl sm:text-2xl md:text-3xl font-extrabold text-slate-900 tracking-tight">
-                9. Step-by-Step SOP: 5-Point Will Fortification Protocol
+                9. Step-by-Step SOP: 5-Point Will Fortification Steps
               </h3>
               <div className="space-y-4">
                 {[
                   {
                     step: 1,
                     title: "Commission Same-Day MBBS/MD Mental Fitness Certificate",
-                    desc: "On the exact morning of Will signing, have a filed physician conduct a cognitive exam and sign a paper confirming sound disposing memory and understanding under Section 59.",
+                    desc: "On the exact morning of Will signing, have a registered physician conduct a cognitive exam and sign a certificate confirming sound disposing memory and understanding under Section 59.",
                   },
                   {
                     step: 2,
                     title: "Draft Specific Justification Recitals for Excluded Heirs",
-                    desc: "Never disinherit a child silently. Insert a respectful, factual recital detailing lifetime gifts, separate assets already given, or lack of support, satisfying the Shivakumar v. Sharanabasappa standard.",
+                    desc: "Never disinherit a child silently. Insert a respectful, factual recital detailing lifetime gifts, separate properties already given, or lack of support, satisfying the Shivakumar v. Sharanabasappa standard.",
                   },
                   {
                     step: 3,
                     title: "Strictly Exclude All Beneficiaries from Drafting & Signing",
-                    desc: "Ensure the heir never emails the draft, visits the lawyer's chamber, or enters the signing room. Independent signing directly defeats the Kavita Kanwar suspicious circumstance taint.",
+                    desc: "Ensure the beneficiary never emails the draft, visits the lawyer's chamber, or enters the signing room. Independent signing directly defeats the Kavita Kanwar suspicious circumstance taint.",
                   },
                   {
                     step: 4,
                     title: "Select Two Independent, Younger Professional Witnesses",
-                    desc: "Choose signing witnesses who have zero financial interest in the Will, are 15-20 years younger than the Will maker, and reside permanently in the same city. Have the doctor sign as one witness.",
+                    desc: "Choose attesting witnesses who have zero financial interest in the Will, are 15-20 years younger than the Will maker, and reside permanently in the same city. Have the doctor sign as one witness.",
                   },
                   {
                     step: 5,
@@ -1487,7 +1484,7 @@ Official Seal & Registration Stamp: [Seal]`;
                   </div>
                   <p className="text-xs text-slate-600 leading-relaxed">
                     An 82-year-old father bequeathed his entire Greater Kailash bungalow to his unmarried
-                    daughter, completely excluding his wealthy NRI elder son. The son challenged the Will
+                    daughter, fully excluding his wealthy NRI elder son. The son challenged the Will
                     alleging dementia and undue influence.
                   </p>
                   <div className="p-3 bg-slate-50 rounded-xl text-xs space-y-1">
@@ -1497,7 +1494,7 @@ Official Seal & Registration Stamp: [Seal]`;
                     </div>
                     <div className="flex justify-between">
                       <span className="text-slate-600">Recital Clause:</span>
-                      <span className="font-bold text-slate-900">Detailed Son&rsquo;s US deal &amp; gifts</span>
+                      <span className="font-bold text-slate-900">Detailed Son&rsquo;s US settlement &amp; gifts</span>
                     </div>
                     <div className="pt-1 text-emerald-700 font-bold flex justify-between border-t border-slate-200">
                       <span>Court Holding:</span>
@@ -1510,7 +1507,7 @@ Official Seal & Registration Stamp: [Seal]`;
                 <div className="p-5 rounded-2xl bg-white border border-slate-200/90 shadow-xs space-y-3">
                   <div className="flex items-center justify-between pb-2 border-b border-slate-100">
                     <span className="font-extrabold text-sm text-slate-900">
-                      Case B: Heir Presence in Mumbai Probate Suit
+                      Case B: Beneficiary Presence in Mumbai Probate Suit
                     </span>
                     <span className="text-[10px] font-bold px-2 py-0.5 rounded-full bg-red-100 text-red-800">
                       Will Struck Down
@@ -1518,7 +1515,7 @@ Official Seal & Registration Stamp: [Seal]`;
                   </div>
                   <p className="text-xs text-slate-600 leading-relaxed">
                     A younger son engaged his own lawyer to draft his ailing mother&rsquo;s Will leaving 100% of
-                    her South Mumbai flat to him, attended the signing, and kept the plain Will secret
+                    her South Mumbai flat to him, attended the signing, and kept the unregistered Will secret
                     for 3 years until after her death.
                   </p>
                   <div className="p-3 bg-slate-50 rounded-xl text-xs space-y-1">
@@ -1528,11 +1525,11 @@ Official Seal & Registration Stamp: [Seal]`;
                     </div>
                     <div className="flex justify-between">
                       <span className="text-slate-600">Medical Proof:</span>
-                      <span className="font-bold text-slate-900">Zero doctor paper during hospital care</span>
+                      <span className="font-bold text-slate-900">Zero doctor certificate during hospital care</span>
                     </div>
                     <div className="pt-1 text-red-700 font-black flex justify-between border-t border-slate-200">
                       <span>Court Holding:</span>
-                      <span>Probate Refused; No-Will Estate Ordered</span>
+                      <span>Probate Refused; Intestate Succession Ordered</span>
                     </div>
                   </div>
                 </div>
@@ -1590,7 +1587,7 @@ I expressly state that my exclusion of [Name of Son 1] from my residential prope
                   <div className="flex items-center gap-2">
                     <HeartHandshake className="w-4 h-4 text-[#C65378]" />
                     <span className="font-extrabold text-xs sm:text-sm text-slate-900">
-                      Clause 2: Doctor Sound Disposing Mind Paper (Section 59 Compliance)
+                      Clause 2: Doctor Sound Disposing Mind Certificate (Section 59 Compliance)
                     </span>
                   </div>
                   <button
@@ -1622,7 +1619,7 @@ Official Seal & Registration Stamp: [Seal]`}
                   <div className="flex items-center gap-2">
                     <CheckCircle2 className="w-4 h-4 text-emerald-600" />
                     <span className="font-extrabold text-xs sm:text-sm text-slate-900">
-                      Checklist: 5-Point Court-Proof Will Fortification Protocol
+                      Checklist: 5-Point Court-Proof Will Fortification Steps
                     </span>
                   </div>
                   <button
@@ -1637,11 +1634,11 @@ Official Seal & Registration Stamp: [Seal]`}
                 <div className="text-xs text-slate-700 space-y-2 leading-relaxed">
                   <div className="flex items-start gap-2">
                     <span className="font-bold text-[#C65378]">1.</span>
-                    <span><strong>Same-Day Doctor Examination:</strong> Obtain cognitive paper on the date of signing.</span>
+                    <span><strong>Same-Day Doctor Examination:</strong> Obtain cognitive certificate on the date of signing.</span>
                   </div>
                   <div className="flex items-start gap-2">
                     <span className="font-bold text-[#C65378]">2.</span>
-                    <span><strong>Heir Exclusion:</strong> Keep all legatees outside during drafting and signing.</span>
+                    <span><strong>Beneficiary Exclusion:</strong> Keep all legatees outside during drafting and signing.</span>
                   </div>
                   <div className="flex items-start gap-2">
                     <span className="font-bold text-[#C65378]">3.</span>
@@ -1649,7 +1646,7 @@ Official Seal & Registration Stamp: [Seal]`}
                   </div>
                   <div className="flex items-start gap-2">
                     <span className="font-bold text-[#C65378]">4.</span>
-                    <span><strong>SRO Book 3 Filing:</strong> Register voluntarily before the SRO.</span>
+                    <span><strong>SRO Book 3 Registration:</strong> Register by choice before the SRO.</span>
                   </div>
                   <div className="flex items-start gap-2">
                     <span className="font-bold text-[#C65378]">5.</span>
@@ -1666,7 +1663,7 @@ Official Seal & Registration Stamp: [Seal]`}
                 <span>INSTITUTIONAL CREDENTIALS</span>
               </div>
               <h3 className="text-xl sm:text-2xl md:text-3xl font-extrabold text-slate-900 tracking-tight">
-                12. Legal Backing &amp; Senior Estate Lawyer Profile
+                12. Legal Backing &amp; Senior Succession Lawyer Profile
               </h3>
               <div className="p-6 rounded-3xl bg-white border border-slate-200/90 shadow-xs space-y-4">
                 <div className="flex flex-col sm:flex-row sm:items-center gap-4">
@@ -1676,7 +1673,7 @@ Official Seal & Registration Stamp: [Seal]`}
                   <div>
                     <h3 className="font-black text-slate-900 text-lg">Lawyer Anuj Anand Malik</h3>
                     <div className="text-xs font-bold text-[#C65378] uppercase tracking-wider">
-                      Senior Estate &amp; Will Counsel • AMA Legal Solutions
+                      Senior Succession &amp; Will Counsel • AMA Legal Solutions
                     </div>
                     <div className="text-xs text-slate-500 mt-0.5">
                       Bar Council of Delhi • Supreme Court &amp; High Court of Delhi Practice
@@ -1684,11 +1681,11 @@ Official Seal & Registration Stamp: [Seal]`}
                   </div>
                 </div>
                 <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                  Lawyer Anuj Anand Malik leads the Will estate and estate fight practice at
+                  Lawyer Anuj Anand Malik leads the testamentary succession and estate fight practice at
                   AMA Legal Solutions. With extensive experience in contentious probate petitions, Will
                   caveat court fights, suspicious circumstances defense under <em>Kavita Kanwar</em>, and
-                  high-stakes family asset settlements across Delhi NCR, Mumbai, Bengaluru, and Chandigarh,
-                  the firm advises high-net-worth families, senior citizens, and NRIs on drafting unchallengeable
+                  high-stakes family property settlements across Delhi NCR, Mumbai, Bengaluru, and Chandigarh,
+                  the firm advises high-net-worth families, seniors, and NRIs on drafting unchallengeable
                   Wills.
                 </p>
                 <div className="pt-3 border-t border-slate-100 flex flex-wrap items-center justify-between gap-3 text-xs">
@@ -1708,7 +1705,7 @@ Official Seal & Registration Stamp: [Seal]`}
             <section id="frequently-asked-questions" className="scroll-target scroll-mt-28 space-y-4">
               <div className="flex items-center gap-2 text-xs font-black uppercase tracking-wider text-[#C65378]">
                 <BookOpen className="w-4 h-4" />
-                <span>FREQUENTLY ASKED QUESTIONS</span>
+                <span>OFTEN ASKED QUESTIONS</span>
               </div>
               <h3 className="text-xl sm:text-2xl md:text-3xl font-extrabold text-slate-900 tracking-tight">
                 13. Frequently Asked Questions: Will Contest Risks
@@ -1762,7 +1759,7 @@ Official Seal & Registration Stamp: [Seal]`}
                     <li>
                       <strong>Indian Succession Act, 1925:</strong> Section 59 (Will capacity),
                       Section 61 (fraud, coercion, undue influence), Section 63 (signing of unprivileged
-                      Wills), Section 67 (bequest to signing witness void).
+                      Wills), Section 67 (bequest to attesting witness void).
                     </li>
                     <li>
                       <strong>Bharatiya Sakshya Adhiniyam, 2023:</strong> Section 63 (electronic records &amp;
@@ -1770,8 +1767,8 @@ Official Seal & Registration Stamp: [Seal]`}
                       to be attested).
                     </li>
                     <li>
-                      <strong>Filing Act, 1908:</strong> Section 18(e) (a choice filing of Wills),
-                      Section 58 &amp; 60 (presumption of due signing on filing in Book 3).
+                      <strong>Registration Act, 1908:</strong> Section 18(e) (optional registration of Wills),
+                      Section 58 &amp; 60 (presumption of due signing on registration in Book 3).
                     </li>
                     <li>
                       <strong>Supreme Court of India:</strong> <em>Kavita Kanwar v. Pamela Mehta (2020)</em>,
@@ -1832,25 +1829,25 @@ Official Seal & Registration Stamp: [Seal]`}
                       href="/tools/ancestral-vs-self-acquired-property-classifier"
                       className="px-3 py-1.5 rounded-lg bg-slate-100 text-slate-800 hover:bg-rose-50 hover:text-rose-800 font-bold"
                     >
-                      Family vs Self-Acquired Classifier
+                      Ancestral vs Self-Acquired Classifier
                     </Link>
                     <Link
                       href="/tools/capital-gains-tax-calculator-inherited-property"
                       className="px-3 py-1.5 rounded-lg bg-slate-100 text-slate-800 hover:bg-rose-50 hover:text-rose-800 font-bold"
                     >
-                      Inherited Asset Capital Gains Tool
+                      Inherited Property Capital Gains Tool
                     </Link>
                     <Link
                       href="/services/will-registration"
                       className="px-3 py-1.5 rounded-lg bg-slate-100 text-slate-800 hover:bg-rose-50 hover:text-rose-800 font-bold"
                     >
-                      Will Filing Support Desk
+                      Will Registration Support Desk
                     </Link>
                     <Link
                       href="/tools"
                       className="px-3 py-1.5 rounded-lg bg-slate-100 text-slate-800 hover:bg-rose-50 hover:text-rose-800 font-bold"
                     >
-                      All Legal Estate Tools
+                      All Legal Succession Tools
                     </Link>
                   </div>
                 </div>
@@ -1893,7 +1890,7 @@ Official Seal & Registration Stamp: [Seal]`}
                 <div>
                   <div className="font-extrabold text-slate-900 text-sm">Lawyer Anuj Anand Malik</div>
                   <div className="text-[11px] font-bold text-[#C65378] uppercase tracking-wider">
-                    Senior Estate Counsel
+                    Senior Succession Counsel
                   </div>
                 </div>
               </div>
@@ -1922,7 +1919,7 @@ Official Seal & Registration Stamp: [Seal]`}
                   Draft an Unchallengeable Legal Will Online
                 </h3>
                 <p className="text-xs text-white/80 leading-relaxed">
-                  Our guided estate engine automatically integrates Section 59 capacity recitals,
+                  Our guided succession engine by default integrates Section 59 capacity recitals,
                   Shivakumar leaving out justifications, and Section 67 witness safeguards.
                 </p>
                 <button
@@ -1948,15 +1945,15 @@ Official Seal & Registration Stamp: [Seal]`}
                   Excluding a Child or Facing a Caveat Threat?
                 </h4>
                 <p className="text-xs text-slate-600 leading-relaxed">
-                  Our senior estate litigators review existing Wills, structure video witness signing
-                  protocols, and manage SRO Book 3 registrations pan-India.
+                  Our senior succession litigators review existing Wills, structure video witness signing
+                  steps, and manage SRO Book 3 registrations pan-India.
                 </p>
                 <Link
                   href="/contact"
                   className="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-full bg-slate-900 hover:bg-slate-800 text-white font-bold text-xs transition-colors"
                 >
                   <PhoneCall className="w-3.5 h-3.5" />
-                  <span>Schedule Lawyer Talk</span>
+                  <span>Schedule Lawyer Consult</span>
                 </Link>
               </div>
 
@@ -1975,13 +1972,13 @@ Official Seal & Registration Stamp: [Seal]`}
                   <li className="flex items-start gap-2">
                     <Check className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
                     <span>
-                      <strong>Section 67 Immunity:</strong> Prevents accidental forfeiture by heir witnesses.
+                      <strong>Section 67 Immunity:</strong> Prevents accidental forfeiture by beneficiary witnesses.
                     </span>
                   </li>
                   <li className="flex items-start gap-2">
                     <Check className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
                     <span>
-                      <strong>Evidence Act BSA Proof:</strong> Complete video witness signing protocol.
+                      <strong>Evidence Act BSA Proof:</strong> Complete video witness signing steps.
                     </span>
                   </li>
                 </ul>

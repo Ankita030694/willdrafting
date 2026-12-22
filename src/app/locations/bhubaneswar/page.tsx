@@ -86,31 +86,31 @@ export const metadata: Metadata = {
 const BHUBANESWAR_FAQS = [
   {
     q: "Is Will registration mandatory in Bhubaneswar?",
-    a: "No. Under Section 18(e) of the Registration Act, 1908, registering a Will is optional in Bhubaneswar and across Odisha. An unregistered Will signed on plain white paper before two independent adult witnesses is legally valid. However, registering your Will at the Sub-Registrar Office places it in government Book III records. This prevents future title challenges and proves document authenticity.",
+    a: "No. Under Section 18(e) of the Registration Act, 1908, registering a Will is optional in Bhubaneswar and across Odisha. An unregistered Will signed on plain white paper before two neutral adult witnesses is valid. Still, registering your Will at the Sub-Registrar Office places it in government Book III records. This prevents future title challenges and proves document authenticity.",
   },
   {
     q: "Is probate compulsory for properties located in Bhubaneswar?",
-    a: "No. Under Section 213 read with Section 57 of the Indian Succession Act, 1925, probate is compulsory only in the historical Presidency towns of Mumbai, Kolkata, and Chennai. Bhubaneswar is a non-presidency city. The Orissa High Court has consistently affirmed that probate is not mandatory for Odisha properties. Beneficiaries can mutate assets directly before the Tahsildar, BDA, or BMC.",
+    a: "No. Probate is no longer mandatory anywhere in India. The Repealing and Amending Act, 2025 removed Section 213, the old rule for Mumbai, Kolkata, and Chennai. The Orissa High Court has consistently affirmed that probate is not mandatory for Odisha properties. Beneficiaries can mutate assets straight before the Tahsildar, BDA, or BMC.",
   },
   {
     q: "How do I mutate BDA or GA leasehold property after death using a Will?",
     a: "To mutate Bhubaneswar Development Authority (BDA) or General Administration (GA) leasehold plots, the beneficiary must submit an application with the registered Will, death certificate, and legal heir affidavit. BDA or the GA Department issues a public notice in local newspapers. If no objection is filed within 30 days, the leasehold or freehold mutation is completed in municipal records.",
   },
   {
-    q: "What is the official government fee to register a Will in Bhubaneswar?",
-    a: "Wills are exempt from ad valorem stamp duty across Odisha under the Indian Stamp Act as applied to the state. At Bhubaneswar Sub-Registrar offices, you only pay a flat nominal registration fee of ₹100 along with user scanning charges of ₹100 to ₹200. You do not pay any percentage-based property transfer tax.",
+    q: "What is the government fee to register a Will in Bhubaneswar?",
+    a: "Wills are exempt from ad valorem stamp duty across Odisha under the Indian Stamp Act as applied to the state. At Bhubaneswar Sub-Registrar offices, you only pay a flat small registration fee of ₹100 along with user scanning charges of ₹100 to ₹200. You do not pay any percentage-based property transfer tax.",
   },
   {
     q: "How do I book an online appointment for Will registration on IGR Odisha?",
-    a: "You can book an appointment through the Inspector General of Registration (IGR) Odisha portal at igrodisha.gov.in. Under the e-Registration module, fill in the testator and witness details, upload deed drafts, and generate an e-Token appointment slot. Pay the nominal government fees online via the Odisha Treasury e-Challan gateway and download your booking slip.",
+    a: "You can book an appointment through the Inspector General of Registration (IGR) Odisha portal at igrodisha.gov.in. Under the e-Registration module, fill in the testator and witness details, upload deed drafts, and generate an e-Token appointment slot. Pay the small government fees online via the Odisha Treasury e-Challan gateway and download your booking slip.",
   },
   {
-    q: "Can an elderly or bedridden person register a Will from home in Bhubaneswar?",
-    a: "Yes. Under Section 31 of the Registration Act, 1908, the Sub-Registrar can conduct a home or hospital visit in Bhubaneswar. You must submit an application supported by a medical fitness certificate from a registered MBBS doctor stating the testator cannot travel. Upon paying the official government commission fee, the officer visits the residence with portable biometric equipment.",
+    q: "Can an older or bedridden person register a Will from home in Bhubaneswar?",
+    a: "Yes. Under Section 31 of the Registration Act, 1908, the Sub-Registrar can conduct a home or hospital visit in Bhubaneswar. You must submit an application supported by a medical fitness certificate from a registered MBBS doctor stating the testator cannot travel. Upon paying the government commission fee, the officer visits the home with portable biometric equipment.",
   },
   {
-    q: "Does a nominee automatically become the owner of a Bhubaneswar apartment?",
-    a: "No. Under Indian succession laws and Supreme Court rulings, a nominee is merely a temporary custodian. A nominee holds the flat or financial asset on behalf of legal heirs. Beneficial ownership passes exclusively through a valid Will or statutory succession law. Making a Will ensures your designated heir receives undisputed ownership.",
+    q: "Does a nominee by default become the owner of a Bhubaneswar flat?",
+    a: "No. Under Indian succession laws and Supreme Court rulings, a nominee is merely a temporary custodian. A nominee holds the flat or financial asset on behalf of legal heirs. Beneficial ownership passes only through a valid Will or statutory succession law. Making a Will ensures your named heir receives undisputed ownership.",
   },
   {
     q: "Can Odia Non-Resident Indians (NRIs) make a Will for Bhubaneswar properties?",
@@ -143,7 +143,7 @@ export default function BhubaneswarLocationPage() {
         url: canonicalUrl,
         name: "Will Drafting in Bhubaneswar: Registration & Probate Guide",
         description:
-          "Draft and register your Will in Bhubaneswar. Expert Orissa High Court probate guidance, asset split, and lawyer talk across.",
+          "Draft and register your Will in Bhubaneswar. Expert Orissa High Court probate guidance, asset split, and lawyer consult across.",
         isPartOf: {
           "@type": "WebSite",
           "@id": "https://www.willdrafting.in/#website",
@@ -190,7 +190,7 @@ export default function BhubaneswarLocationPage() {
         "@id": `${canonicalUrl}#legalservice`,
         name: "WillDrafting Bhubaneswar - Estate Planning, Registration & Probate Guidance",
         description:
-          "Professional Will drafting, lawyer check, Odisha IGR SRO filing, and Orissa High Court probate guidance across.",
+          "Expert Will drafting, lawyer check, Odisha IGR SRO registration, and Orissa High Court probate guidance across.",
         url: canonicalUrl,
         image: imageUrl,
         telephone: "+91-8700343611",
@@ -216,14 +216,14 @@ export default function BhubaneswarLocationPage() {
           { "@type": "City", name: "Jatni" },
           { "@type": "City", name: "Khordha" },
         ],
-        priceRange: "₹1,990 - ₹9,990",
+        priceRange: "₹2,490 - ₹9,990",
         hasOfferCatalog: {
           "@type": "OfferCatalog",
           name: "Bhubaneswar Will Drafting & Registration Services",
           itemListElement: [
             {
               "@type": "Offer",
-              price: "1990",
+              price: "2490",
               priceCurrency: "INR",
               itemOffered: {
                 "@type": "Service",
@@ -256,14 +256,14 @@ export default function BhubaneswarLocationPage() {
         "@id": `${canonicalUrl}#howto`,
         name: "How to Draft and Register a Will in Bhubaneswar",
         description:
-          "Five clear steps to create a legally binding Will and register it before the SRO in Odisha.",
+          "Five clear steps to create a binding Will and register it before the SRO in Odisha.",
         totalTime: "P3D",
         step: [
           {
             "@type": "HowToStep",
             position: 1,
             name: "List Your Bhubaneswar Properties & Beneficiaries",
-            text: "Itemize your Bhubaneswar assets including BDA plots, GA leasehold flats, freehold family lands, mutual funds, and bank deposits. Appoint chosen heirs and a reliable executor.",
+            text: "Itemize your Bhubaneswar assets including BDA plots, GA leasehold flats, freehold ancestral lands, mutual funds, and bank deposits. Appoint chosen beneficiaries and a reliable executor.",
           },
           {
             "@type": "HowToStep",
@@ -275,13 +275,13 @@ export default function BhubaneswarLocationPage() {
             "@type": "HowToStep",
             position: 3,
             name: "Execute Before Two Independent Adult Witnesses",
-            text: "Print the Will on plain A4 paper and sign each page in the simultaneous presence of two independent adult witnesses who are not heirs under the paper.",
+            text: "Print the Will on plain A4 paper and sign each page in front of two neutral adult witnesses who are not beneficiaries under the paper.",
           },
           {
             "@type": "HowToStep",
             position: 4,
             name: "Book Appointment on IGR Odisha e-Registration",
-            text: "Book an appointment slot on the IGR Odisha portal (igrodisha.gov.in) for your local SRO office and pay the nominal ₹100 government fee online via e-Challan.",
+            text: "Book a slot on the IGR Odisha portal (igrodisha.gov.in) for your local SRO office and pay the small ₹100 government fee online via e-Challan.",
           },
           {
             "@type": "HowToStep",

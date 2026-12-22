@@ -127,43 +127,43 @@ const INITIAL_CHECKLIST = [
   {
     id: "item-1",
     label: "Two Printed Copies of the Will Paper",
-    detail: "Prepared on legal bond paper or plain sheets; formatted mainly to Portuguese Civil Code estate rules.",
+    detail: "Prepared on legal bond paper or plain sheets; formatted mainly to Portuguese Civil Code succession rules.",
     checked: true,
   },
   {
     id: "item-2",
-    label: "Original Aadhaar Card & PAN of Will maker",
+    label: "Aadhaar Card & PAN of Will maker",
     detail: "Needed for identity check, thumbprint scanning, and photographic recording at the Civil Registrar.",
     checked: true,
   },
   {
     id: "item-3",
-    label: "Two Independent Adult Witnesses with Valid Photo IDs",
-    detail: "Must not be heirs or spouse of heirs under the Will; must carry original Aadhaar or Passport.",
+    label: "Two Neutral Adult Witnesses with Valid Photo IDs",
+    detail: "Must not be beneficiaries or spouse of beneficiaries under the Will; must carry Aadhaar or Passport.",
     checked: true,
   },
   {
     id: "item-4",
-    label: "Marriage Paper & Antenuptial Contract (If Any)",
+    label: "Marriage Certificate & Antenuptial Contract (If Any)",
     detail: "Confirms matrimonial asset regime (Communion of Assets or separation of assets under Goan law).",
     checked: true,
   },
   {
     id: "item-5",
-    label: "Doctor Sound Mind Note (MBBS / MD)",
-    detail: "Essential for senior citizens aged 60+ to certify complete Will mental capacity and lucidity.",
+    label: "Doctor Mental Fitness Certificate (MBBS / MD)",
+    detail: "Essential for seniors aged 60+ to certify complete Will mental capacity and lucidity.",
     checked: false,
   },
   {
     id: "item-6",
     label: "Form I & XIV Extracts / Matriz Predial Receipts",
-    detail: "Recent computerized land records from Directorate of Land Records or city house tax assessment papers.",
+    detail: "Recent digital land records from Directorate of Land Records or city house tax assessment papers.",
     checked: false,
   },
   {
     id: "item-7",
-    label: "Comunidade Share Papers & Gated Villa Papers",
-    detail: "Official papers for Comunidade plots, apartment deeds, or cooperative housing society shares.",
+    label: "Comunidade Share Certificates & Gated Villa Papers",
+    detail: "Official certificates for Comunidade plots, flat deeds, or cooperative housing society shares.",
     checked: false,
   },
 ];
@@ -256,11 +256,11 @@ export default function GoaLocationClient({ faqs }: Props) {
 
               {/* Strictly 1 H1 Tag: Starts with 'Will Drafting Services in Goa' (Length: 60 characters) */}
               <h1 className="text-3xl sm:text-4xl md:text-5xl font-extrabold tracking-tight leading-tight text-white drop-shadow-xs">
-                Will Drafting Services in Goa: Legal Estate Estate Guide
+                Will Drafting Services in Goa: Legal Estate Succession Guide
               </h1>
 
               <p className="text-base sm:text-lg text-slate-200 leading-relaxed font-normal max-w-2xl">
-                Draft a legally watertight Will under the Goa Civil Code and Portuguese estate principles. Protect your Portuguese family homes, Comunidade shares, coastal villas, and mutual funds with expert guidance on forced heir legitime and Civil Registrar filing.
+                Draft a legally watertight Will under the Goa Civil Code and Portuguese succession principles. Protect your Portuguese ancestral homes, Comunidade shares, coastal villas, and mutual funds with expert guidance on forced heir legitime and Civil Registrar filing.
               </p>
 
               <div className="pt-2 flex flex-col sm:flex-row items-stretch sm:items-center gap-4">
@@ -277,7 +277,7 @@ export default function GoaLocationClient({ faqs }: Props) {
                   className="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-full bg-white/10 text-white font-bold text-sm sm:text-base hover:bg-white/15 transition-all border border-white/20 text-center"
                 >
                   <MapPin className="w-4 h-4 text-rose-300" />
-                  <span>Goa Registrar Directory</span>
+                  <span>Goa Registrar List</span>
                 </a>
               </div>
 
@@ -316,7 +316,7 @@ export default function GoaLocationClient({ faqs }: Props) {
               <div className="mt-3 flex items-center justify-between px-2 text-xs text-slate-300">
                 <span className="flex items-center gap-1.5 font-medium text-slate-300">
                   <Sparkles className="w-3.5 h-3.5 text-[#C65378]" />
-                  Goa Estate Planning &amp; Estate Blueprint
+                  Goa Estate Planning &amp; Succession Blueprint
                 </span>
                 <button
                   onClick={() => setShowHighResModal(true)}
@@ -371,7 +371,7 @@ export default function GoaLocationClient({ faqs }: Props) {
                 Book III Filing
               </span>
               <span className="text-[9px] min-[390px]:text-[10px] sm:text-xs font-bold uppercase tracking-wider text-[#55636D] mt-1 leading-tight">
-                Official Government Records
+                Government Records
               </span>
             </div>
           </div>
@@ -520,7 +520,7 @@ export default function GoaLocationClient({ faqs }: Props) {
                       <span>Communion of Assets (Meeação)</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Marriages in Goa default to Comunhão de Bens. Each spouse holds an undivided 50% half-share. One spouse cannot will the other&apos;s half without formal filed consent.
+                      Marriages in Goa default to Comunhão de Bens. Each spouse holds an undivided 50% half-share. One spouse cannot will the other&apos;s half without formal registered consent.
                     </p>
                   </div>
 
@@ -530,7 +530,7 @@ export default function GoaLocationClient({ faqs }: Props) {
                       <span>Zero Goa Stamp Duty</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Wills are completely exempt from ad-valorem stamp duty across Goa. Only nominal government filing and computerized scanning fees are payable at the Civil Registrar.
+                      Wills are fully exempt from ad-valorem stamp duty across Goa. Only small government filing and digital scanning fees are payable at the Civil Registrar.
                     </p>
                   </div>
 
@@ -554,17 +554,17 @@ export default function GoaLocationClient({ faqs }: Props) {
                 </div>
                 {/* H2 <= 70 chars, no em-dash */}
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  1. Goa Estate Law: Portuguese Civil Code Estate Guide
+                  1. Goa Estate Law: Portuguese Civil Code Succession Guide
                 </h3>
                 <div className="prose prose-slate max-w-none text-slate-700 leading-relaxed space-y-4 text-sm sm:text-base">
                   <p>
-                    Estate and estate law in the State of Goa occupies a unique constitutional and legal position in the Indian Union. While Will gifts across Maharashtra, Karnataka, and Delhi NCR are governed by the general rules of the Indian Succession Act, 1925, Goa retains its historical Uniform Civil Code heritage under the <strong>Portuguese Civil Code of 1867 (Código Civil Português)</strong>, complemented by the <strong>Goa Estate, Special Notaries and Inventory Proceeding Act, 2012 (Goa Act 23 of 2016)</strong>.
+                    Succession and inheritance law in the State of Goa occupies a unique constitutional and legal position in the Indian Union. While Will gifts across Maharashtra, Karnataka, and Delhi NCR are governed by the general rules of the Indian Succession Act, 1925, Goa retains its historical Uniform Civil Code heritage under the <strong>Portuguese Civil Code of 1867 (Código Civil Português)</strong>, complemented by the <strong>Goa Succession, Special Notaries and Inventory Proceeding Act, 2012 (Goa Act 23 of 2016)</strong>.
                   </p>
                   <p>
-                    In Goa, the principle of absolute Will freedom is legally restricted. A parent or asset owner cannot arbitrarily disinherit their legal descendants. The law statutorily divides every single&apos;s estate into two distinct shares: the <em>Quota Indisponível</em> (the Legitime or reserved share that compulsorily belongs to forced heirs) and the <em>Quota Disponível</em> (the disposable quota that can be freely bequeathed via Will).
+                    In Goa, the principle of absolute Will freedom is legally restricted. A parent or property owner cannot arbitrarily disinherit their legal descendants. The law statutorily divides every individual&apos;s estate into two distinct shares: the <em>Quota Indisponível</em> (the Legitime or reserved share that compulsorily belongs to forced heirs) and the <em>Quota Disponível</em> (the disposable quota that can be freely left via Will).
                   </p>
                   <p>
-                    Whether you own an family Portuguese townhouse in Fontainhas, an apartment overlooking the Arabian Sea in Miramar, a luxury holiday villa in Assagao, or inherited rights in Comunidade agrarian lands, drafting a valid Will requires precise calibration with Goan matrimonial and estate statutes to prevent contentious inventory proceedings in civil courts.
+                    Whether you own an ancestral Portuguese townhouse in Fontainhas, a flat overlooking the Arabian Sea in Miramar, a high-end holiday villa in Assagao, or inherited rights in Comunidade agrarian lands, drafting a valid Will requires precise calibration with Goan matrimonial and succession statutes to prevent contentious inventory proceedings in civil courts.
                   </p>
                 </div>
               </div>
@@ -613,7 +613,7 @@ export default function GoaLocationClient({ faqs }: Props) {
                     1. Communion of Assets (Comunhão de Bens)
                   </h3>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                    By default under Goan family law, every marriage solemnized in Goa operates under the regime of universal communion of assets, unless an Antenuptial Contract (<em>Escritura de Convenção Antenupcial</em>) was formally filed before the marriage.
+                    By default under Goan family law, every marriage solemnized in Goa operates under the regime of universal communion of assets, unless an Antenuptial Contract (<em>Escritura de Convenção Antenupcial</em>) was formally registered before the marriage.
                   </p>
                   <ul className="text-xs sm:text-sm text-slate-600 space-y-2 list-disc pl-4">
                     <li>Both spouses hold equal 50% undivided co-ownership (<em>meeação</em>) over all assets acquired before or during marriage.</li>
@@ -635,7 +635,7 @@ export default function GoaLocationClient({ faqs }: Props) {
                   </p>
                   <ul className="text-xs sm:text-sm text-slate-600 space-y-2 list-disc pl-4">
                     <li><strong>With Descendants (Children):</strong> 50% of the Will maker&apos;s estate is legally reserved as the Legitime. Only the remaining 50% (Disposable Quota) can be willed away.</li>
-                    <li><strong>With Ascendants (Parents, No Children):</strong> If there are no children but parents survive, the Legitime is typically one-third to one-half, depending on the number of surviving parents.</li>
+                    <li><strong>With Ascendants (Parents, No Children):</strong> If there are no children but parents survive, the Legitime is often one-third to one-half, depending on the number of surviving parents.</li>
                     <li><strong>No Forced Heirs:</strong> If the Will maker leaves neither descendants nor ascendants, they possess 100% Will over their estate.</li>
                   </ul>
                 </div>
@@ -651,10 +651,10 @@ export default function GoaLocationClient({ faqs }: Props) {
                 </div>
                 {/* H2 <= 70 chars, no em-dash */}
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  3. Will Filing in Goa: Public vs Private Wills
+                  3. Will Registration in Goa: Public vs Private Wills
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Under Goan law and the Goa Estate, Special Notaries and Inventory Proceeding Act, 2012, people can execute their Will instruments through distinct legal mechanisms:
+                  Under Goan law and the Goa Succession, Special Notaries and Inventory Proceeding Act, 2012, people can execute their Will instruments through distinct legal mechanisms:
                 </p>
               </div>
 
@@ -668,7 +668,7 @@ export default function GoaLocationClient({ faqs }: Props) {
                     Public Will (Testamento Público)
                   </h3>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    Dictated directly to or presented before the Special Notary / Civil Registrar. Recorded into the permanent Book of Wills (<em>Livro de Notas para Testamentos</em>). The registrar reads it aloud to the Will maker in the presence of two witnesses, and all parties affix signatures.
+                    Dictated straight to or presented before the Special Notary / Civil Registrar. Recorded into the permanent Book of Wills (<em>Livro de Notas para Testamentos</em>). The registrar reads it aloud to the Will maker in the presence of two witnesses, and all parties affix signatures.
                   </p>
                   <div className="pt-2 text-xs font-semibold text-emerald-700">
                     ✓ Immune to allegations of loss or physical tampering.
@@ -724,16 +724,16 @@ export default function GoaLocationClient({ faqs }: Props) {
 
               <div className="prose prose-slate max-w-none text-slate-700 leading-relaxed space-y-4 text-sm sm:text-base">
                 <p>
-                  A major point of confusion for estate owners and NRIs in Goa is whether court probate is needed. In presidency towns like Mumbai, Kolkata, and Chennai, probate under Section 213 of the Indian Succession Act is needed for certain classes of asset. <strong>In Goa, however, probate is not the customary route.</strong>
+                  A major point of confusion for estate owners and NRIs in Goa is whether court probate is needed. Probate is no longer mandatory anywhere in India. The Repealing and Amending Act, 2025 removed Section 213, the old rule for Mumbai, Kolkata, and Chennai. <strong>In Goa, still, probate is not the customary route.</strong>
                 </p>
                 <p>
-                  Instead, Goan estate is finalized through <strong>Inventory Proceedings (Processo de Inventário)</strong>. Under the Goa Estate, Special Notaries and Inventory Proceeding Act, 2012, any co-heir or Will heir can initiate an inventory proceeding before the Senior Civil Court or directly before the Special Notary (for uncontested estates) to:
+                  Instead, Goan succession is finalized through <strong>Inventory Proceedings (Processo de Inventário)</strong>. Under the Goa Succession, Special Notaries and Inventory Proceeding Act, 2012, any co-heir or Will beneficiary can initiate an inventory proceeding before the Senior Civil Court or straight before the Special Notary (for uncontested estates) to:
                 </p>
                 <ul className="list-disc pl-5 space-y-2 text-xs sm:text-sm">
-                  <li>Appoint the head of the family or estate head, known as the <strong>Cabeça de Casal</strong>.</li>
-                  <li>Compile an exhaustive, legally binding inventory of all cash and land assets left by the deceased.</li>
-                  <li>Enforce the needed 50% Legitime protection for forced heirs and legally allocate the Will maker&apos;s Disposable Quota in accordance with the filed Will.</li>
-                  <li>Issue an official final split order (<em>Sentença de Partilha</em>) or deed of qualification of heirs (<em>Escritura de Habilitação de Herdeiros</em>) that directs the Mamlatdar and SRO to effect absolute title name change on Form I &amp; XIV.</li>
+                  <li>Appoint the head of the family or estate administrator, known as the <strong>Cabeça de Casal</strong>.</li>
+                  <li>Compile an exhaustive, binding inventory of all movable and immovable assets left by the deceased.</li>
+                  <li>Enforce the needed 50% Legitime protection for forced heirs and legally allocate the Will maker&apos;s Disposable Quota in accordance with the registered Will.</li>
+                  <li>Issue an official final partition order (<em>Sentença de Partilha</em>) or deed of qualification of heirs (<em>Escritura de Habilitação de Herdeiros</em>) that directs the Mamlatdar and SRO to effect absolute title name change on Form I &amp; XIV.</li>
                 </ul>
               </div>
             </section>
@@ -750,7 +750,7 @@ export default function GoaLocationClient({ faqs }: Props) {
                   5. Civil Registrar &amp; SRO Directory in Goa
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Civil Registrars and Sub-Registrars in Goa possess dual legal office: recording Public Wills under the Portuguese Civil Code and registering Will deeds under Book III of the Filing Act, 1908. Search below to locate your local office:
+                  Civil Registrars and Sub-Registrars in Goa possess dual legal office: recording Public Wills under the Portuguese Civil Code and registering Will deeds under Book III of the Registration Act, 1908. Search below to locate your local office:
                 </p>
               </div>
 
@@ -839,7 +839,7 @@ export default function GoaLocationClient({ faqs }: Props) {
                   6. Regional Cities: Area-Wise Will Drafting in Goa
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Real estate and estate assets in Goa span heritage colonial homes in Fontainhas, high-value luxury coastal villas in Bardez, shop family enterprises in Margao, plant leaseholds in Ponda, and port corridor flats in Vasco. Our estate lawyers deliver tailored Will drafting, Special Notary coordination, and inventory safeguards across all regional city hubs:
+                  Real estate and estate assets in Goa span heritage colonial homes in Fontainhas, high-value high-end coastal villas in Bardez, shop family enterprises in Margao, industrial leaseholds in Ponda, and port belt flats in Vasco. Our estate lawyers deliver tailored Will drafting, Special Notary support, and inventory safeguards across all regional city hubs:
                 </p>
               </div>
 
@@ -871,7 +871,7 @@ export default function GoaLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Specialized <strong>Will drafting services in Panaji</strong> and Tiswadi for heritage Portuguese townhouses in Fontainhas, luxury sea-facing villas in Dona Paula, and prime home flats in Miramar and Caranzalem. Protects undivided matrimonial shares (<em>meeação</em>), specifies City City Board of Panaji (CCP) house tax transfer terms, and manages mutual fund portfolios.
+                      Expert <strong>Will drafting services in Panaji</strong> and Tiswadi for heritage Portuguese townhouses in Fontainhas, high-end sea-facing villas in Dona Paula, and prime flats in Miramar and Caranzalem. Protects undivided matrimonial shares (<em>meeação</em>), specifies City Corporation of Panaji (CCP) house tax transfer terms, and manages mutual fund holdings.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -886,7 +886,7 @@ export default function GoaLocationClient({ faqs }: Props) {
                   </div>
 
                   <div className="pt-4 mt-4 border-t border-slate-100 flex items-center justify-between">
-                    <span className="text-xs font-bold text-slate-500">₹0 Stamp Duty · Nominal Govt Fee</span>
+                    <span className="text-xs font-bold text-slate-500">₹0 Stamp Duty · Small Govt Fee</span>
                     <Link
                       href="/start"
                       onClick={handleStartDraft}
@@ -926,7 +926,7 @@ export default function GoaLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Dedicated <strong>Will drafting services in Margao</strong> and the Salcete coastal belt for established family retail enterprises, family bungalows (<em>Casas Portuguesas</em>), and hospitality assets. Formulates airtight disposable quota bequests, safeguards minor heirs, and prevents lengthy judicial inventory fights before the Margao Civil Courts.
+                      Dedicated <strong>Will drafting services in Margao</strong> and the Salcete coastal belt for established family retail enterprises, ancestral bungalows (<em>Casas Portuguesas</em>), and hospitality assets. Formulates airtight disposable quota bequests, safeguards minor heirs, and prevents lengthy judicial inventory fights before the Margao Civil Courts.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -935,13 +935,13 @@ export default function GoaLocationClient({ faqs }: Props) {
                         <span>SRO Hub: Mathany Saldanha Complex, Margao</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Civil Registrar slot coordination, Margao City Council record name change guidelines, and doorstep signing.
+                        Civil Registrar slot support, Margao City Council record name change guidelines, and doorstep signing.
                       </p>
                     </div>
                   </div>
 
                   <div className="pt-4 mt-4 border-t border-slate-100 flex items-center justify-between">
-                    <span className="text-xs font-bold text-slate-500">₹0 Stamp Duty · Nominal Govt Fee</span>
+                    <span className="text-xs font-bold text-slate-500">₹0 Stamp Duty · Small Govt Fee</span>
                     <Link
                       href="/start"
                       onClick={handleStartDraft}
@@ -990,13 +990,13 @@ export default function GoaLocationClient({ faqs }: Props) {
                         <span>SRO Hub: Phadke Vaddo Office Complex, Mapusa</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        High Court of Bombay at Goa (Porvorim) bench coordination, Special Notary filing, and doorstep signing.
+                        High Court of Bombay at Goa (Porvorim) bench support, Special Notary filing, and doorstep signing.
                       </p>
                     </div>
                   </div>
 
                   <div className="pt-4 mt-4 border-t border-slate-100 flex items-center justify-between">
-                    <span className="text-xs font-bold text-slate-500">₹0 Stamp Duty · Nominal Govt Fee</span>
+                    <span className="text-xs font-bold text-slate-500">₹0 Stamp Duty · Small Govt Fee</span>
                     <Link
                       href="/start"
                       onClick={handleStartDraft}
@@ -1035,7 +1035,7 @@ export default function GoaLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Specialized <strong>Will drafting services in Vasco da Gama</strong> and the Mormugao peninsula for naval officers, port executives, corporate mariners, and Dabolim airport corridor apartment buyers. Covers apartment transmissions under the Goa Apartment Ownership Act, port town tenancy rights, and securities/demat accounts.
+                      Expert <strong>Will drafting services in Vasco da Gama</strong> and the Mormugao peninsula for naval officers, port executives, corporate mariners, and Dabolim airport belt flat buyers. Covers flat transmissions under the Goa Apartment Ownership Act, port town tenancy rights, and securities/demat accounts.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1044,13 +1044,13 @@ export default function GoaLocationClient({ faqs }: Props) {
                         <span>SRO Hub: Civil Court Complex, Vasco da Gama</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Mormugao Civil Registrar token booking, biometric check, and maritime legal estate advisory.
+                        Mormugao Civil Registrar token booking, biometric check, and maritime legal succession advisory.
                       </p>
                     </div>
                   </div>
 
                   <div className="pt-4 mt-4 border-t border-slate-100 flex items-center justify-between">
-                    <span className="text-xs font-bold text-slate-500">₹0 Stamp Duty · Nominal Govt Fee</span>
+                    <span className="text-xs font-bold text-slate-500">₹0 Stamp Duty · Small Govt Fee</span>
                     <Link
                       href="/start"
                       onClick={handleStartDraft}
@@ -1069,7 +1069,7 @@ export default function GoaLocationClient({ faqs }: Props) {
                     <div className="flex items-center justify-between gap-2">
                       <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-rose-50 text-[#C65378] border border-rose-100">
                         <MapPin className="w-3.5 h-3.5" />
-                        Cultural Heart &amp; Plant Corridor
+                        Cultural Heart &amp; Industrial Corridor
                       </span>
                       <span className="text-[11px] font-semibold text-slate-500 bg-slate-100 px-2.5 py-1 rounded-lg">
                         SRO Ponda
@@ -1090,7 +1090,7 @@ export default function GoaLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Full <strong>Will drafting services in Ponda</strong> covering family business estate, spice plantations, family family devasthan rights, and plant leasehold plots in Kundaim and Madkai IDC. Guarantees legitimate estate planning without triggering lengthy split fights among co-heirs.
+                      Full <strong>Will drafting services in Ponda</strong> covering family business succession, spice plantations, ancestral family devasthan rights, and industrial leasehold plots in Kundaim and Madkai IDC. Guarantees legitimate succession planning without triggering lengthy partition disputes among co-heirs.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1105,7 +1105,7 @@ export default function GoaLocationClient({ faqs }: Props) {
                   </div>
 
                   <div className="pt-4 mt-4 border-t border-slate-100 flex items-center justify-between">
-                    <span className="text-xs font-bold text-slate-500">₹0 Stamp Duty · Nominal Govt Fee</span>
+                    <span className="text-xs font-bold text-slate-500">₹0 Stamp Duty · Small Govt Fee</span>
                     <Link
                       href="/start"
                       onClick={handleStartDraft}
@@ -1153,13 +1153,13 @@ export default function GoaLocationClient({ faqs }: Props) {
                         <span>SRO Hubs: Pernem Mini Secretariat &amp; Canacona Chaudi</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Taluka SRO bookings, rural land check, and full legal estate talk.
+                        Taluka SRO bookings, rural land check, and full legal succession talk.
                       </p>
                     </div>
                   </div>
 
                   <div className="pt-4 mt-4 border-t border-slate-100 flex items-center justify-between">
-                    <span className="text-xs font-bold text-slate-500">₹0 Stamp Duty · Nominal Govt Fee</span>
+                    <span className="text-xs font-bold text-slate-500">₹0 Stamp Duty · Small Govt Fee</span>
                     <Link
                       href="/start"
                       onClick={handleStartDraft}
@@ -1180,14 +1180,14 @@ export default function GoaLocationClient({ faqs }: Props) {
               <div className="space-y-2">
                 <div className="flex items-center gap-2 text-xs font-black uppercase tracking-wider text-[#C65378]">
                   <FileCheck className="w-4 h-4 text-[#C65378]" />
-                  <span>STEP-BY-STEP PROTOCOL</span>
+                  <span>STEP-BY-STEP PROCESS</span>
                 </div>
                 {/* H2 <= 70 chars, no em-dash */}
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
                   7. 5-Step Process: Legal Will Drafting &amp; Signing SOP
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Follow our checked standard operating step to prepare, execute, and register a fight-free Will under Goan estate jurisprudence:
+                  Follow our checked standard operating process to prepare, execute, and register a dispute-free Will under Goan succession jurisprudence:
                 </p>
               </div>
 
@@ -1238,7 +1238,7 @@ export default function GoaLocationClient({ faqs }: Props) {
                       Custom Legal Drafting
                     </h3>
                     <p className="text-xs text-slate-600 mt-1 leading-relaxed">
-                      Draft customized clauses naming the executor (Cabeça de Casal), articulating specific asset devises, and revoking prior instruments.
+                      Draft custom clauses naming the executor (Cabeça de Casal), articulating specific asset devises, and revoking prior instruments.
                     </p>
                   </div>
                   <div className="text-[11px] font-semibold text-[#5F7E75] pt-2 border-t border-slate-100">
@@ -1274,7 +1274,7 @@ export default function GoaLocationClient({ faqs }: Props) {
                       Registry Signing
                     </h3>
                     <p className="text-xs text-slate-600 mt-1 leading-relaxed">
-                      Attend before the Special Notary with two independent witnesses for verbal witness signing, biometric capture, and official Book III deposit.
+                      Attend before the Special Notary with two neutral witnesses for verbal witness signing, biometric capture, and official Book III deposit.
                     </p>
                   </div>
                   <div className="text-[11px] font-semibold text-[#5F7E75] pt-2 border-t border-slate-100">
@@ -1293,31 +1293,31 @@ export default function GoaLocationClient({ faqs }: Props) {
                 </div>
                 {/* H2 <= 70 chars, no em-dash */}
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  8. Doorstep Will Filing: Senior Citizen Home Visits
+                  8. Doorstep Will Registration: Senior Citizen Home Visits
                 </h3>
               </div>
 
               <div className="rounded-3xl bg-white border border-slate-200/90 p-6 sm:p-8 shadow-xs space-y-4">
                 <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
-                  Under Section 31 of the Filing Act, 1908 and Goa filing procedural rules, senior citizens, bedridden persons, or Will makers with severe mobility restrictions are not required to physically travel to the Civil Registrar Office.
+                  Under Section 31 of the Registration Act, 1908 and Goa filing procedural rules, seniors, bedridden persons, or Will makers with severe mobility restrictions are not required to physically travel to the Civil Registrar Office.
                 </p>
                 <div className="grid grid-cols-1 md:grid-cols-3 gap-4 pt-2">
                   <div className="p-4 rounded-2xl bg-slate-50 border border-slate-100 space-y-2">
-                    <span className="font-bold text-xs text-slate-900 uppercase tracking-wide block">1. Medical Paper</span>
+                    <span className="font-bold text-xs text-slate-900 uppercase tracking-wide block">1. Medical Certificate</span>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      An MBBS or MD filed practitioner certifies the Will maker&apos;s physical inability to travel while confirming complete Will soundness of mind.
+                      An MBBS or MD registered practitioner certifies the Will maker&apos;s physical inability to travel while confirming complete Will soundness of mind.
                     </p>
                   </div>
                   <div className="p-4 rounded-2xl bg-slate-50 border border-slate-100 space-y-2">
                     <span className="font-bold text-xs text-slate-900 uppercase tracking-wide block">2. Official Petition</span>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Our lawyers file the formal home visit form with the local Civil Registrar along with the doctor&apos;s paper and requisite travel cess.
+                      Our lawyers file the formal home visit application with the local Civil Registrar along with the doctor&apos;s certificate and requisite travel cess.
                     </p>
                   </div>
                   <div className="p-4 rounded-2xl bg-slate-50 border border-slate-100 space-y-2">
                     <span className="font-bold text-xs text-slate-900 uppercase tracking-wide block">3. Home Signing</span>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      The Civil Registrar visits the residence with mobile biometric equipment to complete verbal reading, witness signing, and thumbprint capture in comfort.
+                      The Civil Registrar visits the home with mobile biometric equipment to complete verbal reading, witness signing, and thumbprint capture in comfort.
                     </p>
                   </div>
                 </div>
@@ -1333,10 +1333,10 @@ export default function GoaLocationClient({ faqs }: Props) {
                 </div>
                 {/* H2 <= 70 chars, no em-dash */}
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  9. Paper Checklist for Will Filing in Goa
+                  9. Paper Checklist for Will Registration in Goa
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Use this free checklist to verify that all necessary identity, matrimonial, and asset papers are in place before attending your appointment before the Civil Registrar:
+                  Use this free checklist to verify that all needed identity, matrimonial, and asset papers are in place before attending your appointment before the Civil Registrar:
                 </p>
               </div>
 
@@ -1397,10 +1397,10 @@ export default function GoaLocationClient({ faqs }: Props) {
                     <Landmark className="w-5 h-5" />
                   </div>
                   <h3 className="font-extrabold text-base text-slate-900">
-                    Portuguese Family Villas &amp; Quintas
+                    Portuguese Ancestral Villas &amp; Quintas
                   </h3>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    Inherited family homes often held in joint family with siblings or overseas relatives. Clear Will clauses designating specific floor rights or appointing an executor prevent costly deadlocks in civil inventory proceedings.
+                    Inherited family homes often held in coparcenary with siblings or overseas relatives. Clear Will clauses designating specific floor rights or appointing an executor prevent costly deadlocks in civil inventory proceedings.
                   </p>
                 </div>
 
@@ -1412,7 +1412,7 @@ export default function GoaLocationClient({ faqs }: Props) {
                     Comunidade Lands &amp; Gaunkari Shares
                   </h3>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    Governed under the Code of Comunidades. Home plots leased or granted by a Comunidade can be willed for their superstructure, while annual dividend rights (<em>Zon</em>) follow customary rules of the single village gaunkari.
+                    Governed under the Code of Comunidades. Housing plots leased or granted by a Comunidade can be willed for their superstructure, while annual dividend rights (<em>Zon</em>) follow customary rules of the individual village gaunkari.
                   </p>
                 </div>
 
@@ -1424,7 +1424,7 @@ export default function GoaLocationClient({ faqs }: Props) {
                     Modern Apartments &amp; Gated Villas
                   </h3>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    High-rise apartments and holiday homes in Porvorim, Miramar, Caranzalem, and Dabolim governed by the Goa Apartment Ownership Act, 1988. Codifies nominee versus beneficial owner rights to make sure direct society share transfer.
+                    High-rise flats and holiday homes in Porvorim, Miramar, Caranzalem, and Dabolim governed by the Goa Apartment Ownership Act, 1988. Codifies nominee versus beneficial owner rights to ensure direct society share transfer.
                   </p>
                 </div>
               </div>
@@ -1454,13 +1454,13 @@ export default function GoaLocationClient({ faqs }: Props) {
                       <tr>
                         <th className="py-3 px-4">Fee Component</th>
                         <th className="py-3 px-4">Legal Charge</th>
-                        <th className="py-3 px-4">Legal Office / Notes</th>
+                        <th className="py-3 px-4">Legal Authority / Notes</th>
                       </tr>
                     </thead>
                     <tbody className="divide-y divide-slate-100">
                       <tr>
                         <td className="py-3 px-4 font-bold">Stamp Duty</td>
-                        <td className="py-3 px-4 text-emerald-700 font-extrabold">₹0 (Completely Exempt)</td>
+                        <td className="py-3 px-4 text-emerald-700 font-extrabold">₹0 (Fully Exempt)</td>
                         <td className="py-3 px-4 text-xs text-slate-500">Wills carry zero ad-valorem stamp duty across Goa.</td>
                       </tr>
                       <tr>
@@ -1476,7 +1476,7 @@ export default function GoaLocationClient({ faqs }: Props) {
                       <tr>
                         <td className="py-3 px-4 font-bold">Scanning &amp; Portal Charges</td>
                         <td className="py-3 px-4 font-bold">₹100 to ₹300</td>
-                        <td className="py-3 px-4 text-xs text-slate-500">Computerized archiving and digital Book III indexing.</td>
+                        <td className="py-3 px-4 text-xs text-slate-500">Digital archiving and digital Book III indexing.</td>
                       </tr>
                       <tr>
                         <td className="py-3 px-4 font-bold">Section 31 Doorstep Visit Fee</td>
@@ -1494,14 +1494,14 @@ export default function GoaLocationClient({ faqs }: Props) {
               <div className="space-y-2">
                 <div className="flex items-center gap-2 text-xs font-black uppercase tracking-wider text-[#C65378]">
                   <Award className="w-4 h-4 text-[#C65378]" />
-                  <span>TRANSPARENT LEGAL PACKAGES</span>
+                  <span>CLEAR LEGAL PACKAGES</span>
                 </div>
                 {/* H2 <= 70 chars, no em-dash */}
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  12. Will Drafting Plans: Transparent Pricing for Goa
+                  12. Will Drafting Plans: Clear Pricing for Goa
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Select the service tier that fits your estate complexity. Fixed transparent pricing with zero hidden surcharges:
+                  Select the service tier that fits your estate complexity. Fixed clear pricing with zero hidden surcharges:
                 </p>
               </div>
 
@@ -1511,9 +1511,9 @@ export default function GoaLocationClient({ faqs }: Props) {
                   <div className="space-y-4">
                     <span className="text-xs font-extrabold uppercase tracking-wider text-slate-500">Standard</span>
                     <h3 className="text-xl font-extrabold text-slate-900">Online Lawyer-Drafted Will</h3>
-                    <div className="text-3xl font-black text-slate-900">₹1,990</div>
+                    <div className="text-3xl font-black text-slate-900">₹2,490</div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Ideal for nuclear family estates with home flats, bank deposits, and mutual funds.
+                      Ideal for nuclear family estates with flats, bank deposits, and mutual funds.
                     </p>
                     <ul className="text-xs text-slate-600 space-y-2 pt-2 border-t border-slate-100">
                       <li className="flex items-center gap-2">✓ Portuguese Civil Code compliance check</li>
@@ -1538,13 +1538,13 @@ export default function GoaLocationClient({ faqs }: Props) {
                   </div>
                   <div className="space-y-4 pt-2">
                     <span className="text-xs font-extrabold uppercase tracking-wider text-rose-300">Lawyer Vetted</span>
-                    <h3 className="text-xl font-extrabold text-white">Senior Lawyer Talk</h3>
+                    <h3 className="text-xl font-extrabold text-white">Senior Lawyer Consultation</h3>
                     <div className="text-3xl font-black text-white">₹4,990</div>
                     <p className="text-xs text-slate-300 leading-relaxed">
-                      Designed for multi-asset estates, Comunidade plots, family homes, and NRI assets.
+                      Designed for multi-asset estates, Comunidade plots, ancestral homes, and NRI assets.
                     </p>
                     <ul className="text-xs text-slate-300 space-y-2 pt-2 border-t border-white/10">
-                      <li className="flex items-center gap-2">✓ Everything in Standard Plan</li>
+                      <li className="flex items-center gap-2">✓ All of it in Standard Plan</li>
                       <li className="flex items-center gap-2">✓ 1-on-1 video call with Goan estate lawyer</li>
                       <li className="flex items-center gap-2">✓ Communion of assets (meeação) audit</li>
                       <li className="flex items-center gap-2">✓ Form I &amp; XIV land record title review</li>
@@ -1570,9 +1570,9 @@ export default function GoaLocationClient({ faqs }: Props) {
                       Full white-glove filing support across Panaji, Margao, Mapusa, Vasco, and Ponda.
                     </p>
                     <ul className="text-xs text-slate-600 space-y-2 pt-2 border-t border-slate-100">
-                      <li className="flex items-center gap-2">✓ Everything in Lawyer Talk Plan</li>
+                      <li className="flex items-center gap-2">✓ All of it in Lawyer Consultation Plan</li>
                       <li className="flex items-center gap-2">✓ Civil Registrar / Special Notary slot booking</li>
-                      <li className="flex items-center gap-2">✓ Physical lawyer accompaniment at registry</li>
+                      <li className="flex items-center gap-2">✓ Physical lawyer support at registry</li>
                       <li className="flex items-center gap-2">✓ Section 31 home visit paperwork handling</li>
                       <li className="flex items-center gap-2">✓ Certified true copy procurement from Book III</li>
                     </ul>
@@ -1593,7 +1593,7 @@ export default function GoaLocationClient({ faqs }: Props) {
               <div className="space-y-2">
                 <div className="flex items-center gap-2 text-xs font-black uppercase tracking-wider text-[#C65378]">
                   <HelpCircle className="w-4 h-4 text-[#C65378]" />
-                  <span>FREQUENTLY ASKED QUESTIONS</span>
+                  <span>OFTEN ASKED QUESTIONS</span>
                 </div>
                 {/* H2 <= 70 chars, no em-dash */}
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
@@ -1648,19 +1648,19 @@ export default function GoaLocationClient({ faqs }: Props) {
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs text-slate-700">
                   <div className="p-3.5 rounded-xl bg-slate-50 border border-slate-100 space-y-1">
                     <strong>Portuguese Civil Code of 1867:</strong>
-                    <p className="text-slate-500">Articles 1766 to 2166 governing estate, legitimate reservations (Legitime), and universal communion of assets.</p>
+                    <p className="text-slate-500">Articles 1766 to 2166 governing succession, legitimate reservations (Legitime), and universal communion of assets.</p>
                   </div>
                   <div className="p-3.5 rounded-xl bg-slate-50 border border-slate-100 space-y-1">
-                    <strong>Goa Estate &amp; Inventory Act, 2012:</strong>
+                    <strong>Goa Succession &amp; Inventory Act, 2012:</strong>
                     <p className="text-slate-500">Goa Act 23 of 2016 establishing modern procedural codes for Special Notaries, qualification of heirs, and judicial inventory partitions.</p>
                   </div>
                   <div className="p-3.5 rounded-xl bg-slate-50 border border-slate-100 space-y-1">
-                    <strong>Filing Act, 1908:</strong>
-                    <p className="text-slate-500">Sections 18(e), 31, and 51 governing a choice filing of Wills, Book III custodial entries, and home visits.</p>
+                    <strong>Registration Act, 1908:</strong>
+                    <p className="text-slate-500">Sections 18(e), 31, and 51 governing optional registration of Wills, Book III custodial entries, and home visits.</p>
                   </div>
                   <div className="p-3.5 rounded-xl bg-slate-50 border border-slate-100 space-y-1">
                     <strong>Code of Comunidades (Dec. 37:744):</strong>
-                    <p className="text-slate-500">Legal rules regulating the estate and transfer of home long-term leases and Gaunkar rights.</p>
+                    <p className="text-slate-500">Legal rules regulating the succession and transmission of home long-term leases and Gaunkar rights.</p>
                   </div>
                 </div>
               </div>
@@ -1674,7 +1674,7 @@ export default function GoaLocationClient({ faqs }: Props) {
                   Draft Your Goa-Compliant Will with Legal Certainty
                 </h3>
                 <p className="text-xs sm:text-sm text-slate-300 leading-relaxed font-normal">
-                  Safeguard your family legacy, honor the Portuguese Civil Code, protect forced heir shares, and make sure seamless name change across Goan land registers.
+                  Safeguard your family legacy, honor the Portuguese Civil Code, protect forced heir shares, and ensure smooth name change across Goan land registers.
                 </p>
                 <div className="pt-2 flex flex-col sm:flex-row items-center justify-center gap-4">
                   <a
@@ -1753,7 +1753,7 @@ export default function GoaLocationClient({ faqs }: Props) {
               />
             </div>
             <div className="pt-3 flex items-center justify-between text-xs text-slate-500">
-              <span>Goa Civil Registrar Filed &amp; Form I &amp; XIV Name Change Compliant</span>
+              <span>Goa Civil Registrar Registered &amp; Form I &amp; XIV Name Change Compliant</span>
               <a
                 href="/start"
                 onClick={(e) => {

@@ -346,7 +346,7 @@ const MALTA_COMPARISON_ROWS = [
   {
     parameter: "Court Probate Requirement",
     maltaLaw: "Opening of succession before Maltese court or Notarial deposit",
-    indianLaw: "Mandatory only in Mumbai, Kolkata & Chennai High Courts; optional elsewhere",
+    indianLaw: "Probate is optional across India since December 2025",
     crossBorderImpact:
       "Standalone Indian Will avoids slow ancillary probate under Section 228.",
   },

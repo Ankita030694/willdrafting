@@ -3210,7 +3210,7 @@ export default function Step10Review({
                       className="bento-form-input"
                       value={testatorDraft.aadhaar || ""}
                       onChange={(e) => setTestatorDraft({ ...testatorDraft, aadhaar: formatAadhaar(e.target.value) })}
-                      placeholder="XXXX XXXX 1234"
+                      placeholder="XXXX 1234"
                     />
                   </div>
                 </div>

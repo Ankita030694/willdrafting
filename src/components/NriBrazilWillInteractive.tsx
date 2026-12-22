@@ -149,7 +149,7 @@ export default function NriBrazilWillInteractive() {
       "For ancestral houses and farmland in Punjab, Gujarat, or Maharashtra, your Will must ring-fence your distinct share under Indian laws.";
     actionPoints = [
       "Collect 7/12 land records, mutation entries, and municipal cards",
-      "Confirm shares of Class-I legal heirs to prevent court partition fights",
+      "Confirm shares of Class-I legal heirs to prevent court partition disputes",
       "Sign the Will before two adult witnesses who are not heirs in the Will",
     ];
   }

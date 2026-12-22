@@ -71,7 +71,7 @@ const LAKSHADWEEP_SRO_HUBS = [
   {
     id: "agatti-hub",
     name: "Agatti Island Registry Desk",
-    sro: "Island Office & Registry, Agatti",
+    sro: "Sub-Divisional Office & Registry, Agatti",
     address: "Island Magistrate Complex, Agatti Island, Lakshadweep - 682553",
     areas: "Agatti Island, Airport Corridor, Lagoon Beach Belt, Eastern Jetty, Agatti North & South Wards",
     timings: "9:00 AM to 5:30 PM (Mon-Fri, SDO Delegated Registry Days)",
@@ -95,7 +95,7 @@ const LAKSHADWEEP_SRO_HUBS = [
   {
     id: "minicoy-hub",
     name: "Minicoy (Maliku) Island Registry",
-    sro: "Island Office & Registry Desk, Minicoy",
+    sro: "Sub-Divisional Office & Registry Desk, Minicoy",
     address: "SDO Office Complex, Near Minicoy Light House, Minicoy Island, Lakshadweep - 682559",
     areas: "Minicoy Island, 11 Traditional Athiri Villages, Light House Zone, Bada Village, South Lagoon Basin",
     timings: "9:00 AM to 5:30 PM (Mon-Fri)",
@@ -121,7 +121,7 @@ const LAKSHADWEEP_SRO_HUBS = [
 const INITIAL_CHECKLIST = [
   {
     id: "item-1",
-    label: "Two Printed Copies of the Local Will Paper",
+    label: "Two Printed Copies of the Customary Will Document",
     detail: "Printed on standard white A4 sheets. Under Lakshadweep rules, non-judicial stamp paper is not required.",
     checked: true,
   },
@@ -134,31 +134,31 @@ const INITIAL_CHECKLIST = [
   {
     id: "item-3",
     label: "Two Independent Adult Witnesses with Aadhaar",
-    detail: "Must carry original photo IDs and must not be heirs receiving any asset or gift under the Will.",
+    detail: "Must carry original photo IDs and must not be beneficiaries receiving any asset or gift under the Will.",
     checked: true,
   },
   {
     id: "item-4",
-    label: "Medical Mental Fitness Paper (MBBS Doctor)",
+    label: "Medical Mental Fitness Certificate (MBBS Doctor)",
     detail: "Strongly advised for senior citizens. Issued by an island Medical Officer confirming Will mental health.",
     checked: false,
   },
   {
     id: "item-5",
     label: "Land Revenue Record of Rights / Patta Extract",
-    detail: "Ownership extract under the 1965 Land Revenue Rule verifying Belasha (self-acquired) parcel status.",
+    detail: "Ownership extract under the 1965 Land Revenue Regulation verifying Belasha (self-acquired) parcel status.",
     checked: false,
   },
   {
     id: "item-6",
     label: "Village (Dweep) Panchayat Assessment Records",
-    detail: "Copy of local island Panchayat house tax receipts or building permit records for home homes.",
+    detail: "Copy of local island Panchayat house tax receipts or building permit records for homes.",
     checked: false,
   },
   {
     id: "item-7",
     label: "Tarawad Family Pedigree or Consent Memo (If Used)",
-    detail: "Papers confirming distinction from mother-line Velliazha family assets to avert family court fights.",
+    detail: "Documentation confirming distinction from mother-line Velliazha ancestral properties to avert family court fights.",
     checked: false,
   },
 ];
@@ -246,7 +246,7 @@ export default function LakshadweepLocationClient({ faqs }: Props) {
             <div className="lg:col-span-7 space-y-6 text-left">
               <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/10 border border-white/15 backdrop-blur-xs text-xs font-semibold text-rose-200">
                 <Landmark className="w-3.5 h-3.5 text-[#C65378]" />
-                <span>LAKSHADWEEP &amp; KERALA HIGH COURT area DESK</span>
+                <span>LAKSHADWEEP &amp; KERALA HIGH COURT JURISDICTION DESK</span>
               </div>
 
               {/* Strictly 1 H1 Tag: Length 45 characters */}
@@ -255,7 +255,7 @@ export default function LakshadweepLocationClient({ faqs }: Props) {
               </h1>
 
               <p className="text-base sm:text-lg text-slate-200 leading-relaxed font-normal max-w-2xl">
-                Draft a legally watertight Will for your island assets, Belasha self-acquired assets, coconut groves, and home homes. Expert lawyer drafting, mother-line local compliance, and SRO SRO Hub signing support.
+                Draft a legally watertight Will for your island properties, Belasha self-acquired assets, coconut groves, and homes. Expert lawyer drafting, Marumakkathayam compliance, and SRO Kavaratti registration support.
               </p>
 
               <div className="pt-2 flex flex-col sm:flex-row items-stretch sm:items-center gap-4">
@@ -272,7 +272,7 @@ export default function LakshadweepLocationClient({ faqs }: Props) {
                   className="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-full bg-white/10 text-white font-bold text-sm sm:text-base hover:bg-white/15 transition-all border border-white/20 text-center"
                 >
                   <MapPin className="w-4 h-4 text-rose-300" />
-                  <span>SRO SRO Hub Directory</span>
+                  <span>SRO Kavaratti Directory</span>
                 </a>
               </div>
 
@@ -301,7 +301,7 @@ export default function LakshadweepLocationClient({ faqs }: Props) {
               >
                 <Image
                   src="/images/will-drafting-in-lakshadweep.jpg"
-                  alt="Legal Will Drafting and Asset Estate in Lakshadweep Islands"
+                  alt="Legal Will Drafting and Property Succession in Lakshadweep Islands"
                   width={1200} height={675}
                   className="absolute inset-0 w-full h-full object-contain group-hover:scale-102 transition-transform duration-500"
                   priority
@@ -311,7 +311,7 @@ export default function LakshadweepLocationClient({ faqs }: Props) {
               <div className="mt-3 flex items-center justify-between px-2 text-xs text-slate-300">
                 <span className="flex items-center gap-1.5 font-medium text-slate-300">
                   <Sparkles className="w-3.5 h-3.5 text-[#C65378]" />
-                  Lakshadweep Local Estate Blueprint
+                  Lakshadweep Customary Estate Blueprint
                 </span>
                 <button
                   onClick={() => setShowHighResModal(true)}
@@ -412,17 +412,17 @@ export default function LakshadweepLocationClient({ faqs }: Props) {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center max-w-3xl mx-auto mb-8">
             <h2 className="text-xl md:text-2xl font-extrabold text-slate-900 tracking-tight leading-snug mb-2">
-              Key Highlights: Will Making &amp; Estate in Lakshadweep
+              Key Highlights: Will Making &amp; Succession in Lakshadweep
             </h2>
             <p className="text-xs sm:text-sm text-slate-600">
-              Essential legal parameters for island assets, local holdings, and Kerala High Court legal standards.
+              Essential legal parameters for island properties, customary holdings, and Kerala High Court legal standards.
             </p>
           </div>
 
           <div className="grid grid-cols-2 sm:grid-cols-4 gap-4">
             <div className="p-4 sm:p-5 rounded-2xl bg-[#FAF7F0] border border-slate-200 text-center">
               <span className="text-xs font-semibold text-slate-500 uppercase tracking-wider block mb-1">
-                Court Area
+                Court Jurisdiction
               </span>
               <span className="text-lg sm:text-xl font-extrabold text-[#172228] block">
                 Kerala High Court
@@ -440,13 +440,13 @@ export default function LakshadweepLocationClient({ faqs }: Props) {
                 fully your choice
               </span>
               <span className="text-[11px] text-emerald-600 font-bold mt-1 inline-block">
-                Sec 213 ISA Exemption
+                Probate Now Optional
               </span>
             </div>
 
             <div className="p-4 sm:p-5 rounded-2xl bg-[#FAF7F0] border border-slate-200 text-center">
               <span className="text-xs font-semibold text-slate-500 uppercase tracking-wider block mb-1">
-                Local Law
+                Customary Law
               </span>
               <span className="text-lg sm:text-xl font-extrabold text-[#172228] block">
                 mother-line
@@ -461,10 +461,10 @@ export default function LakshadweepLocationClient({ faqs }: Props) {
                 Central Registry
               </span>
               <span className="text-lg sm:text-xl font-extrabold text-[#172228] block">
-                SRO SRO Hub
+                SRO Kavaratti
               </span>
               <span className="text-[11px] text-slate-600 font-bold mt-1 inline-block">
-                Nominal Filing Fees
+                Nominal Registration Fees
               </span>
             </div>
           </div>
@@ -485,13 +485,13 @@ export default function LakshadweepLocationClient({ faqs }: Props) {
               <div className="space-y-2">
                 <div className="flex items-center gap-2 text-xs font-black uppercase tracking-wider text-[#C65378]">
                   <Scale className="w-4 h-4 text-[#C65378]" />
-                  <span>local mother-line estate &amp; ISLAND GOVERNANCE</span>
+                  <span>Marumakkathayam estate &amp; ISLAND GOVERNANCE</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  1. Will Drafting &amp; Legal Estate Framework in Lakshadweep
+                  1. Will Drafting &amp; Legal Succession Framework in Lakshadweep
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed">
-                  Will estate planning across the Union Islands of Lakshadweep presents a unique legal synthesis in the Republic of India. Estate on these thirty-six coral atolls is shaped by the intersection of legal Indian civil laws, island tenancy rules, and deep-seated local mother-line jurisprudence known as <strong>mother-line</strong>.
+                  Will estate planning across the Union Territory of Lakshadweep presents a unique legal synthesis in the Republic of India. Succession on these thirty-six coral atolls is shaped by the intersection of legal Indian civil laws, island tenancy rules, and deep-seated customary Marumakkathayam jurisprudence known as <strong>mother-line</strong>.
                 </p>
               </div>
 
@@ -499,10 +499,10 @@ export default function LakshadweepLocationClient({ faqs }: Props) {
                 <div className="p-4 sm:p-5 rounded-2xl bg-white border border-slate-200/90 shadow-xs space-y-2">
                   <div className="flex items-center gap-2 text-slate-900 font-bold text-sm">
                     <ShieldCheck className="w-4 h-4 text-emerald-600" />
-                    <span>Indian estate Act, 1925</span>
+                    <span>Indian Succession Act, 1925</span>
                   </div>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    Governs formal Will signing under Section 63. Requires clear Will maker health, voluntary declaration of intent, and witness signing by two non-heir witnesses in each other presence.
+                    Governs formal Will signing under Section 63. Requires clear Will maker health, voluntary declaration of intent, and attestation by two non-beneficiary witnesses in each other&apos;s presence.
                   </p>
                 </div>
 
@@ -512,7 +512,7 @@ export default function LakshadweepLocationClient({ faqs }: Props) {
                     <span>mother-line Local Law</span>
                   </div>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    Draws a decisive legal boundary between <em>Velliazha</em> (undivided family tarawad asset) and <em>Belasha</em> (self-acquired assets). Only self-acquired asset can be freely bequeathed by Will.
+                    Draws a decisive legal boundary between <em>Velliazha</em> (undivided ancestral tarawad property) and <em>Belasha</em> (self-acquired assets). Only self-acquired property can be freely bequeathed by Will.
                   </p>
                 </div>
               </div>
@@ -522,7 +522,7 @@ export default function LakshadweepLocationClient({ faqs }: Props) {
                   Island Land Safety: The 1965 Tenancy Rule Safeguards
                 </h3>
                 <p className="text-xs sm:text-sm text-slate-700 leading-relaxed">
-                  Under the <strong>Laccadive, Minicoy and Amindivi Islands Land Revenue and Tenancy Rule, 1965 (Rule 6 of 1965)</strong>, farm coconut groves, cowle lands, and homestead assets receive special legal safety. Non-native people cannot acquire or inherit land in Lakshadweep without express authorization from the Head. A customized Will make sures that bequests to lawful island heirs remain fully compliant with island revenue codes, avoiding probate hurdles or rejection during Tehsildar name change.
+                  Under the <strong>Laccadive, Minicoy and Amindivi Islands Land Revenue and Tenancy Rule, 1965 (Rule 6 of 1965)</strong>, farm coconut groves, cowle lands, and homestead properties receive special legal protection. Non-native people cannot acquire or inherit land in Lakshadweep without express authorization from the Administrator. A custom Will ensures that bequests to lawful island heirs remain fully compliant with island revenue codes, avoiding probate hurdles or rejection during Tehsildar mutation.
                 </p>
                 <div className="mt-6 grid grid-cols-1 sm:grid-cols-3 gap-4 border-t border-slate-100 pt-6">
                   <div className="p-4 rounded-xl bg-slate-50 border border-slate-200">
@@ -552,13 +552,13 @@ export default function LakshadweepLocationClient({ faqs }: Props) {
               <div className="space-y-2">
                 <div className="flex items-center gap-2 text-xs font-black uppercase tracking-wider text-[#C65378]">
                   <FileText className="w-4 h-4 text-[#C65378]" />
-                  <span>filing ACT, 1908 COMPLIANCE</span>
+                  <span>REGISTRATION ACT, 1908 COMPLIANCE</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  2. Is Will Filing Needed in Lakshadweep Islands?
+                  2. Is Will Registration Mandatory in Lakshadweep Islands?
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed">
-                  Under Section 18(e) of the Filing Act, 1908, filing a Will is legally your choice throughout Lakshadweep. An plain Will signed on standard white paper before two competent witnesses possesses prima facie validity. However, in an island ecosystem where families often hold overlapping local rights, signing provides vital legal safeguards.
+                  Under Section 18(e) of the Registration Act, 1908, registering a Will is legally your choice throughout Lakshadweep. An unregistered Will signed on standard white paper before two competent witnesses possesses prima facie validity. However, in an island ecosystem where families often hold overlapping customary rights, registration provides vital legal safeguards.
                 </p>
               </div>
 
@@ -566,7 +566,7 @@ export default function LakshadweepLocationClient({ faqs }: Props) {
                 <div className="p-5 rounded-2xl bg-white border border-amber-200/90 shadow-xs space-y-3">
                   <div className="flex items-center gap-2 text-amber-900 font-extrabold text-sm">
                     <AlertTriangle className="w-4 h-4 text-amber-600 shrink-0" />
-                    <span>Plain Will risks</span>
+                    <span>Unregistered Will risks</span>
                   </div>
                   <ul className="text-xs text-slate-600 space-y-2">
                     <li className="flex items-start gap-1.5">
@@ -575,11 +575,11 @@ export default function LakshadweepLocationClient({ faqs }: Props) {
                     </li>
                     <li className="flex items-start gap-1.5">
                       <span className="text-amber-500 font-black">•</span>
-                      <span>Frequently disputed during revenue name change before island Tehsildars.</span>
+                      <span>Frequently disputed during revenue mutation before island Tehsildars.</span>
                     </li>
                     <li className="flex items-start gap-1.5">
                       <span className="text-amber-500 font-black">•</span>
-                      <span>Requires expensive handwriting expert sworn notes if contested by tarawad claimants.</span>
+                      <span>Requires expensive handwriting expert affidavits if contested by tarawad claimants.</span>
                     </li>
                   </ul>
                 </div>
@@ -587,7 +587,7 @@ export default function LakshadweepLocationClient({ faqs }: Props) {
                 <div className="p-5 rounded-2xl bg-white border border-emerald-200/90 shadow-xs space-y-3">
                   <div className="flex items-center gap-2 text-emerald-950 font-extrabold text-sm">
                     <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0" />
-                    <span>Filed Will Advantages at SRO SRO Hub</span>
+                    <span>Registered Will Advantages at SRO Kavaratti</span>
                   </div>
                   <ul className="text-xs text-slate-600 space-y-2">
                     <li className="flex items-start gap-1.5">
@@ -600,7 +600,7 @@ export default function LakshadweepLocationClient({ faqs }: Props) {
                     </li>
                     <li className="flex items-start gap-1.5">
                       <span className="text-emerald-500 font-black">•</span>
-                      <span>Ensures rapid name change with Village (Dweep) Panchayats and mainland banks.</span>
+                      <span>Ensures fast mutation with Village (Dweep) Panchayats and mainland banks.</span>
                     </li>
                   </ul>
                 </div>
@@ -612,29 +612,29 @@ export default function LakshadweepLocationClient({ faqs }: Props) {
               <div className="space-y-2">
                 <div className="flex items-center gap-2 text-xs font-black uppercase tracking-wider text-[#C65378]">
                   <Landmark className="w-4 h-4 text-[#C65378]" />
-                  <span>KERALA HIGH COURT area</span>
+                  <span>KERALA HIGH COURT JURISDICTION</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  3. Kerala High Court Area &amp; Probate Rules in Lakshadweep
+                  3. Kerala High Court Jurisdiction &amp; Probate Rules in Lakshadweep
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed">
-                  Under Article 241 of the Constitution of India and Section 60 of the States Reorganisation Act, 1956, the High Court of Kerala at Ernakulam exercises territorial area over Lakshadweep. A frequent question among island residents is whether geting High Court probate is needed before passing island estates.
+                  Under Article 241 of the Constitution of India and Section 60 of the States Reorganisation Act, 1956, the High Court of Kerala at Ernakulam exercises territorial jurisdiction over Lakshadweep. A frequent question among island residents is whether getting High Court probate is compulsory before passing island estates.
                 </p>
               </div>
 
               <div className="p-5 sm:p-6 rounded-2xl bg-white border border-slate-200/90 shadow-xs space-y-4">
                 <h3 className="font-extrabold text-base text-slate-900">
-                  Section 213 ISA: Probate is fully not needed in Lakshadweep
+                  Probate is not needed in Lakshadweep
                 </h3>
                 <p className="text-xs sm:text-sm text-slate-700 leading-relaxed">
-                  Under Section 213 read with Section 57 of the Indian estate Act, 1925, geting court probate is needed only for Wills signed within or concerning assets located inside the historical presidency towns of Mumbai, Kolkata, and Chennai. 
+                  Probate is no longer mandatory anywhere in India. The Repealing and Amending Act, 2025 removed Section 213, the old rule for Mumbai, Kolkata, and Chennai. 
                 </p>
                 <div className="p-4 rounded-xl bg-slate-50 border border-slate-200 text-xs text-slate-700 space-y-2">
                   <p className="font-semibold text-slate-900">
                     Practical Implication for Lakshadweep Will makers:
                   </p>
                   <p>
-                    Because Lakshadweep lies completely outside presidency town limits, Will makers and their heirs are <strong>not required to apply for probate</strong> before the Kerala High Court or the District &amp; Sessions Court at Kavaratti. A properly filed Will functions as strong Will title, allowing the Tehsildar and island Village Panchayats to transfer ownership directly upon production of the death paper.
+                    Will makers in Lakshadweep and their beneficiaries are <strong>not required to apply for probate</strong> before the Kerala High Court or the District &amp; Sessions Court at Kavaratti. A properly registered Will functions as strong proof of title, allowing the Tehsildar and island Village Panchayats to transfer ownership directly upon production of the death certificate.
                   </p>
                 </div>
               </div>
@@ -645,13 +645,13 @@ export default function LakshadweepLocationClient({ faqs }: Props) {
               <div className="space-y-2">
                 <div className="flex items-center gap-2 text-xs font-black uppercase tracking-wider text-[#C65378]">
                   <Building className="w-4 h-4 text-[#C65378]" />
-                  <span>OFFICIAL ISLAND filing OFFICES</span>
+                  <span>OFFICIAL ISLAND REGISTRATION OFFICES</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  4. SRO SRO Hub &amp; Island Registry Offices Directory
+                  4. SRO Kavaratti &amp; Island Registry Offices Directory
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed">
-                  The Union Islands of Lakshadweep maintains its principal SRO office at SRO Hub, supplemented by Island Magistrates and delegated registry desks across outlying inhabited islands. Select your island hub below for area details and timing:
+                  The Union Territory of Lakshadweep maintains its principal SRO office at Kavaratti, with Island Magistrates and registry desks on the outer islands. Select your island hub below for jurisdiction details and timing:
                 </p>
               </div>
 
@@ -741,7 +741,7 @@ export default function LakshadweepLocationClient({ faqs }: Props) {
                   </div>
                   <div className="sm:col-span-2">
                     <span className="text-slate-500 font-semibold block mb-0.5">
-                      Islands &amp; Areaal Wards Covered
+                      Islands &amp; Local Wards Covered
                     </span>
                     <span className="font-medium text-slate-700">
                       {activeHubData.areas}
@@ -776,7 +776,7 @@ export default function LakshadweepLocationClient({ faqs }: Props) {
                   5. Regional Cities: Will Drafting Coverage Across Lakshadweep
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Estate holdings across Lakshadweep span home assets in the office capital of SRO Hub, tourism and lagoon plots in Agatti, old tarawad holdings in Amini, extensive coconut groves in Andrott, and family family homes in Minicoy. Our expert legal lawyers deliver custom Will drafting, local review, and registry help across all regional island centers:
+                  Estate holdings across Lakshadweep span home properties in the administrative capital of Kavaratti, tourism and lagoon plots in Agatti, old tarawad holdings in Amini, extensive coconut groves in Andrott, and family homes in Minicoy. Our expert lawyers deliver custom Will drafting, customary review, and registry help across all regional island centers:
                 </p>
               </div>
 
@@ -790,12 +790,12 @@ export default function LakshadweepLocationClient({ faqs }: Props) {
                         Capital Office Hub
                       </span>
                       <span className="text-[11px] font-semibold text-slate-500 bg-slate-100 px-2.5 py-1 rounded-lg">
-                        SRO SRO Hub
+                        SRO Kavaratti
                       </span>
                     </div>
 
                     <h3 className="font-extrabold text-lg text-slate-900 group-hover:text-[#C65378] transition-colors">
-                      Will Drafting Services in SRO Hub Island
+                      Will Drafting Services in Kavaratti Island
                     </h3>
 
                     <div className="flex flex-wrap gap-1.5 text-[11px] text-slate-600">
@@ -806,7 +806,7 @@ export default function LakshadweepLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Specialized <strong>Will drafting services in SRO Hub Island</strong> for office officers, business owners, and resident island families. Codifies clear split between government employee benefits, bank deposits, self-acquired home dwellings, and family tarawad shares under Kerala High Court standards.
+                      Specialized <strong>Will drafting services in Kavaratti Island</strong> for government officers, business owners, and resident island families. Codifies clear partition between government employee benefits, bank deposits, self-acquired dwellings, and ancestral tarawad shares under Kerala High Court standards.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -815,7 +815,7 @@ export default function LakshadweepLocationClient({ faqs }: Props) {
                         <span>SRO Hub: District Collectorate Complex</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Direct signing at SRO SRO Hub, lawyer check, and Section 31 doorstep signing for elderly Will makers.
+                        Direct registration at SRO Kavaratti, lawyer check, and Section 31 doorstep signing for older Will makers.
                       </p>
                     </div>
                   </div>
@@ -828,7 +828,7 @@ export default function LakshadweepLocationClient({ faqs }: Props) {
                       aria-label="Will Drafting Services in Kavaratti Island"
                       className="inline-flex items-center gap-1.5 text-xs font-bold text-[#C65378] hover:text-[#a13c5d] group-hover:translate-x-0.5 transition-all"
                     >
-                      <span>Draft SRO Hub Will</span>
+                      <span>Draft Kavaratti Will</span>
                       <ArrowRight className="w-3.5 h-3.5" />
                     </Link>
                   </div>
@@ -859,7 +859,7 @@ export default function LakshadweepLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Customized <strong>Will drafting services in Agatti Island</strong> for tourism entrepreneurs, resort operators, boat owners, and coconut grove holders. Formulates strict compliance with non-native land transfer restrictions under Rule 6 of 1965 to make sure secure family asset devolution.
+                      Customized <strong>Will drafting services in Agatti Island</strong> for tourism entrepreneurs, resort operators, boat owners, and coconut grove holders. Follows the non-native land transfer limits under Rule 6 of 1965 so family land passes safely.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -893,7 +893,7 @@ export default function LakshadweepLocationClient({ faqs }: Props) {
                     <div className="flex items-center justify-between gap-2">
                       <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-rose-50 text-[#C65378] border border-rose-100">
                         <MapPin className="w-3.5 h-3.5" />
-                        Local Judicial Seat
+                        Customary Judicial Seat
                       </span>
                       <span className="text-[11px] font-semibold text-slate-500 bg-slate-100 px-2.5 py-1 rounded-lg">
                         SDO Registry Amini
@@ -912,7 +912,7 @@ export default function LakshadweepLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Authoritative <strong>Will drafting services in Amini Island</strong> addressing historic mother-line tarawad assets. Carefully distinguishes family Velliazha coconut holdings from Belasha self-acquired stone dwellings, preventing civil contestation in the Amini Munsiff Court.
+                      Authoritative <strong>Will drafting services in Amini Island</strong> addressing historic mother-line tarawad properties. Carefully distinguishes ancestral Velliazha coconut holdings from Belasha self-acquired stone dwellings, preventing civil contestation in the Amini Munsiff Court.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -921,13 +921,13 @@ export default function LakshadweepLocationClient({ faqs }: Props) {
                         <span>SRO Hub: Amini Office &amp; Judicial Desk</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Local mother-line checks, family tree check, and Book III signing.
+                        Marumakkathayam checks, family tree check, and Book III registration.
                       </p>
                     </div>
                   </div>
 
                   <div className="pt-4 mt-4 border-t border-slate-100 flex items-center justify-between">
-                    <span className="text-xs font-bold text-slate-500">Local &amp; Family Law</span>
+                    <span className="text-xs font-bold text-slate-500">Customary &amp; Ancestral Law</span>
                     <Link
                       href="/start"
                       onClick={handleStartDraft}
@@ -961,11 +961,11 @@ export default function LakshadweepLocationClient({ faqs }: Props) {
                       <span className="px-2 py-0.5 rounded-md bg-slate-100 font-medium">Ubaidullah Complex</span>
                       <span className="px-2 py-0.5 rounded-md bg-slate-100 font-medium">Eastern Groves</span>
                       <span className="px-2 py-0.5 rounded-md bg-slate-100 font-medium">Lighthouse Belt</span>
-                      <span className="px-2 py-0.5 rounded-md bg-slate-100 font-medium">Western Deal</span>
+                      <span className="px-2 py-0.5 rounded-md bg-slate-100 font-medium">Western Settlement</span>
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Specialized <strong>Will drafting services in Andrott Island</strong> for owners of extensive coconut plantations, copra drying units, and multi-family home estates. Drafts clear clauses for tree usufructuary rights (*Themma*) and smooth Tehsildar name change.
+                      Specialized <strong>Will drafting services in Andrott Island</strong> for owners of extensive coconut plantations, copra drying units, and multi-family housing estates. Drafts clear clauses for tree usufructuary rights (*Themma*) and smooth Tehsildar mutation.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -974,7 +974,7 @@ export default function LakshadweepLocationClient({ faqs }: Props) {
                         <span>SRO Hub: Andrott Island Complex</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Farm estate estate, tree yield allocation, and local Island Officer signing.
+                        Farm estate succession, tree yield allocation, and local Island Officer signing.
                       </p>
                     </div>
                   </div>
@@ -1071,7 +1071,7 @@ export default function LakshadweepLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Full <strong>Will drafting services in Kalpeni Island</strong> covering multi-island farm parcels, copra processing facilities, and lagoon frontages. Integrates clear heir survivorship clauses to avoid joint tenancy deadlocks among mother-line cousins.
+                      Full <strong>Will drafting services in Kalpeni Island</strong> covering multi-island farm parcels, copra processing facilities, and lagoon frontages. Integrates clear beneficiary survivorship clauses to avoid joint tenancy deadlocks among mother-line cousins.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1080,7 +1080,7 @@ export default function LakshadweepLocationClient({ faqs }: Props) {
                         <span>SRO Hub: Kalpeni Office Enclave</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Multi-islet asset mapping, copra business estate, and Dweep Panchayat recording.
+                        Multi-islet property mapping, copra business succession, and Dweep Panchayat recording.
                       </p>
                     </div>
                   </div>
@@ -1124,7 +1124,7 @@ export default function LakshadweepLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Dedicated <strong>Will drafting services in Kadmat and Kiltan</strong> for water sports operators, fishing vessel owners, and family coconut groves. Ensures full alignment with island coastal rule zone rules and official revenue record name change.
+                      Dedicated <strong>Will drafting services in Kadmat and Kiltan</strong> for water sports operators, fishing vessel owners, and family coconut groves. Ensures full alignment with island coastal rule zone rules and official revenue record mutation.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1133,13 +1133,13 @@ export default function LakshadweepLocationClient({ faqs }: Props) {
                         <span>SRO Hub: Kadmat Island Revenue Office</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Coastal asset papers, fishing boat transfer clauses, and local revenue record updating.
+                        Coastal asset documentation, fishing boat transfer clauses, and local revenue record updating.
                       </p>
                     </div>
                   </div>
 
                   <div className="pt-4 mt-4 border-t border-slate-100 flex items-center justify-between">
-                    <span className="text-xs font-bold text-slate-500">Reef &amp; Maritime Shop</span>
+                    <span className="text-xs font-bold text-slate-500">Reef &amp; Maritime Commercial</span>
                     <Link
                       href="/start"
                       onClick={handleStartDraft}
@@ -1177,7 +1177,7 @@ export default function LakshadweepLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Customized <strong>Will drafting services in Chetlat and Bitra</strong> protecting artisanal boat-building crafts, deep-sea fishing craft, and home homesteads on India smallest inhabited coral atoll. Ensures swift estate preservation across remote island communities.
+                      Customized <strong>Will drafting services in Chetlat and Bitra</strong> protecting artisanal boat-building crafts, deep-sea fishing craft, and homesteads on India smallest inhabited coral atoll. Ensures swift estate preservation across remote island communities.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1215,10 +1215,10 @@ export default function LakshadweepLocationClient({ faqs }: Props) {
                   <span>STANDARDIZED ISLAND PROTOCOL</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  6. Step-by-Step SOP: Will Drafting to SRO SRO Hub Filing
+                  6. Step-by-Step SOP: Will Drafting to SRO Kavaratti Registration
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed">
-                  Signing a legally binding Will in Lakshadweep requires methodical progression from asset ID to formal Book III state recording. Follow this checked five-step operating step:
+                  Signing a legally binding Will in Lakshadweep requires methodical progression from asset ID to formal Book III state recording. Follow this checked five-step operating process:
                 </p>
               </div>
 
@@ -1229,10 +1229,10 @@ export default function LakshadweepLocationClient({ faqs }: Props) {
                   </span>
                   <div className="space-y-1">
                     <h3 className="font-extrabold text-base text-slate-900">
-                      Step 1: Segregate Belasha (Self-Acquired) &amp; Velliazha (Family) Assets
+                      Step 1: Segregate Belasha (Self-Acquired) &amp; Velliazha (Ancestral) Assets
                     </h3>
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Compile a full inventory of your real estate, coconut trees, bank accounts, and fishing vessels. Categorize each asset to make sure only self-acquired (Belasha) assets are freely given, preserving mother-line harmony.
+                      Compile a full inventory of your real estate, coconut trees, bank accounts, and fishing vessels. Categorize each property to ensure only self-acquired (Belasha) assets are freely given, preserving mother-line harmony.
                     </p>
                   </div>
                 </div>
@@ -1243,10 +1243,10 @@ export default function LakshadweepLocationClient({ faqs }: Props) {
                   </span>
                   <div className="space-y-1">
                     <h3 className="font-extrabold text-base text-slate-900">
-                      Step 2: Legal Drafting with Local &amp; Legal Clauses
+                      Step 2: Legal Drafting with Customary &amp; Legal Clauses
                     </h3>
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Draft your Will with explicit legal clauses complying with Section 63 of the Indian estate Act, 1925 and island revenue rules. Appoint an executor, nominate substitute heirs, and insert clear revocation clauses for prior papers.
+                      Draft your Will with explicit legal clauses complying with Section 63 of the Indian Succession Act, 1925 and island revenue rules. Appoint an executor, nominate substitute beneficiaries, and insert clear revocation clauses for prior papers.
                     </p>
                   </div>
                 </div>
@@ -1257,7 +1257,7 @@ export default function LakshadweepLocationClient({ faqs }: Props) {
                   </span>
                   <div className="space-y-1">
                     <h3 className="font-extrabold text-base text-slate-900">
-                      Step 3: Witness Signing Before Two adult Island Witnesses
+                      Step 3: Attestation Before Two adult Island Witnesses
                     </h3>
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
                       Print the Will on standard A4 paper. The Will maker signs each page in the presence of two adult witnesses who hold no beneficial interest under the Will. Both witnesses then sign in the presence of the Will maker.
@@ -1271,10 +1271,10 @@ export default function LakshadweepLocationClient({ faqs }: Props) {
                   </span>
                   <div className="space-y-1">
                     <h3 className="font-extrabold text-base text-slate-900">
-                      Step 4: Submission at SRO SRO Hub or Island Office
+                      Step 4: Submission at SRO Kavaratti or Island Office
                     </h3>
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Present the signed original Will, Will maker identity proofs, and witness KYC at the SRO office in SRO Hub or your local island Island Magistrate office. Pay the nominal state signing fee.
+                      Present the signed original Will, Will maker identity proofs, and witness KYC at the SRO office in Kavaratti or your local Island Magistrate office. Pay the small state signing fee.
                     </p>
                   </div>
                 </div>
@@ -1285,10 +1285,10 @@ export default function LakshadweepLocationClient({ faqs }: Props) {
                   </span>
                   <div className="space-y-1">
                     <h3 className="font-extrabold text-base text-slate-900">
-                      Step 5: Verbal Affirmation, thumb scans &amp; Book III Filing
+                      Step 5: Verbal Affirmation, thumb scans &amp; Book III Registration
                     </h3>
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      The SRO verifies Will maker free will and Will mental health, captures thumb scan thumbprints, and seals the paper into Book III safe state archives. An official signing stamp is issued.
+                      The SRO verifies Will maker free will and Will mental health, captures thumb scan thumbprints, and seals the document into Book III safe state archives. An official signing stamp is issued.
                     </p>
                   </div>
                 </div>
@@ -1303,10 +1303,10 @@ export default function LakshadweepLocationClient({ faqs }: Props) {
                   <span>DOORSTEP &amp; ISLAND home signing</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  7. Section 31 Doorstep SRO Filing for Senior Islanders
+                  7. Section 31 Doorstep SRO Registration for Senior Islanders
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed">
-                  Inter-island transit across Lakshadweep often requires passenger ship or helicopter travel that can be physically taxing for elderly, ailing, or bedridden citizens. The Filing Act provides an official legal remedy through <strong>Section 31</strong>.
+                  Inter-island transit across Lakshadweep often requires passenger ship or helicopter travel that can be physically taxing for older, ailing, or bedridden citizens. The Registration Act provides an official legal remedy through <strong>Section 31</strong>.
                 </p>
               </div>
 
@@ -1316,12 +1316,12 @@ export default function LakshadweepLocationClient({ faqs }: Props) {
                   <span>Home &amp; Hospital visit Visits by the SRO</span>
                 </div>
                 <p className="text-xs sm:text-sm text-slate-700 leading-relaxed">
-                  Under Section 31 of the Filing Act, 1908, a Will maker unable to travel to SRO SRO Hub or their local island office complex due to bodily illness or old age can submit a formal form requesting a home visit.
+                  Under Section 31 of the Registration Act, 1908, a Will maker unable to travel to SRO Kavaratti or their local island office complex due to bodily illness or old age can submit a formal application requesting a home visit.
                 </p>
 
                 <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 pt-2">
                   <div className="p-3.5 rounded-xl bg-slate-50 border border-slate-200 space-y-1">
-                    <span className="text-xs font-bold text-slate-900 block">1. Medical Paper</span>
+                    <span className="text-xs font-bold text-slate-900 block">1. Medical Certificate</span>
                     <p className="text-[11px] text-slate-600">
                       Signed by an island Medical Officer or Health Centre doctor certifying mental lucidity and physical inability to travel.
                     </p>
@@ -1329,13 +1329,13 @@ export default function LakshadweepLocationClient({ faqs }: Props) {
                   <div className="p-3.5 rounded-xl bg-slate-50 border border-slate-200 space-y-1">
                     <span className="text-xs font-bold text-slate-900 block">2. visit Petition</span>
                     <p className="text-[11px] text-slate-600">
-                      Formal request filed with SRO SRO Hub or the island Island Magistrate stating home coordinates.
+                      Formal request filed with SRO Kavaratti or the Island Magistrate stating home coordinates.
                     </p>
                   </div>
                   <div className="p-3.5 rounded-xl bg-slate-50 border border-slate-200 space-y-1">
                     <span className="text-xs font-bold text-slate-900 block">3. In-Home thumb scans</span>
                     <p className="text-[11px] text-slate-600">
-                      The filing officer attends the home with registry ledgers, recording verbal witness signing and thumb impressions.
+                      The registering officer attends the home with registry ledgers, recording verbal attestation and thumb impressions.
                     </p>
                   </div>
                 </div>
@@ -1347,13 +1347,13 @@ export default function LakshadweepLocationClient({ faqs }: Props) {
               <div className="space-y-2">
                 <div className="flex items-center gap-2 text-xs font-black uppercase tracking-wider text-[#C65378]">
                   <FileText className="w-4 h-4 text-[#C65378]" />
-                  <span>needed check DOSSIER</span>
+                  <span>MANDATORY check DOSSIER</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  8. Paper Checklist for Lakshadweep SRO offices
+                  8. Document Checklist for Lakshadweep SRO offices
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed">
-                  Before presenting your Will for signing at SRO SRO Hub or your island Island registry desk, check that you have assembled all required papers. Use this free preparation checklist:
+                  Before presenting your Will for registration at SRO Kavaratti or your Island registry desk, check that you have assembled all required documents. Use this free preparation checklist:
                 </p>
               </div>
 
@@ -1410,13 +1410,13 @@ export default function LakshadweepLocationClient({ faqs }: Props) {
               <div className="space-y-2">
                 <div className="flex items-center gap-2 text-xs font-black uppercase tracking-wider text-[#C65378]">
                   <Home className="w-4 h-4 text-[#C65378]" />
-                  <span>ASSET group &amp; local RULES</span>
+                  <span>ASSET group &amp; CUSTOMARY RULES</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  9. Lakshadweep Asset Types: Belasha, Velliazha &amp; Coconut Lands
+                  9. Lakshadweep Property Types: Belasha, Velliazha &amp; Coconut Lands
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed">
-                  Real estate and cash wealth in Lakshadweep differ fundamentally from mainland Indian asset. Understanding how your assets fall under island local groups prevents expensive legal fights:
+                  Real estate and movable wealth in Lakshadweep differ fundamentally from mainland Indian property. Understanding how your assets fall under island local groups prevents expensive legal fights:
                 </p>
               </div>
 
@@ -1424,20 +1424,20 @@ export default function LakshadweepLocationClient({ faqs }: Props) {
                 <div className="p-5 rounded-2xl bg-white border border-slate-200/90 shadow-xs space-y-2">
                   <div className="flex items-center gap-2 text-slate-900 font-extrabold text-sm">
                     <CheckCircle2 className="w-4 h-4 text-emerald-600" />
-                    <span>Belasha Asset (Self-Acquired)</span>
+                    <span>Belasha Property (Self-Acquired)</span>
                   </div>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    Land bought with personal income, newly constructed home houses, shop shops, mechanized fishing boats, copra dryers, motor vehicles, bank deposits, and mutual funds. The Will maker enjoys 100% full Will freedom to give Belasha assets to any chosen person.
+                    Land bought with personal income, newly constructed houses, commercial shops, mechanized fishing boats, copra dryers, motor vehicles, bank deposits, and mutual funds. The Will maker enjoys 100% full Will freedom to give Belasha assets to any chosen person.
                   </p>
                 </div>
 
                 <div className="p-5 rounded-2xl bg-white border border-slate-200/90 shadow-xs space-y-2">
                   <div className="flex items-center gap-2 text-slate-900 font-extrabold text-sm">
                     <AlertTriangle className="w-4 h-4 text-amber-600" />
-                    <span>Velliazha Asset (Family Tarawad)</span>
+                    <span>Velliazha Property (Ancestral Tarawad)</span>
                   </div>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    Family lands descending through female maternal lines. Owned jointly by the undivided mother-line family. Under Lakshadweep local law, an person holder or <em>Karanavan</em> cannot bequeath Velliazha asset through a Will without the signed consent of all adult tarawad members.
+                    Ancestral lands descending through female maternal lines. Owned jointly by the undivided mother-line family. Under Lakshadweep customary law, a person holder or <em>Karanavan</em> cannot bequeath Velliazha property through a Will without the signed consent of all adult tarawad members.
                   </p>
                 </div>
 
@@ -1457,7 +1457,7 @@ export default function LakshadweepLocationClient({ faqs }: Props) {
                     <span>Minicoy Avakar homes &amp; Vessels</span>
                   </div>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    In Minicoy (Maliku), home houses usually pass matrilocally to female lineage heirs who manage the household. gifts must harmoniously preserve Avakar home estate while freely distributing maritime vessels and savings.
+                    In Minicoy (Maliku), houses usually pass matrilocally to female lineage heirs who manage the household. gifts must harmoniously preserve Avakar home estate while freely distributing maritime vessels and savings.
                   </p>
                 </div>
               </div>
@@ -1471,10 +1471,10 @@ export default function LakshadweepLocationClient({ faqs }: Props) {
                   <span>TRANSPARENT legal COSTS</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  10. Official Lakshadweep SRO Filing Fees &amp; Stamp Duty
+                  10. Official Lakshadweep SRO Registration Fees &amp; Stamp Duty
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed">
-                  Unlike asset sale deeds, gift deeds, or mortgages that attract ad-valorem stamp duty based on circle rates, Wills are Will declarations taking effect solely upon death. So, state charges for filing a Will across Lakshadweep are fully nominal.
+                  Unlike property sale deeds, gift deeds, or mortgages that attract ad-valorem stamp duty based on circle rates, Wills are Will declarations taking effect solely upon death. So, state charges for registering a Will across Lakshadweep are fully small.
                 </p>
               </div>
 
@@ -1484,7 +1484,7 @@ export default function LakshadweepLocationClient({ faqs }: Props) {
                     <tr>
                       <th className="p-3.5 sm:p-4">state Fee Component</th>
                       <th className="p-3.5 sm:p-4">Legal Charge</th>
-                      <th className="p-3.5 sm:p-4">Legal Office &amp; Details</th>
+                      <th className="p-3.5 sm:p-4">Legal Authority &amp; Details</th>
                     </tr>
                   </thead>
                   <tbody className="divide-y divide-slate-100 text-slate-700">
@@ -1501,13 +1501,13 @@ export default function LakshadweepLocationClient({ faqs }: Props) {
                     </tr>
                     <tr>
                       <td className="p-3.5 sm:p-4 font-bold text-slate-900">
-                        SRO SRO Hub Filing Fee
+                        SRO Kavaratti Registration Fee
                       </td>
                       <td className="p-3.5 sm:p-4 font-extrabold text-slate-900">
                         ₹100
                       </td>
                       <td className="p-3.5 sm:p-4 text-xs">
-                        Standard legal fee for filing a Will paper under Filing Act rules.
+                        Standard legal fee for registering a Will paper under Registration Act rules.
                       </td>
                     </tr>
                     <tr>
@@ -1529,7 +1529,7 @@ export default function LakshadweepLocationClient({ faqs }: Props) {
                         Nominal Travel Allowance
                       </td>
                       <td className="p-3.5 sm:p-4 text-xs">
-                        Used only when the SRO conducts an in-home or hospital visit for elderly or bedridden citizens.
+                        Used only when the SRO conducts an in-home or hospital visit for older or bedridden citizens.
                       </td>
                     </tr>
                   </tbody>
@@ -1548,7 +1548,7 @@ export default function LakshadweepLocationClient({ faqs }: Props) {
                   11. Transparent Will Packages &amp; Legal Fees in Lakshadweep
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed">
-                  Choose the ideal service tier for your estate planning needs. All drafts include local mother-line check, Kerala High Court compliance, and step-by-step registry instructions.
+                  Choose the ideal service tier for your estate planning needs. All drafts include customary Marumakkathayam check, Kerala High Court compliance, and step-by-step registry instructions.
                 </p>
               </div>
 
@@ -1560,11 +1560,11 @@ export default function LakshadweepLocationClient({ faqs }: Props) {
                       Basic Self-Draft
                     </span>
                     <div>
-                      <span className="text-3xl font-black text-slate-900">₹1,990</span>
+                      <span className="text-3xl font-black text-slate-900">₹2,490</span>
                       <span className="text-xs text-slate-500 block mt-0.5">One-time flat fee</span>
                     </div>
                     <p className="text-xs text-slate-600">
-                      Ideal for people with straightforward Belasha personal savings, bank deposits, and single home homes.
+                      Ideal for people with straightforward Belasha personal savings, bank deposits, and single homes.
                     </p>
                     <ul className="text-xs text-slate-700 space-y-2 border-t border-slate-100 pt-3">
                       <li className="flex items-center gap-2">
@@ -1577,7 +1577,7 @@ export default function LakshadweepLocationClient({ faqs }: Props) {
                       </li>
                       <li className="flex items-center gap-2">
                         <Check className="w-4 h-4 text-emerald-600 shrink-0" />
-                        <span>Witness Signing &amp; witness guidelines</span>
+                        <span>Attestation &amp; witness guidelines</span>
                       </li>
                     </ul>
                   </div>
@@ -1600,23 +1600,23 @@ export default function LakshadweepLocationClient({ faqs }: Props) {
                   </div>
                   <div className="space-y-4">
                     <span className="px-3 py-1 rounded-full text-xs font-bold bg-rose-50 text-[#C65378] inline-block">
-                      Lawyer Talk
+                      Lawyer Consultation
                     </span>
                     <div>
                       <span className="text-3xl font-black text-slate-900">₹4,990</span>
                       <span className="text-xs text-slate-500 block mt-0.5">Custom legal drafting</span>
                     </div>
                     <p className="text-xs text-slate-600">
-                      Recommended for islanders with farm coconut holdings, copra units, shop shops, and multiple heirs.
+                      Recommended for islanders with farm coconut holdings, copra units, commercial shops, and multiple heirs.
                     </p>
                     <ul className="text-xs text-slate-700 space-y-2 border-t border-slate-100 pt-3">
                       <li className="flex items-center gap-2">
                         <Check className="w-4 h-4 text-emerald-600 shrink-0" />
-                        <span>Senior estate lawyer talk</span>
+                        <span>Senior succession lawyer consultation</span>
                       </li>
                       <li className="flex items-center gap-2">
                         <Check className="w-4 h-4 text-emerald-600 shrink-0" />
-                        <span>Local mother-line review</span>
+                        <span>Marumakkathayam review</span>
                       </li>
                       <li className="flex items-center gap-2">
                         <Check className="w-4 h-4 text-emerald-600 shrink-0" />
@@ -1651,7 +1651,7 @@ export default function LakshadweepLocationClient({ faqs }: Props) {
                       <span className="text-xs text-slate-500 block mt-0.5">End-to-end care</span>
                     </div>
                     <p className="text-xs text-slate-600">
-                      Complete done-for-you service including SRO SRO Hub filing, island registry support, or Section 31 home visit.
+                      Complete done-for-you service including SRO Kavaratti filing, island registry support, or Section 31 home visit.
                     </p>
                     <ul className="text-xs text-slate-700 space-y-2 border-t border-slate-100 pt-3">
                       <li className="flex items-center gap-2">
@@ -1660,7 +1660,7 @@ export default function LakshadweepLocationClient({ faqs }: Props) {
                       </li>
                       <li className="flex items-center gap-2">
                         <Check className="w-4 h-4 text-emerald-600 shrink-0" />
-                        <span>SRO SRO Hub slot &amp; token coordination</span>
+                        <span>SRO Kavaratti slot &amp; token coordination</span>
                       </li>
                       <li className="flex items-center gap-2">
                         <Check className="w-4 h-4 text-emerald-600 shrink-0" />
@@ -1678,7 +1678,7 @@ export default function LakshadweepLocationClient({ faqs }: Props) {
                       onClick={handleStartDraft}
                       className="w-full py-2.5 rounded-full bg-slate-900 text-white font-bold text-xs hover:bg-slate-800 transition-colors inline-flex items-center justify-center gap-2"
                     >
-                      <span>Book SRO Filing</span>
+                      <span>Book SRO Registration</span>
                       <ArrowRight className="w-3.5 h-3.5" />
                     </a>
                   </div>
@@ -1697,7 +1697,7 @@ export default function LakshadweepLocationClient({ faqs }: Props) {
                   12. Frequently Asked Questions: Will Drafting in Lakshadweep
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed">
-                  Answers to real questions concerning island asset estate, local mother-line rules, and SRO SRO Hub signing:
+                  Answers to real questions concerning island property succession, customary Marumakkathayam rules, and SRO Kavaratti registration:
                 </p>
               </div>
 
@@ -1751,7 +1751,7 @@ export default function LakshadweepLocationClient({ faqs }: Props) {
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 text-xs">
                   <div className="p-3.5 rounded-xl bg-slate-50 border border-slate-200 space-y-1">
                     <span className="font-extrabold text-slate-900 block">
-                      Section 63, Indian estate Act, 1925
+                      Section 63, Indian Succession Act, 1925
                     </span>
                     <p className="text-slate-600 text-[11px]">
                       Mandates Will maker signing and two-witness joint witness signing for all standard Wills in India.
@@ -1760,10 +1760,10 @@ export default function LakshadweepLocationClient({ faqs }: Props) {
 
                   <div className="p-3.5 rounded-xl bg-slate-50 border border-slate-200 space-y-1">
                     <span className="font-extrabold text-slate-900 block">
-                      Section 18(e) &amp; 31, Filing Act, 1908
+                      Section 18(e) &amp; 31, Registration Act, 1908
                     </span>
                     <p className="text-slate-600 text-[11px]">
-                      Designates Will signing as your choice and empowers the filing officer to conduct home visit visits.
+                      Designates Will registration as your choice and empowers the registering officer to conduct home visit visits.
                     </p>
                   </div>
 
@@ -1781,7 +1781,7 @@ export default function LakshadweepLocationClient({ faqs }: Props) {
                       Article 241, Constitution of India
                     </span>
                     <p className="text-slate-600 text-[11px]">
-                      Establishes the territorial area of the High Court of Kerala over the Union Islands of Lakshadweep.
+                      Establishes the territorial jurisdiction of the High Court of Kerala over the Union Territory of Lakshadweep.
                     </p>
                   </div>
                 </div>
@@ -1791,7 +1791,7 @@ export default function LakshadweepLocationClient({ faqs }: Props) {
                     Official Rule &amp; Judicial Portals:
                   </p>
                   <p className="text-[11px] text-slate-600">
-                    Lakshadweep Rule Official Portal (lakshadweep.gov.in) · High Court of Kerala (hckerala.gov.in) · District Court SRO Hub (districts.ecourts.gov.in/lakshadweep)
+                    Lakshadweep Rule Official Portal (lakshadweep.gov.in) · High Court of Kerala (hckerala.gov.in) · District Court Kavaratti (districts.ecourts.gov.in/lakshadweep)
                   </p>
                 </div>
               </div>
@@ -1815,7 +1815,7 @@ export default function LakshadweepLocationClient({ faqs }: Props) {
                     Protect Your Island Estate Today
                   </h3>
                   <p className="text-xs text-slate-300 leading-relaxed">
-                    Prevent bitter family passing assets fights. Draft a legally sound Will custom for Lakshadweep asset laws.
+                    Prevent bitter family passing assets fights. Draft a legally sound Will custom for Lakshadweep property laws.
                   </p>
                 </div>
 
@@ -1826,11 +1826,11 @@ export default function LakshadweepLocationClient({ faqs }: Props) {
                   </div>
                   <div className="flex items-center gap-2">
                     <CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0" />
-                    <span>mother-line local review</span>
+                    <span>Marumakkathayam customary review</span>
                   </div>
                   <div className="flex items-center gap-2">
                     <CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0" />
-                    <span>SRO SRO Hub filing guidance</span>
+                    <span>SRO Kavaratti filing guidance</span>
                   </div>
                 </div>
 
@@ -1844,7 +1844,7 @@ export default function LakshadweepLocationClient({ faqs }: Props) {
                     <ArrowRight className="w-4 h-4" />
                   </a>
                   <p className="text-[11px] text-center text-slate-400 mt-2">
-                    Transparent packages from ₹1,990 · No hidden costs
+                    Transparent packages from ₹2,490 · No hidden costs
                   </p>
                 </div>
               </div>
@@ -1856,7 +1856,7 @@ export default function LakshadweepLocationClient({ faqs }: Props) {
                   <span>Senior Citizen Home Visits</span>
                 </div>
                 <p className="text-xs text-slate-600 leading-relaxed">
-                  Are you or an elderly family member residing on SRO Hub, Agatti, Amini, or Andrott unable to travel to the SRO office? We coordinate Section 31 in-home visit visits with island offices.
+                  Are you or an older family member residing on Kavaratti, Agatti, Amini, or Andrott unable to travel to the SRO office? We coordinate Section 31 in-home visit visits with island offices.
                 </p>
                 <a
                   href="/start"
@@ -1879,7 +1879,7 @@ export default function LakshadweepLocationClient({ faqs }: Props) {
                       href="/services/will-registration"
                       className="hover:text-[#C65378] flex items-center justify-between"
                     >
-                      <span>Done-For-You Will Filing</span>
+                      <span>Done-For-You Will Registration</span>
                       <ArrowRight className="w-3 h-3 text-slate-400" />
                     </Link>
                   </li>
@@ -2000,7 +2000,7 @@ export default function LakshadweepLocationClient({ faqs }: Props) {
             <div className="relative aspect-[16/9] w-full">
               <Image
                 src="/images/will-drafting-in-lakshadweep-og.jpg"
-                alt="Legal Will Drafting and Asset Estate in Lakshadweep Islands"
+                alt="Legal Will Drafting and Property Succession in Lakshadweep Islands"
                 width={1200} height={675}
                 className="absolute inset-0 w-full h-full object-contain"
                 sizes="(max-width: 1200px) 100vw, 1200px"
@@ -2012,7 +2012,7 @@ export default function LakshadweepLocationClient({ faqs }: Props) {
                   Legal Will Drafting Services in Lakshadweep
                 </h4>
                 <p className="text-xs text-slate-300">
-                  Local mother-line Compliance &amp; SRO SRO Hub Signing
+                  Customary Marumakkathayam Compliance &amp; SRO Kavaratti Signing
                 </p>
               </div>
               <button

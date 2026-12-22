@@ -1302,7 +1302,7 @@ The Donor and Donee declare that this instrument is a Gift of residential proper
               <div className="rounded-2xl border border-slate-200/90 bg-white p-5 space-y-3 shadow-xs">
                 <div className="flex items-center justify-between">
                   <div className="font-extrabold text-sm text-slate-900">
-                    IGRS Maharashtra SRO Filing Checklist
+                    IGRS Maharashtra SRO Registration Checklist
                   </div>
                   <button
                     type="button"

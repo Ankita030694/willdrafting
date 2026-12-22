@@ -572,7 +572,7 @@ Submitted by: [Name & Relationship] | Date: [DD/MM/YYYY] | Signature: __________
                   <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
                   <span>
                     <strong>Sub-Registrar Senior Citizen Rule:</strong> When a Will maker is above 70
-                    or 80 years old, Sub-Registrars ask for an MBBS doctor&apos;s sound mind note on the
+                    or 80 years old, Sub-Registrars ask for an MBBS doctor&apos;s fitness certificate on the
                     same date before registering the Will in Book 3.
                   </span>
                 </li>

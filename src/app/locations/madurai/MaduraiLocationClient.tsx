@@ -115,18 +115,18 @@ const INITIAL_CHECKLIST = [
   {
     id: "item-2",
     label: "Original Aadhaar Card & PAN of Will maker",
-    detail: "Necessary for biometric thumbprint check and live web-camera photography at the SRO counter.",
+    detail: "Needed for biometric thumbprint check and live web-camera photography at the SRO counter.",
     checked: true,
   },
   {
     id: "item-3",
     label: "Two Independent Adult Witnesses with Aadhaar",
-    detail: "Both witnesses must carry original photo IDs and must not be heirs receiving bequests in the Will.",
+    detail: "Both witnesses must carry original photo IDs and must not be beneficiaries receiving bequests in the Will.",
     checked: true,
   },
   {
     id: "item-4",
-    label: "Doctor's Mental Fitness Paper (For Seniors)",
+    label: "Doctor's Mental Fitness Certificate (For Seniors)",
     detail: "Issued by an MBBS practitioner. Attests to sound mental capacity and shields the estate against incapacity claims.",
     checked: false,
   },
@@ -138,14 +138,14 @@ const INITIAL_CHECKLIST = [
   },
   {
     id: "item-6",
-    label: "Asset Patta & Filed Sale Deed Copies",
-    detail: "Paper copies verifying ownership, Patta number from Tamil Nilam portal, and Town Survey Land Register extract.",
+    label: "Property Patta & Registered Sale Deed Copies",
+    detail: "Document copies verifying ownership, Patta number from Tamil Nilam portal, and Town Survey Land Register extract.",
     checked: false,
   },
   {
     id: "item-7",
-    label: "Two Passport-Sized Photographs Each",
-    detail: "Recent color photographs of the Will maker and both witnesses for pasting in official Book III registers.",
+    label: "Two Passport-Sized Photos Each",
+    detail: "Recent color photos of the Will maker and both witnesses for pasting in official Book III registers.",
     checked: false,
   },
 ];
@@ -241,8 +241,8 @@ export default function MaduraiLocationClient({ faqs }: Props) {
               </h1>
 
               <p className="text-base sm:text-lg text-slate-200 leading-relaxed font-normal max-w-2xl">
-                Draft a legally valid Will for your Madurai home houses, family lands, shop spaces, and bank investments.
-                Get senior lawyer drafting, TNREGINET filing guidance, and Madurai Bench High Court legal clarity across Madurai and southern Tamil Nadu.
+                Draft a legally valid Will for your Madurai houses, ancestral lands, commercial spaces, and bank investments.
+                Get senior lawyer drafting, TNREGINET registration guidance, and Madurai Bench High Court legal clarity across Madurai and southern Tamil Nadu.
               </p>
 
               <div className="pt-2 flex flex-col sm:flex-row items-stretch sm:items-center gap-4">
@@ -328,10 +328,10 @@ export default function MaduraiLocationClient({ faqs }: Props) {
             {/* Stat 3 */}
             <div className="bg-white/70 sm:bg-transparent rounded-xl sm:rounded-none p-2.5 sm:p-3 border border-[#172228]/10 sm:border-0 md:border-l md:border-[#172228]/10 shadow-2xs sm:shadow-none flex flex-col items-center justify-center">
               <span className="block text-sm min-[390px]:text-base sm:text-xl lg:text-2xl font-extrabold text-[#172228] tracking-tight leading-tight whitespace-nowrap">
-                Section 213
+                Probate Now Optional
               </span>
               <span className="text-[9px] min-[390px]:text-[10px] sm:text-xs font-bold uppercase tracking-wider text-[#55636D] mt-1 leading-tight">
-                Non-Needed Outside Chennai
+                Non-Compulsory Outside Chennai
               </span>
             </div>
 
@@ -473,10 +473,10 @@ export default function MaduraiLocationClient({ faqs }: Props) {
                   <div className="p-4 rounded-2xl bg-slate-50/70 border border-slate-100 space-y-1.5">
                     <div className="flex items-center gap-2 font-bold text-sm text-slate-900">
                       <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0" />
-                      <span>A Choice Filing</span>
+                      <span>Optional Registration</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Will filing is a choice in Madurai under Section 18(e) of the Filing Act, 1908. A Will on plain paper is valid if signed before two independent witnesses.
+                      Will registration is optional in Madurai under Section 18(e) of the Registration Act, 1908. A Will on plain paper is valid if signed before two independent witnesses.
                     </p>
                   </div>
 
@@ -486,7 +486,7 @@ export default function MaduraiLocationClient({ faqs }: Props) {
                       <span>Madras HC Probate Context</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Under Section 213 read with Section 57, probate is not needed for Hindu Wills outside Chennai. In Madurai, a filed Will provides direct office for asset transfer.
+                      Probate is no longer mandatory anywhere in Tamil Nadu. In Madurai, a registered Will provides direct office for asset transmission.
                     </p>
                   </div>
 
@@ -503,10 +503,10 @@ export default function MaduraiLocationClient({ faqs }: Props) {
                   <div className="p-4 rounded-2xl bg-slate-50/70 border border-slate-100 space-y-1.5">
                     <div className="flex items-center gap-2 font-bold text-sm text-slate-900">
                       <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0" />
-                      <span>Online Patta Name Change</span>
+                      <span>Online Patta Mutation</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      A filed Will enables swift Patta transfer on the Tamil Nilam portal and Madurai City Board tax record updates without waiting for civil court decrees.
+                      A registered Will enables swift Patta transfer on the Tamil Nilam portal and Madurai Corporation tax record updates without waiting for civil court decrees.
                     </p>
                   </div>
                 </div>
@@ -524,13 +524,13 @@ export default function MaduraiLocationClient({ faqs }: Props) {
                   1. Legal Framework for Will Drafting in Madurai
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Writing a Will in Madurai is governed by the <strong>Indian Succession Act, 1925</strong> and the <strong>Filing Act, 1908</strong>.
-                  Any adult of sound mind who has reached 18 years can make a Will to distribute their self-acquired assets and defined joint family shares.
+                  Writing a Will in Madurai is governed by the <strong>Indian Succession Act, 1925</strong> and the <strong>Registration Act, 1908</strong>.
+                  Any adult of sound mind who has reached 18 years can make a Will to distribute their self-acquired assets and defined coparcenary shares.
                 </p>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
                   Madurai families often hold a diverse mix of assets.
-                  These include home houses in K.K. Nagar, shop shops near Meenakshi Amman Temple, farm holdings in Melur, and bank deposits.
-                  A clearly drafted Will protects your loved ones from bitter asset fights and complex split lawsuits.
+                  These include houses in K.K. Nagar, commercial shops near Meenakshi Amman Temple, farm holdings in Melur, and bank deposits.
+                  A clearly drafted Will protects your loved ones from bitter property disputes and complex partition lawsuits.
                 </p>
               </div>
 
@@ -541,7 +541,7 @@ export default function MaduraiLocationClient({ faqs }: Props) {
                   </span>
                   <h3 className="font-bold text-sm text-slate-900">Legal Capacity</h3>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    The Will maker must be at least 18 years old and possess sound sound mind (Section 59).
+                    The Will maker must be at least 18 years old and possess sound mind (Section 59).
                   </p>
                 </div>
 
@@ -551,7 +551,7 @@ export default function MaduraiLocationClient({ faqs }: Props) {
                   </span>
                   <h3 className="font-bold text-sm text-slate-900">Free Choice</h3>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    The Will must be made voluntarily without coercion, undue influence, or fraud (Section 61).
+                    The Will must be made by choice without coercion, undue influence, or fraud (Section 61).
                   </p>
                 </div>
 
@@ -585,15 +585,15 @@ export default function MaduraiLocationClient({ faqs }: Props) {
                   <span>REGISTRATION STATUS</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  2. Is Will Filing Needed in Madurai?
+                  2. Is Will Registration Compulsory in Madurai?
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Under Section 18(e) of the Filing Act, 1908, registering a Will is <strong>a choice</strong>.
-                  An plain Will signed on plain white paper is legally valid in Indian courts if attested by two witnesses.
+                  Under Section 18(e) of the Registration Act, 1908, registering a Will is <strong>optional</strong>.
+                  An unregistered Will signed on plain white paper is legally valid in Indian courts if attested by two witnesses.
                 </p>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
                   However, registering your Will at a Madurai SRO office via TNREGINET offers decisive legal benefits.
-                  Here is how filed Wills compare against plain papers:
+                  Here is how registered Wills compare against unregistered papers:
                 </p>
               </div>
 
@@ -602,35 +602,35 @@ export default function MaduraiLocationClient({ faqs }: Props) {
                 <table className="w-full text-left border-collapse text-xs sm:text-sm">
                   <thead>
                     <tr className="bg-slate-100/80 border-b border-slate-200 text-slate-800">
-                      <th className="p-4 font-bold">Estate Factor</th>
-                      <th className="p-4 font-bold text-rose-900 bg-rose-50/60">Filed Will (Madurai SRO)</th>
-                      <th className="p-4 font-bold text-slate-800 bg-slate-50/60">Plain Will (Plain Paper)</th>
+                      <th className="p-4 font-bold">Succession Factor</th>
+                      <th className="p-4 font-bold text-rose-900 bg-rose-50/60">Registered Will (Madurai SRO)</th>
+                      <th className="p-4 font-bold text-slate-800 bg-slate-50/60">Unregistered Will (Plain Paper)</th>
                     </tr>
                   </thead>
                   <tbody className="divide-y divide-slate-100 text-slate-700">
                     <tr>
                       <td className="p-4 font-semibold">Government Custody</td>
-                      <td className="p-4 bg-rose-50/20">Stored permanently in Book III archives of Tamil Nadu Filing Office</td>
+                      <td className="p-4 bg-rose-50/20">Stored permanently in Book III archives of Tamil Nadu Registration Department</td>
                       <td className="p-4 bg-slate-50/20">Kept in private custody; vulnerable to destruction, damage, or loss</td>
                     </tr>
                     <tr>
                       <td className="p-4 font-semibold">Risk of Forgery Claims</td>
                       <td className="p-4 bg-rose-50/20">Minimal. Biometric thumbprints and live web-camera photos recorded at SRO</td>
-                      <td className="p-4 bg-slate-50/20">Substantial. Discontented relatives often allege fabricated signatures</td>
+                      <td className="p-4 bg-slate-50/20">Large. Discontented relatives often allege fabricated signatures</td>
                     </tr>
                     <tr>
                       <td className="p-4 font-semibold">Tamil Nilam Patta Transfer</td>
-                      <td className="p-4 bg-rose-50/20">Enables direct revenue name change and Patta transfer with certified SRO copy</td>
-                      <td className="p-4 bg-slate-50/20">Tahsildar offices often insist on court estate papers or legal heir consensus</td>
+                      <td className="p-4 bg-rose-50/20">Enables direct revenue mutation and Patta transfer with certified SRO copy</td>
+                      <td className="p-4 bg-slate-50/20">Tahsildar offices often insist on court succession certificates or legal heir consensus</td>
                     </tr>
                     <tr>
                       <td className="p-4 font-semibold">Judicial Proof Value</td>
-                      <td className="p-4 bg-rose-50/20">Legal presumption of genuine signing under Section 60 of Filing Act</td>
-                      <td className="p-4 bg-slate-50/20">Heirs must formally prove Will maker capacity and witness signing from scratch in court</td>
+                      <td className="p-4 bg-rose-50/20">Legal presumption of genuine signing under Section 60 of Registration Act</td>
+                      <td className="p-4 bg-slate-50/20">Heirs must formally prove Will maker capacity and attestation from scratch in court</td>
                     </tr>
                     <tr>
                       <td className="p-4 font-semibold">Official Tamil Nadu Fee</td>
-                      <td className="p-4 bg-rose-50/20 font-bold text-[#C65378]">Flat ₹100 legal filing fee</td>
+                      <td className="p-4 bg-rose-50/20 font-bold text-[#C65378]">Flat ₹100 legal registration fee</td>
                       <td className="p-4 bg-slate-50/20 font-bold text-slate-700">₹0 cost</td>
                     </tr>
                   </tbody>
@@ -646,16 +646,16 @@ export default function MaduraiLocationClient({ faqs }: Props) {
                   <span>HIGH COURT JURISDICTION</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  3. Madras High Court Probate Rules: Section 213
+                  3. Madras High Court Probate Rules: Now Optional Across India
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
                   Probate is an official court decree certifying that a Will is genuine.
                   It grants the named executor legal office to administer and distribute estate assets.
                 </p>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Under Section 213 read with Section 57 of the Indian Succession Act, 1925, probate is needed only within the historical presidency towns of Chennai, Mumbai, and Kolkata.
-                  Madurai is outside the original civil area of Chennai.
-                  The Madras High Court and the Madurai Bench have repeatedly confirmed that probate is not needed for Hindu, Jain, Sikh, or Buddhist Wills in Madurai.
+                  Probate is no longer mandatory anywhere in India. The Repealing and Amending Act, 2025 removed Section 213, the old rule for Mumbai, Kolkata, and Chennai.
+                  Madurai is outside the original civil jurisdiction of Chennai.
+                  The Madras High Court and the Madurai Bench have repeatedly confirmed that probate is not compulsory for Hindu, Jain, Sikh, or Buddhist Wills in Madurai.
                 </p>
               </div>
 
@@ -668,11 +668,11 @@ export default function MaduraiLocationClient({ faqs }: Props) {
                     Understanding Key Legal Distinctions
                   </h3>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                    Signing a Will means signing and signing the deed before two witnesses. Filing records it with the Tamil Nadu SRO. In contrast, probate is a formal court decree from the Principal District Court or High Court.
+                    Signing a Will means signing and attesting the deed before two witnesses. Registration records it with the Tamil Nadu SRO. In contrast, probate is a formal court decree from the Principal District Court or High Court.
                   </p>
                   <div className="pt-2 text-xs text-slate-500 flex items-center gap-1.5">
                     <Check className="w-3.5 h-3.5 text-emerald-600" />
-                    <span>Letters of Care apply when no executor is named</span>
+                    <span>Letters of Administration apply when no executor is named</span>
                   </div>
                 </div>
 
@@ -684,7 +684,7 @@ export default function MaduraiLocationClient({ faqs }: Props) {
                     When is Court Intervention Advised in Madurai?
                   </h3>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                    While probate is not needed in Madurai, filing for probate or letters of management before the Madurai District Court is necessary if disgruntled legal heirs fight the Will or if institutional lenders require judicial clearance.
+                    While probate is not compulsory in Madurai, filing for probate or letters of administration before the Madurai District Court is needed if disgruntled legal heirs dispute the Will or if institutional lenders require judicial clearance.
                   </p>
                   <div className="pt-2 text-xs text-slate-500 flex items-center gap-1.5">
                     <AlertTriangle className="w-3.5 h-3.5 text-[#C65378]" />
@@ -724,8 +724,8 @@ export default function MaduraiLocationClient({ faqs }: Props) {
                   4. Madurai SRO office SRO Directory
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Will filing in Madurai is administered by the Shop Taxes and Filing Office (TNREGINET).
-                  Under Section 32 of the Filing Act, you can register your Will where you reside or where your land and flats are situated.
+                  Will registration in Madurai is administered by the Commercial Taxes and Registration Department (TNREGINET).
+                  Under Section 32 of the Registration Act, you can register your Will where you reside or where your immovable properties are situated.
                 </p>
               </div>
 
@@ -829,8 +829,8 @@ export default function MaduraiLocationClient({ faqs }: Props) {
                   5. Area-Wise Will Drafting Services Across Madurai Zones
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Looking for legally checked <strong>Will drafting services in K.K. Nagar, Anna Nagar, Tallakulam, or SS Colony</strong>? Revenue records, Tamil Nilam patta steps, and SRO areas vary across Madurai.
-                  Whether you own an independent home in K.K. Nagar, shop shops near Meenakshi Temple, an family asset in Mahal Road, or a plot in Othakadai, our High Court lawyers deliver tailored drafting, TNREGINET filing, and probate advisory:
+                  Looking for legally checked <strong>Will drafting services in K.K. Nagar, Anna Nagar, Tallakulam, or SS Colony</strong>? Revenue records, Tamil Nilam patta processes, and SRO jurisdictions vary across Madurai.
+                  Whether you own an independent home in K.K. Nagar, commercial shops near Meenakshi Temple, an ancestral property in Mahal Road, or a plot in Othakadai, our High Court lawyers deliver tailored drafting, TNREGINET registration, and probate advisory:
                 </p>
               </div>
 
@@ -860,8 +860,8 @@ export default function MaduraiLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Looking for professional <strong>Will drafting services in K.K. Nagar &amp; Anna Nagar</strong>? These upscale home sectors feature independent villas, Tamil Nadu Housing Board (TNHB) layouts, and shop establishments.
-                      Our lawyers draft precise estate clauses to make sure your asset tax assessment records with the Madurai City Board transfer smoothly without family conflict.
+                      Looking for expert <strong>Will drafting services in K.K. Nagar &amp; Anna Nagar</strong>? These upscale housing sectors feature independent villas, Tamil Nadu Housing Board (TNHB) layouts, and commercial establishments.
+                      Our lawyers draft precise succession clauses to ensure your property tax assessment records with the Madurai Corporation transfer smoothly without family conflict.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -870,7 +870,7 @@ export default function MaduraiLocationClient({ faqs }: Props) {
                         <span>SRO Hub: Court Complex, K.K. Nagar / Melur Road</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Help with TNREGINET token booking, Book III filing, and Section 31 home visits for senior residents across K.K. Nagar and Anna Nagar.
+                        Help with TNREGINET token booking, Book III registration, and Section 31 home visits for senior residents across K.K. Nagar and Anna Nagar.
                       </p>
                     </div>
                   </div>
@@ -914,7 +914,7 @@ export default function MaduraiLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Get expert <strong>Will drafting services in SS Colony &amp; Ellis Nagar</strong>. This vibrant home zone comprises TNHB quarters, private multistorey apartment blocks, and shop retail showrooms on Bypass Road.
+                      Get expert <strong>Will drafting services in SS Colony &amp; Ellis Nagar</strong>. This vibrant home zone comprises TNHB quarters, private multistorey apartment blocks, and commercial retail showrooms on Bypass Road.
                       We structure full bequests detailing undivided shares of land (UDS), dedicated parking allotments, and bank deposits.
                     </p>
 
@@ -924,7 +924,7 @@ export default function MaduraiLocationClient({ faqs }: Props) {
                         <span>SRO Hub: Arasaradi SRO office</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Full lawyer-accompanied filing, doorstep home visits for elderly citizens, and seamless bank deposit transfer support.
+                        Full lawyer-accompanied filing, doorstep home visits for older people, and smooth bank deposit transmission support.
                       </p>
                     </div>
                   </div>
@@ -968,23 +968,23 @@ export default function MaduraiLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Secure professional <strong>Will drafting in Central Heritage Madurai</strong>. The areas surrounding Sri Meenakshi Amman Temple feature century-old family assets, jewelry showrooms, and wholesale textile houses.
-                      Our lawyers draft airtight Will bequests to protect family trade assets and prevent prolonged joint family split suits.
+                      Secure expert <strong>Will drafting in Central Heritage Madurai</strong>. The areas surrounding Sri Meenakshi Amman Temple feature century-old ancestral properties, jewelry showrooms, and wholesale textile houses.
+                      Our lawyers draft airtight Will bequests to protect family trade assets and prevent prolonged coparcenary partition suits.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
                       <div className="flex items-center gap-2 font-bold text-slate-900">
                         <Building className="w-3.5 h-3.5 text-[#C65378]" />
-                        <span>SRO Hub: Palace Road Filing Complex</span>
+                        <span>SRO Hub: Palace Road Registration Complex</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Expert handling of family asset titles, shop tenancy estate clauses, and prompt TNREGINET Book III signing.
+                        Expert handling of ancestral property titles, commercial tenancy succession clauses, and prompt TNREGINET Book III signing.
                       </p>
                     </div>
                   </div>
 
                   <div className="pt-4 mt-4 border-t border-slate-100 flex items-center justify-between">
-                    <span className="text-xs font-bold text-slate-500">Family &amp; Trade Hub</span>
+                    <span className="text-xs font-bold text-slate-500">Ancestral &amp; Trade Hub</span>
                     <Link
                       href="/start"
                       onClick={handleStartDraft}
@@ -1023,7 +1023,7 @@ export default function MaduraiLocationClient({ faqs }: Props) {
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
                       Benefit from legal <strong>Will drafting in Mattuthavani &amp; Othakadai</strong>. This high-growth corridor along the Madurai Bench of Madras High Court hosts new gated layouts, DTCP-approved house sites, and modern IT professionals.
-                      We make sure exact survey boundary schedules to facilitate smooth Tamil Nilam Patta transfer upon estate.
+                      We ensure exact survey boundary schedules to facilitate smooth Tamil Nilam Patta transfer upon succession.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1032,7 +1032,7 @@ export default function MaduraiLocationClient({ faqs }: Props) {
                         <span>SRO Hub: Melur Main Road SRO, Othakadai</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Tailored advice for home plots, DTCP layouts, demat asset portfolios, and High Court corridor assets.
+                        Tailored advice for housing plots, DTCP layouts, demat asset portfolios, and High Court corridor properties.
                       </p>
                     </div>
                   </div>
@@ -1057,7 +1057,7 @@ export default function MaduraiLocationClient({ faqs }: Props) {
                     <div className="flex items-center justify-between gap-2">
                       <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-rose-50 text-[#C65378] border border-rose-100">
                         <MapPin className="w-3.5 h-3.5" />
-                        South-West Plant Hub
+                        South-West Industrial Hub
                       </span>
                       <span className="text-[11px] font-semibold text-slate-500 bg-slate-100 px-2.5 py-1 rounded-lg">
                         SRO Thiruparankundram
@@ -1076,8 +1076,8 @@ export default function MaduraiLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Draft your Will with top lawyers in <strong>Thiruparankundram &amp; Pasumalai</strong>. With historic home settlements, textile spinning mills, and manufacturing units in Kappalur SIDCO, business owners require structured estate.
-                      We draft clear bequeathals for private limited equity, plant machinery, and personal real estate.
+                      Draft your Will with top lawyers in <strong>Thiruparankundram &amp; Pasumalai</strong>. With historic home settlements, textile spinning mills, and factory units in Kappalur SIDCO, business owners require structured succession.
+                      We draft clear bequeathals for private limited equity, industrial machinery, and personal real estate.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1086,13 +1086,13 @@ export default function MaduraiLocationClient({ faqs }: Props) {
                         <span>SRO Hub: Thiruparankundram Station Road SRO</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Coordination of plant asset bequests, partnership interest transfers, and TNREGINET paper filing.
+                        Support of industrial asset bequests, partnership interest transfers, and TNREGINET document registration.
                       </p>
                     </div>
                   </div>
 
                   <div className="pt-4 mt-4 border-t border-slate-100 flex items-center justify-between">
-                    <span className="text-xs font-bold text-slate-500">Plant &amp; Textile Estate</span>
+                    <span className="text-xs font-bold text-slate-500">Industrial &amp; Textile Estate</span>
                     <Link
                       href="/start"
                       onClick={handleStartDraft}
@@ -1130,8 +1130,8 @@ export default function MaduraiLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Secure authoritative <strong>Will drafting in Avaniyapuram &amp; Villapuram</strong>. As a growing shop and suburban belt connecting the Ring Road and Airport, landowners often hold converting agrarian parcels and home sites.
-                      Our lawyers safeguard land titles, clear parent deed references, and make sure swift revenue name change.
+                      Secure trusted <strong>Will drafting in Avaniyapuram &amp; Villapuram</strong>. As a growing commercial and suburban belt connecting the Ring Road and Airport, landowners often hold converting agrarian parcels and home sites.
+                      Our lawyers safeguard land titles, clear parent deed references, and ensure swift revenue mutation.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1140,13 +1140,13 @@ export default function MaduraiLocationClient({ faqs }: Props) {
                         <span>SRO Hub: Airport Road SRO, Avaniyapuram</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Legal heir check, patta papers support, and senior citizen home signing services across southern Madurai.
+                        Legal heir check, patta documentation support, and senior citizen home signing services across southern Madurai.
                       </p>
                     </div>
                   </div>
 
                   <div className="pt-4 mt-4 border-t border-slate-100 flex items-center justify-between">
-                    <span className="text-xs font-bold text-slate-500">Shop &amp; Airport Belt</span>
+                    <span className="text-xs font-bold text-slate-500">Commercial &amp; Airport Belt</span>
                     <Link
                       href="/start"
                       onClick={handleStartDraft}
@@ -1169,10 +1169,10 @@ export default function MaduraiLocationClient({ faqs }: Props) {
                   <span>STEP-BY-STEP PROCEDURE</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  6. Step-by-Step Will Filing in Tamil Nadu
+                  6. Step-by-Step Will Registration in Tamil Nadu
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Registering your Will in Madurai follows five clear procedural steps established by the Tamil Nadu Filing Office:
+                  Registering your Will in Madurai follows five clear procedural steps established by the Tamil Nadu Registration Department:
                 </p>
               </div>
 
@@ -1186,7 +1186,7 @@ export default function MaduraiLocationClient({ faqs }: Props) {
                       Asset Inventory
                     </h3>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      List your Madurai houses, Patta survey numbers, shop shops, bank accounts, and demat folios.
+                      List your Madurai houses, Patta survey numbers, commercial shops, bank accounts, and demat folios.
                     </p>
                   </div>
                 </div>
@@ -1197,10 +1197,10 @@ export default function MaduraiLocationClient({ faqs }: Props) {
                       2
                     </span>
                     <h3 className="font-bold text-sm text-slate-900">
-                      Doctor Paper
+                      Doctor Certificate
                     </h3>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Obtain an MBBS medical fitness paper confirming sound mental health, especially for senior Will makers.
+                      Obtain an MBBS medical fitness certificate confirming sound mental health, especially for senior Will makers.
                     </p>
                   </div>
                 </div>
@@ -1214,7 +1214,7 @@ export default function MaduraiLocationClient({ faqs }: Props) {
                       TNREGINET Token
                     </h3>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Book an appointment on tnreginet.gov.in, upload witness details, and pay the flat ₹100 filing fee online.
+                      Book an appointment on tnreginet.gov.in, upload witness details, and pay the flat ₹100 registration fee online.
                     </p>
                   </div>
                 </div>
@@ -1228,7 +1228,7 @@ export default function MaduraiLocationClient({ faqs }: Props) {
                       SRO Appearance
                     </h3>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Visit the SRO with two adult independent witnesses carrying original Aadhaar cards and photographs.
+                      Visit the SRO with two adult independent witnesses carrying original Aadhaar cards and photos.
                     </p>
                   </div>
                 </div>
@@ -1242,7 +1242,7 @@ export default function MaduraiLocationClient({ faqs }: Props) {
                       Book III Archival
                     </h3>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Record biometric thumbprints and live digital photographs. Receive the filed Book III paper safely.
+                      Record biometric thumbprints and live digital photos. Receive the registered Book III document safely.
                     </p>
                   </div>
                 </div>
@@ -1257,24 +1257,24 @@ export default function MaduraiLocationClient({ faqs }: Props) {
                   <span>DOORSTEP REGISTRATION</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  7. Doorstep Will Filing for Senior Citizens
+                  7. Doorstep Will Registration for Seniors
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Navigating stairs and crowded government complexes can be difficult for senior citizens in Madurai.
-                  Under <strong>Section 31 of the Filing Act, 1908</strong>, the SRO can visit your home, hospital, or care home to complete Will filing.
+                  Navigating stairs and crowded government complexes can be difficult for seniors in Madurai.
+                  Under <strong>Section 31 of the Registration Act, 1908</strong>, the SRO can visit your home, hospital, or care home to complete Will registration.
                 </p>
               </div>
 
               <div className="bg-white rounded-3xl border border-slate-200/90 p-6 md:p-8 shadow-xs space-y-4">
                 <h3 className="font-bold text-base text-slate-900">
-                  How Doorstep Filing Operates in Madurai:
+                  How Doorstep Registration Operates in Madurai:
                 </h3>
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs sm:text-sm text-slate-700">
                   <div className="flex items-start gap-3 p-4 rounded-2xl bg-slate-50 border border-slate-100">
                     <CheckCircle2 className="w-5 h-5 text-emerald-600 shrink-0 mt-0.5" />
                     <div>
-                      <strong className="text-slate-900 block">Doctor Inability Paper</strong>
-                      <span className="text-slate-600">A filed medical practitioner certifies that the senior citizen is bedridden or cannot travel safely.</span>
+                      <strong className="text-slate-900 block">Doctor Inability Certificate</strong>
+                      <span className="text-slate-600">A registered medical practitioner certifies that the senior citizen is bedridden or cannot travel safely.</span>
                     </div>
                   </div>
 
@@ -1282,7 +1282,7 @@ export default function MaduraiLocationClient({ faqs }: Props) {
                     <CheckCircle2 className="w-5 h-5 text-emerald-600 shrink-0 mt-0.5" />
                     <div>
                       <strong className="text-slate-900 block">Commission Petition</strong>
-                      <span className="text-slate-600">Our lawyers prepare and file the special commission petition before the local Madurai SRO.</span>
+                      <span className="text-slate-600">Our lawyers prepare and file the special commission petition before the jurisdictional Madurai SRO.</span>
                     </div>
                   </div>
 
@@ -1298,7 +1298,7 @@ export default function MaduraiLocationClient({ faqs }: Props) {
                     <CheckCircle2 className="w-5 h-5 text-emerald-600 shrink-0 mt-0.5" />
                     <div>
                       <strong className="text-slate-900 block">Portable Biometric Setup</strong>
-                      <span className="text-slate-600">The officer visits your residence with portable biometric sensors to capture digital fingerprints and live photos.</span>
+                      <span className="text-slate-600">The officer visits your home with portable biometric sensors to capture digital fingerprints and live photos.</span>
                     </div>
                   </div>
                 </div>
@@ -1313,7 +1313,7 @@ export default function MaduraiLocationClient({ faqs }: Props) {
                   <span>INTERACTIVE CHECKLIST</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  8. Papers Checklist for Will Filing
+                  8. Documents Checklist for Will Registration
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
                   Prepare your paperwork before visiting the SRO office in Madurai.
@@ -1367,21 +1367,21 @@ export default function MaduraiLocationClient({ faqs }: Props) {
                   9. Madurai Real Estate: Freehold, Plots &amp; Apartments
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Asset estate in Madurai depends on how title and land records are held.
-                  Here is how a Will affects major Madurai asset categories:
+                  Property succession in Madurai depends on how title and land records are held.
+                  Here is how a Will affects major Madurai property categories:
                 </p>
               </div>
 
               <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
                 <div className="bg-white rounded-3xl border border-slate-200/90 p-6 shadow-xs space-y-3">
                   <span className="px-3 py-1 rounded-full bg-rose-100 text-[#C65378] text-xs font-bold uppercase">
-                    Family &amp; Freehold
+                    Ancestral &amp; Freehold
                   </span>
                   <h3 className="font-bold text-base text-slate-900">
-                    Heritage Homes &amp; Family Sites
+                    Heritage Homes &amp; Ancestral Sites
                   </h3>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                    Houses in Masi streets, South Gate, and family family lands require precise boundary schedules and clear joint family share definitions to prevent multi-branch split lawsuits.
+                    Houses in Masi streets, South Gate, and ancestral family lands require precise boundary schedules and clear coparcenary share definitions to prevent multi-branch partition lawsuits.
                   </p>
                 </div>
 
@@ -1405,7 +1405,7 @@ export default function MaduraiLocationClient({ faqs }: Props) {
                     DTCP Layouts &amp; Housing Board Plots
                   </h3>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                    Plots in Othakadai, Mattuthavani, and TNHB houses in Ellis Nagar need allotment references, NOCs, and direct revenue Patta name change instructions on the Tamil Nilam portal.
+                    Plots in Othakadai, Mattuthavani, and TNHB houses in Ellis Nagar need allotment references, NOCs, and direct revenue Patta mutation instructions on the Tamil Nilam portal.
                   </p>
                 </div>
               </div>
@@ -1419,7 +1419,7 @@ export default function MaduraiLocationClient({ faqs }: Props) {
                   <span>OFFICIAL CHARGES</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  10. Official Stamp Duty &amp; Filing Fees in Madurai
+                  10. Official Stamp Duty &amp; Registration Fees in Madurai
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
                   Real estate sale deeds incur heavy stamp duty in Tamil Nadu.
@@ -1440,13 +1440,13 @@ export default function MaduraiLocationClient({ faqs }: Props) {
                   <tbody className="divide-y divide-slate-100 text-slate-700">
                     <tr>
                       <td className="p-4 font-semibold">Tamil Nadu Stamp Duty on Will</td>
-                      <td className="p-4 text-emerald-700 font-bold">₹0 (Completely Exempt)</td>
+                      <td className="p-4 text-emerald-700 font-bold">₹0 (Fully Exempt)</td>
                       <td className="p-4">Government of Tamil Nadu</td>
                     </tr>
                     <tr>
-                      <td className="p-4 font-semibold">TNREGINET SRO Filing Fee</td>
+                      <td className="p-4 font-semibold">TNREGINET SRO Registration Fee</td>
                       <td className="p-4 font-bold text-[#C65378]">₹100 (Flat Fee)</td>
-                      <td className="p-4">Shop Taxes &amp; Filing Dept</td>
+                      <td className="p-4">Commercial Taxes &amp; Registration Dept</td>
                     </tr>
                     <tr>
                       <td className="p-4 font-semibold">Scanning &amp; Portal Service Charges</td>
@@ -1489,10 +1489,10 @@ export default function MaduraiLocationClient({ faqs }: Props) {
                       Online Will Drafting
                     </h3>
                     <div className="text-3xl font-black text-slate-900">
-                      ₹1,990
+                      ₹2,490
                     </div>
                     <p className="text-xs text-slate-600">
-                      Ideal for straightforward estates with bank deposits, mutual funds, and home asset.
+                      Ideal for straightforward estates with bank deposits, mutual funds, and home property.
                     </p>
                     <ul className="space-y-2.5 text-xs text-slate-700 pt-3 border-t border-slate-100">
                       <li className="flex items-center gap-2">
@@ -1528,13 +1528,13 @@ export default function MaduraiLocationClient({ faqs }: Props) {
                       Full
                     </span>
                     <h3 className="font-extrabold text-xl text-slate-900">
-                      Lawyer Talk
+                      Lawyer Consultation
                     </h3>
                     <div className="text-3xl font-black text-slate-900">
                       ₹4,990
                     </div>
                     <p className="text-xs text-slate-600">
-                      Senior estate lawyer review for Madurai home houses, family lands, and business estate.
+                      Senior estate lawyer review for Madurai houses, ancestral lands, and business succession.
                     </p>
                     <ul className="space-y-2.5 text-xs text-slate-700 pt-3 border-t border-slate-100">
                       <li className="flex items-center gap-2">
@@ -1570,13 +1570,13 @@ export default function MaduraiLocationClient({ faqs }: Props) {
                       Doorstep SRO
                     </span>
                     <h3 className="font-extrabold text-xl text-slate-900">
-                      Complete SRO Filing
+                      Complete SRO Registration
                     </h3>
                     <div className="text-3xl font-black text-slate-900">
                       ₹9,990
                     </div>
                     <p className="text-xs text-slate-600">
-                      Full end-to-end filing help at SRO offices across Madurai district.
+                      Full end-to-end registration help at SRO offices across Madurai district.
                     </p>
                     <ul className="space-y-2.5 text-xs text-slate-700 pt-3 border-t border-slate-100">
                       <li className="flex items-center gap-2">
@@ -1589,11 +1589,11 @@ export default function MaduraiLocationClient({ faqs }: Props) {
                       </li>
                       <li className="flex items-center gap-2">
                         <Check className="w-4 h-4 text-emerald-600 shrink-0" />
-                        <span>Section 31 home visit coordination</span>
+                        <span>Section 31 home visit support</span>
                       </li>
                       <li className="flex items-center gap-2">
                         <Check className="w-4 h-4 text-emerald-600 shrink-0" />
-                        <span>Collection of filed Book III deed</span>
+                        <span>Collection of registered Book III deed</span>
                       </li>
                     </ul>
                   </div>
@@ -1612,7 +1612,7 @@ export default function MaduraiLocationClient({ faqs }: Props) {
               <div className="space-y-2">
                 <div className="flex items-center gap-2 text-xs font-black uppercase tracking-wider text-[#C65378]">
                   <HelpCircle className="w-4 h-4 text-[#C65378]" />
-                  <span>FREQUENTLY ASKED QUESTIONS</span>
+                  <span>OFTEN ASKED QUESTIONS</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
                   12. Frequently Asked Questions: Madurai Wills
@@ -1673,16 +1673,16 @@ export default function MaduraiLocationClient({ faqs }: Props) {
                     Indian Succession Act 1925
                   </span>
                   <p className="text-xs text-slate-600">
-                    Sections 59, 63, 67, and Section 213 read with Section 57 (Probate Area outside Chennai).
+                    Sections 59, 63, and 67. Section 213, the old probate rule, was removed in December 2025.
                   </p>
                 </div>
 
                 <div className="bg-white rounded-2xl border border-slate-200/80 p-5 space-y-1.5 shadow-xs">
                   <span className="font-bold text-xs text-slate-900 block">
-                    Filing Act 1908
+                    Registration Act 1908
                   </span>
                   <p className="text-xs text-slate-600">
-                    Section 18(e) (A Choice Filing) and Section 31 (Doorstep Commission).
+                    Section 18(e) (Optional Registration) and Section 31 (Doorstep Commission).
                   </p>
                 </div>
 
@@ -1691,7 +1691,7 @@ export default function MaduraiLocationClient({ faqs }: Props) {
                     Tamil Nadu TNREGINET Portal
                   </span>
                   <p className="text-xs text-slate-600">
-                    Official filing portal: <code>tnreginet.gov.in</code> &amp; <code>eservices.tn.gov.in</code>.
+                    Official registration portal: <code>tnreginet.gov.in</code> &amp; <code>eservices.tn.gov.in</code>.
                   </p>
                 </div>
 
@@ -1700,7 +1700,7 @@ export default function MaduraiLocationClient({ faqs }: Props) {
                     Madras High Court Precedents
                   </span>
                   <p className="text-xs text-slate-600">
-                    Madurai Bench and Supreme Court rulings confirming non-needed probate outside Chennai city limits.
+                    Madurai Bench and Supreme Court rulings confirming non-compulsory probate outside Chennai city limits.
                   </p>
                 </div>
               </div>
@@ -1709,10 +1709,10 @@ export default function MaduraiLocationClient({ faqs }: Props) {
             {/* BOTTOM CONVERSION CTA BANNER */}
             <section className="rounded-3xl bg-gradient-to-br from-[#172228] to-[#212F35] text-white p-8 sm:p-12 text-center space-y-5 shadow-xl">
               <h3 className="text-2xl sm:text-3xl md:text-4xl font-extrabold text-white">
-                Protect Your Madurai Assets &amp; Family Today
+                Protect Your Madurai Properties &amp; Family Today
               </h3>
               <p className="text-sm sm:text-base text-slate-200 max-w-2xl mx-auto leading-relaxed">
-                Ensure your Madurai home houses, shop spaces, and financial assets pass smoothly to your loved ones.
+                Ensure your Madurai houses, commercial spaces, and financial assets pass smoothly to your loved ones.
                 Draft a legally valid Will online or consult our experienced estate lawyers today.
               </p>
               <div className="pt-3 flex flex-col sm:flex-row items-center justify-center gap-4">
@@ -1727,7 +1727,7 @@ export default function MaduraiLocationClient({ faqs }: Props) {
                   href="/contact"
                   className="w-full sm:w-auto px-6 py-3.5 rounded-full bg-white/10 text-white font-bold text-sm sm:text-base hover:bg-white/20 transition-all border border-white/20"
                 >
-                  Book Lawyer Talk
+                  Book Lawyer Consultation
                 </Link>
               </div>
             </section>

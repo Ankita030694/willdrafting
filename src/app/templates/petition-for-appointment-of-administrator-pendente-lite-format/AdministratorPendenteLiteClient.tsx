@@ -319,7 +319,7 @@ HIGH COURT OF JUDICATURE AT [CITY]`;
           <p className="text-sm sm:text-base md:text-lg text-white/90 leading-relaxed max-w-3xl mx-auto mb-8">
             Get lawyer-vetted Section 247 petition drafts for contested Will trials in India.
             Keep estate assets safe. Appoint a court officer to collect shop rents, pay civic taxes,
-            and stop property waste during probate fights.
+            and stop property waste during probate disputes.
           </p>
 
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
@@ -336,7 +336,7 @@ HIGH COURT OF JUDICATURE AT [CITY]`;
               className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-full bg-white text-[#172228] hover:bg-slate-100 font-extrabold text-sm sm:text-base transition-transform hover:-translate-y-0.5 shadow-md"
             >
               <Sparkles className="w-4 h-4 text-[#C65378]" />
-              <span>Draft Fight-Proof Will</span>
+              <span>Draft Dispute-Proof Will</span>
             </button>
             <Link
               href="/services/will-dispute-contest-litigation-lawyer"

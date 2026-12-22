@@ -11,7 +11,7 @@ export const metadata: Metadata = {
     absolute: "Will Drafting in West Bengal: Probate & Registration Guide",
   },
   description:
-    "Draft your Will in West Bengal. Expert guidance on Calcutta High Court probate mandate, Dayabhaga Hindu law, and e-District West Bengal SRO.",
+    "Draft your Will in West Bengal. Expert guidance on the new Calcutta probate rules, Dayabhaga Hindu law, and e-District West Bengal SRO.",
   keywords: [
     "will drafting in west bengal",
     "calcutta high court probate will",
@@ -46,7 +46,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Will Drafting in West Bengal: Probate & Registration Guide",
     description:
-      "Draft your Will in West Bengal. Expert guidance on Calcutta High Court probate mandate, Dayabhaga Hindu law, and e-District West Bengal SRO.",
+      "Draft your Will in West Bengal. Expert guidance on the new Calcutta probate rules, Dayabhaga Hindu law, and e-District West Bengal SRO.",
     url: "https://www.willdrafting.in/locations/west-bengal",
     siteName: "WillDrafting.in",
     locale: "en_IN",
@@ -64,7 +64,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Will Drafting in West Bengal: Probate & Registration Guide",
     description:
-      "Draft your Will in West Bengal. Expert guidance on Calcutta High Court probate mandate, Dayabhaga Hindu law, and e-District West Bengal SRO.",
+      "Draft your Will in West Bengal. Expert guidance on the new Calcutta probate rules, Dayabhaga Hindu law, and e-District West Bengal SRO.",
     images: ["https://www.willdrafting.in/images/will-drafting-in-west-bengal-og.jpg"],
   },
   robots: {
@@ -83,7 +83,7 @@ const WEST_BENGAL_FAQS = [
   },
   {
     q: "Is probate compulsory in West Bengal under Calcutta High Court rules?",
-    a: "Yes, but strictly within specific territorial limits. Under Section 213 read with Section 57 of the Indian Succession Act, 1925, probate is compulsory for Hindu, Buddhist, Sikh, and Jain Wills executed within the historical presidency town of Kolkata (Ordinary Original Civil Jurisdiction of the Calcutta High Court) or where immovable property covered under the Will is situated in Kolkata. In districts outside Kolkata presidency town, probate is optional unless a dispute arises in a competent civil court.",
+    a: "No, not since December 2025. The Repealing and Amending Act, 2025 removed Section 213 of the Indian Succession Act, which had made probate compulsory for most Wills in Kolkata. Probate is now optional across West Bengal. You may still apply to the Calcutta High Court or a District Court by choice, for example if heirs dispute the Will. If the person died before 20 December 2025, ask a lawyer first, as the old rule may still matter.",
   },
   {
     q: "What is Dayabhaga Hindu law and how does it affect Wills in West Bengal?",
@@ -103,11 +103,11 @@ const WEST_BENGAL_FAQS = [
   },
   {
     q: "How does a registered Will assist with Kolkata Municipal Corporation (KMC) mutation?",
-    a: "Kolkata Municipal Corporation requires verified title documentation before mutating names on the assessment register (Form A/B). If the property lies within Kolkata presidency jurisdiction, KMC requires a grant of probate from the Calcutta High Court. If located in district corporation areas where probate is optional, a registered Will and death certificate provide primary legal proof for ownership transfer.",
+    a: "Kolkata Municipal Corporation requires verified title documentation before mutating names on the assessment register (Form A/B). A registered Will and death certificate are the main proof of ownership transfer. Since December 2025, probate is no longer compulsory in Kolkata, but KMC may ask for it if the Will is disputed.",
   },
   {
     q: "Can 99-year leasehold plots in Salt Lake (Bidhannagar) or New Town be bequeathed?",
-    a: "Yes. Residential plots and apartments in Salt Lake and New Town (WBHIDCO / NKDA) can be bequeathed through a Will. Following the testator's demise, the named legatee submits the registered Will (and probate order if situated within Kolkata presidency limits) to the Urban Development and Municipal Affairs Department to execute a formal lease substitution.",
+    a: "Yes. Residential plots and apartments in Salt Lake and New Town (WBHIDCO / NKDA) can be bequeathed through a Will. Following the testator's demise, the named legatee submits the registered Will to the Urban Development and Municipal Affairs Department to execute a formal lease substitution.",
   },
   {
     q: "How are agricultural lands mutated on the Banglarbhumi portal after demise?",
@@ -152,7 +152,7 @@ export default function WestBengalLocationPage() {
         url: canonicalUrl,
         name: "Will Drafting in West Bengal: Probate & Registration Guide",
         description:
-          "Draft your Will in West Bengal. Expert guidance on Calcutta High Court probate mandate, Dayabhaga Hindu law, and e-District West Bengal SRO.",
+          "Draft your Will in West Bengal. Expert guidance on the new Calcutta probate rules, Dayabhaga Hindu law, and e-District West Bengal SRO.",
         isPartOf: {
           "@type": "WebSite",
           "@id": "https://www.willdrafting.in/#website",
@@ -225,14 +225,14 @@ export default function WestBengalLocationPage() {
           { "@type": "City", name: "Malda" },
           { "@type": "City", name: "Darjeeling" },
         ],
-        priceRange: "₹1,990 - ₹9,990",
+        priceRange: "₹2,490 - ₹9,990",
         hasOfferCatalog: {
           "@type": "OfferCatalog",
           name: "West Bengal Will Drafting, Probate & Registration Services",
           itemListElement: [
             {
               "@type": "Offer",
-              price: "1990",
+              price: "2490",
               priceCurrency: "INR",
               itemOffered: {
                 "@type": "Service",
@@ -272,31 +272,31 @@ export default function WestBengalLocationPage() {
             "@type": "HowToStep",
             position: 1,
             name: "Compile Asset Inventory and Successors",
-            text: "List your West Bengal assets including Kolkata flats, Salt Lake leaseholds, Banglarbhumi land parcels, bank accounts, and investments. Nominate your heirs and an executor.",
+            text: "List your West Bengal assets including Kolkata flats, Salt Lake leaseholds, Banglarbhumi land parcels, bank accounts, and investments. Nominate your beneficiaries and an executor.",
           },
           {
             "@type": "HowToStep",
             position: 2,
             name: "Draft Customized Legal Clauses",
-            text: "Draft your Will incorporating Dayabhaga legal principles, complete asset descriptions, executor office, guardian appointments for minors, and explicit revocation of prior instruments.",
+            text: "Draft your Will incorporating Dayabhaga legal principles, complete asset descriptions, executor powers, guardian appointments for minors, and explicit revocation of prior instruments.",
           },
           {
             "@type": "HowToStep",
             position: 3,
             name: "Execute Before Two Independent Witnesses",
-            text: "Print the Will on standard A4 paper and sign each page in the physical presence of two independent non-heir adult witnesses holding valid government photo ID.",
+            text: "Print the Will on standard A4 paper and sign each page in the physical presence of two independent non-beneficiary adult witnesses holding valid government photo ID.",
           },
           {
             "@type": "HowToStep",
             position: 4,
             name: "Book e-District West Bengal Appointment",
-            text: "Generate an e-Deed assessment token on wbregistration.gov.in, remit the flat ₹100 filing fee via the GRIPS payment gateway, and select your preferred SRO or ARA office.",
+            text: "Generate an e-Deed assessment token on wbregistration.gov.in, remit the flat ₹100 registration fee via the GRIPS payment gateway, and select your preferred SRO or ARA office.",
           },
           {
             "@type": "HowToStep",
             position: 5,
             name: "Complete Biometrics at SRO or ARA Counter",
-            text: "Attend the filing office with your witnesses for verbal witness signing, photo capture, and electronic thumbprint recording to finalize permanent Book III filing.",
+            text: "Attend the registration office with your witnesses for verbal attestation, photo capture, and electronic thumbprint recording to finalize permanent Book III registration.",
           },
         ],
       },

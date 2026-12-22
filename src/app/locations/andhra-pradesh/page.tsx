@@ -11,7 +11,7 @@ export const metadata: Metadata = {
     absolute: "Will Drafting in Andhra Pradesh: Online Will Making Guide",
   },
   description:
-    "Draft a legally valid Will in Andhra Pradesh. Expert lawyer drafting, AP IGRS registration guidance, and statewide agricultural & urban asset.",
+    "Draft a valid Will in Andhra Pradesh. Expert lawyer drafting, AP IGRS registration guidance, and statewide agricultural & urban asset.",
   keywords: [
     "will drafting in andhra pradesh",
     "will registration ap igrs",
@@ -46,7 +46,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Will Drafting in Andhra Pradesh: Online Will Making Guide",
     description:
-      "Draft a legally valid Will in Andhra Pradesh. Expert lawyer drafting, AP IGRS registration guidance, and statewide agricultural & urban asset.",
+      "Draft a valid Will in Andhra Pradesh. Expert lawyer drafting, AP IGRS registration guidance, and statewide agricultural & urban asset.",
     url: "https://www.willdrafting.in/locations/andhra-pradesh",
     siteName: "WillDrafting.in",
     locale: "en_IN",
@@ -64,7 +64,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Will Drafting in Andhra Pradesh: Online Will Making Guide",
     description:
-      "Draft a legally valid Will in Andhra Pradesh. Expert lawyer drafting, AP IGRS registration guidance, and statewide agricultural & urban asset.",
+      "Draft a valid Will in Andhra Pradesh. Expert lawyer drafting, AP IGRS registration guidance, and statewide agricultural & urban asset.",
     images: ["https://www.willdrafting.in/images/will-drafting-in-andhra-pradesh-og.jpg"],
   },
   robots: {
@@ -79,15 +79,15 @@ export const metadata: Metadata = {
 const AP_FAQS = [
   {
     q: "Is Will registration mandatory in Andhra Pradesh?",
-    a: "No. Under Section 18(e) of the Registration Act, 1908, registering a Will is optional in Andhra Pradesh. A Will written on plain paper and signed before two independent witnesses is legally valid. However, registering your Will at an AP Sub-Registrar Office places it in permanent Book III government custody. This prevents fraudulent challenges and ensures fast mutation with municipal corporations and the Meebhoomi portal.",
+    a: "No. Under Section 18(e) of the Registration Act, 1908, registering a Will is optional in Andhra Pradesh. A Will written on plain paper and signed before two neutral witnesses is valid. Still, registering your Will at an AP Sub-Registrar Office places it in permanent Book III government custody. This prevents fraudulent challenges and ensures fast mutation with municipal corporations and the Meebhoomi portal.",
   },
   {
     q: "Is probate required for a Will in Andhra Pradesh under High Court rules?",
-    a: "No. Under Section 213 read with Section 57 of the Indian Succession Act, 1925, probate is compulsory only within the historical presidency towns of Mumbai, Kolkata, and Chennai. Andhra Pradesh is a non-presidency state. The Andhra Pradesh High Court at Amaravati has consistently affirmed that court probate is non-mandatory for Hindu, Sikh, Jain, and Buddhist Wills to establish title or transfer property.",
+    a: "No. Probate is no longer mandatory anywhere in India. The Repealing and Amending Act, 2025 removed Section 213, the old rule for Mumbai, Kolkata, and Chennai. The Andhra Pradesh High Court at Amaravati has consistently affirmed that court probate is non-mandatory for Hindu, Sikh, Jain, and Buddhist Wills to establish title or transfer property.",
   },
   {
-    q: "What is the official government fee to register a Will in Andhra Pradesh?",
-    a: "Wills are completely exempt from ad-valorem stamp duty across Andhra Pradesh under the Indian Stamp Act as adopted in the state. At AP Sub-Registrar offices, you only pay a nominal statutory registration fee of approximately ₹100 to ₹200 plus minor scanning and document handling charges. There are no percentage-based property market charges.",
+    q: "What is the government fee to register a Will in Andhra Pradesh?",
+    a: "Wills are fully exempt from ad-valorem stamp duty across Andhra Pradesh under the Indian Stamp Act as adopted in the state. At AP Sub-Registrar offices, you only pay a small statutory registration fee of about ₹100 to ₹200 plus minor scanning and document handling charges. There are no percentage-based property market charges.",
   },
   {
     q: "How are agricultural lands transferred and mutated via the Meebhoomi portal in AP?",
@@ -102,20 +102,20 @@ const AP_FAQS = [
     a: "Appointments are scheduled digitally through the Andhra Pradesh Registration & Stamps Department portal (registration.ap.gov.in). You select the district SRO, input testator and witness KYC details, upload the draft Will, generate the CFMS Cyber Treasury payment challan, and download a confirmed appointment slot slip.",
   },
   {
-    q: "Can senior citizens in Andhra Pradesh register a Will from home under Section 31?",
-    a: "Yes. Under Section 31 of the Registration Act, 1908, senior citizens, bedridden individuals, or persons with medical mobility restrictions can request a home visit by the Sub-Registrar. A registered MBBS doctor certifies that the testator is mentally competent but physically unable to travel. The Sub-Registrar visits your home with portable biometric equipment.",
+    q: "Can seniors in Andhra Pradesh register a Will from home under Section 31?",
+    a: "Yes. Under Section 31 of the Registration Act, 1908, seniors, bedridden people, or persons with medical mobility restrictions can request a home visit by the Sub-Registrar. A registered MBBS doctor certifies that the testator is mentally competent but physically unable to travel. The Sub-Registrar visits your home with portable biometric equipment.",
   },
   {
     q: "How does a registered Will simplify municipal property mutation with GVMC, VMC, and GMC?",
-    a: "Municipal bodies like Greater Visakhapatnam Municipal Corporation (GVMC), Vijayawada Municipal Corporation (VMC), and Guntur Municipal Corporation (GMC) require definitive succession evidence for updating property tax registers. A registered Will provides conclusive proof of the deceased testator's bequest, eliminating the need for expensive civil court succession certificates.",
+    a: "Municipal bodies like Greater Visakhapatnam Municipal Corporation (GVMC), Vijayawada Municipal Corporation (VMC), and Guntur Municipal Corporation (GMC) require definitive succession evidence for updating property tax registers. A registered Will provides conclusive proof of the deceased testator's bequest, ending the need for expensive civil court succession certificates.",
   },
   {
     q: "Who can serve as valid attesting witnesses at AP Sub-Registrar offices?",
-    a: "Any two adult individuals of sound mind holding valid Aadhaar cards or government photo IDs can act as witnesses. Under Section 67 of the Indian Succession Act, witnesses must not be beneficiaries receiving any property or bequest under the Will. Family doctors, trusted neighbors, or long-standing family friends are ideal.",
+    a: "Any two adult people of sound mind holding valid Aadhaar cards or government photo IDs can act as witnesses. Under Section 67 of the Indian Succession Act, witnesses must not be beneficiaries receiving any property or bequest under the Will. Family doctors, trusted neighbors, or long-standing family friends are ideal.",
   },
   {
     q: "Can Non-Resident Indians (NRIs) make a Will for properties located across Andhra Pradesh?",
-    a: "Yes. Many Telugu NRIs residing in the USA, UK, UAE, Australia, or Singapore own apartments, commercial sites, or ancestral lands across Andhra Pradesh. NRIs can draft a legally compliant Will online. They can execute it before two witnesses abroad and have it consular-notarized or apostilled, or register it before an AP Sub-Registrar during their visit to India.",
+    a: "Yes. Many Telugu NRIs residing in the USA, UK, UAE, Australia, or Singapore own flats, commercial sites, or ancestral lands across Andhra Pradesh. NRIs can draft a legally compliant Will online. They can execute it before two witnesses abroad and have it consular-notarized or apostilled, or register it before an AP Sub-Registrar during their visit to India.",
   },
 ];
 
@@ -144,7 +144,7 @@ export default function AndhraPradeshLocationPage() {
         url: canonicalUrl,
         name: "Will Drafting in Andhra Pradesh: Online Will Making Guide",
         description:
-          "Draft a legally valid Will in Andhra Pradesh. Expert lawyer drafting, AP IGRS filing guidance, and statewide farm & urban asset.",
+          "Draft a valid Will in Andhra Pradesh. Expert lawyer drafting, AP IGRS filing guidance, and statewide farm & urban asset.",
         isPartOf: {
           "@type": "WebSite",
           "@id": "https://www.willdrafting.in/#website",
@@ -191,7 +191,7 @@ export default function AndhraPradeshLocationPage() {
         "@id": `${canonicalUrl}#legalservice`,
         name: "WillDrafting Andhra Pradesh - Estate Planning & AP IGRS Registration",
         description:
-          "Professional Will drafting, lawyer check, AP IGRS filing guidance, Meebhoomi land record integration, and doorstep signing.",
+          "Expert Will drafting, lawyer check, AP IGRS filing guidance, Meebhoomi land record integration, and doorstep signing.",
         url: canonicalUrl,
         image: imageUrl,
         email: "hello@willdrafting.in",
@@ -219,14 +219,14 @@ export default function AndhraPradeshLocationPage() {
           { "@type": "City", name: "Ongole" },
           { "@type": "City", name: "Chittoor" },
         ],
-        priceRange: "₹1,990 - ₹9,990",
+        priceRange: "₹2,490 - ₹9,990",
         hasOfferCatalog: {
           "@type": "OfferCatalog",
           name: "Andhra Pradesh Will Drafting & Registration Services",
           itemListElement: [
             {
               "@type": "Offer",
-              price: "1990",
+              price: "2490",
               priceCurrency: "INR",
               itemOffered: {
                 "@type": "Service",
@@ -266,7 +266,7 @@ export default function AndhraPradeshLocationPage() {
             "@type": "HowToStep",
             position: 1,
             name: "Compile Asset Inventory and Successors",
-            text: "List your Andhra Pradesh assets including GVMC or VMC apartments, shop units, APCRDA or VMRDA plots, Meebhoomi farm farmlands, and bank investments. Designate heirs and an executor.",
+            text: "List your Andhra Pradesh assets including GVMC or VMC flats, commercial units, APCRDA or VMRDA plots, Meebhoomi farmlands, and bank investments. Designate beneficiaries and an executor.",
           },
           {
             "@type": "HowToStep",
@@ -284,13 +284,13 @@ export default function AndhraPradeshLocationPage() {
             "@type": "HowToStep",
             position: 4,
             name: "Book AP IGRS Online Appointment",
-            text: "Schedule your filing appointment on the AP IGRS portal for your local SRO office and remit the nominal filing fee via CFMS Cyber Treasury challan.",
+            text: "Book your filing appointment on the AP IGRS portal for your local SRO office and remit the small filing fee via CFMS Cyber Treasury challan.",
           },
           {
             "@type": "HowToStep",
             position: 5,
             name: "Complete Biometrics at AP Sub-Registrar Office",
-            text: "Visit the SRO office with both witnesses for verbal witness signing, photo capture, and biometric thumbprinting to complete Book III filing.",
+            text: "Visit the SRO office with both witnesses for verbal attestation, photo capture, and biometric thumbprinting to complete Book III filing.",
           },
         ],
       },

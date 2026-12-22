@@ -2,6 +2,7 @@ import React from "react";
 import type { Metadata } from "next";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
+import ServiceEnquiry from "@/components/ServiceEnquiry";
 import ForeignWillResealingClient from "./ForeignWillResealingClient";
 
 // Screaming Frog SEO Rules: Title strictly 50-60 chars, Meta Description strictly 140-155 chars, 0 em-dashes
@@ -89,7 +90,7 @@ export default function ForeignWillResealingHighCourtPage() {
     },
     {
       q: "Can an NRI sell inherited property in Mumbai or Delhi directly with a US or UK probate?",
-      a: "No. Foreign court probate orders have no direct extra-territorial validity before Indian Sub-Registrars, municipal bodies, or banks. Under Section 213 and Section 228 of the Indian Succession Act, the foreign probate must be officially recognized through ancillary Letters of Administration granted by the competent Indian High Court before title can be transferred or sold.",
+      a: "No. Foreign court probate orders have no direct extra-territorial validity before Indian Sub-Registrars, municipal bodies, or banks. Under Section 228 of the Indian Succession Act, an Indian High Court can grant ancillary Letters of Administration on the foreign probate. Most offices ask for this before title is transferred or sold.",
     },
     {
       q: "Does an NRI executor need to travel to India for Section 228 High Court proceedings?",
@@ -334,6 +335,7 @@ export default function ForeignWillResealingHighCourtPage() {
       />
       <Navbar />
       <ForeignWillResealingClient />
+      <ServiceEnquiry topic="using a foreign Will in India" />
       <Footer />
     </div>
   );

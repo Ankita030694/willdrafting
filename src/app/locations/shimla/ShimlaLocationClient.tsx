@@ -131,25 +131,25 @@ const INITIAL_CHECKLIST = [
   {
     id: "item-3",
     label: "Two Independent Adult Witnesses with Aadhaar",
-    detail: "Must carry original photo IDs and must not be heirs receiving any asset under the Will.",
+    detail: "Must carry original photo IDs and must not be beneficiaries receiving any asset under the Will.",
     checked: true,
   },
   {
     id: "item-4",
-    label: "Doctor Sound Mind Note (MBBS / MD)",
-    detail: "Strongly advised for senior citizens aged 60+. Certifies Will mental soundness and lucidity.",
+    label: "Doctor Mental Fitness Certificate (MBBS / MD)",
+    detail: "Strongly advised for seniors aged 60+. Certifies Will mental soundness and lucidity.",
     checked: false,
   },
   {
     id: "item-5",
     label: "HimBhoomi Jamabandi & Nakal Farad (For Orchards)",
-    detail: "Recent computerized land records with Khasra and Khatauni numbers for apple orchards and farm land.",
+    detail: "Recent digital land records with Khasra and Khatauni numbers for apple orchards and farm land.",
     checked: false,
   },
   {
     id: "item-6",
-    label: "Shimla MC Asset Tax Receipts or HIMUDA Conveyance",
-    detail: "Assessment records for SMC core/green belt assets or HIMUDA allotment letters in New Shimla.",
+    label: "Shimla MC Property Tax Receipts or HIMUDA Conveyance",
+    detail: "Assessment records for SMC core/green belt properties or HIMUDA allotment letters in New Shimla.",
     checked: false,
   },
   {
@@ -248,11 +248,11 @@ export default function ShimlaLocationClient({ faqs }: Props) {
 
               {/* Strictly 1 H1 Tag: Length 58 characters */}
               <h1 className="text-3xl sm:text-4xl md:text-5xl font-extrabold tracking-tight leading-tight text-white drop-shadow-xs">
-                Will Drafting Services in Shimla: Asset Estate Guide
+                Will Drafting Services in Shimla: Property Succession Guide
               </h1>
 
               <p className="text-base sm:text-lg text-slate-200 leading-relaxed font-normal max-w-2xl">
-                Draft a legally sound Will for your Shimla City City Board residences, HIMUDA apartments in New Shimla, and apple orchards in Theog and Kotkhai. Ensure Section 118 HP Tenancy Act compliance, e-Himsugam booking, and doorstep Section 31 signing.
+                Draft a legally sound Will for your Shimla Municipal Corporation homes, HIMUDA apartments in New Shimla, and apple orchards in Theog and Kotkhai. Ensure Section 118 HP Tenancy Act compliance, e-Himsugam booking, and doorstep Section 31 signing.
               </p>
 
               <div className="pt-2 flex flex-col sm:flex-row items-stretch sm:items-center gap-4">
@@ -308,7 +308,7 @@ export default function ShimlaLocationClient({ faqs }: Props) {
               <div className="mt-3 flex items-center justify-between px-2 text-xs text-slate-300">
                 <span className="flex items-center gap-1.5 font-medium text-slate-300">
                   <Sparkles className="w-3.5 h-3.5 text-[#C65378]" />
-                  Shimla Urban &amp; Orchard Estate Blueprint
+                  Shimla Urban &amp; Orchard Succession Blueprint
                 </span>
                 <button
                   onClick={() => setShowHighResModal(true)}
@@ -495,20 +495,20 @@ export default function ShimlaLocationClient({ faqs }: Props) {
                   <div className="p-4 rounded-2xl bg-slate-50/70 border border-slate-100 space-y-1.5">
                     <div className="flex items-center gap-2 font-bold text-sm text-slate-900">
                       <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0" />
-                      <span>A Choice Filing</span>
+                      <span>Optional Filing</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Will filing is a choice under Section 18(e) of the Filing Act, 1908. While an plain Will signed before two witnesses is legally valid, Book III SRO filing provides indisputable public record custody.
+                      Will registration is optional under Section 18(e) of the Registration Act, 1908. While an unregistered Will signed before two witnesses is legally valid, Book III SRO registration provides indisputable public record custody.
                     </p>
                   </div>
 
                   <div className="p-4 rounded-2xl bg-slate-50/70 border border-slate-100 space-y-1.5">
                     <div className="flex items-center gap-2 font-bold text-sm text-slate-900">
                       <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0" />
-                      <span>Probate Non-Needed</span>
+                      <span>Probate Non-Compulsory</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Shimla is a non-presidency town area. Under Section 213 of the Indian Succession Act, court probate is strictly non-needed in Himachal Pradesh, permitting direct title transfer with a filed Will.
+                      Court probate is strictly non-compulsory in Himachal Pradesh, permitting direct title transfer with a registered Will.
                     </p>
                   </div>
 
@@ -525,10 +525,10 @@ export default function ShimlaLocationClient({ faqs }: Props) {
                   <div className="p-4 rounded-2xl bg-slate-50/70 border border-slate-100 space-y-1.5">
                     <div className="flex items-center gap-2 font-bold text-sm text-slate-900">
                       <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0" />
-                      <span>SMC &amp; HimBhoomi Name Change</span>
+                      <span>SMC &amp; HimBhoomi Mutation</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      A filed Will expedites ownership name change with the Shimla City City Board (SMC) for urban assets and streamlines Intiqal Jamabandi entries for rural apple orchards on HimBhoomi.
+                      A registered Will speeds up ownership mutation with the Shimla Municipal Corporation (SMC) for urban properties and streamlines Intiqal Jamabandi entries for rural apple orchards on HimBhoomi.
                     </p>
                   </div>
                 </div>
@@ -546,10 +546,10 @@ export default function ShimlaLocationClient({ faqs }: Props) {
                   1. Will Drafting &amp; Legal Framework in Shimla
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Estate estate and Will Will drafting in Shimla are governed by the <strong>Indian Succession Act, 1925</strong>, the <strong>Filing Act, 1908</strong>, and the <strong>Himachal Pradesh Tenancy and Land Reforms Act, 1972</strong>. Any adult of sound mind can legally bequeath self-acquired home asset, farm apple orchards, shop assets, and financial savings.
+                  Estate succession and Will drafting in Shimla are governed by the <strong>Indian Succession Act, 1925</strong>, the <strong>Registration Act, 1908</strong>, and the <strong>Himachal Pradesh Tenancy and Land Reforms Act, 1972</strong>. Any adult of sound mind can legally bequeath self-acquired home property, farm apple orchards, commercial assets, and financial savings.
                 </p>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Shimla features diverse and specialized asset categories. A family portfolio often comprises colonial heritage apartments in Shimla Urban core areas, modern HIMUDA flats in New Shimla or Kasumpti, and high-value apple orchards across Theog, Kotkhai, Rohru, and Jubbal. Without a carefully formulated Will, surviving successors face extensive procedural friction across city desks, revenue Patwaris, and Tehsildar courts.
+                  Shimla features diverse and expert asset categories. A family portfolio often comprises colonial heritage apartments in Shimla Urban core areas, modern HIMUDA flats in New Shimla or Kasumpti, and high-value apple orchards across Theog, Kotkhai, Rohru, and Jubbal. Without a carefully formulated Will, surviving successors face extensive procedural friction across municipal desks, revenue Patwaris, and Tehsildar courts.
                 </p>
               </div>
 
@@ -570,7 +570,7 @@ export default function ShimlaLocationClient({ faqs }: Props) {
                   </span>
                   <h3 className="font-bold text-sm text-slate-900">Free Consent</h3>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    Signed voluntarily without undue influence, fraudulent inducement, or familial coercion (Section 61).
+                    Signed by choice without undue influence, fraudulent inducement, or familial coercion (Section 61).
                   </p>
                 </div>
 
@@ -588,9 +588,9 @@ export default function ShimlaLocationClient({ faqs }: Props) {
                   <span className="w-8 h-8 rounded-xl bg-rose-50 text-[#C65378] flex items-center justify-center font-bold text-sm">
                     <ShieldCheck className="w-4 h-4" />
                   </span>
-                  <h3 className="font-bold text-sm text-slate-900">Non-Heir</h3>
+                  <h3 className="font-bold text-sm text-slate-900">Non-Beneficiary</h3>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    Witnesses and their spouses must not receive any legacy or asset under the Will (Section 67).
+                    Witnesses and their spouses must not receive any legacy or property under the Will (Section 67).
                   </p>
                 </div>
               </div>
@@ -604,13 +604,13 @@ export default function ShimlaLocationClient({ faqs }: Props) {
                   <span>REGISTRATION STATUS</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  2. Is Will Filing Needed in Shimla?
+                  2. Is Will Registration Mandatory in Shimla?
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Under Section 18(e) of the Filing Act, 1908, the filing of a Will Will is strictly <strong>a choice</strong>. An plain Will signed on standard white paper before two independent witnesses is legally binding and admissible in court proceedings.
+                  Under Section 18(e) of the Registration Act, 1908, the registration of a Will is strictly <strong>optional</strong>. An unregistered Will signed on standard white paper before two independent witnesses is legally binding and admissible in court proceedings.
                 </p>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Still, given the substantial shop value of apple orchards in upper Shimla and prime home apartments along The Mall and New Shimla, senior legal counsel strongly recommend filing. An official Book III filing eliminates suspicions of forged signing and guarantees straightforward ownership transfer across government revenue bodies.
+                  Still, given the large shop value of apple orchards in upper Shimla and prime apartments along The Mall and New Shimla, senior legal counsel strongly recommend filing. An official Book III filing ends suspicions of forged signing and guarantees straightforward ownership transmission across government revenue bodies.
                 </p>
               </div>
 
@@ -619,9 +619,9 @@ export default function ShimlaLocationClient({ faqs }: Props) {
                 <table className="w-full text-left border-collapse text-xs sm:text-sm">
                   <thead>
                     <tr className="bg-slate-100/80 border-b border-slate-200 text-slate-800">
-                      <th className="p-4 font-bold">Estate Parameter</th>
-                      <th className="p-4 font-bold text-rose-900 bg-rose-50/60">Filed Will (Shimla SRO)</th>
-                      <th className="p-4 font-bold text-slate-800 bg-slate-50/60">Plain Will (Plain Paper)</th>
+                      <th className="p-4 font-bold">Succession Parameter</th>
+                      <th className="p-4 font-bold text-rose-900 bg-rose-50/60">Registered Will (Shimla SRO)</th>
+                      <th className="p-4 font-bold text-slate-800 bg-slate-50/60">Unregistered Will (Plain Paper)</th>
                     </tr>
                   </thead>
                   <tbody className="divide-y divide-slate-100 text-slate-700">
@@ -631,23 +631,23 @@ export default function ShimlaLocationClient({ faqs }: Props) {
                       <td className="p-4 bg-slate-50/20">Stored privately; vulnerable to loss, damage, or theft</td>
                     </tr>
                     <tr>
-                      <td className="p-4 font-semibold">Protection from Fight</td>
+                      <td className="p-4 font-semibold">Protection from Challenges</td>
                       <td className="p-4 bg-rose-50/20">Strong legal presumption of genuine signing</td>
                       <td className="p-4 bg-slate-50/20">Prone to allegations of forgery or undue pressure</td>
                     </tr>
                     <tr>
-                      <td className="p-4 font-semibold">Shimla MC Asset Name Change</td>
-                      <td className="p-4 bg-rose-50/20">Expedited name change on presenting filed copy</td>
-                      <td className="p-4 bg-slate-50/20">City offices may request legal heir NOCs</td>
+                      <td className="p-4 font-semibold">Shimla MC Property Mutation</td>
+                      <td className="p-4 bg-rose-50/20">Faster mutation on presenting registered copy</td>
+                      <td className="p-4 bg-slate-50/20">Municipal offices may request legal heir NOCs</td>
                     </tr>
                     <tr>
-                      <td className="p-4 font-semibold">HimBhoomi Orchard Name Change (Intiqal)</td>
+                      <td className="p-4 font-semibold">HimBhoomi Orchard Mutation (Intiqal)</td>
                       <td className="p-4 bg-rose-50/20">Directly recorded by Patwari and sanctioned by Tehsildar</td>
                       <td className="p-4 bg-slate-50/20">Likely to encounter objections during village proclamation</td>
                     </tr>
                     <tr>
                       <td className="p-4 font-semibold">HIMUDA Leasehold / Flat Transfer</td>
-                      <td className="p-4 bg-rose-50/20">Seamless transfer under official HIMUDA guidelines</td>
+                      <td className="p-4 bg-rose-50/20">Smooth transfer under official HIMUDA guidelines</td>
                       <td className="p-4 bg-slate-50/20">Demands court orders or heavy indemnity bonds</td>
                     </tr>
                     <tr>
@@ -671,7 +671,7 @@ export default function ShimlaLocationClient({ faqs }: Props) {
                   3. Section 118 HP Tenancy Act &amp; Probate Rules
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Estate planning in Shimla and wider Himachal Pradesh is uniquely shaped by two essential legal frameworks: the land protection safeguards under <strong>Section 118 of the HP Tenancy and Land Reforms Act, 1972</strong>, and the non-presidency probate exemption confirmed by the High Court of Himachal Pradesh.
+                  Succession planning in Shimla and wider Himachal Pradesh is uniquely shaped by two key legal frameworks: the land protection safeguards under <strong>Section 118 of the HP Tenancy and Land Reforms Act, 1972</strong>, and the rule that probate is optional, long followed by the High Court of Himachal Pradesh.
                 </p>
               </div>
 
@@ -688,7 +688,7 @@ export default function ShimlaLocationClient({ faqs }: Props) {
                   </p>
                   <div className="pt-2 text-xs text-slate-500 flex items-center gap-1.5">
                     <Check className="w-3.5 h-3.5 text-emerald-600" />
-                    <span>Protects family family orchards from unlawful confiscation</span>
+                    <span>Protects ancestral family orchards from unlawful confiscation</span>
                   </div>
                 </div>
 
@@ -697,14 +697,14 @@ export default function ShimlaLocationClient({ faqs }: Props) {
                     High Court of HP Precedent
                   </span>
                   <h3 className="font-bold text-base text-slate-900">
-                    Probate Non-Needed in Himachal Pradesh
+                    Probate Non-Compulsory in Himachal Pradesh
                   </h3>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                    Under Section 213 read with Section 57 of the Indian Succession Act, probate is needed solely for Wills signed within or assets situated within the presidency towns of Mumbai, Kolkata, and Chennai. The High Court of Himachal Pradesh in Shimla has established that court probate is not needed for Hindu, Sikh, Jain, and Buddhist Wills in Himachal, allowing rapid asset name change upon presenting a filed Will.
+                    Probate is no longer mandatory anywhere in India. The Repealing and Amending Act, 2025 removed Section 213, the old rule for Mumbai, Kolkata, and Chennai. The High Court of Himachal Pradesh in Shimla has established that court probate is not compulsory for Hindu, Sikh, Jain, and Buddhist Wills in Himachal, allowing rapid property mutation upon presenting a registered Will.
                   </p>
                   <div className="pt-2 text-xs text-slate-500 flex items-center gap-1.5">
                     <AlertTriangle className="w-3.5 h-3.5 text-[#C65378]" />
-                    <span>Saves years of costly civil court fights and court fees</span>
+                    <span>Saves years of costly civil court cases and court fees</span>
                   </div>
                 </div>
               </div>
@@ -721,7 +721,7 @@ export default function ShimlaLocationClient({ faqs }: Props) {
                   4. Shimla SRO Offices: SRO Directory
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Shimla district operates designated SRO Offices under the Himachal Pradesh Revenue Office. Under Section 32 of the Filing Act, your Will Will can be filed at the SRO office having area over your place of residence or where your land and flats is located.
+                  Shimla district operates designated SRO Offices under the Himachal Pradesh Revenue Department. Under Section 32 of the Registration Act, your Will can be registered at the SRO office having jurisdiction over your place of home or where your immovable property is located.
                 </p>
               </div>
 
@@ -791,7 +791,7 @@ export default function ShimlaLocationClient({ faqs }: Props) {
                       <p className="text-slate-600">{activeHubData.timings}</p>
                     </div>
                     <div className="md:col-span-2 space-y-1">
-                      <span className="font-bold text-slate-900 block">Key Localities in Area:</span>
+                      <span className="font-bold text-slate-900 block">Key Areas in Jurisdiction:</span>
                       <p className="text-slate-600 leading-relaxed">{activeHubData.areas}</p>
                     </div>
                   </div>
@@ -810,7 +810,7 @@ export default function ShimlaLocationClient({ faqs }: Props) {
                   5. Local Areas: Area-Wise Will Drafting in HP
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Estate assets across Shimla and neighboring regional districts encompass colonial heritage residences in Shimla Urban, modern HIMUDA apartments in New Shimla and Kasumpti, plant facilities along the Solan corridor, and lucrative apple orchards throughout Theog, Kotkhai, Rohru, and Jubbal. Our legal lawyers provide customized drafting, appointment scheduling, and SRO accompaniment across all key regions:
+                  Estate assets across Shimla and neighboring regional districts encompass colonial heritage homes in Shimla Urban, modern HIMUDA apartments in New Shimla and Kasumpti, plant facilities along the Solan corridor, and lucrative apple orchards throughout Theog, Kotkhai, Rohru, and Jubbal. Our lawyers provide custom drafting, appointment booking, and SRO support across all key regions:
                 </p>
               </div>
 
@@ -841,7 +841,7 @@ export default function ShimlaLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Specialized <strong>Will drafting services in Shimla Urban</strong> for heritage cottages, multi-storey home assets, and prime shop shops along The Mall. Formulates clear rules compliant with Shimla City City Board core area bylaws, joint family floor allocations, and bank deposits.
+                      Expert <strong>Will drafting services in Shimla Urban</strong> for heritage cottages, multi-storey home properties, and prime commercial shops along The Mall. Formulates clear rules compliant with Shimla Municipal Corporation core area bylaws, joint family floor allocations, and bank deposits.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -850,7 +850,7 @@ export default function ShimlaLocationClient({ faqs }: Props) {
                         <span>SRO Hub: Deputy Commissioner Office, The Mall</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Slot scheduling at DC Office SRO, lawyer physical attendance, and Section 31 doorstep signing for elderly hill residents.
+                        Slot booking at DC Office SRO, lawyer physical attendance, and Section 31 doorstep signing for elderly hill residents.
                       </p>
                     </div>
                   </div>
@@ -895,7 +895,7 @@ export default function ShimlaLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Customized <strong>Will drafting services in New Shimla</strong> and Kasumpti for HIMUDA planned home flats, duplex housing units, and independent villas. Formulates airtight Will clauses making sure straightforward leasehold transfer with HIMUDA and swift SMC asset tax substitution.
+                      Custom <strong>Will drafting services in New Shimla</strong> and Kasumpti for HIMUDA planned flats, duplex housing units, and independent villas. Formulates airtight Will clauses ensuring straightforward leasehold transfer with HIMUDA and swift SMC property tax substitution.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -904,7 +904,7 @@ export default function ShimlaLocationClient({ faqs }: Props) {
                         <span>SRO Hub: Tehsil Complex, Boileauganj</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        HIMUDA allotment compliance, doctor mental soundness papers, and expedited Book III SRO entry.
+                        HIMUDA allotment compliance, doctor mental soundness certificates, and faster Book III SRO entry.
                       </p>
                     </div>
                   </div>
@@ -949,7 +949,7 @@ export default function ShimlaLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Full <strong>Will drafting services in Theog</strong> and Fagu for shop apple orchards, controlled atmosphere (CA) cold stores, and packaging facilities. Resolves split issues among siblings, prevents uneven orchard fragmentation, and verifies complete Section 118 agriculturist alignment.
+                      Full <strong>Will drafting services in Theog</strong> and Fagu for shop apple orchards, controlled atmosphere (CA) cold stores, and packaging facilities. Resolves partition issues among siblings, prevents uneven orchard fragmentation, and verifies complete Section 118 agriculturist alignment.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -958,7 +958,7 @@ export default function ShimlaLocationClient({ faqs }: Props) {
                         <span>SRO Hub: Tehsil Karyalaya, Theog</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        HimBhoomi Khasra mapping, Intiqal name change guidance, and SRO Theog signing coordination.
+                        HimBhoomi Khasra mapping, Intiqal mutation guidance, and SRO Theog signing support.
                       </p>
                     </div>
                   </div>
@@ -1002,7 +1002,7 @@ export default function ShimlaLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Tailored <strong>Will drafting services in Kotkhai and Jubbal</strong> for premium Royal Delicious apple plantations, family estates, and farm river lands. Establishes enforceable life interest clauses for surviving spouses, smooth revenue estate, and clear water-source usage agreements.
+                      Tailored <strong>Will drafting services in Kotkhai and Jubbal</strong> for premium Royal Delicious apple plantations, ancestral estates, and farm river lands. Establishes enforceable life interest clauses for surviving spouses, smooth revenue inheritance, and clear water-source usage agreements.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1011,7 +1011,7 @@ export default function ShimlaLocationClient({ faqs }: Props) {
                         <span>SRO Hub: Tehsil Office Complex, Kotkhai</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Complete revenue record review, biometric scheduling, and certified copy delivery.
+                        Complete revenue record review, biometric booking, and certified copy delivery.
                       </p>
                     </div>
                   </div>
@@ -1055,7 +1055,7 @@ export default function ShimlaLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Expert <strong>Will drafting services in Rohru and Chirgaon</strong> for high-altitude apple plantations, private trout fish farms, and shop buildings. Formulates clear asset bequests that protect family rights against without a Will fights and village revenue contestations.
+                      Expert <strong>Will drafting services in Rohru and Chirgaon</strong> for high-altitude apple plantations, private trout fish farms, and shop buildings. Formulates clear asset bequests that protect family rights against intestacy disputes and village revenue contestations.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1108,7 +1108,7 @@ export default function ShimlaLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Dedicated <strong>Will drafting services in Rampur Bushahr</strong> for multi-generational shop trading families, home buildings, and Satluj basin agro-holdings. Protects self-acquired family businesses and streamlines estate without civil court complications.
+                      Dedicated <strong>Will drafting services in Rampur Bushahr</strong> for multi-generational shop trading families, housing buildings, and Satluj basin agro-holdings. Protects self-acquired family businesses and streamlines inheritance without civil court complications.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1117,7 +1117,7 @@ export default function ShimlaLocationClient({ faqs }: Props) {
                         <span>SRO Hub: Mini Secretariat, Rampur Bushahr</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Doorstep filing for elderly family elders, SRO booking, and lawyer accompaniment.
+                        Doorstep filing for older family elders, SRO booking, and lawyer support.
                       </p>
                     </div>
                   </div>
@@ -1142,7 +1142,7 @@ export default function ShimlaLocationClient({ faqs }: Props) {
                     <div className="flex items-center justify-between gap-2">
                       <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-rose-50 text-[#C65378] border border-rose-100">
                         <Building className="w-3.5 h-3.5" />
-                        Plant &amp; Highway Corridor
+                        Industrial &amp; Highway Corridor
                       </span>
                       <span className="text-[11px] font-semibold text-slate-500 bg-slate-100 px-2.5 py-1 rounded-lg">
                         SRO Solan / Kandaghat
@@ -1161,7 +1161,7 @@ export default function ShimlaLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Full <strong>Will drafting services in Solan and Kandaghat</strong> for plant pharma founders, NH5 shop developments, and private hillside residences. Formulates airtight cross-border estate estate for families with assets across HP and Chandigarh Tricity.
+                      Full <strong>Will drafting services in Solan and Kandaghat</strong> for plant pharma founders, NH5 shop developments, and private hillside homes. Formulates airtight cross-border estate succession for families with properties across HP and Chandigarh Tricity.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1170,7 +1170,7 @@ export default function ShimlaLocationClient({ faqs }: Props) {
                         <span>SRO Hub: District Office Complex, Solan</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Corporate equity estate, MSME asset partitioning, and SRO Solan filing help.
+                        Corporate equity succession, MSME asset partitioning, and SRO Solan filing help.
                       </p>
                     </div>
                   </div>
@@ -1214,7 +1214,7 @@ export default function ShimlaLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Customized <strong>Will drafting services in Mashobra and Kasauli</strong> for luxury holiday cottages, eco-tourism resorts, and private forest-adjacent assets. Handles Cantonment Board lease rules, shop tourism permits, and Section 118 clearance nuances smoothly.
+                      Custom <strong>Will drafting services in Mashobra and Kasauli</strong> for luxury holiday cottages, eco-tourism resorts, and private forest-adjacent properties. Handles Cantonment Board lease rules, shop tourism permits, and Section 118 clearance nuances smoothly.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1223,7 +1223,7 @@ export default function ShimlaLocationClient({ faqs }: Props) {
                         <span>SRO Hub: SRO Shimla Rural &amp; Kasauli Tehsil</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        High-net-worth estate structuring, private vacation home estate, and checked Book III filing.
+                        High-net-worth estate structuring, private vacation home succession, and checked Book III filing.
                       </p>
                     </div>
                   </div>
@@ -1252,10 +1252,10 @@ export default function ShimlaLocationClient({ faqs }: Props) {
                   <span>PROCEDURAL ROADMAP</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  6. Step-by-Step SOP: Drafting to SRO Filing
+                  6. Step-by-Step SOP: Drafting to SRO Registration
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Follow this checked 5-stage legal operating step to formulate, execute, and register your Will before the SRO in Shimla:
+                  Follow this checked 5-stage legal operating process to formulate, execute, and register your Will before the SRO in Shimla:
                 </p>
               </div>
 
@@ -1269,7 +1269,7 @@ export default function ShimlaLocationClient({ faqs }: Props) {
                       Asset Audit
                     </h3>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Compile complete details of SMC assets, HIMUDA flats, HimBhoomi orchard Khasras, bank accounts, and demat assets.
+                      Compile complete details of SMC properties, HIMUDA flats, HimBhoomi orchard Khasras, bank accounts, and demat assets.
                     </p>
                   </div>
                 </div>
@@ -1283,7 +1283,7 @@ export default function ShimlaLocationClient({ faqs }: Props) {
                       Lawyer Drafting
                     </h3>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Draft customized legal clauses addressing Section 118 compliance, revocation of past wills, survivorship, and executor powers.
+                      Draft custom legal clauses addressing Section 118 compliance, revocation of past wills, survivorship, and executor powers.
                     </p>
                   </div>
                 </div>
@@ -1297,7 +1297,7 @@ export default function ShimlaLocationClient({ faqs }: Props) {
                       Valid Signing
                     </h3>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Print on standard A4 paper and sign each page in the physical presence of two independent non-heir adult witnesses.
+                      Print on standard A4 paper and sign each page in the physical presence of two independent non-beneficiary adult witnesses.
                     </p>
                   </div>
                 </div>
@@ -1340,31 +1340,31 @@ export default function ShimlaLocationClient({ faqs }: Props) {
                   <span>DOORSTEP REGISTRATION FOR SENIORS</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  7. Section 31 Doorstep SRO Filing in Shimla
+                  7. Section 31 Doorstep SRO Registration in Shimla
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Navigating Shimla&apos;s steep pedestrian gradients, narrow hill roads, and stairs to government offices presents a real physical obstacle for senior citizens and bedridden people. Under <strong>Section 31 of the Filing Act, 1908</strong>, the SRO possesses legal discretion to attend a private residence to register a Will Will.
+                  Navigating Shimla&apos;s steep pedestrian gradients, narrow hill roads, and stairs to government offices presents a real physical obstacle for senior citizens and bedridden people. Under <strong>Section 31 of the Registration Act, 1908</strong>, the SRO possesses legal discretion to attend a private home to register a Will.
                 </p>
               </div>
 
               <div className="bg-white rounded-3xl border border-slate-200/90 p-6 md:p-8 shadow-xs space-y-4">
                 <h3 className="font-bold text-base text-slate-900">
-                  How Doorstep SRO Filing Operates in Shimla District:
+                  How Doorstep SRO Registration Operates in Shimla District:
                 </h3>
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs sm:text-sm text-slate-700">
                   <div className="flex items-start gap-3 p-4 rounded-2xl bg-slate-50 border border-slate-100">
                     <CheckCircle2 className="w-5 h-5 text-emerald-600 shrink-0 mt-0.5" />
                     <div>
-                      <strong className="text-slate-900 block">Doctor Medical Paper</strong>
-                      <span className="text-slate-600">A filed MBBS or MD doctor certifies that the senior citizen is of sound mind but medically advised against traveling steep hills.</span>
+                      <strong className="text-slate-900 block">Doctor Medical Certificate</strong>
+                      <span className="text-slate-600">A registered MBBS or MD doctor certifies that the senior citizen is of sound mind but medically advised against traveling steep hills.</span>
                     </div>
                   </div>
 
                   <div className="flex items-start gap-3 p-4 rounded-2xl bg-slate-50 border border-slate-100">
                     <CheckCircle2 className="w-5 h-5 text-emerald-600 shrink-0 mt-0.5" />
                     <div>
-                      <strong className="text-slate-900 block">Commission Form</strong>
-                      <span className="text-slate-600">Our legal team drafts and submits the formal Section 31 special commission petition before the local Shimla SRO.</span>
+                      <strong className="text-slate-900 block">Commission Application</strong>
+                      <span className="text-slate-600">Our legal team drafts and submits the formal Section 31 special commission petition before the jurisdictional Shimla SRO.</span>
                     </div>
                   </div>
 
@@ -1443,23 +1443,23 @@ export default function ShimlaLocationClient({ faqs }: Props) {
                   <span>PROPERTY DYNAMICS</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  9. Shimla Asset Types: Orchards, SMC &amp; HIMUDA
+                  9. Shimla Property Types: Orchards, SMC &amp; HIMUDA
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Estate steps in Shimla vary considerably based on the classification of the asset title and local planning office:
+                  Succession processes in Shimla vary far based on the classification of the property title and local planning office:
                 </p>
               </div>
 
               <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
                 <div className="bg-white rounded-3xl border border-slate-200/90 p-6 shadow-xs space-y-3">
                   <span className="px-3 py-1 rounded-full bg-rose-100 text-[#C65378] text-xs font-bold uppercase">
-                    City City Board Assets
+                    Municipal Corporation Properties
                   </span>
                   <h3 className="font-bold text-base text-slate-900">
-                    SMC Core &amp; Green Belt Assets
+                    SMC Core &amp; Green Belt Properties
                   </h3>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                    Under Shimla City City Board rules, assets within designated heritage or green corridors face strict building constraints. A filed Will directs the SMC assessment branch to update asset tax registers without probate delays.
+                    Under Shimla Municipal Corporation rules, properties within designated heritage or green corridors face strict building constraints. A registered Will directs the SMC assessment branch to update property tax registers without probate delays.
                   </p>
                 </div>
 
@@ -1471,7 +1471,7 @@ export default function ShimlaLocationClient({ faqs }: Props) {
                     HimBhoomi Jamabandi &amp; Intiqal
                   </h3>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                    Apple orchards across Theog, Kotkhai, Rohru, and Jubbal demand accurate Khasra/Khatauni citations to avoid boundary ambiguities. The filed Will is submitted to the Halqa Patwari for lawful Intiqal entry under HP Land Revenue rules.
+                    Apple orchards across Theog, Kotkhai, Rohru, and Jubbal demand accurate Khasra/Khatauni citations to avoid boundary ambiguities. The registered Will is submitted to the Halqa Patwari for lawful Intiqal entry under HP Land Revenue rules.
                   </p>
                 </div>
 
@@ -1483,7 +1483,7 @@ export default function ShimlaLocationClient({ faqs }: Props) {
                     New Shimla HIMUDA Schemes
                   </h3>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                    For HIMUDA leasehold or freehold flats in New Shimla and Kasumpti, Will estate enables direct name substitution in housing office records, avoiding expensive estate suits and lengthy office hold-ups.
+                    For HIMUDA leasehold or freehold flats in New Shimla and Kasumpti, testamentary succession enables direct name substitution in housing office records, avoiding expensive succession suits and lengthy office hold-ups.
                   </p>
                 </div>
               </div>
@@ -1497,10 +1497,10 @@ export default function ShimlaLocationClient({ faqs }: Props) {
                   <span>STATUTORY CHARGES</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  10. Official Himachal Pradesh Will Filing Fees
+                  10. Official Himachal Pradesh Will Registration Fees
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Unlike shop sale deeds or gift deeds that attract 5% to 8% stamp duty in Himachal Pradesh, Will Wills are completely exempt from stamp duty. Government filing fees in Shimla are purely nominal:
+                  Unlike shop sale deeds or gift deeds that attract 5% to 8% stamp duty in Himachal Pradesh, Wills are fully exempt from stamp duty. Government filing fees in Shimla are purely nominal:
                 </p>
               </div>
 
@@ -1510,19 +1510,19 @@ export default function ShimlaLocationClient({ faqs }: Props) {
                     <tr className="bg-slate-100/80 border-b border-slate-200 text-slate-800">
                       <th className="p-4 font-bold">Fee Component</th>
                       <th className="p-4 font-bold">Legal Amount</th>
-                      <th className="p-4 font-bold">Remittance Office</th>
+                      <th className="p-4 font-bold">Remittance Authority</th>
                     </tr>
                   </thead>
                   <tbody className="divide-y divide-slate-100 text-slate-700">
                     <tr>
                       <td className="p-4 font-semibold">Himachal Pradesh Stamp Duty on Will</td>
-                      <td className="p-4 text-emerald-700 font-bold">₹0 (Completely Exempt under Indian Stamp Act)</td>
+                      <td className="p-4 text-emerald-700 font-bold">₹0 (Fully Exempt under Indian Stamp Act)</td>
                       <td className="p-4">Government of Himachal Pradesh</td>
                     </tr>
                     <tr>
                       <td className="p-4 font-semibold">SRO Book III Filing Fee</td>
                       <td className="p-4 font-bold text-[#C65378]">₹100 – ₹500 (Flat Nominal Fee)</td>
-                      <td className="p-4">Himachal Revenue Office / Treasury</td>
+                      <td className="p-4">Himachal Revenue Department / Treasury</td>
                     </tr>
                     <tr>
                       <td className="p-4 font-semibold">Computer Scanning &amp; Pasting Charges</td>
@@ -1544,13 +1544,13 @@ export default function ShimlaLocationClient({ faqs }: Props) {
               <div className="space-y-2">
                 <div className="flex items-center gap-2 text-xs font-black uppercase tracking-wider text-[#C65378]">
                   <Award className="w-4 h-4 text-[#C65378]" />
-                  <span>TRANSPARENT PLANS</span>
+                  <span>CLEAR PLANS</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
                   11. Transparent Will Packages &amp; Legal Fees in Shimla
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Choose the legal help package tailored to your family&apos;s estate planning and asset portfolio in Shimla:
+                  Choose the legal help package tailored to your family&apos;s estate planning and property portfolio in Shimla:
                 </p>
               </div>
 
@@ -1565,10 +1565,10 @@ export default function ShimlaLocationClient({ faqs }: Props) {
                       Online Will Drafting
                     </h3>
                     <div className="text-3xl font-black text-slate-900">
-                      ₹1,990
+                      ₹2,490
                     </div>
                     <p className="text-xs text-slate-600">
-                      Ideal for single homeowners with SMC apartments, bank accounts, and demat assets.
+                      Ideal for individual homeowners with SMC apartments, bank accounts, and demat assets.
                     </p>
                     <ul className="space-y-2.5 text-xs text-slate-700 pt-3 border-t border-slate-100">
                       <li className="flex items-center gap-2">
@@ -1604,13 +1604,13 @@ export default function ShimlaLocationClient({ faqs }: Props) {
                       Full
                     </span>
                     <h3 className="font-extrabold text-xl text-slate-900">
-                      Lawyer Talk
+                      Lawyer Consultation
                     </h3>
                     <div className="text-3xl font-black text-slate-900">
                       ₹4,990
                     </div>
                     <p className="text-xs text-slate-600">
-                      Senior estate lawyer review for SMC residences, apple orchards, and Section 118 compliance.
+                      Senior estate lawyer review for SMC homes, apple orchards, and Section 118 compliance.
                     </p>
                     <ul className="space-y-2.5 text-xs text-slate-700 pt-3 border-t border-slate-100">
                       <li className="flex items-center gap-2">
@@ -1646,18 +1646,18 @@ export default function ShimlaLocationClient({ faqs }: Props) {
                       Doorstep SRO
                     </span>
                     <h3 className="font-extrabold text-xl text-slate-900">
-                      Complete SRO Filing
+                      Complete SRO Registration
                     </h3>
                     <div className="text-3xl font-black text-slate-900">
                       ₹9,990
                     </div>
                     <p className="text-xs text-slate-600">
-                      End-to-end filing coordination across any Shimla SRO office or hill home visit.
+                      End-to-end filing support across any Shimla SRO office or hill home visit.
                     </p>
                     <ul className="space-y-2.5 text-xs text-slate-700 pt-3 border-t border-slate-100">
                       <li className="flex items-center gap-2">
                         <Check className="w-4 h-4 text-emerald-600 shrink-0" />
-                        <span>e-Himsugam slot booking coordination</span>
+                        <span>e-Himsugam slot booking support</span>
                       </li>
                       <li className="flex items-center gap-2">
                         <Check className="w-4 h-4 text-emerald-600 shrink-0" />
@@ -1665,7 +1665,7 @@ export default function ShimlaLocationClient({ faqs }: Props) {
                       </li>
                       <li className="flex items-center gap-2">
                         <Check className="w-4 h-4 text-emerald-600 shrink-0" />
-                        <span>Section 31 doorstep visit coordination</span>
+                        <span>Section 31 doorstep visit support</span>
                       </li>
                       <li className="flex items-center gap-2">
                         <Check className="w-4 h-4 text-emerald-600 shrink-0" />
@@ -1688,13 +1688,13 @@ export default function ShimlaLocationClient({ faqs }: Props) {
               <div className="space-y-2">
                 <div className="flex items-center gap-2 text-xs font-black uppercase tracking-wider text-[#C65378]">
                   <HelpCircle className="w-4 h-4 text-[#C65378]" />
-                  <span>FREQUENTLY ASKED QUESTIONS</span>
+                  <span>OFTEN ASKED QUESTIONS</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
                   12. Frequently Asked Questions: Will Drafting Shimla
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Clear, authoritative answers to common legal questions regarding Will drafting and asset filing in Shimla:
+                  Clear, trusted answers to common legal questions about Will drafting and property filing in Shimla:
                 </p>
               </div>
 
@@ -1738,7 +1738,7 @@ export default function ShimlaLocationClient({ faqs }: Props) {
                   13. Legal Citations &amp; Himachal Legal Framework
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Our drafting protocols comply strictly with codified Indian statutes and Himachal Pradesh land filing frameworks:
+                  Our drafting steps comply strictly with codified Indian statutes and Himachal Pradesh land filing frameworks:
                 </p>
               </div>
 
@@ -1748,7 +1748,7 @@ export default function ShimlaLocationClient({ faqs }: Props) {
                     Indian Succession Act 1925
                   </span>
                   <p className="text-xs text-slate-600">
-                    Sections 59, 61, 63, and Section 213 (Non-Presidency Town Probate Exemption in HP).
+                    Sections 59, 61, and 63. Section 213, the old probate rule, was removed in December 2025.
                   </p>
                 </div>
 
@@ -1757,16 +1757,16 @@ export default function ShimlaLocationClient({ faqs }: Props) {
                     HP Tenancy &amp; Land Reforms Act 1972
                   </span>
                   <p className="text-xs text-slate-600">
-                    Section 118 Restrictions &amp; Safe Estate Bequest Protocols for Legal Heirs.
+                    Section 118 Restrictions &amp; Safe Succession Bequest Protocols for Legal Heirs.
                   </p>
                 </div>
 
                 <div className="bg-white rounded-2xl border border-slate-200/80 p-5 space-y-1.5 shadow-xs">
                   <span className="font-bold text-xs text-slate-900 block">
-                    Filing Act 1908
+                    Registration Act 1908
                   </span>
                   <p className="text-xs text-slate-600">
-                    Section 18(e) (A Choice Filing) and Section 31 (Special Commission Home Visit).
+                    Section 18(e) (Optional Filing) and Section 31 (Special Commission Home Visit).
                   </p>
                 </div>
 
@@ -1775,7 +1775,7 @@ export default function ShimlaLocationClient({ faqs }: Props) {
                     HimBhoomi Land Revenue Portal
                   </span>
                   <p className="text-xs text-slate-600">
-                    Himachal Pradesh Land Revenue Act 1954: Online Jamabandi &amp; Intiqal Name Change.
+                    Himachal Pradesh Land Revenue Act 1954: Online Jamabandi &amp; Intiqal Mutation.
                   </p>
                 </div>
               </div>
@@ -1784,10 +1784,10 @@ export default function ShimlaLocationClient({ faqs }: Props) {
             {/* BOTTOM CONVERSION CTA BANNER */}
             <section className="rounded-3xl bg-gradient-to-br from-[#172228] to-[#212F35] text-white p-8 sm:p-12 text-center space-y-5 shadow-xl">
               <h3 className="text-2xl sm:text-3xl md:text-4xl font-extrabold text-white">
-                Protect Your Shimla Assets &amp; Family Legacy
+                Protect Your Shimla Properties &amp; Family Legacy
               </h3>
               <p className="text-sm sm:text-base text-slate-200 max-w-2xl mx-auto leading-relaxed">
-                Do not leave your hard-earned Shimla residences, HIMUDA flats, or apple orchards to office fights. Draft a legally binding Will online today or consult our senior Himachal legal lawyers.
+                Do not leave your hard-earned Shimla homes, HIMUDA flats, or apple orchards to office fights. Draft a legally binding Will online today or consult our senior Himachal lawyers.
               </p>
               <div className="pt-3 flex flex-col sm:flex-row items-center justify-center gap-4">
                 <a
@@ -1801,7 +1801,7 @@ export default function ShimlaLocationClient({ faqs }: Props) {
                   href="/contact"
                   className="w-full sm:w-auto px-6 py-3.5 rounded-full bg-white/10 text-white font-bold text-sm sm:text-base hover:bg-white/20 transition-all border border-white/20"
                 >
-                  Book Lawyer Talk
+                  Book Lawyer Consultation
                 </a>
               </div>
             </section>
@@ -1847,7 +1847,7 @@ export default function ShimlaLocationClient({ faqs }: Props) {
           >
             <div className="flex items-center justify-between pb-3 border-b border-slate-200">
               <span className="font-bold text-sm text-slate-900">
-                Visual Blueprint: Shimla Will Drafting &amp; Asset Estate Framework
+                Visual Blueprint: Shimla Will Drafting &amp; Property Succession Framework
               </span>
               <button
                 onClick={() => setShowHighResModal(false)}
@@ -1866,7 +1866,7 @@ export default function ShimlaLocationClient({ faqs }: Props) {
               />
             </div>
             <div className="pt-3 flex items-center justify-between text-xs text-slate-500">
-              <span>Shimla SRO Filed &amp; Section 118 Compliant</span>
+              <span>Shimla SRO Registered &amp; Section 118 Compliant</span>
               <a
                 href="/start"
                 onClick={(e) => {

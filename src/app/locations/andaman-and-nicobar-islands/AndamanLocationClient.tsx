@@ -134,38 +134,38 @@ const INITIAL_CHECKLIST = [
   },
   {
     id: "item-2",
-    label: "Original Aadhaar Card & PAN of Will maker",
+    label: "Aadhaar Card & PAN of Will maker",
     detail: "Essential for biometric identity validation, electronic thumbprint, and digital photo at the Port Blair or Tehsil SRO counter.",
     checked: true,
   },
   {
     id: "item-3",
-    label: "Two Independent Adult Witnesses with Aadhaar",
-    detail: "Must carry original government photo IDs and must not be heirs receiving any asset or legacy under the Will.",
+    label: "Two Neutral Adult Witnesses with Aadhaar",
+    detail: "Must carry original government photo IDs and must not be beneficiaries receiving any asset or legacy under the Will.",
     checked: true,
   },
   {
     id: "item-4",
-    label: "Doctor Sound Mind Note (MBBS / MD)",
-    detail: "Strongly advised for senior citizens aged 60+. Certifies Will mental capacity, soundness of mind, and lucidity.",
+    label: "Doctor Mental Fitness Certificate (MBBS / MD)",
+    detail: "Strongly advised for seniors aged 60+. Certifies Will mental capacity, soundness of mind, and lucidity.",
     checked: false,
   },
   {
     id: "item-5",
-    label: "PBMC Asset Tax Receipts & Allotment Orders",
-    detail: "Official asset records for home flats or shop shops under Port Blair City Council area.",
+    label: "PBMC Property Tax Receipts & Allotment Orders",
+    detail: "Official property records for flats or commercial shops under Port Blair City Council area.",
     checked: false,
   },
   {
     id: "item-6",
-    label: "Revenue Land Sanad & Occupancy Papers",
+    label: "Revenue Land Sanad & Occupancy Certificates",
     detail: "Certified revenue record under the Andaman and Nicobar Islands Land Revenue and Land Reforms Regulation 1966.",
     checked: false,
   },
   {
     id: "item-7",
     label: "Resort Leases or Bank & Demat Investment Statements",
-    detail: "Copies of tourism lease agreements, SBI or nationalized bank fixed deposits, and investment portfolios.",
+    detail: "Copies of tourism lease agreements, SBI or nationalized bank fixed deposits, and investment holdings.",
     checked: false,
   },
 ];
@@ -262,7 +262,7 @@ export default function AndamanLocationClient({ faqs }: Props) {
               </h1>
 
               <p className="text-base sm:text-lg text-slate-200 leading-relaxed font-normal max-w-2xl">
-                Draft a legally sound Will for your PBMC home assets, revenue grant lands under Regulation 1966, Swaraj Dweep tourism resorts, and family investments. Get expert legal drafting, Port Blair SRO appointment booking, and Section 31 doorstep signing.
+                Draft a sound Will for your PBMC home properties, revenue grant lands under Regulation 1966, Swaraj Dweep tourism resorts, and family investments. Get expert legal drafting, Port Blair SRO slot booking, and Section 31 doorstep signing.
               </p>
 
               <div className="pt-2 flex flex-col sm:flex-row items-stretch sm:items-center gap-4">
@@ -279,7 +279,7 @@ export default function AndamanLocationClient({ faqs }: Props) {
                   className="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-full bg-white/10 text-white font-bold text-sm sm:text-base hover:bg-white/15 transition-all border border-white/20 text-center"
                 >
                   <MapPin className="w-4 h-4 text-rose-300" />
-                  <span>Andaman SRO Directory</span>
+                  <span>Andaman SRO List</span>
                 </a>
               </div>
 
@@ -318,7 +318,7 @@ export default function AndamanLocationClient({ faqs }: Props) {
               <div className="mt-3 flex items-center justify-between px-2 text-xs text-slate-300">
                 <span className="flex items-center gap-1.5 font-medium text-slate-300">
                   <Sparkles className="w-3.5 h-3.5 text-[#C65378]" />
-                  Andaman &amp; Nicobar Estate Blueprint
+                  Andaman &amp; Nicobar Succession Blueprint
                 </span>
                 <button
                   onClick={() => setShowHighResModal(true)}
@@ -363,7 +363,7 @@ export default function AndamanLocationClient({ faqs }: Props) {
             {/* Stat 3 */}
             <div className="bg-white/70 sm:bg-transparent rounded-xl sm:rounded-none p-2.5 sm:p-3 border border-[#172228]/10 sm:border-0 md:border-l md:border-[#172228]/10 shadow-2xs sm:shadow-none flex flex-col items-center justify-center">
               <span className="block text-sm min-[390px]:text-base sm:text-xl lg:text-2xl font-extrabold text-[#172228] tracking-tight leading-tight whitespace-nowrap">
-                A Choice Probate
+                Optional Probate
               </span>
               <span className="text-[9px] min-[390px]:text-[10px] sm:text-xs font-bold uppercase tracking-wider text-[#55636D] mt-1 leading-tight">
                 Calcutta HC Circuit Rule
@@ -505,20 +505,20 @@ export default function AndamanLocationClient({ faqs }: Props) {
                   <div className="p-4 rounded-2xl bg-slate-50/70 border border-slate-100 space-y-1.5">
                     <div className="flex items-center gap-2 font-bold text-sm text-slate-900">
                       <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0" />
-                      <span>A Choice Filing</span>
+                      <span>Optional Registration</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Will filing is a choice under Section 18(e) of the Filing Act, 1908. While an plain Will signed before two witnesses is legally valid, Book III filing at Port Blair SRO provides strong authenticity against asset fights.
+                      Will registration is optional under Section 18(e) of the Registration Act, 1908. While an unregistered Will signed before two witnesses is valid, Book III registration at Port Blair SRO provides strong authenticity against property disputes.
                     </p>
                   </div>
 
                   <div className="p-4 rounded-2xl bg-slate-50/70 border border-slate-100 space-y-1.5">
                     <div className="flex items-center gap-2 font-bold text-sm text-slate-900">
                       <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0" />
-                      <span>Probate Non-Needed</span>
+                      <span>Probate Non-Compulsory</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Andaman and Nicobar Islands lie outside the historical presidency limits of Kolkata. Under Section 213 of the Indian Succession Act, probate is non-needed here, enabling direct title transfer upon presenting a filed Will.
+                      Probate is non-compulsory here, enabling direct title transfer upon presenting a registered Will.
                     </p>
                   </div>
 
@@ -528,17 +528,17 @@ export default function AndamanLocationClient({ faqs }: Props) {
                       <span>Zero Island Stamp Duty</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Wills are completely exempt from ad-valorem stamp duty across the union territory. At Port Blair and Tehsil filing counters, you only pay nominal legal government filing and processing fees.
+                      Wills are fully exempt from ad-valorem stamp duty across the union territory. At Port Blair and Tehsil registration counters, you only pay small legal government registration and processing fees.
                     </p>
                   </div>
 
                   <div className="p-4 rounded-2xl bg-slate-50/70 border border-slate-100 space-y-1.5">
                     <div className="flex items-center gap-2 font-bold text-sm text-slate-900">
                       <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0" />
-                      <span>PBMC &amp; Revenue Regulation Name Change</span>
+                      <span>PBMC &amp; Revenue Regulation Mutation</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      A filed Will expedites asset tax name change with Port Blair City Council (PBMC) and ensures swift record updating under the Andaman Land Revenue and Land Reforms Regulation, 1966.
+                      A registered Will speeds up property tax mutation with Port Blair City Council (PBMC) and ensures swift record updating under the Andaman Land Revenue and Land Reforms Regulation, 1966.
                     </p>
                   </div>
                 </div>
@@ -556,10 +556,10 @@ export default function AndamanLocationClient({ faqs }: Props) {
                   1. Will Drafting &amp; Legal Framework in Andaman &amp; Nicobar
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Estate planning and Will across the Andaman and Nicobar Islands operate under the <strong>Indian Succession Act, 1925</strong>, the <strong>Filing Act, 1908</strong>, and the <strong>Andaman and Nicobar Islands Land Revenue and Land Reforms Regulation, 1966</strong>. Any adult single of sound mind can legally bequeath self-acquired assets, shop leases, and financial assets.
+                  Succession planning and Will across the Andaman and Nicobar Islands operate under the <strong>Indian Succession Act, 1925</strong>, the <strong>Registration Act, 1908</strong>, and the <strong>Andaman and Nicobar Islands Land Revenue and Land Reforms Regulation, 1966</strong>. Any adult individual of sound mind can legally leave self-acquired properties, shop leases, and financial assets.
                 </p>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Estate assets across the archipelago represent diverse legal tenures. Families often hold urban home plots in Port Blair, tourism resort leases in Swaraj Dweep (Havelock), and farm plantations in Middle and North Andaman. Without a clearly drafted Will, surviving heirs must navigate revenue inquiries, city check hurdles, and potential title clouds.
+                  Estate assets across the archipelago represent diverse legal tenures. Families often hold urban housing plots in Port Blair, tourism resort leases in Swaraj Dweep (Havelock), and farm plantations in Middle and North Andaman. Without a clearly drafted Will, surviving heirs must navigate revenue inquiries, city check hurdles, and potential title clouds.
                 </p>
               </div>
 
@@ -580,7 +580,7 @@ export default function AndamanLocationClient({ faqs }: Props) {
                   </span>
                   <h3 className="font-bold text-sm text-slate-900">Free Consent</h3>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    Signed voluntarily without undue influence, fraudulent coercion, or family misrepresentation (Section 61).
+                    Signed by choice without undue influence, fraudulent coercion, or family misrepresentation (Section 61).
                   </p>
                 </div>
 
@@ -590,7 +590,7 @@ export default function AndamanLocationClient({ faqs }: Props) {
                   </span>
                   <h3 className="font-bold text-sm text-slate-900">Two Witnesses</h3>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    Must be signed in the physical presence of at least two independent adult witnesses (Section 63).
+                    Must be signed in front of at least two neutral adult witnesses (Section 63).
                   </p>
                 </div>
 
@@ -598,9 +598,9 @@ export default function AndamanLocationClient({ faqs }: Props) {
                   <span className="w-8 h-8 rounded-xl bg-rose-50 text-[#C65378] flex items-center justify-center font-bold text-sm">
                     <ShieldCheck className="w-4 h-4" />
                   </span>
-                  <h3 className="font-bold text-sm text-slate-900">Non-Heir</h3>
+                  <h3 className="font-bold text-sm text-slate-900">Non-Beneficiary</h3>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    Witnesses and their spouses must not receive any legacy or asset bequest under the Will (Section 67).
+                    Witnesses and their spouses must not receive any legacy or property bequest under the Will (Section 67).
                   </p>
                 </div>
               </div>
@@ -614,13 +614,13 @@ export default function AndamanLocationClient({ faqs }: Props) {
                   <span>REGISTRATION STATUS</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  2. Is Will Filing Needed in Andaman &amp; Nicobar?
+                  2. Is Will Registration Mandatory in Andaman &amp; Nicobar?
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Under Section 18(e) of the Filing Act, 1908, the filing of a Will is strictly <strong>a choice</strong>. An plain Will signed on standard paper before two independent witnesses possesses legal validity and can be produced in judicial proceedings.
+                  Under Section 18(e) of the Registration Act, 1908, the registration of a Will is strictly <strong>optional</strong>. An unregistered Will signed on standard paper before two neutral witnesses possesses legal validity and can be produced in judicial proceedings.
                 </p>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  However, given the rising value of real estate across Port Blair, Swaraj Dweep, and coastal settlements, estate lawyers strongly recommend formal filing. Book III filing at the Port Blair SRO office eliminates suspicion of counterfeit signing and guarantees seamless name change across revenue and city departments.
+                  Still, given the rising value of real estate across Port Blair, Swaraj Dweep, and coastal settlements, estate lawyers strongly recommend formal registration. Book III registration at the Port Blair SRO office ends suspicion of counterfeit signing and guarantees smooth mutation across revenue and city departments.
                 </p>
               </div>
 
@@ -629,9 +629,9 @@ export default function AndamanLocationClient({ faqs }: Props) {
                 <table className="w-full text-left border-collapse text-xs sm:text-sm">
                   <thead>
                     <tr className="bg-slate-100/80 border-b border-slate-200 text-slate-800">
-                      <th className="p-4 font-bold">Estate Parameter</th>
-                      <th className="p-4 font-bold text-rose-900 bg-rose-50/60">Filed Will (Port Blair SRO)</th>
-                      <th className="p-4 font-bold text-slate-800 bg-slate-50/60">Plain Will (Plain Paper)</th>
+                      <th className="p-4 font-bold">Succession Parameter</th>
+                      <th className="p-4 font-bold text-rose-900 bg-rose-50/60">Registered Will (Port Blair SRO)</th>
+                      <th className="p-4 font-bold text-slate-800 bg-slate-50/60">Unregistered Will (Plain Paper)</th>
                     </tr>
                   </thead>
                   <tbody className="divide-y divide-slate-100 text-slate-700">
@@ -646,18 +646,18 @@ export default function AndamanLocationClient({ faqs }: Props) {
                       <td className="p-4 bg-slate-50/20">Vulnerable to allegations of fraud or coercion</td>
                     </tr>
                     <tr>
-                      <td className="p-4 font-semibold">PBMC City Name Change</td>
+                      <td className="p-4 font-semibold">PBMC City Mutation</td>
                       <td className="p-4 bg-rose-50/20">Direct transfer on presenting certified copy</td>
                       <td className="p-4 bg-slate-50/20">PBMC officials often require indemnity bonds or NOCs</td>
                     </tr>
                     <tr>
-                      <td className="p-4 font-semibold">Land Revenue Name Change (1966 Reg)</td>
+                      <td className="p-4 font-semibold">Land Revenue Mutation (1966 Reg)</td>
                       <td className="p-4 bg-rose-50/20">Accepted by Tehsildar for swift record update</td>
                       <td className="p-4 bg-slate-50/20">Frequent objections from other legal heirs during notice</td>
                     </tr>
                     <tr>
                       <td className="p-4 font-semibold">Tourism Resort Lease Transfer</td>
-                      <td className="p-4 bg-rose-50/20">Straightforward approval by Care desks</td>
+                      <td className="p-4 bg-rose-50/20">Straightforward approval by Administration desks</td>
                       <td className="p-4 bg-slate-50/20">Lengthy check and title scrutiny delays</td>
                     </tr>
                     <tr>
@@ -681,27 +681,27 @@ export default function AndamanLocationClient({ faqs }: Props) {
                   3. Andaman Probate Law: Calcutta HC Circuit Bench Rules
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  A common question among asset owners in Port Blair is whether probate from the High Court is needed before heirs can transfer asset. The settled legal answer is <strong>no</strong>.
+                  A common question among property owners in Port Blair is whether probate from the High Court is mandatory before heirs can transfer property. The settled legal answer is <strong>no</strong>.
                 </p>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Under Section 213 read with Section 57(a) and 57(b) of the Indian Succession Act, 1925, probate is needed only for Wills signed within or assets situated within the original civil area of the historical presidency towns of Kolkata, Mumbai, and Chennai. Although the <strong>Calcutta High Court Circuit Bench at Port Blair</strong> exercises appellate and writ area over the Union Territory, the islands are mofussil territory outside the historical presidency limits of Calcutta.
+                  Probate is no longer mandatory anywhere in India. The Repealing and Amending Act, 2025 removed Section 213, the old rule for Mumbai, Kolkata, and Chennai. Although the <strong>Calcutta High Court Circuit Bench at Port Blair</strong> exercises appellate and writ jurisdiction over the
                 </p>
               </div>
 
               <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                 <div className="bg-white rounded-3xl border border-slate-200/90 p-6 shadow-xs space-y-3">
                   <span className="px-3 py-1 rounded-full bg-emerald-100 text-emerald-800 text-xs font-extrabold uppercase">
-                    Settled Law: Non-Needed
+                    Settled Law: Non-Compulsory
                   </span>
                   <h3 className="font-bold text-base text-slate-900">
                     Circuit Bench Precedents
                   </h3>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                    Judicial rulings confirm that probate is non-needed for Hindu, Buddhist, Sikh, and Jain Wills signed in the Andaman and Nicobar Islands. A filed Will is fully operational for PBMC tax name change, Tehsildar land record updates, and bank account transmissions.
+                    Judicial rulings confirm that probate is non-compulsory for Hindu, Buddhist, Sikh, and Jain Wills signed in the Andaman and Nicobar Islands. A registered Will is fully operational for PBMC tax mutation, Tehsildar land record updates, and bank account transmissions.
                   </p>
                   <div className="pt-2 text-xs text-slate-500 flex items-center gap-1.5">
                     <Check className="w-3.5 h-3.5 text-emerald-600" />
-                    <span>Enables immediate asset transfer without High Court delays</span>
+                    <span>Enables immediate asset transmission without High Court delays</span>
                   </div>
                 </div>
 
@@ -713,7 +713,7 @@ export default function AndamanLocationClient({ faqs }: Props) {
                     When is Probate Filed in District Court?
                   </h3>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                    An executor may voluntarily file for probate or letters of management before the District Judge at Port Blair if contentious co-heirs file split suits or fight sound mind. A probate order serves as a strong judgment <em>in rem</em>.
+                    An executor may by choice file for probate or letters of administration before the District Judge at Port Blair if contentious co-heirs file partition suits or fight sound mind. A probate order serves as a strong judgment <em>in rem</em>.
                   </p>
                   <div className="pt-2 text-xs text-slate-500 flex items-center gap-1.5">
                     <AlertTriangle className="w-3.5 h-3.5 text-[#C65378]" />
@@ -728,13 +728,13 @@ export default function AndamanLocationClient({ faqs }: Props) {
               <div className="space-y-2">
                 <div className="flex items-center gap-2 text-xs font-black uppercase tracking-wider text-[#C65378]">
                   <MapPin className="w-4 h-4 text-[#C65378]" />
-                  <span>SRO JURISDICTION DIRECTORY</span>
+                  <span>SRO JURISDICTION LIST</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  4. Andaman SRO Directory: SRO Offices
+                  4. Andaman SRO List: SRO Offices
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  The Union Territory operates filing offices across South Andaman, North &amp; Middle Andaman, and Nicobar districts. Under Section 32 of the Filing Act, your Will can be filed at the SRO office having area over your permanent residence or where any portion of your land and flats is situated.
+                  The Union Territory operates registration offices across South Andaman, North &amp; Middle Andaman, and Nicobar districts. Under Section 32 of the Registration Act, your Will can be registered at the SRO office having jurisdiction over your permanent residence or where any portion of your immovable property is situated.
                 </p>
               </div>
 
@@ -783,7 +783,7 @@ export default function AndamanLocationClient({ faqs }: Props) {
                   <div className="flex flex-wrap items-center justify-between gap-3 pb-3 border-b border-slate-200">
                     <div>
                       <span className="text-xs font-bold uppercase tracking-wider text-[#C65378] block">
-                        Andaman &amp; Nicobar Filing Area
+                        Andaman &amp; Nicobar Registration Area
                       </span>
                       <h3 className="text-lg font-extrabold text-slate-900">
                         {activeHubData.sro}
@@ -804,14 +804,14 @@ export default function AndamanLocationClient({ faqs }: Props) {
                       <p className="text-slate-600">{activeHubData.timings}</p>
                     </div>
                     <div className="md:col-span-2 space-y-1">
-                      <span className="font-bold text-slate-900 block">Key Localities in Area:</span>
+                      <span className="font-bold text-slate-900 block">Key Areas in Area:</span>
                       <p className="text-slate-600 leading-relaxed">{activeHubData.areas}</p>
                     </div>
                   </div>
 
                   <div className="pt-3 flex flex-wrap gap-4 items-center justify-between border-t border-slate-200/70 text-xs">
                     <span className="text-slate-500">
-                      Office Portal: <strong>andaman.gov.in / Revenue Office</strong>
+                      Office Portal: <strong>andaman.gov.in / Revenue Department</strong>
                     </span>
                     <a
                       href="/contact"
@@ -836,7 +836,7 @@ export default function AndamanLocationClient({ faqs }: Props) {
                   5. Regional Cities: Island-Wise Will Drafting in Andaman
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Estate holdings across the Andaman and Nicobar Islands encompass home bungalows and shop markets in Port Blair, tourism resorts and beachfront homestays in Swaraj Dweep (Havelock) and Shaheed Dweep (Neil Island), farm betel nut plantations in Middle Andaman, and ex-servicemen deal grants in Great Nicobar. Our legal experts deliver tailored drafting and filing coordination across all island territories:
+                  Estate holdings across the Andaman and Nicobar Islands encompass bungalows and shop markets in Port Blair, tourism resorts and beachfront homestays in Swaraj Dweep (Havelock) and Shaheed Dweep (Neil Island), farm betel nut plantations in Middle Andaman, and ex-servicemen settlement grants in Great Nicobar. Our legal experts deliver tailored drafting and registration support across all island territories:
                 </p>
               </div>
 
@@ -867,7 +867,7 @@ export default function AndamanLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Specialized <strong>Will drafting services in Port Blair</strong> and Garacharma for prime home homes, multi-story buildings, and shop establishments in Aberdeen Bazaar. Facilitates Port Blair City Council (PBMC) assessment register substitution and revenue name change under Regulation 1966.
+                      Expert <strong>Will drafting services in Port Blair</strong> and Garacharma for prime homes, multi-story buildings, and commercial establishments in Aberdeen Bazaar. Facilitates Port Blair City Council (PBMC) assessment register substitution and revenue mutation under Regulation 1966.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -876,13 +876,13 @@ export default function AndamanLocationClient({ faqs }: Props) {
                         <span>SRO Hub: Deputy Commissioner Office, Port Blair</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Slot scheduling at Port Blair SRO, lawyer physical attendance, and Section 31 doorstep signing for senior citizens.
+                        Slot booking at Port Blair SRO, lawyer physical attendance, and Section 31 doorstep signing for seniors.
                       </p>
                     </div>
                   </div>
 
                   <div className="pt-4 mt-4 border-t border-slate-100 flex items-center justify-between">
-                    <span className="text-xs font-bold text-slate-500">₹0 Stamp Duty · Nominal Govt Fee</span>
+                    <span className="text-xs font-bold text-slate-500">₹0 Stamp Duty · Small Govt Fee</span>
                     <Link
                       href="/start"
                       onClick={handleStartDraft}
@@ -920,7 +920,7 @@ export default function AndamanLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Customized <strong>Will drafting services in Swaraj Dweep</strong> and Shaheed Dweep (Neil Island) for eco-resorts, homestay assets, scuba dive centers, and shop leases. Formulates clear business partnership estate and tourism licensing compliance.
+                      Custom <strong>Will drafting services in Swaraj Dweep</strong> and Shaheed Dweep (Neil Island) for eco-resorts, homestay properties, scuba dive centers, and shop leases. Formulates clear business partnership succession and tourism licensing compliance.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -929,7 +929,7 @@ export default function AndamanLocationClient({ faqs }: Props) {
                         <span>SRO Hub: Sub-Tehsil Office, Govind Nagar</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Hospitality lease transfer structuring, shop asset mapping, and expedited registry signing.
+                        Hospitality lease transfer structuring, shop asset mapping, and faster registry signing.
                       </p>
                     </div>
                   </div>
@@ -973,7 +973,7 @@ export default function AndamanLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Full <strong>Will drafting services in Diglipur</strong> for farm farmland, coconut and paddy holdings, and shop fishing ventures. Ensures strict adherence to Section 21 of the Land Revenue Regulation 1966 to preserve family farm allotments.
+                      Full <strong>Will drafting services in Diglipur</strong> for farmland, coconut and paddy holdings, and shop fishing ventures. Ensures strict adherence to Section 21 of the Land Revenue Regulation 1966 to preserve ancestral farm allotments.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -982,7 +982,7 @@ export default function AndamanLocationClient({ faqs }: Props) {
                         <span>SRO Hub: Tehsil Office Complex, Subhash Gram</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Farmland occupancy transfer, Tehsildar record guidance, and Tehsil SRO Book III filing.
+                        Farmland occupancy transfer, Tehsildar record guidance, and Tehsil SRO Book III registration.
                       </p>
                     </div>
                   </div>
@@ -1026,7 +1026,7 @@ export default function AndamanLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Tailored <strong>Will drafting services in Mayabunder</strong> for government quarter colonies, family timber and transport enterprises, and coastal holdings. Eliminates risks of title clouds and estate fights, facilitating smooth revenue record name change.
+                      Tailored <strong>Will drafting services in Mayabunder</strong> for government quarter colonies, family timber and transport enterprises, and coastal holdings. Ends risks of title clouds and inheritance disputes, facilitating smooth revenue record mutation.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1035,7 +1035,7 @@ export default function AndamanLocationClient({ faqs }: Props) {
                         <span>SRO Hub: Deputy Commissioner Office, Mayabunder</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Complete papers review, biometric scheduling, and certified copy delivery.
+                        Complete papers review, biometric booking, and certified copy delivery.
                       </p>
                     </div>
                   </div>
@@ -1079,7 +1079,7 @@ export default function AndamanLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Specialized <strong>Will drafting services in Rangat</strong> and Baratang for areca nut plantations, spices orchards, and transport fleets along Andaman Trunk Road (NH-4). Protects settler grant land rights and establishes clear executor powers.
+                      Expert <strong>Will drafting services in Rangat</strong> and Baratang for areca nut plantations, spices orchards, and transport fleets along Andaman Trunk Road (NH-4). Protects settler grant land rights and establishes clear executor powers.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1088,7 +1088,7 @@ export default function AndamanLocationClient({ faqs }: Props) {
                         <span>SRO Hub: Tehsil Office Complex, Rangat</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Plantation land estate, rural revenue compliance, and Book III filing.
+                        Plantation land succession, rural revenue compliance, and Book III registration.
                       </p>
                     </div>
                   </div>
@@ -1141,7 +1141,7 @@ export default function AndamanLocationClient({ faqs }: Props) {
                         <span>SRO Hub: Tehsil Office Complex, Ferrargunj</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Doorstep filing for senior residents, Tehsil SRO booking, and lawyer accompaniment.
+                        Doorstep registration for senior residents, Tehsil SRO booking, and lawyer support.
                       </p>
                     </div>
                   </div>
@@ -1185,7 +1185,7 @@ export default function AndamanLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Compliant <strong>Will drafting services in Car Nicobar</strong> for government personnel cash assets, bank balances, and permissible non-tribal asset bequests strictly conforming with the Andaman and Nicobar Protection of Aboriginal Tribes Regulation 1956.
+                      Compliant <strong>Will drafting services in Car Nicobar</strong> for government personnel movable assets, bank balances, and permissible non-tribal property bequests strictly conforming with the Andaman and Nicobar Protection of Aboriginal Tribes Regulation 1956.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1194,13 +1194,13 @@ export default function AndamanLocationClient({ faqs }: Props) {
                         <span>SRO Hub: Deputy Commissioner Office, Car Nicobar</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Tribal regulation compliance, cash asset bequeathal, and DC office filing.
+                        Tribal regulation compliance, movable asset bequeathal, and DC office registration.
                       </p>
                     </div>
                   </div>
 
                   <div className="pt-4 mt-4 border-t border-slate-100 flex items-center justify-between">
-                    <span className="text-xs font-bold text-slate-500">Cash &amp; Permissible Assets</span>
+                    <span className="text-xs font-bold text-slate-500">Movable &amp; Permissible Assets</span>
                     <Link
                       href="/start"
                       onClick={handleStartDraft}
@@ -1238,7 +1238,7 @@ export default function AndamanLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Dedicated <strong>Will drafting services in Campbell Bay</strong> for ex-servicemen deal allotments, shop supply ventures, and home houses in Great Nicobar. Secures clear family estate ahead of upcoming transshipment infrastructure growth.
+                      Dedicated <strong>Will drafting services in Campbell Bay</strong> for ex-servicemen settlement allotments, shop supply ventures, and houses in Great Nicobar. Secures clear family inheritance ahead of upcoming transshipment infrastructure growth.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1247,7 +1247,7 @@ export default function AndamanLocationClient({ faqs }: Props) {
                         <span>SRO Hub: Assistant Commissioner Office, Campbell Bay</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Ex-servicemen grant transfer, long-term lease estate, and AC office registry.
+                        Ex-servicemen grant transfer, long-term lease succession, and AC office registry.
                       </p>
                     </div>
                   </div>
@@ -1276,10 +1276,10 @@ export default function AndamanLocationClient({ faqs }: Props) {
                   <span>PROCEDURAL ROADMAP</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  6. Step-by-Step SOP: Drafting to Filing in Andaman
+                  6. Step-by-Step SOP: Drafting to Registration in Andaman
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Follow this checked 5-stage legal operating step to draft, execute, and register your Will before the SRO in Andaman and Nicobar Islands:
+                  Follow this checked 5-stage legal operating process to draft, execute, and register your Will before the SRO in Andaman and Nicobar Islands:
                 </p>
               </div>
 
@@ -1307,7 +1307,7 @@ export default function AndamanLocationClient({ faqs }: Props) {
                       Lawyer Drafting
                     </h3>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Draft customized legal clauses covering revocation of past wills, survivorship, executor powers, and minor guardianships.
+                      Draft custom legal clauses covering revocation of past wills, survivorship, executor powers, and minor guardianships.
                     </p>
                   </div>
                 </div>
@@ -1321,7 +1321,7 @@ export default function AndamanLocationClient({ faqs }: Props) {
                       Valid Signing
                     </h3>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Print on standard A4 paper and sign each page in the physical presence of two independent non-heir adult witnesses.
+                      Print on standard A4 paper and sign each page in front of two neutral non-beneficiary adult witnesses.
                     </p>
                   </div>
                 </div>
@@ -1335,7 +1335,7 @@ export default function AndamanLocationClient({ faqs }: Props) {
                       SRO Slot Booking
                     </h3>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Coordinate your appointment at the Port Blair SRO office or your local Tehsil filing counter.
+                      Coordinate your appointment at the Port Blair SRO office or your local Tehsil registration counter.
                     </p>
                   </div>
                 </div>
@@ -1349,7 +1349,7 @@ export default function AndamanLocationClient({ faqs }: Props) {
                       SRO Biometrics
                     </h3>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Visit the SRO office with witnesses for verbal witness signing, photo capture, and biometric thumbprinting for Book III entry.
+                      Visit the SRO office with witnesses for verbal attestation, photo capture, and biometric thumbprinting for Book III entry.
                     </p>
                   </div>
                 </div>
@@ -1364,30 +1364,30 @@ export default function AndamanLocationClient({ faqs }: Props) {
                   <span>DOORSTEP REGISTRATION FOR SENIORS</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  7. Section 31 Doorstep SRO Filing in the Islands
+                  7. Section 31 Doorstep SRO Registration in the Islands
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  For elderly, infirm, or bedridden citizens residing in Port Blair, Garacharma, Dollygunj, or outer island settlements, traveling to the SRO office can be physically taxing. Under <strong>Section 31 of the Filing Act, 1908</strong>, the SRO is legally empowered to attend a private home or hospital room to complete filing.
+                  For older, infirm, or bedridden citizens residing in Port Blair, Garacharma, Dollygunj, or outer island settlements, traveling to the SRO office can be physically taxing. Under <strong>Section 31 of the Registration Act, 1908</strong>, the SRO is legally empowered to attend a private home or hospital room to complete registration.
                 </p>
               </div>
 
               <div className="bg-white rounded-3xl border border-slate-200/90 p-6 md:p-8 shadow-xs space-y-4">
                 <h3 className="font-bold text-base text-slate-900">
-                  How Doorstep SRO Filing Operates in Andaman:
+                  How Doorstep SRO Registration Operates in Andaman:
                 </h3>
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs sm:text-sm text-slate-700">
                   <div className="flex items-start gap-3 p-4 rounded-2xl bg-slate-50 border border-slate-100">
                     <CheckCircle2 className="w-5 h-5 text-emerald-600 shrink-0 mt-0.5" />
                     <div>
-                      <strong className="text-slate-900 block">Doctor Medical Paper</strong>
-                      <span className="text-slate-600">A filed MBBS doctor certifies that the senior citizen possesses sound mind but is medically advised against travel.</span>
+                      <strong className="text-slate-900 block">Doctor Medical Certificate</strong>
+                      <span className="text-slate-600">A registered MBBS doctor certifies that the senior citizen possesses sound mind but is medically advised against travel.</span>
                     </div>
                   </div>
 
                   <div className="flex items-start gap-3 p-4 rounded-2xl bg-slate-50 border border-slate-100">
                     <CheckCircle2 className="w-5 h-5 text-emerald-600 shrink-0 mt-0.5" />
                     <div>
-                      <strong className="text-slate-900 block">Commission Form</strong>
+                      <strong className="text-slate-900 block">Commission Application</strong>
                       <span className="text-slate-600">Our legal team prepares and submits the formal Section 31 special commission petition before the local Port Blair SRO.</span>
                     </div>
                   </div>
@@ -1396,7 +1396,7 @@ export default function AndamanLocationClient({ faqs }: Props) {
                     <CheckCircle2 className="w-5 h-5 text-emerald-600 shrink-0 mt-0.5" />
                     <div>
                       <strong className="text-slate-900 block">Official Commission Fee</strong>
-                      <span className="text-slate-600">A nominal government commission fee is remitted to the management treasury to schedule the official officer home visit.</span>
+                      <span className="text-slate-600">A small government commission fee is remitted to the administration treasury to schedule the official officer home visit.</span>
                     </div>
                   </div>
 
@@ -1404,7 +1404,7 @@ export default function AndamanLocationClient({ faqs }: Props) {
                     <CheckCircle2 className="w-5 h-5 text-emerald-600 shrink-0 mt-0.5" />
                     <div>
                       <strong className="text-slate-900 block">Biometric Check at Home</strong>
-                      <span className="text-slate-600">The SRO attends your residence with portable biometric thumb scanners to capture checked identity records.</span>
+                      <span className="text-slate-600">The SRO attends your home with portable biometric thumb scanners to capture checked identity records.</span>
                     </div>
                   </div>
                 </div>
@@ -1467,10 +1467,10 @@ export default function AndamanLocationClient({ faqs }: Props) {
                   <span>PROPERTY DYNAMICS</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  9. Andaman Asset Types: PBMC Plots, Farms &amp; Resorts
+                  9. Andaman Property Types: PBMC Plots, Farms &amp; Resorts
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Estate steps across Andaman and Nicobar Islands differ significantly depending on the nature of the asset title and land office:
+                  Succession processes across Andaman and Nicobar Islands differ greatly depending on the nature of the property title and land office:
                 </p>
               </div>
 
@@ -1483,7 +1483,7 @@ export default function AndamanLocationClient({ faqs }: Props) {
                     PBMC Home Houses &amp; Plots
                   </h3>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                    For urban freehold plots and apartments in Port Blair, the filed Will enables direct name change on the Port Blair City Council (PBMC) assessment register, eliminating the need for expensive civil court estate papers.
+                    For urban freehold plots and flats in Port Blair, the registered Will enables direct mutation on the Port Blair City Council (PBMC) assessment register, ending the need for expensive civil court succession certificates.
                   </p>
                 </div>
 
@@ -1495,7 +1495,7 @@ export default function AndamanLocationClient({ faqs }: Props) {
                     Regulation 1966 Farm Grants
                   </h3>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                    Farm land and areca nut plantations in Middle and North Andaman require careful Will drafting to comply with the Land Revenue Regulation 1966, making sure prompt name change in Tehsildar records without family fight.
+                    Farm land and areca nut plantations in Middle and North Andaman require careful Will drafting to comply with the Land Revenue Regulation 1966, ensuring prompt mutation in Tehsildar records without family fight.
                   </p>
                 </div>
 
@@ -1521,10 +1521,10 @@ export default function AndamanLocationClient({ faqs }: Props) {
                   <span>STATUTORY CHARGES</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  10. Official Filing Fees &amp; Stamp Duty in Andaman
+                  10. Official Registration Fees &amp; Stamp Duty in Andaman
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Unlike shop asset sale deeds that attract significant stamp duty, Will Wills are completely exempt from stamp duty across Andaman and Nicobar Islands. Legal filing charges remain purely nominal:
+                  Unlike commercial property sale deeds that attract major stamp duty, Wills are fully exempt from stamp duty across Andaman and Nicobar Islands. Legal registration charges remain purely small:
                 </p>
               </div>
 
@@ -1534,18 +1534,18 @@ export default function AndamanLocationClient({ faqs }: Props) {
                     <tr className="bg-slate-100/80 border-b border-slate-200 text-slate-800">
                       <th className="p-4 font-bold">Fee Component</th>
                       <th className="p-4 font-bold">Legal Amount</th>
-                      <th className="p-4 font-bold">Remittance Office</th>
+                      <th className="p-4 font-bold">Remittance Authority</th>
                     </tr>
                   </thead>
                   <tbody className="divide-y divide-slate-100 text-slate-700">
                     <tr>
                       <td className="p-4 font-semibold">Andaman Stamp Duty on Will</td>
-                      <td className="p-4 text-emerald-700 font-bold">₹0 (Completely Exempt)</td>
-                      <td className="p-4">Andaman &amp; Nicobar Care</td>
+                      <td className="p-4 text-emerald-700 font-bold">₹0 (Fully Exempt)</td>
+                      <td className="p-4">Andaman &amp; Nicobar Administration</td>
                     </tr>
                     <tr>
-                      <td className="p-4 font-semibold">SRO Book III Filing Fee</td>
-                      <td className="p-4 font-bold text-[#C65378]">Nominal Legal Fee</td>
+                      <td className="p-4 font-semibold">SRO Book III Registration Fee</td>
+                      <td className="p-4 font-bold text-[#C65378]">Small Legal Fee</td>
                       <td className="p-4">SRO office Port Blair / Tehsil</td>
                     </tr>
                     <tr>
@@ -1568,7 +1568,7 @@ export default function AndamanLocationClient({ faqs }: Props) {
               <div className="space-y-2">
                 <div className="flex items-center gap-2 text-xs font-black uppercase tracking-wider text-[#C65378]">
                   <Award className="w-4 h-4 text-[#C65378]" />
-                  <span>TRANSPARENT PLANS</span>
+                  <span>CLEAR PLANS</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
                   11. Transparent Will Packages &amp; Legal Fees in Andaman
@@ -1589,10 +1589,10 @@ export default function AndamanLocationClient({ faqs }: Props) {
                       Online Will Drafting
                     </h3>
                     <div className="text-3xl font-black text-slate-900">
-                      ₹1,990
+                      ₹2,490
                     </div>
                     <p className="text-xs text-slate-600">
-                      Ideal for single homeowners with PBMC home houses, bank deposits, and mutual funds.
+                      Ideal for individual homeowners with PBMC houses, bank deposits, and mutual funds.
                     </p>
                     <ul className="space-y-2.5 text-xs text-slate-700 pt-3 border-t border-slate-100">
                       <li className="flex items-center gap-2">
@@ -1628,18 +1628,18 @@ export default function AndamanLocationClient({ faqs }: Props) {
                       Full
                     </span>
                     <h3 className="font-extrabold text-xl text-slate-900">
-                      Lawyer Talk
+                      Lawyer Consultation
                     </h3>
                     <div className="text-3xl font-black text-slate-900">
                       ₹4,990
                     </div>
                     <p className="text-xs text-slate-600">
-                      Senior estate lawyer talk for PBMC assets, Swaraj Dweep resorts, and multi-heir assets.
+                      Senior estate lawyer consultation for PBMC properties, Swaraj Dweep resorts, and multi-heir assets.
                     </p>
                     <ul className="space-y-2.5 text-xs text-slate-700 pt-3 border-t border-slate-100">
                       <li className="flex items-center gap-2">
                         <Check className="w-4 h-4 text-emerald-600 shrink-0" />
-                        <span>Everything in Standard</span>
+                        <span>All of it in Standard</span>
                       </li>
                       <li className="flex items-center gap-2">
                         <Check className="w-4 h-4 text-emerald-600 shrink-0" />
@@ -1670,18 +1670,18 @@ export default function AndamanLocationClient({ faqs }: Props) {
                       Doorstep SRO
                     </span>
                     <h3 className="font-extrabold text-xl text-slate-900">
-                      Complete SRO Filing
+                      Complete SRO Registration
                     </h3>
                     <div className="text-3xl font-black text-slate-900">
                       ₹9,990
                     </div>
                     <p className="text-xs text-slate-600">
-                      End-to-end filing coordination across Port Blair SRO office or home visit.
+                      End-to-end registration support across Port Blair SRO office or home visit.
                     </p>
                     <ul className="space-y-2.5 text-xs text-slate-700 pt-3 border-t border-slate-100">
                       <li className="flex items-center gap-2">
                         <Check className="w-4 h-4 text-emerald-600 shrink-0" />
-                        <span>SRO appointment scheduling</span>
+                        <span>SRO slot booking</span>
                       </li>
                       <li className="flex items-center gap-2">
                         <Check className="w-4 h-4 text-emerald-600 shrink-0" />
@@ -1689,7 +1689,7 @@ export default function AndamanLocationClient({ faqs }: Props) {
                       </li>
                       <li className="flex items-center gap-2">
                         <Check className="w-4 h-4 text-emerald-600 shrink-0" />
-                        <span>Section 31 doorstep visit coordination</span>
+                        <span>Section 31 doorstep visit support</span>
                       </li>
                       <li className="flex items-center gap-2">
                         <Check className="w-4 h-4 text-emerald-600 shrink-0" />
@@ -1712,13 +1712,13 @@ export default function AndamanLocationClient({ faqs }: Props) {
               <div className="space-y-2">
                 <div className="flex items-center gap-2 text-xs font-black uppercase tracking-wider text-[#C65378]">
                   <HelpCircle className="w-4 h-4 text-[#C65378]" />
-                  <span>FREQUENTLY ASKED QUESTIONS</span>
+                  <span>OFTEN ASKED QUESTIONS</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
                   12. Frequently Asked Questions: Andaman Will Drafting
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Clear, authoritative answers to common legal questions regarding Will drafting and asset filing in Andaman and Nicobar Islands:
+                  Clear, trusted answers to common legal questions about Will drafting and property registration in Andaman and Nicobar Islands:
                 </p>
               </div>
 
@@ -1762,7 +1762,7 @@ export default function AndamanLocationClient({ faqs }: Props) {
                   13. Legal Citations &amp; Andaman Legal Framework
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Our drafting protocols comply strictly with codified Indian statutes and Andaman management guidelines:
+                  Our drafting steps comply strictly with codified Indian statutes and Andaman administration guidelines:
                 </p>
               </div>
 
@@ -1772,16 +1772,16 @@ export default function AndamanLocationClient({ faqs }: Props) {
                     Indian Succession Act 1925
                   </span>
                   <p className="text-xs text-slate-600">
-                    Sections 59, 61, 63, and Section 213 (Presidency Town Probate Limitation).
+                    Sections 59, 61, and 63. Section 213, the old probate rule, was removed in December 2025.
                   </p>
                 </div>
 
                 <div className="bg-white rounded-2xl border border-slate-200/80 p-5 space-y-1.5 shadow-xs">
                   <span className="font-bold text-xs text-slate-900 block">
-                    Filing Act 1908
+                    Registration Act 1908
                   </span>
                   <p className="text-xs text-slate-600">
-                    Section 18(e) (A Choice Filing) and Section 31 (Special Commission Home Visit).
+                    Section 18(e) (Optional Registration) and Section 31 (Special Commission Home Visit).
                   </p>
                 </div>
 
@@ -1790,7 +1790,7 @@ export default function AndamanLocationClient({ faqs }: Props) {
                     Land Revenue Regulation 1966
                   </span>
                   <p className="text-xs text-slate-600">
-                    Andaman &amp; Nicobar Regulation 2 of 1966 governing revenue grants &amp; name change.
+                    Andaman &amp; Nicobar Regulation 2 of 1966 governing revenue grants &amp; mutation.
                   </p>
                 </div>
 
@@ -1808,10 +1808,10 @@ export default function AndamanLocationClient({ faqs }: Props) {
             {/* BOTTOM CONVERSION CTA BANNER */}
             <section className="rounded-3xl bg-gradient-to-br from-[#172228] to-[#212F35] text-white p-8 sm:p-12 text-center space-y-5 shadow-xl">
               <h3 className="text-2xl sm:text-3xl md:text-4xl font-extrabold text-white">
-                Protect Your Island Assets &amp; Family Legacy
+                Protect Your Island Properties &amp; Family Legacy
               </h3>
               <p className="text-sm sm:text-base text-slate-200 max-w-2xl mx-auto leading-relaxed">
-                Do not leave your hard-earned Port Blair homes, businesses, or island holdings to office uncertainty. Draft a legally binding Will online today or consult our senior estate lawyers.
+                Do not leave your hard-earned Port Blair homes, businesses, or island holdings to office uncertainty. Draft a binding Will online today or consult our senior estate lawyers.
               </p>
               <div className="pt-3 flex flex-col sm:flex-row items-center justify-center gap-4">
                 <a
@@ -1825,7 +1825,7 @@ export default function AndamanLocationClient({ faqs }: Props) {
                   href="/contact"
                   className="w-full sm:w-auto px-6 py-3.5 rounded-full bg-white/10 text-white font-bold text-sm sm:text-base hover:bg-white/20 transition-all border border-white/20"
                 >
-                  Book Lawyer Talk
+                  Book Lawyer Consultation
                 </a>
               </div>
             </section>
@@ -1890,7 +1890,7 @@ export default function AndamanLocationClient({ faqs }: Props) {
               />
             </div>
             <div className="pt-3 flex items-center justify-between text-xs text-slate-500">
-              <span>Port Blair SRO Filed &amp; PBMC Name Change Compliant</span>
+              <span>Port Blair SRO Registered &amp; PBMC Mutation Compliant</span>
               <a
                 href="/start"
                 onClick={(e) => {

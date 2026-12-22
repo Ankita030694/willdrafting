@@ -74,12 +74,12 @@ export const metadata: Metadata = {
 
 const LAKSHADWEEP_FAQS = [
   {
-    q: "Is Will filing needed by law in Lakshadweep?",
-    a: "No. Under Section 18(e) of the Act of 1908, filing a Will is your choice in the islands. A Will written on plain white paper and signed by two adult witnesses is valid in law. Still, filing your Will at the SRO in Kavaratti or your local island desk puts it in safe Book III state records. This stops family fights when changing land records before the Tehsildar.",
+    q: "Is Will registration needed by law in Lakshadweep?",
+    a: "No. Under Section 18(e) of the Act of 1908, registering a Will is your choice in the islands. A Will written on plain white paper and attested by two adult witnesses is valid in law. Still, registering your Will at the SRO in Kavaratti or your local island desk puts it in safe Book III state records. This stops family fights when changing land records before the Tehsildar.",
   },
   {
-    q: "Is court probate needed for a Will under Kerala High Court rules?",
-    a: "No. Under Section 213 and Section 57 of the Act of 1925, probate is needed only for Wills made in or for land in Mumbai, Kolkata, and Chennai. Even though the Kerala High Court hears cases for the islands, the islands lie outside those three old towns. Probate is not needed for island residents, so land can pass directly with a valid Will.",
+    q: "Is court probate compulsory for a Will under Kerala High Court rules?",
+    a: "No. Probate is no longer mandatory anywhere in India. The Repealing and Amending Act, 2025 removed Section 213, the old rule for Mumbai, Kolkata, and Chennai. Even though the Kerala High Court hears cases for the islands, the islands lie outside those three old towns. Probate is not needed for island residents, so land can pass directly with a valid Will.",
   },
   {
     q: "What is the gap between Belasha and Velliazha land under island custom?",
@@ -90,11 +90,11 @@ const LAKSHADWEEP_FAQS = [
     a: "No. Under the 1965 Land Revenue and Tenancy Rule, strict laws stop non-natives from buying, holding, or getting farm or home land on the islands without prior written approval from the UT Head. Gifts of island land in a Will must follow these local rules.",
   },
   {
-    q: "How does the 1965 Land Rule affect Will name change?",
-    a: "Under Rule 6 of 1965 and the 1968 Tenancy Rules, coconut groves, cowle grants, and home plots need formal name change before the local Tehsildar. Showing a filed Will along with the death slip gives clear legal proof of your plan. This updates the island Record of Rights fast without civil court cases.",
+    q: "How does the 1965 Land Rule affect Will mutation?",
+    a: "Under Rule 6 of 1965 and the 1968 Tenancy Rules, coconut groves, cowle grants, and housing plots need formal mutation before the local Tehsildar. Showing a registered Will along with the death slip gives clear legal proof of your plan. This updates the island Record of Rights fast without civil court cases.",
   },
   {
-    q: "What is the state fee to file a Will at SRO Kavaratti?",
+    q: "What is the state fee to register a Will at SRO Kavaratti?",
     a: "Wills have zero stamp duty in the islands because they take effect only after life. At the SRO in Kavaratti or island sub-desks, you pay only small filing and scan fees of about ₹100 to ₹300. There is no fee based on land price.",
   },
   {
@@ -103,15 +103,15 @@ const LAKSHADWEEP_FAQS = [
   },
   {
     q: "Can senior citizens or sick residents file a Will from home under Section 31?",
-    a: "Yes. Under Section 31 of the Act of 1908, seniors, sick persons, or those who cannot take a boat between islands can ask for a home visit. With a doctor health note, the SRO officer or island magistrate visits your home on Kavaratti, Agatti, Amini, or Andrott to complete the signing.",
+    a: "Yes. Under Section 31 of the Act of 1908, seniors, sick persons, or those who cannot take a boat between islands can ask for a home visit. With a doctor's health certificate, the SRO officer or island magistrate visits your home on Kavaratti, Agatti, Amini, or Andrott to complete the signing.",
   },
   {
     q: "Who can sign as witnesses for a Will in the islands?",
     a: "Any two adults of sound mind with valid photo ID such as Aadhaar cards or voter IDs can act as witnesses. Under Section 67 of the Act of 1925, a witness must not get any land, boat, or cash under the Will. Respected elders, neighbors, or island doctors are great choices.",
   },
   {
-    q: "How does a filed Will help with Dweep Panchayat tax records?",
-    a: "Under the 1994 Panchayat Rule, local Dweep Panchayats keep village books and house tax rolls. A filed Will gives clear legal proof of who gets the home. This lets the Panchayat clerk update the new owner name on house tax books right away.",
+    q: "How does a registered Will help with Dweep Panchayat tax records?",
+    a: "Under the 1994 Panchayat Rule, local Dweep Panchayats keep village books and house tax rolls. A registered Will gives clear legal proof of who gets the home. This lets the Panchayat clerk update the new owner name on house tax books right away.",
   },
 ];
 
@@ -138,9 +138,9 @@ export default function LakshadweepLocationPage() {
         "@type": "WebPage",
         "@id": `${canonicalUrl}#webpage`,
         url: canonicalUrl,
-        name: "Will Drafting in Lakshadweep: Local Will Guide",
+        name: "Will Drafting in Lakshadweep: Customary Will Guide",
         description:
-          "Draft a valid Will in Lakshadweep. Guidance on Marumakkathayam local asset, island tenancy regulations, and SRO Kavaratti signing.",
+          "Draft a valid Will in Lakshadweep. Guidance on Marumakkathayam customary property, island tenancy regulations, and SRO Kavaratti registration.",
         isPartOf: {
           "@type": "WebSite",
           "@id": "https://www.willdrafting.in/#website",
@@ -152,7 +152,7 @@ export default function LakshadweepLocationPage() {
           url: imageUrl,
           width: 1200,
           height: 630,
-          caption: "Legal Will Drafting and Asset Estate in Lakshadweep Islands",
+          caption: "Legal Will Drafting and Property Succession in Lakshadweep Islands",
         },
         breadcrumb: {
           "@id": `${canonicalUrl}#breadcrumb`,
@@ -185,9 +185,9 @@ export default function LakshadweepLocationPage() {
       {
         "@type": "LegalService",
         "@id": `${canonicalUrl}#legalservice`,
-        name: "WillDrafting Lakshadweep - Local Estate & SRO Kavaratti Registration",
+        name: "WillDrafting Lakshadweep - Customary Succession & SRO Kavaratti Registration",
         description:
-          "Professional Will drafting, Kerala High Court lawyer talk, Marumakkathayam local asset check, and SRO Kavaratti.",
+          "Professional Will drafting, Kerala High Court lawyer consultation, Marumakkathayam customary property check, and SRO Kavaratti.",
         url: canonicalUrl,
         image: imageUrl,
         email: "hello@willdrafting.in",
@@ -209,14 +209,14 @@ export default function LakshadweepLocationPage() {
           { "@type": "City", name: "Chetlat" },
           { "@type": "City", name: "Bitra" },
         ],
-        priceRange: "₹1,990 - ₹9,990",
+        priceRange: "₹2,490 - ₹9,990",
         hasOfferCatalog: {
           "@type": "OfferCatalog",
           name: "Lakshadweep Will Drafting & Registration Services",
           itemListElement: [
             {
               "@type": "Offer",
-              price: "1990",
+              price: "2490",
               priceCurrency: "INR",
               itemOffered: {
                 "@type": "Service",
@@ -229,7 +229,7 @@ export default function LakshadweepLocationPage() {
               priceCurrency: "INR",
               itemOffered: {
                 "@type": "Service",
-                name: "Senior Lawyer Talk & Marumakkathayam Local Review",
+                name: "Senior Lawyer Consultation & Marumakkathayam Customary Review",
               },
             },
             {
@@ -256,25 +256,25 @@ export default function LakshadweepLocationPage() {
             "@type": "HowToStep",
             position: 1,
             name: "Distinguish Belasha from Velliazha Assets",
-            text: "List your self-acquired Belasha assets, bank savings, and fishing vessels separately from tarawad family Velliazha holdings. Designate heirs and an executor.",
+            text: "List your self-acquired Belasha properties, bank savings, and fishing vessels separately from tarawad ancestral Velliazha holdings. Designate beneficiaries and an executor.",
           },
           {
             "@type": "HowToStep",
             position: 2,
-            name: "Draft Customized Legal and Local Clauses",
-            text: "Draft your Will using checked legal clauses adhering to Section 63 of the Indian Succession Act, island land revenue rules, and local matrilineal rules.",
+            name: "Draft Customized Legal and Customary Clauses",
+            text: "Draft your Will using checked legal clauses adhering to Section 63 of the Indian Succession Act, island land revenue rules, and customary matrilineal rules.",
           },
           {
             "@type": "HowToStep",
             position: 3,
             name: "Execute Before Two Independent Witnesses",
-            text: "Print the paper on standard A4 paper and sign each page in the presence of two adult witnesses who hold no beneficial interest under the Will.",
+            text: "Print the document on standard A4 paper and sign each page in the presence of two adult witnesses who hold no beneficial interest under the Will.",
           },
           {
             "@type": "HowToStep",
             position: 4,
             name: "Submit at SRO Kavaratti or Island Sub-Division",
-            text: "Present the signed Will to the SRO office in Kavaratti or your local island Sub-Divisional registry office, remitting nominal government signing fees.",
+            text: "Present the signed Will to the SRO office in Kavaratti or your local island Sub-Divisional registry office, remitting nominal government registration fees.",
           },
           {
             "@type": "HowToStep",

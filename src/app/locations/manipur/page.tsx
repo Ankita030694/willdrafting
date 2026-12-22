@@ -79,27 +79,27 @@ export const metadata: Metadata = {
 const MANIPUR_FAQS = [
   {
     q: "Is Will registration mandatory in Manipur?",
-    a: "No. Under Section 18(e) of the Registration Act, 1908, registering a Will is optional in Manipur. A Will typed or handwritten on plain paper is legally valid if signed before two independent adult witnesses. However, registering your Will at a Manipur Sub-Registrar Office enters it into permanent Book III government custody. This protects the document against suppression, loss, or fraud, and streamlines mutation of valley Patta land and Imphal residential properties.",
+    a: "No. Under Section 18(e) of the Registration Act, 1908, registering a Will is optional in Manipur. A Will typed or handwritten on plain paper is valid if signed before two independent adult witnesses. Still, registering your Will at a Manipur Sub-Registrar Office enters it into permanent Book III government custody. This protects the document against suppression, loss, or fraud, and streamlines mutation of valley Patta land and Imphal residential properties.",
   },
   {
     q: "Is probate compulsory for a Will in Manipur under High Court rules?",
-    a: "No. Under Section 213 read with Section 57 of the Indian Succession Act, 1925, probate is compulsory only for Wills executed within or covering properties situated in historical presidency towns (Mumbai, Kolkata, Chennai). Manipur lies outside presidency limits. The High Court of Manipur in Imphal has affirmed that probate is strictly non-compulsory for Hindus, Buddhists, Jains, Sikhs, and Christians in Manipur, permitting direct title transfer with a registered Will.",
+    a: "No. Probate is no longer mandatory anywhere in India. The Repealing and Amending Act, 2025 removed Section 213, the old rule for Mumbai, Kolkata, and Chennai. The High Court of Manipur in Imphal has affirmed that probate is strictly non-compulsory for Hindus, Buddhists, Jains, Sikhs, and Christians in Manipur, permitting direct title transfer with a registered Will.",
   },
   {
     q: "How does the Manipur Land Revenue and Land Reforms Act (1960) govern Will bequests?",
-    a: "The Manipur Land Revenue and Land Reforms Act, 1960 governs land tenure across the valley districts (Imphal West, Imphal East, Thoubal, Kakching, Bishnupur). A landowner can bequeath their self-acquired or partitioned Patta land (Ingkhol or Lou) through a Will. However, under Section 158 of the Act, agricultural land held by Scheduled Tribes cannot be bequeathed or transferred to non-tribals without prior sanction of the State Government and Deputy Commissioner.",
+    a: "The Manipur Land Revenue and Land Reforms Act, 1960 governs land tenure across the valley districts (Imphal West, Imphal East, Thoubal, Kakching, Bishnupur). A landowner can bequeath their self-acquired or partitioned Patta land (Ingkhol or Lou) through a Will. Still, under Section 158 of the Act, agricultural land held by Scheduled Tribes cannot be bequeathed or transferred to non-tribals without prior sanction of the State Government and Deputy Commissioner.",
   },
   {
     q: "How are customary succession rules in Manipur Hill Districts balanced with a Will?",
     a: "In Manipur's hill districts (Churachandpur, Ukhrul, Senapati, Tamenglong, Chandel), ancestral clan land is governed by customary tribal laws and Village Authorities. While ancestral clan lands often follow hereditary customs, an individual enjoys testamentary freedom under the Indian Succession Act, 1925 to bequeath self-acquired urban properties, town buildings, bank savings, vehicles, and commercial businesses via a written Will.",
   },
   {
-    q: "What is the official government fee to register a Will in Manipur?",
-    a: "Testamentary Wills are exempt from ad-valorem stamp duty across Manipur. At Manipur Sub-Registrar Offices (such as Lamphelpat or Porompat), you pay only nominal statutory registration fees and document scanning fees, generally totaling between ₹200 and ₹500. There are no percentage-based real estate value charges.",
+    q: "What is the government fee to register a Will in Manipur?",
+    a: "Testamentary Wills are exempt from ad-valorem stamp duty across Manipur. At Manipur Sub-Registrar Offices (such as Lamphelpat or Porompat), you pay only small statutory registration fees and document scanning fees, mostly totaling between ₹200 and ₹500. There are no percentage-based real estate value charges.",
   },
   {
-    q: "Can senior citizens in Imphal register a Will from home under Section 31?",
-    a: "Yes. Under Section 31 of the Registration Act, 1908, senior citizens, unwell individuals, or persons with mobility restrictions can request a doorstep visit. An MBBS doctor issues a medical certificate stating the testator is lucid but unable to travel. The Sub-Registrar then visits the residence in Imphal West, Imphal East, or other districts with registration ledgers to complete registration.",
+    q: "Can seniors in Imphal register a Will from home under Section 31?",
+    a: "Yes. Under Section 31 of the Registration Act, 1908, seniors, unwell people, or persons with mobility restrictions can request a doorstep visit. An MBBS doctor issues a medical certificate stating the testator is lucid but unable to travel. The Sub-Registrar then visits the home in Imphal West, Imphal East, or other districts with registration ledgers to complete registration.",
   },
   {
     q: "How does a beneficiary mutate valley land (Jamabandi/Patta) after the testator dies?",
@@ -107,7 +107,7 @@ const MANIPUR_FAQS = [
   },
   {
     q: "Who can serve as valid attesting witnesses at Manipur Sub-Registrar offices?",
-    a: "Any two adult individuals of sound mind holding valid Aadhaar cards, EPIC voter IDs, or government photo identification can act as witnesses. Under Section 67 of the Indian Succession Act, 1925, attesting witnesses must not be beneficiaries receiving any property or legacy under the Will. Family friends, neighbors, or colleagues are recommended.",
+    a: "Any two adult people of sound mind holding valid Aadhaar cards, EPIC voter IDs, or government photo identification can act as witnesses. Under Section 67 of the Indian Succession Act, 1925, attesting witnesses must not be beneficiaries receiving any property or legacy under the Will. Family friends, neighbors, or colleagues are recommended.",
   },
   {
     q: "Can Non-Resident Manipuris (NRMs) make a Will for properties located in Imphal?",
@@ -144,7 +144,7 @@ export default function ManipurLocationPage() {
         url: canonicalUrl,
         name: "Will Drafting in Manipur: Online Will Registration Guide",
         description:
-          "Draft a valid Will in Manipur. Complete guidance on valley land title deeds, hill district customary estate practices, and lawyer review.",
+          "Draft a valid Will in Manipur. Complete guidance on valley land title deeds, hill district customary succession practices, and lawyer review.",
         isPartOf: {
           "@type": "WebSite",
           "@id": "https://www.willdrafting.in/#website",
@@ -191,7 +191,7 @@ export default function ManipurLocationPage() {
         "@id": `${canonicalUrl}#legalservice`,
         name: "WillDrafting Manipur - Estate Planning & SRO Registration",
         description:
-          "Professional Will drafting, lawyer check, SRO filing, and Section 31 doorstep signing support across Imphal West.",
+          "Expert Will drafting, lawyer check, SRO registration, and Section 31 doorstep signing support across Imphal West.",
         url: canonicalUrl,
         image: imageUrl,
         email: "hello@willdrafting.in",
@@ -217,14 +217,14 @@ export default function ManipurLocationPage() {
           { "@type": "City", name: "Chandel" },
           { "@type": "City", name: "Jiribam" },
         ],
-        priceRange: "₹1,990 - ₹9,990",
+        priceRange: "₹2,490 - ₹9,990",
         hasOfferCatalog: {
           "@type": "OfferCatalog",
           name: "Manipur Will Drafting & Registration Services",
           itemListElement: [
             {
               "@type": "Offer",
-              price: "1990",
+              price: "2490",
               priceCurrency: "INR",
               itemOffered: {
                 "@type": "Service",
@@ -264,7 +264,7 @@ export default function ManipurLocationPage() {
             "@type": "HowToStep",
             position: 1,
             name: "Compile Asset Inventory and Beneficiaries",
-            text: "List your Manipur assets including valley Patta land (Jamabandi records), Imphal home homesteads, shop holdings, and bank savings. Designate your heirs and an executor.",
+            text: "List your Manipur assets including valley Patta land (Jamabandi records), Imphal homesteads, commercial holdings, and bank savings. Designate your beneficiaries and an executor.",
           },
           {
             "@type": "HowToStep",
@@ -282,13 +282,13 @@ export default function ManipurLocationPage() {
             "@type": "HowToStep",
             position: 4,
             name: "Schedule Sub-Registrar Office Visit",
-            text: "Submit your paper and book an appointment with your local Manipur SRO office (such as Lamphelpat, Porompat, Thoubal, or Churachandpur) and pay nominal legal fees.",
+            text: "Submit your paper and book an appointment with your jurisdictional Manipur SRO office (such as Lamphelpat, Porompat, Thoubal, or Churachandpur) and pay small legal fees.",
           },
           {
             "@type": "HowToStep",
             position: 5,
             name: "Complete Verification & Book III Registration",
-            text: "Visit the SRO with both witnesses for identity check, photograph capture, and thumb impressions to complete official Book III filing.",
+            text: "Visit the SRO with both witnesses for identity check, photo capture, and thumb impressions to complete official Book III registration.",
           },
         ],
       },

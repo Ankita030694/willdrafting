@@ -359,7 +359,7 @@ const COMPARISON_ROWS = [
   {
     feature: "Court Probate Requirement",
     polandLaw: "Polish court confirmation (Stwierdzenie nabycia spadku) needed for Polish estate",
-    indianLaw: "Probate mandatory only in Mumbai, Kolkata, Chennai (Section 57/213)",
+    indianLaw: "Probate is optional across India since December 2025",
     ringFenced: "Parallel settlement in Poland and India without reciprocal roadblocks",
   },
 ];

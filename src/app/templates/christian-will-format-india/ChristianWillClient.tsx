@@ -52,9 +52,9 @@ const TOC_ITEMS = [
   { id: "mary-roy-precedent", label: "4. Mary Roy: Gender Parity Precedent" },
   { id: "christian-will-template", label: "5. Free Christian Will Format Template" },
   { id: "essential-clauses", label: "6. Essential Clauses: Minors & Church Gifts" },
-  { id: "interactive-calculator", label: "7. Will & Witness Eligibility Tool" },
+  { id: "interactive-calculator", label: "7. Testamentary & Witness Eligibility Tool" },
   { id: "succession-comparison-table", label: "8. Christian vs Hindu & Muslim Wills" },
-  { id: "probate-and-registration", label: "9. Probate Rules & SRO Filing" },
+  { id: "probate-and-registration", label: "9. Probate Rules & SRO Registration" },
   { id: "regional-exceptions", label: "10. Regional Nuances: Kerala, Goa & Metro Towns" },
   { id: "step-by-step-sop", label: "11. Step-by-Step SOP: Signing Protocol" },
   { id: "common-drafting-mistakes", label: "12. Common Drafting Mistakes to Avoid" },
@@ -66,39 +66,39 @@ const TOC_ITEMS = [
 const FAQS = [
   {
     q: "Which law governs Wills made by Christians in India?",
-    a: "Wills signed by Indian Christians are governed by Part VI (Will Estate, Sections 57 to 191) of the Indian Succession Act, 1925. Unlike Hindus, Buddhists, Jains, and Sikhs who are exempted from certain sections under Schedule III, Indian Christians are fully bound by Part VI, including Section 67 (witness disqualification) and Section 69 (revocation by marriage).",
+    a: "Wills signed by Indian Christians are governed by Part VI (Testamentary Succession, Sections 57 to 191) of the Indian Succession Act, 1925. Unlike Hindus, Buddhists, Jains, and Sikhs who are exempted from certain sections under Schedule III, Indian Christians are fully bound by Part VI, including Section 67 (witness disqualification) and Section 69 (revocation by marriage).",
   },
   {
     q: "What is Section 67 of the Indian Succession Act and why is it critical?",
-    a: "Under Section 67, any bequest, legacy, or gift made to an signing witness, or to the spouse of an signing witness, is strictly void. While the Will itself remains valid, the heir witness or their spouse cannot legally inherit anything under that Will. Because Hindus are exempt from Section 67 but Christians are strictly governed by it, a Christian Will maker must never use a family heir or their spouse as an signing witness.",
+    a: "Under Section 67, any bequest, legacy, or gift made to an attesting witness, or to the spouse of an attesting witness, is strictly void. While the Will itself remains valid, the beneficiary witness or their spouse cannot legally inherit anything under that Will. Because Hindus are exempt from Section 67 but Christians are strictly governed by it, a Christian Will maker must never use a family beneficiary or their spouse as an attesting witness.",
   },
   {
     q: "Does getting married automatically revoke an existing Christian Will?",
-    a: "Yes. Under Section 69 of the Indian Succession Act, 1925, every Will made by a Christian is automatically revoked upon their subsequent marriage. If you wrote a Will before getting married, that paper becomes null and void the moment your marriage is solemnized. If you pass away without making a new Will post-marriage, your entire estate is distributed according to no-Will estate under Part V (Sections 31-49).",
+    a: "Yes. Under Section 69 of the Indian Succession Act, 1925, every Will made by a Christian is automatically revoked upon their subsequent marriage. If you wrote a Will before getting married, that document becomes null and void the moment your marriage is solemnized. If you pass away without making a new Will post-marriage, your entire estate is distributed according to intestate succession under Part V (Sections 31-49).",
   },
   {
     q: "What did the Supreme Court establish in Mary Roy v. State of Kerala?",
-    a: "In the historic 1986 Supreme Court judgment of Mary Roy v. State of Kerala (1986 AIR 1011), the bench struck down the Travancore Christian Estate Act, 1916 and Cochin Christian Estate Act, 1921. The Court held that the Indian Succession Act, 1925 applies uniformly across Kerala, giving Christian daughters equal no-Will estate rights identical to sons, ending decades of gender discrimination.",
+    a: "In the historic 1986 Supreme Court judgment of Mary Roy v. State of Kerala (1986 AIR 1011), the bench struck down the Travancore Christian Succession Act, 1916 and Cochin Christian Succession Act, 1921. The Court held that the Indian Succession Act, 1925 applies uniformly across Kerala, giving Christian daughters equal intestate inheritance rights identical to sons, ending decades of gender discrimination.",
   },
   {
-    q: "Can a Christian in India bequeath 100% of their asset to anyone?",
-    a: "Yes. An adult Indian Christian of sound mind has absolute Will freedom over all self-acquired and inherited asset. Unlike Muslim personal law which limits bequests to one-third, a Christian can bequeath 100% of their asset to any person, trust, or institution. The sole exception is in Goa, where the Portuguese Civil Code disposable quota system applies.",
+    q: "Can a Christian in India bequeath 100% of their property to anyone?",
+    a: "Yes. An adult Indian Christian of sound mind has absolute testamentary freedom over all self-acquired and inherited property. Unlike Muslim personal law which limits bequests to one-third, a Christian can bequeath 100% of their property to any person, trust, or institution. The sole exception is in Goa, where the Portuguese Civil Code disposable quota system applies.",
   },
   {
-    q: "Can an Indian Christian leave asset to a church or charity in a Will?",
+    q: "Can an Indian Christian leave property to a church or charity in a Will?",
     a: "Yes, completely without restrictions. Section 118 of the Indian Succession Act, 1925 originally imposed a 12-month waiting period on bequests to religious or charitable causes. However, in John Vallamattom v. Union of India (2003) 6 SCC 611, the Supreme Court struck down Section 118 as unconstitutional and violative of Article 14. Today, Christians can freely bequeath assets to churches, dioceses, or charities without any waiting period.",
   },
   {
-    q: "Is probate needed for a Christian Will in India?",
-    a: "Following the Indian Succession (Amendment) Act, 2002 (Act 26 of 2002), probate is generally not needed for Christian Wills signed outside the historic Presidency Towns (Mumbai, Kolkata, Chennai). However, in high-value estates or when transferring filed real estate with cooperative housing societies or financial institutions, obtaining probate from a District Court or High Court provides the strongest legal protection against title fights.",
+    q: "Is probate compulsory for a Christian Will in India?",
+    a: "Following the Indian Succession (Amendment) Act, 2002 (Act 26 of 2002), probate is generally not mandatory for Christian Wills signed outside the historic Presidency Towns (Mumbai, Kolkata, Chennai). However, in high-value estates or when transferring registered real estate with cooperative housing societies or financial institutions, obtaining probate from a District Court or High Court provides the strongest legal protection against title disputes.",
   },
   {
-    q: "Does a Christian Will require stamp paper or filing?",
-    a: "No stamp paper is required under Indian law. A Christian Will can be signed on plain white A4 paper with zero stamp duty. Filing under Section 18(e) of the Filing Act, 1908 is voluntary. However, registering before the SRO provides strong evidential proof of signing and mental soundness.",
+    q: "Does a Christian Will require stamp paper or registration?",
+    a: "No stamp paper is required under Indian law. A Christian Will can be signed on plain white A4 paper with zero stamp duty. Registration under Section 18(e) of the Registration Act, 1908 is voluntary. However, registering before the SRO provides strong evidential proof of signing and mental soundness.",
   },
   {
     q: "Who can act as an executor for a Christian Will?",
-    a: "Any adult of sound mind can be appointed as an executor. You may appoint a trusted family member, close friend, lawyer, or chartered accountant. Unlike an signing witness, an executor CAN also be a named heir under Section 68 of the Indian Succession Act, provided they do not sign as an signing witness.",
+    a: "Any adult of sound mind can be appointed as an executor. You may appoint a trusted family member, close friend, lawyer, or chartered accountant. Unlike an attesting witness, an executor CAN also be a named beneficiary under Section 68 of the Indian Succession Act, provided they do not sign as an attesting witness.",
   },
   {
     q: "How does the Goa Civil Code affect Christian Wills in Goa?",
@@ -309,7 +309,7 @@ Each of us hereby affirms that we are competent adults, of sound mind, and that 
           {/* Subtitle Paragraph */}
           <p className="text-sm sm:text-base md:text-lg text-white/90 leading-relaxed max-w-3xl mx-auto mb-8">
             Download a checked, plain paper Christian Will template under Part VI of the Indian
-            Estate Act, 1925. Master the <strong>Section 67 witness disqualification rule</strong>,{" "}
+            Succession Act, 1925. Master the <strong>Section 67 witness disqualification rule</strong>,{" "}
             <strong>Section 69 automatic revocation upon marriage</strong>, and landmark Supreme Court
             precedents including <em>Mary Roy</em> and <em>John Vallamattom</em>.
           </p>
@@ -321,7 +321,7 @@ Each of us hereby affirms that we are competent adults, of sound mind, and that 
               className="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-8 py-3.5 rounded-full bg-[#C65378] hover:bg-[#a33b5c] text-white font-extrabold text-sm sm:text-base shadow-lg transition-transform hover:-translate-y-0.5 cursor-pointer"
             >
               <Sparkles className="w-4 h-4" />
-              <span>Draft Fight-Proof Will</span>
+              <span>Draft Challenge-Proof Will</span>
               <ArrowRight className="w-4 h-4" />
             </button>
             <a
@@ -407,10 +407,10 @@ Each of us hereby affirms that we are competent adults, of sound mind, and that 
             <div className="bg-white rounded-2xl border border-slate-200/90 shadow-xs p-4 text-xs text-slate-600 space-y-2">
               <div className="flex items-center gap-2 font-bold text-[#172228]">
                 <ShieldCheck className="w-4 h-4 text-[#5F7E75]" />
-                <span>Legal Office</span>
+                <span>Legal Authority</span>
               </div>
               <p className="leading-relaxed text-[11px]">
-                Governed under Part VI (Will Estate) and Part V (No-Will Estate) of the
+                Governed under Part VI (Testamentary Succession) and Part V (Intestate Succession) of the
                 Indian Succession Act, 1925, read with Supreme Court landmark rulings in Mary Roy (1986)
                 and John Vallamattom (2003).
               </p>
@@ -431,8 +431,8 @@ Each of us hereby affirms that we are competent adults, of sound mind, and that 
                 <li className="flex items-start gap-2">
                   <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
                   <span>
-                    <strong>100% Will Freedom:</strong> Indian Christians possess absolute
-                    office to bequeath 100% of their self-acquired and absolute assets to any person
+                    <strong>100% Testamentary Freedom:</strong> Indian Christians possess absolute
+                    authority to bequeath 100% of their self-acquired and absolute assets to any person
                     or institution. There are no forced shares or one-third limitations (unlike Muslim
                     personal law).
                   </span>
@@ -440,9 +440,9 @@ Each of us hereby affirms that we are competent adults, of sound mind, and that 
                 <li className="flex items-start gap-2">
                   <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
                   <span>
-                    <strong>Section 67 Witness Void Trap:</strong> Any bequest to an signing witness or
-                    their spouse is 100% void under Section 67. Family heirs must never sign as
-                    signing witnesses on a Christian Will.
+                    <strong>Section 67 Witness Void Trap:</strong> Any bequest to an attesting witness or
+                    their spouse is 100% void under Section 67. Family beneficiaries must never sign as
+                    attesting witnesses on a Christian Will.
                   </span>
                 </li>
                 <li className="flex items-start gap-2">
@@ -456,7 +456,7 @@ Each of us hereby affirms that we are competent adults, of sound mind, and that 
                 <li className="flex items-start gap-2">
                   <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
                   <span>
-                    <strong>Mary Roy Gender Equality:</strong> Christian daughters hold equal estate
+                    <strong>Mary Roy Gender Equality:</strong> Christian daughters hold equal succession
                     rights identical to sons across India, following the Supreme Court&apos;s invalidation
                     of discriminatory Travancore/Cochin enactments.
                   </span>
@@ -475,17 +475,16 @@ Each of us hereby affirms that we are competent adults, of sound mind, and that 
               </h2>
               <div className="space-y-3 text-slate-700 leading-relaxed text-sm md:text-base">
                 <p>
-                  Estate and Will gifts for Indian Christians are governed exclusively
+                  Succession and testamentary gifts for Indian Christians are governed exclusively
                   by the <strong>Indian Succession Act, 1925</strong>. Unlike Hindus, Buddhists, Jains,
                   and Sikhs who are regulated under personal statutes read with modified schedules, Indian
-                  Christians fall squarely under the uniform rules of Part VI (Will
-                  Estate, Sections 57 to 191) and Part V (No-Will Estate, Sections 31 to 49).
+                  Christians fall squarely under the uniform rules of Part VI (Testamentary Succession, Sections 57 to 191) and Part V (Intestate Succession, Sections 31 to 49).
                 </p>
                 <p>
                   Under Section 59 of the Act, every person of sound mind who is not a minor may dispose of
-                  their asset by Will. Indian Christians enjoy unrestricted Will power over all
-                  self-acquired real estate, family shares partitioned into absolute ownership, bank
-                  deposits, mutual funds, and family heirlooms. There is no religious tax, needed
+                  their property by Will. Indian Christians enjoy unrestricted testamentary power over all
+                  self-acquired real estate, ancestral shares partitioned into absolute ownership, bank
+                  deposits, mutual funds, and family heirlooms. There is no religious tax, compulsory
                   community consent, or forced family share under Christian law in India.
                 </p>
                 <p>
@@ -520,7 +519,7 @@ Each of us hereby affirms that we are competent adults, of sound mind, and that 
               <div className="pt-2 px-1 flex flex-wrap items-center justify-between gap-2 text-xs text-slate-600">
                 <span className="flex items-center gap-1.5 font-semibold text-slate-800">
                   <CheckCircle2 className="w-4 h-4 text-emerald-600" />
-                  Checked Legal Asset: Christian Will Template
+                  Checked Legal Asset: Christian Testamentary Template
                 </span>
                 <span className="text-slate-500 text-[11px]">
                   Governed by Indian Succession Act, 1925 ss. 63, 67 &amp; 69
@@ -535,12 +534,12 @@ Each of us hereby affirms that we are competent adults, of sound mind, and that 
                 <span>COMPETITOR BLIND SPOT #1: SECTION 67</span>
               </div>
               <h3 className="text-xl sm:text-2xl md:text-3xl font-extrabold text-slate-900 tracking-tight">
-                2. Section 67 Witness Rule: Disqualification of Heirs
+                2. Section 67 Witness Rule: Disqualification of Beneficiaries
               </h3>
               <div className="space-y-3 text-slate-700 leading-relaxed text-sm md:text-base">
                 <p>
                   The single most dangerous error in Indian Christian Will drafting is allowing a child,
-                  spouse, or relative who receives asset in the Will to sign as an signing witness.
+                  spouse, or relative who receives property in the Will to sign as an attesting witness.
                   Under <strong>Section 67 of the Indian Succession Act, 1925</strong>:
                 </p>
                 <blockquote className="p-4 rounded-xl bg-amber-50 border-l-4 border-amber-500 text-amber-900 text-xs sm:text-sm font-medium italic">
@@ -553,14 +552,14 @@ Each of us hereby affirms that we are competent adults, of sound mind, and that 
                   <strong>Why does this surprise Will makers?</strong> Because under Section 57 read with
                   Schedule III of the Act, Hindus, Buddhists, Jains, and Sikhs are expressly exempted from
                   Section 67. Many online Will templates and generic forms are drafted based on Hindu
-                  rules, where a witness can technically be a heir.
+                  rules, where a witness can technically be a beneficiary.
                 </p>
                 <p>
                   For Indian Christians, Section 67 applies strictly and unconditionally. If a Christian
                   father writes a Will leaving his flat to his daughter, and that daughter (or her husband)
-                  signs as one of the two signing witnesses, <strong>the bequest to the daughter becomes
+                  signs as one of the two attesting witnesses, <strong>the bequest to the daughter becomes
                   completely VOID</strong>. The Will remains valid, but the flat falls into the residuary
-                  estate or no-Will estate, entirely defeating the father&apos;s wishes!
+                  estate or intestate succession, entirely defeating the father&apos;s wishes!
                 </p>
                 <div className="p-4 rounded-xl bg-rose-50 border border-rose-200 text-slate-800 text-xs sm:text-sm space-y-2">
                   <div className="font-extrabold text-[#C65378] flex items-center gap-1.5">
@@ -570,7 +569,7 @@ Each of us hereby affirms that we are competent adults, of sound mind, and that 
                   <p>
                     Always select two completely independent witnesses who have zero financial interest
                     in your estate (such as neighbors, family doctors, chartered accountants, or professional
-                    colleagues). Never let a heir or a heir&apos;s spouse sign as a witness.
+                    colleagues). Never let a beneficiary or a beneficiary&apos;s spouse sign as a witness.
                   </p>
                 </div>
               </div>
@@ -597,20 +596,20 @@ Each of us hereby affirms that we are competent adults, of sound mind, and that 
                 <p>
                   Under Section 69, every Will made by a Christian is <strong>automatically and completely
                   revoked upon marriage</strong>. This legal revocation happens by operation of law,
-                  without requiring any written cancellation, tear, or filing entry.
+                  without requiring any written cancellation, tear, or registration entry.
                 </p>
                 <p>
                   Consider this common scenario: A young Christian professional in Bangalore or Mumbai
                   purchases an apartment at age 26 and executes a registered Will bequeathing it to their
                   parents or siblings. At age 30, they marry. Under Section 69, their earlier Will is{" "}
                   <strong>legally extinguished on the wedding day</strong>. If they tragically pass away
-                  years later without signing a post-marriage Will, the earlier filed Will has zero
+                  years later without signing a post-marriage Will, the earlier registered Will has zero
                   legal standing.
                 </p>
                 <p>
                   In such a situation, the estate does not pass according to the bachelor Will. Instead,
-                  it falls into legal no-Will estate under Sections 31 to 49 of the Act, where
-                  the surviving spouse is legally entitled to one-third or one-half of the entire asset!
+                  it falls into legal intestate succession under Sections 31 to 49 of the Act, where
+                  the surviving spouse is legally entitled to one-third or one-half of the entire property!
                 </p>
               </div>
             </section>
@@ -622,15 +621,15 @@ Each of us hereby affirms that we are competent adults, of sound mind, and that 
                 <span>LANDMARK SUPREME COURT RULING</span>
               </div>
               <h3 className="text-xl sm:text-2xl md:text-3xl font-extrabold text-slate-900 tracking-tight">
-                4. Mary Roy Ruling: Equal Estate for Christian Daughters
+                4. Mary Roy Ruling: Equal Inheritance for Christian Daughters
               </h3>
               <div className="space-y-3 text-slate-700 leading-relaxed text-sm md:text-base">
                 <p>
-                  Prior to 1986, Christian estate in parts of southern India was governed by regional
-                  statutes such as the Travancore Christian Estate Act, 1916 and the Cochin Christian
-                  Estate Act, 1921. Under Section 28 of the Travancore Act, a daughter was entitled
+                  Prior to 1986, Christian succession in parts of southern India was governed by regional
+                  statutes such as the Travancore Christian Succession Act, 1916 and the Cochin Christian
+                  Succession Act, 1921. Under Section 28 of the Travancore Act, a daughter was entitled
                   to only one-third of the share of a son or a mere ₹5,000, whichever was lower, and had
-                  no right to parental asset if stridhan (dowry) was paid.
+                  no right to parental property if stridhan (dowry) was paid.
                 </p>
                 <p>
                   In the landmark case of <strong>Mary Roy &amp; Ors v. State of Kerala &amp; Ors (1986 AIR
@@ -644,11 +643,11 @@ Each of us hereby affirms that we are competent adults, of sound mind, and that 
                   The impact of Mary Roy was monumental:
                 </p>
                 <ul className="list-disc pl-5 space-y-1 text-slate-700">
-                  <li>Christian daughters hold 100% equal estate rights to sons in no-Will estate.</li>
+                  <li>Christian daughters hold 100% equal inheritance rights to sons in intestate succession.</li>
                   <li>A Christian mother/widow holds full absolute rights, not merely a life interest.</li>
                   <li>
-                    Will makers are legally encouraged to draft explicit Wills to ensure assets pass
-                    peacefully without invoking family split suits.
+                    Will makers are legally encouraged to draft explicit Wills to ensure properties pass
+                    peacefully without invoking family partition suits.
                   </li>
                 </ul>
               </div>
@@ -665,7 +664,7 @@ Each of us hereby affirms that we are competent adults, of sound mind, and that 
               </h3>
               <p className="text-slate-700 leading-relaxed text-sm md:text-base">
                 Use the free tabs below to review and copy our lawyer-vetted Christian Will
-                formats, complete with needed Section 67 witness disqualification safeguards and
+                formats, complete with mandatory Section 67 witness disqualification safeguards and
                 Section 69 marriage revocation recitals.
               </p>
 
@@ -726,7 +725,7 @@ Each of us hereby affirms that we are competent adults, of sound mind, and that 
                         : "bg-white text-slate-700 hover:bg-slate-100"
                     }`}
                   >
-                    Witness Signing &amp; Doctor Sign
+                    Attestation &amp; Doctor Sign
                   </button>
                 </div>
 
@@ -804,7 +803,7 @@ Each of us hereby affirms that we are competent adults, of sound mind, and that 
               <div className="space-y-4 text-slate-700 leading-relaxed text-sm md:text-base">
                 <p>
                   A robust Christian Will must contain specific safeguard clauses to prevent future
-                  court fights among legal heirs, parish bodies, or banking institutions:
+                  litigation among legal heirs, parish bodies, or banking institutions:
                 </p>
 
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
@@ -826,12 +825,12 @@ Each of us hereby affirms that we are competent adults, of sound mind, and that 
                   <div className="p-4 rounded-2xl bg-white border border-slate-200/90 shadow-xs space-y-2">
                     <div className="flex items-center gap-2 font-bold text-slate-900 text-sm">
                       <UserCheck className="w-4 h-4 text-[#5F7E75]" />
-                      <span>Appointment of Will Guardian</span>
+                      <span>Appointment of Testamentary Guardian</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
                       Under Section 60 of the Indian Succession Act, Christian parents can appoint a
-                      Will guardian for their minor children. This ensures minor assets and custody
-                      pass directly to trusted guardians without requiring cumbersome child care petitions
+                      testamentary guardian for their minor children. This ensures minor assets and custody
+                      pass directly to trusted guardians without requiring cumbersome guardianship petitions
                       under the Guardians and Wards Act, 1890.
                     </p>
                   </div>
@@ -845,7 +844,7 @@ Each of us hereby affirms that we are competent adults, of sound mind, and that 
                     <p className="text-xs text-slate-600 leading-relaxed">
                       A residuary clause catches all assets acquired after writing the Will, forgotten bank
                       accounts, EPF funds, gratuity, and tax refunds. Without a clear residuary clause,
-                      unlisted assets fall into partial intestacy, triggering court fights among heirs.
+                      unlisted assets fall into partial intestacy, triggering court disputes among heirs.
                     </p>
                   </div>
 
@@ -853,13 +852,13 @@ Each of us hereby affirms that we are competent adults, of sound mind, and that 
                   <div className="p-4 rounded-2xl bg-white border border-slate-200/90 shadow-xs space-y-2">
                     <div className="flex items-center gap-2 font-bold text-slate-900 text-sm">
                       <Gavel className="w-4 h-4 text-[#5F7E75]" />
-                      <span>Executor Powers &amp; Care</span>
+                      <span>Executor Powers &amp; Administration</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Under Section 211, the executor is the legal agent of the deceased for all
+                      Under Section 211, the executor is the legal representative of the deceased for all
                       purposes. An explicit clause granting your executor power to sell securities, collect
-                      rents, pay debts, and represent before tax offices facilitates smooth asset
-                      transfer.
+                      rents, pay debts, and represent before tax authorities facilitates smooth asset
+                      transmission.
                     </p>
                   </div>
                 </div>
@@ -873,7 +872,7 @@ Each of us hereby affirms that we are competent adults, of sound mind, and that 
                 <span>INTERACTIVE DIAGNOSTIC TOOL</span>
               </div>
               <h3 className="text-xl sm:text-2xl md:text-3xl font-extrabold text-slate-900 tracking-tight">
-                7. Christian Will &amp; Witness Eligibility Diagnostic Tool
+                7. Christian Testamentary &amp; Witness Eligibility Diagnostic Tool
               </h3>
               <p className="text-slate-700 leading-relaxed text-sm md:text-base">
                 Check whether your Will complies with Section 67 witness disqualification rules, Section
@@ -925,7 +924,7 @@ Each of us hereby affirms that we are competent adults, of sound mind, and that 
                       className="w-full p-2.5 rounded-xl border border-slate-200 text-xs font-semibold text-slate-800 bg-slate-50 focus:ring-2 focus:ring-[#C65378]/20 focus:outline-none"
                     >
                       <option value="independent">Two Independent Third Parties (Neighbors/Doctors)</option>
-                      <option value="beneficiary_family">Child, Sibling, or Other Heir</option>
+                      <option value="beneficiary_family">Child, Sibling, or Other Beneficiary</option>
                     </select>
                   </div>
                 </div>
@@ -966,7 +965,7 @@ Each of us hereby affirms that we are competent adults, of sound mind, and that 
                   {/* Property Location */}
                   <div className="space-y-1.5">
                     <label className="text-xs font-bold text-slate-800 uppercase tracking-wider">
-                      Primary Asset Location
+                      Primary Property Location
                     </label>
                     <select
                       value={propertyLocation}
@@ -1048,8 +1047,8 @@ Each of us hereby affirms that we are competent adults, of sound mind, and that 
 
                     {isSection67Violated && (
                       <div className="p-3 rounded-xl bg-rose-50 border border-rose-200 text-rose-900">
-                        <strong>Section 67 Heir Disqualification:</strong> You have selected an heir
-                        or their spouse as an signing witness. Under Section 67 of the Indian Succession Act,
+                        <strong>Section 67 Beneficiary Disqualification:</strong> You have selected an heir
+                        or their spouse as an attesting witness. Under Section 67 of the Indian Succession Act,
                         any bequest to that person is void by law. Swap the witness for an independent neighbor
                         or doctor right away.
                       </div>
@@ -1057,7 +1056,7 @@ Each of us hereby affirms that we are competent adults, of sound mind, and that 
 
                     {isGoaReservedShareApplicable && (
                       <div className="p-3 rounded-xl bg-amber-50 border border-amber-200 text-amber-900">
-                        <strong>Goa Portuguese Civil Code Note:</strong> Because asset is located in Goa,
+                        <strong>Goa Portuguese Civil Code Note:</strong> Because property is located in Goa,
                         the communion of assets applies. You can only bequeath your 50% disposable quota
                         (quota disponível); the remainder belongs to your spouse or forced heirs.
                       </div>
@@ -1065,9 +1064,9 @@ Each of us hereby affirms that we are competent adults, of sound mind, and that 
 
                     {isPresidencyProbateRecommended && (
                       <div className="p-3 rounded-xl bg-blue-50 border border-blue-200 text-blue-900">
-                        <strong>Presidency Town Probate Recommendation:</strong> For land assets in
-                        Mumbai, Kolkata, or Chennai, High Court probate steps or letters of
-                        care provide the strongest proof of unencumbered title.
+                        <strong>Presidency Town Probate Recommendation:</strong> For immovable properties in
+                        Mumbai, Kolkata, or Chennai, High Court probate processes or letters of
+                        administration provide the strongest proof of unencumbered title.
                       </div>
                     )}
 
@@ -1075,14 +1074,14 @@ Each of us hereby affirms that we are competent adults, of sound mind, and that 
                       <div className="p-3 rounded-xl bg-emerald-50 border border-emerald-200 text-emerald-900">
                         <strong>Church Bequest Fully Protected:</strong> Under the Supreme Court decision in{" "}
                         <em>John Vallamattom (2003)</em>, your church or charitable bequest is 100% legal
-                        without requiring a 12-month waiting period or filing.
+                        without requiring a 12-month waiting period or registration.
                       </div>
                     )}
 
                     {!isSection67Violated && !isSection69Revoked && (
                       <div className="p-3 rounded-xl bg-emerald-50 border border-emerald-200 text-emerald-900">
                         Your proposed signing framework complies with Sections 63, 67, and 69 of the Indian
-                        Estate Act, 1925. Two independent witnesses and post-marriage signing will ensure
+                        Succession Act, 1925. Two independent witnesses and post-marriage signing will ensure
                         unshakeable legal standing.
                       </div>
                     )}
@@ -1145,16 +1144,16 @@ Each of us hereby affirms that we are competent adults, of sound mind, and that 
                           Indian Succession Act s. 57 &amp; Hindu Succession Act s. 30
                         </td>
                         <td className="p-3.5 md:p-4 text-slate-700">
-                          Muslim Personal Law (Shariat) Form Act, 1937
+                          Muslim Personal Law (Shariat) Application Act, 1937
                         </td>
                       </tr>
                       <tr className="hover:bg-slate-50/80">
-                        <td className="p-3.5 md:p-4 font-bold text-slate-900">Will Freedom</td>
+                        <td className="p-3.5 md:p-4 font-bold text-slate-900">Testamentary Freedom</td>
                         <td className="p-3.5 md:p-4 text-emerald-700 font-bold">
                           100% of entire estate freely bequeathable
                         </td>
                         <td className="p-3.5 md:p-4 text-emerald-700 font-bold">
-                          100% of self-acquired &amp; joint share
+                          100% of self-acquired &amp; coparcenary share
                         </td>
                         <td className="p-3.5 md:p-4 text-amber-700 font-bold">
                           Strictly capped at 1/3rd of net estate (Al-Thuluth)
@@ -1199,7 +1198,7 @@ Each of us hereby affirms that we are competent adults, of sound mind, and that 
                       <tr className="hover:bg-slate-50/80">
                         <td className="p-3.5 md:p-4 font-bold text-slate-900">Daughters&apos; Rights</td>
                         <td className="p-3.5 md:p-4 font-bold text-slate-900">
-                          100% equal no-Will rights (Mary Roy 1986 SC)
+                          100% equal intestate rights (Mary Roy 1986 SC)
                         </td>
                         <td className="p-3.5 md:p-4 font-bold text-slate-900">
                           Equal coparcener rights (Vineeta Sharma 2020 SC)
@@ -1221,7 +1220,7 @@ Each of us hereby affirms that we are competent adults, of sound mind, and that 
                 <span>COURT PROCEDURES &amp; REGISTRATION</span>
               </div>
               <h3 className="text-xl sm:text-2xl md:text-3xl font-extrabold text-slate-900 tracking-tight">
-                9. Probate Rules: Section 213, High Courts &amp; Filing
+                9. Probate Rules for Christian Wills &amp; Registration
               </h3>
               <div className="space-y-4 text-slate-700 leading-relaxed text-sm md:text-base">
                 <p>
@@ -1230,18 +1229,17 @@ Each of us hereby affirms that we are competent adults, of sound mind, and that 
                 </p>
                 <div className="space-y-3">
                   <h3 className="text-base font-bold text-slate-900">
-                    The 2002 Amendment to Section 213 of the Indian Succession Act
+                    How the Probate Rule Changed in 2002 and 2025
                   </h3>
                   <p>
-                    Originally, Section 213(1) of the Indian Succession Act made it needed for Christians
-                    across India to obtain probate or letters of care before asserting any right as
+                    Originally, Section 213(1) of the Indian Succession Act made it mandatory for Christians
+                    across India to obtain probate or letters of administration before asserting any right as
                     an executor or legatee in court. This imposed heavy court fee burdens on ordinary families.
                   </p>
                   <p>
                     By the <strong>Indian Succession (Amendment) Act, 2002 (Act 26 of 2002)</strong>,
                     Parliament amended Section 213(2), bringing parity between Indian Christians and Hindus.
-                    Today, <strong>probate is not universally needed for Christian Wills</strong> signed
-                    outside the historical Presidency Towns of Mumbai, Kolkata, and Chennai.
+                    The <strong>Repealing and Amending Act, 2025</strong> then removed Section 213 in full. Today, <strong>probate is not compulsory for any Christian Will</strong> in India.
                   </p>
                 </div>
 
@@ -1252,20 +1250,20 @@ Each of us hereby affirms that we are competent adults, of sound mind, and that 
                       <span>When is Probate Recommended?</span>
                     </div>
                     <ul className="text-xs text-slate-600 space-y-1.5 list-disc pl-4">
-                      <li>Land assets situated in Mumbai, Kolkata, or Chennai metro regions.</li>
-                      <li>High-value shop real estate where buyer title insurance requires court sanction.</li>
-                      <li>Cooperative housing societies that insist on court orders before transfer.</li>
-                      <li>When hostile legal heirs threaten to file split suits alleging coercion.</li>
+                      <li>A death before 20 December 2025 with land in Mumbai, Kolkata, or Chennai.</li>
+                      <li>High-value commercial real estate where buyer title insurance requires court sanction.</li>
+                      <li>Cooperative housing societies that insist on court orders before transmission.</li>
+                      <li>When hostile legal heirs threaten to file partition suits alleging coercion.</li>
                     </ul>
                   </div>
 
                   <div className="p-4 rounded-2xl bg-white border border-slate-200/90 shadow-xs space-y-2">
                     <div className="font-bold text-slate-900 text-sm flex items-center gap-1.5">
                       <Landmark className="w-4 h-4 text-[#5F7E75]" />
-                      <span>Voluntary SRO Filing</span>
+                      <span>Voluntary SRO Registration</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Filing under Section 18(e) of the Filing Act, 1908 is voluntary. However,
+                      Registration under Section 18(e) of the Registration Act, 1908 is voluntary. However,
                       registering your Will before the SRO creates an unshakeable official record.
                       The SRO captures photographs, biometric thumbprints, and verifies identity,
                       neutralizing allegations that the Will maker was an imposter.
@@ -1297,11 +1295,11 @@ Each of us hereby affirms that we are competent adults, of sound mind, and that 
                 <span>REGIONAL LEGAL JURISDICTIONS</span>
               </div>
               <h3 className="text-xl sm:text-2xl md:text-3xl font-extrabold text-slate-900 tracking-tight">
-                10. Regional Estate Nuances: Kerala, Goa &amp; Presidency Towns
+                10. Regional Succession Nuances: Kerala, Goa &amp; Presidency Towns
               </h3>
               <div className="space-y-4 text-slate-700 leading-relaxed text-sm md:text-base">
                 <p>
-                  Indian Christian estate involves distinct regional variations across key states:
+                  Indian Christian succession involves distinct regional variations across key states:
                 </p>
 
                 <div className="space-y-3">
@@ -1311,8 +1309,8 @@ Each of us hereby affirms that we are competent adults, of sound mind, and that 
                     </h3>
                     <p className="text-xs text-slate-600 leading-relaxed">
                       Following the Supreme Court&apos;s invalidation of the Travancore and Cochin Christian
-                      Estate Acts in <em>Mary Roy (1986)</em>, Christian estate in Kerala follows
-                      Part V (No-Will) and Part VI (Will) of the Indian Succession Act, 1925.
+                      Succession Acts in <em>Mary Roy (1986)</em>, Christian succession in Kerala follows
+                      Part V (Intestate) and Part VI (Testamentary) of the Indian Succession Act, 1925.
                       Sons and daughters hold 100% equal rights. Bequests to local churches, dioceses, or
                       retreat centers take full effect without diocesan sanction or state impediment.
                     </p>
@@ -1323,11 +1321,11 @@ Each of us hereby affirms that we are competent adults, of sound mind, and that 
                       Goa: Portuguese Civil Code of 1867 &amp; Disposable Quota
                     </h3>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      In the State of Goa, the Indian Succession Act does not apply to Christians. Estate
+                      In the State of Goa, the Indian Succession Act does not apply to Christians. Succession
                       is governed by the Portuguese Civil Code of 1867 under the uniform civil code framework.
-                      Unless a prenuptial pact provides otherwise, marriage operates under the communion
+                      Unless a prenuptial agreement provides otherwise, marriage operates under the communion
                       of assets (<em>comunhão de bens</em>), where each spouse owns an undivided 50% share in
-                      all assets. A Goan Christian can only dispose of their <strong>disposable quota
+                      all properties. A Goan Christian can only dispose of their <strong>disposable quota
                       (quota disponível)</strong>, while the &ldquo;legitime&rdquo; is legally reserved for
                       children (forced heirs).
                     </p>
@@ -1338,11 +1336,11 @@ Each of us hereby affirms that we are competent adults, of sound mind, and that 
                       Presidency Towns (Mumbai, Kolkata, Chennai)
                     </h3>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Under Section 57(a) and historical Letters Patent, land assets situated within
-                      the original civil areas of the Bombay High Court, Calcutta High Court, and
-                      Madras High Court often follow established Will traditions where banks, housing
-                      societies, and city corporations strongly request probate or letters of
-                      care with the Will annexed.
+                      Under Section 57(a) and historical Letters Patent, immovable properties situated within
+                      the original civil jurisdictions of the Bombay High Court, Calcutta High Court, and
+                      Madras High Court often follow established testamentary traditions where banks, housing
+                      societies, and municipal corporations strongly request probate or letters of
+                      administration with the Will annexed.
                     </p>
                   </div>
                 </div>
@@ -1360,7 +1358,7 @@ Each of us hereby affirms that we are competent adults, of sound mind, and that 
               </h3>
               <div className="space-y-4 text-slate-700 leading-relaxed text-sm md:text-base">
                 <p>
-                  Follow this checked standard operating step to draft and execute a fight-proof
+                  Follow this checked standard operating process to draft and execute a dispute-proof
                   Christian Will in India:
                 </p>
 
@@ -1389,7 +1387,7 @@ Each of us hereby affirms that we are competent adults, of sound mind, and that 
                       <div className="font-bold text-slate-900 text-sm">Post-Marriage Check (Section 69 Compliance)</div>
                       <p className="text-xs text-slate-600 leading-relaxed">
                         Verify that the Will is signed after marriage. If you married after writing an
-                        earlier Will, discard that old paper right away and draft a fresh post-marriage
+                        earlier Will, discard that old document right away and draft a fresh post-marriage
                         Will to satisfy Section 69.
                       </p>
                     </div>
@@ -1417,9 +1415,9 @@ Each of us hereby affirms that we are competent adults, of sound mind, and that 
                     <div className="space-y-1">
                       <div className="font-bold text-slate-900 text-sm">Medical Fitness Certification</div>
                       <p className="text-xs text-slate-600 leading-relaxed">
-                        For senior Will makers (aged 60+), have a filed medical practitioner (MBBS/MD)
-                        examine the Will maker on the day of signing and sign the fitness paper on the
-                        Will itself. This defeats any future claim of lack of Will capacity.
+                        For senior Will makers (aged 60+), have a registered medical practitioner (MBBS/MD)
+                        examine the Will maker on the day of signing and sign the fitness certificate on the
+                        Will itself. This defeats any future claim of lack of testamentary capacity.
                       </p>
                     </div>
                   </div>
@@ -1430,11 +1428,11 @@ Each of us hereby affirms that we are competent adults, of sound mind, and that 
                       5
                     </div>
                     <div className="space-y-1">
-                      <div className="font-bold text-slate-900 text-sm">Simultaneous Signing &amp; Witness Signing</div>
+                      <div className="font-bold text-slate-900 text-sm">Simultaneous Signing &amp; Attestation</div>
                       <p className="text-xs text-slate-600 leading-relaxed">
                         Print the Will on standard white A4 paper. The Will maker and both witnesses must be
                         present in the same room. The Will maker signs each page in the presence of both
-                        witnesses. Both witnesses then sign the witness signing clause in the Will maker&apos;s sight.
+                        witnesses. Both witnesses then sign the attestation clause in the Will maker&apos;s sight.
                       </p>
                     </div>
                   </div>
@@ -1445,11 +1443,11 @@ Each of us hereby affirms that we are competent adults, of sound mind, and that 
                       6
                     </div>
                     <div className="space-y-1">
-                      <div className="font-bold text-slate-900 text-sm">A Choice SRO office Filing</div>
+                      <div className="font-bold text-slate-900 text-sm">Optional SRO office Registration</div>
                       <p className="text-xs text-slate-600 leading-relaxed">
-                        Book an appointment at the local SRO office having area over your
+                        Book an appointment at the local SRO office having jurisdiction over your
                         residence. Present the original Will, Will maker and witness IDs, and medical
-                        paper to register the Will in Book III.
+                        certificate to register the Will in Book III.
                       </p>
                     </div>
                   </div>
@@ -1475,10 +1473,10 @@ Each of us hereby affirms that we are competent adults, of sound mind, and that 
                   <div className="p-4 rounded-2xl bg-rose-50/70 border border-rose-200 space-y-1.5">
                     <div className="font-bold text-rose-950 text-sm flex items-center gap-2">
                       <X className="w-4 h-4 text-rose-600 shrink-0" />
-                      <span>1. Making a Family Heir an Signing Witness</span>
+                      <span>1. Making a Family Beneficiary an Attesting Witness</span>
                     </div>
                     <p className="text-xs text-slate-700 leading-relaxed">
-                      <strong>The Danger:</strong> Section 67 voids any bequest to an signing witness or
+                      <strong>The Danger:</strong> Section 67 voids any bequest to an attesting witness or
                       their spouse. If your son signs as a witness, he loses the flat you bequeathed to him.
                       <br />
                       <strong>Solution:</strong> Only independent neighbors, colleagues, or professionals
@@ -1505,8 +1503,8 @@ Each of us hereby affirms that we are competent adults, of sound mind, and that 
                       <span>3. Forgetting a Full Residuary Clause</span>
                     </div>
                     <p className="text-xs text-slate-700 leading-relaxed">
-                      <strong>The Danger:</strong> If you only list specific assets, any assets acquired
-                      after drafting the Will fall into no-Will estate.
+                      <strong>The Danger:</strong> If you only list specific properties, any assets acquired
+                      after drafting the Will fall into intestate succession.
                       <br />
                       <strong>Solution:</strong> Insert a clear residuary clause granting all remaining assets
                       to your spouse or children in equal shares.
@@ -1520,7 +1518,7 @@ Each of us hereby affirms that we are competent adults, of sound mind, and that 
                     </div>
                     <p className="text-xs text-slate-700 leading-relaxed">
                       <strong>The Danger:</strong> If your primary executor predeceases you or declines to
-                      act, the estate enters care deadlock requiring court letters of care.
+                      act, the estate enters administration deadlock requiring court letters of administration.
                       <br />
                       <strong>Solution:</strong> Always appoint a primary executor and a designated alternate
                       executor.
@@ -1530,7 +1528,7 @@ Each of us hereby affirms that we are competent adults, of sound mind, and that 
                   <div className="p-4 rounded-2xl bg-rose-50/70 border border-rose-200 space-y-1.5">
                     <div className="font-bold text-rose-950 text-sm flex items-center gap-2">
                       <X className="w-4 h-4 text-rose-600 shrink-0" />
-                      <span>5. Assuming Non-Judicial Stamp Paper is Needed</span>
+                      <span>5. Assuming Non-Judicial Stamp Paper is Mandatory</span>
                     </div>
                     <p className="text-xs text-slate-700 leading-relaxed">
                       <strong>The Danger:</strong> Buying costly stamp paper under the mistaken belief that
@@ -1551,7 +1549,7 @@ Each of us hereby affirms that we are competent adults, of sound mind, and that 
                 <span>EXPERT LEGAL BACKING</span>
               </div>
               <h3 className="text-xl sm:text-2xl md:text-3xl font-extrabold text-slate-900 tracking-tight">
-                13. Legal Excellence: AMA Legal Solutions Estate Team
+                13. Legal Excellence: AMA Legal Solutions Succession Team
               </h3>
               <div className="bg-white rounded-3xl border border-slate-200/90 shadow-sm p-6 sm:p-8 space-y-6">
                 <div className="flex flex-col sm:flex-row items-start sm:items-center gap-4 pb-6 border-b border-slate-100">
@@ -1560,10 +1558,10 @@ Each of us hereby affirms that we are competent adults, of sound mind, and that 
                   </div>
                   <div>
                     <h3 className="text-lg sm:text-xl font-extrabold text-slate-900">
-                      AMA Legal Solutions • Estate Practice Group
+                      AMA Legal Solutions • Succession Practice Group
                     </h3>
                     <p className="text-xs sm:text-sm text-slate-600">
-                      Lawyer Anuj Anand Malik &amp; Senior Will Counsel • High Court of Delhi &amp; Supreme Court of India
+                      Lawyer Anuj Anand Malik &amp; Senior Testamentary Counsel • High Court of Delhi &amp; Supreme Court of India
                     </p>
                   </div>
                 </div>
@@ -1590,9 +1588,9 @@ Each of us hereby affirms that we are competent adults, of sound mind, and that 
                 </div>
 
                 <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                  Our specialized estate team assists Christian families across Kerala, Goa, Mumbai,
-                  Tamil Nadu, Bangalore, Delhi NCR, and the North-East in structuring clear, fight-free
-                  Wills. From multi-area NRI asset planning to High Court probate petitions and
+                  Our specialized succession team assists Christian families across Kerala, Goa, Mumbai,
+                  Tamil Nadu, Bangalore, Delhi NCR, and the North-East in structuring clear, dispute-free
+                  Wills. From multi-area NRI property planning to High Court probate petitions and
                   church trust bequests, our lawyers ensure ironclad legal compliance.
                 </p>
 
@@ -1601,7 +1599,7 @@ Each of us hereby affirms that we are competent adults, of sound mind, and that 
                     href="/contact"
                     className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full bg-slate-900 text-white font-bold text-xs sm:text-sm hover:bg-slate-800 transition-colors shadow-xs"
                   >
-                    <span>Consult a Estate Lawyer</span>
+                    <span>Consult a Succession Lawyer</span>
                     <ArrowRight className="w-4 h-4" />
                   </Link>
                   <button
@@ -1667,16 +1665,16 @@ Each of us hereby affirms that we are competent adults, of sound mind, and that 
               <div className="bg-white rounded-2xl border border-slate-200/90 shadow-xs p-5 sm:p-6 space-y-3 text-xs text-slate-600 leading-relaxed">
                 <ul className="space-y-2 list-disc pl-4">
                   <li>
-                    <strong>Indian Succession Act, 1925:</strong> Part VI (Will Estate,
-                    Sections 57-191), Part V (No-Will Estate for Christians, Sections 31-49), Section 63
-                    (Signing of Wills), Section 67 (Effect of gift to signing witness), Section 68
+                    <strong>Indian Succession Act, 1925:</strong> Part VI (Testamentary Succession,
+                    Sections 57-191), Part V (Intestate Succession for Christians, Sections 31-49), Section 63
+                    (Signing of Wills), Section 67 (Effect of gift to attesting witness), Section 68
                     (Witness not disqualified by being executor), Section 69 (Revocation by marriage), Section
-                    118 (Bequests to religious uses), Section 213 (Probate rule).
+                    118 (Bequests to religious uses), Section 213 (Probate rule, removed in December 2025).
                   </li>
                   <li>
                     <strong>Mary Roy &amp; Ors v. State of Kerala &amp; Ors (1986 AIR 1011):</strong> Supreme
-                    Court held Travancore Christian Estate Act, 1916 stood repealed from 1951, ensuring
-                    Christian daughters hold equal estate rights with sons under Chapter II, Part V of the
+                    Court held Travancore Christian Succession Act, 1916 stood repealed from 1951, ensuring
+                    Christian daughters hold equal inheritance rights with sons under Chapter II, Part V of the
                     Indian Succession Act.
                   </li>
                   <li>
@@ -1686,11 +1684,10 @@ Each of us hereby affirms that we are competent adults, of sound mind, and that 
                   </li>
                   <li>
                     <strong>Indian Succession (Amendment) Act, 2002 (Act 26 of 2002):</strong> Parliament
-                    amended Section 213(2), exempting Indian Christians from needed probate outside
-                    historical Presidency Towns.
+                    amended Section 213(2), freeing most Indian Christians from the old probate rule. The section was removed in full in December 2025.
                   </li>
                   <li>
-                    <strong>Filing Act, 1908:</strong> Section 18(e) (A Choice filing of Wills
+                    <strong>Registration Act, 1908:</strong> Section 18(e) (Optional registration of Wills
                     in Book III before the SRO).
                   </li>
                 </ul>
@@ -1731,7 +1728,7 @@ Each of us hereby affirms that we are competent adults, of sound mind, and that 
                 <span>ONLINE WILL BUILDER</span>
               </div>
               <h3 className="text-base font-extrabold text-slate-900 leading-snug">
-                Draft Your Fight-Proof Christian Will Online
+                Draft Your Challenge-Proof Christian Will Online
               </h3>
               <p className="text-xs text-slate-600 leading-relaxed">
                 Step-by-step guidance tailored to the Indian Succession Act. Section 67 witness safeguards
@@ -1753,10 +1750,10 @@ Each of us hereby affirms that we are competent adults, of sound mind, and that 
                 <span>LEGAL CONSULTATION</span>
               </div>
               <h3 className="text-base font-extrabold text-white leading-snug">
-                Need Lawyer Guidance on Christian Estate?
+                Need Lawyer Guidance on Christian Succession?
               </h3>
               <p className="text-xs text-white/80 leading-relaxed">
-                Speak directly with senior estate lawyers at AMA Legal Solutions. We review family
+                Speak directly with senior succession lawyers at AMA Legal Solutions. We review family
                 bequests, draft bespoke trusts, and assist with High Court probate.
               </p>
               <Link
@@ -1791,13 +1788,13 @@ Each of us hereby affirms that we are competent adults, of sound mind, and that 
                   href="/tools/capital-gains-tax-calculator-inherited-property"
                   className="block p-2.5 rounded-xl hover:bg-slate-50 border border-transparent hover:border-slate-200 transition-all font-semibold text-slate-700 hover:text-[#C65378]"
                 >
-                  Inherited Asset Capital Gains Tax Tool
+                  Inherited Property Capital Gains Tax Tool
                 </Link>
                 <Link
                   href="/services/will-registration"
                   className="block p-2.5 rounded-xl hover:bg-slate-50 border border-transparent hover:border-slate-200 transition-all font-semibold text-slate-700 hover:text-[#C65378]"
                 >
-                  SRO Will Filing Service
+                  SRO Will Registration Service
                 </Link>
               </div>
             </div>
@@ -1809,7 +1806,7 @@ Each of us hereby affirms that we are competent adults, of sound mind, and that 
                 <span>Checked Legal Standards</span>
               </div>
               <p className="text-[11px] leading-relaxed">
-                All templates and clauses are drafted under the supervision of Bar Council filed
+                All templates and clauses are drafted under the supervision of Bar Council registered
                 lawyers with extensive trial and probate experience across Indian High Courts.
               </p>
             </div>

@@ -121,12 +121,12 @@ const STATE_PROTOCOLS: StateMutationProtocol[] = [
     verificationOfficer: "Revenue Inspector (RI) and Sub-Assessor Collector",
     governingAct: "West Bengal Land Reforms Act, 1955 (Section 50) & KMC Act, 1980 (Section 183)",
     keyRule:
-      "In West Bengal, mutation is two-fold: BL&LRO records change in the Record of Rights (Porcha / Khatian), while Kolkata Municipal Corporation (KMC) amends the Assessment Book. Mutation under a Will requires court Probate if executed within Kolkata presidential limits.",
+      "In West Bengal, mutation is two-fold: BL&LRO records change in the Record of Rights (Porcha / Khatian), while Kolkata Municipal Corporation (KMC) amends the Assessment Book. Probate is optional for a Will since December 2025, but KMC may ask for it if heirs disagree.",
     requiredDocuments: [
       "Registered Deed of Conveyance / Lease Deed",
       "Municipal Death Certificate from KMC or concerned municipality",
       "Legal Heirship Certificate issued by Councilor, MLA, or Magistrate",
-      "Copy of High Court Probate (mandatory for Wills in Kolkata jurisdiction)",
+      "Copy of High Court Probate, if you have one",
       "Latest Property Tax Assessment Challan and BL&LRO Khajana Receipt",
       "Joint Declaration & Indemnity Bond executed by surviving heirs",
     ],
@@ -178,7 +178,7 @@ export default function PropertyMutationInteractive() {
       keyActionItems.push("Submit Certified Copy of Registered Will to the municipal authority / Tehsildar.");
       keyActionItems.push("Execute Affidavit of Executor / Beneficiary certifying genuineness of the Will.");
       if (selectedState === "west-bengal" || selectedState === "maharashtra") {
-        probateNote = "Note: In presidential towns (Mumbai, Kolkata, Chennai), High Court probate may be demanded by municipal assessors or cooperative housing societies under Section 213 of the Indian Succession Act.";
+        probateNote = "Note: Probate is optional since December 2025, even in Mumbai and Kolkata. A housing society or city office may still ask for it if heirs disagree.";
       }
     } else if (acquisitionBasis === "unregistered_will") {
       complexity = "Moderate Complexity";

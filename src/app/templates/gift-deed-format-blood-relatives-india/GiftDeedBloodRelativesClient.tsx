@@ -44,10 +44,10 @@ const TOC_ITEMS = [
   { id: "gift-deed-vs-will", label: "7. Gift Deed vs Will: Comparison for Indian Families" },
   { id: "interactive-clause-customizer", label: "8. Free Gift Deed Clause & Stamp Duty Customizer" },
   { id: "complete-gift-deed-format", label: "9. Senior-Protected Blood Relative Gift Deed Format" },
-  { id: "sro-registration-sop", label: "10. Step-by-Step SOP: SRO Filing Protocol" },
-  { id: "title-documents-checklist", label: "11. Needed Check Checklist Before Filing" },
+  { id: "sro-registration-sop", label: "10. Step-by-Step SOP: SRO Registration Protocol" },
+  { id: "title-documents-checklist", label: "11. Mandatory Check Checklist Before Registration" },
   { id: "real-life-case-studies", label: "12. Real-World Case Studies: Noida, Mumbai & Bangalore" },
-  { id: "legal-counsel-profile", label: "13. Senior Estate Legal Team & Lawyer Check" },
+  { id: "legal-counsel-profile", label: "13. Senior Succession Legal Team & Lawyer Check" },
   { id: "frequently-asked-questions", label: "14. Frequently Asked Questions: Blood Relative Gifts" },
   { id: "statutory-citations", label: "15. Legal Citations & Official Revenue Portals" },
 ];
@@ -149,26 +149,26 @@ const FAQS = [
   },
   {
     q: "What is the stamp duty on a gift deed to blood relatives across Indian states?",
-    a: "Many Indian states offer generous stamp duty discounts for blood relatives. In Maharashtra, stamp duty is only ₹200 for home homes. In Uttar Pradesh, it is a flat ₹5,000. In Haryana and Punjab, stamp duty is completely 0%. Tamil Nadu caps the total stamp duty at ₹25,000 for family members.",
+    a: "Many Indian states offer generous stamp duty discounts for blood relatives. In Maharashtra, stamp duty is only ₹200 for homes. In Uttar Pradesh, it is a flat ₹5,000. In Haryana and Punjab, stamp duty is completely 0%. Tamil Nadu caps the total stamp duty at ₹25,000 for family members.",
   },
   {
-    q: "Is there any income tax on asset received as a gift from blood relatives?",
-    a: "No. Under Section 56(2)(x) of the Income Tax Act, 1961, gifts received from defined relatives are 100% tax-free. This applies to parents, children, spouse, siblings, and grandparents. The value of the asset does not matter.",
+    q: "Is there any income tax on property received as a gift from blood relatives?",
+    a: "No. Under Section 56(2)(x) of the Income Tax Act, 1961, gifts received from defined relatives are 100% tax-free. This applies to parents, children, spouse, siblings, and grandparents. The value of the property does not matter.",
   },
   {
-    q: "Should I execute a Gift Deed or a Will for transferring asset to my child?",
+    q: "Should I execute a Gift Deed or a Will for transferring property to my child?",
     a: "A Will is usually safer for parents. With a Will, you keep 100% ownership and control during your life. You pay no stamp duty, and you can change the Will anytime. A Gift Deed is helpful only when your child needs immediate ownership today.",
   },
   {
-    q: "Is filing of a gift deed needed for land asset in India?",
-    a: "Yes. Under Section 123 of the Transfer of Property Act, 1882, every gift of land asset must be filed. You must sign the deed at the SRO office before two independent witnesses. An plain gift deed has zero legal effect in court.",
+    q: "Is registration of a gift deed mandatory for immovable property in India?",
+    a: "Yes. Under Section 123 of the Transfer of Property Act, 1882, every gift of immovable property must be registered. You must sign the deed at the SRO office before two independent witnesses. An unregistered gift deed has zero legal effect in court.",
   },
   {
-    q: "Can family asset be transferred through a gift deed to one child?",
-    a: "No. Under Hindu law, you cannot gift undivided family asset to one child without written consent from all other legal coparceners. However, you can freely gift your self-acquired asset to any child you choose.",
+    q: "Can ancestral property be transferred through a gift deed to one child?",
+    a: "No. Under Hindu law, you cannot gift undivided ancestral property to one child without written consent from all other legal coparceners. However, you can freely gift your self-acquired property to any child you choose.",
   },
   {
-    q: "What happens to capital gains tax when the child sells the gifted asset?",
+    q: "What happens to capital gains tax when the child sells the gifted property?",
     a: "Under Section 49(1) of the Income Tax Act, 1961, the child takes over the parent's original purchase cost. Under Section 2(42A), the parent's holding period also counts toward the child's tenure for long-term capital gains tax calculations.",
   },
 ];
@@ -378,7 +378,7 @@ THE DONOR FURTHER RESERVES AN ABSOLUTE LIFETIME RIGHT OF RESIDENCE in the proper
               className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-full bg-white text-[#172228] hover:bg-slate-100 font-extrabold text-sm sm:text-base transition-transform hover:-translate-y-0.5 shadow-md"
             >
               <Sparkles className="w-4 h-4 text-[#C65378]" />
-              <span>Draft a Fight-Proof Will</span>
+              <span>Draft a Challenge-Proof Will</span>
             </button>
           </div>
         </div>
@@ -460,7 +460,7 @@ THE DONOR FURTHER RESERVES AN ABSOLUTE LIFETIME RIGHT OF RESIDENCE in the proper
               </div>
               <p className="leading-relaxed text-[11px]">
                 Governed under Sections 122–126 of the Transfer of Property Act, 1882, Section 17(1)(a) of
-                the Filing Act, 1908, Section 56(2)(x) of the Income Tax Act, 1961, and Section 23 of
+                the Registration Act, 1908, Section 56(2)(x) of the Income Tax Act, 1961, and Section 23 of
                 the MWPSC Act, 2007 (interpreted in <em>Sudesh Chhikara</em> &amp; <em>Urmila Dixit</em>).
               </p>
             </div>
@@ -480,8 +480,8 @@ THE DONOR FURTHER RESERVES AN ABSOLUTE LIFETIME RIGHT OF RESIDENCE in the proper
                 <li className="flex items-start gap-2">
                   <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
                   <span>
-                    <strong>Needed Filing:</strong> You must register every gift deed for land
-                    asset at the local SRO office with two witnesses.
+                    <strong>Mandatory Registration:</strong> You must register every gift deed for immovable
+                    property at the local SRO office with two witnesses.
                   </span>
                 </li>
                 <li className="flex items-start gap-2">
@@ -522,7 +522,7 @@ THE DONOR FURTHER RESERVES AN ABSOLUTE LIFETIME RIGHT OF RESIDENCE in the proper
               <div className="p-4 sm:p-5 bg-gradient-to-r from-slate-50 to-white flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 border-t border-slate-100">
                 <div className="text-xs text-slate-600">
                   <strong className="text-slate-900">Senior-Protected Conveyance Framework:</strong> Transfer of
-                  Asset Act 1882 compliant format with embedded Maintenance and Lifetime Residence covenants.
+                  Property Act 1882 compliant format with embedded Maintenance and Lifetime Residence covenants.
                 </div>
                 <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-50 text-emerald-700 text-xs font-bold border border-emerald-200 shrink-0">
                   <CheckCircle2 className="w-3.5 h-3.5 text-emerald-600" />
@@ -542,21 +542,21 @@ THE DONOR FURTHER RESERVES AN ABSOLUTE LIFETIME RIGHT OF RESIDENCE in the proper
               </h2>
               <div className="space-y-3 text-slate-700 leading-relaxed text-sm md:text-base">
                 <p>
-                  A gift deed lets you give asset to a family member during your lifetime. In India,
-                  asset gifts follow <strong>Sections 122 to 126 of the Transfer of Property Act, 1882</strong>.
+                  A gift deed lets you give property to a family member during your lifetime. In India,
+                  property gifts follow <strong>Sections 122 to 126 of the Transfer of Property Act, 1882</strong>.
                   Under this law, a valid gift requires four main points:
                 </p>
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2 pb-2">
                   <div className="p-4 rounded-xl bg-white border border-slate-200">
                     <div className="font-bold text-slate-900 text-sm mb-1">1. Voluntary Transfer</div>
                     <div className="text-xs text-slate-600">
-                      You must give the asset of your own free will. There must be no force or pressure.
+                      You must give the property of your own free will. There must be no force or pressure.
                     </div>
                   </div>
                   <div className="p-4 rounded-xl bg-white border border-slate-200">
                     <div className="font-bold text-slate-900 text-sm mb-1">2. Zero Payment</div>
                     <div className="text-xs text-slate-600">
-                      No money can change hands. You give the asset purely out of love and affection.
+                      No money can change hands. You give the property purely out of love and affection.
                     </div>
                   </div>
                   <div className="p-4 rounded-xl bg-white border border-slate-200">
@@ -566,7 +566,7 @@ THE DONOR FURTHER RESERVES AN ABSOLUTE LIFETIME RIGHT OF RESIDENCE in the proper
                     </div>
                   </div>
                   <div className="p-4 rounded-xl bg-white border border-slate-200">
-                    <div className="font-bold text-slate-900 text-sm mb-1">4. Official Filing</div>
+                    <div className="font-bold text-slate-900 text-sm mb-1">4. Official Registration</div>
                     <div className="text-xs text-slate-600">
                       You must register the deed at the SRO office in front of two adult witnesses.
                     </div>
@@ -574,7 +574,7 @@ THE DONOR FURTHER RESERVES AN ABSOLUTE LIFETIME RIGHT OF RESIDENCE in the proper
                 </div>
                 <p>
                   You cannot transfer land or a flat by word of mouth. Under Section 123 of the Act, an oral
-                  gift of land asset has no legal standing in India.
+                  gift of immovable property has no legal standing in India.
                 </p>
               </div>
             </section>
@@ -590,8 +590,8 @@ THE DONOR FURTHER RESERVES AN ABSOLUTE LIFETIME RIGHT OF RESIDENCE in the proper
               </h3>
               <div className="space-y-3 text-slate-700 leading-relaxed text-sm md:text-base">
                 <p>
-                  Gifting asset to close relatives has huge tax advantages. Normally, if someone receives
-                  asset for free, they must pay income tax on its value under Section 56(2)(x).
+                  Gifting property to close relatives has huge tax advantages. Normally, if someone receives
+                  property for free, they must pay income tax on its value under Section 56(2)(x).
                 </p>
                 <p>
                   However, the law makes an exception for defined relatives. Gifts from close family members are{" "}
@@ -631,7 +631,7 @@ THE DONOR FURTHER RESERVES AN ABSOLUTE LIFETIME RIGHT OF RESIDENCE in the proper
                 </div>
                 <p>
                   Keep in mind that income tax and state stamp duty are different. While income tax is zero, you
-                  must still pay local state stamp duty at the time of filing.
+                  must still pay local state stamp duty at the time of registration.
                 </p>
               </div>
             </section>
@@ -647,7 +647,7 @@ THE DONOR FURTHER RESERVES AN ABSOLUTE LIFETIME RIGHT OF RESIDENCE in the proper
               </h3>
               <p className="text-slate-700 leading-relaxed text-sm md:text-base">
                 Each state sets its own stamp duty rates. Standard sale deeds usually carry 5% to 7% duty.
-                However, many states charge much lower rates when you gift asset to close family members:
+                However, many states charge much lower rates when you gift property to close family members:
               </p>
 
               {/* Responsive Comparison Table */}
@@ -655,11 +655,11 @@ THE DONOR FURTHER RESERVES AN ABSOLUTE LIFETIME RIGHT OF RESIDENCE in the proper
                 <table className="w-full text-left text-xs sm:text-sm">
                   <thead className="bg-[#172228] text-white">
                     <tr>
-                      <th className="py-3 px-4 font-bold">State / Area</th>
+                      <th className="py-3 px-4 font-bold">State / Jurisdiction</th>
                       <th className="py-3 px-4 font-bold">Blood Relative Duty</th>
                       <th className="py-3 px-4 font-bold">Regular Duty</th>
-                      <th className="py-3 px-4 font-bold">Filing Fee</th>
-                      <th className="py-3 px-4 font-bold">Legal Office</th>
+                      <th className="py-3 px-4 font-bold">Registration Fee</th>
+                      <th className="py-3 px-4 font-bold">Legal Authority</th>
                     </tr>
                   </thead>
                   <tbody className="divide-y divide-slate-100 text-slate-700">
@@ -702,8 +702,8 @@ THE DONOR FURTHER RESERVES AN ABSOLUTE LIFETIME RIGHT OF RESIDENCE in the proper
                     <span>The Danger of Unconditional Templates</span>
                   </div>
                   <p className="text-xs sm:text-sm text-rose-900 leading-relaxed">
-                    Generic templates give away complete ownership without conditions. Once filed, the child
-                    becomes the sole legal owner. The child can sell the asset, mortgage it, or even ask the
+                    Generic templates give away complete ownership without conditions. Once registered, the child
+                    becomes the sole legal owner. The child can sell the property, mortgage it, or even ask the
                     parents to leave.
                   </p>
                 </div>
@@ -735,7 +735,7 @@ THE DONOR FURTHER RESERVES AN ABSOLUTE LIFETIME RIGHT OF RESIDENCE in the proper
                     How Section 23 Protects Parents
                   </div>
                   <p className="text-xs sm:text-sm text-slate-700 leading-relaxed">
-                    Under Section 23, a senior citizen can transfer asset subject to a condition. The child must
+                    Under Section 23, a senior citizen can transfer property subject to a condition. The child must
                     promise to provide food, shelter, clothing, and medical care. If the child fails to care for
                     the parent, the law treats the transfer as made by fraud.
                   </p>
@@ -814,14 +814,14 @@ THE DONOR FURTHER RESERVES AN ABSOLUTE LIFETIME RIGHT OF RESIDENCE in the proper
                   <thead className="bg-[#172228] text-white">
                     <tr>
                       <th className="py-3 px-4 font-bold">Key Feature</th>
-                      <th className="py-3 px-4 font-bold">Filed Gift Deed</th>
-                      <th className="py-3 px-4 font-bold">Filed / Plain Will</th>
+                      <th className="py-3 px-4 font-bold">Registered Gift Deed</th>
+                      <th className="py-3 px-4 font-bold">Registered / Plain Will</th>
                     </tr>
                   </thead>
                   <tbody className="divide-y divide-slate-100 text-slate-700">
                     <tr className="hover:bg-slate-50">
                       <td className="py-3 px-4 font-bold text-slate-900">When Ownership Changes</td>
-                      <td className="py-3 px-4 text-rose-700 font-semibold">Right away upon filing</td>
+                      <td className="py-3 px-4 text-rose-700 font-semibold">Right away upon registration</td>
                       <td className="py-3 px-4 text-emerald-700 font-semibold">Only after death of parent</td>
                     </tr>
                     <tr className="hover:bg-slate-50">
@@ -892,7 +892,7 @@ THE DONOR FURTHER RESERVES AN ABSOLUTE LIFETIME RIGHT OF RESIDENCE in the proper
                   {/* State */}
                   <div className="space-y-1.5">
                     <label className="text-xs font-bold text-slate-800 uppercase tracking-wider">
-                      State of Asset
+                      State of Property
                     </label>
                     <select
                       value={selectedState}
@@ -1067,11 +1067,11 @@ THE DONOR FURTHER RESERVES AN ABSOLUTE LIFETIME RIGHT OF RESIDENCE in the proper
                     <strong>SCHEDULE</strong> below.
                   </p>
                   <p>
-                    2. The Donor bought the asset vide Filed Sale Deed dated [Date], Paper No. [Doc No.] at
+                    2. The Donor bought the property vide Registered Sale Deed dated [Date], Document No. [Doc No.] at
                     SRO [SRO Location].
                   </p>
                   <p>
-                    3. The asset is free from all bank loans, liens, or court fights.
+                    3. The property is free from all bank loans, liens, or court disputes.
                   </p>
                   <p>
                     4. The Donee is the biological child of the Donor, and the Donor holds deep affection for the Donee.
@@ -1079,7 +1079,7 @@ THE DONOR FURTHER RESERVES AN ABSOLUTE LIFETIME RIGHT OF RESIDENCE in the proper
 
                   <div className="font-bold text-slate-900">NOW THIS DEED WITNESSETH:</div>
                   <p>
-                    <strong>1. VOLUNTARY TRANSFER:</strong> The Donor voluntarily gives the Schedule Asset to the
+                    <strong>1. VOLUNTARY TRANSFER:</strong> The Donor voluntarily gives the Schedule Property to the
                     Donee without receiving any money.
                   </p>
 
@@ -1139,7 +1139,7 @@ THE DONOR FURTHER RESERVES AN ABSOLUTE LIFETIME RIGHT OF RESIDENCE in the proper
                 <span>PROCEDURAL PROTOCOL</span>
               </div>
               <h3 className="text-xl sm:text-2xl md:text-3xl font-extrabold text-slate-900 tracking-tight">
-                10. Step-by-Step SOP: SRO Filing Protocol
+                10. Step-by-Step SOP: SRO Registration Protocol
               </h3>
               <div className="space-y-3 text-slate-700 leading-relaxed text-sm md:text-base">
                 <p>
@@ -1206,8 +1206,8 @@ THE DONOR FURTHER RESERVES AN ABSOLUTE LIFETIME RIGHT OF RESIDENCE in the proper
                     <div>
                       <div className="font-extrabold text-slate-900 text-sm">Complete Biometrics &amp; Collect Deed</div>
                       <div className="text-xs text-slate-600 mt-0.5">
-                        The registrar takes your photo and thumbprints. Collect the filed deed within a few days,
-                        then apply for revenue name change.
+                        The registrar takes your photo and thumbprints. Collect the registered deed within a few days,
+                        then apply for revenue mutation.
                       </div>
                     </div>
                   </div>
@@ -1222,16 +1222,16 @@ THE DONOR FURTHER RESERVES AN ABSOLUTE LIFETIME RIGHT OF RESIDENCE in the proper
                 <span>PRE-REGISTRATION DUE DILIGENCE</span>
               </div>
               <h3 className="text-xl sm:text-2xl md:text-3xl font-extrabold text-slate-900 tracking-tight">
-                11. Needed Check Checklist Before Filing
+                11. Mandatory Checklist Before Registration
               </h3>
               <p className="text-slate-700 leading-relaxed text-sm md:text-base">
-                Make sure you have these key papers ready before visiting the SRO:
+                Make sure you have these key documents ready before visiting the SRO:
               </p>
 
               <div className="bg-white rounded-3xl border border-slate-200/90 p-5 sm:p-7 space-y-4">
                 <div className="flex items-center justify-between pb-3 border-b border-slate-100">
                   <div className="text-xs font-bold text-slate-800 uppercase tracking-wider">
-                    SRO Paper Package
+                    SRO Document Package
                   </div>
                   <button
                     onClick={copyChecklistToClipboard}
@@ -1249,15 +1249,15 @@ THE DONOR FURTHER RESERVES AN ABSOLUTE LIFETIME RIGHT OF RESIDENCE in the proper
                   </div>
                   <div className="p-3 rounded-xl bg-slate-50 border border-slate-200 flex items-start gap-2">
                     <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
-                    <span>Proof of family relationship (Passport or school paper)</span>
+                    <span>Proof of family relationship (Passport or school certificate)</span>
                   </div>
                   <div className="p-3 rounded-xl bg-slate-50 border border-slate-200 flex items-start gap-2">
                     <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
-                    <span>Encumbrance Paper (EC) for past 13 to 30 years</span>
+                    <span>Encumbrance Certificate (EC) for past 13 to 30 years</span>
                   </div>
                   <div className="p-3 rounded-xl bg-slate-50 border border-slate-200 flex items-start gap-2">
                     <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
-                    <span>Latest asset tax receipt and electricity bill</span>
+                    <span>Latest property tax receipt and electricity bill</span>
                   </div>
                   <div className="p-3 rounded-xl bg-slate-50 border border-slate-200 flex items-start gap-2">
                     <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
@@ -1330,7 +1330,7 @@ THE DONOR FURTHER RESERVES AN ABSOLUTE LIFETIME RIGHT OF RESIDENCE in the proper
                   href="/tools/capital-gains-tax-calculator-inherited-property"
                   className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-[#C65378] hover:bg-[#a33b5c] text-white font-bold text-xs sm:text-sm transition-transform hover:-translate-y-0.5 shadow-md"
                 >
-                  <span>Open Inherited Asset Capital Gains Tool</span>
+                  <span>Open Inherited Property Capital Gains Tool</span>
                   <ArrowRight className="w-4 h-4" />
                 </Link>
               </div>
@@ -1343,7 +1343,7 @@ THE DONOR FURTHER RESERVES AN ABSOLUTE LIFETIME RIGHT OF RESIDENCE in the proper
                 <span>LEGAL EXPERTISE &amp; REVIEW</span>
               </div>
               <h3 className="text-xl sm:text-2xl md:text-3xl font-extrabold text-slate-900 tracking-tight">
-                13. Senior Estate Legal Team &amp; Lawyer Check
+                13. Senior Succession Legal Team &amp; Lawyer Check
               </h3>
               <div className="bg-white rounded-3xl border border-slate-200 p-6 sm:p-7 space-y-4">
                 <div className="flex items-start sm:items-center gap-4">
@@ -1355,7 +1355,7 @@ THE DONOR FURTHER RESERVES AN ABSOLUTE LIFETIME RIGHT OF RESIDENCE in the proper
                       Lawyer Anuj Anand Malik
                     </div>
                     <div className="text-xs font-bold text-[#C65378] uppercase tracking-wider">
-                      Senior Estate &amp; Conveyancing Counsel • AMA Legal Solutions
+                      Senior Succession &amp; Conveyancing Counsel • AMA Legal Solutions
                     </div>
                     <div className="text-xs text-slate-500 mt-0.5">
                       Bar Council of Delhi • Supreme Court &amp; High Court Practitioner
@@ -1506,12 +1506,12 @@ THE DONOR FURTHER RESERVES AN ABSOLUTE LIFETIME RIGHT OF RESIDENCE in the proper
                 <div>
                   <div className="font-extrabold text-slate-900 text-sm">Lawyer Anuj Anand Malik</div>
                   <div className="text-[11px] font-bold text-[#C65378] uppercase tracking-wider">
-                    Senior Estate Counsel
+                    Senior Succession Counsel
                   </div>
                 </div>
               </div>
               <p className="text-xs text-slate-600 leading-relaxed">
-                Expert in Indian succession law, Section 23 senior citizen revocations, and family asset
+                Expert in Indian succession law, Section 23 senior citizen revocations, and family property
                 conveyancing.
               </p>
               <div className="pt-2 border-t border-slate-100 flex items-center justify-between text-[11px] font-bold text-slate-700">
@@ -1559,14 +1559,14 @@ THE DONOR FURTHER RESERVES AN ABSOLUTE LIFETIME RIGHT OF RESIDENCE in the proper
                 Need Custom Gift Deed Drafting &amp; SRO Help?
               </h4>
               <p className="text-xs text-slate-600 leading-relaxed">
-                Our asset litigators draft watertight Section 23 deeds and manage complete SRO
-                e-stamping and physical filing pan-India.
+                Our property litigators draft watertight Section 23 deeds and manage complete SRO
+                e-stamping and physical registration pan-India.
               </p>
               <Link
                 href="/contact"
                 className="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-full bg-slate-900 hover:bg-slate-800 text-white font-bold text-xs transition-colors"
               >
-                <span>Schedule Lawyer Talk</span>
+                <span>Schedule Lawyer Consultation</span>
                 <ArrowRight className="w-3.5 h-3.5" />
               </Link>
             </div>

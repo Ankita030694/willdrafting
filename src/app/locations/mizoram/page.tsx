@@ -91,7 +91,7 @@ const MIZORAM_FAQS = [
   },
   {
     q: "Is court probate compulsory for Wills in Mizoram under Gauhati High Court rules?",
-    a: "No. Under Section 213 read with Section 57 of the Indian Succession Act, 1925, probate is mandatory only within the presidency towns of Mumbai, Kolkata, and Chennai. Mizoram is a non-presidency state under the jurisdiction of the Gauhati High Court (Aizawl Bench). Probate is non-mandatory for Christian, Hindu, and tribal Wills in Mizoram, enabling direct property transfer using a registered Will.",
+    a: "No. Probate is no longer mandatory anywhere in India. The Repealing and Amending Act, 2025 removed Section 213, the old rule for Mumbai, Kolkata, and Chennai. Probate is non-mandatory for Christian, Hindu, and tribal Wills in Mizoram, enabling direct property transfer using a registered Will.",
   },
   {
     q: "What is the government fee to register a Will before a Sub-Registrar in Mizoram?",
@@ -140,7 +140,7 @@ export default function MizoramLocationPage() {
         url: canonicalUrl,
         name: "Will Drafting in Mizoram: Online Will & Succession Guide",
         description:
-          "Draft a valid Will in Mizoram. Guidance on Mizo customary law, Mizo Estate Act rules, and Land Deal Paper (LSC) asset.",
+          "Draft a valid Will in Mizoram. Guidance on Mizo customary law, Mizo Inheritance Act rules, and Land Settlement Certificate (LSC) property.",
         isPartOf: {
           "@type": "WebSite",
           "@id": "https://www.willdrafting.in/#website",
@@ -187,7 +187,7 @@ export default function MizoramLocationPage() {
         "@id": `${canonicalUrl}#legalservice`,
         name: "WillDrafting Mizoram - Estate Planning & SRO Registration",
         description:
-          "Professional Will drafting, lawyer check, Land Deal Paper (LSC) estate, and SRO signing support across.",
+          "Professional Will drafting, lawyer check, Land Settlement Certificate (LSC) succession, and SRO signing support across.",
         url: canonicalUrl,
         image: imageUrl,
         email: "hello@willdrafting.in",
@@ -211,14 +211,14 @@ export default function MizoramLocationPage() {
           { "@type": "City", name: "Khawzawl" },
           { "@type": "City", name: "Hnahthial" },
         ],
-        priceRange: "₹1,990 - ₹9,990",
+        priceRange: "₹2,490 - ₹9,990",
         hasOfferCatalog: {
           "@type": "OfferCatalog",
           name: "Mizoram Will Drafting & Registration Services",
           itemListElement: [
             {
               "@type": "Offer",
-              price: "1990",
+              price: "2490",
               priceCurrency: "INR",
               itemOffered: {
                 "@type": "Service",
@@ -258,13 +258,13 @@ export default function MizoramLocationPage() {
             "@type": "HowToStep",
             position: 1,
             name: "Compile Asset Inventory and Successors",
-            text: "List your Mizoram assets including Land Deal Papers (LSC), Periodic Pattas, home houses in Aizawl, farm plantations, and financial accounts. Designate heirs and an executor.",
+            text: "List your Mizoram properties including Land Settlement Certificates (LSC), Periodic Pattas, houses in Aizawl, farm plantations, and financial accounts. Designate beneficiaries and an executor.",
           },
           {
             "@type": "HowToStep",
             position: 2,
             name: "Draft Customized Legal Clauses",
-            text: "Draft your Will using checked legal clauses under The Mizo Marriage, Divorce and Estate of Asset Act 2014 and Indian Succession Act 1925, detailing survivorship and minor guardianships.",
+            text: "Draft your Will using checked legal clauses under The Mizo Marriage, Divorce and Inheritance of Property Act 2014 and Indian Succession Act 1925, detailing survivorship and minor guardianships.",
           },
           {
             "@type": "HowToStep",
@@ -276,13 +276,13 @@ export default function MizoramLocationPage() {
             "@type": "HowToStep",
             position: 4,
             name: "Submit at District Sub-Registrar Office",
-            text: "Present the signed Will at your local Mizoram DC Office SRO counter and remit the nominal legal filing fee.",
+            text: "Present the signed Will at your local Mizoram DC Office SRO counter and remit the nominal legal registration fee.",
           },
           {
             "@type": "HowToStep",
             position: 5,
             name: "Complete Biometrics & Custody",
-            text: "Attend the SRO office with both witnesses for verbal check, photo capture, and biometric thumbprinting to complete Book III filing.",
+            text: "Attend the SRO office with both witnesses for verbal check, photo capture, and biometric thumbprinting to complete Book III registration.",
           },
         ],
       },

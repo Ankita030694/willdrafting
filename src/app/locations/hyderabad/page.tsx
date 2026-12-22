@@ -11,7 +11,7 @@ export const metadata: Metadata = {
     absolute: "Will Drafting in Hyderabad: Online Will & Asset Planning",
   },
   description:
-    "Draft a legally valid Will in Hyderabad. Easy registration via IGRS Telangana, property succession, and experienced advocate review for your.",
+    "Draft a valid Will in Hyderabad. Easy registration via IGRS Telangana, property succession, and experienced advocate review for your.",
   keywords: [
     "will drafting in hyderabad",
     "will registration igrs telangana",
@@ -53,7 +53,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Will Drafting in Hyderabad: Online Will & Asset Planning",
     description:
-      "Draft a legally valid Will in Hyderabad. Easy registration via IGRS Telangana, property succession, and experienced advocate review for your.",
+      "Draft a valid Will in Hyderabad. Easy registration via IGRS Telangana, property succession, and experienced advocate review for your.",
     url: "https://www.willdrafting.in/locations/hyderabad",
     siteName: "WillDrafting.in",
     locale: "en_IN",
@@ -71,7 +71,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Will Drafting in Hyderabad: Online Will & Asset Planning",
     description:
-      "Draft a legally valid Will in Hyderabad. Easy registration via IGRS Telangana, property succession, and experienced advocate review for your.",
+      "Draft a valid Will in Hyderabad. Easy registration via IGRS Telangana, property succession, and experienced advocate review for your.",
     images: ["https://www.willdrafting.in/images/will-drafting-in-hyderabad-og.jpg"],
   },
   robots: {
@@ -86,23 +86,23 @@ export const metadata: Metadata = {
 export const HYDERABAD_FAQS = [
   {
     q: "Is Will registration mandatory in Hyderabad and Telangana?",
-    a: "No. Under Section 18(e) of the Registration Act, 1908, registering a Will is optional across Telangana. An unregistered Will signed on plain white paper before two independent witnesses is legally valid. However, registering your Will at the local Sub-Registrar Office via IGRS Telangana provides strong legal evidentiary value and streamlines GHMC property mutation.",
+    a: "No. Under Section 18(e) of the Registration Act, 1908, registering a Will is optional across Telangana. An unregistered Will signed on plain white paper before two neutral witnesses is valid. Still, registering your Will at the local Sub-Registrar Office via IGRS Telangana provides strong legal evidentiary value and streamlines GHMC property mutation.",
   },
   {
     q: "Is court probate required for a Will in Hyderabad?",
-    a: "No. Under Section 213 read with Section 57 of the Indian Succession Act, 1925, probate is mandatory only in the historical presidency towns of Mumbai, Kolkata, and Chennai. Hyderabad and Telangana are non-presidency jurisdictions. The Hon'ble High Court for the State of Telangana has confirmed that obtaining court probate is not mandatory for Hindu, Sikh, Jain, and Buddhist Wills.",
+    a: "No. Probate is no longer mandatory anywhere in India. The Repealing and Amending Act, 2025 removed Section 213, the old rule for Mumbai, Kolkata, and Chennai. The Hon'ble High Court for the State of Telangana has confirmed that obtaining court probate is not mandatory for Hindu, Sikh, Jain, and Buddhist Wills.",
   },
   {
-    q: "What is the official government fee to register a Will in Hyderabad?",
-    a: "Wills are completely exempt from stamp duty across Telangana under the Indian Stamp Act, 1899 (₹0 stamp duty). At the Sub-Registrar Office, you only pay a nominal government registration fee under the IGRS Telangana schedule (typically ₹200 to ₹1,000) along with minor computerized scanning charges. There are no percentage-based property taxes for registering a Will.",
+    q: "What is the government fee to register a Will in Hyderabad?",
+    a: "Wills are fully exempt from stamp duty across Telangana under the Indian Stamp Act, 1899 (₹0 stamp duty). At the Sub-Registrar Office, you only pay a small government registration fee under the IGRS Telangana schedule (often ₹200 to ₹1,000) along with minor digital scanning charges. There are no percentage-based property taxes for registering a Will.",
   },
   {
     q: "How do I book an online appointment on the IGRS Telangana portal?",
-    a: "Appointments are booked through the official Registration and Stamps Department portal (registration.telangana.gov.in). You select your district (Hyderabad, Ranga Reddy, or Medchal-Malkajgiri), choose your local Sub-Registrar Office, enter testator and witness identification details, pay the nominal fee, and download your e-appointment slip with a designated time slot.",
+    a: "Appointments are booked through the official Registration and Stamps Department portal (registration.telangana.gov.in). You select your district (Hyderabad, Ranga Reddy, or Medchal-Malkajgiri), choose your local Sub-Registrar Office, enter testator and witness identification details, pay the small fee, and download your e-appointment slip with a named time slot.",
   },
   {
-    q: "Can a Telangana Sub-Registrar visit an elderly testator at home for registration?",
-    a: "Yes. Under Section 31 of the Registration Act, 1908, senior citizens, bedridden individuals, or hospital patients can request a home visit by the Sub-Registrar. You must submit a doctor's medical fitness certificate from a registered MBBS practitioner and pay the prescribed government attendance commission. Our Hyderabad legal team assists with the complete doorstep procedure.",
+    q: "Can a Telangana Sub-Registrar visit an older testator at home for registration?",
+    a: "Yes. Under Section 31 of the Registration Act, 1908, seniors, bedridden people, or hospital patients can request a home visit by the Sub-Registrar. You must submit a doctor's medical fitness certificate from a registered MBBS practitioner and pay the prescribed government attendance commission. Our Hyderabad legal team assists with the complete doorstep procedure.",
   },
   {
     q: "How does a registered Will help in transferring GHMC property or HMDA plots?",
@@ -114,7 +114,7 @@ export const HYDERABAD_FAQS = [
   },
   {
     q: "What are the rules for daughters and ancestral property in Telugu families?",
-    a: "Telangana and Andhra Pradesh pioneered equal rights for daughters through AP Act 13 of 1986, which was later codified nationally in the Hindu Succession (Amendment) Act 2005. Daughters are coparceners by birth with equal rights in ancestral property (Pithrurjitha Asthi). A testator can only bequeath their undivided share in coparcenary property, while retaining 100% testamentary freedom over self-acquired assets (Swajitha Asthi).",
+    a: "Telangana and Andhra Pradesh pioneered equal rights for daughters through AP Act 13 of 1986, which was later codified nationally in the Hindu Succession (Amendment) Act 2005. Daughters are coparceners by birth with equal rights in ancestral property (Pithrurjitha Asthi). A testator can only leave their undivided share in coparcenary property, while retaining 100% testamentary freedom over self-acquired assets (Swajitha Asthi).",
   },
   {
     q: "Can Cyberabad IT professionals include US RSUs, ESOPs, and crypto in a Hyderabad Will?",
@@ -151,7 +151,7 @@ export default function HyderabadLocationPage() {
         url: canonicalUrl,
         name: "Will Drafting in Hyderabad: Online Will & Asset Planning",
         description:
-          "Draft a legally valid Will in Hyderabad. Easy filing via IGRS Telangana, asset estate, and experienced lawyer review for your.",
+          "Draft a valid Will in Hyderabad. Easy registration via IGRS Telangana, property succession, and experienced lawyer review for your.",
         isPartOf: {
           "@type": "WebSite",
           "@id": "https://www.willdrafting.in/#website",
@@ -198,7 +198,7 @@ export default function HyderabadLocationPage() {
         "@id": `${canonicalUrl}#legalservice`,
         name: "WillDrafting Hyderabad - Estate Planning & IGRS Telangana Registration",
         description:
-          "Professional Will drafting, lawyer check, and SRO office e-filing support across Hyderabad, Secunderabad, and Cyberabad.",
+          "Expert Will drafting, lawyer check, and SRO office e-filing support across Hyderabad, Secunderabad, and Cyberabad.",
         url: canonicalUrl,
         image: imageUrl,
         telephone: "+91-8700343611",
@@ -231,14 +231,14 @@ export default function HyderabadLocationPage() {
           { "@type": "City", name: "Malkajgiri" },
           { "@type": "City", name: "Uppal" },
         ],
-        priceRange: "₹1,990 - ₹9,990",
+        priceRange: "₹2,490 - ₹9,990",
         hasOfferCatalog: {
           "@type": "OfferCatalog",
           name: "Hyderabad Will Drafting & Registration Services",
           itemListElement: [
             {
               "@type": "Offer",
-              price: "1990",
+              price: "2490",
               priceCurrency: "INR",
               itemOffered: {
                 "@type": "Service",
@@ -271,14 +271,14 @@ export default function HyderabadLocationPage() {
         "@id": `${canonicalUrl}#howto`,
         name: "How to Draft and Register a Will in Hyderabad",
         description:
-          "Five clear steps to create a legally binding Will and register it before the SRO in Hyderabad.",
+          "Five clear steps to create a binding Will and register it before the SRO in Hyderabad.",
         totalTime: "P3D",
         step: [
           {
             "@type": "HowToStep",
             position: 1,
             name: "List Your Assets and Beneficiaries",
-            text: "List your Hyderabad real estate including GHMC flats, HMDA plots, bank FDs, demat holdings, and jewellery. Name your heirs and an executor.",
+            text: "List your Hyderabad real estate including GHMC flats, HMDA plots, bank FDs, demat holdings, and jewellery. Name your beneficiaries and an executor.",
           },
           {
             "@type": "HowToStep",
@@ -290,19 +290,19 @@ export default function HyderabadLocationPage() {
             "@type": "HowToStep",
             position: 3,
             name: "Execute Before Two Witnesses",
-            text: "Print the Will on plain A4 paper and sign each page in the presence of two independent adult witnesses who are not heirs under the Will.",
+            text: "Print the Will on plain A4 paper and sign each page in the presence of two neutral adult witnesses who are not beneficiaries under the Will.",
           },
           {
             "@type": "HowToStep",
             position: 4,
             name: "Book IGRS Telangana Portal Slot",
-            text: "Book an e-appointment on the IGRS Telangana portal (filing.telangana.gov.in) for your local SRO office and pay the nominal government fee.",
+            text: "Book an e-appointment on the IGRS Telangana portal (registration.telangana.gov.in) for your local SRO office and pay the small government fee.",
           },
           {
             "@type": "HowToStep",
             position: 5,
             name: "Complete Biometric Verification at Sub-Registrar Office",
-            text: "Visit the SRO office with your two witnesses and original IDs for biometric thumb check, digital photo capture, and official Book-III filing.",
+            text: "Visit the SRO office with your two witnesses and original IDs for biometric thumb check, digital photo capture, and official Book-III registration.",
           },
         ],
       },

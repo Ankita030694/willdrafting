@@ -56,7 +56,7 @@ const TOC_ITEMS = [
 const FAQS = [
   {
     q: "Can an arbitration clause stop a civil court land suit?",
-    a: "Yes. When all heirs sign a family deal with a Section 7 clause, you can stop a civil suit fast. Under Section 8 of the Act, ask the judge to send the case to a private judge before you file your main reply. The civil judge must stop the suit.",
+    a: "Yes. When all heirs sign a family settlement with a Section 7 clause, you can stop a civil suit fast. Under Section 8 of the Act, ask the judge to send the case to a private judge before you file your main reply. The civil judge must stop the suit.",
   },
   {
     q: "What did Vidya Drolia say about family property arbitration?",
@@ -84,7 +84,7 @@ const FAQS = [
   },
   {
     q: "Can an arbitration clause decide probate or a fake Will fight?",
-    a: "No. Under Vidya Drolia, a probate grant binds the whole world (in rem), so only a probate court tests if a Will is true. Once heirs make peace and sign a family deal to split shares, any breach of that deal goes to arbitration.",
+    a: "No. Under Vidya Drolia, a probate grant binds the whole world (in rem), so only a probate court tests if a Will is true. Once heirs make peace and sign a family settlement to split shares, any breach of that deal goes to arbitration.",
   },
 ];
 
@@ -465,7 +465,7 @@ The legal Seat and Venue of arbitration shall be [City, State, e.g., New Delhi /
               </h2>
               <div className="bg-white rounded-2xl border border-slate-200/90 p-5 sm:p-6 shadow-xs space-y-4 text-xs sm:text-sm text-slate-700 leading-relaxed">
                 <p>
-                  Indian kin often sign a family deal to split a home, shop, or plot in peace. Yet years later, one
+                  Indian kin often sign a family settlement to split a home, shop, or plot in peace. Yet years later, one
                   brother may break his word. He may hold back rent, keep the house keys, or file a civil suit to stall
                   the land for 20 years.
                 </p>
@@ -659,7 +659,7 @@ The legal Seat and Venue of arbitration shall be [City, State, e.g., New Delhi /
                     <tr className="hover:bg-slate-50">
                       <td className="p-3.5 font-bold text-slate-900">House &amp; Land Split</td>
                       <td className="p-3.5 font-semibold text-emerald-800">
-                        Enforcing agreed plot lines, key handover, and sale cash under a signed family deal
+                        Enforcing agreed plot lines, key handover, and sale cash under a signed family settlement
                       </td>
                       <td className="p-3.5">
                         Voiding a sale deed held by an outside buyer (affects third-party rights)
@@ -671,7 +671,7 @@ The legal Seat and Venue of arbitration shall be [City, State, e.g., New Delhi /
                         Splitting shares after all heirs sign a peace deal
                       </td>
                       <td className="p-3.5">
-                        Granting or ending Probate or Letters of Care in court
+                        Granting or ending Probate or Letters of Administration in court
                       </td>
                     </tr>
                     <tr className="hover:bg-slate-50">
@@ -686,7 +686,7 @@ The legal Seat and Venue of arbitration shall be [City, State, e.g., New Delhi /
                     <tr className="hover:bg-slate-50">
                       <td className="p-3.5 font-bold text-slate-900">Family Firms</td>
                       <td className="p-3.5 font-semibold text-emerald-800">
-                        Firm wind-up, non-compete terms, and share buybacks in a family deal
+                        Firm wind-up, non-compete terms, and share buybacks in a family settlement
                       </td>
                       <td className="p-3.5">
                         Public insolvency pleas or NCLT firm wind-up suits
@@ -716,7 +716,7 @@ The legal Seat and Venue of arbitration shall be [City, State, e.g., New Delhi /
                 4. Pre-Litigation Mediation &amp; Arbitration Clause
               </h3>
               <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                Put this two-step clause in your family deal or oral note. It meets Section 7 rules, uses the Mediation
+                Put this two-step clause in your family settlement or oral note. It meets Section 7 rules, uses the Mediation
                 Act, 2023, and respects Vidya Drolia limits.
               </p>
 
@@ -1023,7 +1023,7 @@ The legal Seat and Venue of arbitration shall be [City, State, e.g., New Delhi /
                     1. Hari Shankar Singhania v. Gaur Hari Singhania (2006) 4 SCC 658
                   </div>
                   <p className="text-xs text-slate-600">
-                    Family deals hold high value in Indian law. Courts back private dispute clauses in family pacts to
+                    Family settlements hold high value in Indian law. Courts back private dispute clauses in family pacts to
                     keep peace. The 3-year clock starts only when peace talks fail for good.
                   </p>
                 </div>
@@ -1430,8 +1430,8 @@ The legal Seat and Venue of arbitration shall be [City, State, e.g., New Delhi /
               <div className="p-4 rounded-xl bg-white/80 border border-slate-200">
                 <p className="text-xs font-bold text-slate-900 mb-1">Why Add This Clause Now?</p>
                 <p className="text-xs text-slate-600 leading-relaxed">
-                  A signed family deal stays strong only when backed by fast rules. An arbitration clause stops long
-                  civil court fights. You keep peace and save years of legal fees.
+                  A signed family settlement stays strong only when backed by fast rules. An arbitration clause stops long
+                  civil court cases. You keep peace and save years of legal fees.
                 </p>
               </div>
               <div className="p-4 rounded-xl bg-white/80 border border-slate-200">

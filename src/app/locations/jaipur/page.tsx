@@ -11,7 +11,7 @@ export const metadata: Metadata = {
     absolute: "Will Drafting in Jaipur: Online Will & Succession Guide",
   },
   description:
-    "Draft a legally binding Will in Jaipur. Expert guidance on ancestral property succession, Rajasthan Sub-Registrar registration, and estate safety.",
+    "Draft a binding Will in Jaipur. Expert guidance on ancestral property succession, Rajasthan Sub-Registrar registration, and estate safety.",
   keywords: [
     "will drafting in jaipur",
     "will registration rajasthan epanjiyan",
@@ -49,7 +49,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Will Drafting in Jaipur: Online Will & Succession Guide",
     description:
-      "Draft a legally binding Will in Jaipur. Expert guidance on ancestral property succession, Rajasthan Sub-Registrar registration, and estate safety.",
+      "Draft a binding Will in Jaipur. Expert guidance on ancestral property succession, Rajasthan Sub-Registrar registration, and estate safety.",
     url: "https://www.willdrafting.in/locations/jaipur",
     siteName: "WillDrafting.in",
     locale: "en_IN",
@@ -67,7 +67,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Will Drafting in Jaipur: Online Will & Succession Guide",
     description:
-      "Draft a legally binding Will in Jaipur. Expert guidance on ancestral property succession, Rajasthan Sub-Registrar registration, and estate safety.",
+      "Draft a binding Will in Jaipur. Expert guidance on ancestral property succession, Rajasthan Sub-Registrar registration, and estate safety.",
     images: ["https://www.willdrafting.in/images/will-drafting-in-jaipur-og.jpg"],
   },
   robots: {
@@ -82,23 +82,23 @@ export const metadata: Metadata = {
 const JAIPUR_FAQS = [
   {
     q: "Is Will registration mandatory in Jaipur and Rajasthan?",
-    a: "No. Under Section 18(e) of the Registration Act, 1908, registering a Will is optional in Rajasthan. A Will written on plain paper and signed before two independent witnesses is legally binding. However, registering your Will at the local Sub-Registrar Office via the ePanjiyan Rajasthan portal provides irrefutable government evidence. It prevents family property disputes and speeds up title mutation before the Jaipur Development Authority (JDA) and Nagar Nigam Jaipur.",
+    a: "No. Under Section 18(e) of the Registration Act, 1908, registering a Will is optional in Rajasthan. A Will written on plain paper and signed before two neutral witnesses is binding. Still, registering your Will at the local Sub-Registrar Office via the ePanjiyan Rajasthan portal provides irrefutable government evidence. It prevents family property disputes and speeds up title mutation before the Jaipur Development Authority (JDA) and Nagar Nigam Jaipur.",
   },
   {
     q: "Is court probate required for a Will in Jaipur?",
-    a: "No. Under Section 213 read with Section 57 of the Indian Succession Act, 1925, probate is compulsory only in the historical presidency towns of Mumbai, Kolkata, and Chennai. Jaipur is a non-presidency jurisdiction. The Rajasthan High Court has consistently affirmed that obtaining court probate is not mandatory for Hindu, Sikh, Jain, or Buddhist Wills in Rajasthan to establish testamentary inheritance.",
+    a: "No. Probate is no longer mandatory anywhere in India. The Repealing and Amending Act, 2025 removed Section 213, the old rule for Mumbai, Kolkata, and Chennai. The Rajasthan High Court has consistently affirmed that obtaining court probate is not mandatory for Hindu, Sikh, Jain, or Buddhist Wills in Rajasthan to establish testamentary inheritance.",
   },
   {
     q: "How does ancestral coparcenary property get handled in a Jaipur Will?",
-    a: "Under Mitakshara Hindu law prevailing in Rajasthan, ancestral family assets belong collectively to all coparceners. A testator cannot bequeath the entire ancestral property or ancestral Haveli. However, under Section 30 of the Hindu Succession Act, 1956, a testator can lawfully bequeath their individual undivided coparcenary interest alongside their self-acquired assets, safeguarding the legal rights of sons and daughters equally.",
+    a: "Under Mitakshara Hindu law prevailing in Rajasthan, ancestral family assets belong collectively to all coparceners. A testator cannot bequeath the entire ancestral property or ancestral Haveli. Still, under Section 30 of the Hindu Succession Act, 1956, a testator can lawfully bequeath their individual undivided coparcenary interest alongside their self-acquired assets, safeguarding the legal rights of sons and daughters equally.",
   },
   {
     q: "How does a registered Will help in transferring a JDA leasehold or freehold plot?",
     a: "The Jaipur Development Authority (JDA) requires reliable testamentary proof to substitute the deceased owner's name in 99-year lease deeds or freehold pattas. A registered Will serves as authentic proof before the JDA Single Window System (Jaipur Development Authority e-Services), avoiding expensive succession certificate petitions before civil courts.",
   },
   {
-    q: "What is the official government fee to register a Will in Rajasthan?",
-    a: "Wills are completely exempt from stamp duty across Rajasthan under the Rajasthan Stamp Act, 1998. At Jaipur Sub-Registrar offices, testators only pay a nominal flat registration fee of ₹100, plus official CSI and computer scanning charges of approximately ₹100 to ₹200. There are zero property-valuation percentage taxes.",
+    q: "What is the government fee to register a Will in Rajasthan?",
+    a: "Wills are fully exempt from stamp duty across Rajasthan under the Rajasthan Stamp Act, 1998. At Jaipur Sub-Registrar offices, testators only pay a small flat registration fee of ₹100, plus official CSI and computer scanning charges of about ₹100 to ₹200. There are zero property-valuation percentage taxes.",
   },
   {
     q: "How do I book an online appointment on the ePanjiyan Rajasthan portal?",
@@ -106,11 +106,11 @@ const JAIPUR_FAQS = [
   },
   {
     q: "Can a Jaipur Sub-Registrar visit a senior citizen at home for registration?",
-    a: "Yes. Under Section 31 of the Registration Act, 1908, elderly, bedridden, or unwell testators can request a home visit (Commission) by the Sub-Registrar in Jaipur. A medical certificate from an MBBS doctor and the official government commission fee must be submitted. Our Jaipur legal team manages the commission petition and doorstep biometric execution.",
+    a: "Yes. Under Section 31 of the Registration Act, 1908, elderly, bedridden, or unwell testators can request a home visit (Commission) by the Sub-Registrar in Jaipur. A medical certificate from an MBBS doctor and the government commission fee must be submitted. Our Jaipur legal team manages the commission petition and doorstep biometric execution.",
   },
   {
     q: "Can Non-Resident Indians (NRIs) make a Will for their properties in Jaipur?",
-    a: "Yes. NRIs owning villas, luxury apartments, or JDA plots in Jaipur can draft their Will online. They can execute it abroad before two independent witnesses, or register it formally during a visit to Jaipur at the local Sub-Registrar office, or appoint an executor or Power of Attorney for local estate representation.",
+    a: "Yes. NRIs owning villas, luxury flats, or JDA plots in Jaipur can draft their Will online. They can execute it abroad before two neutral witnesses, or register it formally during a visit to Jaipur at the local Sub-Registrar office, or appoint an executor or Power of Attorney for local estate representation.",
   },
 ];
 
@@ -139,7 +139,7 @@ export default function JaipurLocationPage() {
         url: canonicalUrl,
         name: "Will Drafting in Jaipur: Online Will & Succession Guide",
         description:
-          "Draft a legally binding Will in Jaipur. Expert guidance on family asset estate, Rajasthan SRO filing, and estate safety.",
+          "Draft a binding Will in Jaipur. Expert guidance on ancestral property succession, Rajasthan SRO registration, and estate safety.",
         isPartOf: {
           "@type": "WebSite",
           "@id": "https://www.willdrafting.in/#website",
@@ -186,7 +186,7 @@ export default function JaipurLocationPage() {
         "@id": `${canonicalUrl}#legalservice`,
         name: "WillDrafting Jaipur - Estate Planning & SRO Registration",
         description:
-          "Professional Will drafting, lawyer check, and Rajasthan SRO office ePanjiyan filing support across Jaipur circles.",
+          "Expert Will drafting, lawyer check, and Rajasthan SRO office ePanjiyan registration support across Jaipur circles.",
         url: canonicalUrl,
         image: imageUrl,
         telephone: "+91-8700343611",
@@ -216,14 +216,14 @@ export default function JaipurLocationPage() {
           { "@type": "City", name: "Sanganer" },
           { "@type": "City", name: "Amer" },
         ],
-        priceRange: "₹1,990 - ₹9,990",
+        priceRange: "₹2,490 - ₹9,990",
         hasOfferCatalog: {
           "@type": "OfferCatalog",
           name: "Jaipur Will Drafting & Registration Services",
           itemListElement: [
             {
               "@type": "Offer",
-              price: "1990",
+              price: "2490",
               priceCurrency: "INR",
               itemOffered: {
                 "@type": "Service",
@@ -256,26 +256,26 @@ export default function JaipurLocationPage() {
         "@id": `${canonicalUrl}#howto`,
         name: "How to Draft and Register a Will in Jaipur Rajasthan",
         description:
-          "Five clear steps to create a legally binding Will and register it before the SRO in Jaipur using ePanjiyan Rajasthan.",
+          "Five clear steps to create a binding Will and register it before the SRO in Jaipur using ePanjiyan Rajasthan.",
         totalTime: "P3D",
         step: [
           {
             "@type": "HowToStep",
             position: 1,
             name: "Catalog Assets and Beneficiaries",
-            text: "List your Jaipur assets including JDA plots, freehold houses, family joint shares, bank deposits, and demat folios. Nominate heirs and an executor.",
+            text: "List your Jaipur properties including JDA plots, freehold houses, ancestral coparcenary shares, bank deposits, and demat folios. Nominate beneficiaries and an executor.",
           },
           {
             "@type": "HowToStep",
             position: 2,
             name: "Draft Will with Mitakshara & JDA Clauses",
-            text: "Draft your Will using our online legal platform or with a senior lawyer to incorporate family joint protections, revocation, and JDA transfer covenants.",
+            text: "Draft your Will using our online legal platform or with a senior lawyer to incorporate ancestral coparcenary protections, revocation, and JDA transfer covenants.",
           },
           {
             "@type": "HowToStep",
             position: 3,
             name: "Execute Before Two Witnesses",
-            text: "Print the Will on standard white A4 sheets and sign every page in the presence of two independent adult witnesses who are not heirs.",
+            text: "Print the Will on standard white A4 sheets and sign every page in the presence of two independent adult witnesses who are not beneficiaries.",
           },
           {
             "@type": "HowToStep",
@@ -287,7 +287,7 @@ export default function JaipurLocationPage() {
             "@type": "HowToStep",
             position: 5,
             name: "Complete Biometrics at Jaipur SRO",
-            text: "Visit the designated Jaipur SRO office with witnesses and original photo IDs for biometric check, photo capture, and official Book III deed filing.",
+            text: "Visit the designated Jaipur SRO office with witnesses and original photo IDs for biometric check, photo capture, and official Book III deed registration.",
           },
         ],
       },

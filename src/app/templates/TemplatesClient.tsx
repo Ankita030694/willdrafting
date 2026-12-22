@@ -267,7 +267,7 @@ export default function TemplatesClient({ initialTemplates }: TemplatesClientPro
                   Section 63 Compliant
                 </h3>
                 <p className="text-xs sm:text-sm text-[#49585F] leading-relaxed">
-                  Every template strictly enforces the two-witness witness signing rules
+                  Every template strictly enforces the two-witness attestation rules
                   and legal capacity guidelines under the Indian Succession Act, 1925.
                 </p>
               </div>
@@ -283,7 +283,7 @@ export default function TemplatesClient({ initialTemplates }: TemplatesClientPro
                 </h3>
                 <p className="text-xs sm:text-sm text-[#49585F] leading-relaxed">
                   Under settled Indian law, Wills do not require expensive stamp paper
-                  or needed filing to be legally enforceable in probate courts.
+                  or mandatory registration to be legally enforceable in probate courts.
                 </p>
               </div>
             </div>
@@ -297,7 +297,7 @@ export default function TemplatesClient({ initialTemplates }: TemplatesClientPro
                   Lawyer Vetted Formats
                 </h3>
                 <p className="text-xs sm:text-sm text-[#49585F] leading-relaxed">
-                  Drafted, reviewed, and battle-tested by estate lawyers at AMA
+                  Drafted, reviewed, and battle-tested by succession lawyers at AMA
                   Legal Solutions for court-readiness across all Indian jurisdictions.
                 </p>
               </div>

@@ -336,7 +336,7 @@ const SUCCESSION_COMPARISON_ROWS = [
     parameter: "High Court Probate Resealing",
     kenyanWill: "Needs 18-36 month Section 228 court suit",
     singleGlobalWill: "Kenyan probate delays freeze Indian estates",
-    separateIndianWill: "Zero probate needed in non-presidency towns",
+    separateIndianWill: "No probate needed by law in India",
   },
   {
     parameter: "Stamp Duty & Signing",

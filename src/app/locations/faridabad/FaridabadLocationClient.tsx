@@ -83,7 +83,7 @@ const FARIDABAD_SRO_HUBS = [
   {
     id: "greater-faridabad",
     name: "Greater Faridabad / Neharpar Hub",
-    sro: "Joint Sub-Registrar / Sector 12 Jurisdictional Desk",
+    sro: "Joint SRO / Sector 12 Jurisdictional Desk",
     address: "Mini Secretariat Complex (Neharpar Revenue Zone Desk), Sector 12, Faridabad - 121007",
     areas: "Sectors 75 to 89, BPTP Parklands, Omaxe Heights, Puri Pranayam, KLJ Platinum, SRS Pearl, RPS Savana",
     timings: "9:00 AM to 5:00 PM (Monday to Friday, Haryana Govt holidays closed)",
@@ -93,7 +93,7 @@ const FARIDABAD_SRO_HUBS = [
     name: "Dhauj & Tigaon Sub-Tehsil",
     sro: "Sub-Tehsil Office, Dhauj & Tigaon",
     address: "Rural Sub-Tehsil Administrative Block, Tigaon-Faridabad Belt, Faridabad Rural",
-    areas: "Dhauj, Tigaon, Dayalpur, Aravalli foothill farmhouses, rural agricultural revenue circles",
+    areas: "Dhauj, Tigaon, Dayalpur, Aravalli foothill farmhouses, rural farm revenue circles",
     timings: "9:00 AM to 5:00 PM (Monday to Friday, Haryana Govt holidays closed)",
   },
 ];
@@ -107,44 +107,44 @@ const INITIAL_CHECKLIST = [
   },
   {
     id: "item-2",
-    label: "Original Aadhaar Card & PAN of Will maker",
+    label: "Aadhaar Card & PAN of Will maker",
     detail: "Essential for biometric identity validation, electronic thumbprint, and digital photo capture at the SRO counter.",
     checked: true,
   },
   {
     id: "item-3",
-    label: "Two Independent Adult Witnesses with Aadhaar",
-    detail: "Must carry original photo IDs and must not be heirs receiving any asset or bequest under the Will.",
+    label: "Two Neutral Adult Witnesses with Aadhaar",
+    detail: "Must carry photo IDs and must not be beneficiaries receiving any asset or bequest under the Will.",
     checked: true,
   },
   {
     id: "item-4",
-    label: "Doctor Sound Mind Note (MBBS / MD)",
-    detail: "Strongly advised for senior citizens aged 60+. Certifies sound sound mind and alert cognitive mind.",
+    label: "Doctor Mental Fitness Certificate (MBBS / MD)",
+    detail: "Strongly advised for seniors aged 60+. Certifies sound mind and alert cognitive mind.",
     checked: false,
   },
   {
     id: "item-5",
     label: "Jamabandi Haryana e-Appointment Slot Slip",
-    detail: "Official token appointment slip generated via jamabandi.nic.in with nominal government service charge receipt.",
+    detail: "Official token appointment slip generated via jamabandi.nic.in with small government service charge receipt.",
     checked: false,
   },
   {
     id: "item-6",
     label: "HSVP Allotment Letter / Conveyance Deed",
-    detail: "For plotted sectors (HUDA / HSVP), provides clear sector number, plot measurement, and filed owner records.",
+    detail: "For plotted sectors (HUDA / HSVP), provides clear sector number, plot measurement, and registered owner records.",
     checked: false,
   },
   {
     id: "item-7",
-    label: "MCF Asset Tax Receipt & Assigned Asset ID",
-    detail: "City City Board of Faridabad tax receipt or NDC showing checked asset coordinates for smooth name change.",
+    label: "MCF Property Tax Receipt & Assigned Property ID",
+    detail: "Municipal Corporation of Faridabad tax receipt or NDC showing checked asset coordinates for smooth name change.",
     checked: false,
   },
   {
     id: "item-8",
-    label: "Apartment Buyer Pact or Society Share Paper",
-    detail: "For high-rise condominiums in Greater Faridabad (Neharpar) detailing tower, unit number, and parking allocation.",
+    label: "Apartment Buyer Agreement or Society Share Certificate",
+    detail: "For high-rise flats in Greater Faridabad (Neharpar) detailing tower, unit number, and parking allocation.",
     checked: false,
   },
 ];
@@ -241,7 +241,7 @@ export default function FaridabadLocationClient({ faqs }: Props) {
               </h1>
 
               <p className="text-base sm:text-lg text-slate-200 leading-relaxed font-normal max-w-2xl">
-                Draft a legally watertight Will for your HSVP plotted sectors, independent builder floors, Greater Faridabad high-rises, and Mathura Road plant units. Get Punjab &amp; Haryana High Court lawyer drafting, Jamabandi Haryana slot booking, and Section 31 doorstep signing.
+                Draft a legally watertight Will for your HSVP plotted sectors, independent builder floors, Greater Faridabad high-rises, and Mathura Road industrial units. Get Punjab &amp; Haryana High Court lawyer drafting, Jamabandi Haryana slot booking, and Section 31 doorstep signing.
               </p>
 
               <div className="pt-2 flex flex-col sm:flex-row items-stretch sm:items-center gap-4">
@@ -258,7 +258,7 @@ export default function FaridabadLocationClient({ faqs }: Props) {
                   className="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-full bg-white/10 text-white font-bold text-sm sm:text-base hover:bg-white/15 transition-all border border-white/20 text-center"
                 >
                   <MapPin className="w-4 h-4 text-rose-300" />
-                  <span>Faridabad SRO Directory</span>
+                  <span>Faridabad SRO List</span>
                 </a>
               </div>
 
@@ -297,7 +297,7 @@ export default function FaridabadLocationClient({ faqs }: Props) {
               <div className="mt-3 flex items-center justify-between px-2 text-xs text-slate-300">
                 <span className="flex items-center gap-1.5 font-medium text-slate-300">
                   <Sparkles className="w-3.5 h-3.5 text-[#C65378]" />
-                  Faridabad Urban &amp; HSVP Estate Blueprint
+                  Faridabad Urban &amp; HSVP Succession Blueprint
                 </span>
                 <button
                   onClick={() => setShowHighResModal(true)}
@@ -342,7 +342,7 @@ export default function FaridabadLocationClient({ faqs }: Props) {
             {/* Stat 3 */}
             <div className="bg-white/70 sm:bg-transparent rounded-xl sm:rounded-none p-2.5 sm:p-3 border border-[#172228]/10 sm:border-0 md:border-l md:border-[#172228]/10 shadow-2xs sm:shadow-none flex flex-col items-center justify-center">
               <span className="block text-sm min-[390px]:text-base sm:text-xl lg:text-2xl font-extrabold text-[#172228] tracking-tight leading-tight whitespace-nowrap">
-                A Choice Probate
+                Optional Probate
               </span>
               <span className="text-[9px] min-[390px]:text-[10px] sm:text-xs font-bold uppercase tracking-wider text-[#55636D] mt-1 leading-tight">
                 Punjab &amp; Haryana HC Rule
@@ -489,10 +489,10 @@ export default function FaridabadLocationClient({ faqs }: Props) {
                   <div className="p-4 rounded-2xl bg-slate-50/70 border border-slate-100 space-y-1.5">
                     <div className="flex items-center gap-2 font-bold text-sm text-slate-900">
                       <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0" />
-                      <span>A Choice Filing</span>
+                      <span>Optional Filing</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Wills written on standard white paper and attested by two witnesses are legally binding in Faridabad under Section 18(e) of the Filing Act, 1908. SRO filing at Sector 12 Mini Secretariat is a choice but eliminates future validity fights.
+                      Wills written on standard white paper and attested by two witnesses are binding in Faridabad under Section 18(e) of the Registration Act, 1908. SRO registration at Sector 12 Mini Secretariat is optional but ends future validity fights.
                     </p>
                   </div>
 
@@ -502,7 +502,7 @@ export default function FaridabadLocationClient({ faqs }: Props) {
                       <span>Probate Not Needed</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Under Punjab &amp; Haryana High Court rulings, probate is non-needed in Haryana for Hindus, Sikhs, Jains, Buddhists, and Christians. Heirs bypass civil court probate petitions and transfer asset directly.
+                      Under Punjab &amp; Haryana High Court rulings, probate is non-mandatory in Haryana for Hindus, Sikhs, Jains, Buddhists, and Christians. Beneficiaries bypass civil court probate petitions and transfer asset directly.
                     </p>
                   </div>
 
@@ -512,7 +512,7 @@ export default function FaridabadLocationClient({ faqs }: Props) {
                       <span>HSVP &amp; MCF Direct Name Change</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Haryana Shehri Vikas Pradhikaran (HSVP) and City City Board of Faridabad (MCF) update ownership registers, Asset IDs, and sector plot records directly on the basis of a filed Will.
+                      Haryana Shehri Vikas Pradhikaran (HSVP) and Municipal Corporation of Faridabad (MCF) update ownership registers, Asset IDs, and sector plot records straight on the basis of a registered Will.
                     </p>
                   </div>
 
@@ -522,7 +522,7 @@ export default function FaridabadLocationClient({ faqs }: Props) {
                       <span>Nominal SRO Fee &amp; ₹0 Stamp Duty</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Wills are 100% exempt from Haryana stamp duty. Filing at Faridabad Tehsil incurs only a flat ₹100 filing fee plus nominal Jamabandi portal computerization service charges.
+                      Wills are 100% exempt from Haryana stamp duty. Filing at Faridabad Tehsil incurs only a flat ₹100 filing fee plus small Jamabandi portal computerization service charges.
                     </p>
                   </div>
                 </div>
@@ -537,10 +537,10 @@ export default function FaridabadLocationClient({ faqs }: Props) {
                   <span>STATUTORY FOUNDATION &amp; JURISPRUDENCE</span>
                 </div>
                 <h3 className="text-xl md:text-2xl font-extrabold text-slate-900 tracking-tight leading-snug">
-                  1. Legal Framework: Indian Succession Act in Faridabad
+                  1. Legal Rules: Indian Succession Act in Faridabad
                 </h3>
                 <p className="text-xs sm:text-sm text-slate-600 leading-relaxed max-w-4xl">
-                  Will estate across Faridabad District is governed by the Indian Succession Act, 1925, alongside specific state asset enactments including the Haryana Shehri Vikas Pradhikaran Act, 1977 and the Haryana City City Board Act, 1994. Whether bequeathing an independent home floor in Sector 14, an plant factory in Sector 24, or a multi-story apartment in Greater Faridabad, an enforceable Will requires strict adherence to legal principles:
+                  Testamentary succession across Faridabad District is governed by the Indian Succession Act, 1925, alongside specific state asset enactments including the Haryana Shehri Vikas Pradhikaran Act, 1977 and the Haryana Municipal Corporation Act, 1994. Whether leaving an independent home floor in Sector 14, a factory in Sector 24, or a multi-story flat in Greater Faridabad, an enforceable Will requires strict adherence to legal principles:
                 </p>
               </div>
 
@@ -551,7 +551,7 @@ export default function FaridabadLocationClient({ faqs }: Props) {
                   </div>
                   <h3 className="font-bold text-slate-900 text-sm">Will Capacity</h3>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    Any person of sound mind who has attained majority (18 years) can make a Will. For elderly Will makers in Faridabad, procuring a filed medical practitioner&apos;s mental fitness paper on the date of signing prevents future fights regarding cognitive decline or undue influence.
+                    Any person of sound mind aged 18 or above can make a Will. For elderly Will makers in Faridabad, a mental fitness certificate from a registered doctor on the signing date prevents future disputes about memory loss or undue influence.
                   </p>
                 </div>
 
@@ -561,7 +561,7 @@ export default function FaridabadLocationClient({ faqs }: Props) {
                   </div>
                   <h3 className="font-bold text-slate-900 text-sm">Signing &amp; Witness Signing</h3>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    The Will maker must sign or affix their thumb impression on each page of the Will. Crucially, the paper must be attested by at least two competent adult witnesses who observe the Will maker signing the Will and sign in each other&apos;s mutual presence.
+                    The Will maker must sign or affix their thumb impression on each page of the Will. The paper must be attested by at least two competent adult witnesses who observe the Will maker signing the Will and sign in each other&apos;s mutual presence.
                   </p>
                 </div>
 
@@ -571,7 +571,7 @@ export default function FaridabadLocationClient({ faqs }: Props) {
                   </div>
                   <h3 className="font-bold text-slate-900 text-sm">Witness Disqualification</h3>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    Under Section 67, any bequest made to an signing witness or to their spouse is void. In Faridabad, family members designated to inherit asset should never sign as witnesses; neutral family friends, neighbors, or long-standing professionals must be engaged.
+                    Under Section 67, any bequest made to an attesting witness or to their spouse is void. In Faridabad, kin named to inherit assets should never sign as witnesses; choose neutral friends or neighbors instead.
                   </p>
                 </div>
               </div>
@@ -579,37 +579,37 @@ export default function FaridabadLocationClient({ faqs }: Props) {
               {/* TESTAMENTARY VS INTESTATE COMPARISON */}
               <div className="rounded-2xl bg-white border border-slate-200/90 p-5 sm:p-6 shadow-xs space-y-4">
                 <h3 className="font-bold text-slate-900 text-sm sm:text-base">
-                  Estate Compared: Dying With a Will vs Dying Without a Will in Faridabad
+                  Succession Compared: Dying With a Will vs Dying Without a Will in Faridabad
                 </h3>
                 <div className="overflow-x-auto">
                   <table className="w-full text-xs text-left text-slate-600 border-collapse">
                     <thead>
                       <tr className="border-b border-slate-200 bg-slate-50/70 font-semibold text-slate-900">
                         <th className="py-3 px-4">Parameter</th>
-                        <th className="py-3 px-4">With a Filed Will</th>
+                        <th className="py-3 px-4">With a Registered Will</th>
                         <th className="py-3 px-4">Without a Will (No Will)</th>
                       </tr>
                     </thead>
                     <tbody className="divide-y divide-slate-100">
                       <tr>
                         <td className="py-3 px-4 font-bold text-slate-800">Asset Split</td>
-                        <td className="py-3 px-4 text-emerald-700 font-medium">As explicitly designated by the Will maker</td>
+                        <td className="py-3 px-4 text-emerald-700 font-medium">As clearly named by the Will maker</td>
                         <td className="py-3 px-4 text-rose-700">Divided strictly per legal personal laws among all Class-I heirs</td>
                       </tr>
                       <tr>
                         <td className="py-3 px-4 font-bold text-slate-800">HSVP Plot Name Change</td>
-                        <td className="py-3 px-4 text-emerald-700 font-medium">Direct substitution via filed Will and indemnity bond</td>
-                        <td className="py-3 px-4 text-rose-700">Requires all legal heirs to execute filed release deeds or court paper</td>
+                        <td className="py-3 px-4 text-emerald-700 font-medium">Direct substitution via registered Will and indemnity bond</td>
+                        <td className="py-3 px-4 text-rose-700">Requires all legal heirs to execute registered relinquishment deeds or court certificate</td>
                       </tr>
                       <tr>
-                        <td className="py-3 px-4 font-bold text-slate-800">MCF Asset ID Transfer</td>
-                        <td className="py-3 px-4 text-emerald-700 font-medium">Processed swiftly on ULB portal with filed Will</td>
+                        <td className="py-3 px-4 font-bold text-slate-800">MCF Property ID Transfer</td>
+                        <td className="py-3 px-4 text-emerald-700 font-medium">Processed swiftly on ULB portal with registered Will</td>
                         <td className="py-3 px-4 text-rose-700">Joint ownership recorded for all legal heirs, freezing unilateral sales or redevelopment</td>
                       </tr>
                       <tr>
                         <td className="py-3 px-4 font-bold text-slate-800">Family Fight Vulnerability</td>
                         <td className="py-3 px-4 text-emerald-700 font-medium">Minimized; clear exclusion clauses and mental capacity evidence</td>
-                        <td className="py-3 px-4 text-rose-700">Extremely high; split suits in Faridabad District Court often drag for 8-15 years</td>
+                        <td className="py-3 px-4 text-rose-700">Extremely high; partition suits in Faridabad District Court often drag for 8-15 years</td>
                       </tr>
                     </tbody>
                   </table>
@@ -625,10 +625,10 @@ export default function FaridabadLocationClient({ faqs }: Props) {
                   <span>REGISTRATION ACT 1908 COMPLIANCE</span>
                 </div>
                 <h3 className="text-xl md:text-2xl font-extrabold text-slate-900 tracking-tight leading-snug">
-                  2. Filing Rules: A Choice vs Government Filed
+                  2. Registration Rules: Optional vs Government Registered
                 </h3>
                 <p className="text-xs sm:text-sm text-slate-600 leading-relaxed max-w-4xl">
-                  Under Section 18(e) of the Filing Act, 1908, the filing of a Will is strictly a choice across India, including Haryana. An plain Will signed on an ordinary sheet of A4 paper before two witnesses is 100% legally enforceable in court. However, leaving a Will plain in an urban plant hub like Faridabad carries serious strategic disadvantages:
+                  Under Section 18(e) of the Registration Act, 1908, the registration of a Will is optional across India, including Haryana. An unregistered Will signed on an ordinary sheet of A4 paper before two witnesses is 100% valid in court. Still, leaving a Will unregistered in an urban industrial hub like Faridabad carries serious careful disadvantages:
                 </p>
               </div>
 
@@ -636,12 +636,12 @@ export default function FaridabadLocationClient({ faqs }: Props) {
                 <div className="rounded-2xl bg-white border border-slate-200/90 p-5 sm:p-6 shadow-xs space-y-3">
                   <div className="flex items-center gap-2.5 font-bold text-slate-900 text-sm sm:text-base">
                     <FileText className="w-5 h-5 text-slate-500" />
-                    <span>Plain Will on Plain Paper</span>
+                    <span>Unregistered Will on Plain Paper</span>
                   </div>
                   <ul className="space-y-2 text-xs text-slate-600">
                     <li className="flex items-start gap-2">
                       <Check className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
-                      <span>Legally valid under Section 63 Indian Succession Act without any stamp paper.</span>
+                      <span>Valid under Section 63 Indian Succession Act without any stamp paper.</span>
                     </li>
                     <li className="flex items-start gap-2">
                       <AlertTriangle className="w-4 h-4 text-amber-500 shrink-0 mt-0.5" />
@@ -649,11 +649,11 @@ export default function FaridabadLocationClient({ faqs }: Props) {
                     </li>
                     <li className="flex items-start gap-2">
                       <AlertTriangle className="w-4 h-4 text-amber-500 shrink-0 mt-0.5" />
-                      <span>HSVP estate officers and city offices often demand court declarations before accepting plain Wills.</span>
+                      <span>HSVP estate officers and city offices often demand court declarations before accepting unregistered Wills.</span>
                     </li>
                     <li className="flex items-start gap-2">
                       <AlertTriangle className="w-4 h-4 text-amber-500 shrink-0 mt-0.5" />
-                      <span>Burden of proving authenticity in court falls heavily on the heir if contested.</span>
+                      <span>Burden of proving authenticity in court falls heavily on the beneficiary if contested.</span>
                     </li>
                   </ul>
                 </div>
@@ -664,7 +664,7 @@ export default function FaridabadLocationClient({ faqs }: Props) {
                   </div>
                   <div className="flex items-center gap-2.5 font-bold text-slate-900 text-sm sm:text-base">
                     <ShieldCheck className="w-5 h-5 text-[#C65378]" />
-                    <span>Filed Will in Book III Custody</span>
+                    <span>Registered Will in Book III Custody</span>
                   </div>
                   <ul className="space-y-2 text-xs text-slate-600">
                     <li className="flex items-start gap-2">
@@ -677,11 +677,11 @@ export default function FaridabadLocationClient({ faqs }: Props) {
                     </li>
                     <li className="flex items-start gap-2">
                       <Check className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
-                      <span>Direct asset name change accepted by HSVP, MCF, builder agencies, and banks without civil suits.</span>
+                      <span>Direct property mutation accepted by HSVP, MCF, builder agencies, and banks without civil suits.</span>
                     </li>
                     <li className="flex items-start gap-2">
                       <Check className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
-                      <span>Certified government copies can be retrieved even if the original physical copy is misplaced.</span>
+                      <span>Certified government copies can be retrieved even if the original copy is misplaced.</span>
                     </li>
                   </ul>
                 </div>
@@ -693,13 +693,13 @@ export default function FaridabadLocationClient({ faqs }: Props) {
               <div className="space-y-3">
                 <div className="flex items-center gap-2 text-xs font-black uppercase tracking-wider text-[#C65378]">
                   <Scale className="w-4 h-4 text-[#C65378]" />
-                  <span>HIGH COURT RULING &amp; SECTION 213 EXEMPTION</span>
+                  <span>HIGH COURT RULING &amp; 2025 LAW CHANGE</span>
                 </div>
                 <h3 className="text-xl md:text-2xl font-extrabold text-slate-900 tracking-tight leading-snug">
                   3. Probate Rules: Punjab &amp; Haryana High Court Exemption
                 </h3>
                 <p className="text-xs sm:text-sm text-slate-600 leading-relaxed max-w-4xl">
-                  One of the most persistent misconceptions among asset owners in Faridabad is that every Will must be probated in a civil court before real estate can be transferred. In Haryana, this is legally untrue. The legal framework and binding High Court precedents provide complete clarity:
+                  One of the most common myths among property owners in Faridabad is that every Will must be probated in a civil court before real estate can be transferred. In Haryana, this is legally untrue. The legal rules and binding High Court precedents provide complete clarity:
                 </p>
               </div>
 
@@ -707,19 +707,19 @@ export default function FaridabadLocationClient({ faqs }: Props) {
                 <div className="p-4 rounded-xl bg-amber-50/60 border border-amber-200/70 text-xs text-amber-900 leading-relaxed space-y-1.5">
                   <div className="font-bold flex items-center gap-1.5 text-amber-950 text-sm">
                     <AlertTriangle className="w-4 h-4 text-amber-600 shrink-0" />
-                    <span>Legal Exemption under Section 213(2) Indian Succession Act</span>
+                    <span>Section 213 Was Removed in December 2025</span>
                   </div>
                   <p>
-                    Section 213(1) of the Indian Succession Act mandates court probate to set up a right as executor or legatee under a Will. However, sub-section (2) explicitly restricts this mandate to Wills signed within the presidential territories of Calcutta, Madras, and Bombay, or Wills relating to land and flats situated within those territories under Section 57(a) and (b).
+                    Probate is no longer mandatory anywhere in India. The Repealing and Amending Act, 2025 removed Section 213, the old rule for Mumbai, Kolkata, and Chennai.
                   </p>
                 </div>
 
                 <div className="space-y-3 text-xs sm:text-sm text-slate-700 leading-relaxed">
                   <p>
-                    The <strong>Punjab and Haryana High Court</strong> has reiterated across dozens of landmark judgments (including <em>Behari Lal Ram Charan v. Karam Chand</em> and subsequent Division Bench rulings) that Will instruments signed in Haryana, Punjab, or Chandigarh do not fall within the territorial ambit of Section 57(a) and (b).
+                    The <strong>Punjab and Haryana High Court</strong> has reiterated across dozens of landmark judgments (including <em>Behari Lal Ram Charan v. Karam Chand</em> and subsequent Division Bench rulings) that Will instruments signed in Haryana, Punjab, or Chandigarh do not need probate.
                   </p>
                   <p>
-                    So, <strong>probate is strictly non-needed in Faridabad</strong> for Hindus, Sikhs, Jains, Buddhists, and Christians. Heirs inheriting HSVP home plots, shop shops, builder floors, or bank deposits do not need to institute costly, multi-year probate proceedings in the Faridabad District and Sessions Court.
+                    So, <strong>probate is strictly non-mandatory in Faridabad</strong> for Hindus, Sikhs, Jains, Buddhists, and Christians. Beneficiaries inheriting HSVP housing plots, commercial shops, builder floors, or bank deposits do not need to institute costly, multi-year probate cases in the Faridabad District and Sessions Court.
                   </p>
                 </div>
 
@@ -727,13 +727,13 @@ export default function FaridabadLocationClient({ faqs }: Props) {
                   <div className="p-3.5 rounded-xl bg-slate-50 border border-slate-100 text-xs">
                     <span className="font-bold text-slate-900 block mb-1">Direct HSVP Sector Name Change</span>
                     <span className="text-slate-600">
-                      Estate officers across Faridabad HSVP sectors process name substitutions upon receipt of the filed Will, death paper, sworn note, and public notice in newspapers.
+                      Estate officers across Faridabad HSVP sectors process name substitutions upon receipt of the registered Will, death certificate, affidavit, and public notice in newspapers.
                     </span>
                   </div>
                   <div className="p-3.5 rounded-xl bg-slate-50 border border-slate-100 text-xs">
-                    <span className="font-bold text-slate-900 block mb-1">Financial Asset Transfer</span>
+                    <span className="font-bold text-slate-900 block mb-1">Financial Asset Transmission</span>
                     <span className="text-slate-600">
-                      Banks and mutual fund depositories in Faridabad release balances, Demat portfolios, and locker contents directly to designated Will heirs without requiring court letters of management.
+                      Banks and mutual fund depositories in Faridabad release balances, Demat holdings, and locker contents straight to named Will beneficiaries without requiring court letters of administration.
                     </span>
                   </div>
                 </div>
@@ -748,10 +748,10 @@ export default function FaridabadLocationClient({ faqs }: Props) {
                   <span>REGISTRATION HUBS &amp; JURISDICTIONS</span>
                 </div>
                 <h3 className="text-xl md:text-2xl font-extrabold text-slate-900 tracking-tight leading-snug">
-                  4. SRO Directory: Faridabad SRO Offices
+                  4. SRO List: Faridabad SRO Offices
                 </h3>
                 <p className="text-xs sm:text-sm text-slate-600 leading-relaxed max-w-4xl">
-                  Faridabad District comprises five principal SRO and Sub-Tehsil filing areas under the Revenue Office of Haryana. Use the free directory below to identify your designated SRO, office address, and area:
+                  Faridabad District comprises five principal SRO and Sub-Tehsil filing areas under the Revenue Department of Haryana. Use the free list below to identify your named SRO, office address, and area:
                 </p>
               </div>
 
@@ -822,7 +822,7 @@ export default function FaridabadLocationClient({ faqs }: Props) {
                     onClick={handleStartDraft}
                     className="inline-flex items-center gap-1.5 font-bold text-[#C65378] hover:text-[#a13c5d]"
                   >
-                    <span>Book Lawyer Accompaniment</span>
+                    <span>Book Lawyer Support</span>
                     <ArrowRight className="w-3.5 h-3.5" />
                   </a>
                 </div>
@@ -842,7 +842,7 @@ export default function FaridabadLocationClient({ faqs }: Props) {
                   5. Local Areas: Full Faridabad Coverage
                 </h3>
                 <p className="text-xs sm:text-sm text-slate-600 leading-relaxed max-w-4xl">
-                  Estate assets in Faridabad span prime plotted sectors with independent builder floors in Sectors 14, 15, and 16, modern high-rise condominiums across Greater Faridabad (Neharpar), established shop hubs in NIT, luxury villas near Surajkund, and auto-manufacturing plants along Mathura Road. Our legal lawyers provide bespoke Will drafting, Jamabandi Haryana slot scheduling, and SRO accompaniment across all key micro-markets:
+                  Estate assets in Faridabad span prime plotted sectors with independent builder floors in Sectors 14, 15, and 16, modern high-rise flats across Greater Faridabad (Neharpar), established shop hubs in NIT, high-end villas near Surajkund, and auto-manufacturing plants along Mathura Road. Our lawyers provide bespoke Will drafting, Jamabandi Haryana slot booking, and SRO support across all key micro-markets:
                 </p>
               </div>
 
@@ -872,7 +872,7 @@ export default function FaridabadLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Specialized <strong>Will drafting services in Sectors 14, 15, 16 &amp; 17</strong> for upscale HSVP independent bungalows, newly redeveloped builder floors, and shop SCOs. Formulates unequivocal floor-wise division, common roof access covenants, stilt parking rights, and mutual fund bequests to prevent future family fights.
+                      Expert <strong>Will drafting services in Sectors 14, 15, 16 &amp; 17</strong> for high-end HSVP bungalows, newly redeveloped builder floors, and shop SCOs. Formulates unequivocal floor-wise division, common roof access covenants, stilt parking rights, and mutual fund bequests to prevent future family fights.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -881,7 +881,7 @@ export default function FaridabadLocationClient({ faqs }: Props) {
                         <span>SRO Hub: Mini Secretariat, Sector 12</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Jamabandi online token booking, lawyer physical representation, and Section 31 doorstep signing for senior citizens.
+                        Jamabandi online token booking, lawyer physical representation, and Section 31 doorstep signing for seniors.
                       </p>
                     </div>
                   </div>
@@ -926,7 +926,7 @@ export default function FaridabadLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Customized <strong>Will drafting services in Greater Faridabad</strong> for high-rise condominiums, penthouse duplexes, and gated society flats across Sectors 75 to 89. Structures clean Apartment Owners Association (AOA) transfer clauses, builder maintenance clearances, and undivided common land share bequests.
+                      Custom <strong>Will drafting services in Greater Faridabad</strong> for high-rise flats, penthouse duplexes, and gated society flats across Sectors 75 to 89. Structures clean Apartment Owners Association (AOA) transfer clauses, builder maintenance clearances, and undivided common land share bequests.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -935,7 +935,7 @@ export default function FaridabadLocationClient({ faqs }: Props) {
                         <span>SRO Hub: Sector 12 Neharpar Desk</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        High-rise apartment title check, developer NOC steps, and expedited Jamabandi filing.
+                        High-rise flat title check, developer NOC processes, and faster Jamabandi filing.
                       </p>
                     </div>
                   </div>
@@ -979,7 +979,7 @@ export default function FaridabadLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Full <strong>Will drafting services in Sector 21C</strong> and surrounding sectors for premium home villas, builder floors, and doctor clinics near Surajkund road. Incorporates medical fitness certifications, surviving spouse life-interest protections, and smooth MCF Asset ID name change.
+                      Full <strong>Will drafting services in Sector 21C</strong> and surrounding sectors for premium villas, builder floors, and doctor clinics near Surajkund road. Incorporates medical fitness certifications, surviving spouse life-interest safeguards, and smooth MCF Property ID name change.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -988,7 +988,7 @@ export default function FaridabadLocationClient({ faqs }: Props) {
                         <span>SRO Hub: Sector 12 Mini Secretariat</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Seamless Jamabandi token booking, independent witness witness signing, and doorstep check for seniors.
+                        Smooth Jamabandi token booking, neutral witness attestation, and doorstep check for seniors.
                       </p>
                     </div>
                   </div>
@@ -1032,7 +1032,7 @@ export default function FaridabadLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Tailored <strong>Will drafting services in NIT Faridabad</strong> and Sainik Colony for shop shop owners, established traders, and home floor owners. Resolves joint family family asset ambiguities, ensures clear sole proprietorship and retail enterprise estate, and eliminates split lawsuits.
+                      Tailored <strong>Will drafting services in NIT Faridabad</strong> and Sainik Colony for commercial shop owners, established traders, and home floor owners. Resolves coparcenary family asset ambiguities, ensures clear sole proprietorship and retail firm succession, and ends partition lawsuits.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1041,7 +1041,7 @@ export default function FaridabadLocationClient({ faqs }: Props) {
                         <span>SRO Hub: SDM Badkhal &amp; Sector 12</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Shop asset inventory, trading firm partner shares, and Book III filing filing.
+                        Shop asset inventory, trading firm partner shares, and Book III filing.
                       </p>
                     </div>
                   </div>
@@ -1066,7 +1066,7 @@ export default function FaridabadLocationClient({ faqs }: Props) {
                     <div className="flex items-center justify-between gap-2">
                       <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-rose-50 text-[#C65378] border border-rose-100">
                         <MapPin className="w-3.5 h-3.5" />
-                        South Delhi Border Luxury Belt
+                        South Delhi Border High-end Belt
                       </span>
                       <span className="text-[11px] font-semibold text-slate-500 bg-slate-100 px-2.5 py-1 rounded-lg">
                         SRO Badkhal
@@ -1085,7 +1085,7 @@ export default function FaridabadLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Bespoke <strong>Will drafting services in Charmwood Village</strong> and Surajkund for high-net-worth families, senior retired bureaucrats, and luxury apartment owners. Structures multi-local Delhi-Haryana estate plans, bank locker access, and cross-state real estate bequests under the Indian Succession Act.
+                      Bespoke <strong>Will drafting services in Charmwood Village</strong> and Surajkund for high-net-worth families, senior retired bureaucrats, and high-end flat owners. Structures multi-local Delhi-Haryana estate plans, bank locker access, and cross-state real estate bequests under the Indian Succession Act.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1094,13 +1094,13 @@ export default function FaridabadLocationClient({ faqs }: Props) {
                         <span>SRO Hub: Badkhal SDM Complex</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Section 31 home visits for elderly residents, private estate inventory, and Jamabandi slot booking.
+                        Section 31 home visits for older residents, private estate inventory, and Jamabandi slot booking.
                       </p>
                     </div>
                   </div>
 
                   <div className="pt-4 mt-4 border-t border-slate-100 flex items-center justify-between">
-                    <span className="text-xs font-bold text-slate-500">Luxury Gated Enclaves</span>
+                    <span className="text-xs font-bold text-slate-500">High-end Gated Enclaves</span>
                     <Link
                       href="/start"
                       onClick={handleStartDraft}
@@ -1119,7 +1119,7 @@ export default function FaridabadLocationClient({ faqs }: Props) {
                     <div className="flex items-center justify-between gap-2">
                       <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-rose-50 text-[#C65378] border border-rose-100">
                         <Factory className="w-3.5 h-3.5" />
-                        Plant &amp; MSME Hub
+                        Industrial &amp; MSME Hub
                       </span>
                       <span className="text-[11px] font-semibold text-slate-500 bg-slate-100 px-2.5 py-1 rounded-lg">
                         SRO Faridabad / Ballabgarh
@@ -1138,7 +1138,7 @@ export default function FaridabadLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Dedicated <strong>Will drafting services in Mathura Road Plant Area</strong> for factory owners, auto ancillary manufacturers, and engineering firm promoters. Codifies transfer of HSVP/HSIIDC plant leaseholds, private limited shareholdings, director loans, and machinery to safeguard business continuity.
+                      Dedicated <strong>Will drafting services in Mathura Road Industrial Area</strong> for factory owners, auto ancillary manufacturers, and engineering firm promoters. Codifies transfer of HSVP/HSIIDC industrial leaseholds, private limited shareholdings, director loans, and machinery to safeguard business continuity.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1147,7 +1147,7 @@ export default function FaridabadLocationClient({ faqs }: Props) {
                         <span>SRO Hub: Sector 12 / Ballabgarh Desk</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Plant asset audit, family business estate planning, and corporate compliance review.
+                        Industrial asset audit, family business succession planning, and corporate compliance review.
                       </p>
                     </div>
                   </div>
@@ -1160,7 +1160,7 @@ export default function FaridabadLocationClient({ faqs }: Props) {
                       aria-label="Will Drafting Services in Mathura Road Industrial Area"
                       className="inline-flex items-center gap-1.5 text-xs font-bold text-[#C65378] hover:text-[#a13c5d] group-hover:translate-x-0.5 transition-all"
                     >
-                      <span>Draft Plant Will</span>
+                      <span>Draft Industrial Will</span>
                       <ArrowRight className="w-3.5 h-3.5" />
                     </Link>
                   </div>
@@ -1191,7 +1191,7 @@ export default function FaridabadLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Authoritative <strong>Will drafting services in Ballabgarh</strong> for home plots, Housing Board flats, shop godowns, and family assets near Raja Nahar Singh Palace. Ensures foolproof drafting complying with Haryana Land Revenue Code and Jamabandi filing at Ballabgarh Tehsil.
+                      Trusted <strong>Will drafting services in Ballabgarh</strong> for housing plots, Housing Board flats, shop godowns, and family assets near Raja Nahar Singh Palace. Drafted to follow the Haryana Land Revenue Code and Jamabandi filing at Ballabgarh Tehsil.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1244,7 +1244,7 @@ export default function FaridabadLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Strategic <strong>Will drafting services in Sectors 28 to 31</strong> along the Violet Line Metro corridor and Delhi-Mathura Highway. Codifies independent floor ownership, shop showroom leases, and joint bank accounts, streamlining estate across Haryana urban local bodies and financial institutions.
+                      Strategic <strong>Will drafting services in Sectors 28 to 31</strong> along the Violet Line Metro corridor and Delhi-Mathura Highway. Codifies independent floor ownership, shop showroom leases, and joint bank accounts, streamlining succession across Haryana urban local bodies and banks.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1253,7 +1253,7 @@ export default function FaridabadLocationClient({ faqs }: Props) {
                         <span>SRO Hub: Sector 12 Mini Secretariat</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Fast-track Jamabandi filing, digital paper vetting, and Section 31 home visit coordination.
+                        Fast-track Jamabandi filing, digital paper vetting, and Section 31 home visit support.
                       </p>
                     </div>
                   </div>
@@ -1279,13 +1279,13 @@ export default function FaridabadLocationClient({ faqs }: Props) {
               <div className="space-y-3">
                 <div className="flex items-center gap-2 text-xs font-black uppercase tracking-wider text-[#C65378]">
                   <FileCheck className="w-4 h-4 text-[#C65378]" />
-                  <span>STEP-BY-STEP PROCEDURAL PROTOCOL</span>
+                  <span>STEP-BY-STEP PROCEDURAL STEPS</span>
                 </div>
                 <h3 className="text-xl md:text-2xl font-extrabold text-slate-900 tracking-tight leading-snug">
-                  6. 5-Step Process: From Asset Mapping to SRO Filing
+                  6. 5-Step Process: From Asset Mapping to SRO Registration
                 </h3>
                 <p className="text-xs sm:text-sm text-slate-600 leading-relaxed max-w-4xl">
-                  Drafting and registering an enforceable Will in Faridabad follows a structured legal workflow under the Indian Succession Act, 1925 and the Haryana Filing Rules:
+                  Drafting and registering an enforceable Will in Faridabad follows a structured legal workflow under the Indian Succession Act, 1925 and the Haryana Registration Rules:
                 </p>
               </div>
 
@@ -1299,7 +1299,7 @@ export default function FaridabadLocationClient({ faqs }: Props) {
                       Compile Asset Inventory &amp; HSVP Asset IDs
                     </h3>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      List all land assets across Faridabad including HSVP plot numbers, builder floor demarcations, Greater Faridabad high-rise apartment units, and MCF Asset IDs. Collate cash assets including Demat accounts, fixed deposits, life insurance, and corporate shares. Designate specific heirs and an executor.
+                      List all immovable assets across Faridabad including HSVP plot numbers, builder floor demarcations, Greater Faridabad high-rise flat units, and MCF Asset IDs. Collate movable assets including Demat accounts, fixed deposits, life insurance, and company shares. Designate specific beneficiaries and an executor.
                     </p>
                   </div>
                 </div>
@@ -1313,7 +1313,7 @@ export default function FaridabadLocationClient({ faqs }: Props) {
                       Professional Lawyer Drafting &amp; Custom Clauses
                     </h3>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Our senior estate lawyers draft your Will incorporating vital protective rules: revocation of previous wills, survivorship clauses, minor child Will guardian designations, life-interest rights for surviving spouses, and specific residuary bequests.
+                      Our senior succession lawyers draft your Will incorporating vital protective rules: revocation of previous wills, survivorship clauses, minor child testamentary guardian designations, life-interest rights for surviving spouses, and specific residuary bequests.
                     </p>
                   </div>
                 </div>
@@ -1324,10 +1324,10 @@ export default function FaridabadLocationClient({ faqs }: Props) {
                   </div>
                   <div className="space-y-1 flex-1">
                     <h3 className="font-bold text-slate-900 text-sm sm:text-base">
-                      Signing Before Two Independent Witnesses
+                      Signing Before Two Neutral Witnesses
                     </h3>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Print the drafted Will on plain white A4 paper. The Will maker signs or places their thumb impression on each sheet in the physical presence of two adult witnesses. The witnesses, who must hold no beneficial interest in the estate, sign under the witness signing clause in each other&apos;s sight.
+                      Print the drafted Will on plain white A4 paper. The Will maker signs or places their thumb impression on each sheet in the presence of two adult witnesses. The witnesses, who must hold no beneficial interest in the estate, sign under the witness signing clause in each other&apos;s sight.
                     </p>
                   </div>
                 </div>
@@ -1341,7 +1341,7 @@ export default function FaridabadLocationClient({ faqs }: Props) {
                       Book Jamabandi Haryana e-Appointment Slot
                     </h3>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Log in to the Jamabandi Haryana portal (jamabandi.nic.in) under Deed Filing e-Appointment. Enter the Will maker and witness KYC information, select your local SRO (Faridabad Sector 12 or Ballabgarh), pay the nominal ₹100 filing fee online, and download the confirmed appointment token.
+                      Log in to the Jamabandi Haryana portal (jamabandi.nic.in) under Deed Filing e-Appointment. Enter the Will maker and witness KYC information, select your local SRO (Faridabad Sector 12 or Ballabgarh), pay the small ₹100 filing fee online, and download the confirmed appointment token.
                     </p>
                   </div>
                 </div>
@@ -1355,7 +1355,7 @@ export default function FaridabadLocationClient({ faqs }: Props) {
                       Biometric Capture &amp; SRO Book III Filing
                     </h3>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Attend the designated SRO office along with both witnesses. The SRO verifies personal identities, captures digital photographs and biometric thumbprints, and verifies free sound mind. The Will is recorded in Book III government custody and returned with an official filing stamp.
+                      Attend the named SRO office along with both witnesses. The SRO verifies personal identities, captures digital photos and biometric thumbprints, and verifies free sound mind. The Will is recorded in Book III government custody and returned with an official filing stamp.
                     </p>
                   </div>
                 </div>
@@ -1373,7 +1373,7 @@ export default function FaridabadLocationClient({ faqs }: Props) {
                   7. Home Filing: Section 31 Doorstep Facility
                 </h3>
                 <p className="text-xs sm:text-sm text-slate-600 leading-relaxed max-w-4xl">
-                  For senior citizens, bedridden people, or persons suffering from severe mobility fights in Faridabad, the law provides an official doorstep filing facility under Section 31 of the Filing Act, 1908:
+                  For seniors, bedridden people, or persons suffering from severe mobility fights in Faridabad, the law provides an official doorstep filing facility under Section 31 of the Registration Act, 1908:
                 </p>
               </div>
 
@@ -1382,14 +1382,14 @@ export default function FaridabadLocationClient({ faqs }: Props) {
                   <div className="p-4 rounded-2xl bg-slate-50 border border-slate-100 space-y-1.5">
                     <span className="font-bold text-slate-900 text-sm block">1. Medical Certification</span>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      An MBBS/MD doctor issues a formal paper signing that the Will maker is physically unable to travel to the SRO while confirming they are in sound, lucid mental health to execute a Will.
+                      An MBBS/MD doctor issues a formal certificate signing that the Will maker is physically unable to travel to the SRO while confirming they are in sound, lucid mental health to execute a Will.
                     </p>
                   </div>
 
                   <div className="p-4 rounded-2xl bg-slate-50 border border-slate-100 space-y-1.5">
                     <span className="font-bold text-slate-900 text-sm block">2. SRO Commission Filing</span>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      An form is submitted to the SRO in Sector 12 or Ballabgarh along with the medical paper, draft Will, and applicable government commission travel fee.
+                      An application is submitted to the SRO in Sector 12 or Ballabgarh along with the medical certificate, draft Will, and applicable government commission travel fee.
                     </p>
                   </div>
 
@@ -1402,7 +1402,7 @@ export default function FaridabadLocationClient({ faqs }: Props) {
                 </div>
 
                 <div className="p-4 rounded-2xl bg-rose-50/60 border border-rose-100 text-xs text-slate-700 leading-relaxed">
-                  <strong>WillDrafting Help:</strong> Our legal team manages the end-to-end Section 31 process, drafting the formal commission form, coordinating SRO visit schedules, and preparing doctor fitness papers.
+                  <strong>WillDrafting Help:</strong> Our legal team manages the end-to-end Section 31 process, drafting the formal commission application, coordinating SRO visit schedules, and preparing doctor fitness certificates.
                 </div>
               </div>
             </section>
@@ -1418,7 +1418,7 @@ export default function FaridabadLocationClient({ faqs }: Props) {
                   8. Papers Checklist: Free Rules Tool
                 </h3>
                 <p className="text-xs sm:text-sm text-slate-600 leading-relaxed max-w-4xl">
-                  Use this free checklist to prepare all essential records before drafting and registering your Will in Faridabad. Check items as you assemble them:
+                  Use this free checklist to prepare all key records before drafting and registering your Will in Faridabad. Check items as you assemble them:
                 </p>
               </div>
 
@@ -1480,7 +1480,7 @@ export default function FaridabadLocationClient({ faqs }: Props) {
                   9. Asset Types: HSVP Plots, Builder Floors &amp; High-Rises
                 </h3>
                 <p className="text-xs sm:text-sm text-slate-600 leading-relaxed max-w-4xl">
-                  Faridabad presents a unique combination of planned government development office plotted sectors, independent builder floors, multi-story private builder condominiums, and heavy plant facilities. Each requires tailored Will language:
+                  Faridabad presents a unique combination of planned government development office plotted sectors, independent builder floors, multi-story private builder flats, and heavy plant facilities. Each requires tailored Will language:
                 </p>
               </div>
 
@@ -1490,25 +1490,25 @@ export default function FaridabadLocationClient({ faqs }: Props) {
                     HSVP Plotted Sectors &amp; Independent Builder Floors
                   </h3>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    Independent floors across Sectors 14, 15, 16, 17, and 21C require explicit floor-wise demarcations in the Will. Clearly identify basement rights, ground floor garden entitlements, stilt parking bays, and undivided terrace rights to prevent deadlock between siblings when renovating or selling.
+                    Independent floors across Sectors 14, 15, 16, 17, and 21C require clear floor-wise demarcations in the Will. Clearly identify basement rights, ground floor garden entitlements, stilt parking bays, and undivided terrace rights to prevent deadlock between siblings when renovating or selling.
                   </p>
                 </div>
 
                 <div className="rounded-2xl bg-white border border-slate-200/90 p-5 shadow-xs space-y-2">
                   <h3 className="font-bold text-slate-900 text-sm sm:text-base">
-                    Greater Faridabad (Neharpar) Multi-Story Condominiums
+                    Greater Faridabad (Neharpar) Multi-Story Flats
                   </h3>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    Apartments across Sectors 75 to 89 require specific recitals referencing the builder-buyer pact, conveyance deed, assigned apartment number, tower name, covered parking slots, and undivided proportionate land interest under Haryana apartment regulations.
+                    Flats across Sectors 75 to 89 require specific recitals referencing the builder-buyer agreement, conveyance deed, assigned flat number, tower name, covered parking slots, and undivided proportionate land interest under Haryana flat regulations.
                   </p>
                 </div>
 
                 <div className="rounded-2xl bg-white border border-slate-200/90 p-5 shadow-xs space-y-2">
                   <h3 className="font-bold text-slate-900 text-sm sm:text-base">
-                    Plant Units &amp; Manufacturing Plots along Mathura Road
+                    Industrial Units &amp; Manufacturing Plots along Mathura Road
                   </h3>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    MSME factories across Sectors 24, 25, 58, and 59 involve complex assets including HSIIDC/HSVP leasehold deeds, heavy plant machinery, and private corporate shares. Wills must define share transfer under the Companies Act 2013 and partner profit ratios.
+                    MSME factories across Sectors 24, 25, 58, and 59 involve complex assets including HSIIDC/HSVP leasehold deeds, heavy plant machinery, and private company shares. Wills must define share transmission under the Companies Act 2013 and partner profit ratios.
                   </p>
                 </div>
 
@@ -1517,7 +1517,7 @@ export default function FaridabadLocationClient({ faqs }: Props) {
                     Farm Lands &amp; Farmhouses in Tigaon / Dhauj
                   </h3>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    Farmland and rural farmhouses in the Aravalli foothill belt or Ballabgarh rural revenue circles must be bequeathed with exact Khasra and Khewet numbers from the Haryana Jamabandi land records to make sure straightforward Form 6 name change by the local Patwari.
+                    Farmland and rural farmhouses in the Aravalli foothill belt or Ballabgarh rural revenue circles must be left with exact Khasra and Khewet numbers from the Haryana Jamabandi land records to ensure straightforward Form 6 name change by the local Patwari.
                   </p>
                 </div>
               </div>
@@ -1528,13 +1528,13 @@ export default function FaridabadLocationClient({ faqs }: Props) {
               <div className="space-y-3">
                 <div className="flex items-center gap-2 text-xs font-black uppercase tracking-wider text-[#C65378]">
                   <Award className="w-4 h-4 text-[#C65378]" />
-                  <span>TRANSPARENT EXPENSE BREAKDOWN</span>
+                  <span>CLEAR EXPENSE BREAKDOWN</span>
                 </div>
                 <h3 className="text-xl md:text-2xl font-extrabold text-slate-900 tracking-tight leading-snug">
                   10. Fees &amp; Charges: Complete Haryana Fee Structure
                 </h3>
                 <p className="text-xs sm:text-sm text-slate-600 leading-relaxed max-w-4xl">
-                  Will filing in Haryana is intentionally subsidized to encourage citizens to formalize their estate. Unlike gift deeds or sale conveyances, registering a Will incurs zero percentage-based stamp duty:
+                  Will registration in Haryana is intentionally subsidized to encourage citizens to formalize their succession. Unlike gift deeds or sale conveyances, registering a Will incurs zero percentage-based stamp duty:
                 </p>
               </div>
 
@@ -1551,28 +1551,28 @@ export default function FaridabadLocationClient({ faqs }: Props) {
                     <tbody className="divide-y divide-slate-100">
                       <tr>
                         <td className="py-3 px-4 font-bold text-slate-800">Stamp Duty on Will</td>
-                        <td className="py-3 px-4 text-emerald-700 font-bold">₹0 (Completely Exempt)</td>
+                        <td className="py-3 px-4 text-emerald-700 font-bold">₹0 (Fully Exempt)</td>
                         <td className="py-3 px-4">No ad-valorem stamp duty payable regardless of asset market value</td>
                       </tr>
                       <tr>
-                        <td className="py-3 px-4 font-bold text-slate-800">SRO Filing Fee</td>
+                        <td className="py-3 px-4 font-bold text-slate-800">SRO Registration Fee</td>
                         <td className="py-3 px-4 font-bold text-slate-800">₹100 (Flat Fee)</td>
                         <td className="py-3 px-4">Remitted through Jamabandi Haryana portal online payment gateway</td>
                       </tr>
                       <tr>
                         <td className="py-3 px-4 font-bold text-slate-800">Computerized Service &amp; Pasting Fee</td>
                         <td className="py-3 px-4 font-bold text-slate-800">₹100 – ₹200</td>
-                        <td className="py-3 px-4">Nominal departmental processing and paper scanning charges at SRO</td>
+                        <td className="py-3 px-4">Small departmental processing and paper scanning charges at SRO</td>
                       </tr>
                       <tr>
                         <td className="py-3 px-4 font-bold text-slate-800">Section 31 Home Visit Commission</td>
                         <td className="py-3 px-4 font-bold text-slate-800">₹500 – ₹1,000</td>
-                        <td className="py-3 px-4">Applicable when SRO visits Will maker residence for doorstep biometric signing</td>
+                        <td className="py-3 px-4">Applicable when SRO visits Will maker home for doorstep biometric signing</td>
                       </tr>
                       <tr>
                         <td className="py-3 px-4 font-bold text-slate-800">Court Probate Savings</td>
                         <td className="py-3 px-4 text-emerald-700 font-bold">Saves ₹1,00,000 – ₹3,00,000+</td>
-                        <td className="py-3 px-4">Because probate is a choice in Haryana, families save hefty civil court fees and lawyer court fights costs</td>
+                        <td className="py-3 px-4">Because probate is optional in Haryana, families save hefty civil court fees and lawyer court fights costs</td>
                       </tr>
                     </tbody>
                   </table>
@@ -1585,7 +1585,7 @@ export default function FaridabadLocationClient({ faqs }: Props) {
               <div className="space-y-3">
                 <div className="flex items-center gap-2 text-xs font-black uppercase tracking-wider text-[#C65378]">
                   <Sparkles className="w-4 h-4 text-[#C65378]" />
-                  <span>TRANSPARENT LEGAL SERVICES</span>
+                  <span>CLEAR LEGAL SERVICES</span>
                 </div>
                 <h3 className="text-xl md:text-2xl font-extrabold text-slate-900 tracking-tight leading-snug">
                   11. Plans &amp; Pricing: Transparent Legal Help Tiers
@@ -1602,11 +1602,11 @@ export default function FaridabadLocationClient({ faqs }: Props) {
                     <span className="text-xs font-bold uppercase tracking-wider text-slate-500">Essential</span>
                     <h3 className="text-lg font-extrabold text-slate-900">Online Lawyer-Drafted Will</h3>
                     <div className="flex items-baseline gap-1">
-                      <span className="text-3xl font-black text-slate-900">₹1,990</span>
+                      <span className="text-3xl font-black text-slate-900">₹2,490</span>
                       <span className="text-xs text-slate-500 font-medium">all-inclusive</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Ideal for people seeking a legally watertight Will drafted by an experienced estate lawyer.
+                      Ideal for people seeking a legally watertight Will drafted by a skilled succession lawyer.
                     </p>
                     <ul className="space-y-2 text-xs text-slate-600 pt-2 border-t border-slate-100">
                       <li className="flex items-center gap-2">
@@ -1644,26 +1644,26 @@ export default function FaridabadLocationClient({ faqs }: Props) {
                   </div>
                   <div className="space-y-3">
                     <span className="text-xs font-bold uppercase tracking-wider text-[#C65378]">Full</span>
-                    <h3 className="text-lg font-extrabold text-slate-900">Lawyer Talk &amp; Review</h3>
+                    <h3 className="text-lg font-extrabold text-slate-900">Lawyer Consult &amp; Review</h3>
                     <div className="flex items-baseline gap-1">
                       <span className="text-3xl font-black text-slate-900">₹4,990</span>
                       <span className="text-xs text-slate-500 font-medium">all-inclusive</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Recommended for complex family estates with multiple HSVP plots, Greater Faridabad high-rises, or plant units.
+                      Recommended for complex family estates with multiple HSVP plots, Greater Faridabad high-rises, or industrial units.
                     </p>
                     <ul className="space-y-2 text-xs text-slate-600 pt-2 border-t border-slate-100">
                       <li className="flex items-center gap-2">
                         <Check className="w-4 h-4 text-emerald-600 shrink-0" />
-                        <span>1-on-1 Senior Lawyer Talk</span>
+                        <span>1-on-1 Senior Lawyer Consult</span>
                       </li>
                       <li className="flex items-center gap-2">
                         <Check className="w-4 h-4 text-emerald-600 shrink-0" />
-                        <span>Multi-Asset &amp; Business Estate</span>
+                        <span>Multi-Asset &amp; Business Succession</span>
                       </li>
                       <li className="flex items-center gap-2">
                         <Check className="w-4 h-4 text-emerald-600 shrink-0" />
-                        <span>Doctor Fitness Paper Format</span>
+                        <span>Doctor Fitness Certificate Format</span>
                       </li>
                       <li className="flex items-center gap-2">
                         <Check className="w-4 h-4 text-emerald-600 shrink-0" />
@@ -1685,13 +1685,13 @@ export default function FaridabadLocationClient({ faqs }: Props) {
                 <div className="rounded-3xl bg-white border border-slate-200/90 p-6 shadow-xs flex flex-col justify-between space-y-6">
                   <div className="space-y-3">
                     <span className="text-xs font-bold uppercase tracking-wider text-slate-500">Premium Doorstep</span>
-                    <h3 className="text-lg font-extrabold text-slate-900">End-to-End SRO Filing</h3>
+                    <h3 className="text-lg font-extrabold text-slate-900">End-to-End SRO Registration</h3>
                     <div className="flex items-baseline gap-1">
                       <span className="text-3xl font-black text-slate-900">₹9,990</span>
                       <span className="text-xs text-slate-500 font-medium">all-inclusive</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Full turnkey support with lawyer physical accompaniment at Faridabad SRO or Section 31 home visit coordination.
+                      Full turnkey support with lawyer physical support at Faridabad SRO or Section 31 home visit support.
                     </p>
                     <ul className="space-y-2 text-xs text-slate-600 pt-2 border-t border-slate-100">
                       <li className="flex items-center gap-2">
@@ -1735,7 +1735,7 @@ export default function FaridabadLocationClient({ faqs }: Props) {
                   12. FAQ: Frequently Asked Questions in Faridabad
                 </h3>
                 <p className="text-xs sm:text-sm text-slate-600 leading-relaxed max-w-4xl">
-                  Detailed legal answers to frequent questions regarding Will making, HSVP plot transfer, MCF name change, and SRO filing in Faridabad:
+                  Detailed legal answers to frequent questions about Will making, HSVP plot transfer, MCF name change, and SRO registration in Faridabad:
                 </p>
               </div>
 
@@ -1790,14 +1790,14 @@ export default function FaridabadLocationClient({ faqs }: Props) {
                 <div className="p-4 rounded-2xl bg-white border border-slate-200/90 shadow-2xs space-y-1.5">
                   <span className="font-bold text-slate-900 block">Indian Succession Act, 1925</span>
                   <span className="text-slate-600 block leading-relaxed">
-                    Sections 59 (sound mind), 63 (signing &amp; witness signing), 67 (witness voiding), 213 (probate applicability limited to presidency towns), and 218 (management).
+                    Sections 59 (sound mind), 63 (signing &amp; witness signing), 67 (witness voiding), and 218 (administration). Section 213, the old probate rule, was removed in December 2025.
                   </span>
                 </div>
 
                 <div className="p-4 rounded-2xl bg-white border border-slate-200/90 shadow-2xs space-y-1.5">
-                  <span className="font-bold text-slate-900 block">Filing Act, 1908</span>
+                  <span className="font-bold text-slate-900 block">Registration Act, 1908</span>
                   <span className="text-slate-600 block leading-relaxed">
-                    Sections 18(e) (a choice filing of Wills), 31 (doorstep commission visits for sick/infirm Will makers), 32 (persons to present papers), and Book III (permanent Will registry archives).
+                    Sections 18(e) (optional registration of Wills), 31 (doorstep commission visits for sick/infirm Will makers), 32 (persons to present papers), and Book III (permanent Will registry archives).
                   </span>
                 </div>
 
@@ -1811,7 +1811,7 @@ export default function FaridabadLocationClient({ faqs }: Props) {
                 <div className="p-4 rounded-2xl bg-white border border-slate-200/90 shadow-2xs space-y-1.5">
                   <span className="font-bold text-slate-900 block">Punjab &amp; Haryana High Court Jurisprudence</span>
                   <span className="text-slate-600 block leading-relaxed">
-                    Landmark decisions confirming that getting probate is non-needed in Haryana for Hindus, Sikhs, Jains, Buddhists, and Christians, permitting direct revenue name change.
+                    Landmark decisions confirming that getting probate is non-mandatory in Haryana for Hindus, Sikhs, Jains, Buddhists, and Christians, permitting direct revenue name change.
                   </span>
                 </div>
               </div>
@@ -1860,7 +1860,7 @@ export default function FaridabadLocationClient({ faqs }: Props) {
             <div className="flex items-center justify-between p-4 border-b border-white/10">
               <span className="text-xs font-bold text-white flex items-center gap-2">
                 <Sparkles className="w-4 h-4 text-[#C65378]" />
-                Faridabad Will Drafting &amp; Asset Estate Visual Guide
+                Faridabad Will Drafting &amp; Asset Succession Visual Guide
               </span>
               <button
                 onClick={() => setShowHighResModal(false)}

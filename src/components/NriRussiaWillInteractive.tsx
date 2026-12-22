@@ -150,7 +150,7 @@ export default function NriRussiaWillInteractive() {
       "For ancestral houses and land in Punjab, Haryana, Kerala, or Gujarat, your Will must ring-fence your distinct share under Indian succession laws.";
     actionPoints = [
       "Collect revenue records, mutation entries, and municipal tax receipts",
-      "Confirm shares of Class-I legal heirs to prevent court partition fights",
+      "Confirm shares of Class-I legal heirs to prevent court partition disputes",
       "Sign the Will before two adult witnesses who are not heirs in the Will",
     ];
   }

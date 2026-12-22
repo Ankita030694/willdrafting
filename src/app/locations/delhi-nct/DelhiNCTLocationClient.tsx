@@ -154,13 +154,13 @@ const INITIAL_CHECKLIST = [
   {
     id: "item-3",
     label: "Two Independent Adult Witnesses with Aadhaar",
-    detail: "Both witnesses must carry original photo IDs and must not be heirs receiving assets under the Will.",
+    detail: "Both witnesses must carry original photo IDs and must not be beneficiaries receiving assets under the Will.",
     checked: true,
   },
   {
     id: "item-4",
-    label: "Doctor's Mental Capacity Paper (For Seniors)",
-    detail: "Issued by a filed MBBS practitioner certifying sound sound mind to eliminate dementia fights.",
+    label: "Doctor's Mental Capacity Certificate (For Seniors)",
+    detail: "Issued by a registered MBBS practitioner certifying sound mind to eliminate dementia challenges.",
     checked: false,
   },
   {
@@ -171,8 +171,8 @@ const INITIAL_CHECKLIST = [
   },
   {
     id: "item-6",
-    label: "Asset Chain Papers (DDA / MCD / Sale Deed)",
-    detail: "Copies of filed conveyance deeds, DDA allotment letters, latest MCD asset tax receipts, or sale deeds.",
+    label: "Property Chain Documents (DDA / MCD / Sale Deed)",
+    detail: "Copies of registered conveyance deeds, DDA allotment letters, latest MCD property tax receipts, or sale deeds.",
     checked: false,
   },
   {
@@ -270,11 +270,11 @@ export default function DelhiNCTLocationClient({ faqs }: Props) {
 
               {/* Strictly 1 H1 Tag: Exactly 56 characters */}
               <h1 className="text-3xl sm:text-4xl md:text-5xl font-extrabold tracking-tight leading-tight text-white drop-shadow-xs">
-                Will Drafting Services in Delhi NCT: Online Filing
+                Will Drafting Services in Delhi NCT: Online Registration
               </h1>
 
               <p className="text-base sm:text-lg text-slate-200 leading-relaxed font-normal max-w-2xl">
-                Draft a legally valid Will for your DDA apartments, independent builder floors, family land, mutual funds, and demat holdings.
+                Draft a legally valid Will for your DDA apartments, independent builder floors, ancestral land, mutual funds, and demat holdings.
                 Get lawyer drafting, DORIS portal e-appointment help, and doorstep signing for senior citizens across Delhi NCT.
               </p>
 
@@ -362,10 +362,10 @@ export default function DelhiNCTLocationClient({ faqs }: Props) {
             {/* Stat 3 */}
             <div className="bg-white/70 sm:bg-transparent rounded-xl sm:rounded-none p-2.5 sm:p-3 border border-[#172228]/10 sm:border-0 md:border-l md:border-[#172228]/10 shadow-2xs sm:shadow-none flex flex-col items-center justify-center">
               <span className="block text-sm min-[390px]:text-base sm:text-xl lg:text-2xl font-extrabold text-[#172228] tracking-tight leading-tight whitespace-nowrap">
-                Non-Presidency
+                Probate Now Optional
               </span>
               <span className="text-[9px] min-[390px]:text-[10px] sm:text-xs font-bold uppercase tracking-wider text-[#55636D] mt-1 leading-tight">
-                Probate A Choice in Delhi
+                Probate Optional in Delhi
               </span>
             </div>
 
@@ -505,26 +505,26 @@ export default function DelhiNCTLocationClient({ faqs }: Props) {
                   <span>DELHI NCT SUCCESSION BRIEF</span>
                 </div>
                 <h2 className="text-xl md:text-2xl font-extrabold text-slate-900 tracking-tight leading-snug mb-6">
-                  Key Highlights: Will Drafting &amp; Filing in Delhi NCT
+                  Key Highlights: Will Drafting &amp; Registration in Delhi NCT
                 </h2>
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                   <div className="p-4 rounded-2xl bg-slate-50/70 border border-slate-100 space-y-1.5">
                     <div className="flex items-center gap-2 font-bold text-sm text-slate-900">
                       <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0" />
-                      <span>A Choice SRO Filing</span>
+                      <span>Optional SRO Registration</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Registering a Will is a choice under Section 18(e) of the Filing Act, 1908. A typed Will on plain paper is legally valid if signed before two independent witnesses.
+                      Registering a Will is optional under Section 18(e) of the Registration Act, 1908. A typed Will on plain paper is legally valid if signed before two independent witnesses.
                     </p>
                   </div>
 
                   <div className="p-4 rounded-2xl bg-slate-50/70 border border-slate-100 space-y-1.5">
                     <div className="flex items-center gap-2 font-bold text-sm text-slate-900">
                       <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0" />
-                      <span>Probate Non-Needed</span>
+                      <span>Probate Non-Compulsory</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Delhi is a non-presidency town. Under Section 213 of the Indian Succession Act, probate is a choice for Delhi assets, saving years of court delays and hefty fees.
+                      Probate is a choice for Delhi properties, saving years of court delays and hefty fees.
                     </p>
                   </div>
 
@@ -534,17 +534,17 @@ export default function DelhiNCTLocationClient({ faqs }: Props) {
                       <span>₹0 Delhi Stamp Duty</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Wills carry zero stamp duty under the Indian Stamp Act, 1899. At Delhi SRO offices, Will makers pay only a flat ₹100 filing fee plus nominal scanning charges.
+                      Wills carry zero stamp duty under the Indian Stamp Act, 1899. At Delhi SRO offices, Will makers pay only a flat ₹100 registration fee plus nominal scanning charges.
                     </p>
                   </div>
 
                   <div className="p-4 rounded-2xl bg-slate-50/70 border border-slate-100 space-y-1.5">
                     <div className="flex items-center gap-2 font-bold text-sm text-slate-900">
                       <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0" />
-                      <span>Direct DDA &amp; MCD Name Change</span>
+                      <span>Direct DDA &amp; MCD Mutation</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      A filed Will expedites asset tax name transfer across MCD zones, DDA freehold conveyance deeds, and L&amp;DO leasehold mutations without legal hassles.
+                      A registered Will expedites property tax name transfer across MCD zones, DDA freehold conveyance deeds, and L&amp;DO leasehold mutations without legal hassles.
                     </p>
                   </div>
                 </div>
@@ -559,16 +559,16 @@ export default function DelhiNCTLocationClient({ faqs }: Props) {
                   <span>STATUTORY PROVISIONS</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  1. Will Drafting &amp; Estate Laws in Delhi NCT
+                  1. Will Drafting &amp; Succession Laws in Delhi NCT
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Drafting a Will in Delhi is governed by the <strong>Indian Succession Act, 1925</strong> and the <strong>Filing Act, 1908</strong>.
-                  Any adult of sound mind who has attained 18 years of age can make a Will to bequeath self-acquired assets, bank deposits, mutual funds, demat equities, and personal effects.
+                  Drafting a Will in Delhi is governed by the <strong>Indian Succession Act, 1925</strong> and the <strong>Registration Act, 1908</strong>.
+                  Any adult of sound mind who has attained 18 years of age can make a Will to bequeath self-acquired properties, bank deposits, mutual funds, demat equities, and personal effects.
                 </p>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Delhi presents a unique asset fabric.
-                  Families hold DDA freehold flats in Dwarka or Rohini, family Havelis in Old Delhi, multi-story independent builder floors in Greater Kailash, and corporate equity portfolios in New Delhi.
-                  A professionally drafted Will ensures your estate is transferred seamlessly without bitter family court fights.
+                  Delhi presents a unique property fabric.
+                  Families hold DDA freehold flats in Dwarka or Rohini, ancestral Havelis in Old Delhi, multi-story independent builder floors in Greater Kailash, and corporate equity portfolios in New Delhi.
+                  A professionally drafted Will ensures your estate is transferred seamlessly without bitter family litigation.
                 </p>
               </div>
 
@@ -579,7 +579,7 @@ export default function DelhiNCTLocationClient({ faqs }: Props) {
                   </span>
                   <h3 className="font-bold text-sm text-slate-900">Legal Capacity</h3>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    The Will maker must be at least 18 years old and possess sound sound mind (Section 59).
+                    The Will maker must be at least 18 years old and possess sound mind (Section 59).
                   </p>
                 </div>
 
@@ -609,7 +609,7 @@ export default function DelhiNCTLocationClient({ faqs }: Props) {
                   </span>
                   <h3 className="font-bold text-sm text-slate-900">Independent</h3>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    Witnesses must not be heirs receiving any asset under the Will (Section 67).
+                    Witnesses must not be beneficiaries receiving any asset under the Will (Section 67).
                   </p>
                 </div>
               </div>
@@ -623,15 +623,15 @@ export default function DelhiNCTLocationClient({ faqs }: Props) {
                   <span>REGISTRATION STATUS</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  2. Will Filing in Delhi NCT: DORIS Rules &amp; Value
+                  2. Will Registration in Delhi NCT: DORIS Rules &amp; Value
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Under Section 18(e) of the Filing Act, 1908, registering a Will is <strong>a choice</strong>.
+                  Under Section 18(e) of the Registration Act, 1908, registering a Will is <strong>optional</strong>.
                   A Will written on plain A4 paper is legally valid before Delhi courts if signed in the presence of two independent witnesses.
                 </p>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
                   However, registering your Will at a Delhi SRO office via the DORIS portal provides decisive advantages.
-                  The paper is preserved in government Book III registers, which stops false claims of forgery or tampering:
+                  The document is preserved in government Book III registers, which stops false claims of forgery or tampering:
                 </p>
               </div>
 
@@ -640,15 +640,15 @@ export default function DelhiNCTLocationClient({ faqs }: Props) {
                 <table className="w-full text-left border-collapse text-xs sm:text-sm">
                   <thead>
                     <tr className="bg-slate-100/80 border-b border-slate-200 text-slate-800">
-                      <th className="p-4 font-bold">Estate Factor</th>
-                      <th className="p-4 font-bold text-rose-900 bg-rose-50/60">Filed Will (Delhi SRO)</th>
-                      <th className="p-4 font-bold text-slate-800 bg-slate-50/60">Plain Will (Plain Paper)</th>
+                      <th className="p-4 font-bold">Succession Factor</th>
+                      <th className="p-4 font-bold text-rose-900 bg-rose-50/60">Registered Will (Delhi SRO)</th>
+                      <th className="p-4 font-bold text-slate-800 bg-slate-50/60">Unregistered Will (Plain Paper)</th>
                     </tr>
                   </thead>
                   <tbody className="divide-y divide-slate-100 text-slate-700">
                     <tr>
                       <td className="p-4 font-semibold">Government Archival</td>
-                      <td className="p-4 bg-rose-50/20">Stored permanently in Book III archives of Delhi Revenue Office</td>
+                      <td className="p-4 bg-rose-50/20">Stored permanently in Book III archives of Delhi Revenue Department</td>
                       <td className="p-4 bg-slate-50/20">Held in private custody; vulnerable to physical loss, damage, or suppression</td>
                     </tr>
                     <tr>
@@ -657,18 +657,18 @@ export default function DelhiNCTLocationClient({ faqs }: Props) {
                       <td className="p-4 bg-slate-50/20">Lower. Disgruntled legal heirs often claim forged signatures or coercion</td>
                     </tr>
                     <tr>
-                      <td className="p-4 font-semibold">DDA &amp; MCD Name Change</td>
-                      <td className="p-4 bg-rose-50/20">Accepted directly for asset tax name change and conveyance deed transfer</td>
-                      <td className="p-4 bg-slate-50/20">Offices often demand estate papers or survivor sworn notes</td>
+                      <td className="p-4 font-semibold">DDA &amp; MCD Mutation</td>
+                      <td className="p-4 bg-rose-50/20">Accepted directly for property tax name change and conveyance deed transfer</td>
+                      <td className="p-4 bg-slate-50/20">Authorities often demand succession certificates or survivor affidavits</td>
                     </tr>
                     <tr>
                       <td className="p-4 font-semibold">Society Flat Transfer (CGHS)</td>
-                      <td className="p-4 bg-rose-50/20">Simplifies share paper transfer in Dwarka and Rohini housing societies</td>
+                      <td className="p-4 bg-rose-50/20">Simplifies share certificate transfer in Dwarka and Rohini housing societies</td>
                       <td className="p-4 bg-slate-50/20">Society managing committees may require family consensus and indemnity bonds</td>
                     </tr>
                     <tr>
                       <td className="p-4 font-semibold">Legal Government Fee</td>
-                      <td className="p-4 bg-rose-50/20 font-bold text-[#C65378]">Flat ₹100 filing fee plus nominal scanning</td>
+                      <td className="p-4 bg-rose-50/20 font-bold text-[#C65378]">Flat ₹100 registration fee plus nominal scanning</td>
                       <td className="p-4 bg-slate-50/20 font-bold text-slate-700">₹0 government fee</td>
                     </tr>
                   </tbody>
@@ -684,14 +684,14 @@ export default function DelhiNCTLocationClient({ faqs }: Props) {
                   <span>JURISDICTION RULES</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  3. Is Probate Needed for Assets in Delhi NCT?
+                  3. Is Probate Mandatory for Properties in Delhi NCT?
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
                   Probate is a court decree certifying the genuineness of a Will and appointing the executor to manage the deceased Will maker&apos;s assets.
                 </p>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Under <strong>Section 213(2) read with Section 57(a) and (b) of the Indian Succession Act, 1925</strong>, probate is needed only in the historical presidency towns of Mumbai, Kolkata, and Chennai.
-                  <strong> Delhi is a non-presidency territory.</strong> The Delhi High Court has held in multiple judgments that probate is non-needed for Hindu, Sikh, Jain, and Buddhist Wills in Delhi.
+                  Probate is no longer mandatory anywhere in India. The Repealing and Amending Act, 2025 removed Section 213, the old rule for Mumbai, Kolkata, and Chennai.
+                  <strong> Heirs in Delhi do not need it to use a valid Will.</strong> The Delhi High Court has held in multiple judgments that probate is non-compulsory for Hindu, Sikh, Jain, and Buddhist Wills in Delhi.
                 </p>
               </div>
 
@@ -701,14 +701,14 @@ export default function DelhiNCTLocationClient({ faqs }: Props) {
                     Delhi Legal Exemption
                   </span>
                   <h3 className="font-bold text-base text-slate-900">
-                    Probate Strictly A Choice in Delhi
+                    Probate Strictly Optional in Delhi
                   </h3>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                    Landmark Delhi High Court rulings confirm that an executor or legatee can set up ownership rights over Delhi assets, bank deposits, and shares without applying for court probate decrees.
+                    Landmark Delhi High Court rulings confirm that an executor or legatee can establish ownership rights over Delhi properties, bank deposits, and shares without applying for court probate decrees.
                   </p>
                   <div className="pt-2 text-xs text-slate-500 flex items-center gap-1.5">
                     <Check className="w-3.5 h-3.5 text-emerald-600" />
-                    <span>Saves high court fees and years of civil court court fights</span>
+                    <span>Saves high court fees and years of civil court litigation</span>
                   </div>
                 </div>
 
@@ -717,14 +717,14 @@ export default function DelhiNCTLocationClient({ faqs }: Props) {
                     When Court Intervention Arises
                   </span>
                   <h3 className="font-bold text-base text-slate-900">
-                    When is Probate or Estate Advice Needed?
+                    When is Probate or Succession Advice Needed?
                   </h3>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                    While probate is a choice in Delhi, an executor may voluntarily apply for probate if a contentious legal heir fights the Will in the District Court (Tis Hazari, Saket, or Dwarka), or if institutional bodies raise objections.
+                    While probate is optional in Delhi, an executor may voluntarily apply for probate if a contentious legal heir challenges the Will in the District Court (Tis Hazari, Saket, or Dwarka), or if institutional bodies raise objections.
                   </p>
                   <div className="pt-2 text-xs text-slate-500 flex items-center gap-1.5">
                     <AlertTriangle className="w-3.5 h-3.5 text-[#C65378]" />
-                    <span>A filed Will drastically minimizes fight risks</span>
+                    <span>A registered Will drastically minimizes fight risks</span>
                   </div>
                 </div>
               </div>
@@ -733,17 +733,17 @@ export default function DelhiNCTLocationClient({ faqs }: Props) {
               <div className="p-5 rounded-2xl bg-white border border-slate-200/90 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 shadow-xs">
                 <div>
                   <h4 className="font-bold text-sm text-slate-900">
-                    Do you also hold flats or family asset in Mumbai or Kolkata?
+                    Do you also hold flats or ancestral property in Mumbai or Kolkata?
                   </h4>
                   <p className="text-xs text-slate-600 mt-1">
-                    If your Delhi Will includes real estate located within Mumbai or Kolkata, presidency town probate mandates may apply to those specific assets.
+                    Probate is now optional in those cities too. A bank, housing society, or buyer there may still ask for it on high-value assets.
                   </p>
                 </div>
                 <Link
                   href="/tools/succession-calculator"
                   className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-slate-900 text-white text-xs font-bold hover:bg-slate-800 transition-colors shrink-0"
                 >
-                  <span>Check Estate Rights</span>
+                  <span>Check Succession Rights</span>
                   <ArrowRight className="w-3.5 h-3.5" />
                 </Link>
               </div>
@@ -760,8 +760,8 @@ export default function DelhiNCTLocationClient({ faqs }: Props) {
                   4. Delhi NCT SRO Offices &amp; SRO Directory
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Will filing across Delhi NCT is administered by the Revenue Office, Government of NCT of Delhi.
-                  Under Section 32 of the Filing Act, you can present your Will at the SRO office having area over your residence.
+                  Will registration across Delhi NCT is administered by the Revenue Department, Government of NCT of Delhi.
+                  Under Section 32 of the Registration Act, you can present your Will at the SRO office having jurisdiction over your residence.
                 </p>
               </div>
 
@@ -843,7 +843,7 @@ export default function DelhiNCTLocationClient({ faqs }: Props) {
                   <div className="flex items-center gap-2">
                     <ExternalLink className="w-4 h-4 text-amber-700 shrink-0" />
                     <span>
-                      Filing slots must be pre-booked online via the Delhi DORIS portal before visiting the SRO counter.
+                      Registration slots must be pre-booked online via the Delhi DORIS portal before visiting the SRO counter.
                     </span>
                   </div>
                   <Link
@@ -867,7 +867,7 @@ export default function DelhiNCTLocationClient({ faqs }: Props) {
                   5. Area-Wise Will Drafting Services Across Delhi NCT Localities
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Looking for legally checked <strong>Will drafting services in South Delhi, Dwarka, Rohini, or Preet Vihar</strong>? Our senior estate lawyers offer end-to-end legal drafting, DORIS portal slot booking, and SRO accompaniment tailored to the specific asset dynamics of Delhi NCT:
+                  Looking for legally checked <strong>Will drafting services in South Delhi, Dwarka, Rohini, or Preet Vihar</strong>? Our senior succession lawyers offer end-to-end legal drafting, DORIS portal slot booking, and SRO accompaniment tailored to the specific property dynamics of Delhi NCT:
                 </p>
               </div>
 
@@ -898,7 +898,7 @@ export default function DelhiNCTLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Specialized <strong>Will drafting services in South Delhi</strong> for independent builder floors, DDA SFS flats, company equities, and mutual fund portfolios, preventing estate fights among siblings.
+                      Specialized <strong>Will drafting services in South Delhi</strong> for independent builder floors, DDA SFS flats, company equities, and mutual fund portfolios, preventing inheritance disputes among siblings.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -952,7 +952,7 @@ export default function DelhiNCTLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Tailored <strong>Will drafting services in Dwarka</strong> for cooperative group housing societies (CGHS), DDA HIG/MIG flats, shop shops, and demat investments with clear society membership estate.
+                      Tailored <strong>Will drafting services in Dwarka</strong> for cooperative group housing societies (CGHS), DDA HIG/MIG flats, commercial shops, and demat investments with clear society membership succession.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -961,7 +961,7 @@ export default function DelhiNCTLocationClient({ faqs }: Props) {
                         <span>SRO Hub: SRO Complex, Sector 10, Dwarka</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Fast-track DORIS token booking, doctor paper coordination, and physical lawyer help at the Dwarka SRO registry office.
+                        Fast-track DORIS token booking, doctor certificate coordination, and physical lawyer help at the Dwarka SRO registry office.
                       </p>
                     </div>
                   </div>
@@ -1006,7 +1006,7 @@ export default function DelhiNCTLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Elite <strong>Will drafting services in Defence Colony</strong> and Greater Kailash for luxury builder floors, multi-crore bungalows, overseas bank accounts, and family business estate trusts.
+                      Elite <strong>Will drafting services in Defence Colony</strong> and Greater Kailash for luxury builder floors, multi-crore bungalows, overseas bank accounts, and family business succession trusts.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1060,7 +1060,7 @@ export default function DelhiNCTLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Trusted <strong>Will drafting services in Janakpuri</strong> and Punjabi Bagh for independent kothis, builder floors with stilt parking, shop shop estate, and family gold jewellery bequests.
+                      Trusted <strong>Will drafting services in Janakpuri</strong> and Punjabi Bagh for independent kothis, builder floors with stilt parking, shop commercial estate, and family gold jewellery bequests.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1069,7 +1069,7 @@ export default function DelhiNCTLocationClient({ faqs }: Props) {
                         <span>SRO Hub: Community Centre Janakpuri / Basai Darapur</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Complete MCD asset name change guidance, terrace rights division clauses, and physical SRO accompaniment.
+                        Complete MCD property mutation guidance, terrace rights division clauses, and physical SRO accompaniment.
                       </p>
                     </div>
                   </div>
@@ -1114,7 +1114,7 @@ export default function DelhiNCTLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Full <strong>Will drafting services in Rohini</strong> and Pitampura for DDA plots, builder floor apartments, plant units in Mangolpuri, and family family assets.
+                      Full <strong>Will drafting services in Rohini</strong> and Pitampura for DDA plots, builder floor apartments, industrial units in Mangolpuri, and ancestral family assets.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1123,7 +1123,7 @@ export default function DelhiNCTLocationClient({ faqs }: Props) {
                         <span>SRO Hub: SDM Complex, MP Enclave Pitampura / Rohini Sec 10</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Rapid DORIS portal slot confirmation, senior lawyer review, and direct name change guidance at the North West Delhi DM complex.
+                        Rapid DORIS portal slot confirmation, senior lawyer review, and direct mutation guidance at the North West Delhi DM complex.
                       </p>
                     </div>
                   </div>
@@ -1168,7 +1168,7 @@ export default function DelhiNCTLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Dedicated <strong>Will drafting services in East Delhi</strong> for CGHS group housing societies in Patparganj, DDA flats in Mayur Vihar, and shop assets on Vikas Marg.
+                      Dedicated <strong>Will drafting services in East Delhi</strong> for CGHS group housing societies in Patparganj, DDA flats in Mayur Vihar, and commercial properties on Vikas Marg.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1177,7 +1177,7 @@ export default function DelhiNCTLocationClient({ faqs }: Props) {
                         <span>SRO Hub: DC Office Complex, LM Bandh Marg, Geeta Colony</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Online DORIS e-challan processing, society membership check, and seamless Geeta Colony SRO Book III filing.
+                        Online DORIS e-challan processing, society membership check, and seamless Geeta Colony SRO Book III registration.
                       </p>
                     </div>
                   </div>
@@ -1222,7 +1222,7 @@ export default function DelhiNCTLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Heritage <strong>Will drafting services in Central Delhi</strong> for high-value family assets, shop shops in Karol Bagh, L&amp;DO leasehold bungalows, and family business holdings.
+                      Heritage <strong>Will drafting services in Central Delhi</strong> for high-value ancestral properties, commercial shops in Karol Bagh, L&amp;DO leasehold bungalows, and family business holdings.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1231,7 +1231,7 @@ export default function DelhiNCTLocationClient({ faqs }: Props) {
                         <span>SRO Hub: DDA Vikas Sadan INA / Asaf Ali Road Complex</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        L&amp;DO leasehold to freehold conversion talk, doctor paper coordination, and priority SRO filing.
+                        L&amp;DO leasehold to freehold conversion consultation, doctor certificate coordination, and priority SRO registration.
                       </p>
                     </div>
                   </div>
@@ -1276,7 +1276,7 @@ export default function DelhiNCTLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Customized <strong>Will drafting services in Vivek Vihar</strong> and Shahdara for family bungalows, multi-floor home assets, trading business equities, and bank safe deposit lockers.
+                      Customized <strong>Will drafting services in Vivek Vihar</strong> and Shahdara for family bungalows, multi-floor home properties, trading business equities, and bank safe deposit lockers.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1314,10 +1314,10 @@ export default function DelhiNCTLocationClient({ faqs }: Props) {
                   <span>STEP-BY-STEP SOP</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  6. Step-by-Step SOP: Will Drafting to DORIS Filing
+                  6. Step-by-Step SOP: Will Drafting to DORIS Registration
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Follow this checked standard operating step to prepare, execute, and optionally register your Will in Delhi NCT:
+                  Follow this checked standard operating process to prepare, execute, and optionally register your Will in Delhi NCT:
                 </p>
               </div>
 
@@ -1329,10 +1329,10 @@ export default function DelhiNCTLocationClient({ faqs }: Props) {
                   </span>
                   <div className="space-y-1">
                     <h3 className="font-bold text-sm sm:text-base text-slate-900">
-                      Inventory Assets &amp; Identify Heirs
+                      Inventory Assets &amp; Identify Beneficiaries
                     </h3>
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Compile a complete list of your cash and land assets in Delhi and across India. Include DDA flat allotment details, builder floor numbers, MCD asset tax IDs, bank accounts, and demat folios. Designate an executor to administer the estate.
+                      Compile a complete list of your movable and immovable assets in Delhi and across India. Include DDA flat allotment details, builder floor numbers, MCD property tax IDs, bank accounts, and demat folios. Designate an executor to administer the estate.
                     </p>
                   </div>
                 </div>
@@ -1344,7 +1344,7 @@ export default function DelhiNCTLocationClient({ faqs }: Props) {
                   </span>
                   <div className="space-y-1">
                     <h3 className="font-bold text-sm sm:text-base text-slate-900">
-                      Draft Legal Will with Estate Lawyer
+                      Draft Legal Will with Succession Lawyer
                     </h3>
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
                       Work with our specialized estate lawyers to frame custom legal clauses. Include explicit revocation of past Wills, specific bequests, survivorship rules, and a residual clause to capture any future assets.
@@ -1377,7 +1377,7 @@ export default function DelhiNCTLocationClient({ faqs }: Props) {
                       Book Delhi DORIS Portal Appointment Online
                     </h3>
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Log in to the Delhi DORIS portal (doris.delhiservices.gov.in) and navigate to the e-appointment section. Select your designated SRO office, upload party details, pay the nominal ₹100 filing fee via e-challan, and download the appointment receipt.
+                      Log in to the Delhi DORIS portal (doris.delhiservices.gov.in) and navigate to the e-appointment section. Select your designated SRO office, upload party details, pay the nominal ₹100 registration fee via e-challan, and download the appointment receipt.
                     </p>
                   </div>
                 </div>
@@ -1392,7 +1392,7 @@ export default function DelhiNCTLocationClient({ faqs }: Props) {
                       Complete Biometric Check at Delhi SRO
                     </h3>
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Visit the SRO office during your allotted slot with both witnesses, original Aadhaar cards, and passport photos. The SRO captures biometric thumbprints and digital photographs, enters the Will into Book III registers, and returns the filed paper.
+                      Visit the SRO office during your allotted slot with both witnesses, original Aadhaar cards, and passport photos. The SRO captures biometric thumbprints and digital photographs, enters the Will into Book III registers, and returns the registered document.
                     </p>
                   </div>
                 </div>
@@ -1407,17 +1407,17 @@ export default function DelhiNCTLocationClient({ faqs }: Props) {
                   <span>DOORSTEP CONVENIENCE</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  7. Section 31 Doorstep SRO Filing in Delhi NCT
+                  7. Section 31 Doorstep SRO Registration in Delhi NCT
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Visiting bustling government registry offices can be exhausting for senior citizens, hospitalized people, or those with mobility fights.
-                  <strong> Section 31 of the Filing Act, 1908</strong> allows the SRO to visit the Will maker&apos;s home or hospital in special cases.
+                  Visiting bustling government registry offices can be exhausting for senior citizens, hospitalized people, or those with mobility challenges.
+                  <strong> Section 31 of the Registration Act, 1908</strong> allows the SRO to visit the Will maker&apos;s home or hospital in special cases.
                 </p>
               </div>
 
               <div className="rounded-3xl bg-white border border-slate-200/90 p-6 md:p-8 shadow-xs space-y-5">
                 <h3 className="text-lg font-bold text-slate-900">
-                  How Home Filing Works Across Delhi NCT:
+                  How Home Registration Works Across Delhi NCT:
                 </h3>
 
                 <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
@@ -1425,9 +1425,9 @@ export default function DelhiNCTLocationClient({ faqs }: Props) {
                     <span className="w-7 h-7 rounded-lg bg-rose-100 text-[#C65378] flex items-center justify-center font-bold text-xs">
                       1
                     </span>
-                    <h4 className="font-bold text-sm text-slate-900">Doctor Fitness Paper</h4>
+                    <h4 className="font-bold text-sm text-slate-900">Doctor Fitness Certificate</h4>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      A filed MBBS practitioner examines the Will maker and issues a medical paper stating they are mentally sound but physically unable to travel to the SRO.
+                      A registered MBBS practitioner examines the Will maker and issues a medical certificate stating they are mentally sound but physically unable to travel to the SRO.
                     </p>
                   </div>
 
@@ -1435,9 +1435,9 @@ export default function DelhiNCTLocationClient({ faqs }: Props) {
                     <span className="w-7 h-7 rounded-lg bg-rose-100 text-[#C65378] flex items-center justify-center font-bold text-xs">
                       2
                     </span>
-                    <h4 className="font-bold text-sm text-slate-900">SRO Commission Form</h4>
+                    <h4 className="font-bold text-sm text-slate-900">SRO Commission Application</h4>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Our legal team files a formal Section 31 petition before the concerned Delhi SRO along with the doctor&apos;s paper and pays the official commission visit fee.
+                      Our legal team files a formal Section 31 petition before the concerned Delhi SRO along with the doctor&apos;s certificate and pays the official commission visit fee.
                     </p>
                   </div>
 
@@ -1469,7 +1469,7 @@ export default function DelhiNCTLocationClient({ faqs }: Props) {
                   <span>PREPARATION CHECKLIST</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  8. Needed Paper Checklist for Delhi NCT Wills
+                  8. Mandatory Document Checklist for Delhi NCT Wills
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
                   Keep these checked records ready before signing and registering your Will in Delhi NCT:
@@ -1525,7 +1525,7 @@ export default function DelhiNCTLocationClient({ faqs }: Props) {
                   <span>ASSET CLASSIFICATION</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  9. Estate Asset Split: DDA Flats &amp; MCD Name Change
+                  9. Estate Asset Distribution: DDA Flats &amp; MCD Mutation
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
                   A legally compliant Will should address the distinctive asset classes prevalent across the National Capital Territory of Delhi:
@@ -1539,7 +1539,7 @@ export default function DelhiNCTLocationClient({ faqs }: Props) {
                     DDA Freehold &amp; Leasehold Flats
                   </h3>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                    Delhi Development Office (DDA) flats in Dwarka, Rohini, or Vasant Kunj require clear Will estate. If the flat is leasehold, the Will specifies conversion to freehold. A filed Will expedites name change and conveyance deed signing at Vikas Sadan without probate.
+                    Delhi Development Authority (DDA) flats in Dwarka, Rohini, or Vasant Kunj require clear testamentary succession. If the flat is leasehold, the Will specifies conversion to freehold. A registered Will expedites mutation and conveyance deed signing at Vikas Sadan without probate.
                   </p>
                 </div>
 
@@ -1549,17 +1549,17 @@ export default function DelhiNCTLocationClient({ faqs }: Props) {
                     Independent Builder Floors &amp; Terrace Rights
                   </h3>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                    Multi-story builder floors in South and West Delhi demand explicit demarcation of single floor ownership, stilt parking bays, terrace access rights, and undivided impartible ownership in the underlying plot, preventing costly fights among floor owners.
+                    Multi-story builder floors in South and West Delhi demand explicit demarcation of individual floor ownership, stilt parking bays, terrace access rights, and undivided impartible ownership in the underlying plot, preventing costly disputes among floor owners.
                   </p>
                 </div>
 
                 {/* ASSET 3 */}
                 <div className="bg-white rounded-2xl border border-slate-200/90 p-5 shadow-xs space-y-2">
                   <h3 className="font-bold text-sm sm:text-base text-slate-900">
-                    MCD Asset Tax Name Change (Aam Adalat / Portal)
+                    MCD Property Tax Mutation (Aam Adalat / Portal)
                   </h3>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                    Asset tax records (*UPIC*) must reflect the heir&apos;s name after the Will maker&apos;s demise. City City Board of Delhi (MCD) accepts a filed Will along with an indemnity bond and death paper for direct name change without mandating court estate papers.
+                    Property tax records (*UPIC*) must reflect the heir&apos;s name after the Will maker&apos;s demise. Municipal Corporation of Delhi (MCD) accepts a registered Will along with an indemnity bond and death certificate for direct mutation without mandating court succession certificates.
                   </p>
                 </div>
 
@@ -1569,7 +1569,7 @@ export default function DelhiNCTLocationClient({ faqs }: Props) {
                     Cooperative Group Housing Societies (CGHS)
                   </h3>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                    Under Delhi Cooperative Societies rules and Supreme Court rulings, society nominees hold the flat merely as fiduciary trustees. A filed Will directs the managing committee to transfer the official share paper to the true legal heir.
+                    Under Delhi Cooperative Societies rules and Supreme Court rulings, society nominees hold the flat merely as fiduciary trustees. A registered Will directs the managing committee to transfer the official share certificate to the true legal beneficiary.
                   </p>
                 </div>
               </div>
@@ -1583,10 +1583,10 @@ export default function DelhiNCTLocationClient({ faqs }: Props) {
                   <span>STATUTORY CHARGES</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  10. Filing Charges &amp; Zero Stamp Duty in Delhi NCT
+                  10. Registration Charges &amp; Zero Stamp Duty in Delhi NCT
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Unlike asset conveyance sale deeds that attract 4% to 6% stamp duty in Delhi, Will filing is heavily subsidized by the Delhi Government:
+                  Unlike property conveyance sale deeds that attract 4% to 6% stamp duty in Delhi, Will registration is heavily subsidized by the Delhi Government:
                 </p>
               </div>
 
@@ -1599,7 +1599,7 @@ export default function DelhiNCTLocationClient({ faqs }: Props) {
 
                 <div className="bg-white rounded-2xl border border-slate-200/90 p-5 shadow-xs text-center space-y-1">
                   <span className="text-2xl font-black text-slate-900">₹100</span>
-                  <h4 className="font-bold text-xs uppercase tracking-wider text-slate-800">SRO Filing Fee</h4>
+                  <h4 className="font-bold text-xs uppercase tracking-wider text-slate-800">SRO Registration Fee</h4>
                   <p className="text-[11px] text-slate-500">Fixed legal government fee across all 11 Delhi districts</p>
                 </div>
 
@@ -1632,7 +1632,7 @@ export default function DelhiNCTLocationClient({ faqs }: Props) {
                   <div className="space-y-4">
                     <span className="text-xs font-bold uppercase tracking-wider text-slate-500">Standard</span>
                     <h3 className="font-extrabold text-xl text-slate-900">Online Will Drafting</h3>
-                    <div className="text-3xl font-black text-slate-900">₹1,990</div>
+                    <div className="text-3xl font-black text-slate-900">₹2,490</div>
                     <p className="text-xs text-slate-600 leading-relaxed">
                       Ideal for people with straightforward assets like a single DDA flat, bank deposits, and mutual funds.
                     </p>
@@ -1651,7 +1651,7 @@ export default function DelhiNCTLocationClient({ faqs }: Props) {
                       </li>
                       <li className="flex items-center gap-2">
                         <Check className="w-3.5 h-3.5 text-emerald-600 shrink-0" />
-                        <span>Signing &amp; witness signing guide</span>
+                        <span>Signing &amp; attestation guide</span>
                       </li>
                     </ul>
                   </div>
@@ -1671,23 +1671,23 @@ export default function DelhiNCTLocationClient({ faqs }: Props) {
                   </span>
                   <div className="space-y-4">
                     <span className="text-xs font-bold uppercase tracking-wider text-[#C65378]">Professional</span>
-                    <h3 className="font-extrabold text-xl text-slate-900">Lawyer Talk &amp; Review</h3>
+                    <h3 className="font-extrabold text-xl text-slate-900">Lawyer Consultation &amp; Review</h3>
                     <div className="text-3xl font-black text-slate-900">₹4,990</div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Recommended for Delhi families owning builder floors, multiple DDA flats, or family assets.
+                      Recommended for Delhi families owning builder floors, multiple DDA flats, or ancestral assets.
                     </p>
                     <ul className="text-xs text-slate-600 space-y-2 pt-2 border-t border-slate-100">
                       <li className="flex items-center gap-2">
                         <Check className="w-3.5 h-3.5 text-emerald-600 shrink-0" />
-                        <span>1-on-1 Senior Lawyer Talk</span>
+                        <span>1-on-1 Senior Lawyer Consultation</span>
                       </li>
                       <li className="flex items-center gap-2">
                         <Check className="w-3.5 h-3.5 text-emerald-600 shrink-0" />
-                        <span>Custom clauses for DDA/MCD assets</span>
+                        <span>Custom clauses for DDA/MCD properties</span>
                       </li>
                       <li className="flex items-center gap-2">
                         <Check className="w-3.5 h-3.5 text-emerald-600 shrink-0" />
-                        <span>Doctor paper format included</span>
+                        <span>Doctor certificate format included</span>
                       </li>
                       <li className="flex items-center gap-2">
                         <Check className="w-3.5 h-3.5 text-emerald-600 shrink-0" />
@@ -1707,7 +1707,7 @@ export default function DelhiNCTLocationClient({ faqs }: Props) {
                 <div className="rounded-3xl bg-white border border-slate-200/90 p-6 shadow-xs flex flex-col justify-between">
                   <div className="space-y-4">
                     <span className="text-xs font-bold uppercase tracking-wider text-slate-500">Full</span>
-                    <h3 className="font-extrabold text-xl text-slate-900">Complete SRO Filing</h3>
+                    <h3 className="font-extrabold text-xl text-slate-900">Complete SRO Registration</h3>
                     <div className="text-3xl font-black text-slate-900">₹9,990</div>
                     <p className="text-xs text-slate-600 leading-relaxed">
                       Full turnkey service including DORIS portal slot booking and physical lawyer accompaniment.
@@ -1735,7 +1735,7 @@ export default function DelhiNCTLocationClient({ faqs }: Props) {
                     href="/contact"
                     className="mt-6 w-full py-2.5 rounded-xl bg-slate-900 text-white text-xs font-bold hover:bg-slate-800 transition-colors text-center cursor-pointer"
                   >
-                    Request Filing
+                    Request Registration
                   </a>
                 </div>
               </div>
@@ -1752,7 +1752,7 @@ export default function DelhiNCTLocationClient({ faqs }: Props) {
                   Frequently Asked Questions: Will Drafting in Delhi NCT
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Clear answers to key estate, DORIS filing, and asset transfer questions for Delhi residents:
+                  Clear answers to key succession, DORIS registration, and property transfer questions for Delhi residents:
                 </p>
               </div>
 
@@ -1809,19 +1809,19 @@ export default function DelhiNCTLocationClient({ faqs }: Props) {
               <div className="bg-white rounded-3xl border border-slate-200/90 p-6 shadow-xs space-y-4 text-xs sm:text-sm text-slate-700">
                 <div className="space-y-1">
                   <span className="font-bold text-slate-900 block">
-                    Indian Succession Act, 1925 (Sections 59, 61, 63, 67, 213):
+                    Indian Succession Act, 1925 (Sections 59, 61, 63, 67):
                   </span>
                   <p className="text-slate-600 leading-relaxed">
-                    Governs sound Will mind, voluntary consent, two-witness signing, and specifies that court probate is non-needed outside historical presidency limits.
+                    Governs sound testamentary mind, voluntary consent, two-witness signing, and signing rules. Section 213, the old probate rule, was removed in December 2025.
                   </p>
                 </div>
 
                 <div className="space-y-1 pt-2 border-t border-slate-100">
                   <span className="font-bold text-slate-900 block">
-                    Filing Act, 1908 (Sections 18(e), 31, 32, 51):
+                    Registration Act, 1908 (Sections 18(e), 31, 32, 51):
                   </span>
                   <p className="text-slate-600 leading-relaxed">
-                    Establishes that Will filing is a choice, authorizes Section 31 home visits for infirm or elderly Will makers, and mandates permanent custody in Book III archives.
+                    Establishes that Will registration is optional, authorizes Section 31 home visits for infirm or elderly Will makers, and mandates permanent custody in Book III archives.
                   </p>
                 </div>
 
@@ -1830,25 +1830,25 @@ export default function DelhiNCTLocationClient({ faqs }: Props) {
                     Indian Stamp Act, 1899 (Exemption on Wills):
                   </span>
                   <p className="text-slate-600 leading-relaxed">
-                    Grants complete exemption from ad-valorem stamp duty for Wills signed and presented for filing anywhere in the National Capital Territory of Delhi.
+                    Grants complete exemption from ad-valorem stamp duty for Wills signed and presented for registration anywhere in the National Capital Territory of Delhi.
                   </p>
                 </div>
 
                 <div className="space-y-1 pt-2 border-t border-slate-100">
                   <span className="font-bold text-slate-900 block">
-                    Delhi High Court Jurisprudence on Non-Presidency Probate:
+                    Delhi High Court Jurisprudence on Probate:
                   </span>
                   <p className="text-slate-600 leading-relaxed">
-                    Multiple landmark decisions (including <em>Rajinder Nath Sharma v. Rani Chander Kanta</em> and <em>Santosh Kakkar v. Ram Prakash Kakkar</em>) confirm that under Section 213 ISA, probate is a choice in Delhi for establishing Will rights.
+                    Multiple landmark decisions (including <em>Rajinder Nath Sharma v. Rani Chander Kanta</em> and <em>Santosh Kakkar v. Ram Prakash Kakkar</em>) confirm that probate is optional in Delhi for establishing testamentary rights.
                   </p>
                 </div>
 
                 <div className="space-y-1 pt-2 border-t border-slate-100">
                   <span className="font-bold text-slate-900 block">
-                    DDA &amp; MCD Name Change Directives:
+                    DDA &amp; MCD Mutation Directives:
                   </span>
                   <p className="text-slate-600 leading-relaxed">
-                    Office guidelines issued by DDA and MCD officially provide for asset name change upon production of a filed Will, death paper, and standard indemnity bond without court probate.
+                    Administrative guidelines issued by DDA and MCD officially provide for property mutation upon production of a registered Will, death certificate, and standard indemnity bond without court probate.
                   </p>
                 </div>
               </div>
@@ -1893,7 +1893,7 @@ export default function DelhiNCTLocationClient({ faqs }: Props) {
           >
             <div className="flex items-center justify-between pb-3 border-b border-slate-200">
               <span className="font-bold text-sm text-slate-900">
-                Visual Blueprint: Delhi NCT Will Drafting &amp; SRO Filing Architecture
+                Visual Blueprint: Delhi NCT Will Drafting &amp; SRO Registration Architecture
               </span>
               <button
                 type="button"

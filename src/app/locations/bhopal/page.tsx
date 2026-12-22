@@ -91,7 +91,7 @@ const BHOPAL_FAQS = [
   },
   {
     q: "Is court probate required for a Will in Bhopal?",
-    a: "No. Under Section 213 read with Section 57 of the Indian Succession Act, 1925, probate is compulsory only within the historical presidency towns of Mumbai, Kolkata, and Chennai. Bhopal is a non-presidency town. The Madhya Pradesh High Court has consistently held that obtaining court probate is not mandatory for Hindu, Sikh, Jain, or Buddhist Wills to transfer properties or assert legal heir rights in Bhopal.",
+    a: "No. Probate is no longer mandatory anywhere in India. The Repealing and Amending Act, 2025 removed Section 213, the old rule for Mumbai, Kolkata, and Chennai. The Madhya Pradesh High Court has consistently held that obtaining court probate is not mandatory for Hindu, Sikh, Jain, or Buddhist Wills to transfer properties or assert legal heir rights in Bhopal.",
   },
   {
     q: "How do I book an online appointment for Will registration on MP Sampada?",
@@ -152,7 +152,7 @@ export default function BhopalLocationPage() {
         url: canonicalUrl,
         name: "Will Drafting in Bhopal: Online Will & Asset Planning",
         description:
-          "Create a legally valid Will in Bhopal. Get expert guidance on MP asset transfer, SRO filing, and family asset split.",
+          "Create a legally valid Will in Bhopal. Get expert guidance on MP property transfer, SRO registration, and family asset distribution.",
         isPartOf: {
           "@type": "WebSite",
           "@id": "https://www.willdrafting.in/#website",
@@ -228,14 +228,14 @@ export default function BhopalLocationPage() {
           { "@type": "City", name: "Shahjahanabad" },
           { "@type": "City", name: "Berasia" },
         ],
-        priceRange: "₹1,990 - ₹9,990",
+        priceRange: "₹2,490 - ₹9,990",
         hasOfferCatalog: {
           "@type": "OfferCatalog",
           name: "Bhopal Will Drafting & Registration Services",
           itemListElement: [
             {
               "@type": "Offer",
-              price: "1990",
+              price: "2490",
               priceCurrency: "INR",
               itemOffered: {
                 "@type": "Service",
@@ -275,31 +275,31 @@ export default function BhopalLocationPage() {
             "@type": "HowToStep",
             position: 1,
             name: "List Your Assets and Beneficiaries",
-            text: "List your Bhopal assets including BDA plots, MP Housing Board flats, bank accounts, and demat holdings. Name your heirs and an executor.",
+            text: "List your Bhopal properties including BDA plots, MP Housing Board flats, bank accounts, and demat holdings. Name your beneficiaries and an executor.",
           },
           {
             "@type": "HowToStep",
             position: 2,
             name: "Draft Will with Specific Legal Clauses",
-            text: "Draft your Will using our online legal platform or with a senior estate lawyer to include revocation, survivorship, and specific asset split clauses.",
+            text: "Draft your Will using our online legal platform or with a senior estate lawyer to include revocation, survivorship, and specific asset distribution clauses.",
           },
           {
             "@type": "HowToStep",
             position: 3,
             name: "Execute Before Two Independent Witnesses",
-            text: "Print the Will on plain A4 paper and sign each page in the presence of two independent adult witnesses who are not heirs under the Will.",
+            text: "Print the Will on plain A4 paper and sign each page in the presence of two independent adult witnesses who are not beneficiaries under the Will.",
           },
           {
             "@type": "HowToStep",
             position: 4,
             name: "Book Bhopal SRO Appointment on MP Sampada",
-            text: "Book an e-appointment on the MP Sampada portal (sampada.mpigr.gov.in) for your local SRO office and pay the nominal ₹1,000 filing fee.",
+            text: "Book an e-appointment on the MP Sampada portal (sampada.mpigr.gov.in) for your local SRO office and pay the nominal ₹1,000 registration fee.",
           },
           {
             "@type": "HowToStep",
             position: 5,
             name: "Complete Biometric Verification at Sub-Registrar Office",
-            text: "Visit the SRO office with your two witnesses and original IDs for biometric fingerprinting, digital photo capture, and official Book III filing.",
+            text: "Visit the SRO office with your two witnesses and original IDs for biometric fingerprinting, digital photo capture, and official Book III registration.",
           },
         ],
       },

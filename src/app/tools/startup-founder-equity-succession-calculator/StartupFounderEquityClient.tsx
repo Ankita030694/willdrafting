@@ -905,7 +905,7 @@ The Company and the Surviving Founders shall cause the Board of Directors to pas
                 </p>
                 <ul className="list-disc pl-5 space-y-1.5 text-xs sm:text-sm text-slate-700">
                   <li>Original share papers or demat slip.</li>
-                  <li>Certified copy of the death paper.</li>
+                  <li>Certified copy of the death certificate.</li>
                   <li>Copy of the probated Will or court succession grant.</li>
                   <li>KYC papers like PAN card and Aadhaar.</li>
                   <li>A signed bond in favor of the company.</li>
@@ -1038,7 +1038,7 @@ The Company and the Surviving Founders shall cause the Board of Directors to pas
                     step: "Stage 1",
                     days: "Days 1 to 15",
                     title: "Notice of Death & Board Notice",
-                    desc: "Co-founders get the death paper. The board holds a quick meeting to mark shares as pending in company books.",
+                    desc: "Co-founders get the death certificate. The board holds a quick meeting to mark shares as pending in company books.",
                   },
                   {
                     step: "Stage 2",

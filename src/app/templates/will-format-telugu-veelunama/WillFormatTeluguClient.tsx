@@ -54,14 +54,14 @@ const TOC_ITEMS = [
   { id: "telugu-veelunama-format", label: "2. Complete Veelunama Format: Native Telugu Will Draft" },
   { id: "english-translation", label: "3. English Translation: Telugu Veelunama Clauses Explained" },
   { id: "clause-selector", label: "4. Free Clause Selector: Tailor Your Telugu Will" },
-  { id: "us-nri-telugu-checklist", label: "5. US-NRI Telugu Checklist: Asset in Hyderabad & AP" },
-  { id: "sro-registration-rules", label: "6. Telangana & Andhra Pradesh SRO Will Filing Rules" },
-  { id: "comparison-table", label: "7. Comparison: Filed Veelunama vs Gift vs Varisu Nama" },
-  { id: "step-by-step-sop", label: "8. Step-by-Step SOP: Drafting to SRO Filing" },
+  { id: "us-nri-telugu-checklist", label: "5. US-NRI Telugu Checklist: Property in Hyderabad & AP" },
+  { id: "sro-registration-rules", label: "6. Telangana & Andhra Pradesh SRO Will Registration Rules" },
+  { id: "comparison-table", label: "7. Comparison: Registered Veelunama vs Gift vs Varisu Nama" },
+  { id: "step-by-step-sop", label: "8. Step-by-Step SOP: Drafting to SRO Registration" },
   { id: "case-studies", label: "9. Practical Case Studies: Hyderabad & Visakhapatnam Courts" },
-  { id: "checklist-doctor-cert", label: "10. SRO Paper Checklist & Doctor Paper" },
-  { id: "succession-tools", label: "11. Contextual Estate Tools & Estate Planning Tools" },
-  { id: "legal-authority", label: "12. Legal Office: Senior Estate Counsel Profile" },
+  { id: "checklist-doctor-cert", label: "10. SRO Document Checklist & Doctor Certificate" },
+  { id: "succession-tools", label: "11. Contextual Succession Tools & Estate Planning Tools" },
+  { id: "legal-authority", label: "12. Legal Authority: Senior Succession Counsel Profile" },
   { id: "faqs", label: "13. Frequently Asked Questions: Telugu Veelunama Format" },
   { id: "statutory-citations", label: "14. Official Telangana & Andhra Pradesh Legal References" },
 ];
@@ -73,19 +73,19 @@ const FAQS_DATA = [
   },
   {
     q: "తెలంగాణ మరియు ఆంధ్రప్రదేశ్‌లలో వీలునామా రిజిస్ట్రేషన్ తప్పనిసరిగా చేయాలా?",
-    a: "రిజిస్ట్రేషన్ చట్టం 1908 సెక్షన్ 18(e) ప్రకారం భారతదేశంలో వీలునామా రిజిస్ట్రేషన్ చేయడం చట్టరీత్యా తప్పనిసరి కాదు, అది ఐచ్ఛికం (A Choice). అయితే, సబ్-రిజిస్ట్రార్ కార్యాలయం (SRO) లో రిజిస్ట్రేషన్ చేయించడం వలన భవిష్యత్తులో ఫోర్జరీ లేదా బలవంతపు ఆరోపణలు రాకుండా బలమైన చట్టపరమైన రక్షణ లభిస్తుంది. రెవెన్యూ రికార్డులు మరియు మున్సిపల్ మ్యుటేషన్‌లో చిక్కులు ఉండవు.",
+    a: "రిజిస్ట్రేషన్ చట్టం 1908 సెక్షన్ 18(e) ప్రకారం భారతదేశంలో వీలునామా రిజిస్ట్రేషన్ చేయడం చట్టరీత్యా తప్పనిసరి కాదు, అది ఐచ్ఛికం (Optional). అయితే, సబ్-రిజిస్ట్రార్ కార్యాలయం (SRO) లో రిజిస్ట్రేషన్ చేయించడం వలన భవిష్యత్తులో ఫోర్జరీ లేదా బలవంతపు ఆరోపణలు రాకుండా బలమైన చట్టపరమైన రక్షణ లభిస్తుంది. రెవెన్యూ రికార్డులు మరియు మున్సిపల్ మ్యుటేషన్‌లో చిక్కులు ఉండవు.",
   },
   {
     q: "హైదరాబాద్ లేదా ఆంధ్రప్రదేశ్‌లో వీలునామాకు కోర్టు ప్రొబేట్ (Probate) అవసరమా?",
-    a: "అవసరం లేదు. భారతీయ వారసత్వ చట్టం సెక్షన్ 57 మరియు సెక్షన్ 213 ప్రకారం, ప్రొబేట్ కేవలం ముంబై, కోల్‌కతా, మరియు చెన్నై ప్రెసిడెన్సీ నగరాలకు మాత్రమే వర్తిస్తుంది. హైదరాబాద్, రంగారెడ్డి, మేడ్చల్, విశాఖపట్నం, విజయవాడ మరియు తెలంగాణ, ఏపీలలోని ఏ ప్రాంతంలోనూ వీలునామా అమలు కొరకు కోర్టు ప్రొబేట్ పొందడం తప్పనిసరి కాదు. నేరుగా తహశీల్దార్ లేదా మున్సిపల్ కార్యాలయంలో మ్యుటేషన్ చేయవచ్చు.",
+    a: "అవసరం లేదు. డిసెంబర్ 2025 నుండి భారతదేశంలో ఎక్కడా ప్రొబేట్ తప్పనిసరి కాదు. Repealing and Amending Act, 2025 భారతీయ వారసత్వ చట్టంలోని సెక్షన్ 213ను తొలగించింది. హైదరాబాద్, రంగారెడ్డి, మేడ్చల్, విశాఖపట్నం, విజయవాడ మరియు తెలంగాణ, ఏపీలలోని ఏ ప్రాంతంలోనూ వీలునామా అమలు కొరకు కోర్టు ప్రొబేట్ పొందడం తప్పనిసరి కాదు. నేరుగా తహశీల్దార్ లేదా మున్సిపల్ కార్యాలయంలో మ్యుటేషన్ చేయవచ్చు.",
   },
   {
     q: "వీలునామాపై ఎంతమంది సాక్షులు సంతకాలు చేయాలి?",
-    a: "సెక్షన్ 63(c) ప్రకారం కనీసం ఇద్దరు స్వతంత్ర సాక్షులు (Two Signing Witnesses) వీలునామా కర్త సంతకం చేయడాన్ని ప్రత్యక్షంగా చూసి సాక్షి సంతకాలు చేయాలి. అత్యంత ముఖ్యమైన నియమం: సెక్షన్ 67 ప్రకారం ఆస్తి పొందే లబ్ధిదారులు (Heirs) లేదా వారి భార్య/భర్త సాక్షులుగా సంతకం చేయకూడదు. అలా చేస్తే వారికి ఇచ్చే ఆస్తి చెల్లకుండా పోతుంది.",
+    a: "సెక్షన్ 63(c) ప్రకారం కనీసం ఇద్దరు స్వతంత్ర సాక్షులు (Two Attesting Witnesses) వీలునామా కర్త సంతకం చేయడాన్ని ప్రత్యక్షంగా చూసి సాక్షి సంతకాలు చేయాలి. అత్యంత ముఖ్యమైన నియమం: సెక్షన్ 67 ప్రకారం ఆస్తి పొందే లబ్ధిదారులు (Beneficiaries) లేదా వారి భార్య/భర్త సాక్షులుగా సంతకం చేయకూడదు. అలా చేస్తే వారికి ఇచ్చే ఆస్తి చెల్లకుండా పోతుంది.",
   },
   {
-    q: "పూర్వీకుల ఆస్తిపై (Family Asset) పూర్తి వీలునామా రాయవచ్చా?",
-    a: "వ్యక్తి తన సొంత సంపాదనతో కొనుగోలు చేసిన ఆస్తులపై (Self-Acquired Asset) మాత్రమే తన ఇష్టానుసారం పూర్తి వీలునామా రాయవచ్చును. పూర్వీకుల ఉమ్మడి కుటుంబ ఆస్తిలో (Family Joint Asset) తనకు చట్టప్రకారం లభించే విభజించబడని వాటాకు (Undivided Share) మాత్రమే హిందూ వారసత్వ చట్టం సెక్షన్ 30 ప్రకారం వీలునామా రాయవచ్చును.",
+    q: "పూర్వీకుల ఆస్తిపై (Ancestral Property) పూర్తి వీలునామా రాయవచ్చా?",
+    a: "వ్యక్తి తన సొంత సంపాదనతో కొనుగోలు చేసిన ఆస్తులపై (Self-Acquired Property) మాత్రమే తన ఇష్టానుసారం పూర్తి వీలునామా రాయవచ్చును. పూర్వీకుల ఉమ్మడి కుటుంబ ఆస్తిలో (Ancestral Coparcenary Property) తనకు చట్టప్రకారం లభించే విభజించబడని వాటాకు (Undivided Share) మాత్రమే హిందూ వారసత్వ చట్టం సెక్షన్ 30 ప్రకారం వీలునామా రాయవచ్చును.",
   },
   {
     q: "తెలంగాణ మరియు ఏపీలలో వీలునామా రిజిస్ట్రేషన్ ఫీజు ఎంత?",
@@ -93,7 +93,7 @@ const FAQS_DATA = [
   },
   {
     q: "అమెరికాలో ఉన్న ఎన్నారై (US Telugu NRI) తల్లిదండ్రులు హైదరాబాద్ ఆస్తులపై వీలునామా ఎలా రాయాలి?",
-    a: "భారతదేశంలో ఉన్న స్థిరాస్తుల కొరకు ప్రత్యేకమైన భారతీయ వీలునామా (Separate Indian Will) రాయడం చట్టపరంగా ఉత్తమం. అమెరికా లివింగ్ ట్రస్ట్ (US Living Trust) లేదా విదేశీ వీలునామాను భారతీయ రెవెన్యూ అధికారులు, తహశీల్దార్ లేదా ధరణి పోర్టల్ నేరుగా అంగీకరించవు. ప్రత్యేక భారతీయ వీలునామా రాయడం ద్వారా వారసులకు ఎటువంటి కోర్టు కేసులు లేకుండా సులభంగా నామ మార్పిడి (Name Change) జరుగుతుంది.",
+    a: "భారతదేశంలో ఉన్న స్థిరాస్తుల కొరకు ప్రత్యేకమైన భారతీయ వీలునామా (Separate Indian Will) రాయడం చట్టపరంగా ఉత్తమం. అమెరికా లివింగ్ ట్రస్ట్ (US Living Trust) లేదా విదేశీ వీలునామాను భారతీయ రెవెన్యూ అధికారులు, తహశీల్దార్ లేదా ధరణి పోర్టల్ నేరుగా అంగీకరించవు. ప్రత్యేక భారతీయ వీలునామా రాయడం ద్వారా వారసులకు ఎటువంటి కోర్టు కేసులు లేకుండా సులభంగా నామ మార్పిడి (Mutation) జరుగుతుంది.",
   },
   {
     q: "జీవితకాలంలో వీలునామాను ఎన్నిసార్లు మార్చవచ్చు లేదా రద్దు చేయవచ్చు?",
@@ -246,7 +246,7 @@ CLAUSE 4: SELF-ACQUIRED PROPERTY TITLE
 The properties in Schedule A and Schedule B were bought with my own hard-earned money. No relative has any birthright share in them. I have full legal power to give them to anyone I choose.
 
 CLAUSE 5: DISTRIBUTION OF PROPERTIES
-Upon my death, the Schedule A immovable property shall go to my [Relation], [Beneficiary Full Name], holding Aadhaar No. [Aadhaar Number], with full ownership rights. They can mutate their name in land and city municipal records.
+Upon my death, the Schedule An immovable property shall go to my [Relation], [Beneficiary Full Name], holding Aadhaar No. [Aadhaar Number], with full ownership rights. They can mutate their name in land and city municipal records.
 
 CLAUSE 6: RESIDUARY ASSETS
 Any bank accounts, fixed deposits, mutual funds, or gold owned by me at my death that are not named here shall also go to the same Beneficiary.
@@ -382,7 +382,7 @@ Date: __________________________________`;
           {/* Subtitle Paragraph */}
           <p className="text-sm sm:text-base md:text-lg text-white/90 leading-relaxed max-w-3xl mx-auto mb-8">
             Download a valid <strong>వీలునామా ఫార్మాట్ తెలుగు (Will Format in Telugu)</strong> for plain paper drafting.
-            Learn how to write a valid Will with two witnesses, a doctor fitness paper, and simple SRO filing
+            Learn how to write a valid Will with two witnesses, a doctor fitness certificate, and simple SRO registration
             rules in Telangana and Andhra Pradesh.
           </p>
 
@@ -401,7 +401,7 @@ Date: __________________________________`;
               className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-full bg-white text-[#172228] hover:bg-slate-100 font-extrabold text-sm sm:text-base transition-transform hover:-translate-y-0.5 shadow-md"
             >
               <Sparkles className="w-4 h-4 text-[#C65378]" />
-              <span>Draft Fight-Proof Will Online</span>
+              <span>Draft Challenge-Proof Will Online</span>
             </button>
           </div>
         </div>
@@ -429,7 +429,7 @@ Date: __________________________________`;
               </div>
               <div>
                 <p className="text-xs text-[#172228]/70 font-medium">Two Witnesses</p>
-                <p className="text-sm font-bold text-[#172228]">Non-Heir</p>
+                <p className="text-sm font-bold text-[#172228]">Non-Beneficiary</p>
               </div>
             </div>
 
@@ -439,7 +439,7 @@ Date: __________________________________`;
               </div>
               <div>
                 <p className="text-xs text-[#172228]/70 font-medium">Hyderabad &amp; AP</p>
-                <p className="text-sm font-bold text-[#172228]">Probate Not Needed</p>
+                <p className="text-sm font-bold text-[#172228]">Probate Not Mandatory</p>
               </div>
             </div>
 
@@ -501,7 +501,7 @@ Date: __________________________________`;
                 మీ వీలునామాను 15 నిమిషాల్లో ఆన్‌లైన్‌లో రాయండి
               </div>
               <p className="text-xs text-white/80 leading-relaxed mb-4">
-                Draft a legally valid Will for your assets in Hyderabad and Andhra Pradesh.
+                Draft a legally valid Will for your properties in Hyderabad and Andhra Pradesh.
                 You can print it on plain paper right away.
               </p>
               <button
@@ -523,13 +523,13 @@ Date: __________________________________`;
                 న్యాయవాది సలహా కావాలా? (Need Lawyer Guidance?)
               </div>
               <p className="text-xs text-[#172228]/80 leading-relaxed mb-4">
-                Talk to senior lawyers for custom Will drafting, NRI asset advice, and fight prevention.
+                Talk to senior lawyers for custom Will drafting, NRI property advice, and dispute prevention.
               </p>
               <Link
                 href="/contact"
                 className="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-white border border-[#C65378]/30 hover:border-[#C65378] text-[#172228] hover:text-[#C65378] text-xs font-bold transition-all shadow-xs"
               >
-                <span>న్యాయవాద సంప్రదింపు (Book Talk)</span>
+                <span>న్యాయవాద సంప్రదింపు (Book Consultation)</span>
                 <ExternalLink className="w-3.5 h-3.5" />
               </Link>
             </div>
@@ -541,7 +541,7 @@ Date: __________________________________`;
               </div>
               <div className="text-xs">
                 <p className="font-bold text-[#172228]">Lawyer Anuj Anand Malik</p>
-                <p className="text-[#172228]/70">Senior Estate Counsel</p>
+                <p className="text-[#172228]/70">Senior Succession Counsel</p>
                 <p className="text-[0.7rem] text-[#C65378] font-semibold mt-0.5">
                   Bar Council of Delhi • AMA Legal Solutions
                 </p>
@@ -627,10 +627,10 @@ Date: __________________________________`;
                 <div className="bg-white p-4 rounded-xl border border-[#172228]/10 shadow-xs">
                   <div className="flex items-center gap-2 text-[#5F7E75] font-bold text-xs mb-1.5">
                     <CheckCircle2 className="w-4 h-4" />
-                    <span>Filing Act, 1908 (Section 18(e))</span>
+                    <span>Registration Act, 1908 (Section 18(e))</span>
                   </div>
                   <p className="text-xs text-[#172228]/80 leading-relaxed">
-                    Under Section 18(e), registering a Will is a choice in India. An plain Will on plain white paper
+                    Under Section 18(e), registering a Will is optional in India. An unregistered Will on plain white paper
                     is legally valid. But registering it at the SRO office in Telangana or AP gives strong proof against false claims of fraud.
                   </p>
                 </div>
@@ -638,22 +638,21 @@ Date: __________________________________`;
                 <div className="bg-white p-4 rounded-xl border border-[#172228]/10 shadow-xs">
                   <div className="flex items-center gap-2 text-[#C65378] font-bold text-xs mb-1.5">
                     <AlertTriangle className="w-4 h-4" />
-                    <span>Section 67: Disqualification of Heir Witness</span>
+                    <span>Section 67: Disqualification of Beneficiary Witness</span>
                   </div>
                   <p className="text-xs text-[#172228]/80 leading-relaxed">
-                    Under Section 67, any person who gets asset under the Will must NOT sign as a witness. Their spouse
-                    must not sign either. If a heir signs as a witness, their gift under the Will becomes void.
+                    Under Section 67, any person who gets property under the Will must NOT sign as a witness. Their spouse
+                    must not sign either. If a beneficiary signs as a witness, their gift under the Will becomes void.
                   </p>
                 </div>
 
                 <div className="bg-white p-4 rounded-xl border border-[#172228]/10 shadow-xs">
                   <div className="flex items-center gap-2 text-[#5F7E75] font-bold text-xs mb-1.5">
                     <Landmark className="w-4 h-4" />
-                    <span>Section 213: No Probate Moat in Telangana &amp; AP</span>
+                    <span>No Probate Needed in Telangana &amp; AP</span>
                   </div>
                   <p className="text-xs text-[#172228]/80 leading-relaxed">
-                    Under Sections 57 and 213, probate from a High Court is not needed in Telangana or Andhra Pradesh for
-                    Hindus. You do not need to go to court for probate. Revenue officers and city bodies can update asset records directly.
+                    Probate from a High Court is not mandatory in Telangana or Andhra Pradesh. Since December 2025, it is optional across India. You do not need to go to court for probate. Revenue officers and municipal bodies can update property records directly.
                   </p>
                 </div>
               </div>
@@ -783,7 +782,7 @@ Date: __________________________________`;
                     </h4>
                     <p>
                       ఈ క్రింది షెడ్యూలు &apos;ఎ&apos; మరియు &apos;బి&apos; లలో వివరించబడిన స్థిర మరియు చర ఆస్తులన్నీయు నా స్వంత సంపాదనతో, నా వ్యక్తిగత
-                      నిధులతో కొనుగోలు చేసిన స్వార్జితములు (Self-Acquired Assets). వీటిపై ఏ ఇతర కుటుంబ సభ్యులకు లేదా పూర్వీకుల
+                      నిధులతో కొనుగోలు చేసిన స్వార్జితములు (Self-Acquired Properties). వీటిపై ఏ ఇతర కుటుంబ సభ్యులకు లేదా పూర్వీకుల
                       ఉమ్మడి కుటుంబానికి ఎటువంటి జన్మహక్కు గాని, వాటా గాని లేదు. వీటిని నా ఇష్టము వచ్చిన రీతిలో సంక్రమింపజేయుటకు
                       నాకు సర్వాధికారములు కలవు.
                     </p>
@@ -797,7 +796,7 @@ Date: __________________________________`;
                       నా మరణానంతరం, ఈ క్రింది షెడ్యూల్ &apos;ఎ&apos; లో పేర్కొన్న స్థిరాస్తి నా [సంబంధం], <strong>[లబ్ధిదారుని పూర్తి పేరు]</strong>,
                       ఆధార్ సంఖ్య: [ఆధార్ నంబర్] వారికి సంపూర్ణ సర్వహక్కులతో (Absolute and unconditional ownership) చెందవలెను. సదరు
                       లబ్ధిదారుడు తమ పేరిట రెవెన్యూ రికార్డులు, పురపాలక సంఘం (GHMC / మున్సిపాలిటీ / గ్రామ పంచాయతీ) మరియు
-                      ధరణి/రిజిస్ట్రేషన్ శాఖలలో నామ మార్పిడి (Name Change) చేయించుకొనుటకు సంపూర్ణ అర్హులు.
+                      ధరణి/రిజిస్ట్రేషన్ శాఖలలో నామ మార్పిడి (Mutation) చేయించుకొనుటకు సంపూర్ణ అర్హులు.
                     </p>
                   </div>
 
@@ -878,7 +877,7 @@ Date: __________________________________`;
                   </h4>
                   <p className="text-xs text-[#172228]/80 leading-relaxed">
                     Under Section 70, writing a new Will cancels all old Wills. This stops any old letters or rough drafts
-                    from causing family fights later.
+                    from causing family disputes later.
                   </p>
                 </div>
 
@@ -887,8 +886,8 @@ Date: __________________________________`;
                     Clause 2: Sound Mental Capacity Recital (స్వస్థ చిత్తము ప్రకటన)
                   </h4>
                   <p className="text-xs text-[#172228]/80 leading-relaxed">
-                    Under Section 59, you must be in good mental health to make a Will. A doctor paper proves you knew
-                    what you were doing. This protects your Will if an unhappy relative fights it in court.
+                    Under Section 59, you must be in good mental health to make a Will. A doctor certificate proves you knew
+                    what you were doing. This protects your Will if an unhappy relative challenges it in court.
                   </p>
                 </div>
 
@@ -904,10 +903,10 @@ Date: __________________________________`;
 
                 <div className="bg-white p-4 rounded-xl border border-[#172228]/10 shadow-xs">
                   <h4 className="text-xs font-bold text-[#5F7E75] uppercase tracking-wider mb-1">
-                    Clause 4 &amp; 5: Self-Acquired vs Joint Title (స్వార్జిత ఆస్తి)
+                    Clause 4 &amp; 5: Self-Acquired vs Coparcenary Title (స్వార్జిత ఆస్తి)
                   </h4>
                   <p className="text-xs text-[#172228]/80 leading-relaxed">
-                    You can give away all assets bought with your own hard-earned money. For family family asset,
+                    You can give away all properties bought with your own hard-earned money. For family asset,
                     you can only give your own legal share under Section 30.
                   </p>
                 </div>
@@ -1021,7 +1020,7 @@ Date: __________________________________`;
                 <span>ఎన్నారై మార్గదర్శకాలు • US-NRI TELUGU MOAT</span>
               </div>
               <h3 className="text-xl sm:text-2xl font-extrabold text-[#172228] leading-tight">
-                5. US-NRI Telugu Checklist: Asset in Hyderabad &amp; AP
+                5. US-NRI Telugu Checklist: Property in Hyderabad &amp; AP
               </h3>
               <p className="text-sm text-[#172228]/80 leading-relaxed">
                 Many Telugu families living in the USA own apartments and land in Hyderabad and Andhra Pradesh.
@@ -1056,7 +1055,7 @@ Date: __________________________________`;
                   <div className="flex items-start gap-2.5">
                     <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
                     <p>
-                      <strong>Make a Separate Indian Will:</strong> Make a separate Will for your assets in India.
+                      <strong>Make a Separate Indian Will:</strong> Make a separate Will for your properties in India.
                       Do not mix Indian lands with your American Will or living trust.
                     </p>
                   </div>
@@ -1064,8 +1063,8 @@ Date: __________________________________`;
                   <div className="flex items-start gap-2.5">
                     <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
                     <p>
-                      <strong>Include Survey and City Numbers:</strong> Always write the survey number, flat number,
-                      and Dharani passbook or GHMC asset tax number clearly.
+                      <strong>Include Survey and Municipal Numbers:</strong> Always write the survey number, flat number,
+                      and Dharani passbook or GHMC property tax number clearly.
                     </p>
                   </div>
 
@@ -1089,7 +1088,7 @@ Date: __________________________________`;
                     <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
                     <p>
                       <strong>Name a Local Executor in India:</strong> Appoint a trusted relative or lawyer in Hyderabad or AP.
-                      They can help update asset names without your children flying to India.
+                      They can help update property names without your children flying to India.
                     </p>
                   </div>
                 </div>
@@ -1105,7 +1104,7 @@ Date: __________________________________`;
                 <span>రిజిస్ట్రేషన్ ఫీజు • SRO FEE CALCULATOR</span>
               </div>
               <h3 className="text-xl sm:text-2xl font-extrabold text-[#172228] leading-tight">
-                6. Telangana &amp; Andhra Pradesh SRO Will Filing Rules
+                6. Telangana &amp; Andhra Pradesh SRO Will Registration Rules
               </h3>
               <p className="text-sm text-[#172228]/80 leading-relaxed">
                 Registering a Will in Telangana or Andhra Pradesh has very low government fees.
@@ -1182,7 +1181,7 @@ Date: __________________________________`;
                 <span>సమగ్ర పోలిక • COMPARISON TABLE</span>
               </div>
               <h3 className="text-xl sm:text-2xl font-extrabold text-[#172228] leading-tight">
-                7. Comparison: Filed Veelunama vs Gift vs Varisu Nama
+                7. Comparison: Registered Veelunama vs Gift vs Varisu Nama
               </h3>
               <p className="text-sm text-[#172228]/80 leading-relaxed">
                 ఆస్తి బదిలీ కొరకు రిజిస్టర్డ్ వీలునామా, గిఫ్ట్ డీడ్ (దాన పత్రం), మరియు లీగల్ హెయిర్ సర్టిఫికేట్ (వారిసు నామా)
@@ -1244,7 +1243,7 @@ Date: __________________________________`;
                 <span>విధాన క్రమం • STEP-BY-STEP SOP</span>
               </div>
               <h3 className="text-xl sm:text-2xl font-extrabold text-[#172228] leading-tight">
-                8. Step-by-Step SOP: Drafting to SRO Filing
+                8. Step-by-Step SOP: Drafting to SRO Registration
               </h3>
               <p className="text-sm text-[#172228]/80 leading-relaxed">
                 Follow these five simple steps to draft and register your Will in Telangana or Andhra Pradesh:
@@ -1256,9 +1255,9 @@ Date: __________________________________`;
                     1
                   </div>
                   <div>
-                    <h4 className="text-sm font-bold text-[#172228]">Collect Asset Papers and Title Deeds</h4>
+                    <h4 className="text-sm font-bold text-[#172228]">Collect Property Documents and Title Deeds</h4>
                     <p className="text-xs text-[#172228]/80 mt-1 leading-relaxed">
-                      Gather asset sale deeds, encumbrance papers, and tax receipts.
+                      Gather property sale deeds, encumbrance certificates, and tax receipts.
                       List all your bank accounts and fixed deposit details clearly.
                     </p>
                   </div>
@@ -1272,7 +1271,7 @@ Date: __________________________________`;
                     <h4 className="text-sm font-bold text-[#172228]">Draft the Will in Telugu or English</h4>
                     <p className="text-xs text-[#172228]/80 mt-1 leading-relaxed">
                       Write your Will in Telugu or English using our format.
-                      Make sure that heir names and asset boundaries are completely accurate.
+                      Make sure that beneficiary names and property boundaries are completely accurate.
                     </p>
                   </div>
                 </div>
@@ -1282,10 +1281,10 @@ Date: __________________________________`;
                     3
                   </div>
                   <div>
-                    <h4 className="text-sm font-bold text-[#172228]">Get a Doctor Fitness Paper</h4>
+                    <h4 className="text-sm font-bold text-[#172228]">Get a Doctor Fitness Certificate</h4>
                     <p className="text-xs text-[#172228]/80 mt-1 leading-relaxed">
                       Visit an MBBS doctor on the day you sign.
-                      The doctor can issue a paper of mental fitness and can also act as one of your witnesses.
+                      The doctor can issue a certificate of mental fitness and can also act as one of your witnesses.
                     </p>
                   </div>
                 </div>
@@ -1298,7 +1297,7 @@ Date: __________________________________`;
                     <h4 className="text-sm font-bold text-[#172228]">Sign Before Two Independent Witnesses</h4>
                     <p className="text-xs text-[#172228]/80 mt-1 leading-relaxed">
                       Sign every page of your Will in front of two witnesses.
-                      Remember that witnesses must not be heirs receiving any asset under the Will.
+                      Remember that witnesses must not be beneficiaries receiving any property under the Will.
                     </p>
                   </div>
                 </div>
@@ -1310,8 +1309,8 @@ Date: __________________________________`;
                   <div>
                     <h4 className="text-sm font-bold text-[#172228]">Register at the SRO office</h4>
                     <p className="text-xs text-[#172228]/80 mt-1 leading-relaxed">
-                      Book a slot on the filing portal.
-                      Visit the SRO office to submit biometric thumbprints, photographs, and collect your filed copy.
+                      Book a slot on the registration portal.
+                      Visit the SRO office to submit biometric thumbprints, photographs, and collect your registered copy.
                     </p>
                   </div>
                 </div>
@@ -1330,7 +1329,7 @@ Date: __________________________________`;
                 9. Practical Case Studies: Hyderabad &amp; Visakhapatnam Courts
               </h3>
               <p className="text-sm text-[#172228]/80 leading-relaxed">
-                Real fights in civil courts teach valuable lessons about how to protect your estate from fights:
+                Real disputes in civil courts teach valuable lessons about how to protect your estate from challenges:
               </p>
 
               <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
@@ -1340,10 +1339,10 @@ Date: __________________________________`;
                     <span>Case 1: Jubilee Hills, Hyderabad (Sec 67 Infraction)</span>
                   </div>
                   <h4 className="text-xs sm:text-sm font-bold text-[#172228]">
-                    Heir Signed as Witness
+                    Beneficiary Signed as Witness
                   </h4>
                   <p className="text-xs text-[#172228]/80 leading-relaxed">
-                    In a Hyderabad family fight, a younger son signed as a witness while also being the main heir.
+                    In a Hyderabad family dispute, a younger son signed as a witness while also being the main heir.
                     The court held that under Section 67, his share was void. Always choose two neutral witnesses who inherit nothing.
                   </p>
                 </div>
@@ -1351,14 +1350,14 @@ Date: __________________________________`;
                 <div className="bg-white p-5 rounded-2xl border border-[#172228]/10 shadow-xs space-y-2">
                   <div className="flex items-center gap-1.5 text-xs font-bold text-[#5F7E75]">
                     <MapPin className="w-3.5 h-3.5" />
-                    <span>Case 2: Visakhapatnam (Doctor Paper Moat)</span>
+                    <span>Case 2: Visakhapatnam (Doctor Certificate Moat)</span>
                   </div>
                   <h4 className="text-xs sm:text-sm font-bold text-[#172228]">
-                    Doctor Paper Defeated Dementia Claim
+                    Doctor Certificate Defeated Dementia Claim
                   </h4>
                   <p className="text-xs text-[#172228]/80 leading-relaxed">
                     In Visakhapatnam, sons challenged their father&apos;s Will claiming he had dementia.
-                    The daughter produced an MBBS doctor paper issued on the filing date. The court upheld the Will.
+                    The daughter produced an MBBS doctor certificate issued on the registration date. The court upheld the Will.
                   </p>
                 </div>
               </div>
@@ -1373,10 +1372,10 @@ Date: __________________________________`;
                 <span>డాక్యుమెంట్ చెక్‌లిస్ట్ • MANDATORY DOCUMENTS</span>
               </div>
               <h3 className="text-xl sm:text-2xl font-extrabold text-[#172228] leading-tight">
-                10. SRO Paper Checklist &amp; Doctor Paper
+                10. SRO Document Checklist &amp; Doctor Certificate
               </h3>
               <p className="text-sm text-[#172228]/80 leading-relaxed">
-                Take these essential papers with you when you visit the SRO office:
+                Take these essential documents with you when you visit the SRO office:
               </p>
 
               <div className="bg-white p-5 sm:p-6 rounded-2xl border border-[#172228]/15 shadow-xs space-y-4">
@@ -1395,11 +1394,11 @@ Date: __________________________________`;
                   </div>
                   <div className="flex items-center gap-2">
                     <Check className="w-4 h-4 text-emerald-600 shrink-0" />
-                    <span>Doctor mental fitness paper signed by an MBBS doctor</span>
+                    <span>Doctor mental fitness certificate signed by an MBBS doctor</span>
                   </div>
                   <div className="flex items-center gap-2">
                     <Check className="w-4 h-4 text-emerald-600 shrink-0" />
-                    <span>Original title deeds and recent Encumbrance Paper (EC)</span>
+                    <span>Original title deeds and recent Encumbrance Certificate (EC)</span>
                   </div>
                   <div className="flex items-center gap-2">
                     <Check className="w-4 h-4 text-emerald-600 shrink-0" />
@@ -1411,7 +1410,7 @@ Date: __________________________________`;
                 <div className="pt-3 border-t border-[#172228]/10">
                   <div className="flex items-center justify-between mb-2">
                     <span className="text-xs font-bold text-[#C65378]">
-                      డాక్టర్ మెంటల్ ఫిట్‌నెస్ సర్టిఫికేట్ ఫార్మాట్ (Medical Paper Draft)
+                      డాక్టర్ మెంటల్ ఫిట్‌నెస్ సర్టిఫికేట్ ఫార్మాట్ (Medical Certificate Draft)
                     </span>
                     <button
                       onClick={copyDoctorCertToClipboard}
@@ -1437,10 +1436,10 @@ Date: __________________________________`;
                 <span>ఉచిత ఆన్‌లైన్ టూల్స్ • ESTATE PLANNING TOOLS</span>
               </div>
               <h3 className="text-xl sm:text-2xl font-extrabold text-[#172228] leading-tight">
-                11. Contextual Estate Tools &amp; Estate Planning Tools
+                11. Contextual Succession Tools &amp; Estate Planning Tools
               </h3>
               <p className="text-sm text-[#172228]/80 leading-relaxed">
-                Use our free legal tools to calculate taxes on inherited asset or book professional Will filing:
+                Use our free legal tools to calculate taxes on inherited property or book professional Will registration:
               </p>
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
@@ -1453,10 +1452,10 @@ Date: __________________________________`;
                     <ArrowRight className="w-4 h-4 text-[#172228]/40 group-hover:text-[#C65378] group-hover:translate-x-1 transition-all" />
                   </div>
                   <h4 className="text-sm font-bold text-[#172228] group-hover:text-[#C65378] transition-colors">
-                    Inherited Asset Capital Gains Tool
+                    Inherited Property Capital Gains Tool
                   </h4>
                   <p className="text-xs text-[#172228]/70 mt-1 leading-relaxed">
-                    Compare 12.5% flat tax with 20% indexation on selling inherited family asset under Budget 2024 rules.
+                    Compare 12.5% flat tax with 20% indexation on selling inherited family property under Budget 2024 rules.
                   </p>
                 </Link>
 
@@ -1469,7 +1468,7 @@ Date: __________________________________`;
                     <ArrowRight className="w-4 h-4 text-[#172228]/40 group-hover:text-[#5F7E75] group-hover:translate-x-1 transition-all" />
                   </div>
                   <h4 className="text-sm font-bold text-[#172228] group-hover:text-[#5F7E75] transition-colors">
-                    SRO Will Filing Legal Service
+                    SRO Will Registration Legal Service
                   </h4>
                   <p className="text-xs text-[#172228]/70 mt-1 leading-relaxed">
                     Get end-to-end help from experienced lawyers at SRO Offices across Telangana and AP.
@@ -1487,10 +1486,10 @@ Date: __________________________________`;
                 <span>విశ్వసనీయత • LEGAL AUTHORITY</span>
               </div>
               <h3 className="text-xl sm:text-2xl font-extrabold text-[#172228] leading-tight">
-                12. Legal Office: Senior Estate Counsel Profile
+                12. Legal Authority: Senior Succession Counsel Profile
               </h3>
               <p className="text-sm text-[#172228]/80 leading-relaxed">
-                All templates and guides on WillDrafting are checked by practicing estate lawyers:
+                All templates and guides on WillDrafting are checked by practicing succession lawyers:
               </p>
 
               <div className="bg-white p-5 sm:p-6 rounded-2xl border border-[#172228]/15 shadow-xs flex flex-col sm:flex-row items-center gap-5">
@@ -1499,17 +1498,17 @@ Date: __________________________________`;
                 </div>
                 <div className="space-y-1.5 text-center sm:text-left">
                   <h4 className="text-base font-bold text-[#172228]">Lawyer Anuj Anand Malik</h4>
-                  <p className="text-xs text-[#C65378] font-bold">Senior Estate Counsel • AMA Legal Solutions</p>
+                  <p className="text-xs text-[#C65378] font-bold">Senior Succession Counsel • AMA Legal Solutions</p>
                   <p className="text-xs text-[#172228]/80 leading-relaxed">
-                    Over 15 years of experience in estate planning, Will drafting, and asset fight resolution.
-                    Guiding families across Hyderabad, Visakhapatnam, and Vijayawada on smooth asset transfer.
+                    Over 15 years of experience in estate planning, Will drafting, and property dispute resolution.
+                    Guiding families across Hyderabad, Visakhapatnam, and Vijayawada on smooth asset transmission.
                   </p>
                   <div className="pt-2">
                     <Link
                       href="/contact"
                       className="inline-flex items-center gap-1.5 text-xs font-bold text-[#C65378] hover:underline"
                     >
-                      <span>వారసత్వ సలహా కొరకు సంప్రదించండి (Contact Estate Counsel)</span>
+                      <span>వారసత్వ సలహా కొరకు సంప్రదించండి (Contact Succession Counsel)</span>
                       <ArrowRight className="w-3.5 h-3.5" />
                     </Link>
                   </div>
@@ -1579,14 +1578,14 @@ Date: __________________________________`;
                   <ExternalLink className="w-4 h-4 text-[#C65378] shrink-0 mt-0.5" />
                   <div>
                     <span className="font-bold text-[#172228]">The Indian Succession Act, 1925:</span>
-                    <p className="text-[#172228]/70">Sections 57, 59, 63, 67, 70, 74, 213, and 214.</p>
+                    <p className="text-[#172228]/70">Sections 57, 59, 63, 67, 70, 74, and 214.</p>
                   </div>
                 </div>
 
                 <div className="flex items-start gap-2">
                   <ExternalLink className="w-4 h-4 text-[#5F7E75] shrink-0 mt-0.5" />
                   <div>
-                    <span className="font-bold text-[#172228]">The Filing Act, 1908:</span>
+                    <span className="font-bold text-[#172228]">The Registration Act, 1908:</span>
                     <p className="text-[#172228]/70">Sections 18(e), 31 (Private attendance at home), and 40 (Persons entitled to present Wills).</p>
                   </div>
                 </div>
@@ -1594,16 +1593,16 @@ Date: __________________________________`;
                 <div className="flex items-start gap-2">
                   <ExternalLink className="w-4 h-4 text-[#C65378] shrink-0 mt-0.5" />
                   <div>
-                    <span className="font-bold text-[#172228]">Telangana Filing &amp; Stamps Office:</span>
-                    <p className="text-[#172228]/70">Official Portal: filing.telangana.gov.in &amp; Dharani Portal (dharani.telangana.gov.in).</p>
+                    <span className="font-bold text-[#172228]">Telangana Registration &amp; Stamps Department:</span>
+                    <p className="text-[#172228]/70">Official Portal: registration.telangana.gov.in &amp; Dharani Portal (dharani.telangana.gov.in).</p>
                   </div>
                 </div>
 
                 <div className="flex items-start gap-2">
                   <ExternalLink className="w-4 h-4 text-[#5F7E75] shrink-0 mt-0.5" />
                   <div>
-                    <span className="font-bold text-[#172228]">Andhra Pradesh Filing &amp; Stamps (IGRS AP):</span>
-                    <p className="text-[#172228]/70">Official Portal: igrs.ap.gov.in (Market value search and Will filing appointment services).</p>
+                    <span className="font-bold text-[#172228]">Andhra Pradesh Registration &amp; Stamps (IGRS AP):</span>
+                    <p className="text-[#172228]/70">Official Portal: igrs.ap.gov.in (Market value search and Will registration appointment services).</p>
                   </div>
                 </div>
               </div>

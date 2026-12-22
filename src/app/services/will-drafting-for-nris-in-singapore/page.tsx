@@ -318,7 +318,7 @@ const SINGAPORE_COMPARISON_ROWS = [
   {
     feature: "Governing Statute",
     singaporeLaw: "Singapore Wills Act 1838 (Rev 2020) & Probate Act (Cap 251)",
-    indianLaw: "Indian Succession Act, 1925 (ss. 5, 63, 213, 228) & Personal Laws",
+    indianLaw: "Indian Succession Act, 1925 (ss. 5, 63, 228) & Personal Laws",
   },
   {
     feature: "Real Estate (Lex Situs)",

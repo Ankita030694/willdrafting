@@ -135,20 +135,20 @@ const INITIAL_CHECKLIST = [
   },
   {
     id: "item-2",
-    label: "Original Aadhaar Card & PAN of Will maker",
+    label: "Aadhaar Card & PAN of Will maker",
     detail: "Needed for biometric fingerprinting and live web-camera photography before the Gujarat SRO.",
     checked: true,
   },
   {
     id: "item-3",
-    label: "Two Independent Adult Witnesses with Aadhaar",
-    detail: "Both witnesses must carry original photo IDs and must not be named heirs or their spouses.",
+    label: "Two Neutral Adult Witnesses with Aadhaar",
+    detail: "Both witnesses must carry photo IDs and must not be named beneficiaries or their spouses.",
     checked: true,
   },
   {
     id: "item-4",
-    label: "Doctor's Mental Fitness Paper (For Seniors)",
-    detail: "Signed by an active MBBS practitioner. Certifies sound mind and Will alertness to eliminate fight grounds.",
+    label: "Doctor's Mental Fitness Certificate (For Seniors)",
+    detail: "Signed by an active MBBS practitioner. Certifies sound mind and Will alertness to end fight grounds.",
     checked: false,
   },
   {
@@ -160,13 +160,13 @@ const INITIAL_CHECKLIST = [
   {
     id: "item-6",
     label: "Asset Chain Papers (AMC / AUDA / GIDC / 7/12)",
-    detail: "Copies of filed allotment deeds, share papers, or e-Dhara 7/12 extracts for precise asset ID.",
+    detail: "Copies of registered allotment deeds, share certificates, or e-Dhara 7/12 extracts for precise asset ID.",
     checked: false,
   },
   {
     id: "item-7",
-    label: "Two Passport-Sized Photographs of Will maker & Witnesses",
-    detail: "Recent color photographs with white background for physical archiving in SRO Book III records.",
+    label: "Two Passport-Sized Photos of Will maker & Witnesses",
+    detail: "Recent color photos with white background for physical archiving in SRO Book III records.",
     checked: false,
   },
 ];
@@ -263,7 +263,7 @@ export default function AhmedabadLocationClient({ faqs }: Props) {
               </h1>
 
               <p className="text-base sm:text-lg text-slate-200 leading-relaxed font-normal max-w-2xl">
-                Draft a legally binding Will in Ahmedabad. Master HUF joint family planning, family business estate, and Gujarat SRO filing across Ahmedabad and Gandhinagar circles.
+                Draft a binding Will in Ahmedabad. Master HUF coparcenary planning, family business succession, and Gujarat SRO registration across Ahmedabad and Gandhinagar circles.
               </p>
 
               <div className="pt-2 flex flex-col sm:flex-row items-stretch sm:items-center gap-4">
@@ -280,7 +280,7 @@ export default function AhmedabadLocationClient({ faqs }: Props) {
                   className="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-full bg-white/10 text-white font-bold text-sm sm:text-base hover:bg-white/15 transition-all border border-white/20 text-center"
                 >
                   <MapPin className="w-4 h-4 text-rose-300" />
-                  <span>Ahmedabad SRO Directory</span>
+                  <span>Ahmedabad SRO List</span>
                 </a>
               </div>
 
@@ -352,10 +352,10 @@ export default function AhmedabadLocationClient({ faqs }: Props) {
             {/* Stat 3 */}
             <div className="bg-white/70 sm:bg-transparent rounded-xl sm:rounded-none p-2.5 sm:p-3 border border-[#172228]/10 sm:border-0 md:border-l md:border-[#172228]/10 shadow-2xs sm:shadow-none flex flex-col items-center justify-center">
               <span className="block text-sm min-[390px]:text-base sm:text-xl lg:text-2xl font-extrabold text-[#172228] tracking-tight leading-tight whitespace-nowrap">
-                A Choice Probate
+                Optional Probate
               </span>
               <span className="text-[9px] min-[390px]:text-[10px] sm:text-xs font-bold uppercase tracking-wider text-[#55636D] mt-1 leading-tight">
-                Non-Presidency Town Rules
+                Probate Now Optional
               </span>
             </div>
 
@@ -504,10 +504,10 @@ export default function AhmedabadLocationClient({ faqs }: Props) {
                   <div className="p-4 rounded-2xl bg-[#FAF7F0] border border-[#172228]/10 space-y-1.5">
                     <div className="flex items-center gap-2 font-bold text-sm text-[#172228]">
                       <Scale className="w-4 h-4 text-[#C65378]" />
-                      <span>Non-Presidency Town Rules</span>
+                      <span>Probate Now Optional</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Court probate is not needed for assets in Ahmedabad and Gandhinagar. A filed Will allows direct name change with AMC and AUDA.
+                      Court probate is not needed for assets in Ahmedabad and Gandhinagar. A registered Will allows direct name change with AMC and AUDA.
                     </p>
                   </div>
 
@@ -517,7 +517,7 @@ export default function AhmedabadLocationClient({ faqs }: Props) {
                       <span>HUF &amp; Business Structuring</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Ensure smooth estate for family firms, partnership deeds, GIDC factory plots, and separate personal assets from joint HUF joint family pool.
+                      Ensure smooth succession for family firms, partnership deeds, GIDC factory plots, and separate personal assets from joint HUF coparcenary pool.
                     </p>
                   </div>
 
@@ -527,7 +527,7 @@ export default function AhmedabadLocationClient({ faqs }: Props) {
                       <span>Zero Stamp Duty in Gujarat</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Wills are 100% exempt from stamp duty under the Gujarat Stamp Act. Will makers pay only a flat nominal filing charge of ₹100.
+                      Wills are 100% exempt from stamp duty under the Gujarat Stamp Act. Will makers pay only a flat small filing charge of ₹100.
                     </p>
                   </div>
 
@@ -537,7 +537,7 @@ export default function AhmedabadLocationClient({ faqs }: Props) {
                       <span>Garvi Gujarat Portal Booking</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Appointments are booked online via garvi.gujarat.gov.in. Our team handles data entry, challans, and SRO accompaniment.
+                      Appointments are booked online via garvi.gujarat.gov.in. Our team handles data entry, challans, and SRO support.
                     </p>
                   </div>
                 </div>
@@ -556,17 +556,17 @@ export default function AhmedabadLocationClient({ faqs }: Props) {
                   1. Will Drafting &amp; Legal Framework in Ahmedabad
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Estate in Gujarat is governed by the Indian Succession Act, 1925, along with the personal laws of the Will maker. For Hindus, Jains, Sikhs, and Buddhists, the Hindu Succession Act, 1956 applies under the Mitakshara legal school.
+                  Succession in Gujarat is governed by the Indian Succession Act, 1925, along with the personal laws of the Will maker. For Hindus, Jains, Sikhs, and Buddhists, the Hindu Succession Act, 1956 applies under the Mitakshara legal school.
                 </p>
               </div>
 
               <div className="rounded-3xl bg-white border border-slate-200/90 p-6 md:p-8 space-y-5 shadow-xs">
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed">
-                  Under Section 59 of the Indian Succession Act, 1925, any person of sound mind who has attained the age of majority may dispose of their asset by Will. In Gujarat, understanding asset classification is essential. A Will maker possesses complete Will freedom over self-acquired real estate, shop investments, jewellery, and personal bank accounts.
+                  Under Section 59 of the Indian Succession Act, 1925, any person of sound mind who has attained the age of majority may dispose of their assets by Will. In Gujarat, understanding asset classification is key. A Will maker possesses complete Will freedom over self-acquired real estate, shop investments, jewellery, and personal bank accounts.
                 </p>
 
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed">
-                  However, family asset held under a Hindu Undivided Family (HUF) follows joint family principles. Under Section 30 of the Hindu Succession Act, 1956, a coparcener can dispose of their undivided interest in HUF asset through a Will. A Karta cannot bequeath the entire family estate to the exclusion of other rightful coparceners.
+                  Still, family assets held under a Hindu Undivided Family (HUF) follows coparcenary principles. Under Section 30 of the Hindu Succession Act, 1956, a coparcener can dispose of their undivided interest in HUF asset through a Will. A Karta cannot leave the entire family estate to the exclusion of other rightful coparceners.
                 </p>
 
                 <div className="grid grid-cols-1 md:grid-cols-3 gap-4 pt-2">
@@ -586,7 +586,7 @@ export default function AhmedabadLocationClient({ faqs }: Props) {
                     </span>
                     <h3 className="font-bold text-sm text-slate-900 mb-1">Physical Signing</h3>
                     <p className="text-xs text-slate-600">
-                      The Will maker must sign or affix their mark in the conscious presence of two independent adult witnesses.
+                      The Will maker must sign or affix their mark in the conscious presence of two neutral adult witnesses.
                     </p>
                   </div>
 
@@ -596,7 +596,7 @@ export default function AhmedabadLocationClient({ faqs }: Props) {
                     </span>
                     <h3 className="font-bold text-sm text-slate-900 mb-1">Witness Disqualification</h3>
                     <p className="text-xs text-slate-600">
-                      A heir or their spouse cannot be an signing witness. Any bequest to an signing witness becomes void.
+                      A beneficiary or their spouse cannot be an attesting witness. Any bequest to an attesting witness becomes void.
                     </p>
                   </div>
                 </div>
@@ -612,10 +612,10 @@ export default function AhmedabadLocationClient({ faqs }: Props) {
                 </div>
                 {/* H2: Exactly 47 characters */}
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  2. Is Will Filing Needed in Ahmedabad?
+                  2. Is Will Registration Needed in Ahmedabad?
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Under Section 18(e) of the Filing Act, 1908, the filing of a Will is a choice across Gujarat. An plain Will drafted on standard paper is legally enforceable if validly signed by the Will maker before two competent witnesses.
+                  Under Section 18(e) of the Registration Act, 1908, the registration of a Will is optional across Gujarat. An unregistered Will drafted on standard paper is valid if validly signed by the Will maker before two competent witnesses.
                 </p>
               </div>
 
@@ -625,10 +625,10 @@ export default function AhmedabadLocationClient({ faqs }: Props) {
                     Why Estate Lawyers Strongly Recommend Filing in Gujarat
                   </h3>
                   <p className="text-sm md:text-base text-slate-700 leading-relaxed">
-                    While not needed by statute, registering your Will at the Ahmedabad SRO office provides undeniable proof weight. When you register a Will through the Garvi Gujarat portal, the SRO captures biometric thumbprints and digital photographs of both the Will maker and witnesses.
+                    While not needed by statute, registering your Will at the Ahmedabad SRO office provides undeniable legal weight. When you register a Will through the Garvi Gujarat portal, the SRO captures biometric thumbprints and digital photos of both the Will maker and witnesses.
                   </p>
                   <p className="text-sm md:text-base text-slate-700 leading-relaxed">
-                    This official Book III government record makes it virtually impossible for disgruntled relatives to allege forgery, coercion, or imposture later. Also, city offices like the Ahmedabad City City Board (AMC) and AUDA require filed papers to mutate asset titles smoothly.
+                    This official Book III state record makes it virtually impossible for disgruntled relatives to allege forgery, coercion, or imposture later. Also, city offices like the Ahmedabad Municipal Corporation (AMC) and AUDA require registered papers to mutate property titles smoothly.
                   </p>
                 </div>
 
@@ -638,18 +638,18 @@ export default function AhmedabadLocationClient({ faqs }: Props) {
                     <thead className="bg-[#172228] text-white">
                       <tr>
                         <th className="p-3.5 sm:p-4 font-bold">Feature</th>
-                        <th className="p-3.5 sm:p-4 font-bold">Filed Will (Garvi Gujarat)</th>
-                        <th className="p-3.5 sm:p-4 font-bold">Plain Will (White Paper)</th>
+                        <th className="p-3.5 sm:p-4 font-bold">Registered Will (Garvi Gujarat)</th>
+                        <th className="p-3.5 sm:p-4 font-bold">Unregistered Will (White Paper)</th>
                       </tr>
                     </thead>
                     <tbody className="divide-y divide-slate-100 text-slate-700">
                       <tr className="hover:bg-slate-50">
                         <td className="p-3.5 sm:p-4 font-bold text-slate-900">Legal Validity</td>
-                        <td className="p-3.5 sm:p-4 text-emerald-700 font-semibold">100% Legally Binding</td>
-                        <td className="p-3.5 sm:p-4">100% Legally Binding (If Attested)</td>
+                        <td className="p-3.5 sm:p-4 text-emerald-700 font-semibold">100% Binding</td>
+                        <td className="p-3.5 sm:p-4">100% Binding (If Attested)</td>
                       </tr>
                       <tr className="hover:bg-slate-50">
-                        <td className="p-3.5 sm:p-4 font-bold text-slate-900">Official Government Record</td>
+                        <td className="p-3.5 sm:p-4 font-bold text-slate-900">Government Record</td>
                         <td className="p-3.5 sm:p-4 text-emerald-700 font-semibold">Permanently Preserved in Book III</td>
                         <td className="p-3.5 sm:p-4 text-rose-600">No Public Record Exists</td>
                       </tr>
@@ -666,7 +666,7 @@ export default function AhmedabadLocationClient({ faqs }: Props) {
                       <tr className="hover:bg-slate-50">
                         <td className="p-3.5 sm:p-4 font-bold text-slate-900">Vulnerability to Fights</td>
                         <td className="p-3.5 sm:p-4 text-emerald-700 font-semibold">Very High Proof Protection</td>
-                        <td className="p-3.5 sm:p-4 text-rose-600">Frequently Challenged for Coercion</td>
+                        <td className="p-3.5 sm:p-4 text-rose-600">Often Challenged for Coercion</td>
                       </tr>
                     </tbody>
                   </table>
@@ -679,14 +679,14 @@ export default function AhmedabadLocationClient({ faqs }: Props) {
               <div className="space-y-2">
                 <div className="flex items-center gap-2 text-xs font-black uppercase tracking-wider text-[#C65378]">
                   <Landmark className="w-4 h-4 text-[#C65378]" />
-                  <span>INDIAN SUCCESSION ACT (SECTIONS 213 &amp; 57)</span>
+                  <span>REPEALING AND AMENDING ACT, 2025</span>
                 </div>
                 {/* H2: Exactly 51 characters */}
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  3. Ahmedabad Probate Rules: Non-Presidency Town Law
+                  3. Ahmedabad Probate Rules: Now Optional Across India
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Unlike Mumbai, Kolkata, or Chennai, probate is not needed for Wills signed in Ahmedabad or covering assets situated across Gujarat.
+                  Probate is not needed for Wills signed in Ahmedabad or covering assets situated across Gujarat.
                 </p>
               </div>
 
@@ -695,10 +695,10 @@ export default function AhmedabadLocationClient({ faqs }: Props) {
                   <CheckCircle2 className="w-6 h-6 text-[#C65378] shrink-0 mt-0.5" />
                   <div className="space-y-1">
                     <h3 className="font-extrabold text-slate-900 text-base">
-                      Probate Is Completely A Choice in Gujarat
+                      Probate Is Fully Optional in Gujarat
                     </h3>
                     <p className="text-xs sm:text-sm text-slate-700 leading-relaxed">
-                      Under Section 213(2) read with Section 57(a) and 57(b) of the Indian Succession Act, 1925, needed probate applies strictly to historical presidency towns. Since Ahmedabad was never a presidency town, getting a court-issued probate is not a legal prerequisite to set up heir rights.
+                      Probate is no longer mandatory anywhere in India. The Repealing and Amending Act, 2025 removed Section 213, the old rule for Mumbai, Kolkata, and Chennai. Heirs in Ahmedabad can use a valid Will without a court-issued probate.
                     </p>
                   </div>
                 </div>
@@ -708,10 +708,10 @@ export default function AhmedabadLocationClient({ faqs }: Props) {
                     Gujarat High Court Precedents on Will Title
                   </h3>
                   <p className="text-sm md:text-base text-slate-700 leading-relaxed">
-                    The Gujarat High Court has repeatedly held that an executor or heir can assert their title over land and flats without getting letters of management or probate. This saves families 12 to 24 months of civil court proceedings and costly ad-valorem court fees.
+                    The Gujarat High Court has repeatedly held that an executor or beneficiary can assert their title over land and flats without getting letters of administration or probate. This saves families 12 to 24 months of civil court cases and costly ad-valorem court fees.
                   </p>
                   <p className="text-sm md:text-base text-slate-700 leading-relaxed">
-                    However, if your Will bequeaths land assets situated within Mumbai city limits or South Mumbai areas, probate from the Bombay High Court remains needed for those specific assets, even if the Will maker resided and signed the Will in Ahmedabad.
+                    Still, if your Will bequeaths immovable assets situated within Mumbai city limits or South Mumbai areas, probate from the Bombay High Court remains needed for those specific assets, even if the Will maker resided and signed the Will in Ahmedabad.
                   </p>
                 </div>
 
@@ -721,7 +721,7 @@ export default function AhmedabadLocationClient({ faqs }: Props) {
                     <span>When Might an Ahmedabad Family Choose Voluntary Probate?</span>
                   </div>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                    Voluntary probate is sought only when major fights arise among legal heirs, where title is fiercely contested, or when overseas institutions and multinational banks demand court-certified probate prior to releasing massive financial bequests.
+                    Voluntary probate is sought only when major fights arise among legal heirs, where title is fiercely contested, or when overseas institutions and multinational banks demand court-certified probate before releasing massive financial bequests.
                   </p>
                 </div>
               </div>
@@ -736,10 +736,10 @@ export default function AhmedabadLocationClient({ faqs }: Props) {
                 </div>
                 {/* H2: Exactly 53 characters */}
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  4. HUF Assets &amp; Family Business Estate in Gujarat
+                  4. HUF Assets &amp; Family Business Succession in Gujarat
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Ahmedabad is Gujarat&apos;s financial and shop engine. Structuring estate for Hindu Undivided Family (HUF) assets, corporate shareholdings, and plant units requires strategic legal drafting.
+                  Ahmedabad is Gujarat&apos;s financial and shop engine. Structuring succession for Hindu Undivided Family (HUF) assets, company shares, and industrial units requires careful legal drafting.
                 </p>
               </div>
 
@@ -749,16 +749,16 @@ export default function AhmedabadLocationClient({ faqs }: Props) {
                   <div className="rounded-2xl bg-slate-50 border border-slate-200/90 p-5 space-y-3">
                     <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-[#C65378]">
                       <Users className="w-4 h-4 text-[#C65378]" />
-                      <span>HUF Joint family Demarcation</span>
+                      <span>HUF Coparcenary Demarcation</span>
                     </div>
                     <h3 className="font-extrabold text-lg text-slate-900">
-                      Bequeathing HUF Joint family Shares
+                      Leaving HUF Coparcenary Shares
                     </h3>
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
                       A Karta cannot will away entire family HUF assets unilaterally. Doing so makes the bequest vulnerable to court fights by other coparceners, including daughters with equal birthrights under the 2005 Hindu Succession Amendment.
                     </p>
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Our senior lawyers structure the Will to explicitly delineate the Will maker&apos;s separate self-acquired estate from their notional joint family split share under Section 30 of the Hindu Succession Act, 1956.
+                      Our senior lawyers structure the Will to clearly delineate the Will maker&apos;s separate self-acquired estate from their notional coparcenary partition share under Section 30 of the Hindu Succession Act, 1956.
                     </p>
                   </div>
 
@@ -772,10 +772,10 @@ export default function AhmedabadLocationClient({ faqs }: Props) {
                       GIDC Plots, Shares &amp; Partnerships
                     </h3>
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Ahmedabad business owners often hold equity in Private Limited companies, capital accounts in partnership firms, and plant leasehold plots across GIDC plant estates like Vatva, Naroda, Odhav, and Sanand.
+                      Ahmedabad business owners often hold equity in Private Limited companies, capital accounts in partnership firms, and industrial leasehold plots across GIDC industrial estates like Vatva, Naroda, Odhav, and Sanand.
                     </p>
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Your Will must harmonize with company Articles of Association (AoA) and partnership deeds. We draft explicit share transfer and management estate clauses to prevent operational deadlock.
+                      Your Will must harmonize with company Articles of Association (AoA) and partnership deeds. We draft clear share transmission and management succession clauses to prevent working deadlock.
                     </p>
                   </div>
                 </div>
@@ -786,7 +786,7 @@ export default function AhmedabadLocationClient({ faqs }: Props) {
                     <span>Cross-Circle Assets: Ahmedabad &amp; Gandhinagar</span>
                   </div>
                   <p className="text-xs sm:text-sm text-slate-700 leading-relaxed">
-                    Many Ahmedabad business founders own shop offices along S.G. Highway or Sindhu Bhavan Road, factories in Sanand, and home plots in Gandhinagar or GIFT City. A single unified Will filed at any competent SRO office legally covers all assets across Gujarat and other Indian states.
+                    Many Ahmedabad business founders own shop offices along S.G. Highway or Sindhu Bhavan Road, factories in Sanand, and housing plots in Gandhinagar or GIFT City. A single unified Will registered at any competent SRO office legally covers all assets across Gujarat and other Indian states.
                   </p>
                 </div>
               </div>
@@ -797,14 +797,14 @@ export default function AhmedabadLocationClient({ faqs }: Props) {
               <div className="space-y-2">
                 <div className="flex items-center gap-2 text-xs font-black uppercase tracking-wider text-[#C65378]">
                   <Building className="w-4 h-4 text-[#C65378]" />
-                  <span>JURISDICTIONAL SRO DIRECTORY</span>
+                  <span>JURISDICTIONAL SRO LIST</span>
                 </div>
                 {/* H2: Exactly 53 characters */}
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  5. Ahmedabad SRO Offices: District Directory
+                  5. Ahmedabad SRO Offices: District List
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Under the Inspector General of Filing (IGR Gujarat), Ahmedabad and Gandhinagar are organized into designated SRO revenue zones. Find your relevant local office below:
+                  Under the Inspector General of Registration (IGR Gujarat), Ahmedabad and Gandhinagar are organized into named SRO revenue zones. Find your relevant local office below:
                 </p>
               </div>
 
@@ -860,7 +860,7 @@ export default function AhmedabadLocationClient({ faqs }: Props) {
                     <div className="space-y-1">
                       <span className="font-bold text-slate-900 flex items-center gap-1.5">
                         <MapPin className="w-3.5 h-3.5 text-[#C65378]" />
-                        Official SRO Address:
+                        SRO Address:
                       </span>
                       <p className="text-slate-600 pl-5">{activeDistrictData.address}</p>
                     </div>
@@ -895,10 +895,10 @@ export default function AhmedabadLocationClient({ faqs }: Props) {
                 </div>
                 {/* H2: Exactly 53 characters */}
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  6. Area-Wise Will Drafting Services Across Ahmedabad Localities
+                  6. Area-Wise Will Drafting Services Across Ahmedabad Areas
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Looking for legally checked <strong>Will drafting services in Navrangpura, Bodakdev, SG Highway, or Bopal</strong>? Assets in Ahmedabad span historic pol houses, premium bungalows along Ambli Road, high-rise apartments in Bopal, and shop offices on S.G. Highway. Our lawyers provide tailored drafting and Garvi Gujarat help:
+                  Looking for legally checked <strong>Will drafting services in Navrangpura, Bodakdev, SG Highway, or Bopal</strong>? Assets in Ahmedabad span historic pol houses, premium bungalows along Ambli Road, high-rise flats in Bopal, and shop offices on S.G. Highway. Our lawyers provide tailored drafting and Garvi Gujarat help:
                 </p>
               </div>
 
@@ -928,7 +928,7 @@ export default function AhmedabadLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Looking for professional <strong>Will drafting services in Navrangpura, CG Road &amp; Ellisbridge</strong>? Home to established Gujarati mercantile families, shop showrooms on CG Road, and heritage assets. We structure complex Wills addressing family business estate, partnership capital transfer, and AMC asset tax name change.
+                      Looking for expert <strong>Will drafting services in Navrangpura, CG Road &amp; Ellisbridge</strong>? Home to established Gujarati mercantile families, shop showrooms on CG Road, and heritage assets. We structure complex Wills addressing family business succession, partnership capital transmission, and AMC property tax name change.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -937,7 +937,7 @@ export default function AhmedabadLocationClient({ faqs }: Props) {
                         <span>SRO Hub: Bahumali Bhavan, Drive-In Road</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Garvi Gujarat slot scheduling, lawyer representation, and Section 31 home visits for elderly Will makers across Navrangpura and Paldi.
+                        Garvi Gujarat slot booking, lawyer representation, and Section 31 home visits for older Will makers across Navrangpura and Paldi.
                       </p>
                     </div>
                   </div>
@@ -981,7 +981,7 @@ export default function AhmedabadLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Get specialized <strong>Will drafting services in Bodakdev, Vastrapur &amp; Satellite</strong>. Features luxury bungalows, high-value penthouses, and diversified investment portfolios. Our estate lawyers incorporate specific bequest clauses for equities, mutual fund folios, gold jewellery, and independent family office holdings.
+                      Get expert <strong>Will drafting services in Bodakdev, Vastrapur &amp; Satellite</strong>. Home to bungalows, penthouses, and large investment holdings. Our estate lawyers write specific bequest clauses for shares, mutual funds, gold, and family office holdings.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -990,7 +990,7 @@ export default function AhmedabadLocationClient({ faqs }: Props) {
                         <span>SRO Hub: Memnagar Bahumali Bhavan</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Complete token generation, doctor paper coordination, and fast biometric filing for Bodakdev and Satellite families.
+                        Complete token generation, doctor certificate support, and fast biometric filing for Bodakdev and Satellite families.
                       </p>
                     </div>
                   </div>
@@ -1034,7 +1034,7 @@ export default function AhmedabadLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Opt for premier <strong>Will drafting services on Sindhu Bhavan Road &amp; SG Highway</strong>. Ahmedabad&apos;s corporate high-growth belt. We draft customized Will instruments for company founders, managing partners, and NRGs holding luxury shop units, family trusts, and multi-local real estate.
+                      Opt for top <strong>Will drafting services on Sindhu Bhavan Road &amp; SG Highway</strong>. Ahmedabad&apos;s corporate high-growth belt. We draft customized Will instruments for company founders, managing partners, and NRGs holding luxury shop units, family trusts, and multi-local real estate.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1043,7 +1043,7 @@ export default function AhmedabadLocationClient({ faqs }: Props) {
                         <span>Corporate Estate &amp; NRI Specialization</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Bespoke business estate blueprints, non-compete estate arrangements, and NRI power of attorney estate management.
+                        Bespoke business succession blueprints, non-compete succession arrangements, and NRI power of attorney estate management.
                       </p>
                     </div>
                   </div>
@@ -1087,7 +1087,7 @@ export default function AhmedabadLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Secure expert <strong>Will drafting services in Bopal, South Bopal &amp; Ghuma</strong>. Vibrant home townships developed under AUDA town planning schemes. We assist young professionals, IT executives, and retired seniors in registering clear Wills for their mortgaged or freehold society apartments.
+                      Secure expert <strong>Will drafting services in Bopal, South Bopal &amp; Ghuma</strong>. Vibrant housing townships developed under AUDA town planning schemes. We assist young professionals, IT executives, and retired seniors in registering clear Wills for their mortgaged or freehold society flats.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1096,7 +1096,7 @@ export default function AhmedabadLocationClient({ faqs }: Props) {
                         <span>SRO Hub: Daskroi Taluka Seva Sadan</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Seamless Garvi Gujarat digital token generation and Daskroi SRO filing with zero hassle.
+                        Smooth Garvi Gujarat digital token generation and Daskroi SRO registration with zero hassle.
                       </p>
                     </div>
                   </div>
@@ -1121,7 +1121,7 @@ export default function AhmedabadLocationClient({ faqs }: Props) {
                     <div className="flex items-center justify-between gap-2">
                       <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-rose-50 text-[#C65378] border border-rose-100">
                         <MapPin className="w-3.5 h-3.5" />
-                        South Plant &amp; Home
+                        South Industrial &amp; Home
                       </span>
                       <span className="text-[11px] font-semibold text-slate-500 bg-slate-100 px-2.5 py-1 rounded-lg">
                         SRO Ahmedabad 4 (Maninagar)
@@ -1135,12 +1135,12 @@ export default function AhmedabadLocationClient({ faqs }: Props) {
                     <div className="flex flex-wrap gap-1.5 text-[11px] text-slate-600">
                       <span className="px-2 py-0.5 rounded-md bg-slate-100 font-medium">Maninagar East &amp; West</span>
                       <span className="px-2 py-0.5 rounded-md bg-slate-100 font-medium">Kankaria Lake Environs</span>
-                      <span className="px-2 py-0.5 rounded-md bg-slate-100 font-medium">Vatva GIDC Plant Plots</span>
+                      <span className="px-2 py-0.5 rounded-md bg-slate-100 font-medium">Vatva GIDC Industrial Plots</span>
                       <span className="px-2 py-0.5 rounded-md bg-slate-100 font-medium">Narol &amp; Isanpur</span>
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Full <strong>Will drafting services in Maninagar, Kankaria &amp; Vatva</strong>. Traditional family neighborhoods alongside vital GIDC chemical and textile manufacturing hubs. We make sure explicit bequest clauses for plant leasehold plots, factory equipment, and family home plots.
+                      Full <strong>Will drafting services in Maninagar, Kankaria &amp; Vatva</strong>. Traditional family neighborhoods alongside vital GIDC chemical and textile factory hubs. We ensure clear bequest clauses for industrial leasehold plots, factory equipment, and family housing plots.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1149,7 +1149,7 @@ export default function AhmedabadLocationClient({ faqs }: Props) {
                         <span>SRO Hub: Maninagar Civil Station Compound</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Convenient SRO filing near Kankaria with dedicated lawyer help and paper pre-check.
+                        Convenient SRO registration near Kankaria with dedicated lawyer help and paper pre-check.
                       </p>
                     </div>
                   </div>
@@ -1193,7 +1193,7 @@ export default function AhmedabadLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Protect your investments with <strong>Will drafting services in Motera, Sabarmati &amp; GIFT City</strong>. Rapidly expanding twin-city corridor linking Ahmedabad and Gandhinagar. We handle multi-area Wills covering GIFT City international investment instruments, GUDA-approved plots, and riverfront assets.
+                      Protect your investments with <strong>Will drafting services in Motera, Sabarmati &amp; GIFT City</strong>. Rapidly expanding twin-city belt linking Ahmedabad and Gandhinagar. We handle multi-area Wills covering GIFT City international investment instruments, GUDA-approved plots, and riverfront assets.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1202,7 +1202,7 @@ export default function AhmedabadLocationClient({ faqs }: Props) {
                         <span>SRO Hubs: Sabarmati &amp; Gandhinagar Sector 11</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        End-to-end appointment scheduling and lawyer support across both Ahmedabad and Gandhinagar revenue circles.
+                        End-to-end appointment booking and lawyer support across both Ahmedabad and Gandhinagar revenue circles.
                       </p>
                     </div>
                   </div>
@@ -1232,10 +1232,10 @@ export default function AhmedabadLocationClient({ faqs }: Props) {
                 </div>
                 {/* H2: Exactly 54 characters */}
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  7. Step-by-Step Garvi Gujarat Portal Will Filing
+                  7. Step-by-Step Garvi Gujarat Portal Will Registration
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Follow our checked five-stage step to draft, execute, and register your Will under the Gujarat revenue system:
+                  Follow our checked five-stage process to draft, execute, and register your Will under the Gujarat revenue system:
                 </p>
               </div>
 
@@ -1247,10 +1247,10 @@ export default function AhmedabadLocationClient({ faqs }: Props) {
                   </span>
                   <div className="space-y-2">
                     <h3 className="font-extrabold text-lg text-slate-900">
-                      Asset Inventory &amp; Legal Estate Structuring
+                      Asset Inventory &amp; Legal Succession Structuring
                     </h3>
                     <p className="text-xs sm:text-sm text-slate-700 leading-relaxed">
-                      Compile a complete list of your self-acquired assets, bank accounts, demat holdings, company shares, and HUF joint family share. Appoint an independent executor to administer your estate smoothly.
+                      Compile a complete list of your self-acquired assets, bank accounts, demat holdings, company shares, and HUF coparcenary share. Appoint an independent executor to administer your estate smoothly.
                     </p>
                   </div>
                 </div>
@@ -1265,7 +1265,7 @@ export default function AhmedabadLocationClient({ faqs }: Props) {
                       Lawyer Drafting &amp; Plain Paper Signing
                     </h3>
                     <p className="text-xs sm:text-sm text-slate-700 leading-relaxed">
-                      Our senior legal team prepares your Will with explicit legal clauses. Print the final draft on standard white A4 sheets. Sign each page in the simultaneous presence of two independent adult witnesses.
+                      Our senior legal team prepares your Will with clear legal clauses. Print the final draft on standard white A4 sheets. Sign each page in front of two neutral adult witnesses.
                     </p>
                   </div>
                 </div>
@@ -1280,7 +1280,7 @@ export default function AhmedabadLocationClient({ faqs }: Props) {
                       Garvi Gujarat Portal Entry &amp; E-Challan Payment
                     </h3>
                     <p className="text-xs sm:text-sm text-slate-700 leading-relaxed">
-                      We submit paper data on the official Garvi Gujarat portal (garvi.gujarat.gov.in). We pay the nominal ₹100 filing fee via the Cyber Treasury portal and lock your chosen date and time slot at the local SRO.
+                      We submit paper data on the official Garvi Gujarat portal (garvi.gujarat.gov.in). We pay the small ₹100 filing fee via the Cyber Treasury portal and lock your chosen date and time slot at the local SRO.
                     </p>
                   </div>
                 </div>
@@ -1295,7 +1295,7 @@ export default function AhmedabadLocationClient({ faqs }: Props) {
                       Biometric Capture at Ahmedabad SRO office
                     </h3>
                     <p className="text-xs sm:text-sm text-slate-700 leading-relaxed">
-                      On the appointment day, the Will maker and both witnesses visit the SRO office with our lawyer. The filing officer verifies original Aadhaar cards, captures digital photographs, and records biometric fingerprints.
+                      On the appointment day, the Will maker and both witnesses visit the SRO office with our lawyer. The filing officer verifies Aadhaar cards, captures digital photos, and records biometric fingerprints.
                     </p>
                   </div>
                 </div>
@@ -1310,7 +1310,7 @@ export default function AhmedabadLocationClient({ faqs }: Props) {
                       Official Book III Endorsement &amp; Will Collection
                     </h3>
                     <p className="text-xs sm:text-sm text-slate-700 leading-relaxed">
-                      The SRO endorses the official filing stamp and scans the paper into government Book III archives. The original filed Will, bearing official seals and filing numbers, is handed back to the Will maker.
+                      The SRO endorses the official filing stamp and scans the paper into government Book III archives. The original registered Will, bearing official seals and filing numbers, is handed back to the Will maker.
                     </p>
                   </div>
                 </div>
@@ -1329,7 +1329,7 @@ export default function AhmedabadLocationClient({ faqs }: Props) {
                   8. Section 31 Doorstep Filing for Seniors
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  For senior citizens, bedridden Will makers, or hospital-admitted people who cannot visit an SRO in person, the law offers a compassionate doorstep rule:
+                  For seniors, bedridden Will makers, or hospital-admitted people who cannot visit an SRO in person, the law offers a compassionate doorstep rule:
                 </p>
               </div>
 
@@ -1339,10 +1339,10 @@ export default function AhmedabadLocationClient({ faqs }: Props) {
                     How Home Filing Operates in Ahmedabad
                   </h3>
                   <p className="text-sm md:text-base text-slate-700 leading-relaxed">
-                    Under Section 31 of the Filing Act, 1908, the SRO has the legal discretion to attend at the private residence or hospital of any person desiring to present or execute a Will. An form is submitted outlining the medical condition of the Will maker, accompanied by an MBBS doctor&apos;s paper.
+                    Under Section 31 of the Registration Act, 1908, the SRO has the legal discretion to attend at the private residence or hospital of any person desiring to present or execute a Will. An application is submitted outlining the medical condition of the Will maker, accompanied by an MBBS doctor&apos;s certificate.
                   </p>
                   <p className="text-sm md:text-base text-slate-700 leading-relaxed">
-                    Upon approval and payment of government commission and conveyance fees, the SRO visits your home in Ahmedabad or Gandhinagar with portable biometric equipment. The signing and thumbprints are recorded at your bedside, making sure total legal sanctity without physical discomfort.
+                    Upon approval and payment of government commission and conveyance fees, the SRO visits your home in Ahmedabad or Gandhinagar with portable biometric equipment. The signing and thumbprints are recorded at your bedside, ensuring total legal sanctity without physical discomfort.
                   </p>
                 </div>
 
@@ -1352,7 +1352,7 @@ export default function AhmedabadLocationClient({ faqs }: Props) {
                       ELIGIBILITY CRITERIA
                     </span>
                     <ul className="text-xs text-slate-700 space-y-1.5 list-disc pl-4">
-                      <li>Senior citizens aged 75+ with mobility restrictions.</li>
+                      <li>Seniors aged 75+ with mobility restrictions.</li>
                       <li>Bedridden patients recovering from surgery or illness.</li>
                       <li>People undergoing hospital treatment or palliative care.</li>
                     </ul>
@@ -1384,7 +1384,7 @@ export default function AhmedabadLocationClient({ faqs }: Props) {
                   9. Papers Checklist for Gujarat SRO
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Carry these checked papers to your Ahmedabad SRO appointment. Use our free checklist to track your preparation:
+                  Carry these checked papers to your Ahmedabad SRO slot. Use our free checklist to track your preparation:
                 </p>
               </div>
 
@@ -1437,7 +1437,7 @@ export default function AhmedabadLocationClient({ faqs }: Props) {
                   10. Ahmedabad Asset Types: Freehold, HUF &amp; GIDC
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Real estate in the Ahmedabad metropolitan region encompasses unique legal frameworks requiring careful legal drafting:
+                  Real estate in the Ahmedabad metropolitan region encompasses unique legal rules requiring careful legal drafting:
                 </p>
               </div>
 
@@ -1452,7 +1452,7 @@ export default function AhmedabadLocationClient({ faqs }: Props) {
                     Cooperative Societies &amp; Freehold Apartments
                   </h3>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                    Most apartments across Navrangpura, Satellite, and Bopal are organized under the Gujarat Co-operative Societies Act, 1961. While cooperative societies maintain share paper nominee records, the Supreme Court has clarified that nominees are merely custodians. A filed Will ensures absolute ownership passes directly to your intended heir.
+                    Most flats across Navrangpura, Satellite, and Bopal are organized under the Gujarat Co-operative Societies Act, 1961. While cooperative societies maintain share certificate nominee records, the Supreme Court has clarified that nominees are merely custodians. A registered Will ensures absolute ownership passes straight to your intended beneficiary.
                   </p>
                 </div>
 
@@ -1460,13 +1460,13 @@ export default function AhmedabadLocationClient({ faqs }: Props) {
                 <div className="rounded-3xl bg-white border border-slate-200/90 p-5 sm:p-6 space-y-3 shadow-xs">
                   <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-[#C65378]">
                     <Briefcase className="w-4 h-4 text-[#C65378]" />
-                    <span>GIDC Plant Estates</span>
+                    <span>GIDC Industrial Estates</span>
                   </div>
                   <h3 className="font-extrabold text-base sm:text-lg text-slate-900">
-                    Plant Plots in Vatva, Naroda &amp; Odhav
+                    Industrial Plots in Vatva, Naroda &amp; Odhav
                   </h3>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                    Plant land allotted by the Gujarat Plant Development City Board (GIDC) is typically held on a 99-year leasehold basis. Your Will must reference the lease deed date, plot allotment letter, and comply with GIDC transfer norms to prevent forfeiture or heavy office transfer penalties.
+                    Plant land allotted by the Gujarat Industrial Development Corporation (GIDC) is often held on a 99-year leasehold basis. Your Will must reference the lease deed date, plot allotment letter, and comply with GIDC transfer norms to prevent forfeiture or heavy office transfer penalties.
                   </p>
                 </div>
 
@@ -1480,7 +1480,7 @@ export default function AhmedabadLocationClient({ faqs }: Props) {
                     Gujarat Tenancy Act &amp; Farmer Status
                   </h3>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                    Under Section 63 of the Gujarat Tenancy and Farm Lands Act, 1948, non-farmers cannot hold farm land. While Will estate allows estate by natural heirs, bequeathing farm land to a non-agriculturist outsider can attract revenue scrutiny. We make sure strict compliance with e-Dhara name change rules.
+                    Under Section 63 of the Gujarat Tenancy and Farm Lands Act, 1948, non-farmers cannot hold farm land. While testamentary succession allows inheritance by natural heirs, leaving farm land to a non-agriculturist outsider can attract revenue scrutiny. We ensure strict compliance with e-Dhara name change rules.
                   </p>
                 </div>
 
@@ -1494,7 +1494,7 @@ export default function AhmedabadLocationClient({ faqs }: Props) {
                     SBR Towers, Manek Chowk &amp; Demat Portfolios
                   </h3>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                    Shop assets in Sindhu Bhavan Road high-rises or family wholesale shops in Manek Chowk and Relief Road yield substantial rental revenues. We incorporate explicit tenancy estate clauses and demat share transfer directions.
+                    Shop assets in Sindhu Bhavan Road high-rises or family wholesale shops in Manek Chowk and Relief Road yield large rental revenues. We incorporate clear tenancy inheritance clauses and demat share transmission directions.
                   </p>
                 </div>
               </div>
@@ -1523,19 +1523,19 @@ export default function AhmedabadLocationClient({ faqs }: Props) {
                       <tr>
                         <th className="p-3.5 sm:p-4 font-bold">Expense Head</th>
                         <th className="p-3.5 sm:p-4 font-bold">Government Prescribed Rate</th>
-                        <th className="p-3.5 sm:p-4 font-bold">Legal Office &amp; Notes</th>
+                        <th className="p-3.5 sm:p-4 font-bold">Legal Authority &amp; Notes</th>
                       </tr>
                     </thead>
                     <tbody className="divide-y divide-slate-100 text-slate-700">
                       <tr className="hover:bg-slate-50">
                         <td className="p-3.5 sm:p-4 font-bold text-slate-900">Gujarat Stamp Duty</td>
-                        <td className="p-3.5 sm:p-4 text-emerald-700 font-extrabold text-base">₹0 (Completely Exempt)</td>
+                        <td className="p-3.5 sm:p-4 text-emerald-700 font-extrabold text-base">₹0 (Fully Exempt)</td>
                         <td className="p-3.5 sm:p-4">Gujarat Stamp Act, 1958 (Article 64 exemption for Wills)</td>
                       </tr>
                       <tr className="hover:bg-slate-50">
                         <td className="p-3.5 sm:p-4 font-bold text-slate-900">Government Filing Fee</td>
-                        <td className="p-3.5 sm:p-4 font-bold text-slate-900">₹100 (Flat Nominal Fee)</td>
-                        <td className="p-3.5 sm:p-4">Gujarat Filing Rules (Paid online via Garvi portal)</td>
+                        <td className="p-3.5 sm:p-4 font-bold text-slate-900">₹100 (Flat Small Fee)</td>
+                        <td className="p-3.5 sm:p-4">Gujarat Registration Rules (Paid online via Garvi portal)</td>
                       </tr>
                       <tr className="hover:bg-slate-50">
                         <td className="p-3.5 sm:p-4 font-bold text-slate-900">Computer &amp; Scanning Fee</td>
@@ -1545,14 +1545,14 @@ export default function AhmedabadLocationClient({ faqs }: Props) {
                       <tr className="hover:bg-slate-50">
                         <td className="p-3.5 sm:p-4 font-bold text-slate-900">Section 31 Home Visit Commission</td>
                         <td className="p-3.5 sm:p-4 font-semibold text-slate-800">Govt. Travel &amp; Commission Fee</td>
-                        <td className="p-3.5 sm:p-4">Applicable only when SRO visits private residence</td>
+                        <td className="p-3.5 sm:p-4">Applicable only when SRO visits private home</td>
                       </tr>
                     </tbody>
                   </table>
                 </div>
 
                 <div className="p-4 rounded-2xl bg-slate-50 border border-slate-200 text-xs sm:text-sm text-slate-600 leading-relaxed">
-                  <strong className="text-slate-900">Financial Planning Tip:</strong> Registering a Gift Deed in Gujarat attracts heavy stamp duty (up to 4.9% for non-family) plus 1% filing fees. In contrast, bequeathing asset through a Will involves zero stamp duty and ₹100 in filing fees, making it the most cost-effective estate estate method in India.
+                  <strong className="text-slate-900">Financial Planning Tip:</strong> Registering a Gift Deed in Gujarat attracts heavy stamp duty (up to 4.9% for non-family) plus 1% filing fees. In contrast, leaving asset through a Will involves zero stamp duty and ₹100 in filing fees, making it the most cost-effective estate succession method in India.
                 </div>
               </div>
             </section>
@@ -1562,7 +1562,7 @@ export default function AhmedabadLocationClient({ faqs }: Props) {
               <div className="space-y-2">
                 <div className="flex items-center gap-2 text-xs font-black uppercase tracking-wider text-[#C65378]">
                   <Award className="w-4 h-4 text-[#C65378]" />
-                  <span>TRANSPARENT LEGAL PACKAGES</span>
+                  <span>CLEAR LEGAL PACKAGES</span>
                 </div>
                 {/* H2: Exactly 42 characters */}
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
@@ -1581,16 +1581,16 @@ export default function AhmedabadLocationClient({ faqs }: Props) {
                       TIER 1 · ONLINE DRAFT
                     </span>
                     <h3 className="font-extrabold text-xl text-slate-900">
-                      Standard Single Will
+                      Standard Individual Will
                     </h3>
                     <div className="text-3xl font-black text-slate-900">
-                      ₹1,990
-                      <span className="text-xs font-normal text-slate-500 block mt-1">One-time transparent fee</span>
+                      ₹2,490
+                      <span className="text-xs font-normal text-slate-500 block mt-1">One-time clear fee</span>
                     </div>
                     <ul className="text-xs text-slate-700 space-y-2.5 pt-2 border-t border-slate-100">
                       <li className="flex items-center gap-2">
                         <Check className="w-3.5 h-3.5 text-emerald-600 shrink-0" />
-                        <span>Lawyer-drafted customized Will</span>
+                        <span>Lawyer-drafted custom Will</span>
                       </li>
                       <li className="flex items-center gap-2">
                         <Check className="w-3.5 h-3.5 text-emerald-600 shrink-0" />
@@ -1641,15 +1641,15 @@ export default function AhmedabadLocationClient({ faqs }: Props) {
                       </li>
                       <li className="flex items-center gap-2">
                         <Check className="w-3.5 h-3.5 text-emerald-600 shrink-0" />
-                        <span>HUF joint family asset allocation</span>
+                        <span>HUF coparcenary asset allocation</span>
                       </li>
                       <li className="flex items-center gap-2">
                         <Check className="w-3.5 h-3.5 text-emerald-600 shrink-0" />
-                        <span>Business estate &amp; partnership shares</span>
+                        <span>Business succession &amp; partnership shares</span>
                       </li>
                       <li className="flex items-center gap-2">
                         <Check className="w-3.5 h-3.5 text-emerald-600 shrink-0" />
-                        <span>Doctor mental fitness paper format</span>
+                        <span>Doctor mental fitness certificate format</span>
                       </li>
                     </ul>
                   </div>
@@ -1694,7 +1694,7 @@ export default function AhmedabadLocationClient({ faqs }: Props) {
                       </li>
                       <li className="flex items-center gap-2">
                         <Check className="w-3.5 h-3.5 text-emerald-600 shrink-0" />
-                        <span>Section 31 doorstep visit coordination</span>
+                        <span>Section 31 doorstep visit support</span>
                       </li>
                     </ul>
                   </div>
@@ -1725,7 +1725,7 @@ export default function AhmedabadLocationClient({ faqs }: Props) {
                   13. Frequently Asked Questions: Ahmedabad Wills
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Answers to common legal questions regarding Will drafting, HUF assets, and Garvi Gujarat SRO filing:
+                  Answers to common legal questions about Will drafting, HUF assets, and Garvi Gujarat SRO registration:
                 </p>
               </div>
 
@@ -1784,16 +1784,16 @@ export default function AhmedabadLocationClient({ faqs }: Props) {
                       Indian Succession Act, 1925
                     </strong>
                     <p className="text-xs text-slate-600">
-                      Sections 59, 63, 67, 213, and 57 (Sound mind, signing, witness signing, and non-presidency probate exceptions).
+                      Sections 59, 63, and 67 (Sound mind, signing, and witness signing). Section 213, the old probate rule, was removed in December 2025.
                     </p>
                   </div>
 
                   <div className="p-3.5 rounded-xl bg-slate-50 border border-slate-200/80 space-y-1">
                     <strong className="text-slate-900 block font-bold">
-                      Filing Act, 1908
+                      Registration Act, 1908
                     </strong>
                     <p className="text-xs text-slate-600">
-                      Section 18(e) (A Choice filing of Wills) and Section 31 (Filing at private residence by SRO).
+                      Section 18(e) (Optional registration of Wills) and Section 31 (Filing at private home by SRO).
                     </p>
                   </div>
 
@@ -1802,7 +1802,7 @@ export default function AhmedabadLocationClient({ faqs }: Props) {
                       Hindu Succession Act, 1956
                     </strong>
                     <p className="text-xs text-slate-600">
-                      Section 30 (Will of joint family interest in HUF asset under Mitakshara law).
+                      Section 30 (Will of coparcenary interest in HUF asset under Mitakshara law).
                     </p>
                   </div>
 
@@ -1888,7 +1888,7 @@ export default function AhmedabadLocationClient({ faqs }: Props) {
             <div className="flex items-center justify-between pb-3 border-b border-white/10">
               <span className="text-xs sm:text-sm font-bold text-white flex items-center gap-2">
                 <Sparkles className="w-4 h-4 text-[#C65378]" />
-                Visual Blueprint: Will Drafting &amp; Business Estate in Ahmedabad
+                Visual Blueprint: Will Drafting &amp; Business Succession in Ahmedabad
               </span>
               <button
                 type="button"

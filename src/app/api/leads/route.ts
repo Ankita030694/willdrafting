@@ -1,5 +1,5 @@
 import { NextRequest, NextResponse } from "next/server";
-import { cleanName, isValidEmail, normalizeEmail, normalizePhone } from "@/lib/authValidation";
+import { cleanName, isValidEmail, normalizeContactPhone, normalizeEmail } from "@/lib/authValidation";
 import { ensureLead } from "@/lib/accounts";
 import { getClientIp, jsonError, readJson } from "@/lib/http";
 import { checkRateLimit } from "@/lib/rateLimit";
@@ -32,7 +32,7 @@ export async function POST(request: NextRequest) {
     const body = await readJson(request);
     const name = cleanName(body.name ?? body.fullName);
     const email = normalizeEmail(body.email);
-    const phone = normalizePhone(body.phone);
+    const phone = normalizeContactPhone(body.phone);
     const state = String(body.state ?? "").trim().slice(0, 60);
     const message = String(body.message ?? body.note ?? "").trim().slice(0, 2000);
     const rawLandingPage = String(body.landingPage ?? "").trim().slice(0, 220);
@@ -43,7 +43,7 @@ export async function POST(request: NextRequest) {
       return jsonError("Please enter a valid email address.", 400);
     }
     if (body.phone && !phone) {
-      return jsonError("Please enter a valid 10-digit Indian mobile number.", 400);
+      return jsonError("Please enter a valid mobile number. Outside India, choose your country code first.", 400);
     }
     if (!email && !phone) {
       return jsonError("Please provide a valid phone number or email address.", 400);

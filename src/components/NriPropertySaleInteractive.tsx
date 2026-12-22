@@ -29,7 +29,7 @@ const FIVE_STAGES: StageInfo[] = [
     shortTitle: "Heirship & Probate",
     title: "Stage 1: Legal Heirship, Probate & Succession Regularization",
     statutoryAuthority:
-      "Indian Succession Act, 1925 (ss. 213, 218, 232) & State Revenue Codes",
+      "Indian Succession Act, 1925 (ss. 218, 232) & State Revenue Codes",
     advocateScope:
       "We examine parent title deeds. We file court probate in Mumbai, Chennai, or Kolkata. For intestate land, we get legal heir certificates. We also draft and register relinquishment deeds from other heirs.",
     criticalTrapAvoided:
@@ -155,9 +155,9 @@ export default function NriPropertySaleInteractive() {
             <Globe2 className="w-4 h-4" />
             <span>Interactive NRI Wealth Advisory</span>
           </div>
-          <h2 className="text-xl sm:text-2xl font-medium text-[#111827]">
+          <div className="text-xl sm:text-2xl font-medium text-[#111827]">
             Interactive NRI Property Sale &amp; Repatriation Navigator
-          </h2>
+          </div>
           <p className="text-xs sm:text-[13.5px] text-[#55636D] mt-1 max-w-2xl">
             Explore our 5-stage legal protocol or calculate how much cash flow you
             save from being frozen with Form 13 Lower TDS.

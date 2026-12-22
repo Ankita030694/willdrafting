@@ -3,6 +3,7 @@
 import React, { useState } from "react";
 import type { WillDraftingState } from "@/lib/willDraftingStore";
 import { formatDDMMYYYY } from "@/lib/utils";
+import { displayPhone } from "@/lib/authValidation";
 
 export interface InspectorOrderItem {
   id?: string;
@@ -252,7 +253,7 @@ export default function WillDetailInspectorModal({
                 Email: <strong style={{ color: "#172228" }}>{target.email || "Not provided yet"}</strong>
               </span>
               <span>
-                Phone: <strong style={{ color: "#172228" }}>{target.phone ? `+91 ${target.phone}` : "Not provided yet"}</strong>
+                Phone: <strong style={{ color: "#172228" }}>{target.phone ? displayPhone(target.phone) : "Not provided yet"}</strong>
               </span>
               {target.sessionId && (
                 <span>

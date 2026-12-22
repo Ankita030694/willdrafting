@@ -191,7 +191,7 @@ const FAQS = [
   },
   {
     q: "Is probate compulsory in Assam to mutate Periodic Patta land under a Will?",
-    a: "No. Under Section 213 read with Section 57 of the Indian Succession Act, 1925, probate is only mandatory in Mumbai, Kolkata, and Chennai presidency towns. In Assam, heirs can submit a valid Will directly to the Circle Officer.",
+    a: "No. Probate is not mandatory in Assam. Since December 2025, it is optional across India. Heirs can submit a valid Will directly to the Circle Officer.",
   },
   {
     q: "Where do I file the Assam Jamabandi succession mutation online?",
@@ -1611,8 +1611,7 @@ Signature of Co-Heir / Noticee: ___________________ | Date: [DD-MM-YYYY]`;
                   </li>
                   <li>
                     <strong>Hindu Succession Act, 1956 &amp; Indian Succession Act, 1925:</strong>{" "}
-                    Establishes equal Class I heir shares and exempts Assam Wills from mandatory
-                    Section 213 presidency-town probate.
+                    Establishes equal Class I heir shares and the rules for a valid Will.
                   </li>
                 </ul>
 
@@ -1858,7 +1857,7 @@ Signature of Co-Heir / Noticee: ___________________ | Date: [DD-MM-YYYY]`;
                   Protect Periodic Patta Land with a Registered Will
                 </div>
                 <p className="text-xs text-slate-600 leading-relaxed">
-                  In Assam, probate is not mandatory under Section 213 ISA. Draft your Will online
+                  In Assam, probate is not mandatory. Draft your Will online
                   and register it on Panjeeyan to prevent Circle Office delays.
                 </p>
                 <button

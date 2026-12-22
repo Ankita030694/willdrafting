@@ -55,14 +55,14 @@ const TOC_ITEMS = [
   { id: "tamil-uyil-format", label: "2. Complete Uyil Sasanam Format: Native Tamil Draft" },
   { id: "english-translation", label: "3. English Translation: Tamil Uyil Clauses Explained" },
   { id: "clause-selector", label: "4. Free Clause Selector: Tailor Your Uyil" },
-  { id: "chennai-probate-rules", label: "5. Chennai Probate Moat: Section 213 High Court Rules" },
-  { id: "sro-fee-calculator", label: "6. Tamil Nadu SRO Fee Tool & Filing Rules" },
-  { id: "comparison-table", label: "7. Comparison: Filed Uyil vs Deal vs Patta" },
-  { id: "step-by-step-sop", label: "8. Step-by-Step SOP: Drafting to Filing in TN" },
+  { id: "chennai-probate-rules", label: "5. Chennai Probate Rules After December 2025" },
+  { id: "sro-fee-calculator", label: "6. Tamil Nadu SRO Fee Tool & Registration Rules" },
+  { id: "comparison-table", label: "7. Comparison: Registered Uyil vs Settlement vs Patta" },
+  { id: "step-by-step-sop", label: "8. Step-by-Step SOP: Drafting to Registration in TN" },
   { id: "case-studies", label: "9. Practical Case Studies: Chennai, Madurai & Kovai" },
-  { id: "checklist-medical-cert", label: "10. SRO Paper Checklist & Medical Cert" },
-  { id: "succession-tools", label: "11. Contextual Estate Tools & Estate Tools" },
-  { id: "legal-backing", label: "12. Legal Backing: Senior Counsel Estate Profile" },
+  { id: "checklist-medical-cert", label: "10. SRO Document Checklist & Medical Cert" },
+  { id: "succession-tools", label: "11. Contextual Estate Tools & Succession Tools" },
+  { id: "legal-backing", label: "12. Legal Backing: Senior Counsel Succession Profile" },
   { id: "faqs", label: "13. Frequently Asked Questions: Tamil Uyil Sasanam" },
   { id: "statutory-citations", label: "14. Official Tamil Nadu Legal References & Acts" },
 ];
@@ -78,15 +78,15 @@ const FAQS_DATA = [
   },
   {
     q: "சென்னையில் உயிலுக்கு புரோபேட் (Probate) வாங்குவது கட்டாயமா?",
-    a: "ஆம். இந்திய வாரிசுரிமை சட்டம் 1925 பிரிவு 213 மற்றும் 57-ன் படி, சென்னை மாநகராட்சி எல்லைக்குட்பட்ட அசையா சொத்துக்கள் தொடர்பாக எழுதப்படும் உயில்களுக்கு அல்லது சென்னை எல்லைக்குள் இயற்றப்படும் உயில்களுக்கு சென்னை உயர் நீதிமன்றத்தில் (Madras High Court Original Side) புரோபேட் அல்லது லெட்டர்ஸ் ஆப் அட்மினிஸ்ட்ரேஷன் பெறுவது கட்டாயமாகும். சென்னை தவிர்த்த பிற தமிழக மாவட்டங்களில் (கோவை, மதுரை, திருச்சி போன்றவை) இது கட்டாயமில்லை.",
+    a: "இல்லை. டிசம்பர் 2025 முதல் இந்தியாவில் எங்கும் புரோபேட் கட்டாயமில்லை. சென்னைக்கும் இது பொருந்தும். Repealing and Amending Act, 2025 சட்டம், இந்திய வாரிசுரிமை சட்டத்தின் பிரிவு 213-ஐ நீக்கியது. வாரிசுகளிடையே தகராறு இருந்தால் அல்லது வங்கி கேட்டால், விருப்பத்தின் பேரில் சென்னை உயர் நீதிமன்றத்தில் புரோபேட் பெறலாம். 20 டிசம்பர் 2025-க்கு முன் இறந்திருந்தால், முதலில் வழக்கறிஞரை அணுகவும்.",
   },
   {
     q: "உயிலில் எத்தனை சாட்சிகள் கையெழுத்திட வேண்டும்?",
-    a: "சட்டப்பிரிவு 63(c)-ன் படி குறைந்தது 2 சாட்சிகள் (Signing Witnesses) உயில் எழுதுபவர் கையெழுத்திடுவதை நேரில் பார்த்துவிட்டு கையெழுத்திட வேண்டும். சாட்சிகள் உயிலின் மூலம் சொத்து பலன் பெறும் பயனாளிகளாக (Heirs) இருக்கக்கூடாது. இது பிரிவு 67-ன் கீழ் மிக முக்கிய நிபந்தனையாகும்.",
+    a: "சட்டப்பிரிவு 63(c)-ன் படி குறைந்தது 2 சாட்சிகள் (Attesting Witnesses) உயில் எழுதுபவர் கையெழுத்திடுவதை நேரில் பார்த்துவிட்டு கையெழுத்திட வேண்டும். சாட்சிகள் உயிலின் மூலம் சொத்து பலன் பெறும் பயனாளிகளாக (Beneficiaries) இருக்கக்கூடாது. இது பிரிவு 67-ன் கீழ் மிக முக்கிய நிபந்தனையாகும்.",
   },
   {
     q: "பூர்வீக சொத்தை உயில் மூலம் முழுமையாக எழுதி வைக்க முடியுமா?",
-    a: "இல்லை. ஒருவர் தனது சுய சம்பாத்திய சொத்துக்களை (Self-Acquired Asset) மட்டுமே தனது விருப்பப்படி யாருக்கு வேண்டுமானாலும் உயில் மூலம் எழுதி வைக்க முடியும். பூர்வீக கூட்டு குடும்ப சொத்தில் (Family Asset) தனக்கு சட்டப்படி கிடைக்கக்கூடிய பிரிக்கப்படாத பங்குக்கு (Undivided Joint Share) மட்டுமே உயில் எழுத முடியும்.",
+    a: "இல்லை. ஒருவர் தனது சுய சம்பாத்திய சொத்துக்களை (Self-Acquired Property) மட்டுமே தனது விருப்பப்படி யாருக்கு வேண்டுமானாலும் உயில் மூலம் எழுதி வைக்க முடியும். பூர்வீக கூட்டு குடும்ப சொத்தில் (Ancestral Property) தனக்கு சட்டப்படி கிடைக்கக்கூடிய பிரிக்கப்படாத பங்குக்கு (Undivided Coparcenary Share) மட்டுமே உயில் எழுத முடியும்.",
   },
   {
     q: "தமிழ்நாட்டில் உயில் பதிவு செய்ய கட்டணம் எவ்வளவு?",
@@ -242,7 +242,7 @@ CLAUSE 6: RESIDUARY ESTATE
 Any other movable or immovable assets, bank balances, fixed deposits, securities, or jewellery owned by me at the time of my death not specifically mentioned herein shall devolve upon the said Beneficiary.
 
 CLAUSE 7: APPOINTMENT OF EXECUTOR
-I appoint [Executor Full Name], residing at [Address], as the sole Executor of this my Will to obtain probate (if required under Section 213 in Chennai) and carry out my testamentary directions.
+I appoint [Executor Full Name], residing at [Address], as the sole Executor of this my Will to obtain probate (if required) and carry out my testamentary directions.
 
 ATTESTATION (SECTION 63 INDIAN SUCCESSION ACT, 1925):
 Signed by the Testator in our presence, and attested by us in his/her presence and in the presence of each other.
@@ -366,7 +366,7 @@ WITNESS 2: [Name, Address, ID Proof]`;
           <p className="text-sm sm:text-base md:text-lg text-white/90 leading-relaxed max-w-3xl mx-auto mb-8">
             Here is a complete Will format in Tamil and English. Learn how to write a valid Uyil in Tamil
             Nadu. Follow Section 63 of the Indian Succession Act. Read our Chennai High Court probate guide to
-            protect your family from future asset fights.
+            protect your family from future property disputes.
           </p>
 
           {/* Action CTAs in Hero */}
@@ -409,9 +409,9 @@ WITNESS 2: [Name, Address, ID Proof]`;
               </div>
             </div>
             <div className="pt-2 md:pt-0">
-              <div className="text-2xl sm:text-3xl font-extrabold text-[#172228]">Section 213</div>
+              <div className="text-2xl sm:text-3xl font-extrabold text-[#172228]">Dec 2025</div>
               <div className="text-[11px] font-bold uppercase tracking-wider text-[#49585F] mt-0.5">
-                CHENNAI PROBATE RULES
+                CHENNAI PROBATE MADE OPTIONAL
               </div>
             </div>
             <div className="pt-2 md:pt-0">
@@ -462,11 +462,11 @@ WITNESS 2: [Name, Address, ID Proof]`;
             <div className="bg-white rounded-2xl border border-slate-200/90 shadow-xs p-4 text-xs text-slate-600 space-y-2">
               <div className="flex items-center gap-2 font-bold text-[#172228]">
                 <ShieldCheck className="w-4 h-4 text-[#5F7E75]" />
-                <span>Legal Office</span>
+                <span>Legal Authority</span>
               </div>
               <p className="leading-relaxed text-[11px]">
-                Governed under Sections 57, 59, 61, 62, 63, 67, 213 &amp; 214 of the Indian Succession Act,
-                1925, Section 18(e) of the Filing Act, 1908, and Tamil Nadu Filing Rules.
+                Governed under Sections 57, 59, 61, 62, 63, 67 &amp; 214 of the Indian Succession Act,
+                1925, Section 18(e) of the Registration Act, 1908, and Tamil Nadu Registration Rules.
               </p>
             </div>
           </aside>
@@ -497,7 +497,7 @@ WITNESS 2: [Name, Address, ID Proof]`;
 
               <p className="text-slate-700 leading-relaxed text-sm sm:text-base">
                 Under Section 59, any adult of sound mind can make a Will. You have full freedom to give your
-                self-earned asset to anyone you choose. You do not need to leave it only to blood heirs.
+                self-earned property to anyone you choose. You do not need to leave it only to blood heirs.
               </p>
 
               <div className="grid grid-cols-1 md:grid-cols-2 gap-4 pt-2">
@@ -518,7 +518,7 @@ WITNESS 2: [Name, Address, ID Proof]`;
                     <span>Section 67: Who Cannot Be a Witness</span>
                   </div>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    A person who gets asset under the Will must not sign as a witness. If an heir signs as a
+                    A person who gets property under the Will must not sign as a witness. If an heir signs as a
                     witness, their gift under the Will becomes void under Section 67.
                   </p>
                 </div>
@@ -622,7 +622,7 @@ WITNESS 2: [Name, Address, ID Proof]`;
 
               <p className="text-slate-700 text-sm sm:text-base leading-relaxed">
                 Here is the English meaning for each key clause in the Tamil Uyil. This helps NRI family
-                members, banks, and High Court staff understand your paper.
+                members, banks, and High Court staff understand your document.
               </p>
 
               <div className="space-y-4 pt-2">
@@ -673,25 +673,25 @@ WITNESS 2: [Name, Address, ID Proof]`;
               </h3>
 
               <p className="text-slate-700 text-sm sm:text-base leading-relaxed">
-                Choose your family setup and asset type to create a custom clause in Tamil for your Will.
+                Choose your family setup and property type to create a custom clause in Tamil for your Will.
               </p>
 
               {/* Controls */}
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                 <div className="space-y-1.5">
-                  <label className="text-xs font-bold text-slate-700">Asset Title Status</label>
+                  <label className="text-xs font-bold text-slate-700">Property Title Status</label>
                   <select
                     value={selectedPropertyType}
                     onChange={(e) => setSelectedPropertyType(e.target.value as "self_acquired" | "coparcenary")}
                     className="w-full text-xs p-2.5 rounded-xl border border-slate-300 bg-white font-medium focus:ring-2 focus:ring-[#C65378] outline-none"
                   >
-                    <option value="self_acquired">சுயார்ஜித சொத்து (Self-Acquired Asset)</option>
-                    <option value="coparcenary">பூர்வீக கூட்டு பங்கு (Undivided Joint Share)</option>
+                    <option value="self_acquired">சுயார்ஜித சொத்து (Self-Acquired Property)</option>
+                    <option value="coparcenary">பூர்வீக கூட்டு பங்கு (Undivided Coparcenary Share)</option>
                   </select>
                 </div>
 
                 <div className="space-y-1.5">
-                  <label className="text-xs font-bold text-slate-700">Heir Structure</label>
+                  <label className="text-xs font-bold text-slate-700">Beneficiary Structure</label>
                   <select
                     value={beneficiaryType}
                     onChange={(e) => setBeneficiaryType(e.target.value as "single" | "multiple" | "spouse_life")}
@@ -725,7 +725,7 @@ WITNESS 2: [Name, Address, ID Proof]`;
                     className="w-4 h-4 rounded text-[#C65378] focus:ring-[#C65378]"
                   />
                   <label htmlFor="chkDoctor" className="text-xs font-bold text-slate-700 cursor-pointer">
-                    Include Doctor Sound Mind Paper Reference
+                    Include Doctor Sound Mind Certificate Reference
                   </label>
                 </div>
               </div>
@@ -764,31 +764,27 @@ WITNESS 2: [Name, Address, ID Proof]`;
 
               {/* H2: <= 70 chars, NO em-dash */}
               <h3 className="text-xl sm:text-2xl font-extrabold text-[#172228] leading-tight">
-                5. Chennai Probate Moat: Section 213 High Court Rules
+                5. Chennai Probate Rules After December 2025
               </h3>
 
               <p className="text-slate-700 text-sm sm:text-base leading-relaxed">
-                Many online guides miss the special probate rule for Chennai under Section 213 of the Indian
-                Estate Act, 1925.
+                Many online guides still show the old probate rule for Chennai. That rule ended in December 2025.
               </p>
 
               <div className="p-4 sm:p-5 rounded-2xl bg-rose-50/60 border border-rose-200 space-y-3">
                 <h3 className="font-extrabold text-sm text-[#172228] flex items-center gap-2">
                   <Landmark className="w-4 h-4 text-[#C65378]" />
-                  <span>The Chennai Presidency Town Rule</span>
+                  <span>What Changed in Chennai</span>
                 </h3>
                 <p className="text-xs sm:text-sm text-slate-700 leading-relaxed">
-                  Chennai is an old Presidency Town under the law. Special rules apply to Wills made by Hindus,
-                  Jains, Sikhs, or Buddhists.
+                  Until December 2025, Section 213 of the Indian Succession Act made probate compulsory for most Wills in two cases:
                 </p>
                 <ul className="text-xs sm:text-sm text-slate-700 space-y-1.5 list-disc pl-5">
                   <li>The Will was signed inside the city limits of Chennai.</li>
                   <li>The Will deals with land or buildings located inside Chennai city limits.</li>
                 </ul>
                 <p className="text-xs sm:text-sm text-[#C65378] font-bold leading-relaxed">
-                  You must obtain Probate from the Madras High Court if the Will is made in Chennai, or if the
-                  land is inside Chennai city limits. Under Section 213, banks and courts will not act on the
-                  Will without this court grant.
+                  The Repealing and Amending Act, 2025 removed that section. Heirs can now use a valid Will in Chennai without probate. You can still apply to the Madras High Court by choice, for example if heirs disagree. If the person died before 20 December 2025, ask a lawyer first, as the old rule may still matter.
                 </p>
               </div>
 
@@ -797,8 +793,7 @@ WITNESS 2: [Name, Address, ID Proof]`;
                   What About the Rest of Tamil Nadu (Mofussil Areas)?
                 </h3>
                 <p className="text-xs text-slate-600 leading-relaxed">
-                  Probate is not needed for lands in Coimbatore, Madurai, Salem, or Trichy. If the Will and
-                  land are outside Chennai, you do not need court probate. You can transfer the Patta directly
+                  Probate was never needed for lands in Coimbatore, Madurai, Salem, or Trichy. You can transfer the Patta directly
                   through the local Tahsildar.
                 </p>
               </div>
@@ -815,7 +810,7 @@ WITNESS 2: [Name, Address, ID Proof]`;
 
               {/* H2: <= 70 chars, NO em-dash */}
               <h3 className="text-xl sm:text-2xl font-extrabold text-[#172228] leading-tight">
-                6. Tamil Nadu SRO Fee Tool &amp; Filing Rules
+                6. Tamil Nadu SRO Fee Tool &amp; Registration Rules
               </h3>
 
               <p className="text-slate-700 text-sm sm:text-base leading-relaxed">
@@ -825,14 +820,14 @@ WITNESS 2: [Name, Address, ID Proof]`;
 
               <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
                 <div className="space-y-1">
-                  <label className="text-xs font-bold text-slate-700">Estimated Asset Value (₹)</label>
+                  <label className="text-xs font-bold text-slate-700">Estimated Property Value (₹)</label>
                   <input
                     type="number"
                     value={propertyEstimatedValue}
                     onChange={(e) => setPropertyEstimatedValue(Number(e.target.value))}
                     className="w-full text-xs p-2.5 rounded-xl border border-slate-300 font-mono font-bold"
                   />
-                  <span className="text-[10px] text-slate-500">Value does NOT affect filing fee</span>
+                  <span className="text-[10px] text-slate-500">Value does NOT affect registration fee</span>
                 </div>
 
                 <div className="space-y-1">
@@ -921,11 +916,11 @@ WITNESS 2: [Name, Address, ID Proof]`;
 
               {/* H2: <= 70 chars, NO em-dash */}
               <h3 className="text-xl sm:text-2xl font-extrabold text-[#172228] leading-tight">
-                7. Comparison: Filed Uyil vs Deal vs Patta
+                7. Comparison: Registered Uyil vs Settlement vs Patta
               </h3>
 
               <p className="text-slate-700 text-sm sm:text-base leading-relaxed">
-                See how a filed Uyil differs from a Deal Deed and an no-Will Varisu Paper.
+                See how a registered Uyil differs from a Settlement Deed and an intestate Varisu Certificate.
               </p>
 
               <div className="overflow-x-auto rounded-2xl border border-slate-200">
@@ -933,17 +928,17 @@ WITNESS 2: [Name, Address, ID Proof]`;
                   <thead>
                     <tr className="bg-slate-900 text-white">
                       <th className="p-3 font-extrabold">Feature / Criterion</th>
-                      <th className="p-3 font-extrabold text-rose-300">Filed Uyil</th>
-                      <th className="p-3 font-extrabold">Deal Deed</th>
-                      <th className="p-3 font-extrabold">Varisu Paper</th>
+                      <th className="p-3 font-extrabold text-rose-300">Registered Uyil</th>
+                      <th className="p-3 font-extrabold">Settlement Deed</th>
+                      <th className="p-3 font-extrabold">Varisu Certificate</th>
                     </tr>
                   </thead>
                   <tbody className="divide-y divide-slate-200 bg-white">
                     <tr className="hover:bg-slate-50">
                       <td className="p-3 font-bold text-slate-900">Ownership Transfer Timing</td>
                       <td className="p-3 font-semibold text-emerald-700">Only After Will maker Death</td>
-                      <td className="p-3 text-slate-700">Immediate Upon SRO Filing</td>
-                      <td className="p-3 text-slate-700">After Death (No-Will)</td>
+                      <td className="p-3 text-slate-700">Immediate Upon SRO Registration</td>
+                      <td className="p-3 text-slate-700">After Death (Intestate)</td>
                     </tr>
                     <tr className="hover:bg-slate-50">
                       <td className="p-3 font-bold text-slate-900">Right to Revoke / Cancel</td>
@@ -965,7 +960,7 @@ WITNESS 2: [Name, Address, ID Proof]`;
                     </tr>
                     <tr className="hover:bg-slate-50">
                       <td className="p-3 font-bold text-slate-900">Patta Transfer on Tamil Nilam</td>
-                      <td className="p-3 font-semibold text-slate-700">Directly in Heir Name</td>
+                      <td className="p-3 font-semibold text-slate-700">Directly in Beneficiary Name</td>
                       <td className="p-3 text-slate-700">Directly in Settlee Name</td>
                       <td className="p-3 text-slate-700">Joint Patta for All Legal Heirs</td>
                     </tr>
@@ -985,7 +980,7 @@ WITNESS 2: [Name, Address, ID Proof]`;
 
               {/* H2: <= 70 chars, NO em-dash */}
               <h3 className="text-xl sm:text-2xl font-extrabold text-[#172228] leading-tight">
-                8. Step-by-Step SOP: Drafting to Filing in TN
+                8. Step-by-Step SOP: Drafting to Registration in TN
               </h3>
 
               <p className="text-slate-700 text-sm sm:text-base leading-relaxed">
@@ -999,11 +994,11 @@ WITNESS 2: [Name, Address, ID Proof]`;
                   </div>
                   <div>
                     <h3 className="font-extrabold text-sm text-slate-900">
-                      Verify Title Deeds &amp; Encumbrance Paper (வில்லங்கம்)
+                      Verify Title Deeds &amp; Encumbrance Certificate (வில்லங்கம்)
                     </h3>
                     <p className="text-xs text-slate-600 leading-relaxed mt-1">
-                      Check your title deed and get an Encumbrance Paper from tnreginet.gov.in. Make
-                      sure the asset is your own self-earned asset.
+                      Check your title deed and get an Encumbrance Certificate from tnreginet.gov.in. Make
+                      sure the property is your own self-earned asset.
                     </p>
                   </div>
                 </div>
@@ -1014,10 +1009,10 @@ WITNESS 2: [Name, Address, ID Proof]`;
                   </div>
                   <div>
                     <h3 className="font-extrabold text-sm text-slate-900">
-                      Obtain Medical Mental Fitness Paper (மனநல தகுதி சான்றிதழ்)
+                      Obtain Medical Mental Fitness Certificate (மனநல தகுதி சான்றிதழ்)
                     </h3>
                     <p className="text-xs text-slate-600 leading-relaxed mt-1">
-                      Visit an MBBS doctor on the day you sign. The doctor gives a simple fitness paper to
+                      Visit an MBBS doctor on the day you sign. The doctor gives a simple fitness certificate to
                       prove your mind was clear and sound.
                     </p>
                   </div>
@@ -1044,7 +1039,7 @@ WITNESS 2: [Name, Address, ID Proof]`;
                   </div>
                   <div>
                     <h3 className="font-extrabold text-sm text-slate-900">
-                      Signing Before Two Independent Signing Witnesses
+                      Signing Before Two Independent Attesting Witnesses
                     </h3>
                     <p className="text-xs text-slate-600 leading-relaxed mt-1">
                       Sign every page of the Will before two independent witnesses. Both witnesses must watch
@@ -1059,7 +1054,7 @@ WITNESS 2: [Name, Address, ID Proof]`;
                   </div>
                   <div>
                     <h3 className="font-extrabold text-sm text-slate-900">
-                      SRO office Filing (Book 3 Entry)
+                      SRO office Registration (Book 3 Entry)
                     </h3>
                     <p className="text-xs text-slate-600 leading-relaxed mt-1">
                       Book an online token on TNREGINET. Visit the SRO office with both witnesses to
@@ -1091,13 +1086,12 @@ WITNESS 2: [Name, Address, ID Proof]`;
               <div className="space-y-3 pt-2">
                 <div className="p-4 rounded-2xl bg-[#FAF7F0] border border-slate-200 space-y-1.5">
                   <div className="flex items-center justify-between">
-                    <span className="font-bold text-slate-900 text-sm">Case 1: Chennai T. Nagar Asset Probate</span>
+                    <span className="font-bold text-slate-900 text-sm">Case 1: Chennai T. Nagar Property Probate</span>
                     <span className="text-[10px] bg-rose-100 text-[#C65378] px-2 py-0.5 rounded font-bold">Chennai City</span>
                   </div>
                   <p className="text-xs text-slate-600 leading-relaxed">
                     A father left a house in T. Nagar to his daughter. The local bank asked for court probate.
-                    Because the Will had two witnesses and a doctor paper, the Madras High Court granted
-                    probate under Section 213 with no delay.
+                    Because the Will had two witnesses and a doctor certificate, the Madras High Court granted probate with no delay.
                   </p>
                 </div>
 
@@ -1108,7 +1102,7 @@ WITNESS 2: [Name, Address, ID Proof]`;
                   </div>
                   <p className="text-xs text-slate-600 leading-relaxed">
                     A farmer in Madurai left five acres to his younger son. The elder son claimed probate was
-                    needed. The Tahsildar ruled that Section 213 does not apply outside Chennai, and updated the
+                    needed. The Tahsildar ruled that probate was not needed, and updated the
                     Patta on tamilnilam.tn.gov.in.
                   </p>
                 </div>
@@ -1120,7 +1114,7 @@ WITNESS 2: [Name, Address, ID Proof]`;
                   </div>
                   <p className="text-xs text-slate-600 leading-relaxed">
                     A factory owner in Coimbatore divided his self-earned units equally between two daughters.
-                    Clear recitals proving his own funds defeated a split suit brought by distant relatives.
+                    Clear recitals proving his own funds defeated a partition suit brought by distant relatives.
                   </p>
                 </div>
               </div>
@@ -1146,7 +1140,7 @@ WITNESS 2: [Name, Address, ID Proof]`;
 
               {/* H2: <= 70 chars, NO em-dash */}
               <h3 className="text-xl sm:text-2xl font-extrabold text-[#172228] leading-tight">
-                10. SRO Paper Checklist &amp; Medical Cert
+                10. SRO Document Checklist &amp; Medical Cert
               </h3>
 
               <p className="text-slate-700 text-sm sm:text-base leading-relaxed">
@@ -1161,7 +1155,7 @@ WITNESS 2: [Name, Address, ID Proof]`;
                   &quot;I, Dr. [Doctor Name], MBBS, Reg. No. [Medical Council No.], practicing at [Clinic/Hospital Address],
                   do hereby certify that I have this day examined Mr./Mrs. [Will maker Name], aged [Age] years, residing at
                   [Address]. I found him/her to be in sound physical and mental health, possessing full cognitive faculties,
-                  memory, and Will capacity to execute a Will of his/her free will without any signs of senility,
+                  memory, and testamentary capacity to execute a Will of his/her free will without any signs of senility,
                   delirium, or mental impairment.&quot;
                 </p>
                 <div className="pt-2 text-slate-400">
@@ -1181,11 +1175,11 @@ WITNESS 2: [Name, Address, ID Proof]`;
 
               {/* H2: <= 70 chars, NO em-dash */}
               <h3 className="text-xl sm:text-2xl font-extrabold text-[#172228] leading-tight">
-                11. Contextual Estate Tools &amp; Estate Tools
+                11. Contextual Estate Tools &amp; Succession Tools
               </h3>
 
               <p className="text-slate-700 text-sm sm:text-base leading-relaxed">
-                Making a Will connects to capital gains tax, family asset checks, and witness rules. Use
+                Making a Will connects to capital gains tax, family property checks, and witness rules. Use
                 our free tools to plan your estate.
               </p>
 
@@ -1199,7 +1193,7 @@ WITNESS 2: [Name, Address, ID Proof]`;
                     <TrendingUp className="w-5 h-5" />
                   </div>
                   <h3 className="font-bold text-sm text-slate-900 group-hover:text-[#C65378] transition-colors leading-snug">
-                    Inherited Asset Capital Gains Tool
+                    Inherited Property Capital Gains Tool
                   </h3>
                   <p className="text-xs text-slate-600 mt-1 leading-relaxed">
                     Compare 12.5% Flat vs 20% Indexation under Budget 2024 grandfathering rules.
@@ -1219,10 +1213,10 @@ WITNESS 2: [Name, Address, ID Proof]`;
                     <Building2 className="w-5 h-5" />
                   </div>
                   <h3 className="font-bold text-sm text-slate-900 group-hover:text-[#C65378] transition-colors leading-snug">
-                    Family Asset Title Classifier
+                    Ancestral Property Title Classifier
                   </h3>
                   <p className="text-xs text-slate-600 mt-1 leading-relaxed">
-                    Determine whether your Tamil Nadu asset is self-acquired or joint.
+                    Determine whether your Tamil Nadu property is self-acquired or coparcenary.
                   </p>
                   <div className="mt-3 flex items-center gap-1 text-[11px] font-bold text-[#5F7E75]">
                     <span>Classify Title</span>
@@ -1242,7 +1236,7 @@ WITNESS 2: [Name, Address, ID Proof]`;
                     Section 67 Witness Eligibility Checker
                   </h3>
                   <p className="text-xs text-slate-600 mt-1 leading-relaxed">
-                    Verify whether your chosen signing witnesses are legally eligible under Section 67.
+                    Verify whether your chosen attesting witnesses are legally eligible under Section 67.
                   </p>
                   <div className="mt-3 flex items-center gap-1 text-[11px] font-bold text-purple-700">
                     <span>Audit Witnesses</span>
@@ -1263,7 +1257,7 @@ WITNESS 2: [Name, Address, ID Proof]`;
 
               {/* H2: <= 70 chars, NO em-dash */}
               <h3 className="text-xl sm:text-2xl font-extrabold text-[#172228] leading-tight">
-                12. Legal Backing: Senior Counsel Estate Profile
+                12. Legal Backing: Senior Counsel Succession Profile
               </h3>
 
               <div className="flex flex-col sm:flex-row items-start sm:items-center gap-4 p-5 rounded-2xl bg-[#FAF7F0] border border-slate-200">
@@ -1273,11 +1267,11 @@ WITNESS 2: [Name, Address, ID Proof]`;
                 <div className="space-y-1">
                   <div className="font-extrabold text-slate-900 text-base">Lawyer Anuj Anand Malik</div>
                   <div className="text-xs font-bold text-[#C65378] uppercase tracking-wider">
-                    Senior Estate Counsel • AMA Legal Solutions
+                    Senior Succession Counsel • AMA Legal Solutions
                   </div>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    Lawyer Anuj Anand Malik is an experienced estate counsel. He handles Madras High Court
-                    probate cases, Will fights, and estate planning across Tamil Nadu.
+                    Lawyer Anuj Anand Malik is an experienced succession counsel. He handles Madras High Court
+                    probate cases, Will disputes, and estate planning across Tamil Nadu.
                   </p>
                 </div>
               </div>
@@ -1343,21 +1337,21 @@ WITNESS 2: [Name, Address, ID Proof]`;
                 <li className="flex items-start gap-2">
                   <ExternalLink className="w-4 h-4 text-[#C65378] shrink-0 mt-0.5" />
                   <span>
-                    <strong>Indian Succession Act, 1925:</strong> Sections 57, 59, 63, 67, 213, and 214 (Will
+                    <strong>Indian Succession Act, 1925:</strong> Sections 57, 59, 63, 67, and 214 (Will
                     Signing and Probate Rules).
                   </span>
                 </li>
                 <li className="flex items-start gap-2">
                   <ExternalLink className="w-4 h-4 text-[#C65378] shrink-0 mt-0.5" />
                   <span>
-                    <strong>Filing Act, 1908:</strong> Section 18(e) (A Choice filing of Wills)
+                    <strong>Registration Act, 1908:</strong> Section 18(e) (Optional registration of Wills)
                     and Section 40 (Persons entitled to present Wills).
                   </span>
                 </li>
                 <li className="flex items-start gap-2">
                   <ExternalLink className="w-4 h-4 text-[#C65378] shrink-0 mt-0.5" />
                   <span>
-                    <strong>Inspector General of Filing Tamil Nadu:</strong> Official Portal{" "}
+                    <strong>Inspector General of Registration Tamil Nadu:</strong> Official Portal{" "}
                     <a
                       href="https://tnreginet.gov.in"
                       target="_blank"
@@ -1423,7 +1417,7 @@ WITNESS 2: [Name, Address, ID Proof]`;
                 <div>
                   <div className="font-extrabold text-slate-900 text-sm">Lawyer Anuj Anand Malik</div>
                   <div className="text-[11px] font-bold text-[#C65378] uppercase tracking-wider">
-                    Senior Estate Counsel
+                    Senior Succession Counsel
                   </div>
                 </div>
               </div>
@@ -1448,10 +1442,10 @@ WITNESS 2: [Name, Address, ID Proof]`;
                   <span>PREVENT FAMILY PARTITION LAWSUITS</span>
                 </div>
                 <h3 className="text-lg sm:text-xl font-extrabold text-white leading-snug">
-                  Protect Your Children with a Fight-Proof Will
+                  Protect Your Children with a Challenge-Proof Will
                 </h3>
                 <p className="text-xs text-white/80 leading-relaxed">
-                  Stop painful court fights before they start. Our lawyer-guided engine builds a valid Will in
+                  Stop painful court disputes before they start. Our lawyer-guided engine builds a valid Will in
                   15 minutes.
                 </p>
                 <button
@@ -1485,7 +1479,7 @@ WITNESS 2: [Name, Address, ID Proof]`;
                   className="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-full bg-slate-900 hover:bg-slate-800 text-white font-bold text-xs transition-colors"
                 >
                   <PhoneCall className="w-3.5 h-3.5" />
-                  <span>Schedule Lawyer Talk</span>
+                  <span>Schedule Lawyer Consultation</span>
                 </Link>
               </div>
 
@@ -1498,13 +1492,13 @@ WITNESS 2: [Name, Address, ID Proof]`;
                   <li className="flex items-start gap-2">
                     <Check className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
                     <span>
-                      <strong>Section 63 Compliance:</strong> Checked two-witness witness signing clauses.
+                      <strong>Section 63 Compliance:</strong> Checked two-witness attestation clauses.
                     </span>
                   </li>
                   <li className="flex items-start gap-2">
                     <Check className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
                     <span>
-                      <strong>Chennai Probate Guidance:</strong> Explicit Section 213 local notes.
+                      <strong>Chennai Probate Guidance:</strong> Updated for the December 2025 law change.
                     </span>
                   </li>
                   <li className="flex items-start gap-2">

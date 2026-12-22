@@ -11,7 +11,7 @@ export const metadata: Metadata = {
     absolute: "Will Drafting in Varanasi: Online Will & Asset Planning",
   },
   description:
-    "Draft a legally valid Will in Varanasi. Complete guidance on ancestral property succession, UP IGRSUP registration, and VDA property mutation.",
+    "Draft a valid Will in Varanasi. Complete guidance on ancestral property succession, UP IGRSUP registration, and VDA property mutation.",
   keywords: [
     "will drafting in varanasi",
     "will registration up igrs kashi",
@@ -50,7 +50,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Will Drafting in Varanasi: Online Will & Asset Planning",
     description:
-      "Draft a legally valid Will in Varanasi. Complete guidance on ancestral property succession, UP IGRSUP registration, and VDA property mutation.",
+      "Draft a valid Will in Varanasi. Complete guidance on ancestral property succession, UP IGRSUP registration, and VDA property mutation.",
     url: "https://www.willdrafting.in/locations/varanasi",
     siteName: "WillDrafting.in",
     locale: "en_IN",
@@ -68,7 +68,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Will Drafting in Varanasi: Online Will & Asset Planning",
     description:
-      "Draft a legally valid Will in Varanasi. Complete guidance on ancestral property succession, UP IGRSUP registration, and VDA property mutation.",
+      "Draft a valid Will in Varanasi. Complete guidance on ancestral property succession, UP IGRSUP registration, and VDA property mutation.",
     images: ["https://www.willdrafting.in/images/will-drafting-in-varanasi.jpg"],
   },
   robots: {
@@ -83,43 +83,43 @@ export const metadata: Metadata = {
 export const VARANASI_FAQS = [
   {
     q: "Is Will registration mandatory in Varanasi and Uttar Pradesh?",
-    a: "No. Under Section 18(e) of the Registration Act, 1908, registering a Will is optional across Uttar Pradesh. A Will written on plain white paper and attested by two independent witnesses is legally valid. However, for Varanasi Development Authority (VDA) plots, ancient family havelis, and Varanasi Nagar Nigam mutations, registering the Will on IGRSUP provides official authenticity and prevents prolonged civil partition disputes.",
+    a: "No. Under Section 18(e) of the Registration Act, 1908, registering a Will is optional across Uttar Pradesh. A Will written on plain white paper and attested by two neutral witnesses is valid. Still, for Varanasi Development Authority (VDA) plots, ancient family havelis, and Varanasi Nagar Nigam mutations, registering the Will on IGRSUP provides official authenticity and prevents prolonged civil partition disputes.",
   },
   {
-    q: "Why is a registered Will essential for VDA property mutation in Varanasi?",
-    a: "The Varanasi Development Authority (VDA) governs residential layouts and commercial schemes in Sigra, Bhelupur, Shivpur, and Pandeypur. For unregistered Wills, VDA often mandates public newspaper notices, a 30-day objection period, and substantial indemnity bonds. A registered Will drastically speeds up the mutation process, allowing rightful beneficiaries to substitute their names on official leasehold and freehold records without bureaucratic delays.",
+    q: "Why is a registered Will key for VDA property mutation in Varanasi?",
+    a: "The Varanasi Development Authority (VDA) governs residential layouts and commercial schemes in Sigra, Bhelupur, Shivpur, and Pandeypur. For unregistered Wills, VDA often mandates public newspaper notices, a 30-day objection period, and large indemnity bonds. A registered Will drastically speeds up the mutation process, allowing rightful beneficiaries to substitute their names on official leasehold and freehold records without bureaucratic delays.",
   },
   {
     q: "How does succession planning protect ancient havelis along the Kashi ghats?",
-    a: "Old family havelis and pacca houses along Assi, Dashashwamedh, and Chowk often have complex coparcenary lineages spanning generations. Under Hindu law, a testator can only bequeath their separate self-acquired property or their quantified undivided coparcenary share. A customized Will drafted by senior estate lawyers clearly identifies separate portions, sets living rights for surviving spouses, and prevents bitter partition suits among heirs.",
+    a: "Old family havelis and pacca houses along Assi, Dashashwamedh, and Chowk often have complex coparcenary lineages spanning generations. Under Hindu law, a testator can only leave their separate self-acquired property or their quantified undivided coparcenary share. A custom Will drafted by senior estate lawyers clearly identifies separate portions, sets living rights for surviving spouses, and prevents bitter partition suits among heirs.",
   },
   {
     q: "Can agricultural land in Varanasi district be willed under the UP Revenue Code 2006?",
-    a: "Yes. Under Section 107 of the Uttar Pradesh Revenue Code, 2006, a Bhumidhar with transferable rights can bequeath agricultural holdings by Will. However, bequests must respect statutory land ceiling limits and dependent support obligations under Section 108. Rural land mutations across Pindra, Rohania, or Sevapuri are formally recorded in Khatauni records through the UP Bhulekh revenue portal.",
+    a: "Yes. Under Section 107 of the Uttar Pradesh Revenue Code, 2006, a Bhumidhar with transferable rights can leave agricultural holdings by Will. Still, bequests must respect statutory land ceiling limits and dependent support obligations under Section 108. Rural land mutations across Pindra, Rohania, or Sevapuri are formally recorded in Khatauni records through the UP Bhulekh revenue portal.",
   },
   {
     q: "Is court probate required for a Will in Varanasi?",
-    a: "No. Under Section 213 read with Section 57 of the Indian Succession Act, 1925, court probate is compulsory only in the historical presidency towns of Mumbai, Kolkata, and Chennai. Varanasi is a non-presidency town under the Allahabad High Court jurisdiction. Multiple High Court rulings confirm that probate is optional in UP, allowing banks and local authorities to honor registered Wills directly.",
+    a: "No. Probate is no longer mandatory anywhere in India. The Repealing and Amending Act, 2025 removed Section 213, the old rule for Mumbai, Kolkata, and Chennai. Multiple High Court rulings confirm that probate is optional in UP, allowing banks and local authorities to honor registered Wills straight.",
   },
   {
-    q: "What is the official government fee to register a Will in Varanasi on IGRSUP?",
-    a: "Wills are completely exempt from stamp duty across Uttar Pradesh under Article 64 of Schedule I-B of the Indian Stamp Act, 1899. On the UP IGRSUP portal (igrsup.gov.in), you pay only a flat government registration fee of ₹100, plus an official document scanning fee of ₹100 to ₹200. There are zero percentage-based property taxes or stamp duties.",
+    q: "What is the government fee to register a Will in Varanasi on IGRSUP?",
+    a: "Wills are fully exempt from stamp duty across Uttar Pradesh under Article 64 of Schedule I-B of the Indian Stamp Act, 1899. On the UP IGRSUP portal (igrsup.gov.in), you pay only a flat government registration fee of ₹100, plus an official document scanning fee of ₹100 to ₹200. There are zero percentage-based property taxes or stamp duties.",
   },
   {
     q: "How do I book an online appointment for Will registration in Varanasi on igrsup.gov.in?",
     a: "Visit the UP Registration and Stamps Department portal at igrsup.gov.in. Navigate to Document Registration, select Varanasi district, and choose your local Sub-Registrar Office (such as Sadar Kutchery, Bhelupur, Shivpur, or Pindra). Enter testator and two witness details, pay the ₹100 fee online, and download your e-appointment token with your scheduled date and time slot.",
   },
   {
-    q: "Can a Varanasi Sub-Registrar visit an elderly or bedridden testator at home?",
-    a: "Yes. Under Section 31 of the Registration Act, 1908, elderly, bedridden, or medically infirm testators can request a home or hospital visit by the Sub-Registrar. You must submit an application with an MBBS doctor's medical fitness certificate and pay the prescribed government commission travel fee. Our Varanasi legal team manages the entire doorstep registration process.",
+    q: "Can a Varanasi Sub-Registrar visit an older or bedridden testator at home?",
+    a: "Yes. Under Section 31 of the Registration Act, 1908, older, bedridden, or medically infirm testators can request a home or hospital visit by the Sub-Registrar. You must submit an application with an MBBS doctor's medical fitness certificate and pay the prescribed government commission travel fee. Our Varanasi legal team manages the entire doorstep registration process.",
   },
   {
     q: "How can Varanasi handloom and silk trade business assets be protected in a Will?",
-    a: "Varanasi is world-famous for its Banarasi silk sari manufacturing, wholesale handloom trading in Chowk, and commercial retail establishments. A comprehensive Will can transfer proprietary trade names, partnership capital accounts, inventory stocks, showroom leases, and commercial bank credit limits smoothly to successors, ensuring family businesses operate without commercial disruption.",
+    a: "Varanasi is world-famous for its Banarasi silk sari factory, wholesale handloom trading in Chowk, and commercial retail establishments. A full Will can transfer proprietary trade names, partnership capital accounts, inventory stocks, showroom leases, and commercial bank credit limits smoothly to successors, ensuring family businesses operate without commercial disruption.",
   },
   {
     q: "Can Non-Resident Indians (NRIs) make a Will for their Varanasi ancestral properties?",
-    a: "Yes. NRIs residing abroad who own ancestral homes, flats, or commercial spaces in Varanasi can draft their Will online. They can execute it abroad before two independent witnesses, or register it formally at an SRO during an India visit, or appoint an executor with a Power of Attorney to manage municipal VDA and bank transmissions.",
+    a: "Yes. NRIs residing abroad who own ancestral homes, flats, or commercial spaces in Varanasi can draft their Will online. They can execute it abroad before two neutral witnesses, or register it formally at an SRO during an India visit, or appoint an executor with a Power of Attorney to manage municipal VDA and bank transmissions.",
   },
 ];
 
@@ -148,7 +148,7 @@ export default function VaranasiLocationPage() {
         url: canonicalUrl,
         name: "Will Drafting in Varanasi: Online Will & Asset Planning",
         description:
-          "Draft a legally valid Will in Varanasi. Complete guidance on family asset estate, UP IGRSUP filing, and VDA asset name change.",
+          "Draft a valid Will in Varanasi. Complete guidance on ancestral property succession, UP IGRSUP registration, and VDA property mutation.",
         isPartOf: {
           "@type": "WebSite",
           "@id": "https://www.willdrafting.in/#website",
@@ -195,7 +195,7 @@ export default function VaranasiLocationPage() {
         "@id": `${canonicalUrl}#legalservice`,
         name: "WillDrafting Varanasi - Estate Planning & SRO Registration",
         description:
-          "Professional Will drafting, lawyer check, family asset estate, and SRO office e-filing support across.",
+          "Expert Will drafting, lawyer check, ancestral property succession, and SRO office e-filing support across.",
         url: canonicalUrl,
         image: imageUrl,
         telephone: "+91-8700343611",
@@ -224,14 +224,14 @@ export default function VaranasiLocationPage() {
           { "@type": "City", name: "Rohania" },
           { "@type": "City", name: "Chowk" },
         ],
-        priceRange: "₹1,990 - ₹9,990",
+        priceRange: "₹2,490 - ₹9,990",
         hasOfferCatalog: {
           "@type": "OfferCatalog",
           name: "Varanasi Will Drafting & Registration Services",
           itemListElement: [
             {
               "@type": "Offer",
-              price: "1990",
+              price: "2490",
               priceCurrency: "INR",
               itemOffered: {
                 "@type": "Service",
@@ -264,14 +264,14 @@ export default function VaranasiLocationPage() {
         "@id": `${canonicalUrl}#howto`,
         name: "How to Draft and Register a Will in Varanasi Uttar Pradesh",
         description:
-          "Five clear steps to create a legally binding Will and register it before the SRO in Varanasi.",
+          "Five clear steps to create a binding Will and register it before the SRO in Varanasi.",
         totalTime: "P3D",
         step: [
           {
             "@type": "HowToStep",
             position: 1,
             name: "List Your Assets and Beneficiaries",
-            text: "List your Varanasi assets including VDA plots, family havelis, handloom businesses, bank accounts, and gold jewelry. Name your heirs and an executor.",
+            text: "List your Varanasi assets including VDA plots, ancestral havelis, handloom businesses, bank accounts, and gold jewelry. Name your beneficiaries and an executor.",
           },
           {
             "@type": "HowToStep",
@@ -283,19 +283,19 @@ export default function VaranasiLocationPage() {
             "@type": "HowToStep",
             position: 3,
             name: "Execute Before Two Witnesses",
-            text: "Print the Will on plain white A4 paper and sign each page in the presence of two independent adult witnesses who are not heirs.",
+            text: "Print the Will on plain white A4 paper and sign each page in the presence of two neutral adult witnesses who are not beneficiaries.",
           },
           {
             "@type": "HowToStep",
             position: 4,
             name: "Book Varanasi SRO Appointment on IGRSUP",
-            text: "Book an e-appointment on the UP IGRSUP portal (igrsup.gov.in) for your local SRO office and pay the nominal ₹100 filing fee.",
+            text: "Book an e-appointment on the UP IGRSUP portal (igrsup.gov.in) for your local SRO office and pay the small ₹100 registration fee.",
           },
           {
             "@type": "HowToStep",
             position: 5,
             name: "Complete Biometric Verification at Sub-Registrar Office",
-            text: "Visit the SRO office with your two witnesses and original IDs for biometric fingerprinting, digital photo capture, and official Book III filing.",
+            text: "Visit the SRO office with your two witnesses and original IDs for biometric fingerprinting, digital photo capture, and official Book III registration.",
           },
         ],
       },

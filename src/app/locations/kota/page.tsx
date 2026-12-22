@@ -79,43 +79,43 @@ export const metadata: Metadata = {
 const KOTA_FAQS = [
   {
     q: "Is Will registration mandatory in Kota?",
-    a: "No. Under Section 18(e) of the Registration Act, 1908, registering a Will is optional in Kota and across Rajasthan. A Will executed on plain white paper before two independent witnesses is legally valid and admissible in court. However, registering your Will at a Kota Sub-Registrar Office enters it into permanent Book III government custody. This provides strong evidentiary presumption against fraud and accelerates property mutation with the Kota Development Authority (KDA) and Kota Nagar Nigam.",
+    a: "No. Under Section 18(e) of the Registration Act, 1908, registering a Will is optional in Kota and across Rajasthan. A Will executed on plain white paper before two neutral witnesses is valid and admissible in court. Still, registering your Will at a Kota Sub-Registrar Office enters it into permanent Book III government custody. This provides strong evidentiary presumption against fraud and accelerates property mutation with the Kota Development Authority (KDA) and Kota Nagar Nigam.",
   },
   {
     q: "Is court probate required for a Will in Kota under Rajasthan High Court rules?",
-    a: "No. Under Section 213 read with Section 57 of the Indian Succession Act, 1925, probate is compulsory only within the historical presidency towns of Mumbai, Kolkata, and Chennai. Kota is a non-presidency district under the jurisdiction of the Rajasthan High Court. The High Court has consistently established that probate is non-mandatory for Hindu, Jain, Sikh, and Buddhist Wills in Rajasthan, allowing direct property transmission with a registered Will.",
+    a: "No. Probate is no longer mandatory anywhere in India. The Repealing and Amending Act, 2025 removed Section 213, the old rule for Mumbai, Kolkata, and Chennai. The High Court has consistently established that probate is non-mandatory for Hindu, Jain, Sikh, and Buddhist Wills in Rajasthan, allowing direct property transmission with a registered Will.",
   },
   {
-    q: "What is the official government fee to register a Will in Kota?",
-    a: "Testamentary Wills are completely exempt from ad-valorem stamp duty across Rajasthan. You do not pay any percentage of your property market value. At Kota Sub-Registrar offices, you only pay a flat nominal registration fee of ₹100 along with computer scanning and data entry fees of approximately ₹150 to ₹300 on the ePanjiyan Rajasthan portal.",
+    q: "What is the government fee to register a Will in Kota?",
+    a: "Testamentary Wills are fully exempt from ad-valorem stamp duty across Rajasthan. You do not pay any percentage of your property market value. At Kota Sub-Registrar offices, you only pay a flat small registration fee of ₹100 along with computer scanning and data entry fees of about ₹150 to ₹300 on the ePanjiyan Rajasthan portal.",
   },
   {
     q: "How does a registered Will help in transferring Kota Development Authority (KDA) plots?",
     a: "The Kota Development Authority (formerly UIT Kota) requires unambiguous testamentary proof to substitute name in leasehold or freehold plot records. A registered Will, submitted alongside the testator's death certificate, legal heir affidavits, and indemnity bonds, enables direct mutation across residential sectors in Mahaveer Nagar, Talwandi, Kunhari, and RK Puram without costly civil succession suits.",
   },
   {
-    q: "How can student hostel complexes and coaching institute businesses in Kota be bequeathed?",
-    a: "Kota houses extensive multi-storey student hostel buildings, mess facilities, and coaching institute enterprises in Landmark City, Rajeev Gandhi Nagar, and Jawahar Nagar. A customized Will separates commercial real estate title from operational hospitality contracts, distributes corporate equity shares, and designates management succession to prevent operational disruption during active coaching academic sessions.",
+    q: "How can student hostel complexes and coaching institute businesses in Kota be left?",
+    a: "Kota houses extensive multi-storey student hostel buildings, mess facilities, and coaching institute enterprises in Landmark City, Rajeev Gandhi Nagar, and Jawahar Nagar. A custom Will separates commercial real estate title from operational hospitality contracts, distributes corporate equity shares, and designates management succession to prevent operational disruption during active coaching academic sessions.",
   },
   {
     q: "Can Kota stone quarrying leases and mineral processing units be transferred via Will?",
-    a: "Yes. Stone quarries, mineral concessions, and processing units in Ramganj Mandi, Chechat, and Anantpura Industrial Area can be bequeathed. The Will explicitly details mining leases governed by the Rajasthan Minor Mineral Concession Rules, partnership capital, and factory machinery, enabling smooth license substitution with the Mines and Geology Department.",
+    a: "Yes. Stone quarries, mineral concessions, and processing units in Ramganj Mandi, Chechat, and Anantpura Industrial Area can be left. The Will explicitly details mining leases governed by the Rajasthan Minor Mineral Concession Rules, partnership capital, and factory machinery, enabling smooth license substitution with the Mines and Geology Department.",
   },
   {
     q: "How do I book an ePanjiyan Rajasthan appointment for Will registration in Kota?",
-    a: "Appointments are scheduled online via the official Rajasthan Registration & Stamps portal (epanjiyan.rajasthan.gov.in). You select your jurisdictional Kota SRO, enter testator and witness KYC information, generate the e-Challan for the nominal registration fee via e-GRAS, and select a convenient time slot for physical attendance and biometric capture.",
+    a: "Appointments are scheduled online via the official Rajasthan Registration & Stamps portal (epanjiyan.rajasthan.gov.in). You select your jurisdictional Kota SRO, enter testator and witness KYC information, generate the e-Challan for the small registration fee via e-GRAS, and select a convenient time slot for physical attendance and biometric capture.",
   },
   {
-    q: "Can senior citizens in Kota register their Will from home under Section 31?",
-    a: "Yes. Under Section 31 of the Registration Act, 1908, elderly, bedridden, or medically restricted residents in Talwandi, Dadabari, Vigyan Nagar, or elsewhere in Kota can request a home visit. A registered MBBS/MD doctor certifies physical inability to travel, and the Sub-Registrar attends your residence with portable biometric equipment to complete Book III registration.",
+    q: "Can seniors in Kota register their Will from home under Section 31?",
+    a: "Yes. Under Section 31 of the Registration Act, 1908, older, bedridden, or medically restricted residents in Talwandi, Dadabari, Vigyan Nagar, or elsewhere in Kota can request a home visit. A registered MBBS/MD doctor certifies physical inability to travel, and the Sub-Registrar attends your home with portable biometric equipment to complete Book III registration.",
   },
   {
     q: "Who can act as valid attesting witnesses at Kota Sub-Registrar offices?",
-    a: "Any two adult individuals of sound mind holding valid Aadhaar cards or government photo IDs can act as witnesses. Under Section 67 of the Indian Succession Act, witnesses must not be beneficiaries receiving any property, asset, or legacy under the Will. Family doctors, trusted neighbors, or long-standing family friends are ideal.",
+    a: "Any two adult people of sound mind holding valid Aadhaar cards or government photo IDs can act as witnesses. Under Section 67 of the Indian Succession Act, witnesses must not be beneficiaries receiving any property, asset, or legacy under the Will. Family doctors, trusted neighbors, or long-standing family friends are ideal.",
   },
   {
     q: "Can Non-Resident Indians (NRIs) make a Will for their properties located in Kota?",
-    a: "Yes. Many NRIs residing abroad own apartments, ancestral homes, or commercial hostel investments in Kota. NRIs can draft a customized India-compliant Will online. They can execute it before two witnesses abroad and have it notarized or apostilled, or complete formal Book III registration before a Kota Sub-Registrar during their visit to India.",
+    a: "Yes. Many NRIs residing abroad own flats, ancestral homes, or commercial hostel investments in Kota. NRIs can draft a custom India-compliant Will online. They can execute it before two witnesses abroad and have it notarized or apostilled, or complete formal Book III registration before a Kota Sub-Registrar during their visit to India.",
   },
 ];
 
@@ -144,7 +144,7 @@ export default function KotaLocationPage() {
         url: canonicalUrl,
         name: "Will Drafting in Kota: Online Will Registration Support",
         description:
-          "Draft a legally compliant Will in Kota. Complete guidance on KDA asset transfer, ePanjiyan filing, and educational enterprise.",
+          "Draft a legally compliant Will in Kota. Complete guidance on KDA property transfer, ePanjiyan filing, and educational enterprise.",
         isPartOf: {
           "@type": "WebSite",
           "@id": "https://www.willdrafting.in/#website",
@@ -191,7 +191,7 @@ export default function KotaLocationPage() {
         "@id": `${canonicalUrl}#legalservice`,
         name: "WillDrafting Kota - Estate Planning & SRO Registration",
         description:
-          "Professional Will drafting, lawyer check, ePanjiyan Rajasthan filing support, and doorstep signing across Kota, Talwandi.",
+          "Expert Will drafting, lawyer check, ePanjiyan Rajasthan filing support, and doorstep signing across Kota, Talwandi.",
         url: canonicalUrl,
         image: imageUrl,
         email: "hello@willdrafting.in",
@@ -221,14 +221,14 @@ export default function KotaLocationPage() {
           { "@type": "City", name: "Ramganj Mandi" },
           { "@type": "City", name: "Bundi Road" },
         ],
-        priceRange: "₹1,990 - ₹9,990",
+        priceRange: "₹2,490 - ₹9,990",
         hasOfferCatalog: {
           "@type": "OfferCatalog",
           name: "Kota Will Drafting & Registration Services",
           itemListElement: [
             {
               "@type": "Offer",
-              price: "1990",
+              price: "2490",
               priceCurrency: "INR",
               itemOffered: {
                 "@type": "Service",
@@ -268,7 +268,7 @@ export default function KotaLocationPage() {
             "@type": "HowToStep",
             position: 1,
             name: "Compile Asset Inventory and Successors",
-            text: "List your Kota assets including KDA home plots, student hostels in Landmark City or Rajeev Gandhi Nagar, coaching equity, and Ramganj Mandi quarry leases. Designate heirs and an executor.",
+            text: "List your Kota assets including KDA housing plots, student hostels in Landmark City or Rajeev Gandhi Nagar, coaching equity, and Ramganj Mandi quarry leases. Designate beneficiaries and an executor.",
           },
           {
             "@type": "HowToStep",
@@ -286,7 +286,7 @@ export default function KotaLocationPage() {
             "@type": "HowToStep",
             position: 4,
             name: "Book ePanjiyan Rajasthan Slot",
-            text: "Schedule your filing appointment on the ePanjiyan Rajasthan portal (epanjiyan.rajasthan.gov.in) for your relevant Kota SRO and remit the nominal fee via e-GRAS.",
+            text: "Book your filing appointment on the ePanjiyan Rajasthan portal (epanjiyan.rajasthan.gov.in) for your relevant Kota SRO and remit the small fee via e-GRAS.",
           },
           {
             "@type": "HowToStep",

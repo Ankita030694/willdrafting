@@ -334,7 +334,7 @@ const TRINIDAD_COMPARISON_ROWS = [
   {
     feature: "Court Grant (Probate)",
     trinidadLaw: "High Court grant in Port of Spain",
-    indianLaw: "Court grant needed in Mumbai, Kolkata, Chennai",
+    indianLaw: "Probate is optional across India since December 2025",
     impact: "A separate Indian Will avoids slow court petitions.",
   },
   {

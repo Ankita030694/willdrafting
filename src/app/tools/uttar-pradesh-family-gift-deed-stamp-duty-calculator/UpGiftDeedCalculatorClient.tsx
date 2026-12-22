@@ -581,7 +581,7 @@ This Gift is subject to the express condition that the Donee shall provide basic
                   <strong>August 3, 2023</strong> set a flat <strong>₹5,000</strong> stamp duty cap
                   on flats, homes, plots, and farm land gifted among 13 close family ties. Second,{" "}
                   <strong>Notification No. 01/2026/26</strong> dated{" "}
-                  <strong>January 8, 2026</strong> added shops, offices, and plant plots to the
+                  <strong>January 8, 2026</strong> added shops, offices, and industrial plots to the
                   same ₹5,000 cap across UP.
                 </p>
               </div>
@@ -1270,7 +1270,7 @@ This Gift is subject to the express condition that the Donee shall provide basic
                       <td className="p-3.5 sm:p-4 text-amber-700 font-semibold">
                         Verify with CA
                       </td>
-                      <td className="p-3.5 sm:p-4">Brother&rsquo;s death paper + marriage proof.</td>
+                      <td className="p-3.5 sm:p-4">Brother&rsquo;s death certificate + marriage proof.</td>
                     </tr>
                     <tr className="hover:bg-slate-50/60">
                       <td className="p-3.5 sm:p-4 font-bold text-slate-900">
@@ -1490,7 +1490,7 @@ This Gift is subject to the express condition that the Donee shall provide basic
                     </div>
                     <div className="font-bold text-slate-900">Authority Transfer Memorandum</div>
                     <p className="text-slate-600 leading-relaxed">
-                      Most group housing flats are 99-year leasehold. After SRO filing, submit the
+                      Most group housing flats are 99-year leasehold. After SRO registration, submit the
                       registered gift deed and builder NDC to the Authority for a Transfer
                       Memorandum. Blood relatives typically get a 50% cut in authority transfer
                       charges.
@@ -1512,7 +1512,7 @@ This Gift is subject to the express condition that the Donee shall provide basic
                     <p className="text-slate-600 leading-relaxed">
                       Freehold plots and houses in Gomti Nagar, Indirapuram, or Vasundhara need
                       Nagar Nigam house tax mutation. Leasehold LDA or Awas Vikas units need
-                      authority record update after SRO filing.
+                      authority record update after SRO registration.
                     </p>
                     <div className="flex gap-3 pt-1">
                       <Link
@@ -1654,7 +1654,7 @@ This Gift is subject to the express condition that the Donee shall provide basic
                 <span>SRO VERIFICATION PAPERS</span>
               </div>
               <h3 className="text-xl sm:text-2xl md:text-3xl font-extrabold text-slate-900 tracking-tight">
-                8. Required Document Checklist for UP SRO Filing
+                8. Required Document Checklist for UP SRO Registration
               </h3>
               <p className="text-slate-700 leading-relaxed text-sm md:text-base">
                 Sub-Registrars in Noida, Lucknow, and across UP verify relationship proof strictly
@@ -1916,7 +1916,7 @@ Neither party is a firm, company, or trust, and this property has not been recei
               <div className="rounded-2xl border border-slate-200/90 bg-white p-5 space-y-3 shadow-xs">
                 <div className="flex items-center justify-between gap-2">
                   <div className="font-extrabold text-sm text-slate-900">
-                    Quick SRO Filing Checklist for UP Family Gift Deeds
+                    Quick SRO Registration Checklist for UP Family Gift Deeds
                   </div>
                   <button
                     type="button"

@@ -1,6 +1,6 @@
 import { NextRequest, NextResponse } from "next/server";
 import { auth } from "@/auth";
-import { cleanName, normalizePhone } from "@/lib/authValidation";
+import { cleanName, normalizeContactPhone } from "@/lib/authValidation";
 import { findAccountById, isPhoneTakenByOther, updateAccount } from "@/lib/accounts";
 import { jsonError, readJson } from "@/lib/http";
 import { consentPatch } from "@/lib/whatsapp/consent";
@@ -14,9 +14,9 @@ export async function POST(request: NextRequest) {
     }
 
     const body = await readJson(request);
-    const cleanPhone = normalizePhone(body.phone);
+    const cleanPhone = normalizeContactPhone(body.phone);
     if (!cleanPhone) {
-      return jsonError("Please enter a valid 10-digit Indian mobile number.", 400);
+      return jsonError("Please enter a valid mobile number.", 400);
     }
 
     const account = await findAccountById(session.user.id);

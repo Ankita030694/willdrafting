@@ -54,7 +54,7 @@ const TOC_ITEMS = [
   { id: "legal-comparison-matrix", label: "6. Special PoA vs GPA vs Sale PoA" },
   { id: "embassy-vs-apostille-sop", label: "7. Embassy Witness Signing vs Apostille" },
   { id: "ninety-day-adjudication", label: "8. The 90-Day Adjudication Rule" },
-  { id: "mutation-probate-procedure", label: "9. Revenue Name Change & Court Probate" },
+  { id: "mutation-probate-procedure", label: "9. Revenue Mutation & Court Probate" },
   { id: "practical-case-scenarios", label: "10. Real NRI Case Scenarios" },
   { id: "mandatory-document-checklist", label: "11. Embassy & Adjudication Checklist" },
   { id: "capital-gains-tax-link", label: "12. Capital Gains Tax on Sale" },
@@ -65,36 +65,36 @@ const TOC_ITEMS = [
 
 const FAQS = [
   {
-    q: "What is an NRI Special Power of Attorney for inherited asset in India?",
-    a: "An NRI Special Power of Attorney (PoA) is a legally binding deed signed by a Non-Resident Indian under the Powers of Attorney Act, 1882. It authorizes a trusted agent in India to carry out specific, narrowly defined acts such as applying for revenue name change, attending court probate hearings, or transferring society share papers, while explicitly prohibiting any sale, gift, mortgage, or financial encumbrance of the asset.",
+    q: "What is an NRI Special Power of Attorney for inherited property in India?",
+    a: "An NRI Special Power of Attorney (PoA) is a legally binding deed signed by a Non-Resident Indian under the Powers of Attorney Act, 1882. It authorizes a trusted representative in India to carry out specific, narrowly defined acts such as applying for revenue mutation, attending court probate hearings, or transferring society share certificates, while explicitly prohibiting any sale, gift, mortgage, or financial encumbrance of the property.",
   },
   {
-    q: "Can a Special Power of Attorney be misused by relatives to sell my asset?",
+    q: "Can a Special Power of Attorney be misused by relatives to sell my property?",
     a: "No, provided you use an 'Anti-Misuse' Restricted Special PoA. Under the landmark Supreme Court ruling in Church of Christ Charitable Trust v. P. Ponniamman, powers of attorney must be strictly construed. Our format incorporates an express negative covenant that explicitly strips the agent of any power to execute conveyance deeds, sign sale agreements, or receive buyer payments, making any attempted unauthorized sale void ab initio.",
   },
   {
     q: "Should an NRI choose Indian Embassy Witness Signing or the Hague Apostille route?",
-    a: "If you reside in a Hague Apostille Convention member country (such as the USA, UK, Canada, Australia, or Germany), getting the PoA notarized locally and apostilled by the designated state office is legally sufficient and accepted across Indian land revenue offices. If you reside in a non-apostille country (such as the UAE, Saudi Arabia, or Singapore), you must get the PoA attested by the Consular Officer at the Indian Embassy or Consulate.",
+    a: "If you reside in a Hague Apostille Convention member country (such as the USA, UK, Canada, Australia, or Germany), getting the PoA notarized locally and apostilled by the designated state office is legally enough and accepted across Indian land revenue offices. If you reside in a non-apostille country (such as the UAE, Saudi Arabia, or Singapore), you must get the PoA attested by the Consular Officer at the Indian Embassy or Consulate.",
   },
   {
     q: "What is the 90-day adjudication rule under Section 18 of the Indian Stamp Act?",
     a: "Under Section 18 of the Indian Stamp Act, 1899, any legal instrument signed outside India must be stamped and adjudicated before the Collector of Stamps or District Registrar within three months (90 days) of its first receipt in India. Missing this 90-day deadline attracts heavy legal penalties ranging from two to ten times the deficit stamp duty.",
   },
   {
-    q: "Does an NRI Special Power of Attorney for name change require filing?",
-    a: "Under Section 17 and 18 of the Filing Act, 1908, a Special PoA that is confined strictly to revenue name change, court appearance, and utility transfer does not compulsorily require filing in all states because it creates no proprietary title. However, the PoA MUST be duly stamped and adjudicated under Section 18 of the Stamp Act. If the PoA authorizes signing of a filed conveyance or sale deed, filing before the SRO under Sections 32 and 33 is needed.",
+    q: "Does an NRI Special Power of Attorney for mutation require registration?",
+    a: "Under Section 17 and 18 of the Registration Act, 1908, a Special PoA that is confined strictly to revenue mutation, court appearance, and utility transfer does not compulsorily require registration in all states because it creates no proprietary title. However, the PoA MUST be duly stamped and adjudicated under Section 18 of the Stamp Act. If the PoA authorizes signing of a registered conveyance or sale deed, registration before the SRO under Sections 32 and 33 is mandatory.",
   },
   {
-    q: "Can my attorney sign probate or letters of care petitions for me?",
-    a: "Yes. Under Sections 228 and 241 of the Indian Succession Act, 1925, an authorized attorney can apply for Letters of Care with the Will annexed or represent the NRI legal heir in ongoing probate proceedings before the District Judge or High Court.",
+    q: "Can my attorney sign probate or letters of administration petitions for me?",
+    a: "Yes. Under Sections 228 and 241 of the Indian Succession Act, 1925, an authorized attorney can apply for Letters of Administration with the Will annexed or represent the NRI legal heir in ongoing probate proceedings before the District Judge or High Court.",
   },
   {
     q: "How can an NRI revoke a Special Power of Attorney from abroad?",
     a: "Under Section 201 of the Indian Contract Act, 1872, the principal can revoke a PoA at any time by signing a formal Deed of Revocation. To make it effective, the NRI must serve written notice of revocation upon the attorney, deliver copies to the Tehsildar, SRO, and housing society, and publish a public notice in a local daily newspaper.",
   },
   {
-    q: "Can the attorney receive inherited asset sale proceeds in their own bank account?",
-    a: "Strictly no. To comply with Foreign Exchange Management Act (FEMA) regulations and prevent financial fraud, any sale deed signed through an attorney must mandate that all sale consideration cheques, RTGS, or wire transfers be drawn directly and exclusively in favor of the NRI principal's Indian NRO or NRE bank account.",
+    q: "Can the attorney receive inherited property sale proceeds in their own bank account?",
+    a: "Strictly no. To comply with Foreign Exchange Management Act (FEMA) regulations and prevent financial fraud, any sale deed signed through an attorney must mandate that all sale consideration cheques, RTGS, or wire transfers be drawn directly and only in favor of the NRI principal's Indian NRO or NRE bank account.",
   },
 ];
 
@@ -355,14 +355,14 @@ ${expText}`;
 
           {/* Strict H1 Tag (Length 30-65 chars, 0 em-dashes) */}
           <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-extrabold tracking-tight leading-tight text-white mb-6">
-            NRI Special Power of Attorney Format for Inherited Asset
+            NRI Special Power of Attorney Format for Inherited Property
           </h1>
 
           {/* Subtitle Paragraph */}
           <p className="text-sm sm:text-base md:text-lg text-white/90 leading-relaxed max-w-3xl mx-auto mb-8">
             Download the legally vetted <strong>Anti-Misuse Special PoA format</strong> designed mainly
-            for Non-Resident Indians. Authorize trusted agents in India for revenue name change, court
-            probate, and housing society transfer with an express negative covenant strictly prohibiting
+            for Non-Resident Indians. Authorize trusted representatives in India for revenue mutation, court
+            probate, and housing society transmission with an express negative covenant strictly prohibiting
             unauthorized sale or encumbrance.
           </p>
 
@@ -381,7 +381,7 @@ ${expText}`;
               className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-full bg-white text-[#172228] hover:bg-slate-100 font-extrabold text-sm sm:text-base transition-transform hover:-translate-y-0.5 shadow-md"
             >
               <Users className="w-4 h-4 text-[#C65378]" />
-              <span>NRI Asset Legal Services</span>
+              <span>NRI Property Legal Services</span>
             </Link>
           </div>
         </div>
@@ -462,7 +462,7 @@ ${expText}`;
                 <span>Governing Statutes</span>
               </div>
               <p className="leading-relaxed text-[11px]">
-                Governed under Powers of Attorney Act 1882, Filing Act 1908 (Sections 32 &amp; 33),
+                Governed under Powers of Attorney Act 1882, Registration Act 1908 (Sections 32 &amp; 33),
                 Indian Stamp Act 1899 (Section 18 adjudication), and Supreme Court precedents Suraj Lamp
                 and Church of Christ.
               </p>
@@ -503,8 +503,8 @@ ${expText}`;
                   <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
                   <span>
                     <strong>Anti-Misuse Protection:</strong> Generic PoAs grant broad powers that unscrupulous
-                    relatives misuse to sell or mortgage inherited asset. Our restricted format limits
-                    office strictly to name change, court probate, and society transfer.
+                    relatives misuse to sell or mortgage inherited property. Our restricted format limits
+                    office strictly to mutation, court probate, and society transfer.
                   </span>
                 </li>
                 <li className="flex items-start gap-2">
@@ -512,8 +512,8 @@ ${expText}`;
                   <span>
                     <strong>Embassy vs. Apostille:</strong> If you reside in Hague Apostille countries (USA, UK,
                     Canada, Australia, Germany), local notarization plus state Apostille is legally valid in
-                    India. In non-apostille areas (UAE, Singapore, Saudi Arabia), Indian Embassy
-                    witness signing is needed.
+                    India. In non-apostille jurisdictions (UAE, Singapore, Saudi Arabia), Indian Embassy
+                    witness signing is mandatory.
                   </span>
                 </li>
                 <li className="flex items-start gap-2">
@@ -554,7 +554,7 @@ ${expText}`;
                     <span>VERIFIED STATUTORY TEMPLATE • WAVE 2 CORE ASSET</span>
                   </div>
                   <div className="text-xs text-white/80">
-                    Compliant with Powers of Attorney Act 1882, Filing Act 1908 &amp; Indian Stamp Act 1899.
+                    Compliant with Powers of Attorney Act 1882, Registration Act 1908 &amp; Indian Stamp Act 1899.
                   </div>
                 </div>
                 <a
@@ -579,8 +579,8 @@ ${expText}`;
               <div className="space-y-3 text-slate-700 leading-relaxed text-sm md:text-base">
                 <p>
                   When Non-Resident Indians (NRIs), Overseas Citizens of India (OCIs), or Persons of Indian Origin
-                  (PIOs) inherit land asset in India following the death of their parents or ancestors,
-                  they face a complex transfer gauntlet. Between local Tehsildar name change hearings, City
+                  (PIOs) inherit immovable property in India following the death of their parents or ancestors,
+                  they face a complex transmission gauntlet. Between local Tehsildar mutation hearings, City
                   Khata extraction, Housing Society share transfer meetings, and District or High Court probate
                   proceedings, physical presence in India is routinely required for 6 to 18 months.
                 </p>
@@ -593,7 +593,7 @@ ${expText}`;
                 </p>
                 <p>
                   However, international execution introduces rigid jurisdictional hurdles under the{" "}
-                  <strong>Filing Act, 1908 (Sections 32 &amp; 33)</strong> and the{" "}
+                  <strong>Registration Act, 1908 (Sections 32 &amp; 33)</strong> and the{" "}
                   <strong>Indian Stamp Act, 1899 (Section 18)</strong>. For a power of attorney signed abroad
                   to be legally admissible before an Indian Sub-Registrar, revenue officer, or civil judge, it
                   must strictly satisfy cross-border consular check or Hague Apostille certification,
@@ -609,7 +609,7 @@ ${expText}`;
                 <span>RISK PREVENTION &amp; LITIGATION DEFENSE</span>
               </div>
               <h3 className="text-xl sm:text-2xl md:text-3xl font-extrabold text-slate-900 tracking-tight">
-                2. Anti-Misuse Special PoA: Restricting Office on Assets
+                2. Anti-Misuse Special PoA: Restricting Authority on Assets
               </h3>
               <div className="space-y-4 text-slate-700 leading-relaxed text-sm md:text-base">
                 <p>
@@ -625,14 +625,14 @@ ${expText}`;
                     <span>The Danger of Overly Broad General Power of Attorney:</span>
                   </div>
                   <p>
-                    Every year, hundreds of NRIs find their family apartments, farm holdings, and family
+                    Every year, hundreds of NRIs find their ancestral apartments, farm holdings, and family
                     bungalows mortgaged or sold behind their backs by distant cousins, uncles, or domestic brokers
-                    who misused broad GPA clauses. Once a filed conveyance deed is signed before an SRO,
-                    cancelling it requires multi-year title court fights before civil courts.
+                    who misused broad GPA clauses. Once a registered conveyance deed is signed before an SRO,
+                    cancelling it requires multi-year title court cases before civil courts.
                   </p>
                 </div>
                 <p>
-                  To eliminate this catastrophic risk, our format utilizes an <strong>&ldquo;Anti-Misuse&rdquo;
+                  To end this catastrophic risk, our format utilizes an <strong>&ldquo;Anti-Misuse&rdquo;
                   Restricted Special Power of Attorney</strong>. This instrument is drafted in strict adherence
                   to the Supreme Court of India&rsquo;s doctrine in{" "}
                   <strong><em>Church of Christ Charitable Trust v. P. Ponniamman Educational Trust (2012) 8 SCC 706</em></strong>,
@@ -660,8 +660,8 @@ ${expText}`;
                 3. Free Tool: Custom Special PoA Clause Builder
               </h3>
               <p className="text-slate-700 leading-relaxed text-sm md:text-base">
-                Configure your specific overseas area, target Indian state, and representation needs
-                below to instantly generate a legally customized Special PoA clause pack.
+                Configure your specific overseas jurisdiction, target Indian state, and representation needs
+                below to instantly generate a legally custom Special PoA clause pack.
               </p>
 
               {/* Tool Configurator Panel */}
@@ -707,7 +707,7 @@ ${expText}`;
                       onChange={(e) => setAuthRoute(e.target.value)}
                       className="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 bg-slate-50/70 text-slate-900 font-semibold text-xs sm:text-sm focus:ring-2 focus:ring-[#C65378] focus:bg-white outline-hidden"
                     >
-                      <option value="apostille">Hague Apostille Paper (Apostille Convention)</option>
+                      <option value="apostille">Hague Apostille Certificate (Apostille Convention)</option>
                       <option value="embassy">Indian Embassy / Consulate Witness Signing</option>
                     </select>
                   </div>
@@ -716,7 +716,7 @@ ${expText}`;
                   <div className="space-y-1.5">
                     <label className="text-xs font-bold text-slate-800 uppercase tracking-wider flex items-center gap-1.5">
                       <MapPin className="w-3.5 h-3.5 text-[#C65378]" />
-                      <span>Asset Location (State)</span>
+                      <span>Property Location (State)</span>
                     </label>
                     <select
                       value={propertyState}
@@ -745,8 +745,8 @@ ${expText}`;
                       onChange={(e) => setScopeOption(e.target.value)}
                       className="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 bg-slate-50/70 text-slate-900 font-semibold text-xs sm:text-sm focus:ring-2 focus:ring-[#C65378] focus:bg-white outline-hidden"
                     >
-                      <option value="mutation_probate_only">Revenue Name Change &amp; Court Probate ONLY (Non-Sale)</option>
-                      <option value="society_khata_only">Housing Society Transfer &amp; City Khata ONLY</option>
+                      <option value="mutation_probate_only">Revenue Mutation &amp; Court Probate ONLY (Non-Sale)</option>
+                      <option value="society_khata_only">Housing Society Transmission &amp; City Khata ONLY</option>
                       <option value="sale_with_direct_nro">Sale Signing (Strict Direct NRO Wire Routing)</option>
                     </select>
                   </div>
@@ -781,7 +781,7 @@ ${expText}`;
                       onChange={(e) => setValidityPeriod(e.target.value)}
                       className="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 bg-slate-50/70 text-slate-900 font-semibold text-xs sm:text-sm focus:ring-2 focus:ring-[#C65378] focus:bg-white outline-hidden"
                     >
-                      <option value="completion">Expires Automatically upon Completion of Name Change</option>
+                      <option value="completion">Expires By default upon Completion of Mutation</option>
                       <option value="12months">Fixed 12 Months Expiry Window</option>
                     </select>
                   </div>
@@ -820,7 +820,7 @@ ${expText}`;
               </h3>
               <p className="text-slate-700 leading-relaxed text-sm md:text-base">
                 This is the complete, legal <strong>Anti-Misuse Special Power of Attorney format</strong>.
-                It restricts the attorney solely to revenue name change, city tax Khata, housing society share
+                It restricts the attorney solely to revenue mutation, city tax Khata, housing society share
                 transfer, and court probate proceedings, while barring any sale, mortgage, or financial encumbrance.
               </p>
 
@@ -878,8 +878,8 @@ ${expText}`;
                   <strong>Special Power of Attorney for Sale</strong>.
                 </p>
                 <p>
-                  To eliminate the risk of the attorney pocketing token cash or depositing sale proceeds into
-                  personal accounts, this specialized format incorporates an <strong>Anti-Cash &amp; Needed
+                  To end the risk of the attorney pocketing token cash or depositing sale proceeds into
+                  personal accounts, this expert format incorporates an <strong>Anti-Cash &amp; Mandatory
                   Direct NRO Bank Wire Covenant</strong>. Under this clause, any sale deed where consideration is
                   not drawn directly in favor of the NRI principal&rsquo;s Indian bank account is automatically voidable.
                 </p>
@@ -934,7 +934,7 @@ ${expText}`;
               </h3>
               <p className="text-slate-700 leading-relaxed text-sm md:text-base">
                 Understanding the critical legal distinctions between different powers of attorney prevents
-                costly court fights and unauthorized asset alienation.
+                costly court fights and unauthorized property alienation.
               </p>
 
               {/* Comparison Table */}
@@ -951,8 +951,8 @@ ${expText}`;
                   <tbody className="divide-y divide-slate-100">
                     <tr className="hover:bg-slate-50/80">
                       <td className="py-3 px-4 font-semibold text-slate-900">Conferred Scope</td>
-                      <td className="py-3 px-4 font-medium text-[#C65378]">Specific acts ONLY (Name Change/Probate/CHS)</td>
-                      <td className="py-3 px-4 text-slate-600">Broad, universal office on all assets</td>
+                      <td className="py-3 px-4 font-medium text-[#C65378]">Specific acts ONLY (Mutation/Probate/CHS)</td>
+                      <td className="py-3 px-4 text-slate-600">Broad, universal office on all properties</td>
                       <td className="py-3 px-4 text-slate-600">Specific office to sign Conveyance Deed</td>
                     </tr>
                     <tr className="hover:bg-slate-50/80">
@@ -974,16 +974,16 @@ ${expText}`;
                       <td className="py-3 px-4 text-slate-600">Conveyance duty adjustment / SRO adjudication</td>
                     </tr>
                     <tr className="hover:bg-slate-50/80">
-                      <td className="py-3 px-4 font-semibold text-slate-900">SRO Filing Mandate</td>
-                      <td className="py-3 px-4 text-slate-600">Not needed in most states (Adjudication is)</td>
-                      <td className="py-3 px-4 text-slate-600">Needed in Maharashtra, UP, Punjab, Haryana</td>
-                      <td className="py-3 px-4 font-bold text-slate-900">Needed under Reg. Act ss. 32 &amp; 33</td>
+                      <td className="py-3 px-4 font-semibold text-slate-900">SRO Registration Mandate</td>
+                      <td className="py-3 px-4 text-slate-600">Not compulsory in most states (Adjudication is)</td>
+                      <td className="py-3 px-4 text-slate-600">Compulsory in Maharashtra, UP, Punjab, Haryana</td>
+                      <td className="py-3 px-4 font-bold text-slate-900">Compulsory under Reg. Act ss. 32 &amp; 33</td>
                     </tr>
                     <tr className="hover:bg-slate-50/80">
                       <td className="py-3 px-4 font-semibold text-slate-900">Ease of Revocation</td>
                       <td className="py-3 px-4 text-slate-600">Revocable at any time by written notice</td>
                       <td className="py-3 px-4 text-slate-600">Difficult if coupled with consideration / interest</td>
-                      <td className="py-3 px-4 text-slate-600">Revocable before filing of Sale Deed</td>
+                      <td className="py-3 px-4 text-slate-600">Revocable before registration of Sale Deed</td>
                     </tr>
                   </tbody>
                 </table>
@@ -994,7 +994,7 @@ ${expText}`;
             <section id="embassy-vs-apostille-sop" className="scroll-target scroll-mt-28 space-y-4">
               <div className="flex items-center gap-2 text-xs font-black uppercase tracking-wider text-[#C65378]">
                 <Globe className="w-4 h-4" />
-                <span>OVERSEAS EXECUTION PROTOCOL</span>
+                <span>OVERSEAS EXECUTION STEPS</span>
               </div>
               <h3 className="text-xl sm:text-2xl md:text-3xl font-extrabold text-slate-900 tracking-tight">
                 7. Embassy Witness Signing vs Hague Apostille: Complete SOP
@@ -1002,7 +1002,7 @@ ${expText}`;
               <div className="space-y-4 text-slate-700 leading-relaxed text-sm md:text-base">
                 <p>
                   To make a Power of Attorney signed abroad admissible in India, an NRI must follow one of two
-                  legal check routes depending on the country of overseas residence:
+                  legal check routes depending on the country of overseas home:
                 </p>
 
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
@@ -1028,7 +1028,7 @@ ${expText}`;
                       <li>
                         <strong>Step 3:</strong> Submit the notarized PoA to the designated state office
                         (e.g., Secretary of State in the US, Foreign Commonwealth &amp; Development Office - FCDO in the UK)
-                        for an <strong>Apostille Paper</strong> under the Hague Convention 1961.
+                        for an <strong>Apostille Certificate</strong> under the Hague Convention 1961.
                       </li>
                       <li>
                         <strong>Step 4:</strong> Because India is a contracting member to the Apostille Convention
@@ -1055,7 +1055,7 @@ ${expText}`;
                       </li>
                       <li>
                         <strong>Step 2:</strong> Carry two sets of the PoA with photos affixed, original Indian / foreign
-                        passport, overseas residence visa, and address proof.
+                        passport, overseas home visa, and address proof.
                       </li>
                       <li>
                         <strong>Step 3:</strong> Sign the PoA in person before the Consular Officer under the{" "}
@@ -1083,7 +1083,7 @@ ${expText}`;
               <div className="space-y-4 text-slate-700 leading-relaxed text-sm md:text-base">
                 <p>
                   Signing and consular witness signing abroad is only half the battle. Once the physical paper
-                  arrives in India, <strong>Section 18 of the Indian Stamp Act, 1899</strong> imposes a needed
+                  arrives in India, <strong>Section 18 of the Indian Stamp Act, 1899</strong> imposes a mandatory
                   legal timeline:
                 </p>
                 <div className="rounded-2xl bg-rose-50/70 border-l-4 border-l-[#C65378] border border-rose-200/80 p-5 space-y-2 text-xs sm:text-sm text-rose-950">
@@ -1109,17 +1109,17 @@ ${expText}`;
                     </li>
                     <li>
                       <strong>Submit to the Collector of Stamps / District Registrar:</strong> The appointed attorney
-                      in India must submit the original attested PoA along with an adjudication form form to the
-                      office of the Sub-Divisional Magistrate (SDM) / Collector of Stamps having territorial area
-                      over the asset.
+                      in India must submit the original attested PoA along with an adjudication application form to the
+                      office of the Sub-Divisional Magistrate (SDM) / Collector of Stamps having territorial jurisdiction
+                      over the property.
                     </li>
                     <li>
                       <strong>Payment of State Stamp Duty:</strong> Pay the prescribed state stamp duty (e.g., ₹100 in
                       Delhi, ₹500 in Maharashtra, ₹100 in Punjab for blood relatives).
                     </li>
                     <li>
-                      <strong>Official Paper of Adjudication (Section 32):</strong> The Collector endorses an
-                      official seal and signs a paper certifying that proper stamp duty has been collected. The
+                      <strong>Official Certificate of Adjudication (Section 32):</strong> The Collector endorses an
+                      official seal and signs a certificate certifying that proper stamp duty has been collected. The
                       PoA is now 100% enforceable before every court and land registry in India.
                     </li>
                   </ol>
@@ -1140,36 +1140,35 @@ ${expText}`;
                 <span>INHERITANCE TRANSMISSION WORKFLOW</span>
               </div>
               <h3 className="text-xl sm:text-2xl md:text-3xl font-extrabold text-slate-900 tracking-tight">
-                9. Name Change &amp; Court Probate Steps for Non-Residents
+                9. Mutation &amp; Court Probate Processes for Non-Residents
               </h3>
               <div className="space-y-3 text-slate-700 leading-relaxed text-sm md:text-base">
                 <p>
                   Once the Special PoA is stamped and adjudicated, your attorney can represent you across three
-                  key transfer stages:
+                  key transmission stages:
                 </p>
                 <div className="space-y-3 text-xs sm:text-sm text-slate-700">
                   <div className="p-4 rounded-xl border border-slate-200 bg-white">
-                    <strong className="text-slate-900 text-sm">Stage 1: Revenue Land Name Change (Khata / Patta / 7/12 Extract):</strong>
+                    <strong className="text-slate-900 text-sm">Stage 1: Revenue Land Mutation (Khata / Patta / 7/12 Extract):</strong>
                     <p className="mt-1 text-slate-600">
                       The attorney presents the certified PoA before the local Tehsildar or City Commissioner along
-                      with the filed death paper and legal heir sworn note (Pedigree Tree / Vamshavali). The
+                      with the registered death certificate and legal heir affidavit (Pedigree Tree / Vamshavali). The
                       Tehsildar issues public notice inviting objections (typically 30 days) and then sanctions
-                      the name change order substituting the NRI heir&rsquo;s name on government land records.
+                      the mutation order substituting the NRI heir&rsquo;s name on government land records.
                     </p>
                   </div>
                   <div className="p-4 rounded-xl border border-slate-200 bg-white">
                     <strong className="text-slate-900 text-sm">Stage 2: Co-operative Housing Society (CHS) &amp; DDA Transfer:</strong>
                     <p className="mt-1 text-slate-600">
-                      For apartments in cities like Mumbai, Delhi, and Bengaluru, the attorney submits transfer
+                      For apartments in cities like Mumbai, Delhi, and Bengaluru, the attorney submits transmission
                       Form 14 / Appendix 15 along with indemnity bonds to the Society Secretary. The society committee
-                      endorses the original share paper in the NRI&rsquo;s name and issues a fresh membership letter.
+                      endorses the original share certificate in the NRI&rsquo;s name and issues a fresh membership letter.
                     </p>
                   </div>
                   <div className="p-4 rounded-xl border border-slate-200 bg-white">
-                    <strong className="text-slate-900 text-sm">Stage 3: Court Probate or Letters of Care:</strong>
+                    <strong className="text-slate-900 text-sm">Stage 3: Court Probate or Letters of Administration:</strong>
                     <p className="mt-1 text-slate-600">
-                      Under Sections 228 and 241 of the Indian Succession Act, 1925, if the deceased left a Will covering
-                      assets in presidency towns (Mumbai, Kolkata, Chennai) or if required by local banks, the attorney
+                      Under Sections 228 and 241 of the Indian Succession Act, 1925, if the deceased left a Will and a bank or buyer asks for probate, the attorney
                       can sign court check pleadings and engage lawyers to secure the final Probate grant.
                     </p>
                   </div>
@@ -1201,12 +1200,12 @@ ${expText}`;
                   </h3>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
                     <strong>Fight:</strong> Rajesh lived in San Jose and lost his father in Delhi. DDA and MCD
-                    demanded personal appearance for biometric check and name change hearings.
+                    demanded personal appearance for biometric check and mutation hearings.
                     <br />
                     <strong>Solution:</strong> Rajesh signed our Restricted Special PoA in California, had it
                     apostilled by the California Secretary of State, and couriered it to his sister in Delhi. She got
                     it adjudicated under Section 18 at SDM Mehrauli within 28 days and completed the DDA conveyance
-                    and name change without Rajesh taking a single day off from work.
+                    and mutation without Rajesh taking a single day off from work.
                   </p>
                 </div>
 
@@ -1223,10 +1222,10 @@ ${expText}`;
                   </h3>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
                     <strong>Fight:</strong> Jaspreet in Southall inherited 12 acres of farm land in
-                    Jalandhar. A local uncle requested a &ldquo;Standard GPA&rdquo; to handle the Tehsildar name change.
+                    Jalandhar. A local uncle requested a &ldquo;Standard GPA&rdquo; to handle the Tehsildar mutation.
                     <br />
                     <strong>Solution:</strong> Suspecting potential unauthorized sale or mortgage, Jaspreet used our
-                    Anti-Misuse Special PoA format, which strictly permitted Tehsildar Jamabandi name change while
+                    Anti-Misuse Special PoA format, which strictly permitted Tehsildar Jamabandi mutation while
                     explicitly barring any sale or lien. When the uncle attempted to mortgage the land to a local
                     credit cooperative, the bank&rsquo;s legal counsel rejected the transaction right away due to the
                     express negative covenant.
@@ -1245,12 +1244,12 @@ ${expText}`;
                     NRI Executive Probating Father&rsquo;s Will for Bandra Flat
                   </h3>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                    <strong>Fight:</strong> Sunita in Dubai needed to probate her deceased father&rsquo;s filed
+                    <strong>Fight:</strong> Sunita in Dubai needed to probate her deceased father&rsquo;s registered
                     Will before the Bombay High Court to transfer a Bandra West society flat.
                     <br />
                     <strong>Solution:</strong> Sunita attested the Special PoA at the Consulate General of India, Dubai.
                     Her attorney in Mumbai completed adjudication at the Old Customs House Stamp Office and represented
-                    her in the Will petition under Section 228 ISA, securing the final Probate grant.
+                    her in the testamentary petition under Section 228 ISA, securing the final Probate grant.
                   </p>
                 </div>
               </div>
@@ -1263,7 +1262,7 @@ ${expText}`;
                 <span>STEP-BY-STEP VERIFICATION</span>
               </div>
               <h3 className="text-xl sm:text-2xl md:text-3xl font-extrabold text-slate-900 tracking-tight">
-                11. Needed Paper Checklist for Embassy &amp; Collector
+                11. Mandatory Paper Checklist for Embassy &amp; Collector
               </h3>
               <p className="text-slate-700 leading-relaxed text-sm md:text-base">
                 Ensure you carry and courier every paper in this checklist to prevent delays or rejection
@@ -1298,7 +1297,7 @@ ${expText}`;
                 <span>TAX OPTIMIZATION &amp; BUDGET 2024 COMPLIANCE</span>
               </div>
               <h3 className="text-xl sm:text-2xl md:text-3xl font-extrabold text-slate-900 tracking-tight">
-                12. Calculate Capital Gains Tax on Future Asset Sale
+                12. Calculate Capital Gains Tax on Future Property Sale
               </h3>
 
               <div className="rounded-3xl border border-rose-200/90 bg-gradient-to-br from-rose-50/80 via-white to-amber-50/80 p-6 sm:p-8 space-y-4 shadow-sm">
@@ -1307,10 +1306,10 @@ ${expText}`;
                     <span>FINANCE (NO. 2) ACT, 2024 • SECTIONS 49(1) &amp; 195 TDS</span>
                   </div>
                   <h3 className="text-lg sm:text-xl font-extrabold text-slate-900">
-                    Planning to Sell the Inherited Asset After Name Change?
+                    Planning to Sell the Inherited Property After Mutation?
                   </h3>
                   <p className="text-slate-700 text-xs sm:text-sm leading-relaxed">
-                    Under Indian tax law, inheriting asset attracts zero tax under Section 47(iii). However,
+                    Under Indian tax law, inheriting property attracts zero tax under Section 47(iii). However,
                     when you sell it, the Income Tax Act calculates capital gains on the cost paid by your parents
                     under Section 49(1). Under Budget 2024, resident and NRI heirs can evaluate the 12.5% flat rate
                     versus 20% indexation grandfathering option to save lakhs in tax.
@@ -1323,7 +1322,7 @@ ${expText}`;
                     className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full bg-[#172228] hover:bg-slate-800 text-white font-bold text-xs sm:text-sm transition-transform hover:-translate-y-0.5 shadow-md"
                   >
                     <Calculator className="w-4 h-4 text-rose-300" />
-                    <span>Open Inherited Asset Capital Gains Tool</span>
+                    <span>Open Inherited Property Capital Gains Tool</span>
                     <ArrowRight className="w-4 h-4" />
                   </Link>
                   <Link
@@ -1331,7 +1330,7 @@ ${expText}`;
                     className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full bg-white hover:bg-slate-100 text-[#172228] border border-slate-300 font-bold text-xs sm:text-sm transition-transform hover:-translate-y-0.5 shadow-xs"
                   >
                     <Globe className="w-4 h-4 text-[#5F7E75]" />
-                    <span>NRI 15CA/15CB Sending Cash Home Legal Service</span>
+                    <span>NRI 15CA/15CB Repatriation Legal Service</span>
                   </Link>
                 </div>
               </div>
@@ -1354,7 +1353,7 @@ ${expText}`;
                   </div>
                   <div>
                     <h3 className="text-lg sm:text-xl font-bold text-slate-900">
-                      AMA Legal Solutions • Estate &amp; Cross-Border Real Estate Practice
+                      AMA Legal Solutions • Succession &amp; Cross-Border Real Estate Practice
                     </h3>
                     <p className="text-xs sm:text-sm text-slate-500">
                       Lawyers &amp; Legal Consultants • Bar Council of Delhi &amp; Supreme Court Bar Association
@@ -1364,8 +1363,8 @@ ${expText}`;
 
                 <p className="text-slate-700 text-xs sm:text-sm leading-relaxed">
                   WillDrafting.in is an online technology portal backed by <strong>AMA Legal Solutions</strong>, a
-                  reputable Indian law firm specializing in cross-border estate estate, NRI asset title
-                  transfer, and Will fight resolution. Every format, checklist, and legal recital
+                  reputable Indian law firm specializing in cross-border estate succession, NRI property title
+                  transmission, and Will fight resolution. Every format, checklist, and legal recital
                   provided on this platform is curated and regularly audited by senior practicing lawyers.
                 </p>
 
@@ -1385,7 +1384,7 @@ ${expText}`;
                       <span>Fiduciary Privilege</span>
                     </div>
                     <p className="text-slate-500 text-[11px]">
-                      Full attorney-client privilege covering your title deeds and family estate assets.
+                      Full attorney-client privilege covering your title deeds and family inheritance assets.
                     </p>
                   </div>
                   <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1">
@@ -1394,7 +1393,7 @@ ${expText}`;
                       <span>Pan-India Coverage</span>
                     </div>
                     <p className="text-slate-500 text-[11px]">
-                      Revenue name change and High Court probate representation across all 28 states and 8 UTs.
+                      Revenue mutation and High Court probate representation across all 28 states and 8 UTs.
                     </p>
                   </div>
                 </div>
@@ -1405,14 +1404,14 @@ ${expText}`;
             <section id="frequently-asked-questions" className="scroll-target scroll-mt-28 space-y-4">
               <div className="flex items-center gap-2 text-xs font-black uppercase tracking-wider text-[#C65378]">
                 <HelpCircle className="w-4 h-4" />
-                <span>FREQUENTLY ASKED QUESTIONS</span>
+                <span>OFTEN ASKED QUESTIONS</span>
               </div>
               <h3 className="text-xl sm:text-2xl md:text-3xl font-extrabold text-slate-900 tracking-tight">
                 14. Frequently Asked Questions: NRI Power of Attorney
               </h3>
               <p className="text-slate-700 leading-relaxed text-sm md:text-base">
                 Clear legal answers to the most common queries raised by Non-Resident Indians managing inherited
-                asset transfer from abroad.
+                property transmission from abroad.
               </p>
 
               <div className="space-y-3">
@@ -1461,14 +1460,14 @@ ${expText}`;
                     <strong className="text-slate-900">Key Acts &amp; Enactments:</strong>
                     <ul className="mt-1.5 space-y-1 text-slate-600 text-xs list-disc pl-4">
                       <li>Powers of Attorney Act, 1882 (Act No. 7 of 1882)</li>
-                      <li>Filing Act, 1908 (Sections 17, 18, 32 &amp; 33)</li>
+                      <li>Registration Act, 1908 (Sections 17, 18, 32 &amp; 33)</li>
                       <li>Indian Stamp Act, 1899 (Sections 18, 31 &amp; 32)</li>
                       <li>Indian Succession Act, 1925 (Sections 228 &amp; 241)</li>
                       <li>Diplomatic &amp; Consular Officers (Oaths and Fees) Act, 1948</li>
                     </ul>
                   </div>
                   <div className="p-3 rounded-xl bg-slate-50 border border-slate-100">
-                    <strong className="text-slate-900">Landmark Judicial Offices:</strong>
+                    <strong className="text-slate-900">Landmark Judicial Authorities:</strong>
                     <ul className="mt-1.5 space-y-1 text-slate-600 text-xs list-disc pl-4">
                       <li><em>Suraj Lamp &amp; Industries v. State of Haryana</em> (2012) 1 SCC 656</li>
                       <li><em>Church of Christ Trust v. P. Ponniamman</em> (2012) 8 SCC 706</li>
@@ -1494,11 +1493,11 @@ ${expText}`;
                   <span>TAILORED RESOLUTIONS FOR OVERSEAS SUCCESSION</span>
                 </div>
                 <h3 className="text-xl sm:text-2xl md:text-3xl font-extrabold text-white">
-                  Protect Your Indian Property Estate with Lawyer-Drafted Precision
+                  Protect Your Indian Property Inheritance with Lawyer-Drafted Precision
                 </h3>
                 <p className="text-white/80 text-xs sm:text-sm leading-relaxed">
-                  Draft a fight-proof Indian Will today to ensure seamless future asset transfer, or book a
-                  confidential talk with our senior NRI asset lawyers for end-to-end name change and
+                  Draft a dispute-proof Indian Will today to ensure smooth future asset transmission, or book a
+                  confidential talk with our senior NRI property lawyers for end-to-end mutation and
                   consular legal help.
                 </p>
               </div>
@@ -1509,14 +1508,14 @@ ${expText}`;
                   className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-full bg-[#C65378] hover:bg-[#a33b5c] text-white font-extrabold text-sm transition-transform hover:-translate-y-0.5 shadow-md"
                 >
                   <Sparkles className="w-4 h-4" />
-                  <span>Draft Fight-Proof Will</span>
+                  <span>Draft Dispute-Proof Will</span>
                 </button>
                 <Link
                   href="/services/nri-will-india"
                   className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-full bg-white text-[#172228] hover:bg-slate-100 font-extrabold text-sm transition-transform hover:-translate-y-0.5 shadow-md"
                 >
                   <Users className="w-4 h-4 text-[#C65378]" />
-                  <span>Consult NRI Asset Lawyer</span>
+                  <span>Consult NRI Property Lawyer</span>
                 </Link>
               </div>
             </div>
@@ -1556,7 +1555,7 @@ ${expText}`;
                   <span>NRI PROPERTY LEGAL DESK</span>
                 </span>
                 <h3 className="text-base font-extrabold text-slate-900 leading-snug">
-                  Need Help with Name Change, Probate or Sale in India?
+                  Need Help with Mutation, Probate or Sale in India?
                 </h3>
                 <p className="text-xs text-slate-600 leading-relaxed">
                   Our senior lawyers handle complete consular PoA drafting, international courier guidance,
@@ -1646,7 +1645,7 @@ ${expText}`;
                   className="block p-2.5 rounded-xl hover:bg-slate-50 transition-colors border border-slate-100 group"
                 >
                   <div className="font-bold text-slate-900 group-hover:text-[#C65378] flex items-center justify-between">
-                    <span>Legal Heir Sworn Note &amp; Pedigree</span>
+                    <span>Legal Heir Affidavit &amp; Pedigree</span>
                     <ArrowRight className="w-3 h-3 text-slate-400 group-hover:text-[#C65378]" />
                   </div>
                   <div className="text-[11px] text-slate-500 mt-0.5">
@@ -1658,7 +1657,7 @@ ${expText}`;
                   className="block p-2.5 rounded-xl hover:bg-slate-50 transition-colors border border-slate-100 group"
                 >
                   <div className="font-bold text-slate-900 group-hover:text-[#C65378] flex items-center justify-between">
-                    <span>SRO Will Filing</span>
+                    <span>SRO Will Registration</span>
                     <ArrowRight className="w-3 h-3 text-slate-400 group-hover:text-[#C65378]" />
                   </div>
                   <div className="text-[11px] text-slate-500 mt-0.5">
@@ -1675,7 +1674,7 @@ ${expText}`;
                 <span>Legal Trust Standard</span>
               </div>
               <p className="leading-relaxed">
-                Zero spam, zero cold calling. All inquiries are reviewed exclusively by qualified Indian legal
+                Zero spam, zero cold calling. All inquiries are reviewed only by qualified Indian legal
                 lawyers compliant with Bar Council rules.
               </p>
             </div>

@@ -77,11 +77,11 @@ export const metadata: Metadata = {
 const TELANGANA_FAQS = [
   {
     q: "Is Will registration required by law in Telangana?",
-    a: "No. Under Section 18(e) of the Registration Act, 1908, filing a Will at the SRO is optional across Telangana. A Will signed on plain white paper before two witnesses is valid. Still, recording your Will at an IGRS Telangana SRO stores it in safe Book III state records, stopping fake claims and speeding up name updates with GHMC, city boards, and the Dharani portal.",
+    a: "No. Under Section 18(e) of the Registration Act, 1908, registering a Will at the SRO is optional across Telangana. A Will signed on plain white paper before two witnesses is valid. Still, recording your Will at an IGRS Telangana SRO stores it in safe Book III state records, stopping fake claims and speeding up name updates with GHMC, municipal bodies, and the Dharani portal.",
   },
   {
     q: "Is court probate needed for a Will in Telangana?",
-    a: "No. Under Section 213 and Section 57 of the Indian Succession Act, 1925, court probate is needed only in the old presidency cities of Mumbai, Kolkata, and Chennai. Telangana is a non-presidency state. The Telangana High Court at Hyderabad rules that court probate is not required for Hindu, Sikh, Jain, or Buddhist Wills to prove title or transfer land.",
+    a: "No. Probate is no longer mandatory anywhere in India. The Repealing and Amending Act, 2025 removed Section 213, the old rule for Mumbai, Kolkata, and Chennai. The Telangana High Court at Hyderabad rules that court probate is not required for Hindu, Sikh, Jain, or Buddhist Wills to prove title or transfer land.",
   },
   {
     q: "How does farm land transfer work on the Dharani portal in Telangana?",
@@ -93,7 +93,7 @@ const TELANGANA_FAQS = [
   },
   {
     q: "How does a registered Will help in GHMC house tax mutation?",
-    a: "GHMC and other city offices ask for clear proof of succession before changing the owner's name on the house tax record (PTIN). A registered Will gives solid title proof at single-window city portals, so your family does not need a slow civil court order.",
+    a: "GHMC and other city offices ask for clear proof of succession before changing the owner's name on the house tax record (PTIN). A registered Will gives solid title proof at single-window municipal portals, so your family does not need a slow civil court order.",
   },
   {
     q: "How do I book an IGRS Telangana online slot?",
@@ -142,7 +142,7 @@ export default function TelanganaLocationPage() {
         url: canonicalUrl,
         name: "Will Drafting in Telangana: Online Will & Asset Planning",
         description:
-          "Draft a legally valid Will in Telangana. Easy signing via IGRS Telangana, Dharani portal land transfer, and experienced lawyer review.",
+          "Draft a legally valid Will in Telangana. Easy registration via IGRS Telangana, Dharani portal land transfer, and experienced lawyer review.",
         isPartOf: {
           "@type": "WebSite",
           "@id": "https://www.willdrafting.in/#website",
@@ -189,7 +189,7 @@ export default function TelanganaLocationPage() {
         "@id": `${canonicalUrl}#legalservice`,
         name: "WillDrafting Telangana - Estate Planning & SRO Registration",
         description:
-          "Professional Will drafting, lawyer check, IGRS Telangana slot scheduling, Dharani portal land estate, and doorstep signing.",
+          "Expert Will drafting, lawyer check, IGRS Telangana slot booking, Dharani portal land succession, and doorstep signing.",
         url: canonicalUrl,
         image: imageUrl,
         email: "hello@willdrafting.in",
@@ -214,14 +214,14 @@ export default function TelanganaLocationPage() {
           { "@type": "City", name: "Sangareddy" },
           { "@type": "City", name: "Medchal" },
         ],
-        priceRange: "₹1,990 - ₹9,990",
+        priceRange: "₹2,490 - ₹9,990",
         hasOfferCatalog: {
           "@type": "OfferCatalog",
           name: "Telangana Will Drafting & Registration Services",
           itemListElement: [
             {
               "@type": "Offer",
-              price: "1990",
+              price: "2490",
               priceCurrency: "INR",
               itemOffered: {
                 "@type": "Service",
@@ -261,7 +261,7 @@ export default function TelanganaLocationPage() {
             "@type": "HowToStep",
             position: 1,
             name: "Compile Asset Inventory and Successors",
-            text: "List your Telangana assets including GHMC flats, HMDA plots, Dharani farm land records, bank accounts, and demat shares. Designate heirs and an executor.",
+            text: "List your Telangana assets including GHMC flats, HMDA plots, Dharani farm land records, bank accounts, and demat shares. Designate beneficiaries and an executor.",
           },
           {
             "@type": "HowToStep",
@@ -273,19 +273,19 @@ export default function TelanganaLocationPage() {
             "@type": "HowToStep",
             position: 3,
             name: "Execute Before Two Independent Witnesses",
-            text: "Print the paper on standard A4 paper and sign each page in the presence of two adult witnesses who hold no beneficial interest under the Will.",
+            text: "Print the document on standard A4 paper and sign each page in the presence of two adult witnesses who hold no beneficial interest under the Will.",
           },
           {
             "@type": "HowToStep",
             position: 4,
             name: "Book IGRS Telangana Portal Slot",
-            text: "Schedule your signing appointment on the IGRS Telangana portal for your relevant SRO office and remit the nominal signing fee via e-Challan.",
+            text: "Schedule your registration appointment on the IGRS Telangana portal for your relevant SRO office and remit the nominal registration fee via e-Challan.",
           },
           {
             "@type": "HowToStep",
             position: 5,
             name: "Complete Biometrics at SRO office",
-            text: "Visit the SRO office with both witnesses for identity check, digital photograph capture, and biometric thumbprinting to complete Book III signing.",
+            text: "Visit the SRO office with both witnesses for identity check, digital photo capture, and biometric thumbprinting to complete Book III registration.",
           },
         ],
       },

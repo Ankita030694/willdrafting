@@ -81,11 +81,11 @@ const MP_FAQS = [
   },
   {
     q: "Is court probate required for a Will in Madhya Pradesh under High Court rules?",
-    a: "No. Under Section 213 read with Section 57 of the Indian Succession Act, 1925, probate is mandatory only within the historical presidency towns of Mumbai, Kolkata, and Chennai. Madhya Pradesh is a non-presidency state. The Madhya Pradesh High Court (Principal Seat at Jabalpur and Benches at Indore and Gwalior) has repeatedly held that court probate is non-compulsory for Hindu, Sikh, Jain, and Buddhist Wills to establish succession.",
+    a: "No. Probate is no longer mandatory anywhere in India. The Repealing and Amending Act, 2025 removed Section 213, the old rule for Mumbai, Kolkata, and Chennai. The Madhya Pradesh High Court (Principal Seat at Jabalpur and Benches at Indore and Gwalior) has repeatedly held that court probate is non-compulsory for Hindu, Sikh, Jain, and Buddhist Wills to establish succession.",
   },
   {
     q: "What is the official government fee to register a Will in Madhya Pradesh?",
-    a: "Wills are completely exempt from ad-valorem stamp duty across Madhya Pradesh under the Indian Stamp Act as adapted for the state. At Madhya Pradesh Sub-Registrar offices, testators pay only a nominal statutory registration fee of approximately ₹200 to ₹500 via the MP Sampada 2.0 portal, plus minimal scanning and document handling fees. There are zero percentage-based property market charges.",
+    a: "Wills are fully exempt from ad-valorem stamp duty across Madhya Pradesh under the Indian Stamp Act as adapted for the state. At Madhya Pradesh Sub-Registrar offices, testators pay only a nominal statutory registration fee of about ₹200 to ₹500 via the MP Sampada 2.0 portal, plus minimal scanning and document handling fees. There are zero percentage-based property market charges.",
   },
   {
     q: "How are agricultural lands and farmhouses mutated on the MP Bhulekh portal via a Will?",
@@ -100,8 +100,8 @@ const MP_FAQS = [
     a: "Appointments are booked digitally through the MP Commercial Tax & Registration Department portal (sampada.mpigr.gov.in). The testator or advocate selects the district SRO, enters testator and witness KYC details, uploads the draft Will, pays the nominal registration fee via MP Treasury Cyber Challan, and schedules an appointment slot.",
   },
   {
-    q: "Can senior citizens in Madhya Pradesh register a Will from home under Section 31?",
-    a: "Yes. Under Section 31 of the Registration Act, 1908, senior citizens, bedridden individuals, or persons with mobility restrictions can request a home visit by the Sub-Registrar. A registered MBBS doctor certifies that the testator is mentally competent but physically unable to travel. The Sub-Registrar attends your residence with portable biometric equipment.",
+    q: "Can seniors in Madhya Pradesh register a Will from home under Section 31?",
+    a: "Yes. Under Section 31 of the Registration Act, 1908, seniors, bedridden people, or persons with mobility restrictions can request a home visit by the Sub-Registrar. A registered MBBS doctor certifies that the testator is mentally competent but physically unable to travel. The Sub-Registrar attends your home with portable biometric equipment.",
   },
   {
     q: "How does a Will handle ancestral property succession under Mitakshara law in MP?",
@@ -109,7 +109,7 @@ const MP_FAQS = [
   },
   {
     q: "Who can serve as valid attesting witnesses at Madhya Pradesh Sub-Registrar offices?",
-    a: "Any two adult individuals of sound mind holding valid Aadhaar cards or government photo IDs can act as witnesses. Under Section 67 of the Indian Succession Act, witnesses must not be beneficiaries receiving any property or bequest under the Will. Family doctors, trusted neighbors, or long-standing colleagues are recommended.",
+    a: "Any two adult people of sound mind holding valid Aadhaar cards or government photo IDs can act as witnesses. Under Section 67 of the Indian Succession Act, witnesses must not be beneficiaries receiving any property or bequest under the Will. Family doctors, trusted neighbors, or long-standing colleagues are recommended.",
   },
   {
     q: "Can Non-Resident Indians (NRIs) make a Will for properties located in Madhya Pradesh?",
@@ -142,7 +142,7 @@ export default function MadhyaPradeshLocationPage() {
         url: canonicalUrl,
         name: "Will Drafting in Madhya Pradesh: Online Will & MP Guide",
         description:
-          "Draft a legally valid Will in Madhya Pradesh. Complete MP Sampada 2.0 filing guidance, family land estate rules, and legal.",
+          "Draft a legally valid Will in Madhya Pradesh. Complete MP Sampada 2.0 registration guidance, ancestral land succession rules, and legal.",
         isPartOf: {
           "@type": "WebSite",
           "@id": "https://www.willdrafting.in/#website",
@@ -189,7 +189,7 @@ export default function MadhyaPradeshLocationPage() {
         "@id": `${canonicalUrl}#legalservice`,
         name: "WillDrafting Madhya Pradesh - Estate Planning & SRO Registration",
         description:
-          "Professional Will drafting, lawyer check, MP Sampada 2.0 filing, and Section 31 doorstep signing support across Indore.",
+          "Expert Will drafting, lawyer check, MP Sampada 2.0 registration, and Section 31 doorstep signing support across Indore.",
         url: canonicalUrl,
         image: imageUrl,
         email: "hello@willdrafting.in",
@@ -211,14 +211,14 @@ export default function MadhyaPradeshLocationPage() {
           { "@type": "City", name: "Ratlam" },
           { "@type": "City", name: "Rewa" },
         ],
-        priceRange: "₹1,990 - ₹9,990",
+        priceRange: "₹2,490 - ₹9,990",
         hasOfferCatalog: {
           "@type": "OfferCatalog",
           name: "Madhya Pradesh Will Drafting & Registration Services",
           itemListElement: [
             {
               "@type": "Offer",
-              price: "1990",
+              price: "2490",
               priceCurrency: "INR",
               itemOffered: {
                 "@type": "Service",
@@ -258,7 +258,7 @@ export default function MadhyaPradeshLocationPage() {
             "@type": "HowToStep",
             position: 1,
             name: "Compile Complete Asset Inventory and Successors",
-            text: "List your Madhya Pradesh real estate including IDA, BDA, or JDA plots, MP Housing Board flats, farm farmland recorded on MP Bhulekh, and financial securities. Designate heirs and an executor.",
+            text: "List your Madhya Pradesh real estate including IDA, BDA, or JDA plots, MP Housing Board flats, farmland recorded on MP Bhulekh, and financial securities. Designate beneficiaries and an executor.",
           },
           {
             "@type": "HowToStep",
@@ -276,13 +276,13 @@ export default function MadhyaPradeshLocationPage() {
             "@type": "HowToStep",
             position: 4,
             name: "Book MP Sampada 2.0 SRO Slot & Generate Cyber Challan",
-            text: "Schedule your filing appointment on the MP Shop Tax & Filing portal (sampada.mpigr.gov.in) for your relevant district SRO and remit nominal filing fees.",
+            text: "Schedule your registration appointment on the MP Commercial Tax & Registration portal (sampada.mpigr.gov.in) for your relevant district SRO and remit nominal registration fees.",
           },
           {
             "@type": "HowToStep",
             position: 5,
             name: "Complete Biometrics at Sub-Registrar Office",
-            text: "Visit the SRO office with both witnesses for verbal witness signing, photo capture, and biometric thumbprinting to complete permanent Book III filing.",
+            text: "Visit the SRO office with both witnesses for verbal attestation, photo capture, and biometric thumbprinting to complete permanent Book III registration.",
           },
         ],
       },

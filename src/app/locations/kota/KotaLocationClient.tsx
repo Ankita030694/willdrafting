@@ -124,20 +124,20 @@ const INITIAL_CHECKLIST = [
   },
   {
     id: "item-2",
-    label: "Original Aadhaar Card & PAN of Will maker",
+    label: "Aadhaar Card & PAN of Will maker",
     detail: "Essential for biometric identity validation, electronic thumbprint, and digital photo at Kota SRO counter.",
     checked: true,
   },
   {
     id: "item-3",
-    label: "Two Independent Adult Witnesses with Aadhaar",
-    detail: "Must carry original photo IDs and must not be heirs receiving any asset or legacy under the Will.",
+    label: "Two Neutral Adult Witnesses with Aadhaar",
+    detail: "Must carry original photo IDs and must not be beneficiaries receiving any asset or legacy under the Will.",
     checked: true,
   },
   {
     id: "item-4",
-    label: "Doctor Sound Mind Note (MBBS / MD)",
-    detail: "Strongly advised for senior citizens aged 60+. Certifies Will mental soundness and lucidity.",
+    label: "Doctor Mental Fitness Certificate (MBBS / MD)",
+    detail: "Strongly advised for seniors aged 60+. Certifies Will mental soundness and lucidity.",
     checked: false,
   },
   {
@@ -149,7 +149,7 @@ const INITIAL_CHECKLIST = [
   {
     id: "item-6",
     label: "KDA Plot Allotment & Nagar Nigam Tax Receipts",
-    detail: "Copy of Kota Development Office lease deed / conveyance and city asset tax receipts.",
+    detail: "Copy of Kota Development Authority lease deed / conveyance and city property tax receipts.",
     checked: false,
   },
   {
@@ -248,11 +248,11 @@ export default function KotaLocationClient({ faqs }: Props) {
 
               {/* Strictly 1 H1 Tag: Exactly 56 characters (Screaming Frog Compliant: 30-65 chars) */}
               <h1 className="text-3xl sm:text-4xl md:text-5xl font-extrabold tracking-tight leading-tight text-white drop-shadow-xs">
-                Will Drafting Services in Kota: Online Will Filing
+                Will Drafting Services in Kota: Online Will Registration
               </h1>
 
               <p className="text-base sm:text-lg text-slate-200 leading-relaxed font-normal max-w-2xl">
-                Draft a legally watertight Will for your KDA home plots, student hostel complexes, coaching business equity, and Kota stone plant units. Get senior lawyer drafting, ePanjiyan Rajasthan booking, and Section 31 doorstep signing.
+                Draft a legally watertight Will for your KDA housing plots, student hostel complexes, coaching business equity, and Kota stone industrial units. Get senior lawyer drafting, ePanjiyan Rajasthan booking, and Section 31 doorstep signing.
               </p>
 
               <div className="pt-2 flex flex-col sm:flex-row items-stretch sm:items-center gap-4">
@@ -269,7 +269,7 @@ export default function KotaLocationClient({ faqs }: Props) {
                   className="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-full bg-white/10 text-white font-bold text-sm sm:text-base hover:bg-white/15 transition-all border border-white/20 text-center"
                 >
                   <MapPin className="w-4 h-4 text-rose-300" />
-                  <span>Kota SRO Directory</span>
+                  <span>Kota SRO List</span>
                 </a>
               </div>
 
@@ -308,7 +308,7 @@ export default function KotaLocationClient({ faqs }: Props) {
               <div className="mt-3 flex items-center justify-between px-2 text-xs text-slate-300">
                 <span className="flex items-center gap-1.5 font-medium text-slate-300">
                   <Sparkles className="w-3.5 h-3.5 text-[#C65378]" />
-                  Kota Urban &amp; Shop Estate Blueprint
+                  Kota Urban &amp; Shop Succession Blueprint
                 </span>
                 <button
                   onClick={() => setShowHighResModal(true)}
@@ -353,7 +353,7 @@ export default function KotaLocationClient({ faqs }: Props) {
             {/* Stat 3 */}
             <div className="bg-white/70 sm:bg-transparent rounded-xl sm:rounded-none p-2.5 sm:p-3 border border-[#172228]/10 sm:border-0 md:border-l md:border-[#172228]/10 shadow-2xs sm:shadow-none flex flex-col items-center justify-center">
               <span className="block text-sm min-[390px]:text-base sm:text-xl lg:text-2xl font-extrabold text-[#172228] tracking-tight leading-tight whitespace-nowrap">
-                A Choice Probate
+                Optional Probate
               </span>
               <span className="text-[9px] min-[390px]:text-[10px] sm:text-xs font-bold uppercase tracking-wider text-[#55636D] mt-1 leading-tight">
                 Rajasthan High Court Rule
@@ -495,20 +495,20 @@ export default function KotaLocationClient({ faqs }: Props) {
                   <div className="p-4 rounded-2xl bg-slate-50/70 border border-slate-100 space-y-1.5">
                     <div className="flex items-center gap-2 font-bold text-sm text-slate-900">
                       <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0" />
-                      <span>A Choice Filing</span>
+                      <span>Optional Filing</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Will filing is a choice under Section 18(e) of the Filing Act, 1908. While an plain Will signed before two witnesses is legally binding, registering at a Kota SRO provides permanent Book III government custody against forgery and family fights.
+                      Will registration is optional under Section 18(e) of the Registration Act, 1908. While an unregistered Will signed before two witnesses is binding, registering at a Kota SRO provides permanent Book III government custody against forgery and family fights.
                     </p>
                   </div>
 
                   <div className="p-4 rounded-2xl bg-slate-50/70 border border-slate-100 space-y-1.5">
                     <div className="flex items-center gap-2 font-bold text-sm text-slate-900">
                       <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0" />
-                      <span>Probate Non-Needed</span>
+                      <span>Probate Non-Compulsory</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Kota lies outside the historical presidency towns of Mumbai, Kolkata, and Chennai. Under Section 213 of the Indian Succession Act, court probate is a choice in Rajasthan, enabling direct plot name change with a filed Will.
+                      Court probate is optional in Rajasthan, enabling direct plot name change with a registered Will.
                     </p>
                   </div>
 
@@ -518,7 +518,7 @@ export default function KotaLocationClient({ faqs }: Props) {
                       <span>Zero Rajasthan Stamp Duty</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Wills are 100% exempt from ad-valorem stamp duty across Rajasthan. You pay no percentage on asset market value, but only a flat nominal ₹100 filing fee plus nominal scanning fees on the ePanjiyan portal.
+                      Wills are 100% exempt from ad-valorem stamp duty across Rajasthan. You pay no percentage on property market value, but only a flat small ₹100 filing fee plus small scanning fees on the ePanjiyan portal.
                     </p>
                   </div>
 
@@ -528,7 +528,7 @@ export default function KotaLocationClient({ faqs }: Props) {
                       <span>KDA &amp; Hostel Business Name Change</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      A filed Will expedites title transfer with the Kota Development Office (KDA), facilitates ownership estate for Landmark City student hostels, and transfers Ramganj Mandi quarry leases without court suits.
+                      A registered Will speeds up title transfer with the Kota Development Authority (KDA), facilitates ownership succession for Landmark City student hostels, and transfers Ramganj Mandi quarry leases without court suits.
                     </p>
                   </div>
                 </div>
@@ -546,10 +546,10 @@ export default function KotaLocationClient({ faqs }: Props) {
                   1. Will Drafting &amp; Legal Framework in Kota
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Estate planning and Will drafting in Kota are anchored in the <strong>Indian Succession Act, 1925</strong>, the <strong>Filing Act, 1908</strong>, and the <strong>Rajasthan Urban Improvement Act / KDA Regulations</strong>. Any adult citizen possessing Will sound mind can bequeath self-acquired home real estate, shop student hostel assets, coaching institute company shares, and financial portfolios.
+                  Succession planning and Will drafting in Kota are anchored in the <strong>Indian Succession Act, 1925</strong>, the <strong>Registration Act, 1908</strong>, and the <strong>Rajasthan Urban Improvement Act / KDA Regulations</strong>. Any adult citizen possessing Will sound mind can leave self-acquired home real estate, shop student hostel properties, coaching institute company shares, and financial holdings.
                 </p>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Kota presents a distinctive asset landscape as the premier coaching education hub of India. Families often own multi-storey student hostel buildings in Landmark City and Rajeev Gandhi Nagar, planned home bungalows in Talwandi and Mahaveer Nagar, alongside Kota stone quarry leases in Ramganj Mandi. Without a carefully structured Will, surviving heirs face severe office gridlock across KDA development desks, city licensing divisions, and mining offices.
+                  Kota presents a distinctive asset landscape as the premier coaching education hub of India. Families often own multi-storey student hostel buildings in Landmark City and Rajeev Gandhi Nagar, planned bungalows in Talwandi and Mahaveer Nagar, alongside Kota stone quarry leases in Ramganj Mandi. Without a carefully structured Will, surviving heirs face severe office gridlock across KDA development desks, city licensing divisions, and mining offices.
                 </p>
               </div>
 
@@ -570,7 +570,7 @@ export default function KotaLocationClient({ faqs }: Props) {
                   </span>
                   <h3 className="font-bold text-sm text-slate-900">Free Consent</h3>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    Signed voluntarily without undue influence, fraudulent misrepresentation, or family coercion (Section 61).
+                    Signed by choice without undue influence, fraudulent misrepresentation, or family coercion (Section 61).
                   </p>
                 </div>
 
@@ -580,7 +580,7 @@ export default function KotaLocationClient({ faqs }: Props) {
                   </span>
                   <h3 className="font-bold text-sm text-slate-900">Two Witnesses</h3>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    Must be signed in the physical presence of at least two independent adult witnesses (Section 63).
+                    Must be signed in front of at least two neutral adult witnesses (Section 63).
                   </p>
                 </div>
 
@@ -588,9 +588,9 @@ export default function KotaLocationClient({ faqs }: Props) {
                   <span className="w-8 h-8 rounded-xl bg-rose-50 text-[#C65378] flex items-center justify-center font-bold text-sm">
                     <ShieldCheck className="w-4 h-4" />
                   </span>
-                  <h3 className="font-bold text-sm text-slate-900">Non-Heir</h3>
+                  <h3 className="font-bold text-sm text-slate-900">Non-Beneficiary</h3>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    Witnesses and their spouses must not receive any legacy or asset under the Will (Section 67).
+                    Witnesses and their spouses must not receive any legacy or property under the Will (Section 67).
                   </p>
                 </div>
               </div>
@@ -604,13 +604,13 @@ export default function KotaLocationClient({ faqs }: Props) {
                   <span>REGISTRATION STATUS</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  2. Is Will Filing Needed in Kota?
+                  2. Is Will Registration Needed in Kota?
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Under Section 18(e) of the Filing Act, 1908, the filing of a Will Will is strictly <strong>a choice</strong>. An plain Will drafted on white paper and attested by two independent witnesses holds legal validity and can be produced before judicial offices.
+                  Under Section 18(e) of the Registration Act, 1908, the registration of a Will is strictly <strong>optional</strong>. An unregistered Will drafted on white paper and attested by two neutral witnesses holds legal validity and can be produced before judicial offices.
                 </p>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  However, with premier shop coaching complexes, sprawling hostel establishments in Landmark City, and prime home sectors in Talwandi, senior Rajasthan High Court lawyers strongly recommend formal filing. An official Book III filing at Kota SRO creates a permanent government record, completely neutralizing allegations of forgery or coercion during asset name change.
+                  Still, with premier shop coaching complexes, sprawling hostel establishments in Landmark City, and prime housing sectors in Talwandi, senior Rajasthan High Court lawyers strongly recommend formal filing. An official Book III filing at Kota SRO creates a permanent government record, fully neutralizing allegations of forgery or coercion during property name change.
                 </p>
               </div>
 
@@ -619,9 +619,9 @@ export default function KotaLocationClient({ faqs }: Props) {
                 <table className="w-full text-left border-collapse text-xs sm:text-sm">
                   <thead>
                     <tr className="bg-slate-100/80 border-b border-slate-200 text-slate-800">
-                      <th className="p-4 font-bold">Estate Parameter</th>
-                      <th className="p-4 font-bold text-rose-900 bg-rose-50/60">Filed Will (Kota SRO)</th>
-                      <th className="p-4 font-bold text-slate-800 bg-slate-50/60">Plain Will (Plain Paper)</th>
+                      <th className="p-4 font-bold">Succession Parameter</th>
+                      <th className="p-4 font-bold text-rose-900 bg-rose-50/60">Registered Will (Kota SRO)</th>
+                      <th className="p-4 font-bold text-slate-800 bg-slate-50/60">Unregistered Will (Plain Paper)</th>
                     </tr>
                   </thead>
                   <tbody className="divide-y divide-slate-100 text-slate-700">
@@ -631,7 +631,7 @@ export default function KotaLocationClient({ faqs }: Props) {
                       <td className="p-4 bg-slate-50/20">Stored privately; susceptible to loss, destruction, or theft</td>
                     </tr>
                     <tr>
-                      <td className="p-4 font-semibold">Protection from Fight</td>
+                      <td className="p-4 font-semibold">Protection from Challenges</td>
                       <td className="p-4 bg-rose-50/20">Strong legal presumption of genuine signing</td>
                       <td className="p-4 bg-slate-50/20">High risk to claims of fraud, duress, or dementia</td>
                     </tr>
@@ -641,13 +641,13 @@ export default function KotaLocationClient({ faqs }: Props) {
                       <td className="p-4 bg-slate-50/20">KDA officers often demand court orders or multiple NOCs</td>
                     </tr>
                     <tr>
-                      <td className="p-4 font-semibold">Student Hostel Estate</td>
-                      <td className="p-4 bg-rose-50/20">Seamless license and shop lease devolution</td>
+                      <td className="p-4 font-semibold">Student Hostel Succession</td>
+                      <td className="p-4 bg-rose-50/20">Smooth license and shop lease devolution</td>
                       <td className="p-4 bg-slate-50/20">Fights among heirs disrupt active student operations</td>
                     </tr>
                     <tr>
                       <td className="p-4 font-semibold">Mining Leases (Ramganj Mandi)</td>
-                      <td className="p-4 bg-rose-50/20">Expedited transfer with Mines &amp; Geology Office</td>
+                      <td className="p-4 bg-rose-50/20">Expedited transfer with Mines &amp; Geology Department</td>
                       <td className="p-4 bg-slate-50/20">Protracted revenue inquiries and delay in quarry continuity</td>
                     </tr>
                     <tr>
@@ -671,23 +671,23 @@ export default function KotaLocationClient({ faqs }: Props) {
                   3. Kota Probate Law: Exemption Under Rajasthan Rules
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  A common dilemma among Kota asset owners is whether probate from the High Court is needed before real estate or bank accounts can be transferred. The definitive legal answer is <strong>no</strong>.
+                  A common dilemma among Kota property owners is whether probate from the High Court is needed before real estate or bank accounts can be transferred. The definitive legal answer is <strong>no</strong>.
                 </p>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Under Section 213 read with Section 57 of the Indian Succession Act, 1925, probate is legally needed solely for Wills signed within or assets situated within the presidency towns of Mumbai, Kolkata, and Chennai. Kota is a non-presidency district governed by the Rajasthan High Court. The High Court has consistently ruled that probate is a choice for Hindu, Sikh, Jain, and Buddhist Will makers in Rajasthan, enabling direct asset estate with a filed Will.
+                  Probate is no longer mandatory anywhere in India. The Repealing and Amending Act, 2025 removed Section 213, the old rule for Mumbai, Kolkata, and Chennai. The High Court has consistently ruled that probate is optional for Hindu, Sikh, Jain, and Buddhist Will makers in Rajasthan, enabling direct property succession with a registered Will.
                 </p>
               </div>
 
               <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                 <div className="bg-white rounded-3xl border border-slate-200/90 p-6 shadow-xs space-y-3">
                   <span className="px-3 py-1 rounded-full bg-emerald-100 text-emerald-800 text-xs font-extrabold uppercase">
-                    Settled Law: Non-Needed
+                    Settled Law: Non-Compulsory
                   </span>
                   <h3 className="font-bold text-base text-slate-900">
                     Rajasthan High Court Jurisprudence
                   </h3>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                    The Rajasthan High Court has clearly held that Section 213(1) does not apply to Wills signed outside historical presidency towns. In Kota, a filed Will is fully operational for KDA plot substitution, shop hostel lease renewal, and direct banking transfer without getting a probate decree.
+                    The Rajasthan High Court has clearly held that Wills signed in the state do not need probate. In Kota, a registered Will is fully operational for KDA plot substitution, shop hostel lease renewal, and direct banking transmission without getting a probate decree.
                   </p>
                   <div className="pt-2 text-xs text-slate-500 flex items-center gap-1.5">
                     <Check className="w-3.5 h-3.5 text-emerald-600" />
@@ -703,7 +703,7 @@ export default function KotaLocationClient({ faqs }: Props) {
                     When is Probate Filed in Kota District Court?
                   </h3>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                    An executor may voluntarily petition for probate or letters of management before the District Judge in Kota only if disinherited relatives initiate hostile split suits or fight Will mental capacity. A court probate decree operates <em>in rem</em>, establishing uncontestable worldwide legal ownership.
+                    An executor may by choice petition for probate or letters of administration before the District Judge in Kota only if disinherited relatives initiate hostile partition suits or fight Will mental capacity. A court probate decree operates <em>in rem</em>, establishing uncontestable worldwide legal ownership.
                   </p>
                   <div className="pt-2 text-xs text-slate-500 flex items-center gap-1.5">
                     <AlertTriangle className="w-3.5 h-3.5 text-[#C65378]" />
@@ -718,13 +718,13 @@ export default function KotaLocationClient({ faqs }: Props) {
               <div className="space-y-2">
                 <div className="flex items-center gap-2 text-xs font-black uppercase tracking-wider text-[#C65378]">
                   <MapPin className="w-4 h-4 text-[#C65378]" />
-                  <span>SRO JURISDICTION DIRECTORY</span>
+                  <span>SRO JURISDICTION LIST</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  4. Kota SRO Offices: SRO Area Directory
+                  4. Kota SRO Offices: SRO Area List
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Kota district operates dedicated SRO Offices under the Filing &amp; Stamps Office Rajasthan (ePanjiyan Rajasthan). Under Section 32 of the Filing Act, your Will can be filed at the SRO office having area over your permanent domicile or where your real estate is situated.
+                  Kota district operates dedicated SRO Offices under the Registration &amp; Stamps Department Rajasthan (ePanjiyan Rajasthan). Under Section 32 of the Registration Act, your Will can be registered at the SRO office having jurisdiction over your permanent domicile or where your real estate is situated.
                 </p>
               </div>
 
@@ -794,14 +794,14 @@ export default function KotaLocationClient({ faqs }: Props) {
                       <p className="text-slate-600">{activeHubData.timings}</p>
                     </div>
                     <div className="md:col-span-2 space-y-1">
-                      <span className="font-bold text-slate-900 block">Key Localities in Area:</span>
+                      <span className="font-bold text-slate-900 block">Key Areas in Area:</span>
                       <p className="text-slate-600 leading-relaxed">{activeHubData.areas}</p>
                     </div>
                   </div>
 
                   <div className="pt-3 flex flex-wrap gap-4 items-center justify-between border-t border-slate-200/70 text-xs">
                     <span className="text-slate-500">
-                      Official Portal: <strong>epanjiyan.rajasthan.gov.in</strong>
+                      Portal: <strong>epanjiyan.rajasthan.gov.in</strong>
                     </span>
                     <a
                       href="/contact"
@@ -826,7 +826,7 @@ export default function KotaLocationClient({ faqs }: Props) {
                   5. Local Areas &amp; Local Areas: Will Drafting in Kota
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Estate assets in Kota span high-value student hostel complexes in Landmark City and Rajeev Gandhi Nagar, planned home sectors in Talwandi and Mahaveer Nagar, Kota stone processing units in Anantpura, and mining leases in regional Hadoti cities like Ramganj Mandi and Bundi. Our estate lawyers deliver customized legal drafting, ePanjiyan slot scheduling, and SRO accompaniment across all key micro-markets:
+                  Estate assets in Kota span high-value student hostel complexes in Landmark City and Rajeev Gandhi Nagar, planned housing sectors in Talwandi and Mahaveer Nagar, Kota stone processing units in Anantpura, and mining leases in regional Hadoti cities like Ramganj Mandi and Bundi. Our estate lawyers deliver custom legal drafting, ePanjiyan slot booking, and SRO support across all key micro-markets:
                 </p>
               </div>
 
@@ -856,7 +856,7 @@ export default function KotaLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Specialized <strong>Will drafting services in Landmark City</strong> and Rajeev Gandhi Nagar for multi-storey student hostel buildings, mess facilities, and student accommodation businesses. Separates land hostel real estate from operational lease contracts to make sure seamless business continuity without academic disruption.
+                      Expert <strong>Will drafting services in Landmark City</strong> and Rajeev Gandhi Nagar for multi-storey student hostel buildings, mess facilities, and student accommodation businesses. Separates immovable hostel real estate from operational lease contracts to ensure smooth business continuity without academic disruption.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -865,7 +865,7 @@ export default function KotaLocationClient({ faqs }: Props) {
                         <span>SRO Hub: Mahaveer Nagar &amp; Kunhari Sub-Divisions</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        ePanjiyan booking, lawyer accompaniment, and shop hostel estate planning for hostel owners.
+                        ePanjiyan booking, lawyer support, and shop hostel succession planning for hostel owners.
                       </p>
                     </div>
                   </div>
@@ -909,7 +909,7 @@ export default function KotaLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Customized <strong>Will drafting services in Talwandi</strong> and Mahaveer Nagar for established family residences, shop coaching centers, and medical practitioners. Codifies clear life-interest rules for surviving spouses and enables fast KDA plot name change without court intervention.
+                      Custom <strong>Will drafting services in Talwandi</strong> and Mahaveer Nagar for established family homes, shop coaching centers, and medical practitioners. Codifies clear life-interest rules for surviving spouses and enables fast KDA plot name change without court intervention.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -918,7 +918,7 @@ export default function KotaLocationClient({ faqs }: Props) {
                         <span>SRO Hub: Sector 3 Shop Center, Mahaveer Nagar</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        KDA home plot name change protocols, life-interest protections, and private estate planning.
+                        KDA housing plot name change steps, life-interest safeguards, and private estate planning.
                       </p>
                     </div>
                   </div>
@@ -962,7 +962,7 @@ export default function KotaLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Personalized <strong>Will drafting services in Dadabari</strong> and Shastri Nagar for independent houses, multi-generational family estates, and senior citizen homes. Categorizes family assets versus self-acquired assets to make sure full legal protection from future split claims.
+                      Personalized <strong>Will drafting services in Dadabari</strong> and Shastri Nagar for houses, multi-generational family estates, and senior citizen homes. Categorizes ancestral properties versus self-acquired assets to ensure full legal protection from future partition claims.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -971,7 +971,7 @@ export default function KotaLocationClient({ faqs }: Props) {
                         <span>SRO Hub: District Collectorate Compound, Civil Lines</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Section 31 doorstep signing for elderly Will makers and checked Book III filing.
+                        Section 31 doorstep signing for older Will makers and checked Book III filing.
                       </p>
                     </div>
                   </div>
@@ -1015,7 +1015,7 @@ export default function KotaLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Premier <strong>Will drafting services in Civil Lines</strong> and Nayapura for retired civil servants, judicial officers, doctors, and senior professionals. Features doctor mental fitness certifications, executor vetting, and priority slot scheduling before the District Collectorate SRO.
+                      Premier <strong>Will drafting services in Civil Lines</strong> and Nayapura for retired civil servants, judicial officers, doctors, and senior professionals. Features doctor mental fitness certifications, executor vetting, and priority slot booking before the District Collectorate SRO.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1024,7 +1024,7 @@ export default function KotaLocationClient({ faqs }: Props) {
                         <span>SRO Hub: Mini Secretariat Complex, Kota</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Complete lawyer accompaniment, ePanjiyan Rajasthan filing, and Book III certified copies.
+                        Complete lawyer support, ePanjiyan Rajasthan filing, and Book III certified copies.
                       </p>
                     </div>
                   </div>
@@ -1068,7 +1068,7 @@ export default function KotaLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Specialized <strong>Will drafting services in Kunhari</strong> and Chambal Riverfront enclaves for contemporary multi-storey apartments, riverside gated townships, and shop retail establishments along Bundi Road. Ensures smooth KDA lease deed name transfers without estate delays.
+                      Expert <strong>Will drafting services in Kunhari</strong> and Chambal Riverfront enclaves for contemporary multi-storey flats, riverside gated townships, and shop retail establishments along Bundi Road. Ensures smooth KDA lease deed name transfers without succession delays.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1077,7 +1077,7 @@ export default function KotaLocationClient({ faqs }: Props) {
                         <span>SRO Hub: KDA Shop Complex, Bundi Road, Kunhari</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        High-rise apartment share devolution, KDA leasehold transfer, and ePanjiyan booking.
+                        High-rise flat share devolution, KDA leasehold transfer, and ePanjiyan booking.
                       </p>
                     </div>
                   </div>
@@ -1121,7 +1121,7 @@ export default function KotaLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Tailored <strong>Will drafting services in Rampura</strong> and Ladpura for multi-generation mercantile families, wholesale textile traders, family havelis, and shop market assets. Clarifies partnership firm capital shares, HUF joint family assets, and shop tenancy rights.
+                      Tailored <strong>Will drafting services in Rampura</strong> and Ladpura for multi-generation mercantile families, wholesale textile traders, ancestral havelis, and shop market properties. Clarifies partnership firm capital shares, HUF coparcenary assets, and shop tenancy rights.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1130,13 +1130,13 @@ export default function KotaLocationClient({ faqs }: Props) {
                         <span>SRO Hub: Tehsil Complex, Ladpura, Near Rampura</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Trading firm share bequeathal, family asset division, and Book III SRO filing.
+                        Trading firm share bequeathal, ancestral property division, and Book III SRO registration.
                       </p>
                     </div>
                   </div>
 
                   <div className="pt-4 mt-4 border-t border-slate-100 flex items-center justify-between">
-                    <span className="text-xs font-bold text-slate-500">Family Havelis &amp; Traders</span>
+                    <span className="text-xs font-bold text-slate-500">Ancestral Havelis &amp; Traders</span>
                     <Link
                       href="/start"
                       onClick={handleStartDraft}
@@ -1155,35 +1155,35 @@ export default function KotaLocationClient({ faqs }: Props) {
                     <div className="flex items-center justify-between gap-2">
                       <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-rose-50 text-[#C65378] border border-rose-100">
                         <Factory className="w-3.5 h-3.5" />
-                        Plant &amp; Stone Processing
+                        Industrial &amp; Stone Processing
                       </span>
                       <span className="text-[11px] font-semibold text-slate-500 bg-slate-100 px-2.5 py-1 rounded-lg">
-                        SRO Anantpura / Plant
+                        SRO Anantpura / Industrial
                       </span>
                     </div>
 
                     <h3 className="font-extrabold text-lg text-slate-900 group-hover:text-[#C65378] transition-colors">
-                      Will Drafting Services in Anantpura &amp; Indraprastha Plant Area
+                      Will Drafting Services in Anantpura &amp; Indraprastha Industrial Area
                     </h3>
 
                     <div className="flex flex-wrap gap-1.5 text-[11px] text-slate-600">
-                      <span className="px-2 py-0.5 rounded-md bg-slate-100 font-medium">Indraprastha Plant Area</span>
+                      <span className="px-2 py-0.5 rounded-md bg-slate-100 font-medium">Indraprastha Industrial Area</span>
                       <span className="px-2 py-0.5 rounded-md bg-slate-100 font-medium">Anantpura</span>
                       <span className="px-2 py-0.5 rounded-md bg-slate-100 font-medium">DCM Complex</span>
                       <span className="px-2 py-0.5 rounded-md bg-slate-100 font-medium">Kansua &amp; RK Puram</span>
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Specialized <strong>Will drafting services in Anantpura</strong> and Indraprastha Plant Area for factory owners, chemical MSME founders, and Kota stone cutting units. Structures transfer of RIICO plant leasehold plots, manufacturing machinery, company equity, and shop bank loans.
+                      Expert <strong>Will drafting services in Anantpura</strong> and Indraprastha Industrial Area for factory owners, chemical MSME founders, and Kota stone cutting units. Structures transfer of RIICO industrial leasehold plots, factory machinery, company equity, and commercial bank loans.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
                       <div className="flex items-center gap-2 font-bold text-slate-900">
                         <Building className="w-3.5 h-3.5 text-[#C65378]" />
-                        <span>SRO Hub: RIICO / Plant Area Office, Jhalawar Road</span>
+                        <span>SRO Hub: RIICO / Industrial Area Office, Jhalawar Road</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        RIICO plot transfer compliance, plant machinery bequests, and corporate estate planning.
+                        RIICO plot transfer compliance, plant machinery bequests, and corporate succession planning.
                       </p>
                     </div>
                   </div>
@@ -1196,7 +1196,7 @@ export default function KotaLocationClient({ faqs }: Props) {
                       aria-label="Will Drafting Services in Anantpura"
                       className="inline-flex items-center gap-1.5 text-xs font-bold text-[#C65378] hover:text-[#a13c5d] group-hover:translate-x-0.5 transition-all"
                     >
-                      <span>Draft Plant Will</span>
+                      <span>Draft Industrial Will</span>
                       <ArrowRight className="w-3.5 h-3.5" />
                     </Link>
                   </div>
@@ -1227,7 +1227,7 @@ export default function KotaLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Full <strong>Will drafting services across regional Hadoti cities</strong> including Ramganj Mandi, Bundi, and Baran. Formulates watertight bequests for Kota stone quarry concessions, mining leasehold rights under Rajasthan Minor Mineral Rules, farm land holdings, and heritage assets.
+                      Full <strong>Will drafting services across regional Hadoti cities</strong> including Ramganj Mandi, Bundi, and Baran. Formulates watertight bequests for Kota stone quarry concessions, mining leasehold rights under Rajasthan Minor Mineral Rules, farm land holdings, and heritage properties.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1236,7 +1236,7 @@ export default function KotaLocationClient({ faqs }: Props) {
                         <span>SRO Hub: Tehsil Registry Offices, Ramganj Mandi, Bundi &amp; Baran</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Stone mining lease estate, farm revenue mutations, and regional SRO coordination.
+                        Stone mining lease succession, farm revenue mutations, and regional SRO support.
                       </p>
                     </div>
                   </div>
@@ -1268,7 +1268,7 @@ export default function KotaLocationClient({ faqs }: Props) {
                   6. Step-by-Step SOP: Drafting to ePanjiyan Filing
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Follow this checked 5-stage legal standard operating step to create, execute, and register your Will before the SRO in Kota:
+                  Follow this checked 5-stage legal standard operating process to create, execute, and register your Will before the SRO in Kota:
                 </p>
               </div>
 
@@ -1296,7 +1296,7 @@ export default function KotaLocationClient({ faqs }: Props) {
                       Lawyer Drafting
                     </h3>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Draft customized legal clauses covering revocation of prior instruments, survivorship, executor powers, and minor guardianships.
+                      Draft custom legal clauses covering revocation of prior instruments, survivorship, executor powers, and minor guardianships.
                     </p>
                   </div>
                 </div>
@@ -1310,7 +1310,7 @@ export default function KotaLocationClient({ faqs }: Props) {
                       Valid Signing
                     </h3>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Print on A4 paper and sign each page in the physical presence of two independent non-heir adult witnesses.
+                      Print on A4 paper and sign each page in front of two neutral non-beneficiary adult witnesses.
                     </p>
                   </div>
                 </div>
@@ -1324,7 +1324,7 @@ export default function KotaLocationClient({ faqs }: Props) {
                       ePanjiyan Booking
                     </h3>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Schedule your slot on ePanjiyan Rajasthan (epanjiyan.rajasthan.gov.in) and remit the ₹100 filing fee online via e-GRAS.
+                      Book your slot on ePanjiyan Rajasthan (epanjiyan.rajasthan.gov.in) and remit the ₹100 filing fee online via e-GRAS.
                     </p>
                   </div>
                 </div>
@@ -1353,23 +1353,23 @@ export default function KotaLocationClient({ faqs }: Props) {
                   <span>DOORSTEP REGISTRATION FOR SENIORS</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  7. Section 31 Doorstep SRO Filing for Senior Citizens
+                  7. Section 31 Doorstep SRO Registration for Seniors
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  For elderly, infirm, or bedridden citizens residing in Talwandi, Dadabari, Mahaveer Nagar, or regional Hadoti towns, traveling to the SRO office can be a physical ordeal. Under <strong>Section 31 of the Filing Act, 1908</strong>, the SRO possesses legal office to attend a private residence or hospital to register a Will.
+                  For older, infirm, or bedridden citizens residing in Talwandi, Dadabari, Mahaveer Nagar, or regional Hadoti towns, traveling to the SRO office can be a physical ordeal. Under <strong>Section 31 of the Registration Act, 1908</strong>, the SRO possesses legal power to attend a private home or hospital to register a Will.
                 </p>
               </div>
 
               <div className="bg-white rounded-3xl border border-slate-200/90 p-6 md:p-8 shadow-xs space-y-4">
                 <h3 className="font-bold text-base text-slate-900">
-                  How Doorstep SRO Filing Operates in Kota District:
+                  How Doorstep SRO Registration Operates in Kota District:
                 </h3>
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs sm:text-sm text-slate-700">
                   <div className="flex items-start gap-3 p-4 rounded-2xl bg-slate-50 border border-slate-100">
                     <CheckCircle2 className="w-5 h-5 text-emerald-600 shrink-0 mt-0.5" />
                     <div>
-                      <strong className="text-slate-900 block">Doctor Medical Paper</strong>
-                      <span className="text-slate-600">A filed MBBS or MD doctor certifies that the senior citizen is of sound Will mind but medically advised against traveling.</span>
+                      <strong className="text-slate-900 block">Doctor Medical Certificate</strong>
+                      <span className="text-slate-600">A registered MBBS or MD doctor certifies that the senior citizen is of sound Will mind but medically advised against traveling.</span>
                     </div>
                   </div>
 
@@ -1385,7 +1385,7 @@ export default function KotaLocationClient({ faqs }: Props) {
                     <CheckCircle2 className="w-5 h-5 text-emerald-600 shrink-0 mt-0.5" />
                     <div>
                       <strong className="text-slate-900 block">Official Commission Fee</strong>
-                      <span className="text-slate-600">A nominal government commission fee is paid through the e-GRAS Rajasthan portal to schedule the official officer home visit.</span>
+                      <span className="text-slate-600">A small government commission fee is paid through the e-GRAS Rajasthan portal to schedule the official officer home visit.</span>
                     </div>
                   </div>
 
@@ -1393,7 +1393,7 @@ export default function KotaLocationClient({ faqs }: Props) {
                     <CheckCircle2 className="w-5 h-5 text-emerald-600 shrink-0 mt-0.5" />
                     <div>
                       <strong className="text-slate-900 block">Portable Biometric Equipment</strong>
-                      <span className="text-slate-600">The SRO visits your residence with portable biometric thumb scanners and webcams to capture checked identity records.</span>
+                      <span className="text-slate-600">The SRO visits your home with portable biometric thumb scanners and webcams to capture checked identity records.</span>
                     </div>
                   </div>
                 </div>
@@ -1411,7 +1411,7 @@ export default function KotaLocationClient({ faqs }: Props) {
                   8. Paper Checklist for Kota SRO Offices
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Prepare your papers before scheduling your SRO appointment. You have organized <strong>{checkedCount} of {checklist.length}</strong> required papers:
+                  Prepare your papers before booking your SRO slot. You have organized <strong>{checkedCount} of {checklist.length}</strong> required papers:
                 </p>
               </div>
 
@@ -1456,10 +1456,10 @@ export default function KotaLocationClient({ faqs }: Props) {
                   <span>PROPERTY DYNAMICS</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  9. Kota Asset Types: KDA Plots, Hostels &amp; Mining Assets
+                  9. Kota Property Types: KDA Plots, Hostels &amp; Mining Assets
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Estate steps in Kota vary considerably depending on the nature of asset title and regulatory office:
+                  Succession processes in Kota vary far depending on the nature of property title and regulatory authority:
                 </p>
               </div>
 
@@ -1472,7 +1472,7 @@ export default function KotaLocationClient({ faqs }: Props) {
                     KDA Plots &amp; Nagar Nigam Dwellings
                   </h3>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                    Under Kota Development Office (KDA) rules, a filed Will allows direct name change of leasehold or freehold home plots across Talwandi and Mahaveer Nagar without requiring a estate paper from court.
+                    Under Kota Development Authority (KDA) rules, a registered Will allows direct name change of leasehold or freehold housing plots across Talwandi and Mahaveer Nagar without requiring a succession certificate from court.
                   </p>
                 </div>
 
@@ -1484,19 +1484,19 @@ export default function KotaLocationClient({ faqs }: Props) {
                     Hostel Buildings &amp; EdTech Equity
                   </h3>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                    Multi-storey student hostels in Landmark City and Rajeev Gandhi Nagar require distinct clauses for shop asset lease rights, kitchen amenities, and partnership equity to prevent management voids.
+                    Multi-storey student hostels in Landmark City and Rajeev Gandhi Nagar require distinct clauses for commercial property lease rights, kitchen amenities, and partnership equity to prevent management voids.
                   </p>
                 </div>
 
                 <div className="bg-white rounded-3xl border border-slate-200/90 p-6 shadow-xs space-y-3">
                   <span className="px-3 py-1 rounded-full bg-emerald-100 text-emerald-800 text-xs font-bold uppercase">
-                    Stone &amp; Plant Assets
+                    Stone &amp; Industrial Assets
                   </span>
                   <h3 className="font-bold text-base text-slate-900">
                     Quarrying Leases &amp; RIICO Plots
                   </h3>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                    Stone quarry leases in Ramganj Mandi and plant factories in Indraprastha Plant Area demand clear bequeathal under Rajasthan Minor Mineral Concession Rules and RIICO lease conditions.
+                    Stone quarry leases in Ramganj Mandi and factories in Indraprastha Industrial Area demand clear bequeathal under Rajasthan Minor Mineral Concession Rules and RIICO lease conditions.
                   </p>
                 </div>
               </div>
@@ -1513,7 +1513,7 @@ export default function KotaLocationClient({ faqs }: Props) {
                   10. Official ePanjiyan Rajasthan Filing Fees &amp; Charges
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Unlike shop sale deeds or gift transfers that incur high ad-valorem stamp duty in Rajasthan, Will Wills are completely exempt from stamp duty. Government filing fees in Kota are purely nominal:
+                  Unlike shop sale deeds or gift transfers that incur high ad-valorem stamp duty in Rajasthan, Wills are fully exempt from stamp duty. Government filing fees in Kota are small:
                 </p>
               </div>
 
@@ -1523,19 +1523,19 @@ export default function KotaLocationClient({ faqs }: Props) {
                     <tr className="bg-slate-100/80 border-b border-slate-200 text-slate-800">
                       <th className="p-4 font-bold">Fee Component</th>
                       <th className="p-4 font-bold">Legal Amount</th>
-                      <th className="p-4 font-bold">Remittance Office</th>
+                      <th className="p-4 font-bold">Remittance Authority</th>
                     </tr>
                   </thead>
                   <tbody className="divide-y divide-slate-100 text-slate-700">
                     <tr>
                       <td className="p-4 font-semibold">Rajasthan Stamp Duty on Will</td>
-                      <td className="p-4 text-emerald-700 font-bold">₹0 (Completely Exempt under State Law)</td>
+                      <td className="p-4 text-emerald-700 font-bold">₹0 (Fully Exempt under State Law)</td>
                       <td className="p-4">Government of Rajasthan</td>
                     </tr>
                     <tr>
                       <td className="p-4 font-semibold">SRO Book III Filing Fee</td>
                       <td className="p-4 font-bold text-[#C65378]">₹100 (Flat Legal Fee)</td>
-                      <td className="p-4">Filing &amp; Stamps Dept via e-GRAS</td>
+                      <td className="p-4">Registration &amp; Stamps Dept via e-GRAS</td>
                     </tr>
                     <tr>
                       <td className="p-4 font-semibold">Computer Scanning &amp; Service Charges</td>
@@ -1557,13 +1557,13 @@ export default function KotaLocationClient({ faqs }: Props) {
               <div className="space-y-2">
                 <div className="flex items-center gap-2 text-xs font-black uppercase tracking-wider text-[#C65378]">
                   <Award className="w-4 h-4 text-[#C65378]" />
-                  <span>TRANSPARENT PLANS</span>
+                  <span>CLEAR PLANS</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
                   11. Transparent Will Packages &amp; Legal Fees in Kota
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Choose the legal help package tailored to your family&apos;s estate planning and asset portfolio in Kota:
+                  Choose the legal help package tailored to your family&apos;s estate planning and property portfolio in Kota:
                 </p>
               </div>
 
@@ -1578,10 +1578,10 @@ export default function KotaLocationClient({ faqs }: Props) {
                       Online Will Drafting
                     </h3>
                     <div className="text-3xl font-black text-slate-900">
-                      ₹1,990
+                      ₹2,490
                     </div>
                     <p className="text-xs text-slate-600">
-                      Ideal for single homeowners with KDA plots, bank accounts, and demat assets.
+                      Ideal for individual homeowners with KDA plots, bank accounts, and demat assets.
                     </p>
                     <ul className="space-y-2.5 text-xs text-slate-700 pt-3 border-t border-slate-100">
                       <li className="flex items-center gap-2">
@@ -1617,18 +1617,18 @@ export default function KotaLocationClient({ faqs }: Props) {
                       Full
                     </span>
                     <h3 className="font-extrabold text-xl text-slate-900">
-                      Lawyer Talk
+                      Lawyer Consultation
                     </h3>
                     <div className="text-3xl font-black text-slate-900">
                       ₹4,990
                     </div>
                     <p className="text-xs text-slate-600">
-                      Senior estate lawyer review for KDA plots, student hostels, and multi-heir portfolios.
+                      Senior estate lawyer review for KDA plots, student hostels, and multi-heir holdings.
                     </p>
                     <ul className="space-y-2.5 text-xs text-slate-700 pt-3 border-t border-slate-100">
                       <li className="flex items-center gap-2">
                         <Check className="w-4 h-4 text-emerald-600 shrink-0" />
-                        <span>Everything in Standard</span>
+                        <span>All of it in Standard</span>
                       </li>
                       <li className="flex items-center gap-2">
                         <Check className="w-4 h-4 text-emerald-600 shrink-0" />
@@ -1659,13 +1659,13 @@ export default function KotaLocationClient({ faqs }: Props) {
                       Doorstep SRO
                     </span>
                     <h3 className="font-extrabold text-xl text-slate-900">
-                      Complete SRO Filing
+                      Complete SRO Registration
                     </h3>
                     <div className="text-3xl font-black text-slate-900">
                       ₹9,990
                     </div>
                     <p className="text-xs text-slate-600">
-                      End-to-end filing coordination across any Kota SRO office or home visit.
+                      End-to-end filing support across any Kota SRO office or home visit.
                     </p>
                     <ul className="space-y-2.5 text-xs text-slate-700 pt-3 border-t border-slate-100">
                       <li className="flex items-center gap-2">
@@ -1678,7 +1678,7 @@ export default function KotaLocationClient({ faqs }: Props) {
                       </li>
                       <li className="flex items-center gap-2">
                         <Check className="w-4 h-4 text-emerald-600 shrink-0" />
-                        <span>Section 31 doorstep visit coordination</span>
+                        <span>Section 31 doorstep visit support</span>
                       </li>
                       <li className="flex items-center gap-2">
                         <Check className="w-4 h-4 text-emerald-600 shrink-0" />
@@ -1701,13 +1701,13 @@ export default function KotaLocationClient({ faqs }: Props) {
               <div className="space-y-2">
                 <div className="flex items-center gap-2 text-xs font-black uppercase tracking-wider text-[#C65378]">
                   <HelpCircle className="w-4 h-4 text-[#C65378]" />
-                  <span>FREQUENTLY ASKED QUESTIONS</span>
+                  <span>OFTEN ASKED QUESTIONS</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
                   12. Frequently Asked Questions: Will Drafting in Kota
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Clear, authoritative answers to common legal questions regarding Will drafting and asset filing in Kota:
+                  Clear, trusted answers to common legal questions about Will drafting and property filing in Kota:
                 </p>
               </div>
 
@@ -1751,7 +1751,7 @@ export default function KotaLocationClient({ faqs }: Props) {
                   13. Legal Citations &amp; Rajasthan Legal Portals
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Our drafting protocols comply strictly with codified Indian statutes and Rajasthan state filing systems:
+                  Our drafting steps comply strictly with codified Indian statutes and Rajasthan state filing systems:
                 </p>
               </div>
 
@@ -1761,16 +1761,16 @@ export default function KotaLocationClient({ faqs }: Props) {
                     Indian Succession Act 1925
                   </span>
                   <p className="text-xs text-slate-600">
-                    Sections 59, 61, 63, and Section 213 (Non-Presidency Town Probate Exemption in Rajasthan).
+                    Sections 59, 61, and 63. Section 213, the old probate rule, was removed in December 2025.
                   </p>
                 </div>
 
                 <div className="bg-white rounded-2xl border border-slate-200/80 p-5 space-y-1.5 shadow-xs">
                   <span className="font-bold text-xs text-slate-900 block">
-                    Filing Act 1908
+                    Registration Act 1908
                   </span>
                   <p className="text-xs text-slate-600">
-                    Section 18(e) (A Choice Filing) and Section 31 (Special Commission Home Visit).
+                    Section 18(e) (Optional Filing) and Section 31 (Special Commission Home Visit).
                   </p>
                 </div>
 
@@ -1779,7 +1779,7 @@ export default function KotaLocationClient({ faqs }: Props) {
                     Rajasthan Stamp Law
                   </span>
                   <p className="text-xs text-slate-600">
-                    Will Wills are 100% exempt from ad-valorem stamp duty across Rajasthan.
+                    Wills are 100% exempt from ad-valorem stamp duty across Rajasthan.
                   </p>
                 </div>
 
@@ -1797,10 +1797,10 @@ export default function KotaLocationClient({ faqs }: Props) {
             {/* BOTTOM CONVERSION CTA BANNER */}
             <section className="rounded-3xl bg-gradient-to-br from-[#172228] to-[#212F35] text-white p-8 sm:p-12 text-center space-y-5 shadow-xl">
               <h3 className="text-2xl sm:text-3xl md:text-4xl font-extrabold text-white">
-                Protect Your Kota Assets &amp; Family Legacy
+                Protect Your Kota Properties &amp; Family Legacy
               </h3>
               <p className="text-sm sm:text-base text-slate-200 max-w-2xl mx-auto leading-relaxed">
-                Do not leave your hard-earned Kota plots, coaching hostel investments, or plant assets to estate fights. Draft a legally binding Will online today or consult our senior Rajasthan High Court lawyers.
+                Do not leave your hard-earned Kota plots, coaching hostel investments, or industrial assets to inheritance disputes. Draft a binding Will online today or consult our senior Rajasthan High Court lawyers.
               </p>
               <div className="pt-3 flex flex-col sm:flex-row items-center justify-center gap-4">
                 <a
@@ -1814,7 +1814,7 @@ export default function KotaLocationClient({ faqs }: Props) {
                   href="/contact"
                   className="w-full sm:w-auto px-6 py-3.5 rounded-full bg-white/10 text-white font-bold text-sm sm:text-base hover:bg-white/20 transition-all border border-white/20"
                 >
-                  Book Lawyer Talk
+                  Book Lawyer Consultation
                 </a>
               </div>
             </section>
@@ -1860,7 +1860,7 @@ export default function KotaLocationClient({ faqs }: Props) {
           >
             <div className="flex items-center justify-between pb-3 border-b border-slate-200">
               <span className="font-bold text-sm text-slate-900">
-                Visual Blueprint: Kota Will Drafting &amp; Asset Estate Framework
+                Visual Blueprint: Kota Will Drafting &amp; Property Succession Framework
               </span>
               <button
                 onClick={() => setShowHighResModal(false)}
@@ -1879,7 +1879,7 @@ export default function KotaLocationClient({ faqs }: Props) {
               />
             </div>
             <div className="pt-3 flex items-center justify-between text-xs text-slate-500">
-              <span>Kota SRO Filed &amp; KDA Name Change Compliant</span>
+              <span>Kota SRO Registered &amp; KDA Name Change Compliant</span>
               <a
                 href="/start"
                 onClick={(e) => {

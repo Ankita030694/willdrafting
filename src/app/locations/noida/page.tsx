@@ -87,7 +87,7 @@ export const NOIDA_FAQS = [
   },
   {
     q: "Is court probate required for a Will in Noida or Greater Noida?",
-    a: "No. Under Section 213 read with Section 57 of the Indian Succession Act, 1925, probate is compulsory only for properties situated within the presidency towns of Mumbai, Kolkata, and Chennai. The Hon'ble Allahabad High Court has affirmed in several landmark judgments (including Smt. Raj Rani and Ram Chand) that probate is strictly optional in Uttar Pradesh. Local Sub-Registrars and Authorities process registered Wills directly.",
+    a: "No. Probate is no longer mandatory anywhere in India. The Repealing and Amending Act, 2025 removed Section 213, the old rule for Mumbai, Kolkata, and Chennai. The Hon'ble Allahabad High Court has affirmed in several landmark judgments (including Smt. Raj Rani and Ram Chand) that probate is strictly optional in Uttar Pradesh. Local Sub-Registrars and Authorities process registered Wills directly.",
   },
   {
     q: "What is the official government fee to register a Will in Noida on IGRSUP?",
@@ -140,7 +140,7 @@ export default function NoidaLocationPage() {
         url: canonicalUrl,
         name: "Will Drafting in Noida: Online Will Registration Support",
         description:
-          "Draft a valid Will in Noida and Greater Noida. Complete guidance for apartment leasehold transfer, SRO filing, and legal.",
+          "Draft a valid Will in Noida and Greater Noida. Complete guidance for apartment leasehold transfer, SRO registration, and legal.",
         isPartOf: {
           "@type": "WebSite",
           "@id": "https://www.willdrafting.in/#website",
@@ -212,14 +212,14 @@ export default function NoidaLocationPage() {
           { "@type": "City", name: "Sector 150 Noida" },
           { "@type": "City", name: "Pari Chowk" },
         ],
-        priceRange: "₹1,990 - ₹9,990",
+        priceRange: "₹2,490 - ₹9,990",
         hasOfferCatalog: {
           "@type": "OfferCatalog",
           name: "Noida Will Drafting & Registration Services",
           itemListElement: [
             {
               "@type": "Offer",
-              price: "1990",
+              price: "2490",
               priceCurrency: "INR",
               itemOffered: {
                 "@type": "Service",
@@ -259,7 +259,7 @@ export default function NoidaLocationPage() {
             "@type": "HowToStep",
             position: 1,
             name: "List Your Assets and Authority Properties",
-            text: "Compile your Noida real estate details including tripartite sub-lease deeds, builder-buyer agreements, bank accounts, and demat holdings. Name your heirs and an executor.",
+            text: "Compile your Noida real estate details including tripartite sub-lease deeds, builder-buyer agreements, bank accounts, and demat holdings. Name your beneficiaries and an executor.",
           },
           {
             "@type": "HowToStep",
@@ -271,19 +271,19 @@ export default function NoidaLocationPage() {
             "@type": "HowToStep",
             position: 3,
             name: "Execute Before Two Independent Witnesses",
-            text: "Print the Will on plain A4 paper and sign each page in the presence of two independent adult witnesses who are not heirs in the paper.",
+            text: "Print the Will on plain A4 paper and sign each page in the presence of two independent adult witnesses who are not beneficiaries in the document.",
           },
           {
             "@type": "HowToStep",
             position: 4,
             name: "Book Noida SRO Appointment on IGRSUP Portal",
-            text: "Book an e-appointment on igrsup.gov.in for Sector 33 Noida or Surajpur Greater Noida SRO and pay the nominal ₹100 filing fee online.",
+            text: "Book an e-appointment on igrsup.gov.in for Sector 33 Noida or Surajpur Greater Noida SRO and pay the nominal ₹100 registration fee online.",
           },
           {
             "@type": "HowToStep",
             position: 5,
             name: "Complete Biometric Verification at Sub-Registrar Office",
-            text: "Visit the SRO office with your two witnesses and original IDs for biometric fingerprinting, digital photo capture, and official Book III filing.",
+            text: "Visit the SRO office with your two witnesses and original IDs for biometric fingerprinting, digital photo capture, and official Book III registration.",
           },
         ],
       },

@@ -1647,7 +1647,7 @@ export default function RajasthanStampDutyClient() {
                 <span>SUB-REGISTRAR DOSSIER</span>
               </div>
               <h3 className="text-xl sm:text-2xl md:text-3xl font-extrabold text-slate-900 tracking-tight">
-                8. Required Documents for Rajasthan SRO Filing
+                8. Required Documents for Rajasthan SRO Registration
               </h3>
               <p className="text-slate-700 leading-relaxed text-sm md:text-base">
                 Keep original copies and clean PDF scans of these papers ready before uploading your
@@ -1681,7 +1681,7 @@ export default function RajasthanStampDutyClient() {
                     desc: "Marriage certificate, birth certificate, or ration card to claim 0% or 2.5% duty, plus age proof for 60+/70+ relief.",
                   },
                   {
-                    title: "Ancestor Death Paper (Release Deed)",
+                    title: "Ancestor Death Certificate (Release Deed)",
                     desc: "For Article 48(a) ancestral Release Deeds, attach the common ancestor's death certificate and Vanshavali.",
                   },
                   {
@@ -1959,7 +1959,7 @@ export default function RajasthanStampDutyClient() {
                   WillDrafting.in is powered by AMA Legal Solutions. Our property and estate lawyers
                   help families across Jaipur, Jodhpur, Udaipur, Kota, and Bikaner structure Gift
                   Deeds, Release Deeds, Family Settlements, and Wills while avoiding Collector
-                  (Stamps) deficiency notices and title fights.
+                  (Stamps) deficiency notices and title disputes.
                 </p>
 
                 {/* Verified Internal Service & Template Chips */}
@@ -2232,7 +2232,7 @@ export default function RajasthanStampDutyClient() {
               </div>
               <p className="text-xs text-slate-600 leading-relaxed">
                 Specializes in Indian property conveyancing, family gift and release deeds,
-                ancestral partition disputes, and fight-proof Will structuring.
+                ancestral partition disputes, and dispute-proof Will structuring.
               </p>
               <div className="pt-2 border-t border-slate-100 flex items-center justify-between text-[11px] font-bold text-slate-700">
                 <span>AMA Legal Solutions</span>

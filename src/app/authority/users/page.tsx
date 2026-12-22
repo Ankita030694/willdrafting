@@ -7,6 +7,7 @@ import WillDetailInspectorModal, {
   type InspectorOrderItem,
 } from "@/components/admin/WillDetailInspectorModal";
 import type { WillDraftingState } from "@/lib/willDraftingStore";
+import { displayPhone } from "@/lib/authValidation";
 import WhatsAppReport from "@/components/admin/WhatsAppReport";
 
 interface UserWillInfo {
@@ -492,7 +493,7 @@ export default function AuthorityUsersPage() {
                       {u.email || <span style={{ color: "#8C98A0" }}>No email</span>}
                     </div>
                     <div style={{ fontSize: "0.73rem", color: "#55636D", marginTop: "2px" }}>
-                      {u.phone ? `+91 ${u.phone}` : "No phone"} {u.state ? `• ${u.state}` : ""}
+                      {u.phone ? displayPhone(u.phone) : "No phone"} {u.state ? `• ${u.state}` : ""}
                     </div>
                   </td>
 

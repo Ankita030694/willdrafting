@@ -109,7 +109,7 @@ const GHAZIABAD_SRO_HUBS = [
 const INITIAL_CHECKLIST = [
   {
     id: "item-1",
-    label: "Two Printed Copies of the Will Paper",
+    label: "Two Printed Copies of the Will Document",
     detail: "Printed on standard white A4 sheets. Under UP stamp laws, non-judicial stamp paper is not required.",
     checked: true,
   },
@@ -122,13 +122,13 @@ const INITIAL_CHECKLIST = [
   {
     id: "item-3",
     label: "Two Independent Adult Witnesses with Aadhaar",
-    detail: "Must carry original photo IDs and must not be heirs receiving any asset or legacy under the Will.",
+    detail: "Must carry original photo IDs and must not be beneficiaries receiving any asset or legacy under the Will.",
     checked: true,
   },
   {
     id: "item-4",
-    label: "Doctor Sound Mind Note (MBBS / MD)",
-    detail: "Strongly advised for senior citizens aged 60+. Certifies Will mental health, soundness, and lucidity.",
+    label: "Doctor Mental Fitness Certificate (MBBS / MD)",
+    detail: "Strongly advised for senior citizens aged 60+. Certifies testamentary mental health, soundness, and lucidity.",
     checked: false,
   },
   {
@@ -139,20 +139,20 @@ const INITIAL_CHECKLIST = [
   },
   {
     id: "item-6",
-    label: "GDA Allotment Letter / Filed Sale Deed",
-    detail: "Photocopy of allotment, possession letter, or sale deed for Ghaziabad Development Office flats or plots.",
+    label: "GDA Allotment Letter / Registered Sale Deed",
+    detail: "Photocopy of allotment, possession letter, or sale deed for Ghaziabad Development Authority flats or plots.",
     checked: false,
   },
   {
     id: "item-7",
-    label: "Ghaziabad Nagar Nigam Asset Tax Receipt",
-    detail: "Recent city house tax bill confirming city assessment and asset location details.",
+    label: "Ghaziabad Nagar Nigam Property Tax Receipt",
+    detail: "Recent municipal house tax bill confirming municipal assessment and property location details.",
     checked: false,
   },
   {
     id: "item-8",
-    label: "High-Rise Society Allotment / AOA Share Paper",
-    detail: "flat ownership papers for East Zone, Vaishali, West Zone, or Raj Nagar Extension societies.",
+    label: "High-Rise Society Allotment / AOA Share Certificate",
+    detail: "flat ownership documents for Indirapuram, Vaishali, Vasundhara, or Raj Nagar Extension societies.",
     checked: false,
   },
 ];
@@ -230,7 +230,7 @@ export default function GhaziabadLocationClient({ faqs }: Props) {
             <div className="lg:col-span-7 space-y-6">
               <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/10 text-rose-300 text-xs font-bold tracking-wide uppercase backdrop-blur-xs border border-white/10">
                 <Landmark className="w-3.5 h-3.5 text-[#C65378]" />
-                <span>GHAZIABAD &amp; UP NCR estate DESK</span>
+                <span>GHAZIABAD &amp; UP NCR SUCCESSION DESK</span>
               </div>
 
               {/* Strictly 1 H1 Tag: Length 55 characters */}
@@ -239,7 +239,7 @@ export default function GhaziabadLocationClient({ faqs }: Props) {
               </h1>
 
               <p className="text-base sm:text-lg text-slate-200 leading-relaxed font-normal max-w-2xl">
-                Draft an airtight, legally enforceable Will for your East Zone high-rise flats, GDA freehold plots, Vaishali flats, and Tech Belt shop units. Enjoy senior lawyer talk, UP IGRSUP slot help, and Section 31 doorstep filing.
+                Draft an airtight, legally enforceable Will for your Indirapuram high-rise flats, GDA freehold plots, Vaishali flats, and Sahibabad shop units. Enjoy senior lawyer consultation, UP IGRSUP slot help, and Section 31 doorstep registration.
               </p>
 
               <div className="pt-2 flex flex-col sm:flex-row items-stretch sm:items-center gap-4">
@@ -255,7 +255,7 @@ export default function GhaziabadLocationClient({ faqs }: Props) {
                   href="/contact"
                   className="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-full bg-white/10 text-white font-bold text-sm sm:text-base hover:bg-white/20 transition-all border border-white/20 text-center"
                 >
-                  <span>Book Lawyer Talk</span>
+                  <span>Book Lawyer Consultation</span>
                 </a>
               </div>
 
@@ -333,11 +333,11 @@ export default function GhaziabadLocationClient({ faqs }: Props) {
             <div className="p-4 sm:p-5 rounded-2xl bg-white border border-slate-200/80 shadow-xs">
               <div className="text-2xl sm:text-3xl font-black text-[#C65378]">5+ SROs</div>
               <div className="text-xs sm:text-sm font-bold text-slate-900 mt-1">Ghaziabad Sub-Registrars</div>
-              <p className="text-[11px] text-slate-500 mt-0.5">Collectorate, Tech Belt, Modi Nagar &amp; Loni</p>
+              <p className="text-[11px] text-slate-500 mt-0.5">Collectorate, Sahibabad, Modi Nagar &amp; Loni</p>
             </div>
             <div className="p-4 sm:p-5 rounded-2xl bg-white border border-slate-200/80 shadow-xs">
               <div className="text-2xl sm:text-3xl font-black text-slate-900">GDA &amp; AOA</div>
-              <div className="text-xs sm:text-sm font-bold text-slate-900 mt-1">Direct Name Change Support</div>
+              <div className="text-xs sm:text-sm font-bold text-slate-900 mt-1">Direct Mutation Support</div>
               <p className="text-[11px] text-slate-500 mt-0.5">Valid for society flats &amp; Nagar Nigam ledgers</p>
             </div>
           </div>
@@ -461,10 +461,10 @@ export default function GhaziabadLocationClient({ faqs }: Props) {
               <div className="rounded-3xl bg-white border-l-[6px] border-l-[#C65378] border border-slate-200/90 p-6 md:p-8 shadow-xs">
                 <div className="flex items-center gap-2 text-xs font-black uppercase tracking-wider text-[#C65378] mb-3">
                   <Sparkles className="w-4 h-4 text-[#C65378]" />
-                  <span>GHAZIABAD ESTATE estate BRIEF</span>
+                  <span>GHAZIABAD ESTATE SUCCESSION BRIEF</span>
                 </div>
                 <h2 className="text-xl md:text-2xl font-extrabold text-slate-900 tracking-tight leading-snug mb-6">
-                  Key Highlights: Will Making &amp; Filing in Ghaziabad
+                  Key Highlights: Will Making &amp; Registration in Ghaziabad
                 </h2>
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                   <div className="p-4 rounded-2xl bg-slate-50/70 border border-slate-100 space-y-1.5">
@@ -473,7 +473,7 @@ export default function GhaziabadLocationClient({ faqs }: Props) {
                       <span>your choice Filing</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Will filing is your choice under Section 18(e) of the Filing Act, 1908. An plain Will signed before two witnesses is legally valid, but official Book III SRO filing provides absolute truth against asset fights.
+                      Will registration is your choice under Section 18(e) of the Registration Act, 1908. An unregistered Will signed before two witnesses is legally valid, but official Book III SRO registration provides absolute truth against property disputes.
                     </p>
                   </div>
 
@@ -483,7 +483,7 @@ export default function GhaziabadLocationClient({ faqs }: Props) {
                       <span>Probate not needed</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Ghaziabad lies outside presidency town limits under the Allahabad High Court. Under Section 213 of the Indian estate Act, court probate is fully not needed in Uttar Pradesh, enabling direct title transfer with a filed Will.
+                      Court probate is fully not needed in Uttar Pradesh, enabling direct title transfer with a registered Will.
                     </p>
                   </div>
 
@@ -493,17 +493,17 @@ export default function GhaziabadLocationClient({ faqs }: Props) {
                       <span>Zero UP Stamp Duty</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Wills are fully exempt from stamp duty across Uttar Pradesh. You only pay a flat nominal ₹100 filing fee plus nominal scanning charges at the SRO office via the official UP IGRSUP portal.
+                      Wills are fully exempt from stamp duty across Uttar Pradesh. You only pay a flat nominal ₹100 registration fee plus nominal scanning charges at the SRO office via the official UP IGRSUP portal.
                     </p>
                   </div>
 
                   <div className="p-4 rounded-2xl bg-slate-50/70 border border-slate-100 space-y-1.5">
                     <div className="flex items-center gap-2 font-bold text-sm text-slate-900">
                       <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0" />
-                      <span>GDA &amp; AOA Society Name Change</span>
+                      <span>GDA &amp; AOA Society Mutation</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      A filed Will expedites ownership name change with the Ghaziabad Development Office (GDA), Ghaziabad Nagar Nigam asset tax rolls, and high-rise flat Owners groups across East Zone and Vaishali.
+                      A registered Will expedites ownership mutation with the Ghaziabad Development Authority (GDA), Ghaziabad Nagar Nigam property tax rolls, and high-rise flat Owners groups across Indirapuram and Vaishali.
                     </p>
                   </div>
                 </div>
@@ -521,10 +521,10 @@ export default function GhaziabadLocationClient({ faqs }: Props) {
                   1. Will Drafting &amp; Legal Framework in Ghaziabad
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Will drafting and estate planning across Ghaziabad district are governed by the <strong>Indian estate Act, 1925</strong>, the <strong>Filing Act, 1908</strong>, and the <strong>UP flat (Promotion of Construction, Ownership &amp; Maintenance) Act, 2010</strong>. Any adult single of sound mind can legally bequeath self-acquired high-rise apartments, freehold plots, plant manufacturing units, and financial investments.
+                  Will drafting and succession planning across Ghaziabad district are governed by the <strong>Indian Succession Act, 1925</strong>, the <strong>Registration Act, 1908</strong>, and the <strong>UP flat (Promotion of Construction, Ownership &amp; Maintenance) Act, 2010</strong>. Any adult individual of sound mind can legally bequeath self-acquired high-rise apartments, freehold plots, industrial manufacturing units, and financial investments.
                 </p>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Ghaziabad represents a complex confluence of modern NCR high-density home corridors (East Zone, Vaishali, West Zone, Raj Nagar Extension) alongside extensive plant belts in Tech Belt and plotted family kothis in Raj Nagar and Kavi Nagar. Without an expertly drafted Will, surviving legal heirs face protracted office friction across GDA asset desks, city tax counters, and society care boards.
+                  Ghaziabad represents a complex confluence of modern NCR high-density home corridors (Indirapuram, Vaishali, Vasundhara, Raj Nagar Extension) alongside extensive industrial belts in Sahibabad and plotted family kothis in Raj Nagar and Kavi Nagar. Without an expertly drafted Will, surviving legal heirs face protracted administrative friction across GDA property desks, municipal tax counters, and society care boards.
                 </p>
               </div>
 
@@ -535,7 +535,7 @@ export default function GhaziabadLocationClient({ faqs }: Props) {
                   </span>
                   <h3 className="font-bold text-sm text-slate-900">Legal health</h3>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    The Will maker must be a major aged 18 years or older with sound Will mental health (Section 59).
+                    The Will maker must be a major aged 18 years or older with sound testamentary mental health (Section 59).
                   </p>
                 </div>
 
@@ -555,7 +555,7 @@ export default function GhaziabadLocationClient({ faqs }: Props) {
                   </span>
                   <h3 className="font-bold text-sm text-slate-900">Two Witnesses</h3>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    Must be signed in the physical presence of at least two adult adult witnesses (Section 63).
+                    Must be signed in the physical presence of at least two adult witnesses (Section 63).
                   </p>
                 </div>
 
@@ -563,9 +563,9 @@ export default function GhaziabadLocationClient({ faqs }: Props) {
                   <span className="w-8 h-8 rounded-xl bg-rose-50 text-[#C65378] flex items-center justify-center font-bold text-sm">
                     <ShieldCheck className="w-4 h-4" />
                   </span>
-                  <h3 className="font-bold text-sm text-slate-900">Non-Heir</h3>
+                  <h3 className="font-bold text-sm text-slate-900">Non-Beneficiary</h3>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    Witnesses and their spouses must not receive any legacy or asset under the Will (Section 67).
+                    Witnesses and their spouses must not receive any legacy or property under the Will (Section 67).
                   </p>
                 </div>
               </div>
@@ -576,16 +576,16 @@ export default function GhaziabadLocationClient({ faqs }: Props) {
               <div className="space-y-2">
                 <div className="flex items-center gap-2 text-xs font-black uppercase tracking-wider text-[#C65378]">
                   <FileQuestion className="w-4 h-4 text-[#C65378]" />
-                  <span>filing STATUS</span>
+                  <span>REGISTRATION STATUS</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  2. Is Will Filing Needed in Ghaziabad?
+                  2. Is Will Registration Mandatory in Ghaziabad?
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Under Section 18(e) of the Filing Act, 1908, the filing of a Will Will is strictly <strong>your choice</strong>. An plain Will signed on standard white paper before two independent witnesses is legally valid and admissible in court.
+                  Under Section 18(e) of the Registration Act, 1908, the registration of a testamentary Will is strictly <strong>your choice</strong>. An unregistered Will signed on standard white paper before two independent witnesses is legally valid and admissible in court.
                 </p>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  However, with rapidly escalating real estate valuations along East Zone, Vaishali, and Raj Nagar Extension, senior lawyers strongly advise formal filing at the SRO office. An official Book III filing eliminates suspicion of forged signatures and guarantees seamless ownership transfer across state agencies.
+                  However, with rapidly escalating real estate valuations along Indirapuram, Vaishali, and Raj Nagar Extension, senior lawyers strongly advise formal registration at the SRO office. An official Book III registration eliminates suspicion of forged signatures and guarantees seamless ownership transfer across state agencies.
                 </p>
               </div>
 
@@ -594,9 +594,9 @@ export default function GhaziabadLocationClient({ faqs }: Props) {
                 <table className="w-full text-left border-collapse text-xs sm:text-sm">
                   <thead>
                     <tr className="bg-slate-100/80 border-b border-slate-200 text-slate-800">
-                      <th className="p-4 font-bold">Estate Parameter</th>
-                      <th className="p-4 font-bold text-rose-900 bg-rose-50/60">Filed Will (Ghaziabad SRO)</th>
-                      <th className="p-4 font-bold text-slate-800 bg-slate-50/60">Plain Will (Plain Paper)</th>
+                      <th className="p-4 font-bold">Succession Parameter</th>
+                      <th className="p-4 font-bold text-rose-900 bg-rose-50/60">Registered Will (Ghaziabad SRO)</th>
+                      <th className="p-4 font-bold text-slate-800 bg-slate-50/60">Unregistered Will (Plain Paper)</th>
                     </tr>
                   </thead>
                   <tbody className="divide-y divide-slate-100 text-slate-700">
@@ -606,14 +606,14 @@ export default function GhaziabadLocationClient({ faqs }: Props) {
                       <td className="p-4 bg-slate-50/20">Stored privately; open to loss, destruction, or theft</td>
                     </tr>
                     <tr>
-                      <td className="p-4 font-semibold">Protection from Fight</td>
+                      <td className="p-4 font-semibold">Protection from Challenge</td>
                       <td className="p-4 bg-rose-50/20">High legal proof of genuine signing</td>
                       <td className="p-4 bg-slate-50/20">open to claims of fraud, coercion, or forgery</td>
                     </tr>
                     <tr>
-                      <td className="p-4 font-semibold">GDA Asset Name Change</td>
-                      <td className="p-4 bg-rose-50/20">Direct name change upon presenting certified copy</td>
-                      <td className="p-4 bg-slate-50/20">GDA officials demand public notices, sworn notes &amp; heavy bonds</td>
+                      <td className="p-4 font-semibold">GDA Property Mutation</td>
+                      <td className="p-4 bg-rose-50/20">Direct mutation upon presenting certified copy</td>
+                      <td className="p-4 bg-slate-50/20">GDA officials demand public notices, affidavits &amp; heavy bonds</td>
                     </tr>
                     <tr>
                       <td className="p-4 font-semibold">High-Rise AOA Transfer</td>
@@ -622,7 +622,7 @@ export default function GhaziabadLocationClient({ faqs }: Props) {
                     </tr>
                     <tr>
                       <td className="p-4 font-semibold">Nagar Nigam Tax Records</td>
-                      <td className="p-4 bg-rose-50/20">Accepted by City Zonal Officers right away</td>
+                      <td className="p-4 bg-rose-50/20">Accepted by Municipal Zonal Officers right away</td>
                       <td className="p-4 bg-slate-50/20">Subject to third-party heir objections during public window</td>
                     </tr>
                     <tr>
@@ -646,10 +646,10 @@ export default function GhaziabadLocationClient({ faqs }: Props) {
                   3. Ghaziabad Probate Law: Exemption Across Uttar Pradesh
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  One of the most persistent misconceptions among Ghaziabad asset owners is whether probate from a civil court or High Court is legally needed before inheriting real estate. The clear legal answer is <strong>no</strong>.
+                  One of the most persistent misconceptions among Ghaziabad property owners is whether probate from a civil court or High Court is legally mandatory before inheriting real estate. The clear legal answer is <strong>no</strong>.
                 </p>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Under Section 213 read with Section 57(a) and 57(b) of the Indian estate Act, 1925, probate is needed solely for Wills signed within or assets situated within the historical presidency towns of Mumbai, Kolkata, and Chennai. The territorial area of the original side of high courts applies only to those three cities. Ghaziabad is a non-presidency district governed by the Allahabad High Court, where court probate is fully your choice.
+                  Probate is no longer mandatory anywhere in India. The Repealing and Amending Act, 2025 removed Section 213, the old rule for Mumbai, Kolkata, and Chennai.
                 </p>
               </div>
 
@@ -662,23 +662,23 @@ export default function GhaziabadLocationClient({ faqs }: Props) {
                     Allahabad High Court rulings
                   </h3>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                    The Allahabad High Court in landmark rulings including <em>Smt. Vimla v. Shankarlal</em> and subsequent division bench decisions reaffirmed that getting probate is not a condition precedent to set up rights under a Will in Uttar Pradesh. A filed Will is fully operational for GDA name change, banking access, and apartment estate.
+                    The Allahabad High Court in landmark rulings including <em>Smt. Vimla v. Shankarlal</em> and subsequent division bench decisions reaffirmed that getting probate is not a condition precedent to establish rights under a Will in Uttar Pradesh. A registered Will is fully operational for GDA mutation, banking access, and apartment succession.
                   </p>
                   <div className="pt-2 text-xs text-slate-500 flex items-center gap-1.5">
                     <Check className="w-3.5 h-3.5 text-emerald-600" />
-                    <span>Enables immediate asset transfer without High Court delays</span>
+                    <span>Enables immediate asset transmission without High Court delays</span>
                   </div>
                 </div>
 
                 <div className="bg-white rounded-3xl border border-rose-200 p-6 shadow-xs space-y-3 bg-rose-50/30">
                   <span className="px-3 py-1 rounded-full bg-rose-100 text-[#C65378] text-xs font-extrabold uppercase">
-                    Voluntary Filings: High-Value Fights
+                    Voluntary Filings: High-Value Disputes
                   </span>
                   <h3 className="font-bold text-base text-slate-900">
                     When is Probate Filed in Ghaziabad District Court?
                   </h3>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                    An executor may voluntarily file for probate or letters of management before the District Judge in Ghaziabad only if hostile co-heirs file split suits or contest the Will maker&apos;s mental capacity. A grant of probate provides an undisputed judgment <em>in rem</em> that conclusively settles ownership.
+                    An executor may voluntarily file for probate or letters of administration before the District Judge in Ghaziabad only if hostile co-heirs file partition suits or contest the Will maker&apos;s mental capacity. A grant of probate provides an undisputed judgment <em>in rem</em> that conclusively settles ownership.
                   </p>
                   <div className="pt-2 text-xs text-slate-500 flex items-center gap-1.5">
                     <AlertTriangle className="w-3.5 h-3.5 text-[#C65378]" />
@@ -693,13 +693,13 @@ export default function GhaziabadLocationClient({ faqs }: Props) {
               <div className="space-y-2">
                 <div className="flex items-center gap-2 text-xs font-black uppercase tracking-wider text-[#C65378]">
                   <MapPin className="w-4 h-4 text-[#C65378]" />
-                  <span>SRO area DIRECTORY</span>
+                  <span>SRO JURISDICTION DIRECTORY</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
                   4. Ghaziabad SRO Offices: SRO Directory Guide
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Ghaziabad operates designated SRO Offices under the Stamps and Filing Office Uttar Pradesh (IGRSUP). Under Section 32 of the Filing Act, your Will can be filed at the SRO office having area over your safe home or where any portion of your land and flats is situated.
+                  Ghaziabad operates designated SRO Offices under the Stamps and Registration Department Uttar Pradesh (IGRSUP). Under Section 32 of the Registration Act, your Will can be registered at the SRO office having jurisdiction over your safe home or where any portion of your immovable property is situated.
                 </p>
               </div>
 
@@ -748,7 +748,7 @@ export default function GhaziabadLocationClient({ faqs }: Props) {
                   <div className="flex flex-wrap items-center justify-between gap-3 pb-3 border-b border-slate-200">
                     <div>
                       <span className="text-xs font-bold uppercase tracking-wider text-[#C65378] block">
-                        Ghaziabad Filing District
+                        Ghaziabad Registration District
                       </span>
                       <h3 className="text-lg font-extrabold text-slate-900">
                         {activeHubData.sro}
@@ -777,7 +777,7 @@ export default function GhaziabadLocationClient({ faqs }: Props) {
 
                   <div className="pt-3 flex flex-wrap gap-4 items-center justify-between border-t border-slate-200/70 text-xs">
                     <span className="text-slate-500">
-                      Official IGR Portal: <strong>igrsup.gov.in (Stamps &amp; Filing UP)</strong>
+                      Official IGR Portal: <strong>igrsup.gov.in (Stamps &amp; Registration UP)</strong>
                     </span>
                     <a
                       href="/contact"
@@ -802,7 +802,7 @@ export default function GhaziabadLocationClient({ faqs }: Props) {
                   5. Regional Cities: Area-Wise Will Drafting in Ghaziabad
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Real estate assets in Ghaziabad span high-rise flats along East Zone and Vaishali, planned GDA plotted developments in West Zone and Raj Nagar, expanding home corridors in Raj Nagar Extension, and major plant centers in Tech Belt and Tronica City. Our estate lawyers deliver custom legal drafting, UP IGRSUP token scheduling, and SRO support across all key micro-markets:
+                  Real estate assets in Ghaziabad span high-rise flats along Indirapuram and Vaishali, planned GDA plotted developments in Vasundhara and Raj Nagar, expanding home corridors in Raj Nagar Extension, and major industrial centers in Sahibabad and Tronica City. Our estate lawyers deliver custom legal drafting, UP IGRSUP token scheduling, and SRO support across all key micro-markets:
                 </p>
               </div>
 
@@ -816,16 +816,16 @@ export default function GhaziabadLocationClient({ faqs }: Props) {
                         Prime NCR High-Rise Corridor
                       </span>
                       <span className="text-[11px] font-semibold text-slate-500 bg-slate-100 px-2.5 py-1 rounded-lg">
-                        SRO Tech Belt (Trans-Hindon)
+                        SRO Sahibabad (Trans-Hindon)
                       </span>
                     </div>
 
                     <h3 className="font-extrabold text-lg text-slate-900 group-hover:text-[#C65378] transition-colors">
-                      Will Drafting Services in East Zone &amp; Ahinsa Khand
+                      Will Drafting Services in Indirapuram &amp; Ahinsa Khand
                     </h3>
 
                     <div className="flex flex-wrap gap-1.5 text-[11px] text-slate-600">
-                      <span className="px-2 py-0.5 rounded-md bg-slate-100 font-medium">East Zone</span>
+                      <span className="px-2 py-0.5 rounded-md bg-slate-100 font-medium">Indirapuram</span>
                       <span className="px-2 py-0.5 rounded-md bg-slate-100 font-medium">Ahinsa Khand 1 &amp; 2</span>
                       <span className="px-2 py-0.5 rounded-md bg-slate-100 font-medium">Shipra Sun City</span>
                       <span className="px-2 py-0.5 rounded-md bg-slate-100 font-medium">Vaibhav Khand</span>
@@ -833,16 +833,16 @@ export default function GhaziabadLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Specialized <strong>Will drafting services in East Zone</strong> for premier multi-story societies, luxury apartments, and penthouses. Codifies high-rise apartment transfers under the UP Apartment Act, 2010, AOA maintenance substitutions, allotted basement car parkings, and equity portfolios to prevent estate conflicts among heirs.
+                      Specialized <strong>Will drafting services in Indirapuram</strong> for premier multi-story societies, luxury apartments, and penthouses. Codifies high-rise apartment transfers under the UP Apartment Act, 2010, AOA maintenance substitutions, allotted basement car parkings, and equity portfolios to prevent inheritance conflicts among heirs.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
                       <div className="flex items-center gap-2 font-bold text-slate-900">
                         <Building className="w-3.5 h-3.5 text-[#C65378]" />
-                        <span>SRO Hub: Tech Belt, Site IV Trans-Hindon</span>
+                        <span>SRO Hub: Sahibabad, Site IV Trans-Hindon</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        IGRSUP token booking, lawyer support, and Section 31 doorstep signing for elderly residents in East Zone.
+                        IGRSUP token booking, lawyer support, and Section 31 doorstep signing for elderly residents in Indirapuram.
                       </p>
                     </div>
                   </div>
@@ -855,7 +855,7 @@ export default function GhaziabadLocationClient({ faqs }: Props) {
                       aria-label="Will Drafting Services in Indirapuram"
                       className="inline-flex items-center gap-1.5 text-xs font-bold text-[#C65378] hover:text-[#a13c5d] group-hover:translate-x-0.5 transition-all"
                     >
-                      <span>Draft East Zone Will</span>
+                      <span>Draft Indirapuram Will</span>
                       <ArrowRight className="w-3.5 h-3.5" />
                     </Link>
                   </div>
@@ -870,7 +870,7 @@ export default function GhaziabadLocationClient({ faqs }: Props) {
                         Delhi-NCR Border Premium Zone
                       </span>
                       <span className="text-[11px] font-semibold text-slate-500 bg-slate-100 px-2.5 py-1 rounded-lg">
-                        SRO Tech Belt (Trans-Hindon)
+                        SRO Sahibabad (Trans-Hindon)
                       </span>
                     </div>
 
@@ -886,22 +886,22 @@ export default function GhaziabadLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Customized <strong>Will drafting services in Vaishali</strong> and Kaushambi for gated home societies, independent builder floors, and doctor clinics. Seamlessly integrates interstate asset planning for families with assets straddling Delhi and Ghaziabad, bank lockers, and clear life-interest rules for surviving spouses.
+                      Customized <strong>Will drafting services in Vaishali</strong> and Kaushambi for gated housing societies, independent builder floors, and doctor clinics. Seamlessly integrates interstate asset planning for families with properties straddling Delhi and Ghaziabad, bank lockers, and clear life-interest rules for surviving spouses.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
                       <div className="flex items-center gap-2 font-bold text-slate-900">
                         <Building className="w-3.5 h-3.5 text-[#C65378]" />
-                        <span>SRO Hub: Trans-Hindon Office Office</span>
+                        <span>SRO Hub: Trans-Hindon Administrative Office</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Dual-state estate planning, society share transfers, and rapid Book III registry signing.
+                        Dual-state succession planning, society share transfers, and rapid Book III registry signing.
                       </p>
                     </div>
                   </div>
 
                   <div className="pt-4 mt-4 border-t border-slate-100 flex items-center justify-between">
-                    <span className="text-xs font-bold text-slate-500">Shop &amp; Home</span>
+                    <span className="text-xs font-bold text-slate-500">Commercial &amp; Home</span>
                     <Link
                       href="/start"
                       onClick={handleStartDraft}
@@ -920,35 +920,35 @@ export default function GhaziabadLocationClient({ faqs }: Props) {
                     <div className="flex items-center justify-between gap-2">
                       <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-rose-50 text-[#C65378] border border-rose-100">
                         <MapPin className="w-3.5 h-3.5" />
-                        Plotted &amp; Plant Micro-Market
+                        Plotted &amp; Industrial Micro-Market
                       </span>
                       <span className="text-[11px] font-semibold text-slate-500 bg-slate-100 px-2.5 py-1 rounded-lg">
-                        SRO Tech Belt
+                        SRO Sahibabad
                       </span>
                     </div>
 
                     <h3 className="font-extrabold text-lg text-slate-900 group-hover:text-[#C65378] transition-colors">
-                      Will Drafting Services in West Zone &amp; Tech Belt
+                      Will Drafting Services in Vasundhara &amp; Sahibabad
                     </h3>
 
                     <div className="flex flex-wrap gap-1.5 text-[11px] text-slate-600">
-                      <span className="px-2 py-0.5 rounded-md bg-slate-100 font-medium">West Zone Sectors 1-19</span>
-                      <span className="px-2 py-0.5 rounded-md bg-slate-100 font-medium">Tech Belt</span>
+                      <span className="px-2 py-0.5 rounded-md bg-slate-100 font-medium">Vasundhara Sectors 1-19</span>
+                      <span className="px-2 py-0.5 rounded-md bg-slate-100 font-medium">Sahibabad</span>
                       <span className="px-2 py-0.5 rounded-md bg-slate-100 font-medium">Brij Vihar</span>
-                      <span className="px-2 py-0.5 rounded-md bg-slate-100 font-medium">Site IV Plant</span>
+                      <span className="px-2 py-0.5 rounded-md bg-slate-100 font-medium">Site IV Industrial</span>
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Full <strong>Will drafting services in West Zone</strong> and Sahibabad catering to GDA plotted duplexes, row houses, and Site IV manufacturing units. Protects plant leasehold transfers, MSME enterprise estate, partnership equity bequests, and home assets from bureaucratic delays.
+                      Full <strong>Will drafting services in Vasundhara</strong> and Sahibabad catering to GDA plotted duplexes, row houses, and Site IV manufacturing units. Protects industrial leasehold transfers, MSME enterprise succession, partnership equity bequests, and home assets from bureaucratic delays.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
                       <div className="flex items-center gap-2 font-bold text-slate-900">
                         <Factory className="w-3.5 h-3.5 text-[#C65378]" />
-                        <span>SRO Hub: Tech Belt Plant Area Office</span>
+                        <span>SRO Hub: Sahibabad Industrial Area Office</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Plant lease estate, GDA plotted land gift, and lawyer-vetted shop clauses.
+                        Industrial lease succession, GDA plotted land gift, and lawyer-vetted shop clauses.
                       </p>
                     </div>
                   </div>
@@ -961,7 +961,7 @@ export default function GhaziabadLocationClient({ faqs }: Props) {
                       aria-label="Will Drafting Services in Vasundhara"
                       className="inline-flex items-center gap-1.5 text-xs font-bold text-[#C65378] hover:text-[#a13c5d] group-hover:translate-x-0.5 transition-all"
                     >
-                      <span>Draft West Zone Will</span>
+                      <span>Draft Vasundhara Will</span>
                       <ArrowRight className="w-3.5 h-3.5" />
                     </Link>
                   </div>
@@ -992,7 +992,7 @@ export default function GhaziabadLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Tailored <strong>Will drafting services in Raj Nagar Extension</strong> for first-generation flat buyers, modern home complexes, and township apartments along the NH-58 bypass. Formulates explicit alternate heirs, minor child care trusts, and smooth GDA city registry name change protocols.
+                      Tailored <strong>Will drafting services in Raj Nagar Extension</strong> for first-generation flat buyers, modern housing complexes, and township apartments along the NH-58 bypass. Formulates explicit alternate beneficiaries, minor guardianship trusts, and smooth GDA municipal registry mutation protocols.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1045,7 +1045,7 @@ export default function GhaziabadLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Executive <strong>Will drafting services in Raj Nagar</strong> and Kavi Nagar for established heritage kothis, senior civil servant retirements, and Kavi Nagar Plant Area shop assets. Integrates medical doctor soundness papers, family deal trusts, and clear executor designations.
+                      Executive <strong>Will drafting services in Raj Nagar</strong> and Kavi Nagar for established heritage kothis, senior civil servant retirements, and Kavi Nagar Industrial Area commercial properties. Integrates medical doctor soundness certificates, family settlement trusts, and clear executor designations.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1098,7 +1098,7 @@ export default function GhaziabadLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Dedicated <strong>Will drafting services in Crossings Republik</strong> for multi-tower condominium owners, IT professionals, and corporate executives along the Delhi-Meerut Expressway. Structures joint tenancy survivorship, mutual fund transfer, and digital asset bequeathal across international areas.
+                      Dedicated <strong>Will drafting services in Crossings Republik</strong> for multi-tower condominium owners, IT professionals, and corporate executives along the Delhi-Meerut Expressway. Structures joint tenancy survivorship, mutual fund transmission, and digital asset bequeathal across international jurisdictions.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1107,7 +1107,7 @@ export default function GhaziabadLocationClient({ faqs }: Props) {
                         <span>SRO Hub: Trans-Hindon / Collectorate Registry Desk</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        High-density township society transfers, joint ownership estate, and online drafting delivery.
+                        High-density township society transfers, joint ownership succession, and online drafting delivery.
                       </p>
                     </div>
                   </div>
@@ -1132,7 +1132,7 @@ export default function GhaziabadLocationClient({ faqs }: Props) {
                     <div className="flex items-center justify-between gap-2">
                       <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-rose-50 text-[#C65378] border border-rose-100">
                         <MapPin className="w-3.5 h-3.5" />
-                        Regional Plant &amp; Agro Belt
+                        Regional Industrial &amp; Agro Belt
                       </span>
                       <span className="text-[11px] font-semibold text-slate-500 bg-slate-100 px-2.5 py-1 rounded-lg">
                         SRO Modi Nagar (Tehsil)
@@ -1140,18 +1140,18 @@ export default function GhaziabadLocationClient({ faqs }: Props) {
                     </div>
 
                     <h3 className="font-extrabold text-lg text-slate-900 group-hover:text-[#C65378] transition-colors">
-                      Will Drafting Services in Modi Nagar &amp; North Belt
+                      Will Drafting Services in Modi Nagar &amp; Muradnagar
                     </h3>
 
                     <div className="flex flex-wrap gap-1.5 text-[11px] text-slate-600">
                       <span className="px-2 py-0.5 rounded-md bg-slate-100 font-medium">Modi Nagar</span>
-                      <span className="px-2 py-0.5 rounded-md bg-slate-100 font-medium">North Belt</span>
+                      <span className="px-2 py-0.5 rounded-md bg-slate-100 font-medium">Muradnagar</span>
                       <span className="px-2 py-0.5 rounded-md bg-slate-100 font-medium">RRTS Belt</span>
                       <span className="px-2 py-0.5 rounded-md bg-slate-100 font-medium">Ordnance Factory Belt</span>
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Specialized <strong>Will drafting services in Modi Nagar</strong> and Muradnagar for family family lands, shop market shops along GT Road, and home assets near the RRTS corridor. Harmonizes farm land estate under the UP Revenue Code, 2006 to prevent tehsildar name change fights.
+                      Specialized <strong>Will drafting services in Modi Nagar</strong> and Muradnagar for ancestral family lands, commercial market shops along GT Road, and home properties near the RRTS corridor. Harmonizes farm land succession under the UP Revenue Code, 2006 to prevent tehsildar mutation disputes.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1160,13 +1160,13 @@ export default function GhaziabadLocationClient({ faqs }: Props) {
                         <span>SRO Hub: Tehsil Karyalaya, Modi Nagar</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        UP Revenue Code farmland estate, family asset partitioning, and rural SRO filing.
+                        UP Revenue Code farmland inheritance, ancestral property partitioning, and rural SRO registration.
                       </p>
                     </div>
                   </div>
 
                   <div className="pt-4 mt-4 border-t border-slate-100 flex items-center justify-between">
-                    <span className="text-xs font-bold text-slate-500">Farmland &amp; Shop Shops</span>
+                    <span className="text-xs font-bold text-slate-500">Farmland &amp; Commercial Shops</span>
                     <Link
                       href="/start"
                       onClick={handleStartDraft}
@@ -1185,7 +1185,7 @@ export default function GhaziabadLocationClient({ faqs }: Props) {
                     <div className="flex items-center justify-between gap-2">
                       <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-rose-50 text-[#C65378] border border-rose-100">
                         <MapPin className="w-3.5 h-3.5" />
-                        UPSIDC Plant Hub
+                        UPSIDC Industrial Hub
                       </span>
                       <span className="text-[11px] font-semibold text-slate-500 bg-slate-100 px-2.5 py-1 rounded-lg">
                         SRO Loni (Sub-Division)
@@ -1204,7 +1204,7 @@ export default function GhaziabadLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Expert <strong>Will drafting services in Loni</strong> and Tronica City for UPSIDC plant plots, garment units, packaging factories, and plotted layouts. Details plant plot leasehold transfers, manufacturing assets, and shop warehouse bequests with full regulatory compliance.
+                      Expert <strong>Will drafting services in Loni</strong> and Tronica City for UPSIDC industrial plots, garment units, packaging factories, and plotted layouts. Details industrial plot leasehold transfers, manufacturing assets, and commercial warehouse bequests with full regulatory compliance.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1213,7 +1213,7 @@ export default function GhaziabadLocationClient({ faqs }: Props) {
                         <span>SRO Hub: Sub-Divisional Office Complex, Loni</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        UPSIDC plant plot transfer compliance, trade license estate, and prompt SRO signing.
+                        UPSIDC industrial plot transfer compliance, trade license succession, and prompt SRO signing.
                       </p>
                     </div>
                   </div>
@@ -1245,7 +1245,7 @@ export default function GhaziabadLocationClient({ faqs }: Props) {
                   6. Step-by-Step SOP: Drafting to IGRSUP Ghaziabad Registry
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Follow this checked 5-stage legal operating step to create, sign, and file your Will before the SRO in Ghaziabad:
+                  Follow this checked 5-stage legal operating process to create, sign, and register your Will before the SRO in Ghaziabad:
                 </p>
               </div>
 
@@ -1301,7 +1301,7 @@ export default function GhaziabadLocationClient({ faqs }: Props) {
                       IGRSUP Token
                     </h3>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Schedule your slot on the UP Stamps &amp; Filing portal (igrsup.gov.in) and pay the ₹100 filing fee online.
+                      Schedule your slot on the UP Stamps &amp; Registration portal (igrsup.gov.in) and pay the ₹100 registration fee online.
                     </p>
                   </div>
                 </div>
@@ -1327,26 +1327,26 @@ export default function GhaziabadLocationClient({ faqs }: Props) {
               <div className="space-y-2">
                 <div className="flex items-center gap-2 text-xs font-black uppercase tracking-wider text-[#C65378]">
                   <Home className="w-4 h-4 text-[#C65378]" />
-                  <span>DOORSTEP filing FOR SENIORS</span>
+                  <span>DOORSTEP REGISTRATION FOR SENIORS</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  7. Section 31 Doorstep SRO Filing for Senior Citizens
+                  7. Section 31 Doorstep SRO Registration for Senior Citizens
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  For elderly, unwell, or bedridden citizens residing in Indirapuram, Vaishali, Vasundhara, or Raj Nagar, traveling to the SRO office can be a physical hardship. Under <strong>Section 31 of the Filing Act, 1908</strong>, the SRO possesses legal office to attend a private residence or hospital to register a Will.
+                  For elderly, unwell, or bedridden citizens residing in Indirapuram, Vaishali, Vasundhara, or Raj Nagar, traveling to the SRO office can be a physical hardship. Under <strong>Section 31 of the Registration Act, 1908</strong>, the SRO possesses legal authority to attend a private residence or hospital to register a Will.
                 </p>
               </div>
 
               <div className="bg-white rounded-3xl border border-slate-200/90 p-6 md:p-8 shadow-xs space-y-4">
                 <h3 className="font-bold text-base text-slate-900">
-                  How Doorstep SRO Filing Operates in Ghaziabad:
+                  How Doorstep SRO Registration Operates in Ghaziabad:
                 </h3>
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs sm:text-sm text-slate-700">
                   <div className="flex items-start gap-3 p-4 rounded-2xl bg-slate-50 border border-slate-100">
                     <CheckCircle2 className="w-5 h-5 text-emerald-600 shrink-0 mt-0.5" />
                     <div>
-                      <strong className="text-slate-900 block">Doctor Medical Paper</strong>
-                      <span className="text-slate-600">A filed MBBS or MD doctor certifies that the senior citizen is of sound mind but medically advised against traveling.</span>
+                      <strong className="text-slate-900 block">Doctor Medical Certificate</strong>
+                      <span className="text-slate-600">A registered MBBS or MD doctor certifies that the senior citizen is of sound mind but medically advised against traveling.</span>
                     </div>
                   </div>
 
@@ -1354,7 +1354,7 @@ export default function GhaziabadLocationClient({ faqs }: Props) {
                     <CheckCircle2 className="w-5 h-5 text-emerald-600 shrink-0 mt-0.5" />
                     <div>
                       <strong className="text-slate-900 block">visit Form</strong>
-                      <span className="text-slate-600">Our legal team drafts and submits the formal Section 31 special visit petition before the local Ghaziabad SRO.</span>
+                      <span className="text-slate-600">Our legal team drafts and submits the formal Section 31 special visit petition before the jurisdictional Ghaziabad SRO.</span>
                     </div>
                   </div>
 
@@ -1385,10 +1385,10 @@ export default function GhaziabadLocationClient({ faqs }: Props) {
                   <span>INTERACTIVE CHECKLIST</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  8. Paper Checklist for Ghaziabad SRO Offices
+                  8. Document Checklist for Ghaziabad SRO Offices
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Prepare your papers before scheduling your SRO appointment. You have organized <strong>{checkedCount} of {checklist.length}</strong> required papers:
+                  Prepare your documentation before scheduling your SRO appointment. You have organized <strong>{checkedCount} of {checklist.length}</strong> required documents:
                 </p>
               </div>
 
@@ -1431,13 +1431,13 @@ export default function GhaziabadLocationClient({ faqs }: Props) {
               <div className="space-y-2">
                 <div className="flex items-center gap-2 text-xs font-black uppercase tracking-wider text-[#C65378]">
                   <Building className="w-4 h-4 text-[#C65378]" />
-                  <span>asset DYNAMICS</span>
+                  <span>PROPERTY DYNAMICS</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  9. Ghaziabad Asset Types: GDA Flats, Plots &amp; Builder Floors
+                  9. Ghaziabad Property Types: GDA Flats, Plots &amp; Builder Floors
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Estate steps in Ghaziabad vary considerably depending on whether the asset is a high-rise society flat, a GDA freehold plot, or an plant lease:
+                  Succession processes in Ghaziabad vary considerably depending on whether the asset is a high-rise society flat, a GDA freehold plot, or an industrial lease:
                 </p>
               </div>
 
@@ -1447,10 +1447,10 @@ export default function GhaziabadLocationClient({ faqs }: Props) {
                     High-Rise flats
                   </span>
                   <h3 className="font-bold text-base text-slate-900">
-                    East Zone &amp; Vaishali Towers
+                    Indirapuram &amp; Vaishali Towers
                   </h3>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                    Under the UP flat Act, 2010, society nominees hold flat interests only in fiduciary trust. The filed Will directs the flat Owners group (AOA) to mutate membership and parking spaces without civil court intervention.
+                    Under the UP flat Act, 2010, society nominees hold flat interests only in fiduciary trust. The registered Will directs the flat Owners group (AOA) to mutate membership and parking spaces without civil court intervention.
                   </p>
                 </div>
 
@@ -1459,22 +1459,22 @@ export default function GhaziabadLocationClient({ faqs }: Props) {
                     GDA Freehold Plots
                   </span>
                   <h3 className="font-bold text-base text-slate-900">
-                    West Zone &amp; Raj Nagar Kothis
+                    Vasundhara &amp; Raj Nagar Kothis
                   </h3>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                    adult houses and plotted sectors require direct name change on Ghaziabad Development Office records. A certified copy of the filed Will is presented with an indemnity bond for direct name change into the legal heir&apos;s name.
+                    adult houses and plotted sectors require direct mutation on Ghaziabad Development Authority records. A certified copy of the registered Will is presented with an indemnity bond for direct mutation into the legal heir&apos;s name.
                   </p>
                 </div>
 
                 <div className="bg-white rounded-3xl border border-slate-200/90 p-6 shadow-xs space-y-3">
                   <span className="px-3 py-1 rounded-full bg-emerald-100 text-emerald-800 text-xs font-bold uppercase">
-                    Plant Enterprises
+                    Industrial Enterprises
                   </span>
                   <h3 className="font-bold text-base text-slate-900">
-                    Tech Belt &amp; Kavi Nagar Units
+                    Sahibabad &amp; Kavi Nagar Units
                   </h3>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                    For plant plots in Tech Belt Site IV or Kavi Nagar, leasehold transfer with UPSIDC / GDA demands explicit Will gift of lease rights, partner equity shares, factory sheds, and heavy plant machinery.
+                    For industrial plots in Sahibabad Site IV or Kavi Nagar, leasehold transfer with UPSIDC / GDA demands explicit Will gift of lease rights, partner equity shares, factory sheds, and heavy plant machinery.
                   </p>
                 </div>
               </div>
@@ -1488,10 +1488,10 @@ export default function GhaziabadLocationClient({ faqs }: Props) {
                   <span>legal CHARGES</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  10. Official IGRSUP Ghaziabad Filing Fees &amp; Stamp Rules
+                  10. Official IGRSUP Ghaziabad Registration Fees &amp; Stamp Rules
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Unlike shop sale conveyances or gift deeds that attract 5% to 7% stamp duty in Uttar Pradesh, Will Wills are fully exempt from stamp duty. state filing fees in Ghaziabad are purely nominal:
+                  Unlike commercial sale conveyances or gift deeds that attract 5% to 7% stamp duty in Uttar Pradesh, testamentary Wills are fully exempt from stamp duty. state filing fees in Ghaziabad are purely nominal:
                 </p>
               </div>
 
@@ -1501,7 +1501,7 @@ export default function GhaziabadLocationClient({ faqs }: Props) {
                     <tr className="bg-slate-100/80 border-b border-slate-200 text-slate-800">
                       <th className="p-4 font-bold">Fee Component</th>
                       <th className="p-4 font-bold">Legal Amount</th>
-                      <th className="p-4 font-bold">Remittance Office</th>
+                      <th className="p-4 font-bold">Remittance Authority</th>
                     </tr>
                   </thead>
                   <tbody className="divide-y divide-slate-100 text-slate-700">
@@ -1511,7 +1511,7 @@ export default function GhaziabadLocationClient({ faqs }: Props) {
                       <td className="p-4">state of Uttar Pradesh</td>
                     </tr>
                     <tr>
-                      <td className="p-4 font-semibold">SRO Book III Filing Fee</td>
+                      <td className="p-4 font-semibold">SRO Book III Registration Fee</td>
                       <td className="p-4 font-bold text-[#C65378]">₹100 (Flat Legal Fee)</td>
                       <td className="p-4">IGRSUP Portal via e-Challan</td>
                     </tr>
@@ -1556,10 +1556,10 @@ export default function GhaziabadLocationClient({ faqs }: Props) {
                       Online Will Drafting
                     </h3>
                     <div className="text-3xl font-black text-slate-900">
-                      ₹1,990
+                      ₹2,490
                     </div>
                     <p className="text-xs text-slate-600">
-                      Ideal for single homeowners with GDA flats, bank accounts, and demat assets.
+                      Ideal for individual homeowners with GDA flats, bank accounts, and demat assets.
                     </p>
                     <ul className="space-y-2.5 text-xs text-slate-700 pt-3 border-t border-slate-100">
                       <li className="flex items-center gap-2">
@@ -1595,7 +1595,7 @@ export default function GhaziabadLocationClient({ faqs }: Props) {
                       Full
                     </span>
                     <h3 className="font-extrabold text-xl text-slate-900">
-                      Lawyer Talk
+                      Lawyer Consultation
                     </h3>
                     <div className="text-3xl font-black text-slate-900">
                       ₹4,990
@@ -1637,7 +1637,7 @@ export default function GhaziabadLocationClient({ faqs }: Props) {
                       Assisted SRO Signing
                     </span>
                     <h3 className="font-extrabold text-xl text-slate-900">
-                      Complete SRO Filing
+                      Complete SRO Registration
                     </h3>
                     <div className="text-3xl font-black text-slate-900">
                       ₹9,990
@@ -1648,7 +1648,7 @@ export default function GhaziabadLocationClient({ faqs }: Props) {
                     <ul className="space-y-2.5 text-xs text-slate-700 pt-3 border-t border-slate-100">
                       <li className="flex items-center gap-2">
                         <Check className="w-4 h-4 text-emerald-600 shrink-0" />
-                        <span>Everything in Talk</span>
+                        <span>Everything in Consultation</span>
                       </li>
                       <li className="flex items-center gap-2">
                         <Check className="w-4 h-4 text-emerald-600 shrink-0" />
@@ -1685,7 +1685,7 @@ export default function GhaziabadLocationClient({ faqs }: Props) {
                   12. Frequently Asked Questions: Will Drafting in Ghaziabad
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Clear, clear legal answers addressing Will drafting, GDA flat estate, and IGRSUP filing across Ghaziabad and Uttar Pradesh:
+                  Clear, clear legal answers addressing Will drafting, GDA flat estate, and IGRSUP registration across Ghaziabad and Uttar Pradesh:
                 </p>
               </div>
 
@@ -1712,7 +1712,7 @@ export default function GhaziabadLocationClient({ faqs }: Props) {
               <div className="space-y-2">
                 <div className="flex items-center gap-2 text-xs font-black uppercase tracking-wider text-[#C65378]">
                   <Scale className="w-4 h-4 text-[#C65378]" />
-                  <span>LEGAL offices &amp; STATUTES</span>
+                  <span>LEGAL AUTHORITIES &amp; STATUTES</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
                   13. Legal Citations &amp; UP Legal Portals for Ghaziabad
@@ -1725,19 +1725,19 @@ export default function GhaziabadLocationClient({ faqs }: Props) {
               <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                 <div className="bg-white rounded-2xl border border-slate-200/80 p-5 space-y-1.5 shadow-xs">
                   <span className="font-bold text-xs text-slate-900 block">
-                    Indian estate Act, 1925
+                    Indian Succession Act, 1925
                   </span>
                   <p className="text-xs text-slate-600">
-                    Section 59 (Sound mind), Section 63 (Two witnesses), Section 213 (Probate your choice outside presidency towns).
+                    Section 59 (Sound mind) and Section 63 (Two witnesses). Section 213, the old probate rule, was removed in December 2025.
                   </p>
                 </div>
 
                 <div className="bg-white rounded-2xl border border-slate-200/80 p-5 space-y-1.5 shadow-xs">
                   <span className="font-bold text-xs text-slate-900 block">
-                    Filing Act, 1908
+                    Registration Act, 1908
                   </span>
                   <p className="text-xs text-slate-600">
-                    Section 18(e) (your choice filing of wills), Section 31 (Special visit for filing at private home), Section 32 (Presentation persons).
+                    Section 18(e) (your choice filing of wills), Section 31 (Special visit for registration at private home), Section 32 (Presentation persons).
                   </p>
                 </div>
 
@@ -1746,7 +1746,7 @@ export default function GhaziabadLocationClient({ faqs }: Props) {
                     UP flat Act, 2010 &amp; GDA Bylaws
                   </span>
                   <p className="text-xs text-slate-600">
-                    UP flat (Promotion of Construction, Ownership &amp; Maintenance) Act, 2010 and Ghaziabad Development Office flat name change rules.
+                    UP flat (Promotion of Construction, Ownership &amp; Maintenance) Act, 2010 and Ghaziabad Development Authority flat name change rules.
                   </p>
                 </div>
 
@@ -1755,7 +1755,7 @@ export default function GhaziabadLocationClient({ faqs }: Props) {
                     UP IGRSUP Official Portal
                   </span>
                   <p className="text-xs text-slate-600">
-                    Stamps and Filing Office UP appointment portal: <code>igrsup.gov.in</code>.
+                    Stamps and Registration Department UP appointment portal: <code>igrsup.gov.in</code>.
                   </p>
                 </div>
               </div>
@@ -1764,10 +1764,10 @@ export default function GhaziabadLocationClient({ faqs }: Props) {
             {/* BOTTOM CONVERSION CTA BANNER */}
             <section className="rounded-3xl bg-gradient-to-br from-[#172228] to-[#212F35] text-white p-8 sm:p-12 text-center space-y-5 shadow-xl">
               <h3 className="text-2xl sm:text-3xl md:text-4xl font-extrabold text-white">
-                Protect Your Ghaziabad Assets &amp; Family Legacy
+                Protect Your Ghaziabad Properties &amp; Family Legacy
               </h3>
               <p className="text-sm sm:text-base text-slate-200 max-w-2xl mx-auto leading-relaxed">
-                Do not leave your hard-earned East Zone flats, GDA plots, or family assets to office delays. Draft a legally binding Will online today or consult our senior Allahabad High Court lawyers.
+                Do not leave your hard-earned Indirapuram flats, GDA plots, or family assets to administrative delays. Draft a legally binding Will online today or consult our senior Allahabad High Court lawyers.
               </p>
               <div className="pt-3 flex flex-col sm:flex-row items-center justify-center gap-4">
                 <a
@@ -1781,7 +1781,7 @@ export default function GhaziabadLocationClient({ faqs }: Props) {
                   href="/contact"
                   className="w-full sm:w-auto px-6 py-3.5 rounded-full bg-white/10 text-white font-bold text-sm sm:text-base hover:bg-white/20 transition-all border border-white/20"
                 >
-                  Book Lawyer Talk
+                  Book Lawyer Consultation
                 </a>
               </div>
             </section>
@@ -1871,7 +1871,7 @@ export default function GhaziabadLocationClient({ faqs }: Props) {
           >
             <div className="flex items-center justify-between pb-3 border-b border-slate-200">
               <span className="font-bold text-sm text-slate-900">
-                Visual Blueprint: Ghaziabad Will Drafting &amp; Asset Estate Framework
+                Visual Blueprint: Ghaziabad Will Drafting &amp; Property Succession Framework
               </span>
               <button
                 onClick={() => setShowHighResModal(false)}
@@ -1890,7 +1890,7 @@ export default function GhaziabadLocationClient({ faqs }: Props) {
               />
             </div>
             <div className="pt-3 flex items-center justify-between text-xs text-slate-500">
-              <span>Ghaziabad SRO Filed &amp; GDA / AOA Name Change Compliant</span>
+              <span>Ghaziabad SRO Registered &amp; GDA / AOA Mutation Compliant</span>
               <a
                 href="/start"
                 onClick={(e) => {

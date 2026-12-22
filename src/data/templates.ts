@@ -81,7 +81,7 @@ export const TEMPLATES_DATA: TemplateItem[] = [
     author: "Advocate Anuj Anand Malik",
     authorRole: "Senior Succession Counsel, AMA Legal Solutions",
     summary:
-      "Complete bilingual Bengali and English legal Will template (উইল বা ইচ্ছাপত্র ফরম্যাট বাংলা) compliant with Indian Succession Act 1925 s. 63, Dayabhaga School of Hindu Law 100% testamentary freedom, Calcutta High Court Section 213 Kolkata probate rules, and West Bengal e-Nathikaran SRO registration guidelines.",
+      "Complete bilingual Bengali and English legal Will template (উইল বা ইচ্ছাপত্র ফরম্যাট বাংলা) compliant with Indian Succession Act 1925 s. 63, Dayabhaga School of Hindu Law 100% testamentary freedom, Kolkata probate rules after December 2025, and West Bengal e-Nathikaran SRO registration guidelines.",
   },
   {
     id: "22",
@@ -115,7 +115,7 @@ export const TEMPLATES_DATA: TemplateItem[] = [
     author: "Advocate Anuj Anand Malik",
     authorRole: "Senior Succession Counsel, AMA Legal Solutions",
     summary:
-      "Complete bilingual Marathi and English legal Will template (मृत्यूपत्र / इच्छापत्र नमुना) compliant with Indian Succession Act 1925 s. 63, Bombay High Court probate rules under Section 213, MCS Act s. 154B-13 housing society rules, and IGR Maharashtra registration checklist.",
+      "Complete bilingual Marathi and English legal Will template (मृत्यूपत्र / इच्छापत्र नमुना) compliant with Indian Succession Act 1925 s. 63, Mumbai probate rules after December 2025, MCS Act s. 154B-13 housing society rules, and IGR Maharashtra registration checklist.",
   },
   {
     id: "20",
@@ -132,7 +132,7 @@ export const TEMPLATES_DATA: TemplateItem[] = [
     author: "Advocate Anuj Anand Malik",
     authorRole: "Senior Succession Counsel, AMA Legal Solutions",
     summary:
-      "Complete bilingual Tamil and English legal Will template (உயில் சாசனம் மாதிரி) compliant with Indian Succession Act 1925 s. 63, Chennai Presidency Town probate rules under Section 213, and TNREGINET Sub-Registrar Office execution checklist.",
+      "Complete bilingual Tamil and English legal Will template (உயில் சாசனம் மாதிரி) compliant with Indian Succession Act 1925 s. 63, Chennai probate rules after December 2025, and TNREGINET Sub-Registrar Office execution checklist.",
   },
   {
     id: "19",

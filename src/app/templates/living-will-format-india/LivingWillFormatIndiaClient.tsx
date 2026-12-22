@@ -185,7 +185,7 @@ const CHECKLIST_ITEMS = [
   {
     id: "check-1",
     label: "You are 18+ and Thinking Clearly",
-    subtext: "You understand your choices and are making this paper of your own free choice.",
+    subtext: "You understand your choices and are making this document of your own free choice.",
   },
   {
     id: "check-2",
@@ -225,7 +225,7 @@ const FAQS = [
   },
   {
     q: "Do I need stamp paper for a Living Will?",
-    a: "No stamp paper is needed. Under the Indian Stamp Act, 1899, stamp duty only applies to buying asset or shop agreements. Personal health directives like a Living Will carry zero stamp duty and can be printed on normal white A4 paper.",
+    a: "No stamp paper is needed. Under the Indian Stamp Act, 1899, stamp duty only applies to buying property or commercial agreements. Personal health directives like a Living Will carry zero stamp duty and can be printed on normal white A4 paper.",
   },
   {
     q: "Who can be my two witnesses?",
@@ -244,7 +244,7 @@ const FAQS = [
     a: "Yes, at any time. As long as you are healthy and thinking clearly, you can cancel your Living Will simply by writing a note or making a fresh one.",
   },
   {
-    q: "How is a Living Will different from a regular asset Will?",
+    q: "How is a Living Will different from a regular property Will?",
     a: "A regular Will deals with who gets your flat, money, and assets after your death. A Living Will (Advance Medical Directive) deals with your medical treatment choices while you are alive but unconscious. Everyone should have both.",
   },
   {
@@ -351,7 +351,7 @@ export default function LivingWillFormatIndiaClient() {
 
           {/* Subtitle Paragraph */}
           <p className="text-base sm:text-lg md:text-xl text-slate-200 leading-relaxed max-w-3xl mx-auto mb-8 font-normal">
-            Download our free, lawyer-drafted Living Will format updated for the January 2023 Supreme Court order. Learn notary witness signing rules, medical board steps, and protect your dignity.
+            Download our free, lawyer-drafted Living Will format updated for the January 2023 Supreme Court order. Learn notary attestation rules, medical board processes, and protect your dignity.
           </p>
 
           {/* CTA Buttons */}
@@ -491,7 +491,7 @@ export default function LivingWillFormatIndiaClient() {
             <div className="bg-slate-50 border border-slate-200 rounded-2xl p-4 text-xs text-slate-600">
               <div className="flex items-center gap-1.5 text-slate-900 font-bold mb-1">
                 <ShieldCheck className="w-4 h-4 text-[#5F7E75]" />
-                <span>Constitutional Office</span>
+                <span>Constitutional Authority</span>
               </div>
               <p className="leading-relaxed text-[11px]">
                 Drafted under Article 21 of the Indian Constitution & Supreme Court Order in Common Cause (M.A. 1699/2019).
@@ -552,7 +552,7 @@ export default function LivingWillFormatIndiaClient() {
                 1. What is a Living Will and Is It Legal in India?
               </h2>
               <p className="text-slate-700 leading-relaxed text-sm md:text-base">
-                A Living Will (also called an Advance Medical Directive) is a legal paper where you state your medical treatment choices in advance. If you ever become critically ill, slip into an irreversible coma, or are kept alive only on artificial machines with zero hope of recovery, this paper tells doctors what you want.
+                A Living Will (also called an Advance Medical Directive) is a legal document where you state your medical treatment choices in advance. If you ever become critically ill, slip into an irreversible coma, or are kept alive only on artificial machines with zero hope of recovery, this document tells doctors what you want.
               </p>
               <p className="text-slate-700 leading-relaxed text-sm md:text-base">
                 In a landmark ruling, the Supreme Court of India declared that every citizen has a constitutional right to live and die with dignity under Article 21. You have the right to refuse painful, artificial life-support machines if death is natural and unavoidable.
@@ -562,7 +562,7 @@ export default function LivingWillFormatIndiaClient() {
                   How the Supreme Court Simplified the Process in 2023
                 </p>
                 <p>
-                  Recognizing these bottlenecks, on 24 January 2023, a Constitution Bench headed by Justice K.M. Joseph simplified the entire step. Citizens no longer need to approach a magistrate to execute a Living Will. Witness Signing by a practicing Notary Public or Gazetted Officer is now sufficient, making the process fast, accessible, and practical.
+                  Recognizing these bottlenecks, on 24 January 2023, a Constitution Bench headed by Justice K.M. Joseph simplified the entire process. Citizens no longer need to approach a magistrate to execute a Living Will. Attestation by a practicing Notary Public or Gazetted Officer is now sufficient, making the process fast, accessible, and practical.
                 </p>
               </div>
             </section>
@@ -577,7 +577,7 @@ export default function LivingWillFormatIndiaClient() {
                 2. Legal Checklist: Advance Medical Directive Validity
               </h3>
               <p className="text-slate-700 leading-relaxed text-sm md:text-base">
-                Before printing your Living Will, review these legal essentials. Check each item to confirm that your paper adheres to current Indian legal standards.
+                Before printing your Living Will, review these legal essentials. Check each item to confirm that your document adheres to current Indian legal standards.
               </p>
 
               {/* Checklist Box */}
@@ -693,7 +693,7 @@ export default function LivingWillFormatIndiaClient() {
 
                 <div className="p-4 bg-rose-50/60 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-slate-700">
                   <span className="text-center sm:text-left">
-                    Need a full estate plan covering both your Living Will and asset Will?
+                    Need a full estate plan covering both your Living Will and property Will?
                   </span>
                   <a
                     href="/start"
@@ -740,17 +740,17 @@ export default function LivingWillFormatIndiaClient() {
                 4. Surrogate Healthcare Decision-Maker Legal Rules
               </h3>
               <p className="text-slate-700 leading-relaxed text-sm md:text-base">
-                A Living Will cannot enforce itself. When a patient falls into a coma or persistent vegetative state, someone must physically deliver the paper to the hospital care and lawyer for the patient. This role is performed by the <strong>Surrogate Decision-Maker</strong>.
+                A Living Will cannot enforce itself. When a patient falls into a coma or persistent vegetative state, someone must physically deliver the document to the hospital administration and lawyer for the patient. This role is performed by the <strong>Surrogate Decision-Maker</strong>.
               </p>
 
               <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                 <div className="p-5 rounded-2xl bg-white border border-slate-200/90 shadow-xs space-y-2">
                   <div className="flex items-center gap-2 font-bold text-sm text-slate-900">
                     <UserCheck className="w-4 h-4 text-[#C65378]" />
-                    <span>Primary Surrogate Office</span>
+                    <span>Primary Surrogate Authority</span>
                   </div>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    The primary surrogate is typically a spouse, adult child, or trusted companion. They possess the legal office to give written consent for withholding or withdrawing futile treatment and to review medical charts.
+                    The primary surrogate is typically a spouse, adult child, or trusted companion. They possess the legal authority to give written consent for withholding or withdrawing futile treatment and to review medical charts.
                   </p>
                 </div>
 
@@ -780,7 +780,7 @@ export default function LivingWillFormatIndiaClient() {
                     <span>Protection Against Financial Exploitation</span>
                   </div>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    Surrogate powers are strictly confined to medical choices. The surrogate holds zero office over bank accounts or real estate, protecting the declarant from asset fraud.
+                    Surrogate powers are strictly confined to medical choices. The surrogate holds zero authority over bank accounts or real estate, protecting the declarant from property fraud.
                   </p>
                 </div>
               </div>
@@ -813,7 +813,7 @@ export default function LivingWillFormatIndiaClient() {
                 </div>
                 <div className="px-4 py-3 sm:px-5 sm:py-3.5 bg-slate-50 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-slate-600 border-t border-slate-200">
                   <span className="font-medium text-slate-700">
-                    Figure 1.1: Supreme Court of India 2023 step for Living Will signing and hospital panels
+                    Figure 1.1: Supreme Court of India 2023 process for Living Will signing and hospital panels
                   </span>
                   <Link
                     href="/images/living-will-process-infographic.svg"
@@ -837,7 +837,7 @@ export default function LivingWillFormatIndiaClient() {
                 6. Step-by-Step SOP: Six Stages from Drafting to Activation
               </h3>
               <p className="text-slate-700 leading-relaxed text-sm md:text-base">
-                Signing an Advance Medical Directive does not require complex court fights. Follow these six progressive milestones to ensure your directive is legally water-tight.
+                Signing an Advance Medical Directive does not require complex litigation. Follow these six progressive milestones to ensure your directive is legally water-tight.
               </p>
 
               <div className="space-y-3.5">
@@ -865,7 +865,7 @@ export default function LivingWillFormatIndiaClient() {
                   {
                     step: "5",
                     title: "Deposit Copies with Custodians and Family Doctor",
-                    desc: "Give certified copies to your surrogates and family doctor. Deposit a copy with the local city office or integrate it into your ABHA digital health record.",
+                    desc: "Give certified copies to your surrogates and family doctor. Deposit a copy with the local municipal authority or integrate it into your ABHA digital health record.",
                   },
                   {
                     step: "6",
@@ -899,7 +899,7 @@ export default function LivingWillFormatIndiaClient() {
                 7. Three Critical DIY Mistakes in Indian Living Wills
               </h3>
               <p className="text-slate-700 leading-relaxed text-sm md:text-base">
-                Because living wills are relatively new in India, drafting errors are frequent. Avoid these three fatal pitfalls when creating your paper.
+                Because living wills are relatively new in India, drafting errors are frequent. Avoid these three fatal pitfalls when creating your document.
               </p>
 
               <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
@@ -911,7 +911,7 @@ export default function LivingWillFormatIndiaClient() {
                     Following Outdated 2018 Magistrate Rules
                   </h4>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    Many outdated online templates still state that a Judicial Magistrate must countersign the directive. Following this obsolete step leads to wasted time and court rejections.
+                    Many outdated online templates still state that a Judicial Magistrate must countersign the directive. Following this obsolete process leads to wasted time and court rejections.
                   </p>
                 </div>
 
@@ -920,10 +920,10 @@ export default function LivingWillFormatIndiaClient() {
                     #2
                   </div>
                   <h4 className="font-bold text-sm text-slate-900">
-                    Mixing Medical Directives with Asset Wills
+                    Mixing Medical Directives with Property Wills
                   </h4>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    Never combine your Advance Medical Directive and your asset split into a single paper. Asset wills only take effect post-mortem, while living wills operate during life.
+                    Never combine your Advance Medical Directive and your property distribution into a single document. Property wills only take effect post-mortem, while living wills operate during life.
                   </p>
                 </div>
 
@@ -965,9 +965,9 @@ export default function LivingWillFormatIndiaClient() {
                   </thead>
                   <tbody className="divide-y divide-slate-100">
                     <tr className="hover:bg-slate-50/70">
-                      <td className="p-3.5 font-bold text-slate-900">Signing & Witness Signing</td>
-                      <td className="p-3.5 text-rose-700">Needed countersigning by JMFC</td>
-                      <td className="p-3.5 text-emerald-600 font-semibold">Witness Signing by Notary or Gazetted Officer</td>
+                      <td className="p-3.5 font-bold text-slate-900">Signing & Attestation</td>
+                      <td className="p-3.5 text-rose-700">Compulsory countersigning by JMFC</td>
+                      <td className="p-3.5 text-emerald-600 font-semibold">Attestation by Notary or Gazetted Officer</td>
                     </tr>
                     <tr className="hover:bg-slate-50/70">
                       <td className="p-3.5 font-bold text-slate-900">Hospital Primary Board</td>
@@ -992,7 +992,7 @@ export default function LivingWillFormatIndiaClient() {
                     <tr className="hover:bg-slate-50/70">
                       <td className="p-3.5 font-bold text-slate-900">Digital Registry Custody</td>
                       <td className="p-3.5">Physical custody with District Court registry</td>
-                      <td className="p-3.5 text-emerald-600 font-semibold">Local city records & digital health accounts (ABHA)</td>
+                      <td className="p-3.5 text-emerald-600 font-semibold">Local municipal records & digital health accounts (ABHA)</td>
                     </tr>
                   </tbody>
                 </table>
@@ -1009,7 +1009,7 @@ export default function LivingWillFormatIndiaClient() {
                 9. Procedural Timeline: Primary and Secondary Medical Boards
               </h3>
               <p className="text-slate-700 leading-relaxed text-sm md:text-base">
-                Understanding the hospital activation timeline gives peace of mind that a patient will not be left to suffer prolonged invasive steps against their will.
+                Understanding the hospital activation timeline gives peace of mind that a patient will not be left to suffer prolonged invasive processes against their will.
               </p>
 
               <div className="overflow-x-auto rounded-2xl border border-slate-200 shadow-xs bg-white">
@@ -1044,7 +1044,7 @@ export default function LivingWillFormatIndiaClient() {
                     <tr>
                       <td className="p-3 font-semibold text-slate-900">Stage 4</td>
                       <td className="p-3">Intimation Sent to Judicial Magistrate</td>
-                      <td className="p-3 font-mono text-xs">Local JMFC</td>
+                      <td className="p-3 font-mono text-xs">Jurisdictional JMFC</td>
                       <td className="p-3">Same Day (Information Only)</td>
                     </tr>
                     <tr>
@@ -1075,10 +1075,10 @@ export default function LivingWillFormatIndiaClient() {
                 <div className="p-5 rounded-2xl bg-white border border-slate-200/90 shadow-xs space-y-2">
                   <div className="flex items-center gap-2 font-bold text-sm text-slate-900">
                     <HeartPulse className="w-4 h-4 text-[#C65378]" />
-                    <span>Living Will vs Regular Asset Will</span>
+                    <span>Living Will vs Regular Property Will</span>
                   </div>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    A asset Will governs who inherits your assets after death. A Living Will protects your bodily autonomy while alive. Both are vital components of a complete estate plan.
+                    A property Will governs who inherits your assets after death. A Living Will protects your bodily autonomy while alive. Both are vital components of a complete estate plan.
                   </p>
                 </div>
 
@@ -1088,7 +1088,7 @@ export default function LivingWillFormatIndiaClient() {
                     <span>Early-Stage Dementia & Alzheimer&apos;s</span>
                   </div>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    A Living Will must be signed while you are mentally sound. People in early stages of cognitive decline should execute their directive right away, alongside a doctor&apos;s fitness paper.
+                    A Living Will must be signed while you are mentally sound. People in early stages of cognitive decline should execute their directive right away, alongside a doctor&apos;s fitness certificate.
                   </p>
                 </div>
 
@@ -1138,7 +1138,7 @@ export default function LivingWillFormatIndiaClient() {
                 </div>
 
                 <p className="text-xs sm:text-sm text-slate-700 leading-relaxed">
-                  Every legal template, clause annotation, and workflow on WillDrafting.in is designed and checked by senior estate lawyers from AMA Legal Solutions. We ensure strict compliance with constitutional precedents, the Indian Succession Act, and the latest Supreme Court modified guidelines.
+                  Every legal template, clause annotation, and workflow on WillDrafting.in is designed and checked by senior succession lawyers from AMA Legal Solutions. We ensure strict compliance with constitutional precedents, the Indian Succession Act, and the latest Supreme Court modified guidelines.
                 </p>
 
                 <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 pt-2">
@@ -1216,10 +1216,10 @@ export default function LivingWillFormatIndiaClient() {
                   <strong>Supreme Court of India:</strong> <em>Common Cause (A Regd. Society) v. Union of India (2018) 5 SCC 1</em> (Constitution Bench recognized validity of Living Wills and passive euthanasia).
                 </li>
                 <li>
-                  <strong>Supreme Court of India (Order dated 24 January 2023):</strong> <em>Miscellaneous Form No. 1699 of 2019 in Writ Petition (Civil) No. 215 of 2005</em> (Simplified step, substituted JMFC with Notary/Gazetted Officer witness signing, expedited hospital medical boards).
+                  <strong>Supreme Court of India (Order dated 24 January 2023):</strong> <em>Miscellaneous Application No. 1699 of 2019 in Writ Petition (Civil) No. 215 of 2005</em> (Simplified process, substituted JMFC with Notary/Gazetted Officer attestation, expedited hospital medical boards).
                 </li>
                 <li>
-                  <strong>National Health Office (NHA):</strong> Guidelines for electronic storage of Advance Directives under Ayushman Bharat Digital Mission (ABDM / ABHA).
+                  <strong>National Health Authority (NHA):</strong> Guidelines for electronic storage of Advance Directives under Ayushman Bharat Digital Mission (ABDM / ABHA).
                 </li>
               </ul>
 
@@ -1230,7 +1230,7 @@ export default function LivingWillFormatIndiaClient() {
                     href="/templates/will-format-india"
                     className="text-xs px-3 py-1.5 rounded-lg bg-white border border-slate-200 hover:border-[#C65378] hover:text-[#C65378] transition-colors"
                   >
-                    Will Format in India (Asset & Assets) &rarr;
+                    Will Format in India (Property & Assets) &rarr;
                   </Link>
                   <Link
                     href="/templates/will-format-hindi"
@@ -1299,12 +1299,12 @@ export default function LivingWillFormatIndiaClient() {
                     </a>
                   </div>
                   <div className="text-[11px] font-semibold text-[#C65378]">
-                    Senior Estate Counsel
+                    Senior Succession Counsel
                   </div>
                 </div>
               </div>
               <p className="text-xs text-slate-600 leading-relaxed">
-                Bar Council enrolled lawyer with 18+ years of expertise in estate planning, advance directives, and constitutional rights at AMA Legal Solutions.
+                Bar Council enrolled lawyer with 18+ years of expertise in succession planning, advance directives, and constitutional rights at AMA Legal Solutions.
               </p>
               <div className="pt-2 border-t border-slate-100 flex items-center justify-between text-[11px] text-slate-500">
                 <span className="flex items-center gap-1">
@@ -1359,7 +1359,7 @@ export default function LivingWillFormatIndiaClient() {
                 <li className="flex items-start gap-2">
                   <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
                   <span>
-                    <strong>2023 SC Order Compliant:</strong> Notary witness signing without court delays.
+                    <strong>2023 SC Order Compliant:</strong> Notary attestation without court delays.
                   </span>
                 </li>
                 <li className="flex items-start gap-2">
@@ -1395,7 +1395,7 @@ export default function LivingWillFormatIndiaClient() {
                 >
                   <div className="font-bold text-xs text-slate-900">Will Format in India</div>
                   <div className="text-[10px] text-slate-500 mt-0.5">
-                    Plain paper format for asset & assets &rarr;
+                    Plain paper format for property & assets &rarr;
                   </div>
                 </Link>
                 <Link
@@ -1411,7 +1411,7 @@ export default function LivingWillFormatIndiaClient() {
                   href="/tools/succession-calculator"
                   className="block p-2.5 rounded-xl border border-slate-100 hover:border-rose-200 hover:bg-rose-50/30 transition-colors"
                 >
-                  <div className="font-bold text-xs text-slate-900">Estate Tool</div>
+                  <div className="font-bold text-xs text-slate-900">Succession Tool</div>
                   <div className="text-[10px] text-slate-500 mt-0.5">
                     Calculate legal heir shares under personal law &rarr;
                   </div>
@@ -1446,7 +1446,7 @@ export default function LivingWillFormatIndiaClient() {
                   href="/tools/succession-calculator"
                   className="text-[11px] px-3 py-1 rounded-lg bg-slate-100 text-[#172228] hover:bg-slate-200 transition-colors"
                 >
-                  Estate Share Tool
+                  Succession Share Tool
                 </Link>
               </div>
             </div>

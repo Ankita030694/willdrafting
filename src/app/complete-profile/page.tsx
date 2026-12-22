@@ -5,6 +5,8 @@ import { useRouter } from "next/navigation";
 import { useSession } from "next-auth/react";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
+import DialCodeSelect from "@/components/ui/DialCodeSelect";
+import { HOME_COUNTRY, isLocalNumberComplete, maxLocalDigits, toContactPhone } from "@/lib/dialCodes";
 import { WHATSAPP_CONSENT_TEXT } from "@/lib/whatsapp/consent";
 
 /** Reads ?next= and accepts only a same-site path, so the link cannot be used to redirect elsewhere. */
@@ -19,6 +21,7 @@ export default function CompleteProfilePage() {
   const router = useRouter();
   const { data: session, update } = useSession();
 
+  const [country, setCountry] = useState(HOME_COUNTRY);
   const [phone, setPhone] = useState("");
   // DPDP: consent must be an explicit opt-in, so this always starts unticked.
   const [whatsappConsent, setWhatsappConsent] = useState(false);
@@ -29,9 +32,12 @@ export default function CompleteProfilePage() {
     e.preventDefault();
     setErrorMessage("");
 
-    const cleanPhone = phone.replace(/\D/g, "");
-    if (cleanPhone.length !== 10) {
-      setErrorMessage("Please enter a valid 10-digit Indian mobile number.");
+    if (!isLocalNumberComplete(country, phone)) {
+      setErrorMessage(
+        country === HOME_COUNTRY
+          ? "Please enter a valid 10-digit mobile number, or change +91 to your country code."
+          : "Please enter your full mobile number without the country code."
+      );
       return;
     }
 
@@ -40,7 +46,7 @@ export default function CompleteProfilePage() {
       const res = await fetch("/api/auth/complete-profile", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ phone: cleanPhone, marketingConsent: whatsappConsent }),
+        body: JSON.stringify({ phone: toContactPhone(country, phone), marketingConsent: whatsappConsent }),
       });
 
       const data = await res.json().catch(() => ({}));
@@ -109,17 +115,24 @@ export default function CompleteProfilePage() {
           <form onSubmit={handleSubmit} style={{ display: "flex", flexDirection: "column", gap: "1.2rem" }}>
             <div>
               <label style={{ display: "block", fontSize: "0.82rem", fontWeight: 600, color: "#172228", marginBottom: "0.35rem" }}>
-                10-Digit Mobile Number *
+                Mobile Number *
               </label>
               <div style={{ display: "flex", alignItems: "center", border: "1px solid rgba(23, 34, 40, 0.18)", borderRadius: "10px", overflow: "hidden" }}>
                 <span style={{ padding: "0.75rem 0.85rem", backgroundColor: "#FAF7F0", fontSize: "0.88rem", fontWeight: 600, color: "#55636D", borderRight: "1px solid rgba(23, 34, 40, 0.12)" }}>
-                  +91
+                  <DialCodeSelect
+                    id="profilePhoneCountry"
+                    value={country}
+                    onChange={(next) => {
+                      setCountry(next);
+                      setPhone((p) => p.slice(0, maxLocalDigits(next)));
+                    }}
+                  />
                 </span>
                 <input
                   type="tel"
                   required
-                  maxLength={10}
-                  placeholder="98XXXXXXXX"
+                  maxLength={maxLocalDigits(country)}
+                  placeholder={country === HOME_COUNTRY ? "98XXXXXXXX" : "Your number"}
                   value={phone}
                   onChange={(e) => setPhone(e.target.value.replace(/\D/g, ""))}
                   style={{

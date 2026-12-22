@@ -82,7 +82,7 @@ const NAGPUR_FAQS = [
   },
   {
     q: "Is probate required for a Will in Nagpur under Bombay High Court rules?",
-    a: "No. Under Section 213 read with Section 57 of the Indian Succession Act, 1925, probate is mandatory only in the historical presidency towns of Mumbai, Kolkata, and Chennai. Nagpur is a non-presidency jurisdiction. The Bombay High Court (Nagpur Bench) has repeatedly ruled that court probate is non-compulsory for Hindu, Sikh, Jain, and Buddhist Wills in Nagpur and Vidarbha. Legal heirs can directly mutate title with a registered Will.",
+    a: "No. Probate is no longer mandatory anywhere in India. The Repealing and Amending Act, 2025 removed Section 213, the old rule for Mumbai, Kolkata, and Chennai. The Bombay High Court (Nagpur Bench) has repeatedly ruled that court probate is non-compulsory for Hindu, Sikh, Jain, and Buddhist Wills in Nagpur and Vidarbha. Legal heirs can directly mutate title with a registered Will.",
   },
   {
     q: "How do I transfer an NIT (Nagpur Improvement Trust) plot using a Will?",
@@ -139,7 +139,7 @@ export default function NagpurLocationPage() {
         url: canonicalUrl,
         name: "Will Drafting in Nagpur: Legal Online Will Making Help",
         description:
-          "Draft your Will in Nagpur with confidence. Professional lawyer talk, Vidarbha asset estate rules, and IGR filing help.",
+          "Draft your Will in Nagpur with confidence. Professional lawyer consultation, Vidarbha property succession rules, and IGR registration help.",
         isPartOf: {
           "@type": "WebSite",
           "@id": "https://www.willdrafting.in/#website",
@@ -186,7 +186,7 @@ export default function NagpurLocationPage() {
         "@id": `${canonicalUrl}#legalservice`,
         name: "WillDrafting Nagpur - Estate Planning & SRO Registration",
         description:
-          "Professional Will drafting, lawyer talk, Vidarbha asset estate, and IGR Maharashtra SRO filing support across Nagpur.",
+          "Professional Will drafting, lawyer consultation, Vidarbha property succession, and IGR Maharashtra SRO registration support across Nagpur.",
         url: canonicalUrl,
         image: imageUrl,
         telephone: "+91-8700343611",
@@ -218,14 +218,14 @@ export default function NagpurLocationPage() {
           { "@type": "City", name: "Nandanvan" },
           { "@type": "City", name: "Koradi Road" },
         ],
-        priceRange: "₹1,990 - ₹9,990",
+        priceRange: "₹2,490 - ₹9,990",
         hasOfferCatalog: {
           "@type": "OfferCatalog",
           name: "Nagpur Will Drafting & Registration Services",
           itemListElement: [
             {
               "@type": "Offer",
-              price: "1990",
+              price: "2490",
               priceCurrency: "INR",
               itemOffered: {
                 "@type": "Service",
@@ -265,19 +265,19 @@ export default function NagpurLocationPage() {
             "@type": "HowToStep",
             position: 1,
             name: "Inventory Vidarbha Assets and Select Heirs",
-            text: "List your Nagpur assets including NMC houses, NIT leasehold plots, 7/12 farm land, bank deposits, and shares. Designate heirs and an executor.",
+            text: "List your Nagpur properties including NMC houses, NIT leasehold plots, 7/12 farm land, bank deposits, and shares. Designate beneficiaries and an executor.",
           },
           {
             "@type": "HowToStep",
             position: 2,
             name: "Draft Will with Bombay High Court Compliant Clauses",
-            text: "Draft your Will using our online legal platform or with an lawyer to include clear bequest clauses, executor appointment, and non-presidency estate declarations.",
+            text: "Draft your Will using our online legal platform or with a lawyer to include clear bequest clauses and an executor appointment.",
           },
           {
             "@type": "HowToStep",
             position: 3,
             name: "Execute Before Two Independent Witnesses",
-            text: "Print the Will on plain A4 paper and sign each page in the physical presence of two adult witnesses who are not heirs under the Will.",
+            text: "Print the Will on plain A4 paper and sign each page in the physical presence of two adult witnesses who are not beneficiaries under the Will.",
           },
           {
             "@type": "HowToStep",
@@ -289,7 +289,7 @@ export default function NagpurLocationPage() {
             "@type": "HowToStep",
             position: 5,
             name: "Complete Biometric Recording at Nagpur Sub-Registrar",
-            text: "Visit the SRO office with two witnesses and original Aadhaar cards for biometric thumbprint capture, digital photography, and Book III filing.",
+            text: "Visit the SRO office with two witnesses and original Aadhaar cards for biometric thumbprint capture, digital photography, and Book III registration.",
           },
         ],
       },

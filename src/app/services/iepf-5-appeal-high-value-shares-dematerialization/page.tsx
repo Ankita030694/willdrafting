@@ -20,6 +20,7 @@ import {
 } from "lucide-react";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
+import ServiceEnquiry from "@/components/ServiceEnquiry";
 import CTA from "@/components/cta";
 import IepfHighValueInteractive from "@/components/IepfHighValueInteractive";
 import CopyableIepfClaimBox from "@/components/CopyableIepfClaimBox";
@@ -93,11 +94,11 @@ const IEPF_FAQS = [
   },
   {
     q: "How do legal heirs recover physical shares of a deceased parent from IEPF?",
-    a: "Heirs must first complete share transmission with the company Registrar and Transfer Agent (RTA). The RTA issues an Entitlement Letter after verifying death papers, identity, and succession rights. Claimants then file Form IEPF-5 online and submit the physical dossier to the company Nodal Officer.",
+    a: "Heirs must first complete share transmission with the company Registrar and Transfer Agent (RTA). The RTA issues an Entitlement Letter after verifying death certificates, identity, and succession rights. Claimants then file Form IEPF-5 online and submit the physical dossier to the company Nodal Officer.",
   },
   {
     q: "Why is a court Succession Certificate required for high-value shares exceeding ₹5 Lakh?",
-    a: "Under SEBI Master Circular guidelines, RTAs can process transmission on indemnity bonds only up to ₹5 Lakh per listed company. For holdings exceeding ₹5 Lakh in physical format, a Succession Certificate under Section 372 of the Indian Succession Act, 1925 or court Probate is mandatory.",
+    a: "IEPF claims for paper shares above ₹5 Lakh usually need a Succession Certificate, or a Will with proof. SEBI raised its own limits in 2026, to ₹10 Lakh for paper shares and ₹30 Lakh for demat shares. The IEPF limits may differ, so we check the current rule for your company before you file.",
   },
   {
     q: "What happens if the company Nodal Officer delays the verification report beyond 30 days?",
@@ -295,13 +296,13 @@ const HIGH_VALUE_MATRIX_TABLE = [
     parameter: "Court Succession Mandate",
     tier1: "Exempt. Simplified RTA indemnity bond and legal heir NOC",
     tier2: "Mandatory. Civil District Court Succession Certificate",
-    tier3: "Mandatory. High Court Succession or Probate Decree",
+    tier3: "Usually needed. Succession Certificate or Probate",
   },
   {
     parameter: "SEBI Statutory Guideline",
     tier1: "SEBI Master Circular 2022 Annexure-D simplified limit",
     tier2: "Indian Succession Act Section 372 & SEBI LODR Reg 40",
-    tier3: "Indian Succession Act Sections 213/372 & NCLT Rules",
+    tier3: "Indian Succession Act Section 372 & NCLT Rules",
   },
   {
     parameter: "RTA Transmission Instrument",
@@ -423,13 +424,13 @@ export default function IepfHighValueSharesDematerializationPage() {
               </p>
 
               <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3.5 mb-8">
-                <Link
-                  href="/contact"
+                <a
+                  href="#enquiry"
                   className="inline-flex items-center justify-center gap-2 rounded-full bg-[#C65378] hover:bg-[#a13c5d] text-white text-[15px] sm:text-[16px] font-semibold px-7 py-3.5 shadow-sm transition-all"
                 >
                   <span>Book Share Claim Talk</span>
                   <ArrowUpRight className="w-4 h-4" />
-                </Link>
+                </a>
                 <Link
                   href="/blogs/physical-share-certificates-found-after-death-dematerialisation-isr"
                   className="inline-flex items-center justify-center gap-2 rounded-full border-2 border-[#172228]/20 hover:border-[#C65378] text-[#172228] hover:text-[#C65378] text-[15px] font-semibold px-6 py-3.5 transition-all"
@@ -471,7 +472,7 @@ export default function IepfHighValueSharesDematerializationPage() {
                 <li className="flex items-start gap-2.5">
                   <span className="w-1.5 h-1.5 rounded-full bg-[#C65378] mt-2 shrink-0" />
                   <span>
-                    <strong>Mandatory Court Succession Orders:</strong> Portfolios valued over ₹5 Lakh require a civil court Succession Certificate. Unregulated brokers cannot file court petitions or appear before judges.
+                    <strong>Court Succession Orders:</strong> IEPF claims over ₹5 Lakh in paper shares usually need a civil court Succession Certificate. Unregulated brokers cannot file court petitions or appear before judges.
                   </span>
                 </li>
                 <li className="flex items-start gap-2.5">
@@ -619,13 +620,13 @@ export default function IepfHighValueSharesDematerializationPage() {
               </p>
             </div>
             <div className="lg:col-span-4 flex flex-col gap-3">
-              <Link
-                href="/contact"
+              <a
+                href="#enquiry"
                 className="w-full inline-flex items-center justify-center gap-2 rounded-full bg-[#172228] hover:bg-[#C65378] text-white text-sm font-semibold px-6 py-4 transition-colors"
               >
                 <span>Retain Share Recovery Advocate</span>
                 <ArrowUpRight className="w-4 h-4" />
-              </Link>
+              </a>
               <Link
                 href="/services/succession-certificate"
                 className="w-full inline-flex items-center justify-center gap-2 rounded-full bg-white border border-[#172228]/15 hover:border-[#C65378] text-[#172228] text-xs font-bold uppercase tracking-[0.12em] px-5 py-3.5 transition-colors text-center"
@@ -736,7 +737,7 @@ export default function IepfHighValueSharesDematerializationPage() {
                 Standardizes transmission procedures. Form ISR-1 handles KYC, Form ISR-2 verifies signatures, and Form ISR-4 replaces paper certificates with electronic Letters of Confirmation.
               </p>
               <div className="text-xs font-semibold text-[#C65378] bg-[#C65378]/10 p-2.5 rounded-lg">
-                Key Threshold: Holdings above ₹5 Lakh physical format require court succession.
+                Key Threshold: IEPF claims above ₹5 Lakh in paper shares usually need a court order.
               </div>
             </div>
 
@@ -949,6 +950,7 @@ export default function IepfHighValueSharesDematerializationPage() {
         </section>
       </main>
 
+      <ServiceEnquiry topic="an IEPF share claim" />
       <CTA />
       <Footer />
     </div>

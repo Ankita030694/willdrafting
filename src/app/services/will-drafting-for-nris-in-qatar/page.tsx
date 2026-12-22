@@ -540,7 +540,7 @@ export default function NriQatarWillPage() {
               Visual Legal Framework: Qatar vs Indian Estate Planning
             </h3>
             <p className="text-[0.98rem] sm:text-[1.05rem] leading-[1.65] text-[#49585F]">
-              A valid Indian Will protects your family property, isolates your Qatar employment benefits, and avoids civil court fights. See the core framework below:
+              A valid Indian Will protects your family property, isolates your Qatar employment benefits, and avoids civil court cases. See the core framework below:
             </p>
           </div>
 

@@ -77,7 +77,7 @@ export const metadata: Metadata = {
 const RANCHI_FAQS = [
   {
     q: "Is court probate mandatory for a Will in Ranchi under Jharkhand High Court rules?",
-    a: "No. Under Section 213 read with Section 57 of the Indian Succession Act, 1925, probate is mandatory only within the historical presidential territories of Mumbai, Kolkata, and Chennai. Ranchi is a non-presidency capital governed under the High Court of Jharkhand. The Supreme Court of India in Clarence Pais v. Union of India and persistent rulings of the Jharkhand High Court confirm that probate is optional for Hindu, Sikh, Jain, and Buddhist Wills. A registered Will provides direct legal authority and allows smooth mutation before the Ranchi Municipal Corporation (RMC), RRDA, and Circle Offices (Jharbhoomi) without expensive probate suits.",
+    a: "No. Probate is no longer mandatory anywhere in India. The Repealing and Amending Act, 2025 removed Section 213, the old rule for Mumbai, Kolkata, and Chennai. The Supreme Court of India in Clarence Pais v. Union of India and persistent rulings of the Jharkhand High Court confirm that probate is optional for Hindu, Sikh, Jain, and Buddhist Wills. A registered Will provides direct legal authority and allows smooth mutation before the Ranchi Municipal Corporation (RMC), RRDA, and Circle Offices (Jharbhoomi) without expensive probate suits.",
   },
   {
     q: "How does the Chota Nagpur Tenancy Act (CNT Act) affect making a Will in Ranchi?",
@@ -93,15 +93,15 @@ const RANCHI_FAQS = [
   },
   {
     q: "What is the official government fee to register a Will in Ranchi?",
-    a: "Wills are 100% exempt from stamp duty across Jharkhand under the Indian Stamp Act, 1899. At Ranchi Sub-Registrar offices under the Department of Registration (NGDRS Jharkhand), you pay only a flat statutory registration fee of approximately ₹1,000 for Book III registration, plus nominal computer user charges of ₹100 to ₹200. You do not pay any percentage-based property market value stamp duty.",
+    a: "Wills are 100% exempt from stamp duty across Jharkhand under the Indian Stamp Act, 1899. At Ranchi Sub-Registrar offices under the Department of Registration (NGDRS Jharkhand), you pay only a flat statutory registration fee of about ₹1,000 for Book III registration, plus nominal computer user charges of ₹100 to ₹200. You do not pay any percentage-based property market value stamp duty.",
   },
   {
     q: "How do I book an appointment on the NGDRS Jharkhand portal for Will registration?",
-    a: "Appointments are booked online via the National Generic Document Registration System (NGDRS Jharkhand) at ngdrs.jharkhand.gov.in (e-Nibandhan). You create a citizen login, input testator and witness particulars, select Book III (Will), choose your local Ranchi SRO (such as Ranchi Sadar Kutchery or Kanke), pay the nominal registration fee via e-Gras online challan, and download your confirmed appointment appointment slip.",
+    a: "Appointments are booked online via the National Generic Document Registration System (NGDRS Jharkhand) at ngdrs.jharkhand.gov.in (e-Nibandhan). You create a citizen login, input testator and witness particulars, select Book III (Will), choose your local Ranchi SRO (such as Ranchi Sadar Kutchery or Kanke), pay the nominal registration fee via e-Gras online challan, and download your confirmed appointment slip.",
   },
   {
-    q: "Can a Ranchi Sub-Registrar visit home for senior citizens under Section 31?",
-    a: "Yes. Under Section 31 of the Registration Act, 1908, elderly, bedridden, or medically unwell citizens across Ashok Nagar, Morabadi, Kanke Road, and Doranda can request a home or hospital visit by the jurisdictional Sub-Registrar. A registered medical practitioner (MBBS doctor) must issue a mental fitness certificate certifying a sound disposing mind. An official government commission fee is paid through the state treasury, and our legal team coordinates all documentation and SRO scheduling.",
+    q: "Can a Ranchi Sub-Registrar visit home for seniors under Section 31?",
+    a: "Yes. Under Section 31 of the Registration Act, 1908, elderly, bedridden, or medically unwell citizens across Ashok Nagar, Morabadi, Kanke Road, and Doranda can request a home or hospital visit by the jurisdictional Sub-Registrar. A registered medical practitioner (MBBS doctor) must issue a mental fitness certificate certifying a sound disposing mind. An official government commission fee is paid through the state treasury, and our legal team coordinates all documentation and SRO booking.",
   },
   {
     q: "Who can be witnesses to a Will in Ranchi, and must they visit the SRO?",
@@ -142,7 +142,7 @@ export default function RanchiLocationPage() {
         url: canonicalUrl,
         name: "Will Drafting in Ranchi: Registration & Probate Law Guide",
         description:
-          "Draft and register your Will in Ranchi. Expert Jharkhand High Court probate guidance, asset split, and lawyer talk in Ranchi &.",
+          "Draft and register your Will in Ranchi. Expert Jharkhand High Court probate guidance, asset split, and lawyer consult in Ranchi &.",
         isPartOf: {
           "@type": "WebSite",
           "@id": "https://www.willdrafting.in/#website",
@@ -189,7 +189,7 @@ export default function RanchiLocationPage() {
         "@id": `${canonicalUrl}#legalservice`,
         name: "WillDrafting Ranchi - Estate Planning, CNT Act Succession & NGDRS Registration",
         description:
-          "Professional Will drafting, Chota Nagpur Tenancy Act compliance advisory, RRDA and RMC plot estate, and Jharkhand NGDRS SRO.",
+          "Expert Will drafting, Chota Nagpur Tenancy Act compliance advisory, RRDA and RMC plot inheritance, and Jharkhand NGDRS SRO.",
         url: canonicalUrl,
         image: imageUrl,
         telephone: "+91-8700343611",
@@ -222,14 +222,14 @@ export default function RanchiLocationPage() {
           { "@type": "City", name: "Tupudana" },
           { "@type": "City", name: "Booty More" },
         ],
-        priceRange: "₹1,990 - ₹9,990",
+        priceRange: "₹2,490 - ₹9,990",
         hasOfferCatalog: {
           "@type": "OfferCatalog",
           name: "Ranchi Will Drafting, Property Succession & NGDRS Registration Services",
           itemListElement: [
             {
               "@type": "Offer",
-              price: "1990",
+              price: "2490",
               priceCurrency: "INR",
               itemOffered: {
                 "@type": "Service",
@@ -269,31 +269,31 @@ export default function RanchiLocationPage() {
             "@type": "HowToStep",
             position: 1,
             name: "List Your Properties, CNT Status, and Beneficiaries",
-            text: "Compile your Ranchi home flats, RRDA plots, shop units, bank accounts, demat holdings, and Khatiyan land records. Appoint your heirs and an executor.",
+            text: "Compile your Ranchi flats, RRDA plots, commercial units, bank accounts, demat holdings, and Khatiyan land records. Appoint your beneficiaries and an executor.",
           },
           {
             "@type": "HowToStep",
             position: 2,
             name: "Draft Will with Exact Jharkhand Legal Clauses",
-            text: "Draft your Will using our legally checked platform or with a senior lawyer to incorporate non-presidency probate clarity, CNT Act compliance, and executor office.",
+            text: "Draft your Will using our legally checked platform or with a senior lawyer to incorporate probate clarity, CNT Act compliance, and executor powers.",
           },
           {
             "@type": "HowToStep",
             position: 3,
             name: "Execute Before Two Independent Witnesses",
-            text: "Print the Will on plain A4 sheets or executive ledger paper and sign every page in the presence of two independent adult witnesses who are not heirs under the Will.",
+            text: "Print the Will on plain A4 sheets or executive ledger paper and sign every page in the presence of two independent adult witnesses who are not beneficiaries under the Will.",
           },
           {
             "@type": "HowToStep",
             position: 4,
             name: "Book Ranchi SRO Slot on NGDRS Jharkhand Portal",
-            text: "Schedule an appointment token on ngdrs.jharkhand.gov.in for your local Ranchi SRO and pay the nominal ₹1,000 filing fee via e-Gras online challan.",
+            text: "Schedule an appointment token on ngdrs.jharkhand.gov.in for your local Ranchi SRO and pay the nominal ₹1,000 registration fee via e-Gras online challan.",
           },
           {
             "@type": "HowToStep",
             position: 5,
             name: "Complete Biometric Verification at Sub-Registrar Office",
-            text: "Visit the SRO office with your two witnesses, original Aadhaar cards, and photographs for biometric thumbprinting, digital photo capture, and Book III filing.",
+            text: "Visit the SRO office with your two witnesses, original Aadhaar cards, and photos for biometric thumbprinting, digital photo capture, and Book III registration.",
           },
         ],
       },

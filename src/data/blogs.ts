@@ -733,7 +733,7 @@ export const BLOG_ARTICLES: BlogArticle[] = [
   //     actionSteps: [
   //       "Always name a primary Executor and an alternate Executor in your Will (required under Section 222)",
   //       "Ensure two independent witnesses who are NOT beneficiaries attest every page of your Will",
-  //       "If disinheriting a natural Class I heir, clearly state the objective reason in the Will and obtain a doctor's fitness certificate on the date of signing",
+  //       "If disinheriting a natural Class I heir, clearly state the objective reason in the Will and obtain a fitness certificate on the date of signing",
   //     ],
   //     faqs: [
   //       {

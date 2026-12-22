@@ -101,37 +101,37 @@ const INITIAL_CHECKLIST = [
   {
     id: "item-2",
     label: "Original Aadhaar Card & PAN of Will maker",
-    detail: "Essential for biometric identity validation and Assam Panjeeyan portal photograph check.",
+    detail: "Essential for biometric identity validation and Assam Panjeeyan portal photo check.",
     checked: true,
   },
   {
     id: "item-3",
     label: "Two Independent Adult Witnesses with KYC",
-    detail: "Must carry original photo IDs and must not be heirs receiving any asset under the Will.",
+    detail: "Must carry original photo IDs and must not be beneficiaries receiving any asset under the Will.",
     checked: true,
   },
   {
     id: "item-4",
-    label: "Doctor Sound Mind Note (MBBS / MD)",
-    detail: "Strongly advised for senior citizens aged 60+. Certifies Will mental capacity and lucidity.",
+    label: "Doctor Mental Fitness Certificate (MBBS / MD)",
+    detail: "Strongly advised for seniors aged 60+. Certifies Will mental capacity and lucidity.",
     checked: false,
   },
   {
     id: "item-5",
     label: "Assam Panjeeyan Appointment Slip & e-Challan",
-    detail: "Official slot booking receipt and nominal filing fee e-challan from panjeeyan.assam.gov.in.",
+    detail: "Official slot booking receipt and small filing fee e-challan from panjeeyan.assam.gov.in.",
     checked: false,
   },
   {
     id: "item-6",
     label: "GMDA Allotment Letters & GMC Holding Tax Receipts",
-    detail: "Copy of Guwahati Metropolitan Development Office allotment and GMC city assessment bills.",
+    detail: "Copy of Guwahati Metropolitan Development Authority allotment and GMC city assessment bills.",
     checked: false,
   },
   {
     id: "item-7",
     label: "Jamabandi & Periodic Myadi Patta Records",
-    detail: "Recent computerized land records from Dharitree portal for farm plots or homestead land.",
+    detail: "Recent digital land records from Dharitree portal for farm plots or homestead land.",
     checked: false,
   },
 ];
@@ -225,7 +225,7 @@ export default function DispurLocationClient({ faqs }: Props) {
               </h1>
 
               <p className="text-base sm:text-lg text-slate-200 leading-relaxed font-normal max-w-2xl">
-                Draft an enforceable, legally watertight Will for your GMDA home plots, GMC city apartments, GS Road shop assets, and periodic Myadi Patta holdings. Get senior lawyer drafting, Assam Panjeeyan slot booking, and Section 31 doorstep signing.
+                Draft an enforceable, legally watertight Will for your GMDA housing plots, GMC city flats, GS Road commercial properties, and periodic Myadi Patta holdings. Get senior lawyer drafting, Assam Panjeeyan slot booking, and Section 31 doorstep signing.
               </p>
 
               <div className="pt-2 flex flex-col sm:flex-row items-stretch sm:items-center gap-4">
@@ -242,7 +242,7 @@ export default function DispurLocationClient({ faqs }: Props) {
                   className="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-full bg-white/10 text-white font-bold text-sm sm:text-base hover:bg-white/15 transition-all border border-white/20 text-center"
                 >
                   <MapPin className="w-4 h-4 text-rose-300" />
-                  <span>Dispur SRO Directory</span>
+                  <span>Dispur SRO List</span>
                 </a>
               </div>
 
@@ -281,7 +281,7 @@ export default function DispurLocationClient({ faqs }: Props) {
               <div className="mt-3 flex items-center justify-between px-2 text-xs text-slate-300">
                 <span className="flex items-center gap-1.5 font-medium text-slate-300">
                   <Sparkles className="w-3.5 h-3.5 text-[#C65378]" />
-                  Dispur Urban &amp; Patta Estate Blueprint
+                  Dispur Urban &amp; Patta Succession Blueprint
                 </span>
                 <button
                   onClick={() => setShowHighResModal(true)}
@@ -326,7 +326,7 @@ export default function DispurLocationClient({ faqs }: Props) {
             {/* Stat 3 */}
             <div className="bg-white/70 sm:bg-transparent rounded-xl sm:rounded-none p-2.5 sm:p-3 border border-[#172228]/10 sm:border-0 md:border-l md:border-[#172228]/10 shadow-2xs sm:shadow-none flex flex-col items-center justify-center">
               <span className="block text-sm min-[390px]:text-base sm:text-xl lg:text-2xl font-extrabold text-[#172228] tracking-tight leading-tight whitespace-nowrap">
-                A Choice Probate
+                Optional Probate
               </span>
               <span className="text-[9px] min-[390px]:text-[10px] sm:text-xs font-bold uppercase tracking-wider text-[#55636D] mt-1 leading-tight">
                 Gauhati High Court Rule
@@ -473,20 +473,20 @@ export default function DispurLocationClient({ faqs }: Props) {
                   <div className="p-4 rounded-2xl bg-slate-50/70 border border-slate-100 space-y-1.5">
                     <div className="flex items-center gap-2 font-bold text-sm text-slate-900">
                       <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0" />
-                      <span>A Choice Filing</span>
+                      <span>Optional Filing</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Will filing is a choice under Section 18(e) of the Filing Act, 1908. An plain Will signed before two witnesses is legally valid, but official Book III SRO filing provides absolute authenticity against asset fights.
+                      Will registration is optional under Section 18(e) of the Registration Act, 1908. An unregistered Will signed before two witnesses is valid, but official Book III SRO registration provides absolute authenticity against property disputes.
                     </p>
                   </div>
 
                   <div className="p-4 rounded-2xl bg-slate-50/70 border border-slate-100 space-y-1.5">
                     <div className="flex items-center gap-2 font-bold text-sm text-slate-900">
                       <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0" />
-                      <span>Probate Non-Needed</span>
+                      <span>Probate Non-Compulsory</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Dispur lies outside the historical presidency towns. Under Section 213 of the Indian Succession Act and Gauhati High Court jurisprudence, court probate is strictly non-needed in Assam, enabling direct name change with a filed Will.
+                      Court probate is strictly non-compulsory in Assam, enabling direct mutation with a registered Will.
                     </p>
                   </div>
 
@@ -496,17 +496,17 @@ export default function DispurLocationClient({ faqs }: Props) {
                       <span>Zero Assam Stamp Duty</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Will Wills are completely exempt from ad-valorem stamp duty across Assam. You only pay nominal filing charges and e-challan scanning fees generated on the official Assam Panjeeyan portal.
+                      Wills are fully exempt from ad-valorem stamp duty across Assam. You only pay small filing charges and e-challan scanning fees generated on the official Assam Panjeeyan portal.
                     </p>
                   </div>
 
                   <div className="p-4 rounded-2xl bg-slate-50/70 border border-slate-100 space-y-1.5">
                     <div className="flex items-center gap-2 font-bold text-sm text-slate-900">
                       <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0" />
-                      <span>GMDA &amp; Dharitree Land Name Change</span>
+                      <span>GMDA &amp; Dharitree Land Mutation</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      A filed Will expedites ownership transfer with the Guwahati Metropolitan Development Office (GMDA), GMC city assessment registers, and Circle Office Dharitree portal for periodic Myadi Patta holdings.
+                      A registered Will speeds up ownership transfer with the Guwahati Metropolitan Development Authority (GMDA), GMC city assessment registers, and Circle Office Dharitree portal for periodic Myadi Patta holdings.
                     </p>
                   </div>
                 </div>
@@ -524,10 +524,10 @@ export default function DispurLocationClient({ faqs }: Props) {
                   1. Will Drafting &amp; Legal Framework in Dispur
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Will drafting and estate planning across Dispur and Kamrup Metropolitan district are governed by the <strong>Indian Succession Act, 1925</strong>, the <strong>Filing Act, 1908</strong>, and the <strong>Assam Land and Revenue Regulation, 1886</strong>. Any adult of sound mind can legally bequeath self-acquired home asset, GMDA plots, periodic Myadi Patta lands, shop business shares, and cash savings.
+                  Will drafting and succession planning across Dispur and Kamrup Metropolitan district are governed by the <strong>Indian Succession Act, 1925</strong>, the <strong>Registration Act, 1908</strong>, and the <strong>Assam Land and Revenue Regulation, 1886</strong>. Any adult of sound mind can legally bequeath self-acquired home property, GMDA plots, periodic Myadi Patta lands, shop business shares, and movable savings.
                 </p>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  As the seat of the Assam Government and capital office center, Dispur presents a unique mixture of asset holdings. Residents own modern multi-story apartments along GS Road, GMDA allotted home plots in Six Mile, family Myadi Patta homesteads in Beltola and Kahilipara, and shop showrooms in Ganeshguri. Without a meticulously drafted Will, surviving heirs encounter office deadlock across the Circle Office, GMDA desks, and GMC revenue counters.
+                  As the seat of the Assam Government and administrative capital, Dispur presents a unique mixture of property holdings. Residents own modern multi-story flats along GS Road, GMDA allotted housing plots in Six Mile, ancestral Myadi Patta homesteads in Beltola and Kahilipara, and shop showrooms in Ganeshguri. Without a with care drafted Will, surviving heirs encounter office deadlock across the Circle Office, GMDA desks, and GMC revenue counters.
                 </p>
               </div>
 
@@ -548,7 +548,7 @@ export default function DispurLocationClient({ faqs }: Props) {
                   </span>
                   <h3 className="font-bold text-sm text-slate-900">Free Consent</h3>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    Signed voluntarily without undue influence, fraudulent representations, or family coercion (Section 61).
+                    Signed by choice without undue influence, fraudulent representations, or family coercion (Section 61).
                   </p>
                 </div>
 
@@ -566,9 +566,9 @@ export default function DispurLocationClient({ faqs }: Props) {
                   <span className="w-8 h-8 rounded-xl bg-rose-50 text-[#C65378] flex items-center justify-center font-bold text-sm">
                     <ShieldCheck className="w-4 h-4" />
                   </span>
-                  <h3 className="font-bold text-sm text-slate-900">Non-Heir</h3>
+                  <h3 className="font-bold text-sm text-slate-900">Non-Beneficiary</h3>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    Witnesses and their spouses must not receive any legacy or asset under the Will (Section 67).
+                    Witnesses and their spouses must not receive any legacy or property under the Will (Section 67).
                   </p>
                 </div>
               </div>
@@ -582,13 +582,13 @@ export default function DispurLocationClient({ faqs }: Props) {
                   <span>REGISTRATION STATUS</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  2. Is Will Filing Needed in Dispur?
+                  2. Is Will Registration Mandatory in Dispur?
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Under Section 18(e) of the Filing Act, 1908, the filing of a Will Will is strictly <strong>a choice</strong>. An plain Will signed on standard white paper before two independent witnesses is legally valid and admissible in court.
+                  Under Section 18(e) of the Registration Act, 1908, the registration of a Will is strictly <strong>optional</strong>. An unregistered Will signed on standard white paper before two neutral witnesses is valid and admissible in court.
                 </p>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  However, with rapidly escalating real estate valuations along GS Road, Beltola, and Six Mile, estate planning lawyers strongly advise formal filing at the SRO office. An official Book III filing eliminates suspicion of forged signatures, ensures checked government storage, and guarantees seamless ownership transfer across Assam government agencies.
+                  Still, with rapidly escalating real estate valuations along GS Road, Beltola, and Six Mile, estate planning lawyers strongly advise formal filing at the SRO office. An official Book III filing ends suspicion of forged signatures, ensures checked government storage, and guarantees smooth ownership transfer across Assam government agencies.
                 </p>
               </div>
 
@@ -597,9 +597,9 @@ export default function DispurLocationClient({ faqs }: Props) {
                 <table className="w-full text-left border-collapse text-xs sm:text-sm">
                   <thead>
                     <tr className="bg-slate-100/80 border-b border-slate-200 text-slate-800">
-                      <th className="p-4 font-bold">Estate Parameter</th>
-                      <th className="p-4 font-bold text-rose-900 bg-rose-50/60">Filed Will (Dispur SRO)</th>
-                      <th className="p-4 font-bold text-slate-800 bg-slate-50/60">Plain Will (Plain Paper)</th>
+                      <th className="p-4 font-bold">Succession Parameter</th>
+                      <th className="p-4 font-bold text-rose-900 bg-rose-50/60">Registered Will (Dispur SRO)</th>
+                      <th className="p-4 font-bold text-slate-800 bg-slate-50/60">Unregistered Will (Plain Paper)</th>
                     </tr>
                   </thead>
                   <tbody className="divide-y divide-slate-100 text-slate-700">
@@ -609,28 +609,28 @@ export default function DispurLocationClient({ faqs }: Props) {
                       <td className="p-4 bg-slate-50/20">Stored privately; susceptible to misplacement or tampering</td>
                     </tr>
                     <tr>
-                      <td className="p-4 font-semibold">Protection from Fight</td>
+                      <td className="p-4 font-semibold">Protection from Challenges</td>
                       <td className="p-4 bg-rose-50/20">High legal presumption of genuine signing</td>
                       <td className="p-4 bg-slate-50/20">Vulnerable to allegations of fraud or coercion</td>
                     </tr>
                     <tr>
-                      <td className="p-4 font-semibold">GMDA Plot &amp; Flat Name Change</td>
+                      <td className="p-4 font-semibold">GMDA Plot &amp; Flat Mutation</td>
                       <td className="p-4 bg-rose-50/20">Direct transfer on presenting certified copy</td>
                       <td className="p-4 bg-slate-50/20">GMDA officials often demand indemnity bonds or legal heir NOCs</td>
                     </tr>
                     <tr>
-                      <td className="p-4 font-semibold">GMC Asset Tax Name Change</td>
+                      <td className="p-4 font-semibold">GMC Property Tax Mutation</td>
                       <td className="p-4 bg-rose-50/20">Smooth holding substitution in city records</td>
-                      <td className="p-4 bg-slate-50/20">City assessment officers may withhold name change</td>
+                      <td className="p-4 bg-slate-50/20">City assessment officers may withhold mutation</td>
                     </tr>
                     <tr>
-                      <td className="p-4 font-semibold">Dharitree Myadi Patta Name Change</td>
+                      <td className="p-4 font-semibold">Dharitree Myadi Patta Mutation</td>
                       <td className="p-4 bg-rose-50/20">Accepted by Dispur Circle Officer for rapid entry</td>
                       <td className="p-4 bg-slate-50/20">Frequent objections from collateral heirs during notice period</td>
                     </tr>
                     <tr>
                       <td className="p-4 font-semibold">Government Filing Cost</td>
-                      <td className="p-4 bg-rose-50/20 font-bold text-[#C65378]">Nominal filing fee via e-Challan</td>
+                      <td className="p-4 bg-rose-50/20 font-bold text-[#C65378]">Small filing fee via e-Challan</td>
                       <td className="p-4 bg-slate-50/20 font-bold text-slate-700">₹0 cost</td>
                     </tr>
                   </tbody>
@@ -649,39 +649,39 @@ export default function DispurLocationClient({ faqs }: Props) {
                   3. Dispur Probate Law: Gauhati High Court Jurisprudence
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  One of the most persistent misconceptions among Dispur asset owners is whether probate from the Gauhati High Court is needed before inheriting real estate. The settled legal answer is <strong>no</strong>.
+                  One of the most persistent misconceptions among Dispur property owners is whether probate from the Gauhati High Court is compulsory before inheriting real estate. The settled legal answer is <strong>no</strong>.
                 </p>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Under Section 213 read with Section 57(a) and 57(b) of the Indian Succession Act, 1925, probate is needed solely for Wills signed within or assets situated within the historical presidency towns of Calcutta, Madras, and Bombay. Assam is a non-presidency territory. The Gauhati High Court has repeatedly held that getting court probate is strictly non-needed for Hindu, Buddhist, Sikh, and Jain Will makers in Dispur and Kamrup Metro.
+                  Probate is no longer mandatory anywhere in India. The Repealing and Amending Act, 2025 removed Section 213, the old rule for Mumbai, Kolkata, and Chennai. The Gauhati High Court has repeatedly held that getting court probate is strictly non-compulsory for Hindu, Buddhist, Sikh, and Jain Will makers in Dispur and Kamrup Metro.
                 </p>
               </div>
 
               <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                 <div className="bg-white rounded-3xl border border-slate-200/90 p-6 shadow-xs space-y-3">
                   <span className="px-3 py-1 rounded-full bg-emerald-100 text-emerald-800 text-xs font-extrabold uppercase">
-                    Settled Law: Non-Needed
+                    Settled Law: Non-Compulsory
                   </span>
                   <h3 className="font-bold text-base text-slate-900">
                     Gauhati High Court Precedents
                   </h3>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                    The Gauhati High Court has established that a legatee or executor can set up their right to asset in Assam without getting probate or letters of management. A filed Will under Book III is fully operational for GMDA plot transfer, GMC city name change, bank account claims, and share transmissions.
+                    The Gauhati High Court has established that a legatee or executor can establish their right to property in Assam without getting probate or letters of administration. A registered Will under Book III is fully operational for GMDA plot transfer, GMC city mutation, bank account claims, and share transmissions.
                   </p>
                   <div className="pt-2 text-xs text-slate-500 flex items-center gap-1.5">
                     <Check className="w-3.5 h-3.5 text-emerald-600" />
-                    <span>Enables immediate asset transfer without High Court delays</span>
+                    <span>Enables immediate asset transmission without High Court delays</span>
                   </div>
                 </div>
 
                 <div className="bg-white rounded-3xl border border-rose-200 p-6 shadow-xs space-y-3 bg-rose-50/30">
                   <span className="px-3 py-1 rounded-full bg-rose-100 text-[#C65378] text-xs font-extrabold uppercase">
-                    Voluntary Filings: High-Value Fights
+                    Voluntary Filings: High-Value Disputes
                   </span>
                   <h3 className="font-bold text-base text-slate-900">
                     When is Probate Filed in Kamrup Metro Court?
                   </h3>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                    An executor may voluntarily petition for probate before the District Judge, Kamrup Metropolitan at Panbazar, if disgruntled legal heirs initiate split lawsuits, fight Will sanity, or contest asset boundaries. A probate decree operates <em>in rem</em> and permanently silences collateral fights.
+                    An executor may by choice petition for probate before the District Judge, Kamrup Metropolitan at Panbazar, if disgruntled legal heirs initiate partition lawsuits, fight Will sanity, or contest property boundaries. A probate decree operates <em>in rem</em> and permanently silences collateral fights.
                   </p>
                   <div className="pt-2 text-xs text-slate-500 flex items-center gap-1.5">
                     <AlertTriangle className="w-3.5 h-3.5 text-[#C65378]" />
@@ -699,7 +699,7 @@ export default function DispurLocationClient({ faqs }: Props) {
                   <span>SUB-REGISTRAR OFFICES</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  4. SRO Directory: SRO Offices in Kamrup Metro
+                  4. SRO List: SRO Offices in Kamrup Metro
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
                   Will makers residing in Dispur and surrounding Kamrup Metropolitan areas register their Wills across 4 primary registry hubs. Under Assam Panjeeyan rules, you can book an appointment slot at the local SRO:
@@ -766,7 +766,7 @@ export default function DispurLocationClient({ faqs }: Props) {
                   5. Step-by-Step SOP: Drafting to Filing in Dispur
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Follow this checked 5-stage legal operating step to create, execute, and register your Will before the SRO in Dispur:
+                  Follow this checked 5-stage legal operating process to create, execute, and register your Will before the SRO in Dispur:
                 </p>
               </div>
 
@@ -794,7 +794,7 @@ export default function DispurLocationClient({ faqs }: Props) {
                       Lawyer Drafting
                     </h3>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Draft customized legal clauses covering revocation of past wills, survivorship, executor powers, and minor guardianships.
+                      Draft custom legal clauses covering revocation of past wills, survivorship, executor powers, and minor guardianships.
                     </p>
                   </div>
                 </div>
@@ -808,7 +808,7 @@ export default function DispurLocationClient({ faqs }: Props) {
                       Valid Signing
                     </h3>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Print on A4 paper and sign each page in the physical presence of two independent non-heir adult witnesses.
+                      Print on A4 paper and sign each page in the physical presence of two independent non-beneficiary adult witnesses.
                     </p>
                   </div>
                 </div>
@@ -822,7 +822,7 @@ export default function DispurLocationClient({ faqs }: Props) {
                       Panjeeyan Slot
                     </h3>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Schedule your slot on Assam Panjeeyan (panjeeyan.assam.gov.in) and pay the nominal fee online via government e-challan.
+                      Schedule your slot on Assam Panjeeyan (panjeeyan.assam.gov.in) and pay the small fee online via government e-challan.
                     </p>
                   </div>
                 </div>
@@ -854,7 +854,7 @@ export default function DispurLocationClient({ faqs }: Props) {
                   6. Local Area Coverage: Will Drafting Across Dispur
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Estate assets across Dispur span high-value GMDA home plots, Assam Secretariat capital office zones, prime shop avenues along GS Road and Ganeshguri, and periodic Myadi Patta homesteads across Beltola, Hatigaon, and Kahilipara. Our estate planning lawyers provide specialized Will drafting, Assam Panjeeyan portal slot scheduling, and SRO accompaniment across all key capital micro-markets:
+                  Estate assets across Dispur span high-value GMDA housing plots, Assam Secretariat capital zones, prime shop avenues along GS Road and Ganeshguri, and periodic Myadi Patta homesteads across Beltola, Hatigaon, and Kahilipara. Our estate planning lawyers provide expert Will drafting, Assam Panjeeyan portal slot booking, and SRO support across all key capital micro-markets:
                 </p>
               </div>
 
@@ -884,7 +884,7 @@ export default function DispurLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Specialized <strong>Will drafting services in Dispur Capital Complex</strong> and Janata Bhawan zone for senior civil servants, government executives, and long-term capital residents. Codifies estate of GMDA allotted home plots, government housing society rights, GPF and civil pension gratuities, and public sector bank deposits to make sure frictionless estate transfer without fight.
+                      Expert <strong>Will drafting services in Dispur Capital Complex</strong> and Janata Bhawan zone for senior civil servants, government executives, and long-term capital residents. Codifies succession of GMDA allotted housing plots, government housing society rights, GPF and civil pension gratuities, and public sector bank deposits to ensure frictionless estate transmission without fight.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -893,13 +893,13 @@ export default function DispurLocationClient({ faqs }: Props) {
                         <span>SRO Hub: Capital Complex Belt, Near Secretariat</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Assam Panjeeyan online slot booking, physical lawyer accompaniment, and Section 31 doorstep signing for retired bureaucrats.
+                        Assam Panjeeyan online slot booking, physical lawyer support, and Section 31 doorstep signing for retired bureaucrats.
                       </p>
                     </div>
                   </div>
 
                   <div className="pt-4 mt-4 border-t border-slate-100 flex items-center justify-between">
-                    <span className="text-xs font-bold text-slate-500">₹0 Stamp Duty · Nominal Panjeeyan Fee</span>
+                    <span className="text-xs font-bold text-slate-500">₹0 Stamp Duty · Small Panjeeyan Fee</span>
                     <Link
                       href="/start"
                       onClick={handleStartDraft}
@@ -937,7 +937,7 @@ export default function DispurLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Customized <strong>Will drafting services in GS Road and Ganeshguri</strong> for prime shop assets, corporate retail spaces, multistory apartments, and high-turnover business establishments. Structures clear shop leasehold bequests, partnership interest estate, shop establishment license transfers, and demat wealth split.
+                      Custom <strong>Will drafting services in GS Road and Ganeshguri</strong> for prime commercial properties, corporate retail spaces, multistory flats, and high-turnover business establishments. Structures clear commercial leasehold bequests, partnership interest succession, shop establishment license transfers, and demat wealth split.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -946,7 +946,7 @@ export default function DispurLocationClient({ faqs }: Props) {
                         <span>SRO Hub: SRO Dispur &amp; Panbazar DC Office</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Shop asset mapping, multi-heir equitable division, and expedited Book III filing under Assam Panjeeyan.
+                        Shop asset mapping, multi-heir equitable division, and faster Book III filing under Assam Panjeeyan.
                       </p>
                     </div>
                   </div>
@@ -990,7 +990,7 @@ export default function DispurLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Full <strong>Will drafting services in Beltola and Survey</strong> for premium home apartments, independent duplex homes, and vibrant family trading enterprises. Formulates precise share distributions between sons and daughters, GMC holding tax mutations, bank locker allocations, and surviving spouse life-interest clauses.
+                      Full <strong>Will drafting services in Beltola and Survey</strong> for premium flats, independent duplex homes, and vibrant family trading enterprises. Formulates precise share distributions between sons and daughters, GMC holding tax mutations, bank locker allocations, and surviving spouse life-interest clauses.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -999,7 +999,7 @@ export default function DispurLocationClient({ faqs }: Props) {
                         <span>SRO Hub: SRO office Dispur</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Smooth Panjeeyan slot scheduling, independent witness witness signing, and doorstep check for senior citizens.
+                        Smooth Panjeeyan slot booking, neutral witness attestation, and doorstep check for seniors.
                       </p>
                     </div>
                   </div>
@@ -1043,7 +1043,7 @@ export default function DispurLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Tailored <strong>Will drafting services in Hatigaon and Sijubari</strong> for multistory home housing schemes, cooperative home societies, and family landholdings. Eliminates estate friction under personal estate laws, facilitating rapid name substitution in GMC city records and Circle Office Jamabandi registers.
+                      Tailored <strong>Will drafting services in Hatigaon and Sijubari</strong> for multistory home housing schemes, cooperative housing societies, and ancestral landholdings. Ends inheritance friction under personal succession laws, facilitating rapid name substitution in GMC city records and Circle Office Jamabandi registers.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1052,7 +1052,7 @@ export default function DispurLocationClient({ faqs }: Props) {
                         <span>SRO Hub: SRO Dispur Capital Zone</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Complete asset papers review, biometric scheduling, and certified copy delivery from Book III.
+                        Complete asset papers review, biometric booking, and certified copy delivery from Book III.
                       </p>
                     </div>
                   </div>
@@ -1096,7 +1096,7 @@ export default function DispurLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Expert <strong>Will drafting services in Six Mile and VIP Road</strong> for doctors, corporate professionals, and high-net-worth families owning luxury gated community villas and GMDA approved assets. Codifies digital assets, mutual funds, healthcare clinics, and clear survivorship clauses without civil court delays.
+                      Expert <strong>Will drafting services in Six Mile and VIP Road</strong> for doctors, corporate professionals, and high-net-worth families owning luxury gated community villas and GMDA approved properties. Codifies digital assets, mutual funds, healthcare clinics, and clear survivorship clauses without civil court delays.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1105,7 +1105,7 @@ export default function DispurLocationClient({ faqs }: Props) {
                         <span>SRO Hub: SRO Dispur (Near Secretariat)</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        High-net-worth family estate structuring, private asset mapping, and expedited Panjeeyan appointment booking.
+                        High-net-worth family estate structuring, private asset mapping, and faster Panjeeyan appointment booking.
                       </p>
                     </div>
                   </div>
@@ -1149,7 +1149,7 @@ export default function DispurLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Dedicated <strong>Will drafting services in Kahilipara and Jatia</strong> for independent family bungalows, hill-view plotted land, and family homesteads. Resolves multi-heir land split issues, preserves family assets across generations, and ensures legal compliance with GMDA master plan regulations.
+                      Dedicated <strong>Will drafting services in Kahilipara and Jatia</strong> for independent family bungalows, hill-view plotted land, and ancestral homesteads. Resolves multi-heir land partition issues, preserves family properties across generations, and ensures legal compliance with GMDA master plan regulations.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1158,7 +1158,7 @@ export default function DispurLocationClient({ faqs }: Props) {
                         <span>SRO Hub: SRO Dispur / DC Office Complex</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Support for family homestead estate, Dharitree name change, and Book III filing.
+                        Support for ancestral homestead succession, Dharitree mutation, and Book III filing.
                       </p>
                     </div>
                   </div>
@@ -1202,7 +1202,7 @@ export default function DispurLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Specialized <strong>Will drafting services in Panjabari and Shilpgram</strong> for quiet home developments, artist retreats, institutional residences, and family land parcels. Formulates protective trust rules for elderly dependents and minor children, with clear executor appointment to avoid office delays.
+                      Expert <strong>Will drafting services in Panjabari and Shilpgram</strong> for quiet home developments, artist retreats, institutional homes, and family land parcels. Formulates protective trust rules for elderly dependents and minor children, with clear executor appointment to avoid office delays.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1211,7 +1211,7 @@ export default function DispurLocationClient({ faqs }: Props) {
                         <span>SRO Hub: SRO Dispur Registry</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Doctor mental fitness papers, independent witness coordination, and seamless Panjeeyan e-challan payment.
+                        Doctor mental fitness certificates, neutral witness support, and smooth Panjeeyan e-challan payment.
                       </p>
                     </div>
                   </div>
@@ -1255,7 +1255,7 @@ export default function DispurLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Full <strong>Will drafting services in Basistha and NH-27</strong> for suburban shop transport yards, warehouses, mixed home buildings, and periodic Myadi Patta holdings. Formulates legally airtight bequests satisfying the Assam Land and Revenue Regulation, preventing unauthorized land fights.
+                      Full <strong>Will drafting services in Basistha and NH-27</strong> for suburban shop transport yards, warehouses, mixed housing buildings, and periodic Myadi Patta holdings. Formulates legally airtight bequests satisfying the Assam Land and Revenue Regulation, preventing unauthorized land disputes.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1293,30 +1293,30 @@ export default function DispurLocationClient({ faqs }: Props) {
                   <span>DOORSTEP REGISTRATION FOR SENIORS</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  7. Section 31 Doorstep SRO Filing for Seniors
+                  7. Section 31 Doorstep SRO Registration for Seniors
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  For elderly, unwell, or bedridden citizens residing in Dispur, Beltola, Hatigaon, or Six Mile, traveling to the SRO office can be a physical fight. Under <strong>Section 31 of the Filing Act, 1908</strong>, the SRO possesses legal office to attend a private residence or medical care facility to register a Will.
+                  For elderly, unwell, or bedridden citizens residing in Dispur, Beltola, Hatigaon, or Six Mile, traveling to the SRO office can be a physical fight. Under <strong>Section 31 of the Registration Act, 1908</strong>, the SRO possesses legal power to attend a private home or medical care facility to register a Will.
                 </p>
               </div>
 
               <div className="bg-white rounded-3xl border border-slate-200/90 p-6 md:p-8 shadow-xs space-y-4">
                 <h3 className="font-bold text-base text-slate-900">
-                  How Doorstep SRO Filing Operates in Dispur &amp; Kamrup Metro:
+                  How Doorstep SRO Registration Operates in Dispur &amp; Kamrup Metro:
                 </h3>
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs sm:text-sm text-slate-700">
                   <div className="flex items-start gap-3 p-4 rounded-2xl bg-slate-50 border border-slate-100">
                     <CheckCircle2 className="w-5 h-5 text-emerald-600 shrink-0 mt-0.5" />
                     <div>
-                      <strong className="text-slate-900 block">Doctor Medical Paper</strong>
-                      <span className="text-slate-600">A filed MBBS or MD doctor certifies that the senior citizen is of sound mind but medically advised against traveling.</span>
+                      <strong className="text-slate-900 block">Doctor Medical Certificate</strong>
+                      <span className="text-slate-600">A registered MBBS or MD doctor certifies that the senior citizen is of sound mind but medically advised against traveling.</span>
                     </div>
                   </div>
 
                   <div className="flex items-start gap-3 p-4 rounded-2xl bg-slate-50 border border-slate-100">
                     <CheckCircle2 className="w-5 h-5 text-emerald-600 shrink-0 mt-0.5" />
                     <div>
-                      <strong className="text-slate-900 block">Commission Form</strong>
+                      <strong className="text-slate-900 block">Commission Application</strong>
                       <span className="text-slate-600">Our legal team drafts and submits the formal Section 31 special commission petition before the local Dispur SRO.</span>
                     </div>
                   </div>
@@ -1325,7 +1325,7 @@ export default function DispurLocationClient({ faqs }: Props) {
                     <CheckCircle2 className="w-5 h-5 text-emerald-600 shrink-0 mt-0.5" />
                     <div>
                       <strong className="text-slate-900 block">Official Commission Fee</strong>
-                      <span className="text-slate-600">A nominal government commission fee is paid through the Assam Panjeeyan portal to schedule the official officer home visit.</span>
+                      <span className="text-slate-600">A small government commission fee is paid through the Assam Panjeeyan portal to schedule the official officer home visit.</span>
                     </div>
                   </div>
 
@@ -1348,10 +1348,10 @@ export default function DispurLocationClient({ faqs }: Props) {
                   <span>INTERACTIVE CHECKLIST</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  8. Paper Checklist for Dispur SRO Will Filing
+                  8. Paper Checklist for Dispur SRO Will Registration
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Prepare your papers before scheduling your SRO appointment. You have organized <strong>{checkedCount} of {checklist.length}</strong> required papers:
+                  Prepare your papers before booking your SRO slot. You have organized <strong>{checkedCount} of {checklist.length}</strong> required papers:
                 </p>
               </div>
 
@@ -1398,10 +1398,10 @@ export default function DispurLocationClient({ faqs }: Props) {
                   <span>PROPERTY DYNAMICS</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  9. Dispur Asset Types: GMDA Plots &amp; Myadi Patta Lands
+                  9. Dispur Property Types: GMDA Plots &amp; Myadi Patta Lands
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Estate steps across Dispur vary considerably depending on the nature of asset tenure and regulatory area:
+                  Succession processes across Dispur vary far depending on the nature of property tenure and regulatory area:
                 </p>
               </div>
 
@@ -1414,7 +1414,7 @@ export default function DispurLocationClient({ faqs }: Props) {
                     GMDA Sanctioned Layouts
                   </h3>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                    Under GMDA master plans, transfer of home plots and multi-story apartments requires Will clarity. A filed Will directs GMC and GMDA desks to mutate asset tax records and allotment titles without demanding costly estate papers.
+                    Under GMDA master plans, transfer of housing plots and multi-story flats requires Will clarity. A registered Will directs GMC and GMDA desks to mutate property tax records and allotment titles without demanding costly succession certificates.
                   </p>
                 </div>
 
@@ -1426,7 +1426,7 @@ export default function DispurLocationClient({ faqs }: Props) {
                     Periodic Myadi Patta Holdings
                   </h3>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                    Permanent transferable land in Dispur Circle held under Myadi Patta can be bequeathed legally. Heirs submit the filed Will to the Circle Officer for name change via the Dharitree portal under the Assam Land and Revenue Regulation, 1886.
+                    Permanent transferable land in Dispur Circle held under Myadi Patta can be bequeathed legally. Beneficiaries submit the registered Will to the Circle Officer for mutation via the Dharitree portal under the Assam Land and Revenue Regulation, 1886.
                   </p>
                 </div>
 
@@ -1455,7 +1455,7 @@ export default function DispurLocationClient({ faqs }: Props) {
                   10. Official Assam Panjeeyan Filing Fees &amp; Costs
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Unlike shop sale conveyances or gift deeds that attract substantial stamp duty in Assam, Will Wills are completely exempt from stamp duty. Government filing charges in Dispur are nominal:
+                  Unlike shop sale conveyances or gift deeds that attract large stamp duty in Assam, Wills are fully exempt from stamp duty. Government filing charges in Dispur are small:
                 </p>
               </div>
 
@@ -1465,18 +1465,18 @@ export default function DispurLocationClient({ faqs }: Props) {
                     <tr className="bg-slate-100/80 border-b border-slate-200 text-slate-800">
                       <th className="p-4 font-bold">Fee Component</th>
                       <th className="p-4 font-bold">Legal Amount</th>
-                      <th className="p-4 font-bold">Remittance Office</th>
+                      <th className="p-4 font-bold">Remittance Authority</th>
                     </tr>
                   </thead>
                   <tbody className="divide-y divide-slate-100 text-slate-700">
                     <tr>
                       <td className="p-4 font-semibold">Assam Stamp Duty on Will</td>
-                      <td className="p-4 text-emerald-700 font-bold">₹0 (Completely Exempt)</td>
+                      <td className="p-4 text-emerald-700 font-bold">₹0 (Fully Exempt)</td>
                       <td className="p-4">Government of Assam</td>
                     </tr>
                     <tr>
                       <td className="p-4 font-semibold">SRO Book III Filing Fee</td>
-                      <td className="p-4 font-bold text-[#C65378]">Nominal Government Fee</td>
+                      <td className="p-4 font-bold text-[#C65378]">Small Government Fee</td>
                       <td className="p-4">Assam Panjeeyan Portal via e-Challan</td>
                     </tr>
                     <tr>
@@ -1486,7 +1486,7 @@ export default function DispurLocationClient({ faqs }: Props) {
                     </tr>
                     <tr>
                       <td className="p-4 font-semibold">Section 31 Special Commission (Home Visit)</td>
-                      <td className="p-4 font-bold">Nominal Legal Fee</td>
+                      <td className="p-4 font-bold">Small Legal Fee</td>
                       <td className="p-4">Doorstep Official Commissioner Fee</td>
                     </tr>
                   </tbody>
@@ -1499,13 +1499,13 @@ export default function DispurLocationClient({ faqs }: Props) {
               <div className="space-y-2">
                 <div className="flex items-center gap-2 text-xs font-black uppercase tracking-wider text-[#C65378]">
                   <Award className="w-4 h-4 text-[#C65378]" />
-                  <span>TRANSPARENT PLANS</span>
+                  <span>CLEAR PLANS</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
                   11. Transparent Will Packages &amp; Legal Plans in Dispur
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Choose the legal help package tailored to your family&apos;s estate planning and asset portfolio in Dispur:
+                  Choose the legal help package tailored to your family&apos;s estate planning and property portfolio in Dispur:
                 </p>
               </div>
 
@@ -1520,10 +1520,10 @@ export default function DispurLocationClient({ faqs }: Props) {
                       Online Will Drafting
                     </h3>
                     <div className="text-3xl font-black text-slate-900">
-                      ₹1,990
+                      ₹2,490
                     </div>
                     <p className="text-xs text-slate-600">
-                      Ideal for single homeowners with GMC apartments, bank deposits, and demat assets.
+                      Ideal for individual homeowners with GMC flats, bank deposits, and demat assets.
                     </p>
                     <ul className="space-y-2.5 text-xs text-slate-700 pt-3 border-t border-slate-100">
                       <li className="flex items-center gap-2">
@@ -1559,7 +1559,7 @@ export default function DispurLocationClient({ faqs }: Props) {
                   </div>
                   <div className="space-y-4">
                     <span className="text-xs font-bold uppercase tracking-wider text-[#C65378]">
-                      Lawyer Talk
+                      Lawyer Consultation
                     </span>
                     <h3 className="font-extrabold text-xl text-slate-900">
                       Lawyer Drafting &amp; Review
@@ -1568,7 +1568,7 @@ export default function DispurLocationClient({ faqs }: Props) {
                       ₹4,990
                     </div>
                     <p className="text-xs text-slate-600">
-                      Recommended for families with GMDA home plots, Myadi Patta land, and business holdings.
+                      Recommended for families with GMDA housing plots, Myadi Patta land, and business holdings.
                     </p>
                     <ul className="space-y-2.5 text-xs text-slate-700 pt-3 border-t border-slate-100">
                       <li className="flex items-center gap-2">
@@ -1581,11 +1581,11 @@ export default function DispurLocationClient({ faqs }: Props) {
                       </li>
                       <li className="flex items-center gap-2">
                         <Check className="w-4 h-4 text-emerald-600 shrink-0" />
-                        <span>Assam Panjeeyan portal slot scheduling</span>
+                        <span>Assam Panjeeyan portal slot booking</span>
                       </li>
                       <li className="flex items-center gap-2">
                         <Check className="w-4 h-4 text-emerald-600 shrink-0" />
-                        <span>Doctor mental fitness paper template</span>
+                        <span>Doctor mental fitness certificate template</span>
                       </li>
                     </ul>
                   </div>
@@ -1608,7 +1608,7 @@ export default function DispurLocationClient({ faqs }: Props) {
                       Full SRO Support
                     </span>
                     <h3 className="font-extrabold text-xl text-slate-900">
-                      SRO Filing &amp; Doorstep
+                      SRO Registration &amp; Doorstep
                     </h3>
                     <div className="text-3xl font-black text-slate-900">
                       ₹9,990
@@ -1619,7 +1619,7 @@ export default function DispurLocationClient({ faqs }: Props) {
                     <ul className="space-y-2.5 text-xs text-slate-700 pt-3 border-t border-slate-100">
                       <li className="flex items-center gap-2">
                         <Check className="w-4 h-4 text-emerald-600 shrink-0" />
-                        <span>Lawyer accompaniment at Dispur SRO</span>
+                        <span>Lawyer support at Dispur SRO</span>
                       </li>
                       <li className="flex items-center gap-2">
                         <Check className="w-4 h-4 text-emerald-600 shrink-0" />
@@ -1627,7 +1627,7 @@ export default function DispurLocationClient({ faqs }: Props) {
                       </li>
                       <li className="flex items-center gap-2">
                         <Check className="w-4 h-4 text-emerald-600 shrink-0" />
-                        <span>Independent witness coordination if needed</span>
+                        <span>Neutral witness support if needed</span>
                       </li>
                       <li className="flex items-center gap-2">
                         <Check className="w-4 h-4 text-emerald-600 shrink-0" />
@@ -1654,13 +1654,13 @@ export default function DispurLocationClient({ faqs }: Props) {
               <div className="space-y-2">
                 <div className="flex items-center gap-2 text-xs font-black uppercase tracking-wider text-[#C65378]">
                   <HelpCircle className="w-4 h-4 text-[#C65378]" />
-                  <span>FREQUENTLY ASKED QUESTIONS</span>
+                  <span>OFTEN ASKED QUESTIONS</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
                   12. Frequently Asked Questions: Will Drafting in Dispur
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Clear, authoritative answers from senior estate planning lawyers regarding Will drafting and filing in Dispur:
+                  Clear, trusted answers from senior estate planning lawyers about Will drafting and filing in Dispur:
                 </p>
               </div>
 
@@ -1719,16 +1719,16 @@ export default function DispurLocationClient({ faqs }: Props) {
                     Indian Succession Act 1925
                   </span>
                   <p className="text-xs text-slate-600">
-                    Section 59 (Will Capacity), Section 63 (Signing &amp; Witness Signing), and Section 213 (Probate Territorial Limits).
+                    Section 59 (Will Capacity), Section 63 (Signing &amp; Attestation). Section 213, the old probate rule, was removed in December 2025.
                   </p>
                 </div>
 
                 <div className="bg-white rounded-2xl border border-slate-200/80 p-5 space-y-1.5 shadow-xs">
                   <span className="font-bold text-xs text-slate-900 block">
-                    Filing Act 1908
+                    Registration Act 1908
                   </span>
                   <p className="text-xs text-slate-600">
-                    Section 18(e) (A Choice Filing) and Section 31 (Special Commission Home Visit).
+                    Section 18(e) (Optional Filing) and Section 31 (Special Commission Home Visit).
                   </p>
                 </div>
 
@@ -1737,7 +1737,7 @@ export default function DispurLocationClient({ faqs }: Props) {
                     Assam Land and Revenue Regulation 1886
                   </span>
                   <p className="text-xs text-slate-600">
-                    Rules for Jamabandi and Myadi Patta name change via Dharitree portal under the Circle Officer.
+                    Rules for Jamabandi and Myadi Patta mutation via Dharitree portal under the Circle Officer.
                   </p>
                 </div>
 
@@ -1746,7 +1746,7 @@ export default function DispurLocationClient({ faqs }: Props) {
                     Assam Panjeeyan Portal
                   </span>
                   <p className="text-xs text-slate-600">
-                    Official e-Appointment and filing scheduling portal: <code>panjeeyan.assam.gov.in</code>.
+                    Official e-Appointment and filing booking portal: <code>panjeeyan.assam.gov.in</code>.
                   </p>
                 </div>
               </div>
@@ -1755,10 +1755,10 @@ export default function DispurLocationClient({ faqs }: Props) {
             {/* BOTTOM CONVERSION CTA BANNER */}
             <section className="rounded-3xl bg-gradient-to-br from-[#172228] to-[#212F35] text-white p-8 sm:p-12 text-center space-y-5 shadow-xl">
               <h3 className="text-2xl sm:text-3xl md:text-4xl font-extrabold text-white">
-                Protect Your Dispur Assets &amp; Family Legacy
+                Protect Your Dispur Properties &amp; Family Legacy
               </h3>
               <p className="text-sm sm:text-base text-slate-200 max-w-2xl mx-auto leading-relaxed">
-                Do not leave your hard-earned Dispur GMDA plots, GS Road shop assets, or Myadi Patta holdings to office deadlock. Draft a legally binding Will online today or consult our senior Gauhati High Court lawyers.
+                Do not leave your hard-earned Dispur GMDA plots, GS Road commercial assets, or Myadi Patta holdings to office deadlock. Draft a binding Will online today or consult our senior Gauhati High Court lawyers.
               </p>
               <div className="pt-3 flex flex-col sm:flex-row items-center justify-center gap-4">
                 <Link
@@ -1772,7 +1772,7 @@ export default function DispurLocationClient({ faqs }: Props) {
                   href="/contact"
                   className="w-full sm:w-auto px-6 py-3.5 rounded-full bg-white/10 text-white font-bold text-sm sm:text-base hover:bg-white/20 transition-all border border-white/20"
                 >
-                  Book Lawyer Talk
+                  Book Lawyer Consultation
                 </Link>
               </div>
             </section>
@@ -1818,7 +1818,7 @@ export default function DispurLocationClient({ faqs }: Props) {
           >
             <div className="flex items-center justify-between pb-3 border-b border-slate-200">
               <span className="font-bold text-sm text-slate-900">
-                Visual Blueprint: Dispur Will Drafting &amp; Asset Estate Framework
+                Visual Blueprint: Dispur Will Drafting &amp; Property Succession Framework
               </span>
               <button
                 onClick={() => setShowHighResModal(false)}
@@ -1837,7 +1837,7 @@ export default function DispurLocationClient({ faqs }: Props) {
               />
             </div>
             <div className="pt-3 flex items-center justify-between text-xs text-slate-500">
-              <span>Dispur SRO Filed &amp; GMDA / GMC Name Change Compliant</span>
+              <span>Dispur SRO Registered &amp; GMDA / GMC Mutation Compliant</span>
               <Link
                 href="/start"
                 onClick={(e) => {

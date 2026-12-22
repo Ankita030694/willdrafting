@@ -320,7 +320,7 @@ export default function WillFormatMarathiClient() {
                 <li className="flex items-start gap-2">
                   <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
                   <span>
-                    <strong>नोंदणी ऐच्छिक परंतु सुरक्षित (Filing is A Choice):</strong> नोंदणी कायदा कलम १८(इ) नुसार नोंदणी सक्तीची नाही, मात्र भविष्यातील कौटुंबिक तंटे व खोट्या सह्यांचे आरोप टाळण्यासाठी दुय्यम निबंधकांकडे (SRO) नोंदणी करणे उत्तम.
+                    <strong>नोंदणी ऐच्छिक परंतु सुरक्षित (Registration is Optional):</strong> नोंदणी कायदा कलम १८(इ) नुसार नोंदणी सक्तीची नाही, मात्र भविष्यातील कौटुंबिक तंटे व खोट्या सह्यांचे आरोप टाळण्यासाठी दुय्यम निबंधकांकडे (SRO) नोंदणी करणे उत्तम.
                   </span>
                 </li>
                 <li className="flex items-start gap-2">
@@ -634,7 +634,7 @@ export default function WillFormatMarathiClient() {
                       <span>१. मुंबई शहर कार्यक्षेत्रात प्रोबेटची सक्ती (Probate Rule)</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      भारतीय वारसा कायदा कलम ५७ व २१३(२) नुसार, मुंबई उच्च न्यायालयाच्या मूळ अधिकारक्षेत्रात (Ordinary Original Civil Area - म्हणजे कुलाबा ते माहीम/शीव) केलेली किंवा या क्षेत्रातील स्थावर मालमत्तेशी संबंधित असलेल्या हिंदू मृत्यूपत्रांचे <strong>प्रोबेट (Probate)</strong> घेणे कायद्याने बंधनकारक आहे. मात्र ठाणे, नवी मुंबई, पुणे किंवा नागपूर येथील मालमत्तांसाठी प्रोबेट सक्तीचे नाही.
+                      भारतीय वारसा कायदा कलम ५७ व २१३(२) नुसार, मुंबई उच्च न्यायालयाच्या मूळ अधिकारक्षेत्रात (Ordinary Original Civil Jurisdiction - म्हणजे कुलाबा ते माहीम/शीव) केलेली किंवा या क्षेत्रातील स्थावर मालमत्तेशी संबंधित असलेल्या हिंदू मृत्यूपत्रांचे <strong>प्रोबेट (Probate)</strong> घेणे कायद्याने बंधनकारक आहे. मात्र ठाणे, नवी मुंबई, पुणे किंवा नागपूर येथील मालमत्तांसाठी प्रोबेट सक्तीचे नाही.
                     </p>
                   </div>
 
@@ -654,7 +654,7 @@ export default function WillFormatMarathiClient() {
                       <span>३. शेतजमीन व ७/१२ फेरफार नोंद (Maharashtra Land Revenue)</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      महाराष्ट्रातील शेतजमीन किंवा प्लॉटच्या बाबतीत, नोंदणीकृत मृत्यूपत्राच्या आधारे तलाठी कार्यालयात कलम १४९ महाराष्ट्र जमीन महसूल संहितेनुसार थेट वारस फेरफार (Name Change Entry) नोंदवता येतो. मृत्यूपत्र नोंदणीकृत असल्यास महसूल अधिकाऱ्यांना नोंद करणे सुलभ होते.
+                      महाराष्ट्रातील शेतजमीन किंवा प्लॉटच्या बाबतीत, नोंदणीकृत मृत्यूपत्राच्या आधारे तलाठी कार्यालयात कलम १४९ महाराष्ट्र जमीन महसूल संहितेनुसार थेट वारस फेरफार (Mutation Entry) नोंदवता येतो. मृत्यूपत्र नोंदणीकृत असल्यास महसूल अधिकाऱ्यांना नोंद करणे सुलभ होते.
                     </p>
                   </div>
 
@@ -930,7 +930,7 @@ export default function WillFormatMarathiClient() {
                     <strong>भारतीय वारसा कायदा, १९२५ (Indian Succession Act, 1925):</strong> कलम ५९ (सक्षम मन), कलम ६३ (मृत्यूपत्राचे साक्षांकन), कलम ७४ (भाषेची सक्ती नसणे), कलम २१३ (मुंबई उच्च न्यायालय प्रोबेट कार्यक्षेत्र).
                   </li>
                   <li>
-                    <strong>नोंदणी कायदा, १९०८ (Filing Act, 1908):</strong> कलम १८(इ) (मृत्यूपत्र नोंदणी ऐच्छिक), कलम ४२ (सीलबंद पाकिटात मृत्यूपत्र जमा ठेवणे).
+                    <strong>नोंदणी कायदा, १९०८ (Registration Act, 1908):</strong> कलम १८(इ) (मृत्यूपत्र नोंदणी ऐच्छिक), कलम ४२ (सीलबंद पाकिटात मृत्यूपत्र जमा ठेवणे).
                   </li>
                   <li>
                     <strong>महाराष्ट्र सहकारी संस्था कायदा, १९६० (MCS Act, 1960):</strong> कलम १५४बी-१३ (फ्लॅट ट्रान्सफर व नॉमिनीचे अधिकार).
@@ -1002,12 +1002,12 @@ export default function WillFormatMarathiClient() {
                 <div>
                   <div className="font-extrabold text-slate-900 text-sm">Lawyer Anuj Anand Malik</div>
                   <div className="text-[11px] font-bold text-[#C65378] uppercase tracking-wider">
-                    Senior Estate Counsel
+                    Senior Succession Counsel
                   </div>
                 </div>
               </div>
               <p className="text-xs text-slate-600 leading-relaxed">
-                Expert in Indian testamentary jurisprudence, Bombay High Court probate matters, Section 63 witness compliance, and Maharashtra Co-operative Housing Society flat transfer.
+                Expert in Indian testamentary jurisprudence, Bombay High Court probate matters, Section 63 witness compliance, and Maharashtra Co-operative Housing Society flat transmission.
               </p>
               <div className="pt-2 border-t border-slate-100 flex items-center justify-between text-[11px] font-bold text-slate-700">
                 <span>AMA Legal Solutions</span>

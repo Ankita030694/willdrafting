@@ -93,7 +93,7 @@ const ARUNACHAL_SRO_HUBS = [
     id: "ziro-subansiri",
     name: "Ziro & Lower Subansiri (Apatani Plateau)",
     sro: "SRO Lower Subansiri District (Hapoli)",
-    address: "Office of the Deputy Commissioner, Hapoli / Ziro, Lower Subansiri District - 791120",
+    address: "Office of the DC, Hapoli / Ziro, Lower Subansiri District - 791120",
     areas: "Hapoli Urban, Old Ziro, Hong, Hari, Bulla, Hija, Dutta, Tarin, Yachuli, Pistana",
     timings: "9:30 AM to 4:30 PM (Mon-Fri, 2nd & 4th Sat closed)",
   },
@@ -116,38 +116,38 @@ const INITIAL_CHECKLIST = [
   },
   {
     id: "item-2",
-    label: "Original Aadhaar Card & Voter ID of Will maker",
+    label: "Aadhaar Card & Voter ID of Will maker",
     detail: "Essential for official identity check, electronic biometric thumbprint, and digital photo capture at the registry counter.",
     checked: true,
   },
   {
     id: "item-3",
-    label: "Two Independent Adult Witnesses with Aadhaar",
-    detail: "Must carry original photo IDs and must not be heirs receiving any asset, parcel, or cash legacy under the Will.",
+    label: "Two Neutral Adult Witnesses with Aadhaar",
+    detail: "Must carry photo IDs and must not be beneficiaries receiving any asset, parcel, or cash legacy under the Will.",
     checked: true,
   },
   {
     id: "item-4",
-    label: "Doctor Sound Mind Note (MBBS / MD)",
+    label: "Doctor Mental Fitness Certificate (MBBS / MD)",
     detail: "Strongly recommended for senior Will makers aged 60+. Certifies Will mental capacity, lucidity, and free volition.",
     checked: false,
   },
   {
     id: "item-5",
-    label: "Land Holding Paper (LHC) Papers",
-    detail: "Certified copy of the Land Holding Paper issued by the DC/ADC office specifying boundaries and circle details.",
+    label: "Land Holding Certificate (LHC) Papers",
+    detail: "Certified copy of the Land Holding Certificate issued by the DC/ADC office specifying boundaries and circle details.",
     checked: false,
   },
   {
     id: "item-6",
     label: "Arunachal Pradesh Scheduled Tribe (APST) Proof",
-    detail: "Official APST paper verifying local status for legal compliance regarding local tribal land devolution.",
+    detail: "Official APST certificate verifying local status for legal compliance about customary tribal land devolution.",
     checked: false,
   },
   {
     id: "item-7",
     label: "City House Tax Receipts & Trading Licenses",
-    detail: "Copies of Itanagar or Pasighat city asset tax records, trading licenses, or shop lease papers.",
+    detail: "Copies of Itanagar or Pasighat city property tax records, trading licenses, or shop lease papers.",
     checked: false,
   },
 ];
@@ -248,7 +248,7 @@ export default function ArunachalPradeshLocationClient({ faqs }: Props) {
               </h1>
 
               <p className="text-base sm:text-lg text-slate-200 leading-relaxed font-normal max-w-2xl">
-                Draft a legally watertight Will for your Land Holding Paper (LHC) parcels, urban home buildings, shop businesses, and cash assets. Ensure compliance with local tribal estate, Bengal Eastern Frontier Regulation, and SRO Book III signing.
+                Draft a legally watertight Will for your Land Holding Certificate (LHC) parcels, urban housing buildings, shop businesses, and movable assets. Ensure compliance with customary tribal succession, Bengal Eastern Frontier Regulation, and SRO Book III signing.
               </p>
 
               <div className="pt-2 flex flex-col sm:flex-row items-stretch sm:items-center gap-4">
@@ -265,7 +265,7 @@ export default function ArunachalPradeshLocationClient({ faqs }: Props) {
                   className="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-full bg-white/10 text-white font-bold text-sm sm:text-base hover:bg-white/15 transition-all border border-white/20 text-center"
                 >
                   <MapPin className="w-4 h-4 text-rose-300" />
-                  <span>Arunachal SRO Directory</span>
+                  <span>Arunachal SRO List</span>
                 </a>
               </div>
 
@@ -294,7 +294,7 @@ export default function ArunachalPradeshLocationClient({ faqs }: Props) {
               >
                 <Image
                   src="/images/will-drafting-in-arunachal-pradesh.jpg"
-                  alt="Legal Will Drafting and Asset Estate in Arunachal Pradesh"
+                  alt="Legal Will Drafting and Asset Succession in Arunachal Pradesh"
                   width={1200} height={675}
                   className="absolute inset-0 w-full h-full object-contain group-hover:scale-102 transition-transform duration-500"
                   priority
@@ -304,7 +304,7 @@ export default function ArunachalPradeshLocationClient({ faqs }: Props) {
               <div className="mt-3 flex items-center justify-between px-2 text-xs text-slate-300">
                 <span className="flex items-center gap-1.5 font-medium text-slate-300">
                   <Sparkles className="w-3.5 h-3.5 text-[#C65378]" />
-                  Arunachal Tribal Estate &amp; LHC Blueprint
+                  Arunachal Tribal Succession &amp; LHC Blueprint
                 </span>
                 <button
                   onClick={() => setShowHighResModal(true)}
@@ -459,29 +459,29 @@ export default function ArunachalPradeshLocationClient({ faqs }: Props) {
                 <div className="flex items-start gap-3">
                   <CheckCircle2 className="w-5 h-5 text-emerald-600 shrink-0 mt-0.5" />
                   <div>
-                    <strong className="text-slate-900 block font-bold">Land Holding Paper (LHC) Safety:</strong>
-                    Directly bequeath surveyed land parcels recognized under the Arunachal Pradesh Land Deal and Records Act, 2000.
+                    <strong className="text-slate-900 block font-bold">Land Holding Certificate (LHC) Safety:</strong>
+                    Straight leave surveyed land parcels recognized under the Arunachal Pradesh Land Settlement and Records Act, 2000.
                   </div>
                 </div>
                 <div className="flex items-start gap-3">
                   <CheckCircle2 className="w-5 h-5 text-emerald-600 shrink-0 mt-0.5" />
                   <div>
-                    <strong className="text-slate-900 block font-bold">Local Tribal Harmony:</strong>
-                    Structure bequests respecting Nyishi, Adi, Apatani, Galo, Tagin, and Monpa local traditions while securing written legal validity.
+                    <strong className="text-slate-900 block font-bold">Customary Tribal Harmony:</strong>
+                    Structure bequests respecting Nyishi, Adi, Apatani, Galo, Tagin, and Monpa customary traditions while securing written legal validity.
                   </div>
                 </div>
                 <div className="flex items-start gap-3">
                   <CheckCircle2 className="w-5 h-5 text-emerald-600 shrink-0 mt-0.5" />
                   <div>
-                    <strong className="text-slate-900 block font-bold">Non-Presidency Probate Exemption:</strong>
-                    Gauhati High Court (Itanagar Permanent Bench) does not require needed probate under Section 213 of the Indian Succession Act.
+                    <strong className="text-slate-900 block font-bold">Probate Now Optional:</strong>
+                    Gauhati High Court (Itanagar Permanent Bench) does not require court probate. Since December 2025, probate is optional across India.
                   </div>
                 </div>
                 <div className="flex items-start gap-3">
                   <CheckCircle2 className="w-5 h-5 text-emerald-600 shrink-0 mt-0.5" />
                   <div>
                     <strong className="text-slate-900 block font-bold">Section 31 Doorstep Check:</strong>
-                    Official DC/ADC registry attendance at residences for senior citizens and mobility-impaired Will makers across difficult terrains.
+                    Official DC/ADC registry attendance at homes for seniors and mobility-impaired Will makers across difficult terrains.
                   </div>
                 </div>
               </div>
@@ -501,13 +501,13 @@ export default function ArunachalPradeshLocationClient({ faqs }: Props) {
 
               <div className="prose prose-slate max-w-none text-sm sm:text-base leading-relaxed text-slate-700 space-y-4">
                 <p>
-                  Estate planning in Arunachal Pradesh operates under a distinctive legal architecture that blends legal civil codes with time-honored tribal local laws. Unlike mainland areas where asset is governed strictly by general revenue registers, land and flats in Arunachal Pradesh is anchored by local local community ownership and formalized through <strong>Land Holding Papers (LHC)</strong> issued under the <em>Arunachal Pradesh (Land Deal and Records) Act, 2000</em>.
+                  Estate planning in Arunachal Pradesh operates under a distinctive legal architecture that blends legal civil codes with time-honored tribal customary laws. Unlike mainland areas where asset is governed strictly by general revenue registers, land and flats in Arunachal Pradesh is anchored by local community ownership and formalized through <strong>Land Holding Certificates (LHC)</strong> issued under the <em>Arunachal Pradesh (Land Settlement and Records) Act, 2000</em>.
                 </p>
                 <p>
-                  A Will Will enables an person to declare precise estate instructions for their self-acquired urban assets, LHC land parcels, shop businesses in Itanagar and Naharlagun, vehicle fleets, bank deposits, and government pension accumulations. Without a properly signed written Will, without a Will estates are subject to local clan determinations or prolonged fights before old village councils (such as the Kebang among Adis or Bulyang among Apatanis) and legal civil courts.
+                  A Will enables a person to declare precise succession instructions for their self-acquired urban assets, LHC land parcels, shop businesses in Itanagar and Naharlagun, vehicle fleets, bank deposits, and government pension accumulations. Without a properly signed written Will, intestate estates are subject to customary clan determinations or prolonged fights before old village councils (such as the Kebang among Adis or Bulyang among Apatanis) and legal civil courts.
                 </p>
                 <p>
-                  Our specialized estate lawyers draft robust Wills that comply strictly with the <em>Indian Succession Act, 1925</em>, respect law protections under Article 371H, and make sure seamless transfer of Land Holding Papers without encountering bureaucratic or clan opposition.
+                  Our expert estate lawyers draft strong Wills that comply strictly with the <em>Indian Succession Act, 1925</em>, respect law safeguards under Article 371H, and ensure smooth transfer of Land Holding Certificates without encountering bureaucratic or clan opposition.
                 </p>
               </div>
 
@@ -527,13 +527,13 @@ export default function ArunachalPradeshLocationClient({ faqs }: Props) {
                     <span>LHC Title Precision</span>
                   </div>
                   <p className="text-xs text-slate-600 leading-normal">
-                    Includes exact Land Holding Paper allotment details, DC office records, and geographical boundaries.
+                    Includes exact Land Holding Certificate allotment details, DC office records, and geographical boundaries.
                   </p>
                 </div>
                 <div className="p-4 rounded-2xl bg-white border border-slate-200 shadow-2xs space-y-2">
                   <div className="flex items-center gap-2 font-bold text-slate-900 text-sm">
                     <Award className="w-4 h-4 text-[#C65378]" />
-                    <span>Local Alignment</span>
+                    <span>Customary Alignment</span>
                   </div>
                   <p className="text-xs text-slate-600 leading-normal">
                     Harmonizes Will bequests with local tribal community norms to prevent post-demise fights.
@@ -570,16 +570,16 @@ export default function ArunachalPradeshLocationClient({ faqs }: Props) {
                   <span>REGISTRATION ACT, 1908 ANALYSIS</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  2. Is Will Filing Needed in Arunachal Pradesh?
+                  2. Is Will Registration Needed in Arunachal Pradesh?
                 </h3>
               </div>
 
               <div className="prose prose-slate max-w-none text-sm sm:text-base leading-relaxed text-slate-700 space-y-4">
                 <p>
-                  Under <strong>Section 18(e) of the Filing Act, 1908</strong>, registering a Will is entirely a choice in Arunachal Pradesh. A Will hand-written or typed on ordinary white paper is legally valid if it is signed voluntarily by a Will maker of sound mind in the presence of at least two adult witnesses.
+                  Under <strong>Section 18(e) of the Registration Act, 1908</strong>, registering a Will is optional in Arunachal Pradesh. A Will hand-written or typed on ordinary white paper is valid if it is signed by choice by a Will maker of sound mind in the presence of at least two adult witnesses.
                 </p>
                 <p>
-                  However, relying solely on an plain Will in Arunachal Pradesh poses significant risks. Where valuable shop assets along Bank Tinali in Itanagar or vast family horticultural lands in Pasighat or Ziro are concerned, disgruntled kin may allege fraud, impersonation, or undue influence before village Kebangs or civil courts. Registering your Will before the areaal Deputy Commissioner or SRO places the paper into permanent government custody under <strong>Book III</strong>, set uping strong legal proof of signing.
+                  Still, relying solely on an unregistered Will in Arunachal Pradesh poses major risks. Where valuable shop assets along Bank Tinali in Itanagar or vast ancestral horticultural lands in Pasighat or Ziro are concerned, disgruntled kin may allege fraud, impersonation, or undue influence before village Kebangs or civil courts. Registering your Will before the local DC or SRO places the paper into permanent government custody under <strong>Book III</strong>, set uping strong legal proof of signing.
                 </p>
               </div>
 
@@ -589,8 +589,8 @@ export default function ArunachalPradeshLocationClient({ faqs }: Props) {
                   <thead>
                     <tr className="bg-slate-50 border-b border-slate-200 text-slate-800">
                       <th className="p-3.5 sm:p-4 font-bold">Feature / Parameter</th>
-                      <th className="p-3.5 sm:p-4 font-bold text-amber-900">Plain Will</th>
-                      <th className="p-3.5 sm:p-4 font-bold text-emerald-900">Filed Will (Book III)</th>
+                      <th className="p-3.5 sm:p-4 font-bold text-amber-900">Unregistered Will</th>
+                      <th className="p-3.5 sm:p-4 font-bold text-emerald-900">Registered Will (Book III)</th>
                     </tr>
                   </thead>
                   <tbody className="divide-y divide-slate-100 text-slate-600">
@@ -606,7 +606,7 @@ export default function ArunachalPradeshLocationClient({ faqs }: Props) {
                     </tr>
                     <tr>
                       <td className="p-3.5 sm:p-4 font-semibold text-slate-900">Risk of Fight</td>
-                      <td className="p-3.5 sm:p-4">High risk of allegations of forgery or coercion</td>
+                      <td className="p-3.5 sm:p-4">High risk of claims of forgery or coercion</td>
                       <td className="p-3.5 sm:p-4 text-emerald-700 font-semibold">Minimal risk; SRO verifies sanity and identity</td>
                     </tr>
                     <tr>
@@ -632,16 +632,16 @@ export default function ArunachalPradeshLocationClient({ faqs }: Props) {
                   <span>GAUHATI HIGH COURT JURISDICTION</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  3. Probate Law: Gauhati High Court Itanagar Estate
+                  3. Probate Law: Gauhati High Court Itanagar Succession
                 </h3>
               </div>
 
               <div className="prose prose-slate max-w-none text-sm sm:text-base leading-relaxed text-slate-700 space-y-4">
                 <p>
-                  A common question among asset owners in Arunachal Pradesh is whether a Will must be probated by a court before heirs can claim their passing assets. Under <strong>Section 213 read with Section 57 of the Indian Succession Act, 1925</strong>, court probate is legally needed only for Wills signed within the historical presidency towns of Mumbai, Kolkata, and Chennai, or for Wills dealing with land and flats situated inside those colonial city limits.
+                  A common question among property owners in Arunachal Pradesh is whether a Will must be probated by a court before beneficiaries can claim their passing assets. Probate is no longer mandatory anywhere in India. The Repealing and Amending Act, 2025 removed Section 213, the old rule for Mumbai, Kolkata, and Chennai.
                 </p>
                 <p>
-                  Arunachal Pradesh falls under the territorial area of the <strong>Gauhati High Court (Itanagar Permanent Bench at Naharlagun)</strong>. The Gauhati High Court has consistently affirmed that geting probate is non-needed for Hindu, Buddhist, Christian, and local tribal Wills in Arunachal Pradesh. Heirs can directly apply for name change of Land Holding Papers (LHC), shop trading licenses, and city asset records backed simply by the certified death paper and the filed Will.
+                  Arunachal Pradesh falls under the territorial area of the <strong>Gauhati High Court (Itanagar Permanent Bench at Naharlagun)</strong>. The Gauhati High Court has consistently affirmed that getting probate is non-mandatory for Hindu, Buddhist, Christian, and local tribal Wills in Arunachal Pradesh. Beneficiaries can straight apply for name change of Land Holding Certificates (LHC), shop trading licenses, and city asset records backed simply by the certified death certificate and the registered Will.
                 </p>
               </div>
 
@@ -651,7 +651,7 @@ export default function ArunachalPradeshLocationClient({ faqs }: Props) {
                   <span>Key Practical Implication for Heirs:</span>
                 </div>
                 <p className="leading-relaxed">
-                  Because probate is non-needed in Arunachal Pradesh, your family avoids paying substantial ad valorem court fees (often 2% to 5% of estate value in presidency areas) and lengthy civil court court fights. A meticulously drafted filed Will allows immediate transfer of LHC plots and bank accounts upon demise.
+                  Because probate is non-compulsory in Arunachal Pradesh, your family avoids paying large ad valorem court fees (often 2% to 5% of estate value) and lengthy civil court cases. A with care drafted registered Will allows immediate transfer of LHC plots and bank accounts upon demise.
                 </p>
               </div>
             </section>
@@ -661,13 +661,13 @@ export default function ArunachalPradeshLocationClient({ faqs }: Props) {
               <div className="space-y-2">
                 <div className="flex items-center gap-2 text-xs font-black uppercase tracking-wider text-[#C65378]">
                   <Building className="w-4 h-4 text-[#C65378]" />
-                  <span>DISTRICT ADMINISTRATIVE DIRECTORY</span>
+                  <span>DISTRICT ADMINISTRATIVE LIST</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  4. Arunachal Pradesh SRO Directory: SRO Hubs
+                  4. Arunachal Pradesh SRO List: SRO Hubs
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  In Arunachal Pradesh, signing functions are administered under the Deputy Commissioner (DC) and Additional Deputy Commissioner (ADC) offices across each district headquarters. Search or select your areaal hub below for signing details:
+                  In Arunachal Pradesh, signing functions are run under the Deputy Commissioner (DC) and Additional Deputy Commissioner (ADC) offices across each district headquarters. Search or select your local hub below for signing details:
                 </p>
               </div>
 
@@ -736,7 +736,7 @@ export default function ArunachalPradeshLocationClient({ faqs }: Props) {
                     <p className="text-slate-600 leading-relaxed">{activeHubData.address}</p>
                   </div>
                   <div>
-                    <span className="font-bold text-slate-800 block mb-1">Key Localities Covered:</span>
+                    <span className="font-bold text-slate-800 block mb-1">Key Areas Covered:</span>
                     <p className="text-slate-600 leading-relaxed">{activeHubData.areas}</p>
                   </div>
                   <div>
@@ -758,7 +758,7 @@ export default function ArunachalPradeshLocationClient({ faqs }: Props) {
                   5. Regional Cities: City-Wise Will Drafting in Arunachal
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Estate holdings across Arunachal Pradesh span urban home buildings in Itanagar and Naharlagun, high-value shop set upments along arterial highways, horticultural kiwi and apple orchards in Tawang and Bomdila, and rich bamboo plantations in Ziro. Our estate lawyers provide customized legal drafting, Land Holding Paper (LHC) compliance, and SRO accompaniment across all key regional cities:
+                  Estate holdings across Arunachal Pradesh span urban housing buildings in Itanagar and Naharlagun, high-value shop establishments along arterial highways, horticultural kiwi and apple orchards in Tawang and Bomdila, and rich bamboo plantations in Ziro. Our estate lawyers provide custom legal drafting, Land Holding Certificate (LHC) compliance, and SRO support across all key regional cities:
                 </p>
               </div>
 
@@ -788,7 +788,7 @@ export default function ArunachalPradeshLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Specialized <strong>Will drafting services in Itanagar</strong> for premium multi-storey residences, shop shop buildings, and government leaseholds. Codifies Land Holding Paper (LHC) transfer under the 2000 Act, bank deposit split, and vehicle ownership to prevent family discord.
+                      Expert <strong>Will drafting services in Itanagar</strong> for premium multi-storey homes, commercial shop buildings, and government leaseholds. Codifies Land Holding Certificate (LHC) transfer under the 2000 Act, bank deposit split, and vehicle ownership to prevent family discord.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -797,13 +797,13 @@ export default function ArunachalPradeshLocationClient({ faqs }: Props) {
                         <span>SRO Hub: DC Office Complex, Itanagar</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        SRO appointment coordination, lawyer accompaniment, and Section 31 doorstep signing for elderly citizens.
+                        SRO slot support, lawyer support, and Section 31 doorstep signing for older people.
                       </p>
                     </div>
                   </div>
 
                   <div className="pt-4 mt-4 border-t border-slate-100 flex items-center justify-between">
-                    <span className="text-xs font-bold text-slate-500">₹0 Stamp Duty · Nominal Registry</span>
+                    <span className="text-xs font-bold text-slate-500">₹0 Stamp Duty · Small Registry</span>
                     <Link
                       href="/start"
                       onClick={handleStartDraft}
@@ -841,7 +841,7 @@ export default function ArunachalPradeshLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Full <strong>Will drafting services in Naharlagun and Nirjuli</strong> for shop wholesale complexes, warehousing parcels, educational plots around NERIST, and logistics business fleets. Protects corporate and proprietary estate.
+                      Full <strong>Will drafting services in Naharlagun and Nirjuli</strong> for shop wholesale complexes, warehousing parcels, educational plots around NERIST, and logistics business fleets. Protects corporate and proprietary succession.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -850,7 +850,7 @@ export default function ArunachalPradeshLocationClient({ faqs }: Props) {
                         <span>SRO Hub: ADC Office, Model Village &amp; Yupia DC Office</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Shop enterprise estate, business license continuity, and Book III SRO signing.
+                        Shop firm succession, business license continuity, and Book III SRO signing.
                       </p>
                     </div>
                   </div>
@@ -894,16 +894,16 @@ export default function ArunachalPradeshLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Custom <strong>Will drafting services in Pasighat</strong> and the Siang River belt for urban homesteads, tea gardens, citrus orchards, and farm farm holdings. Reconciles Adi local passing assets practices with legal Will bequests.
+                      Custom <strong>Will drafting services in Pasighat</strong> and the Siang River belt for urban homesteads, tea gardens, citrus orchards, and farm holdings. Reconciles Adi local passing assets practices with legal Will bequests.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
                       <div className="flex items-center gap-2 font-bold text-slate-900">
                         <Building className="w-3.5 h-3.5 text-[#C65378]" />
-                        <span>SRO Hub: Deputy Commissioner Office, Pasighat</span>
+                        <span>SRO Hub: DC Office, Pasighat</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        LHC parcel check, riverfront asset estate, and SRO Book III appointment support.
+                        LHC parcel check, riverfront asset succession, and SRO Book III slot support.
                       </p>
                     </div>
                   </div>
@@ -947,7 +947,7 @@ export default function ArunachalPradeshLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Authoritative <strong>Will drafting services in Tawang and West Kameng</strong> for hospitality hotels, tourism homestays, apple and kiwi orchards, and family dwellings. Integrates Buddhist local nuances, executor appointments, and doctor papers.
+                      Trusted <strong>Will drafting services in Tawang and West Kameng</strong> for hospitality hotels, tourism homestays, apple and kiwi orchards, and ancestral dwellings. Integrates Buddhist customary nuances, executor appointments, and doctor certificates.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -956,7 +956,7 @@ export default function ArunachalPradeshLocationClient({ faqs }: Props) {
                         <span>SRO Hub: DC Office Tawang &amp; DC Office Bomdila</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        High-altitude estate planning, hotel asset estate, and Section 31 doorstep registry help.
+                        High-altitude estate planning, hotel asset succession, and Section 31 doorstep registry help.
                       </p>
                     </div>
                   </div>
@@ -1000,16 +1000,16 @@ export default function ArunachalPradeshLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Expert <strong>Will drafting services in Ziro Valley</strong> respecting the unique local land management of the Apatani community. Legally covers Land Holding Papers (LHCs), bamboo groves, pine forest plantations, and home plots in Hapoli.
+                      Expert <strong>Will drafting services in Ziro Valley</strong> respecting the unique customary land management of the Apatani community. Legally covers Land Holding Certificates (LHCs), bamboo groves, pine forest plantations, and housing plots in Hapoli.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
                       <div className="flex items-center gap-2 font-bold text-slate-900">
                         <Building className="w-3.5 h-3.5 text-[#C65378]" />
-                        <span>SRO Hub: Deputy Commissioner Office, Hapoli / Ziro</span>
+                        <span>SRO Hub: DC Office, Hapoli / Ziro</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Bulyang local alignment, agro-forestry bequest drafting, and DC office signing.
+                        Bulyang customary alignment, agro-forestry bequest drafting, and DC office signing.
                       </p>
                     </div>
                   </div>
@@ -1034,7 +1034,7 @@ export default function ArunachalPradeshLocationClient({ faqs }: Props) {
                     <div className="flex items-center justify-between gap-2">
                       <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-rose-50 text-[#C65378] border border-rose-100">
                         <Wheat className="w-3.5 h-3.5" />
-                        Agro-Plant &amp; River Hub
+                        Agro-Industrial &amp; River Hub
                       </span>
                       <span className="text-[11px] font-semibold text-slate-500 bg-slate-100 px-2.5 py-1 rounded-lg">
                         SRO Namsai &amp; Lohit
@@ -1062,13 +1062,13 @@ export default function ArunachalPradeshLocationClient({ faqs }: Props) {
                         <span>SRO Hub: DC Office Complex, Namsai &amp; DC Office, Tezu</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Tea estate estate, shop sawmill and agribusiness assets, and SRO Book III signing.
+                        Tea estate succession, shop sawmill and agribusiness assets, and SRO Book III signing.
                       </p>
                     </div>
                   </div>
 
                   <div className="pt-4 mt-4 border-t border-slate-100 flex items-center justify-between">
-                    <span className="text-xs font-bold text-slate-500">Plantations &amp; Plant Units</span>
+                    <span className="text-xs font-bold text-slate-500">Plantations &amp; Industrial Units</span>
                     <Link
                       href="/start"
                       onClick={handleStartDraft}
@@ -1106,10 +1106,10 @@ export default function ArunachalPradeshLocationClient({ faqs }: Props) {
                   </div>
                   <div className="space-y-1.5">
                     <h3 className="font-extrabold text-base text-slate-900">
-                      Compile Estate Assets &amp; Land Holding Papers (LHC)
+                      Compile Estate Assets &amp; Land Holding Certificates (LHC)
                     </h3>
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Assemble all asset papers including certified copies of Land Holding Papers (LHC) issued by the Deputy Commissioner, allotment letters, building approvals from the Office of Town Planning, State Bank of India bank accounts, vehicle RC books, and shop business licenses.
+                      Assemble all asset papers including certified copies of Land Holding Certificates (LHC) issued by the DC, allotment letters, building approvals from the Office of Town Planning, State Bank of India bank accounts, vehicle RC books, and shop business licenses.
                     </p>
                   </div>
                 </div>
@@ -1121,10 +1121,10 @@ export default function ArunachalPradeshLocationClient({ faqs }: Props) {
                   </div>
                   <div className="space-y-1.5">
                     <h3 className="font-extrabold text-base text-slate-900">
-                      Draft Local &amp; Legal Compliant Will Clauses
+                      Draft Customary &amp; Legal Compliant Will Clauses
                     </h3>
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Our legal experts formulate precise Will clauses making sure bequests of local tribal lands are made exclusively to eligible tribal heirs under the Bengal Eastern Frontier Regulation, 1873, and the Arunachal Pradesh Land Deal and Records Act, 2000. Includes clear executor powers and alternate heir clauses.
+                      Our legal experts formulate precise Will clauses ensuring bequests of local tribal lands are made only to eligible tribal heirs under the Bengal Eastern Frontier Regulation, 1873, and the Arunachal Pradesh Land Settlement and Records Act, 2000. Includes clear executor powers and alternate beneficiary clauses.
                     </p>
                   </div>
                 </div>
@@ -1136,10 +1136,10 @@ export default function ArunachalPradeshLocationClient({ faqs }: Props) {
                   </div>
                   <div className="space-y-1.5">
                     <h3 className="font-extrabold text-base text-slate-900">
-                      Physical Witness Signing Before Two Independent Witnesses
+                      Physical Witness Signing Before Two Neutral Witnesses
                     </h3>
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      The Will is printed on durable standard white A4 sheets. The Will maker signs or affixes thumb impression on each page in the simultaneous presence of two independent adult witnesses who sign as witnesses under Section 63 of the Indian Succession Act. Witnesses must not be heirs under the Will.
+                      The Will is printed on durable standard white A4 sheets. The Will maker signs or affixes thumb impression on each page in front of two neutral adult witnesses who sign as witnesses under Section 63 of the Indian Succession Act. Witnesses must not be beneficiaries under the Will.
                     </p>
                   </div>
                 </div>
@@ -1151,10 +1151,10 @@ export default function ArunachalPradeshLocationClient({ faqs }: Props) {
                   </div>
                   <div className="space-y-1.5">
                     <h3 className="font-extrabold text-base text-slate-900">
-                      Schedule SRO / DC Office Registry Appointment
+                      Schedule SRO / DC Office Registry Slot
                     </h3>
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Our legal team coordinates with the areaal Deputy Commissioner or SRO registry office in Itanagar, Naharlagun, Pasighat, Tawang, or Ziro, preparing the signing docket and paying nominal government signing and processing fees.
+                      Our legal team coordinates with the local DC or SRO registry office in Itanagar, Naharlagun, Pasighat, Tawang, or Ziro, preparing the signing docket and paying small government signing and processing fees.
                     </p>
                   </div>
                 </div>
@@ -1169,7 +1169,7 @@ export default function ArunachalPradeshLocationClient({ faqs }: Props) {
                       Biometric Check &amp; Book III Permanent Filing
                     </h3>
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      The Will maker and both witnesses attend the registry office accompanied by our lawyer. After identity validation, photograph capture, and electronic thumbprint recording, the SRO formally issues the official signing endorsement under Book III.
+                      The Will maker and both witnesses attend the registry office accompanied by our lawyer. After identity validation, photo capture, and electronic thumbprint recording, the SRO formally issues the official signing endorsement under Book III.
                     </p>
                   </div>
                 </div>
@@ -1184,35 +1184,35 @@ export default function ArunachalPradeshLocationClient({ faqs }: Props) {
                   <span>DOORSTEP LEGAL ACCESSIBILITY</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  7. Section 31 Doorstep Will Filing in Arunachal
+                  7. Section 31 Doorstep Will Registration in Arunachal
                 </h3>
               </div>
 
               <div className="prose prose-slate max-w-none text-sm sm:text-base leading-relaxed text-slate-700 space-y-4">
                 <p>
-                  Given the rugged mountain topography and travel distances in Arunachal Pradesh, traveling to the district office headquarters can be exceptionally challenging for elderly, unwell, or bedridden citizens. Under <strong>Section 31 of the Filing Act, 1908</strong>, the law explicitly empowers the SRO or registry officer to attend a private residence, nursing home, or hospital to execute signing in special cases of infirmity or illness.
+                  Given the rugged mountain topography and travel distances in Arunachal Pradesh, traveling to the district administrative headquarters can be exceptionally challenging for older, unwell, or bedridden citizens. Under <strong>Section 31 of the Registration Act, 1908</strong>, the law clearly empowers the SRO or registry officer to attend a private home, nursing home, or hospital to execute signing in special cases of infirmity or illness.
                 </p>
                 <p>
-                  Our legal team helps the complete Section 31 requisition process. We draft the formal petition to the Deputy Commissioner or SRO, procure the needed medical fitness paper from an authorized filed doctor, deposit the nominal government home visit conveyance fee, and coordinate the officer’s visit with mobile biometric recording kits directly to the Will maker's residence.
+                  Our legal team helps the complete Section 31 requisition process. We draft the formal petition to the DC or SRO, procure the needed fitness certificate from an authorized registered doctor, deposit the small government home visit conveyance fee, and coordinate the officer’s visit with mobile biometric recording kits straight to the Will maker's home.
                 </p>
               </div>
 
               <div className="p-5 rounded-2xl bg-white border border-slate-200 shadow-2xs space-y-3">
                 <h3 className="font-bold text-slate-900 text-sm">
-                  Protocol for Section 31 Doorstep Registry in Arunachal Pradesh:
+                  Steps for Section 31 Doorstep Registry in Arunachal Pradesh:
                 </h3>
                 <ul className="space-y-2 text-xs text-slate-600">
                   <li className="flex items-center gap-2">
                     <Check className="w-4 h-4 text-emerald-600 shrink-0" />
-                    <span>Medical practitioner’s paper certifying Will soundness and inability to travel.</span>
+                    <span>Medical practitioner’s certificate certifying Will soundness and inability to travel.</span>
                   </li>
                   <li className="flex items-center gap-2">
                     <Check className="w-4 h-4 text-emerald-600 shrink-0" />
-                    <span>Written requisition petition submitted to the areaal Deputy Commissioner or SRO.</span>
+                    <span>Written requisition petition submitted to the local DC or SRO.</span>
                   </li>
                   <li className="flex items-center gap-2">
                     <Check className="w-4 h-4 text-emerald-600 shrink-0" />
-                    <span>Payment of official government inspection and conveyance fee at the treasury.</span>
+                    <span>Payment of government inspection and conveyance fee at the treasury.</span>
                   </li>
                   <li className="flex items-center gap-2">
                     <Check className="w-4 h-4 text-emerald-600 shrink-0" />
@@ -1230,10 +1230,10 @@ export default function ArunachalPradeshLocationClient({ faqs }: Props) {
                   <span>REGISTRATION DOCKET PREPARATION</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  8. Required Papers for Will Filing in Arunachal
+                  8. Required Papers for Will Registration in Arunachal
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Free checklist for signing before the SRO or Deputy Commissioner office. Use this to prepare your paper file:
+                  Free checklist for signing before the SRO or DC office. Use this to prepare your paper file:
                 </p>
               </div>
 
@@ -1293,7 +1293,7 @@ export default function ArunachalPradeshLocationClient({ faqs }: Props) {
                   <span>ASSET CLASSIFICATIONS &amp; REGULATORY RULES</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  9. Arunachal Asset Estate: LHC, Land &amp; Savings
+                  9. Arunachal Asset Succession: LHC, Land &amp; Savings
                 </h3>
               </div>
 
@@ -1302,10 +1302,10 @@ export default function ArunachalPradeshLocationClient({ faqs }: Props) {
                 <div className="p-5 sm:p-6 rounded-3xl bg-white border border-slate-200 shadow-2xs space-y-3">
                   <div className="flex items-center gap-2 font-extrabold text-slate-900 text-base">
                     <Mountain className="w-5 h-5 text-[#C65378]" />
-                    <h3>Land Holding Paper (LHC) Plots</h3>
+                    <h3>Land Holding Certificate (LHC) Plots</h3>
                   </div>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                    Under the Arunachal Pradesh Land Deal and Records Act, 2000, LHCs set up recognized possession rights over surveyed land plots. Wills must specify the LHC paper number, issuing DC office, revenue circle, boundary descriptions, and size. Bequests are restricted exclusively to local tribal persons (APST).
+                    Under the Arunachal Pradesh Land Settlement and Records Act, 2000, LHCs establish recognized possession rights over surveyed land plots. Wills must specify the LHC certificate number, issuing DC office, revenue circle, boundary descriptions, and size. Bequests are restricted only to local tribal persons (APST).
                   </p>
                 </div>
 
@@ -1316,7 +1316,7 @@ export default function ArunachalPradeshLocationClient({ faqs }: Props) {
                     <h3>Urban Shop Buildings &amp; Markets</h3>
                   </div>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                    Shop shopping complexes along Bank Tinali, E-Sector, and Main Market in Itanagar and Naharlagun generate vital rental revenue. A Will defines floor-wise split, shop lease management, trading license transfers, and partnership firm shares without business disruption.
+                    Commercial shopping complexes along Bank Tinali, E-Sector, and Main Market in Itanagar and Naharlagun generate vital rental revenue. A Will defines floor-wise split, shop lease management, trading license transfers, and partnership firm shares without business disruption.
                   </p>
                 </div>
 
@@ -1327,7 +1327,7 @@ export default function ArunachalPradeshLocationClient({ faqs }: Props) {
                     <h3>Horticultural Orchards &amp; Tea Gardens</h3>
                   </div>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                    Extensive kiwi and apple orchards in Dirang and Tawang, orange groves in Pasighat, and tea plantations in Namsai represent significant multi-generational wealth. Wills can grant life interest to surviving spouses while set uping clear joint management mechanisms among children.
+                    Extensive kiwi and apple orchards in Dirang and Tawang, orange groves in Pasighat, and tea plantations in Namsai represent major multi-family wealth. Wills can grant life interest to surviving spouses while set uping clear joint management mechanisms among children.
                   </p>
                 </div>
 
@@ -1338,7 +1338,7 @@ export default function ArunachalPradeshLocationClient({ faqs }: Props) {
                     <h3>Bank Deposits, GPF, Gratuity &amp; Vehicles</h3>
                   </div>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                    State Bank of India savings accounts, fixed deposits, Government Provident Fund (GPF) accumulations, gratuity claims, and shop transport trucks can be distributed cleanly. A filed Will supersedes standard bank nominations, vesting unchallengeable title in the designated heir.
+                    State Bank of India savings accounts, fixed deposits, Government Provident Fund (GPF) accumulations, gratuity claims, and shop transport trucks can be distributed cleanly. A registered Will supersedes standard bank nominations, vesting unchallengeable title in the named beneficiary.
                   </p>
                 </div>
               </div>
@@ -1352,19 +1352,19 @@ export default function ArunachalPradeshLocationClient({ faqs }: Props) {
                   <span>GOVERNMENT STATUTORY SCHEDULE</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  10. SRO Filing Fees &amp; Stamp Duty in Arunachal
+                  10. SRO Registration Fees &amp; Stamp Duty in Arunachal
                 </h3>
               </div>
 
               <div className="prose prose-slate max-w-none text-sm sm:text-base leading-relaxed text-slate-700 space-y-4">
                 <p>
-                  Unlike sale deeds, gift deeds, or split deeds that attract ad valorem stamp duty based on circle rates, Will Wills in Arunachal Pradesh are <strong>completely exempt from ad valorem stamp duty</strong>. A Will takes effect only post-demise and does not convey asset inter vivos.
+                  Unlike sale deeds, gift deeds, or partition deeds that attract ad valorem stamp duty based on circle rates, Wills in Arunachal Pradesh are <strong>fully exempt from ad valorem stamp duty</strong>. A Will takes effect only post-demise and does not convey asset inter vivos.
                 </p>
               </div>
 
               <div className="p-5 sm:p-6 rounded-3xl bg-white border border-slate-200 shadow-2xs space-y-4">
                 <h3 className="font-extrabold text-base text-slate-900">
-                  Government Fee Schedule for Will Filing
+                  Government Fee Schedule for Will Registration
                 </h3>
                 <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 text-xs">
                   <div className="p-4 rounded-xl bg-slate-50 border border-slate-100">
@@ -1375,7 +1375,7 @@ export default function ArunachalPradeshLocationClient({ faqs }: Props) {
                   <div className="p-4 rounded-xl bg-slate-50 border border-slate-100">
                     <span className="text-slate-500 font-bold block mb-1">Filing Fee:</span>
                     <span className="text-base font-extrabold text-slate-900">₹100 - ₹500</span>
-                    <p className="text-[11px] text-slate-500 mt-1">Nominal flat government registry fee</p>
+                    <p className="text-[11px] text-slate-500 mt-1">Small flat state registry fee</p>
                   </div>
                   <div className="p-4 rounded-xl bg-slate-50 border border-slate-100">
                     <span className="text-slate-500 font-bold block mb-1">Data &amp; Scanning Fee:</span>
@@ -1391,7 +1391,7 @@ export default function ArunachalPradeshLocationClient({ faqs }: Props) {
               <div className="space-y-2">
                 <div className="flex items-center gap-2 text-xs font-black uppercase tracking-wider text-[#C65378]">
                   <Award className="w-4 h-4 text-[#C65378]" />
-                  <span>TRANSPARENT LEGAL ASSISTANCE PLANS</span>
+                  <span>CLEAR LEGAL ASSISTANCE PLANS</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
                   11. Transparent Plans &amp; Pricing for Arunachal Residents
@@ -1405,7 +1405,7 @@ export default function ArunachalPradeshLocationClient({ faqs }: Props) {
                     <span className="text-xs font-bold uppercase tracking-wider text-slate-500">Essential Online</span>
                     <h3 className="font-extrabold text-lg text-slate-900">Standard Will</h3>
                     <div className="flex items-baseline gap-1">
-                      <span className="text-2xl font-black text-slate-900">₹1,990</span>
+                      <span className="text-2xl font-black text-slate-900">₹2,490</span>
                       <span className="text-xs text-slate-500 font-medium">all-inclusive</span>
                     </div>
                     <ul className="space-y-2 text-xs text-slate-600">
@@ -1444,8 +1444,8 @@ export default function ArunachalPradeshLocationClient({ faqs }: Props) {
                     MOST POPULAR
                   </div>
                   <div className="space-y-4">
-                    <span className="text-xs font-bold uppercase tracking-wider text-[#C65378]">Local &amp; LHC Vetted</span>
-                    <h3 className="font-extrabold text-lg text-slate-900">Lawyer Talk</h3>
+                    <span className="text-xs font-bold uppercase tracking-wider text-[#C65378]">Customary &amp; LHC Vetted</span>
+                    <h3 className="font-extrabold text-lg text-slate-900">Lawyer Consult</h3>
                     <div className="flex items-baseline gap-1">
                       <span className="text-2xl font-black text-slate-900">₹4,990</span>
                       <span className="text-xs text-slate-500 font-medium">all-inclusive</span>
@@ -1465,7 +1465,7 @@ export default function ArunachalPradeshLocationClient({ faqs }: Props) {
                       </li>
                       <li className="flex items-center gap-2">
                         <Check className="w-4 h-4 text-emerald-600 shrink-0" />
-                        <span>Doctor paper format + witness guidance</span>
+                        <span>Doctor certificate format + witness guidance</span>
                       </li>
                     </ul>
                   </div>
@@ -1484,7 +1484,7 @@ export default function ArunachalPradeshLocationClient({ faqs }: Props) {
                 <div className="p-6 rounded-3xl bg-white border border-slate-200 shadow-2xs hover:shadow-md transition-all flex flex-col justify-between">
                   <div className="space-y-4">
                     <span className="text-xs font-bold uppercase tracking-wider text-slate-500">Complete Registry Support</span>
-                    <h3 className="font-extrabold text-lg text-slate-900">SRO Filing &amp; Visit</h3>
+                    <h3 className="font-extrabold text-lg text-slate-900">SRO Registration &amp; Visit</h3>
                     <div className="flex items-baseline gap-1">
                       <span className="text-2xl font-black text-slate-900">₹9,990</span>
                       <span className="text-xs text-slate-500 font-medium">all-inclusive</span>
@@ -1492,11 +1492,11 @@ export default function ArunachalPradeshLocationClient({ faqs }: Props) {
                     <ul className="space-y-2 text-xs text-slate-600">
                       <li className="flex items-center gap-2">
                         <Check className="w-4 h-4 text-emerald-600 shrink-0" />
-                        <span>Everything in Lawyer Talk plan</span>
+                        <span>All of it in Lawyer Consult plan</span>
                       </li>
                       <li className="flex items-center gap-2">
                         <Check className="w-4 h-4 text-emerald-600 shrink-0" />
-                        <span>Physical DC / SRO appointment booking</span>
+                        <span>Physical DC / SRO slot booking</span>
                       </li>
                       <li className="flex items-center gap-2">
                         <Check className="w-4 h-4 text-emerald-600 shrink-0" />
@@ -1526,7 +1526,7 @@ export default function ArunachalPradeshLocationClient({ faqs }: Props) {
               <div className="space-y-2">
                 <div className="flex items-center gap-2 text-xs font-black uppercase tracking-wider text-[#C65378]">
                   <HelpCircle className="w-4 h-4 text-[#C65378]" />
-                  <span>AUTHORITATIVE ANSWERS</span>
+                  <span>TRUSTED ANSWERS</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
                   Frequently Asked Questions: Will Drafting in Arunachal
@@ -1577,20 +1577,20 @@ export default function ArunachalPradeshLocationClient({ faqs }: Props) {
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 text-xs text-slate-700">
                 <div className="p-4 rounded-2xl bg-white border border-slate-200 space-y-1">
-                  <span className="font-bold text-slate-900 block">Filing Act, 1908:</span>
-                  <p>Section 18(e) a choice signing; Section 31 doorstep signing for infirm citizens.</p>
+                  <span className="font-bold text-slate-900 block">Registration Act, 1908:</span>
+                  <p>Section 18(e) optional signing; Section 31 doorstep signing for infirm citizens.</p>
                 </div>
                 <div className="p-4 rounded-2xl bg-white border border-slate-200 space-y-1">
                   <span className="font-bold text-slate-900 block">Arunachal Pradesh Land Act, 2000:</span>
-                  <p>Arunachal Pradesh (Land Deal and Records) Act, 2000 ruling Land Holding Papers.</p>
+                  <p>Arunachal Pradesh (Land Settlement and Records) Act, 2000 ruling Land Holding Certificates.</p>
                 </div>
                 <div className="p-4 rounded-2xl bg-white border border-slate-200 space-y-1">
                   <span className="font-bold text-slate-900 block">Bengal Eastern Frontier Regulation, 1873:</span>
-                  <p>Guarantees Inner Line protections and prohibits alienating tribal land to non-tribals.</p>
+                  <p>Guarantees Inner Line safeguards and prohibits alienating tribal land to non-tribals.</p>
                 </div>
                 <div className="p-4 rounded-2xl bg-white border border-slate-200 space-y-1">
                   <span className="font-bold text-slate-900 block">Indian Succession Act, 1925:</span>
-                  <p>Section 59 sound mind, Section 63 witness signing, Section 213 Gauhati HC probate exemption.</p>
+                  <p>Section 59 sound mind, Section 63 witness signing, and probate now optional across India.</p>
                 </div>
               </div>
             </section>
@@ -1601,7 +1601,7 @@ export default function ArunachalPradeshLocationClient({ faqs }: Props) {
                 Protect Your Family Estate in Arunachal Pradesh Today
               </h3>
               <p className="text-sm sm:text-base text-slate-300 max-w-2xl mx-auto leading-relaxed">
-                Take the decisive step to secure your Land Holding Papers (LHC), shop assets, and family legacy. Draft an ironclad Will with lawyer oversight and complete Book III signing.
+                Take the decisive step to secure your Land Holding Certificates (LHC), shop assets, and family legacy. Draft an ironclad Will with lawyer oversight and complete Book III signing.
               </p>
               <div className="pt-2 flex flex-col sm:flex-row items-center justify-center gap-4">
                 <a
@@ -1656,7 +1656,7 @@ export default function ArunachalPradeshLocationClient({ faqs }: Props) {
             <div className="relative aspect-[16/9] w-full rounded-2xl overflow-hidden">
               <Image
                 src="/images/will-drafting-in-arunachal-pradesh.jpg"
-                alt="Legal Will Drafting and Asset Estate in Arunachal Pradesh"
+                alt="Legal Will Drafting and Asset Succession in Arunachal Pradesh"
                 width={1200} height={675}
                 className="absolute inset-0 w-full h-full object-contain"
                 sizes="(max-width: 1200px) 90vw, 80vw"
@@ -1664,7 +1664,7 @@ export default function ArunachalPradeshLocationClient({ faqs }: Props) {
             </div>
             <div className="p-4 flex items-center justify-between text-white text-xs sm:text-sm">
               <span className="font-semibold">
-                Will Drafting in Arunachal Pradesh: Tribal Land Estate &amp; LHC Guide
+                Will Drafting in Arunachal Pradesh: Tribal Land Succession &amp; LHC Guide
               </span>
               <button
                 onClick={() => setShowHighResModal(false)}

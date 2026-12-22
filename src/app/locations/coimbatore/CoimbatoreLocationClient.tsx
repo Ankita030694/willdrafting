@@ -143,42 +143,42 @@ const INITIAL_CHECKLIST = [
   {
     id: "item-2",
     label: "Original Aadhaar Card & PAN of Will maker",
-    detail: "Needed for biometric thumbprint check and live webcam photo capture at the Coimbatore SRO counter.",
+    detail: "Mandatory for biometric thumbprint check and live webcam photo capture at the Coimbatore SRO counter.",
     checked: true,
   },
   {
     id: "item-3",
     label: "Two Independent Adult Witnesses with Aadhaar",
-    detail: "Witnesses must carry original photo IDs and must not be heirs receiving any asset under the Will.",
+    detail: "Witnesses must carry original photo IDs and must not be beneficiaries receiving any property under the Will.",
     checked: true,
   },
   {
     id: "item-4",
-    label: "Doctor's Mental Fitness Paper (For Seniors)",
-    detail: "Signed by an MBBS doctor. Confirms sound sound mind and protects against future undue influence claims.",
+    label: "Doctor's Mental Fitness Certificate (For Seniors)",
+    detail: "Signed by an MBBS doctor. Confirms sound mind and protects against future undue influence claims.",
     checked: false,
   },
   {
     id: "item-5",
     label: "TNREGINET Online Appointment Token Slip",
-    detail: "Official token confirmation downloaded from tnreginet.gov.in after paying the nominal ₹100 filing fee.",
+    detail: "Official token confirmation downloaded from tnreginet.gov.in after paying the small ₹100 filing fee.",
     checked: false,
   },
   {
     id: "item-6",
-    label: "Asset Chain Deeds & Patta Papers",
-    detail: "Copies of filed parent deeds, CCMC tax receipts, and Tamil Nilam Patta/Chitta passbooks for exact scheduling.",
+    label: "Property Chain Deeds & Patta Documents",
+    detail: "Copies of registered parent deeds, CCMC tax receipts, and Tamil Nilam Patta/Chitta passbooks for exact booking.",
     checked: false,
   },
   {
     id: "item-7",
-    label: "Factory Partnership Deeds or Company Share Papers",
+    label: "Factory Partnership Deeds or Company Share Certificates",
     detail: "Required if bequeathing textile spinning mills, foundry equity, Kovai pump units, or shop machinery.",
     checked: false,
   },
   {
     id: "item-8",
-    label: "Two Passport-Sized Photographs Each",
+    label: "Two Passport-Sized Photos Each",
     detail: "Recent color passport photos for the Will maker and both witnesses for pasting in official Book III registers.",
     checked: false,
   },
@@ -276,8 +276,8 @@ export default function CoimbatoreLocationClient({ faqs }: Props) {
               </h1>
 
               <p className="text-base sm:text-lg text-slate-200 leading-relaxed font-normal max-w-2xl">
-                Protect family textile mills, foundries, motor manufacturing units, and home assets across Coimbatore.
-                Get experienced lawyer drafting, TNREGINET SRO appointment booking, and Section 31 home visits for senior Will makers.
+                Protect family textile mills, foundries, motor factory units, and home properties across Coimbatore.
+                Get experienced lawyer drafting, TNREGINET SRO slot booking, and Section 31 home visits for senior Will makers.
               </p>
 
               <div className="pt-2 flex flex-col sm:flex-row items-stretch sm:items-center gap-4">
@@ -294,7 +294,7 @@ export default function CoimbatoreLocationClient({ faqs }: Props) {
                   className="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-full bg-white/10 text-white font-bold text-sm sm:text-base hover:bg-white/15 transition-all border border-white/20 text-center"
                 >
                   <MapPin className="w-4 h-4 text-rose-300" />
-                  <span>Coimbatore SRO Directory</span>
+                  <span>Coimbatore SRO List</span>
                 </a>
               </div>
 
@@ -310,7 +310,7 @@ export default function CoimbatoreLocationClient({ faqs }: Props) {
                 </div>
                 <div className="flex items-center gap-2">
                   <Check className="w-4 h-4 text-emerald-400 shrink-0" />
-                  <span>Non-Needed Probate</span>
+                  <span>Non-Mandatory Probate</span>
                 </div>
               </div>
             </div>
@@ -365,10 +365,10 @@ export default function CoimbatoreLocationClient({ faqs }: Props) {
             {/* Stat 3 */}
             <div className="bg-white/70 sm:bg-transparent rounded-xl sm:rounded-none p-2.5 sm:p-3 border border-[#172228]/10 sm:border-0 md:border-l md:border-[#172228]/10 shadow-2xs sm:shadow-none flex flex-col items-center justify-center">
               <span className="block text-sm min-[390px]:text-base sm:text-xl lg:text-2xl font-extrabold text-[#172228] tracking-tight leading-tight whitespace-nowrap">
-                A Choice Probate
+                Optional Probate
               </span>
               <span className="text-[9px] min-[390px]:text-[10px] sm:text-xs font-bold uppercase tracking-wider text-[#55636D] mt-1 leading-tight">
-                Non-Presidency Town Rules
+                Probate Now Optional
               </span>
             </div>
 
@@ -511,20 +511,20 @@ export default function CoimbatoreLocationClient({ faqs }: Props) {
                   <div className="p-4 rounded-2xl bg-slate-50/70 border border-slate-100 space-y-1.5">
                     <div className="flex items-center gap-2 font-bold text-sm text-slate-900">
                       <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0" />
-                      <span>Probate Not Needed</span>
+                      <span>Probate Not Compulsory</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Coimbatore lies outside the presidency town boundaries of Chennai. Under Section 213 of the Indian Succession Act, court probate is strictly a choice for local assets.
+                      Court probate is strictly optional for local properties.
                     </p>
                   </div>
 
                   <div className="p-4 rounded-2xl bg-slate-50/70 border border-slate-100 space-y-1.5">
                     <div className="flex items-center gap-2 font-bold text-sm text-slate-900">
                       <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0" />
-                      <span>Plant Asset Estate</span>
+                      <span>Industrial Asset Succession</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Coimbatore families hold substantial equity in textile spinning mills, foundries, and pump manufacturing firms. Wills protect uninterrupted management continuity.
+                      Coimbatore families hold large equity in textile spinning mills, foundries, and pump factory firms. Wills protect uninterrupted management continuity.
                     </p>
                   </div>
 
@@ -534,17 +534,17 @@ export default function CoimbatoreLocationClient({ faqs }: Props) {
                       <span>Zero Tamil Nadu Stamp Duty</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Wills attract ₹0 stamp duty in Tamil Nadu. Registering at Coimbatore SROs through TNREGINET costs only a nominal ₹100 filing fee plus scanning charges.
+                      Wills attract ₹0 stamp duty in Tamil Nadu. Registering at Coimbatore SROs through TNREGINET costs only a small ₹100 filing fee plus scanning charges.
                     </p>
                   </div>
 
                   <div className="p-4 rounded-2xl bg-slate-50/70 border border-slate-100 space-y-1.5">
                     <div className="flex items-center gap-2 font-bold text-sm text-slate-900">
                       <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0" />
-                      <span>Direct Patta &amp; CCMC Name Change</span>
+                      <span>Direct Patta &amp; CCMC Mutation</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      A filed Will enables direct Patta transfer on the Tamil Nilam portal and fast-track name name change before the Coimbatore City City City Board (CCMC).
+                      A registered Will enables direct Patta transfer on the Tamil Nilam portal and fast-track name mutation before the Coimbatore City Municipal Corporation (CCMC).
                     </p>
                   </div>
                 </div>
@@ -562,13 +562,13 @@ export default function CoimbatoreLocationClient({ faqs }: Props) {
                   1. Will Drafting &amp; Legal Framework in Coimbatore
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Estate planning in Coimbatore is governed by the <strong>Indian Succession Act, 1925</strong> and the <strong>Filing Act, 1908</strong>.
-                  Any single of sound mind who has reached 18 years of age can execute a Will to dispose of self-acquired home real estate, shop shop sheds, bank accounts, and demat shares.
+                  Estate planning in Coimbatore is governed by the <strong>Indian Succession Act, 1925</strong> and the <strong>Registration Act, 1908</strong>.
+                  Any individual of sound mind who has reached 18 years of age can execute a Will to dispose of self-acquired home real estate, commercial shop sheds, bank accounts, and demat shares.
                 </p>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Coimbatore is celebrated as the textile and precision manufacturing powerhouse of South India.
-                  A single family estate often spans textile spinning units in Sulur, engineering foundries in Ganapathy, pump assembly sheds in Kurichi, and prime home assets in RS Puram or Race Course.
-                  Drafting a precise Will ensures seamless operational estate without bitter split suits between heirs.
+                  Coimbatore is celebrated as the textile and precision factory powerhouse of South India.
+                  A single family estate often spans textile spinning units in Sulur, engineering foundries in Ganapathy, pump assembly sheds in Kurichi, and prime home properties in RS Puram or Race Course.
+                  Drafting a precise Will ensures smooth operational succession without bitter partition suits between heirs.
                 </p>
               </div>
 
@@ -589,7 +589,7 @@ export default function CoimbatoreLocationClient({ faqs }: Props) {
                   </span>
                   <h3 className="font-bold text-sm text-slate-900">Free Consent</h3>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    Signed voluntarily without undue influence, coercion, family tension, or misrepresentation (Section 61).
+                    Signed by choice without undue influence, coercion, family tension, or misrepresentation (Section 61).
                   </p>
                 </div>
 
@@ -609,7 +609,7 @@ export default function CoimbatoreLocationClient({ faqs }: Props) {
                   </span>
                   <h3 className="font-bold text-sm text-slate-900">Independent Heirs</h3>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    Witnesses and their spouses must not receive any legacy or asset under the Will (Section 67).
+                    Witnesses and their spouses must not receive any legacy or property under the Will (Section 67).
                   </p>
                 </div>
               </div>
@@ -623,15 +623,15 @@ export default function CoimbatoreLocationClient({ faqs }: Props) {
                   <span>REGISTRATION STATUS</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  2. Is Will Filing Needed in Coimbatore?
+                  2. Is Will Registration Mandatory in Coimbatore?
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Under Section 18(e) of the Filing Act, 1908, registering a Will is entirely <strong>a choice</strong> in Coimbatore and throughout Tamil Nadu.
-                  An plain Will signed on plain paper and signed before two independent witnesses is legally enforceable in court.
+                  Under Section 18(e) of the Registration Act, 1908, registering a Will is entirely <strong>optional</strong> in Coimbatore and throughout Tamil Nadu.
+                  An unregistered Will signed on plain paper and signed before two neutral witnesses is valid in court.
                 </p>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  However, filed Wills hold supreme proof value during city tax name change and revenue Patta transfer.
-                  Here is how filed Wills compare against plain instruments under Tamil Nadu steps:
+                  Still, registered Wills hold supreme legal value during city tax mutation and revenue Patta transfer.
+                  Here is how registered Wills compare against unregistered instruments under Tamil Nadu processes:
                 </p>
               </div>
 
@@ -640,9 +640,9 @@ export default function CoimbatoreLocationClient({ faqs }: Props) {
                 <table className="w-full text-left border-collapse text-xs sm:text-sm">
                   <thead>
                     <tr className="bg-slate-100/80 border-b border-slate-200 text-slate-800">
-                      <th className="p-4 font-bold">Estate Parameter</th>
-                      <th className="p-4 font-bold text-rose-900 bg-rose-50/60">Filed Will (TNREGINET SRO)</th>
-                      <th className="p-4 font-bold text-slate-800 bg-slate-50/60">Plain Will (Plain Paper)</th>
+                      <th className="p-4 font-bold">Succession Parameter</th>
+                      <th className="p-4 font-bold text-rose-900 bg-rose-50/60">Registered Will (TNREGINET SRO)</th>
+                      <th className="p-4 font-bold text-slate-800 bg-slate-50/60">Unregistered Will (Plain Paper)</th>
                     </tr>
                   </thead>
                   <tbody className="divide-y divide-slate-100 text-slate-700">
@@ -653,17 +653,17 @@ export default function CoimbatoreLocationClient({ faqs }: Props) {
                     </tr>
                     <tr>
                       <td className="p-4 font-semibold">Risk of Forgery Allegations</td>
-                      <td className="p-4 bg-rose-50/20">Minimal. Biometric thumbprints and digital photographs captured at SRO</td>
+                      <td className="p-4 bg-rose-50/20">Minimal. Biometric thumbprints and digital photos captured at SRO</td>
                       <td className="p-4 bg-slate-50/20">High. Disgruntled relatives often fight signatures or mental sound mind</td>
                     </tr>
                     <tr>
                       <td className="p-4 font-semibold">Tamil Nilam Patta Transfer</td>
-                      <td className="p-4 bg-rose-50/20">Fast-tracked approval with certified filed copy from SRO</td>
-                      <td className="p-4 bg-slate-50/20">Tahsildar officers may demand family tree papers and no-objection sworn notes</td>
+                      <td className="p-4 bg-rose-50/20">Fast-tracked approval with certified registered copy from SRO</td>
+                      <td className="p-4 bg-slate-50/20">Tahsildar officers may demand family tree certificates and no-objection affidavits</td>
                     </tr>
                     <tr>
-                      <td className="p-4 font-semibold">CCMC Tax Name Change</td>
-                      <td className="p-4 bg-rose-50/20">Accepted directly by Coimbatore City City Board revenue ward offices</td>
+                      <td className="p-4 font-semibold">CCMC Tax Mutation</td>
+                      <td className="p-4 bg-rose-50/20">Accepted directly by Coimbatore Municipal Corporation revenue ward offices</td>
                       <td className="p-4 bg-slate-50/20">Extended delays; revenue inspectors often ask for court declarations</td>
                     </tr>
                     <tr>
@@ -684,32 +684,32 @@ export default function CoimbatoreLocationClient({ faqs }: Props) {
                   <span>JUDICIAL PRECEDENTS</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  3. Coimbatore Probate Rules: Non-Presidency Exemption
+                  3. Coimbatore Probate Rules: Now Optional Across India
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Many Coimbatore asset owners mistakenly assume they must approach the Madras High Court for a probate grant before transferring real estate.
-                  Under Indian succession jurisprudence, this assumption is completely unfounded.
+                  Many Coimbatore property owners mistakenly assume they must approach the Madras High Court for a probate grant before transferring real estate.
+                  Under Indian succession jurisprudence, this assumption is fully unfounded.
                 </p>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Under Section 213 read with Section 57(a) and 57(b) of the Indian Succession Act, 1925, probate is needed only if a Will is signed within, or relates to land and flats situated in, the historical presidency towns of Mumbai, Kolkata, and Chennai.
-                  Because Coimbatore lies outside Chennai city limits, <strong>probate is not needed</strong> for Hindu, Sikh, Jain, and Buddhist Will makers.
+                  Probate is no longer mandatory anywhere in India. The Repealing and Amending Act, 2025 removed Section 213, the old rule for Mumbai, Kolkata, and Chennai.
+                  Because Coimbatore lies outside Chennai city limits, <strong>probate is not mandatory</strong> for Hindu, Sikh, Jain, and Buddhist Will makers.
                 </p>
               </div>
 
               <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                 <div className="bg-white rounded-3xl border border-slate-200/90 p-6 shadow-xs space-y-3">
                   <span className="px-3 py-1 rounded-full bg-emerald-100 text-emerald-800 text-xs font-extrabold uppercase">
-                    General Rule: Probate Strictly A Choice
+                    General Rule: Probate Strictly Optional
                   </span>
                   <h3 className="font-bold text-base text-slate-900">
-                    Madras High Court Ruling on Non-Presidency Areas
+                    Madras High Court and the December 2025 Change
                   </h3>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                    The Madras High Court in landmark rulings including <em>A.S. Murthy v. D. Rama Murthy</em> and <em>K. Laxminarayan</em> confirmed that an executor of a Will concerning assets outside the city limits of Chennai does not require court probate to set up title or execute bank transfers.
+                    The Madras High Court in landmark rulings including <em>A.S. Murthy v. D. Rama Murthy</em> and <em>K. Laxminarayan</em> confirmed that an executor of a Will concerning properties outside the city limits of Chennai does not require court probate to establish title or execute bank transfers.
                   </p>
                   <div className="pt-2 text-xs text-slate-500 flex items-center gap-1.5">
                     <Check className="w-3.5 h-3.5 text-emerald-600" />
-                    <span>Enables instant Patta and city name change with a filed Will</span>
+                    <span>Enables instant Patta and city mutation with a registered Will</span>
                   </div>
                 </div>
 
@@ -721,7 +721,7 @@ export default function CoimbatoreLocationClient({ faqs }: Props) {
                     When Should You Consider Probate in Coimbatore?
                   </h3>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                    Applying for probate or Letters of Care before the Principal District Court in Coimbatore is advisable when distant branches of a family fight the validity of plant shares, or when out-of-state financial institutions demand a court seal.
+                    Applying for probate or Letters of Administration before the Principal District Court in Coimbatore is advisable when distant branches of a family fight the validity of plant shares, or when out-of-state financial institutions demand a court seal.
                   </p>
                   <div className="pt-2 text-xs text-slate-500 flex items-center gap-1.5">
                     <AlertTriangle className="w-3.5 h-3.5 text-[#C65378]" />
@@ -739,7 +739,7 @@ export default function CoimbatoreLocationClient({ faqs }: Props) {
                   <span>KONGU INDUSTRIAL SUCCESSION</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  4. Plant &amp; Textile Enterprise Asset Estate
+                  4. Industrial &amp; Textile Enterprise Asset Succession
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
                   Coimbatore&apos;s shop economy is built upon generational entrepreneurship.
@@ -768,7 +768,7 @@ export default function CoimbatoreLocationClient({ faqs }: Props) {
                     Foundry &amp; Pump Engineering Units
                   </h3>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                    Clarify ownership of plant land sheds in SIDCO Kurichi or Ganapathy, precision CNC tooling machinery, and shop bank credit guarantees to avoid factory freeze.
+                    Clarify ownership of plant land sheds in SIDCO Kurichi or Ganapathy, precision CNC tooling machinery, and commercial bank credit guarantees to avoid factory freeze.
                   </p>
                 </div>
 
@@ -780,7 +780,7 @@ export default function CoimbatoreLocationClient({ faqs }: Props) {
                     Partnership Firm Capital Balances
                   </h3>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                    Coordinate your Will with partnership deed dissolution clauses, enabling surviving partners to settle accounts without bitter civil court fights or freezing firm operations.
+                    Coordinate your Will with partnership deed dissolution clauses, enabling surviving partners to settle accounts without bitter civil court cases or freezing firm operations.
                   </p>
                 </div>
               </div>
@@ -791,14 +791,14 @@ export default function CoimbatoreLocationClient({ faqs }: Props) {
               <div className="space-y-2">
                 <div className="flex items-center gap-2 text-xs font-black uppercase tracking-wider text-[#C65378]">
                   <MapPin className="w-4 h-4 text-[#C65378]" />
-                  <span>SRO JURISDICTION DIRECTORY</span>
+                  <span>SRO JURISDICTION LIST</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  5. Coimbatore SRO Directory: SRO Hubs
+                  5. Coimbatore SRO List: SRO Hubs
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Coimbatore district is served by multiple SRO Offices under the Tamil Nadu Shop Taxes and Filing Office.
-                  Under Section 32 of the Filing Act, your Will can be filed at the SRO where you reside or where your family assets are located.
+                  Coimbatore district is served by multiple SRO Offices under the Tamil Nadu Commercial Taxes and Registration Department.
+                  Under Section 32 of the Registration Act, your Will can be registered at the SRO where you reside or where your family properties are located.
                 </p>
               </div>
 
@@ -868,7 +868,7 @@ export default function CoimbatoreLocationClient({ faqs }: Props) {
                       <p className="text-slate-600">{activeSroData.timings}</p>
                     </div>
                     <div className="md:col-span-2 space-y-1">
-                      <span className="font-bold text-slate-900 block">Localities Covered:</span>
+                      <span className="font-bold text-slate-900 block">Areas Covered:</span>
                       <p className="text-slate-600 leading-relaxed">{activeSroData.areas}</p>
                     </div>
                   </div>
@@ -901,7 +901,7 @@ export default function CoimbatoreLocationClient({ faqs }: Props) {
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
                   Looking for legally checked <strong>Will drafting services in RS Puram, Race Course, Peelamedu, or Gandhipuram</strong>?
-                  Whether your estate comprises high-value home bungalows, shop shopping complexes, or textile manufacturing facilities, our lawyers provide full drafting and SRO accompaniment:
+                  Whether your estate comprises high-value bungalows, commercial shopping complexes, or textile factory facilities, our lawyers provide full drafting and SRO support:
                 </p>
               </div>
 
@@ -931,7 +931,7 @@ export default function CoimbatoreLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Specialized <strong>Will drafting services in RS Puram</strong> for family independent bungalows, prime shop retail spaces, and corporate demat folios. Filed Wills make sure direct CCMC tax record transfer without costly estate papers.
+                      Expert <strong>Will drafting services in RS Puram</strong> for ancestral bungalows, prime shop retail spaces, and corporate demat folios. Registered Wills ensure direct CCMC tax record transfer without costly succession certificates.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -940,7 +940,7 @@ export default function CoimbatoreLocationClient({ faqs }: Props) {
                         <span>SRO Hub: District Registrar Office, Collectorate Campus</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        TNREGINET appointment booking, senior lawyer accompaniment, and Section 31 home visits for elderly industrialists.
+                        TNREGINET appointment booking, senior lawyer support, and Section 31 home visits for elderly industrialists.
                       </p>
                     </div>
                   </div>
@@ -993,7 +993,7 @@ export default function CoimbatoreLocationClient({ faqs }: Props) {
                         <span>SRO Hub: Coimbatore Central SRO office</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Complete confidentiality, senior counsel consultations, and full family business estate structuring.
+                        Complete confidentiality, senior counsel consultations, and full family business succession structuring.
                       </p>
                     </div>
                   </div>
@@ -1037,7 +1037,7 @@ export default function CoimbatoreLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Full <strong>Will drafting in Peelamedu</strong> covering shop complexes along Avinashi Road, foundry machinery, institutional trusts, and apartment communities. Ensures smooth transfer of medical and engineering practice assets.
+                      Full <strong>Will drafting in Peelamedu</strong> covering commercial complexes along Avinashi Road, foundry machinery, institutional trusts, and flat communities. Ensures smooth transmission of medical and engineering practice assets.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1046,7 +1046,7 @@ export default function CoimbatoreLocationClient({ faqs }: Props) {
                         <span>SRO Hub: Avinashi Road SRO Office (Near PSG Tech)</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Fast-track TNREGINET slot booking, expert witness coordination, and seamless city tax name change help.
+                        Fast-track TNREGINET slot booking, expert witness support, and smooth city tax mutation help.
                       </p>
                     </div>
                   </div>
@@ -1090,7 +1090,7 @@ export default function CoimbatoreLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Focused <strong>Will drafting in Gandhipuram</strong> for retail shop owners, textile wholesale distributors, and shop asset owners. Codifies tenancy lease rent distributions and shop estate without legal ambiguities.
+                      Focused <strong>Will drafting in Gandhipuram</strong> for retail shop owners, textile wholesale distributors, and commercial property owners. Codifies tenancy lease rent distributions and shop inheritance without legal ambiguities.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1099,13 +1099,13 @@ export default function CoimbatoreLocationClient({ faqs }: Props) {
                         <span>SRO Hub: Cross Cut Road SRO Complex</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        End-to-end shop asset title check, business estate clauses, and prompt SRO signing.
+                        End-to-end commercial property title check, business succession clauses, and prompt SRO signing.
                       </p>
                     </div>
                   </div>
 
                   <div className="pt-4 mt-4 border-t border-slate-100 flex items-center justify-between">
-                    <span className="text-xs font-bold text-slate-500">Retail &amp; Trading Estate</span>
+                    <span className="text-xs font-bold text-slate-500">Retail &amp; Trading Succession</span>
                     <Link
                       href="/start"
                       onClick={handleStartDraft}
@@ -1143,7 +1143,7 @@ export default function CoimbatoreLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Reliable <strong>Will drafting in Saibaba Colony</strong> for established home households, multi-tier builder apartments, and NRI assets. Streamlines CCMC water tax and asset tax assessment updates after the Will maker&apos;s lifetime.
+                      Reliable <strong>Will drafting in Saibaba Colony</strong> for established home households, multi-tier builder apartments, and NRI assets. Streamlines CCMC water tax and property tax assessment updates after the Will maker&apos;s lifetime.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1152,7 +1152,7 @@ export default function CoimbatoreLocationClient({ faqs }: Props) {
                         <span>SRO Hub: SRO office Area</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Doorstep filing for senior citizens under Section 31, legal heir talk, and Book III deed handover.
+                        Doorstep filing for seniors under Section 31, legal heir talk, and Book III deed handover.
                       </p>
                     </div>
                   </div>
@@ -1196,7 +1196,7 @@ export default function CoimbatoreLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Modern <strong>Will drafting in Saravanampatti</strong> tailored for tech executives, startup founders, and NRIs. Covers digital assets, US/Indian stock options (ESOPs), gated villa plots, and home loan insurance estate protections.
+                      Modern <strong>Will drafting in Saravanampatti</strong> tailored for tech executives, startup founders, and NRIs. Covers digital assets, US/Indian stock options (ESOPs), gated villa plots, and home loan insurance succession protections.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1242,14 +1242,14 @@ export default function CoimbatoreLocationClient({ faqs }: Props) {
                     </h3>
 
                     <div className="flex flex-wrap gap-1.5 text-[11px] text-slate-600">
-                      <span className="px-2 py-0.5 rounded-md bg-slate-100 font-medium">Singanallur Plant Hub</span>
+                      <span className="px-2 py-0.5 rounded-md bg-slate-100 font-medium">Singanallur Industrial Hub</span>
                       <span className="px-2 py-0.5 rounded-md bg-slate-100 font-medium">Ramanathapuram Junction</span>
                       <span className="px-2 py-0.5 rounded-md bg-slate-100 font-medium">Ondipudur &amp; Irugur Border</span>
                       <span className="px-2 py-0.5 rounded-md bg-slate-100 font-medium">Neelikonampalayam</span>
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Expert <strong>Will drafting in Singanallur</strong> and Ramanathapuram for plant sheds, shop showrooms on Trichy Road, and multi-flat housing societies. Pre-empts joint family fights regarding factory rent shares.
+                      Expert <strong>Will drafting in Singanallur</strong> and Ramanathapuram for industrial sheds, shop showrooms on Trichy Road, and multi-flat housing societies. Pre-empts joint family fights about factory rent shares.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1258,13 +1258,13 @@ export default function CoimbatoreLocationClient({ faqs }: Props) {
                         <span>SRO Hub: SRO Singanallur Office (Trichy Road)</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Full drafting of manufacturing assets, SRO token reservation, and certified copy procurement.
+                        Full drafting of factory assets, SRO token reservation, and certified copy procurement.
                       </p>
                     </div>
                   </div>
 
                   <div className="pt-4 mt-4 border-t border-slate-100 flex items-center justify-between">
-                    <span className="text-xs font-bold text-slate-500">Plant &amp; Trichy Road</span>
+                    <span className="text-xs font-bold text-slate-500">Industrial &amp; Trichy Road</span>
                     <Link
                       href="/start"
                       onClick={handleStartDraft}
@@ -1296,13 +1296,13 @@ export default function CoimbatoreLocationClient({ faqs }: Props) {
 
                     <div className="flex flex-wrap gap-1.5 text-[11px] text-slate-600">
                       <span className="px-2 py-0.5 rounded-md bg-slate-100 font-medium">Ganapathy Foundry Belt</span>
-                      <span className="px-2 py-0.5 rounded-md bg-slate-100 font-medium">Avarampalayam Plant Units</span>
+                      <span className="px-2 py-0.5 rounded-md bg-slate-100 font-medium">Avarampalayam Industrial Units</span>
                       <span className="px-2 py-0.5 rounded-md bg-slate-100 font-medium">Sathy Main Road Pockets</span>
                       <span className="px-2 py-0.5 rounded-md bg-slate-100 font-medium">Athipalayam Road</span>
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Dedicated <strong>Will drafting in Ganapathy</strong> and Avarampalayam covering motor pump casting units, precision machine tools, partnership capital accounts, and shop warehouses, making sure continuity for your business heirs.
+                      Dedicated <strong>Will drafting in Ganapathy</strong> and Avarampalayam covering motor pump casting units, precision machine tools, partnership capital accounts, and shop warehouses, ensuring continuity for your business heirs.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1311,7 +1311,7 @@ export default function CoimbatoreLocationClient({ faqs }: Props) {
                         <span>SRO Hub: SRO Ganapathy, Sathy Main Road</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Detailed plant asset schedules, partnership resolution clauses, and in-person lawyer accompaniment.
+                        Detailed industrial asset schedules, partnership resolution clauses, and in-person lawyer support.
                       </p>
                     </div>
                   </div>
@@ -1340,11 +1340,11 @@ export default function CoimbatoreLocationClient({ faqs }: Props) {
                   <span>STEP-BY-STEP PROCEDURE</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  7. Step-by-Step TNREGINET Will Filing SOP
+                  7. Step-by-Step TNREGINET Will Registration SOP
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Registering your Will before a Coimbatore SRO follows a structured protocol under Tamil Nadu Shop Taxes and Filing Office rules.
-                  Here is the checked 5-step step:
+                  Registering your Will before a Coimbatore SRO follows a structured steps under Tamil Nadu Commercial Taxes and Registration Department rules.
+                  Here is the checked 5-step process:
                 </p>
               </div>
 
@@ -1372,7 +1372,7 @@ export default function CoimbatoreLocationClient({ faqs }: Props) {
                       Medical Sound Mind Fit
                     </h3>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Obtain an MBBS doctor paper for senior Will makers aged 60+ affirming sound mental capacity.
+                      Obtain an MBBS doctor certificate for senior Will makers aged 60+ affirming sound mental capacity.
                     </p>
                   </div>
                 </div>
@@ -1386,7 +1386,7 @@ export default function CoimbatoreLocationClient({ faqs }: Props) {
                       TNREGINET Token Slot
                     </h3>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Book appointment token on tnreginet.gov.in for your Coimbatore SRO and pay the nominal ₹100 fee online.
+                      Book slot token on tnreginet.gov.in for your Coimbatore SRO and pay the small ₹100 fee online.
                     </p>
                   </div>
                 </div>
@@ -1397,10 +1397,10 @@ export default function CoimbatoreLocationClient({ faqs }: Props) {
                       4
                     </span>
                     <h3 className="font-bold text-sm text-slate-900">
-                      SRO SRO Visit
+                      SRO Visit
                     </h3>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Will maker and two independent witnesses present original Aadhaar cards for verbal inquiry by the officer.
+                      Will maker and two neutral witnesses present original Aadhaar cards for verbal inquiry by the officer.
                     </p>
                   </div>
                 </div>
@@ -1414,7 +1414,7 @@ export default function CoimbatoreLocationClient({ faqs }: Props) {
                       Book III Filing
                     </h3>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Biometric fingerprints and digital photos recorded. Endorsed filed Will returned within 24 to 48 hours.
+                      Biometric fingerprints and digital photos recorded. Endorsed registered Will returned within 24 to 48 hours.
                     </p>
                   </div>
                 </div>
@@ -1432,21 +1432,21 @@ export default function CoimbatoreLocationClient({ faqs }: Props) {
                   8. Section 31 Doorstep Filing for Seniors
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Many senior industrialists, textile pioneers, and elderly citizens in Coimbatore find it physically strenuous to visit government offices or wait at busy counters.
-                  Under <strong>Section 31 of the Filing Act, 1908</strong>, the SRO is legally authorized to visit a person&apos;s residence or hospital room to conduct signing and filing.
+                  Many senior industrialists, textile pioneers, and older people in Coimbatore find it physically strenuous to visit government offices or wait at busy counters.
+                  Under <strong>Section 31 of the Registration Act, 1908</strong>, the SRO is legally authorized to visit a person&apos;s residence or hospital room to conduct signing and filing.
                 </p>
               </div>
 
               <div className="bg-white rounded-3xl border border-slate-200/90 p-6 md:p-8 shadow-xs space-y-4">
                 <h3 className="font-bold text-base text-slate-900">
-                  How Doorstep Will Filing Operates in Coimbatore:
+                  How Doorstep Will Registration Operates in Coimbatore:
                 </h3>
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs sm:text-sm text-slate-700">
                   <div className="flex items-start gap-3 p-4 rounded-2xl bg-slate-50 border border-slate-100">
                     <CheckCircle2 className="w-5 h-5 text-emerald-600 shrink-0 mt-0.5" />
                     <div>
-                      <strong className="text-slate-900 block">Doctor Medical Paper</strong>
-                      <span className="text-slate-600">A filed medical practitioner certifies that the senior citizen is bedridden or unwell for SRO travel.</span>
+                      <strong className="text-slate-900 block">Doctor Medical Certificate</strong>
+                      <span className="text-slate-600">A registered medical practitioner certifies that the senior citizen is bedridden or unwell for SRO travel.</span>
                     </div>
                   </div>
 
@@ -1454,14 +1454,14 @@ export default function CoimbatoreLocationClient({ faqs }: Props) {
                     <CheckCircle2 className="w-5 h-5 text-emerald-600 shrink-0 mt-0.5" />
                     <div>
                       <strong className="text-slate-900 block">Special Commission Requisition</strong>
-                      <span className="text-slate-600">Our Coimbatore legal team files the official form before the local SRO.</span>
+                      <span className="text-slate-600">Our Coimbatore legal team files the official application before the local SRO.</span>
                     </div>
                   </div>
 
                   <div className="flex items-start gap-3 p-4 rounded-2xl bg-slate-50 border border-slate-100">
                     <CheckCircle2 className="w-5 h-5 text-emerald-600 shrink-0 mt-0.5" />
                     <div>
-                      <strong className="text-slate-900 block">Nominal Government Commission Fee</strong>
+                      <strong className="text-slate-900 block">Small Government Commission Fee</strong>
                       <span className="text-slate-600">A prescribed government travel and commission fee is paid through the TNREGINET payment gateway.</span>
                     </div>
                   </div>
@@ -1485,10 +1485,10 @@ export default function CoimbatoreLocationClient({ faqs }: Props) {
                   <span>INTERACTIVE CHECKLIST</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  9. Papers Checklist for Coimbatore Filing
+                  9. Documents Checklist for Coimbatore Filing
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Prepare your papers before visiting the SRO office.
+                  Prepare your documents before visiting the SRO office.
                   You have checked <strong>{checkedCount} of {checklist.length}</strong> items:
                 </p>
               </div>
@@ -1534,10 +1534,10 @@ export default function CoimbatoreLocationClient({ faqs }: Props) {
                   <span>PROPERTY SUCCESSION RULES</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  10. Asset Categories: Mills, Foundries &amp; Homes
+                  10. Property Categories: Mills, Foundries &amp; Homes
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Estate dynamics across Coimbatore vary substantially based on asset tenure and shop nature.
+                  Succession dynamics across Coimbatore vary largely based on property tenure and shop nature.
                   Here is how a Will regulates different asset categories in the Kongu region:
                 </p>
               </div>
@@ -1545,7 +1545,7 @@ export default function CoimbatoreLocationClient({ faqs }: Props) {
               <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
                 <div className="bg-white rounded-3xl border border-slate-200/90 p-6 shadow-xs space-y-3">
                   <span className="px-3 py-1 rounded-full bg-rose-100 text-[#C65378] text-xs font-bold uppercase">
-                    Plant Mills
+                    Industrial Mills
                   </span>
                   <h3 className="font-bold text-base text-slate-900">
                     Textile &amp; Spinning Mill Compounds
@@ -1563,7 +1563,7 @@ export default function CoimbatoreLocationClient({ faqs }: Props) {
                     Foundry &amp; Kovai Pump Clusters
                   </h3>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                    Units in Ganapathy and Kurichi SIDCO require clear bequest clauses for factory sheds, vendor contracts, foundry equipment, and shop banking facilities.
+                    Units in Ganapathy and Kurichi SIDCO require clear bequest clauses for factory sheds, vendor contracts, foundry equipment, and commercial banking facilities.
                   </p>
                 </div>
 
@@ -1575,7 +1575,7 @@ export default function CoimbatoreLocationClient({ faqs }: Props) {
                     RS Puram Villas &amp; Coconut Groves
                   </h3>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                    Prime home homes in RS Puram or Race Course alongside farm coconut groves in Thondamuthur or Pollachi transfer smoothly via Patta records.
+                    Prime homes in RS Puram or Race Course alongside farm coconut groves in Thondamuthur or Pollachi transfer smoothly via Patta records.
                   </p>
                 </div>
               </div>
@@ -1592,8 +1592,8 @@ export default function CoimbatoreLocationClient({ faqs }: Props) {
                   11. Official Tamil Nadu Government Fees &amp; Charges
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Unlike asset conveyance deeds that incur heavy stamp duty and transfer charges in Tamil Nadu, Will Wills are completely exempt from stamp duty under the Indian Stamp Act, 1899.
-                  Government charges at Coimbatore SRO counters are strictly nominal:
+                  Unlike property conveyance deeds that incur heavy stamp duty and transfer charges in Tamil Nadu, Wills are fully exempt from stamp duty under the Indian Stamp Act, 1899.
+                  Government charges at Coimbatore SRO counters are small:
                 </p>
               </div>
 
@@ -1609,11 +1609,11 @@ export default function CoimbatoreLocationClient({ faqs }: Props) {
                   <tbody className="divide-y divide-slate-100 text-slate-700">
                     <tr>
                       <td className="p-4 font-semibold">Tamil Nadu Stamp Duty on Will</td>
-                      <td className="p-4 text-emerald-700 font-bold">₹0 (Completely Exempt)</td>
-                      <td className="p-4">Shop Taxes &amp; Filing Dept</td>
+                      <td className="p-4 text-emerald-700 font-bold">₹0 (Fully Exempt)</td>
+                      <td className="p-4">Commercial Taxes &amp; Filing Dept</td>
                     </tr>
                     <tr>
-                      <td className="p-4 font-semibold">TNREGINET SRO Filing Fee</td>
+                      <td className="p-4 font-semibold">TNREGINET SRO Registration Fee</td>
                       <td className="p-4 font-bold text-[#C65378]">₹100 (Flat Legal Fee)</td>
                       <td className="p-4">SRO office Book III Account</td>
                     </tr>
@@ -1625,7 +1625,7 @@ export default function CoimbatoreLocationClient({ faqs }: Props) {
                     <tr>
                       <td className="p-4 font-semibold">Section 31 Home Visit Commission Fee</td>
                       <td className="p-4 font-bold">₹500 – ₹1,000</td>
-                      <td className="p-4">Doorstep Official Government Requisition</td>
+                      <td className="p-4">Doorstep Government Requisition</td>
                     </tr>
                   </tbody>
                 </table>
@@ -1658,10 +1658,10 @@ export default function CoimbatoreLocationClient({ faqs }: Props) {
                       Online Will Drafting
                     </h3>
                     <div className="text-3xl font-black text-slate-900">
-                      ₹1,990
+                      ₹2,490
                     </div>
                     <p className="text-xs text-slate-600">
-                      Ideal for people with home assets, bank savings, and demat accounts.
+                      Ideal for people with home properties, bank savings, and demat accounts.
                     </p>
                     <ul className="space-y-2.5 text-xs text-slate-700 pt-3 border-t border-slate-100">
                       <li className="flex items-center gap-2">
@@ -1697,7 +1697,7 @@ export default function CoimbatoreLocationClient({ faqs }: Props) {
                       Full
                     </span>
                     <h3 className="font-extrabold text-xl text-slate-900">
-                      Lawyer Talk
+                      Lawyer Consultation
                     </h3>
                     <div className="text-3xl font-black text-slate-900">
                       ₹4,990
@@ -1708,7 +1708,7 @@ export default function CoimbatoreLocationClient({ faqs }: Props) {
                     <ul className="space-y-2.5 text-xs text-slate-700 pt-3 border-t border-slate-100">
                       <li className="flex items-center gap-2">
                         <Check className="w-4 h-4 text-emerald-600 shrink-0" />
-                        <span>Everything in Standard</span>
+                        <span>All of it in Standard</span>
                       </li>
                       <li className="flex items-center gap-2">
                         <Check className="w-4 h-4 text-emerald-600 shrink-0" />
@@ -1739,7 +1739,7 @@ export default function CoimbatoreLocationClient({ faqs }: Props) {
                       Doorstep SRO
                     </span>
                     <h3 className="font-extrabold text-xl text-slate-900">
-                      Complete SRO Filing
+                      Complete SRO Registration
                     </h3>
                     <div className="text-3xl font-black text-slate-900">
                       ₹9,990
@@ -1758,11 +1758,11 @@ export default function CoimbatoreLocationClient({ faqs }: Props) {
                       </li>
                       <li className="flex items-center gap-2">
                         <Check className="w-4 h-4 text-emerald-600 shrink-0" />
-                        <span>Section 31 home visit coordination</span>
+                        <span>Section 31 home visit support</span>
                       </li>
                       <li className="flex items-center gap-2">
                         <Check className="w-4 h-4 text-emerald-600 shrink-0" />
-                        <span>Collection of filed Book III deed</span>
+                        <span>Collection of registered Book III deed</span>
                       </li>
                     </ul>
                   </div>
@@ -1781,13 +1781,13 @@ export default function CoimbatoreLocationClient({ faqs }: Props) {
               <div className="space-y-2">
                 <div className="flex items-center gap-2 text-xs font-black uppercase tracking-wider text-[#C65378]">
                   <HelpCircle className="w-4 h-4 text-[#C65378]" />
-                  <span>FREQUENTLY ASKED QUESTIONS</span>
+                  <span>OFTEN ASKED QUESTIONS</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
                   13. Frequently Asked Questions: Coimbatore Estate Wills
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Authoritative legal answers to common questions about signing and registering a Will in Coimbatore:
+                  Trusted legal answers to common questions about signing and registering a Will in Coimbatore:
                 </p>
               </div>
 
@@ -1831,7 +1831,7 @@ export default function CoimbatoreLocationClient({ faqs }: Props) {
                   14. Legal References &amp; Tamil Nadu Land Rules
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Our Will drafting protocols comply strictly with central estate statutes and Tamil Nadu revenue guidelines:
+                  Our Will drafting steps comply strictly with central succession statutes and Tamil Nadu revenue guidelines:
                 </p>
               </div>
 
@@ -1841,16 +1841,16 @@ export default function CoimbatoreLocationClient({ faqs }: Props) {
                     Indian Succession Act 1925
                   </span>
                   <p className="text-xs text-slate-600">
-                    Sections 59, 62, 63, and Section 213 (Non-Presidency Town Probate Exemption).
+                    Sections 59, 62, and 63. Section 213, the old probate rule, was removed in December 2025.
                   </p>
                 </div>
 
                 <div className="bg-white rounded-2xl border border-slate-200/80 p-5 space-y-1.5 shadow-xs">
                   <span className="font-bold text-xs text-slate-900 block">
-                    Filing Act 1908
+                    Registration Act 1908
                   </span>
                   <p className="text-xs text-slate-600">
-                    Section 18(e) (A Choice Filing) and Section 31 (Doorstep Home Commission).
+                    Section 18(e) (Optional Filing) and Section 31 (Doorstep Home Commission).
                   </p>
                 </div>
 
@@ -1859,7 +1859,7 @@ export default function CoimbatoreLocationClient({ faqs }: Props) {
                     Tamil Nadu TNREGINET Portal
                   </span>
                   <p className="text-xs text-slate-600">
-                    Shop Taxes &amp; Filing Office: <code>tnreginet.gov.in</code>.
+                    Commercial Taxes &amp; Registration Department: <code>tnreginet.gov.in</code>.
                   </p>
                 </div>
 
@@ -1868,7 +1868,7 @@ export default function CoimbatoreLocationClient({ faqs }: Props) {
                     Madras High Court Rulings
                   </span>
                   <p className="text-xs text-slate-600">
-                    <em>A.S. Murthy</em> &amp; <em>K. Laxminarayan</em> on non-needed probate outside Chennai.
+                    <em>A.S. Murthy</em> &amp; <em>K. Laxminarayan</em> on non-mandatory probate outside Chennai.
                   </p>
                 </div>
               </div>
@@ -1877,11 +1877,11 @@ export default function CoimbatoreLocationClient({ faqs }: Props) {
             {/* BOTTOM CONVERSION CTA BANNER */}
             <section className="rounded-3xl bg-gradient-to-br from-[#172228] to-[#212F35] text-white p-8 sm:p-12 text-center space-y-5 shadow-xl">
               <h3 className="text-2xl sm:text-3xl md:text-4xl font-extrabold text-white">
-                Protect Your Coimbatore Assets &amp; Business Today
+                Protect Your Coimbatore Properties &amp; Business Today
               </h3>
               <p className="text-sm sm:text-base text-slate-200 max-w-2xl mx-auto leading-relaxed">
                 Do not leave your textile mill, engineering enterprise, or family real estate to bitter court fights.
-                Draft a legally valid Will in minutes or consult our senior estate lawyers.
+                Draft a valid Will in minutes or consult our senior estate lawyers.
               </p>
               <div className="pt-3 flex flex-col sm:flex-row items-center justify-center gap-4">
                 <a
@@ -1889,7 +1889,7 @@ export default function CoimbatoreLocationClient({ faqs }: Props) {
                   onClick={handleStartDraft}
                   className="w-full sm:w-auto px-8 py-3.5 rounded-full bg-[#C65378] text-white font-extrabold text-sm sm:text-base hover:bg-[#a13c5d] transition-all cursor-pointer shadow-lg shadow-[#C65378]/25"
                 >
-                  Start Your Will Online (₹1,990)
+                  Start Your Will Online (₹2,490)
                 </a>
                 <Link
                   href="/contact"
@@ -1942,7 +1942,7 @@ export default function CoimbatoreLocationClient({ faqs }: Props) {
           >
             <div className="flex items-center justify-between px-2 pt-1">
               <span className="text-xs sm:text-sm font-bold text-white">
-                Visual Blueprint: Coimbatore Will Drafting &amp; Plant Wealth Estate
+                Visual Blueprint: Coimbatore Will Drafting &amp; Industrial Wealth Succession
               </span>
               <button
                 onClick={() => setShowHighResModal(false)}

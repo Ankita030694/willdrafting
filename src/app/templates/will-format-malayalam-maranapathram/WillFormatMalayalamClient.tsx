@@ -44,14 +44,14 @@ const TOC_ITEMS = [
   { id: "clause-selector", label: "4. Free Clause Selector: Customize Your Kerala Will" },
   { id: "kerala-land-schedule", label: "5. Kerala Land Schedule: Resurvey & Thandapper Details" },
   { id: "kerala-probate-exemption", label: "6. Kerala Probate Moat: Why High Court Probate Is Exempt" },
-  { id: "pearl-fee-calculator", label: "7. PEARL Portal Fee Guide & SRO Filing Rules" },
-  { id: "comparison-table", label: "8. Comparison: Filed Will vs Dhanam vs Ozhivupathram" },
-  { id: "registration-sop", label: "9. Step-by-Step SOP: Drafting to Filing in Kerala" },
+  { id: "pearl-fee-calculator", label: "7. PEARL Portal Fee Guide & SRO Registration Rules" },
+  { id: "comparison-table", label: "8. Comparison: Registered Will vs Dhanam vs Ozhivupathram" },
+  { id: "registration-sop", label: "9. Step-by-Step SOP: Drafting to Registration in Kerala" },
   { id: "pokkuvarav-sop", label: "10. Pokkuvarav SOP: Thandapper Transfer at Village Office" },
   { id: "case-studies", label: "11. Practical Case Studies: Kochi, Kozhikode & Thrissur" },
-  { id: "checklist-medical-cert", label: "12. SRO Paper Checklist & Doctor Paper" },
-  { id: "succession-tools", label: "13. Contextual Estate Tools & Estate Tools" },
-  { id: "legal-backing", label: "14. Legal Backing: Senior Counsel Estate Profile" },
+  { id: "checklist-medical-cert", label: "12. SRO Document Checklist & Doctor Certificate" },
+  { id: "succession-tools", label: "13. Contextual Estate Tools & Succession Tools" },
+  { id: "legal-backing", label: "14. Legal Backing: Senior Counsel Succession Profile" },
   { id: "faqs", label: "15. Frequently Asked Questions: Kerala Maranapathram" },
   { id: "statutory-citations", label: "16. Official Kerala Legal References & Portals" },
 ];
@@ -63,19 +63,19 @@ const FAQS_DATA = [
   },
   {
     q: "കേരളത്തിൽ മരണപത്രം സബ് രജിസ്ട്രാർ ഓഫീസിൽ രജിസ്റ്റർ ചെയ്യുന്നത് നിർബന്ധമാണോ?",
-    a: "രജിസ്ട്രേഷൻ ആക്ട് 1908 സെക്ഷൻ 18(e) പ്രകാരം വിൽപത്രം രജിസ്റ്റർ ചെയ്യുന്നത് നിർബന്ധമല്ല, ഐച്ഛികമാണ് (a choice). എന്നാൽ രജിസ്ട്രേഷൻ വകുപ്പിന്റെ PEARL പോർട്ടൽ വഴി സബ് രജിസ്ട്രാർ ഓഫീസിൽ രജിസ്റ്റർ ചെയ്യുന്നത് ഭാവിയിൽ ഉയരാനിടയുള്ള വ്യാജരേഖാ ആരോപണങ്ങളും കോടതി തർക്കങ്ങളും ഒഴിവാക്കാൻ അതിശക്തമായ നിയമ പരിരക്ഷ നൽകുന്നു.",
+    a: "രജിസ്ട്രേഷൻ ആക്ട് 1908 സെക്ഷൻ 18(e) പ്രകാരം വിൽപത്രം രജിസ്റ്റർ ചെയ്യുന്നത് നിർബന്ധമല്ല, ഐച്ഛികമാണ് (optional). എന്നാൽ രജിസ്ട്രേഷൻ വകുപ്പിന്റെ PEARL പോർട്ടൽ വഴി സബ് രജിസ്ട്രാർ ഓഫീസിൽ രജിസ്റ്റർ ചെയ്യുന്നത് ഭാവിയിൽ ഉയരാനിടയുള്ള വ്യാജരേഖാ ആരോപണങ്ങളും കോടതി തർക്കങ്ങളും ഒഴിവാക്കാൻ അതിശക്തമായ നിയമ പരിരക്ഷ നൽകുന്നു.",
   },
   {
     q: "കേരളത്തിലെ സ്വത്തുക്കൾക്കുള്ള മരണപത്രത്തിന് കോടതി പ്രൊബേറ്റ് (Probate) നിർബന്ധമാണോ?",
-    a: "അല്ല. ഇന്ത്യൻ പിന്തുടർച്ചാവകാശ നിയമം സെക്ഷൻ 213, സെക്ഷൻ 57 എന്നിവ പഴയ പ്രസിഡൻസി നഗരങ്ങളായ ചെന്നൈ, മുംബൈ, കൊൽക്കത്ത എന്നിവിടങ്ങളിലെ സ്വത്തുക്കൾക്ക് മാത്രമാണ് ബാധകം. കേരള ഹൈക്കോടതിയുടെ പ്രമുഖ വിധികൾ (Mary Thomas v. Dr. K.E. Thomas) വ്യക്തമാക്കുന്നത് പോലെ കേരളത്തിലുള്ള ഹിന്ദു, ക്രിസ്ത്യൻ, മുസ്ലിം വിഭാഗങ്ങളുടെ സ്വത്തുക്കൾക്ക് കോടതി പ്രൊബേറ്റ് നിർബന്ധമല്ല. രജിസ്റ്റർ ചെയ്ത വിൽപത്രവും മരണ സർട്ടിഫിക്കറ്റും ഉപയോഗിച്ച് വില്ലേജ് ഓഫീസിൽ നേരിട്ട് പോക്കുവരവ് നടത്താം.",
+    a: "അല്ല. 2025 ഡിസംബർ മുതൽ ഇന്ത്യയിൽ എവിടെയും പ്രൊബേറ്റ് നിർബന്ധമല്ല. Repealing and Amending Act, 2025 ഇന്ത്യൻ പിന്തുടർച്ചാവകാശ നിയമത്തിലെ സെക്ഷൻ 213 നീക്കം ചെയ്തു. കേരള ഹൈക്കോടതിയുടെ പ്രമുഖ വിധികൾ (Mary Thomas v. Dr. K.E. Thomas) വ്യക്തമാക്കുന്നത് പോലെ കേരളത്തിലുള്ള ഹിന്ദു, ക്രിസ്ത്യൻ, മുസ്ലിം വിഭാഗങ്ങളുടെ സ്വത്തുക്കൾക്ക് കോടതി പ്രൊബേറ്റ് നിർബന്ധമല്ല. രജിസ്റ്റർ ചെയ്ത വിൽപത്രവും മരണ സർട്ടിഫിക്കറ്റും ഉപയോഗിച്ച് വില്ലേജ് ഓഫീസിൽ നേരിട്ട് പോക്കുവരവ് നടത്താം.",
   },
   {
     q: "മരണപത്രത്തിൽ എത്ര സാക്ഷികൾ ഒപ്പുവെക്കണം?",
-    a: "സെക്ഷൻ 63(c) പ്രകാരം കുറഞ്ഞത് 2 സാക്ഷികൾ (Signing Witnesses) വിൽപത്രം തയ്യാറാക്കുന്നയാൾ ഒപ്പിടുന്നത് നേരിട്ട് കണ്ട് സാക്ഷ്യപ്പെടുത്തി ഒപ്പിടണം. സെക്ഷൻ 67 പ്രകാരം വിൽപത്രത്തിലൂടെ സ്വത്ത് ലഭിക്കുന്ന ഗുണഭോക്താവോ അവരുടെ ജീവിതപങ്കാളിയോ സാക്ഷികളാകാൻ പാടില്ല. വിശ്വസ്തരായ സ്വതന്ത്ര വ്യക്തികളായിരിക്കണം സാക്ഷികൾ.",
+    a: "സെക്ഷൻ 63(c) പ്രകാരം കുറഞ്ഞത് 2 സാക്ഷികൾ (Attesting Witnesses) വിൽപത്രം തയ്യാറാക്കുന്നയാൾ ഒപ്പിടുന്നത് നേരിട്ട് കണ്ട് സാക്ഷ്യപ്പെടുത്തി ഒപ്പിടണം. സെക്ഷൻ 67 പ്രകാരം വിൽപത്രത്തിലൂടെ സ്വത്ത് ലഭിക്കുന്ന ഗുണഭോക്താവോ അവരുടെ ജീവിതപങ്കാളിയോ സാക്ഷികളാകാൻ പാടില്ല. വിശ്വസ്തരായ സ്വതന്ത്ര വ്യക്തികളായിരിക്കണം സാക്ഷികൾ.",
   },
   {
-    q: "കുടുംബ സ്വത്ത് (Family Asset) വിൽപത്രത്തിലൂടെ പൂർണ്ണമായി എഴുതിക്കൊടുക്കാൻ കഴിയുമോ?",
-    a: "സ്വയം ആർജ്ജിച്ച സ്വത്തുക്കൾ (Self-Acquired Asset) ആർക്കും തന്റെ ഇഷ്ടപ്രകാരം എഴുതിക്കൊടുക്കാം. കേരളത്തിൽ 1975 ലെ ജോയിന്റ് ഹിന്ദു ഫാമിലി സിസ്റ്റം (അബോലിഷൻ) ആക്ട് പ്രകാരം ജന്മാവകാശം റദ്ദാക്കപ്പെട്ടതിനാൽ, കുടുംബ സ്വത്തിൽ തനിക്ക് വിഭജനത്തിലൂടെ ലഭിച്ച നിയമപരമായ ഓഹരിയിൽ മാത്രമേ ഒരാൾക്ക് വിൽപത്രം എഴുതാൻ അവകാശമുള്ളൂ.",
+    q: "കുടുംബ സ്വത്ത് (Ancestral Property) വിൽപത്രത്തിലൂടെ പൂർണ്ണമായി എഴുതിക്കൊടുക്കാൻ കഴിയുമോ?",
+    a: "സ്വയം ആർജ്ജിച്ച സ്വത്തുക്കൾ (Self-Acquired Property) ആർക്കും തന്റെ ഇഷ്ടപ്രകാരം എഴുതിക്കൊടുക്കാം. കേരളത്തിൽ 1975 ലെ ജോയിന്റ് ഹിന്ദു ഫാമിലി സിസ്റ്റം (അബോലിഷൻ) ആക്ട് പ്രകാരം ജന്മാവകാശം റദ്ദാക്കപ്പെട്ടതിനാൽ, കുടുംബ സ്വത്തിൽ തനിക്ക് വിഭജനത്തിലൂടെ ലഭിച്ച നിയമപരമായ ഓഹരിയിൽ മാത്രമേ ഒരാൾക്ക് വിൽപത്രം എഴുതാൻ അവകാശമുള്ളൂ.",
   },
   {
     q: "കേരള രജിസ്ട്രേഷൻ വകുപ്പിന്റെ PEARL പോർട്ടലിൽ വിൽപത്രം രജിസ്റ്റർ ചെയ്യുന്നതിനുള്ള ഫീസ് എത്രയാണ്?",
@@ -203,7 +203,7 @@ export default function WillFormatMalayalamClient() {
 
   const MALAYALAM_WILL_TEXT = `മരണപത്രം (LAST WILL AND TESTAMENT)
 
-ഈ മരണപത്രം (വിൽപത്രം) [വർഷം] ആണ്ട് [മാസം] മാസം [തീയതി]-ാം തീയതി [ജില്ല] ജില്ലയിൽ [സബ് രജിസ്ട്രാർ ഓഫീസ് പരിധി] സബ് ജില്ലയിൽ [താലൂക്ക്] താലൂക്കിൽ [വില്ലേജ്] വില്ലേജിൽ [ദേശത്തിന്റെ പേര്] ദേശത്ത് [വീട്ടുപേര് / മേൽവിലാസം] എന്ന വിലാസത്തിൽ താമസിക്കുന്ന [പിതാവിന്റെ / ഭർത്താവിന്റെ പേര്] മകൻ/മകൾ/ഭാര്യ, [വയസ്സ്] വയസ്സുള്ള [വിൽപ്പത്ര കർത്താവിന്റെ പൂർണ്ണമായ പേര്] (ആധാർ നമ്പർ: [XXXX XXXX XXXX], പാൻ നമ്പർ: [ABCDE1234F]) ആയ ഞാൻ പൂർണ്ണ മനഃസമ്മതത്തോടും സ്വബോധത്തോടും കൂടി എഴുതി തയ്യാറാക്കുന്നത്:
+ഈ മരണപത്രം (വിൽപത്രം) [വർഷം] ആണ്ട് [മാസം] മാസം [തീയതി]-ാം തീയതി [ജില്ല] ജില്ലയിൽ [സബ് രജിസ്ട്രാർ ഓഫീസ് പരിധി] സബ് ജില്ലയിൽ [താലൂക്ക്] താലൂക്കിൽ [വില്ലേജ്] വില്ലേജിൽ [ദേശത്തിന്റെ പേര്] ദേശത്ത് [വീട്ടുപേര് / മേൽവിലാസം] എന്ന വിലാസത്തിൽ താമസിക്കുന്ന [പിതാവിന്റെ / ഭർത്താവിന്റെ പേര്] മകൻ/മകൾ/ഭാര്യ, [വയസ്സ്] വയസ്സുള്ള [വിൽപ്പത്ര കർത്താവിന്റെ പൂർണ്ണമായ പേര്] (ആധാർ നമ്പർ: [XXXX XXXX], പാൻ നമ്പർ: [ABCDE1234F]) ആയ ഞാൻ പൂർണ്ണ മനഃസമ്മതത്തോടും സ്വബോധത്തോടും കൂടി എഴുതി തയ്യാറാക്കുന്നത്:
 
 1. സ്വബോധവും മാനസികാരോഗ്യവും (Sound Mind and Health):
 ഞാൻ ഇപ്പോൾ നല്ല ശാരീരിക-മാനസികാരോഗ്യത്തോടും സ്വതന്ത്ര ചിന്താശക്തിയോടും കൂടിയാണ് ഈ മരണപത്രം തയ്യാറാക്കുന്നത്. ഇതിലേക്ക് യാതൊരുവിധ ബാഹ്യ സമ്മർദ്ദമോ, അവിഹിത പ്രേരണയോ, വഞ്ചനയോ, നിർബന്ധമോ ഉണ്ടായിട്ടില്ല.
@@ -212,7 +212,7 @@ export default function WillFormatMalayalamClient() {
 ഇതിനു മുൻപ് ഞാൻ ഏതെങ്കിലും തീയതികളിൽ എഴുതിയിട്ടുള്ളതോ രജിസ്റ്റർ ചെയ്തിട്ടുള്ളതോ ആയ എല്ലാ വിൽപ്പത്രങ്ങളും ഒസ്യത്തുകളും കോഡിസിലുകളും (Codicils) ഇതിനാൽ പൂർണ്ണമായി റദ്ദ് ചെയ്തിരിക്കുന്നു. ഇതാണ് എന്റെ അവസാനത്തെയും നിയമാനുസൃതവുമായ വിൽപ്പത്രം.
 
 3. കാര്യനിർവ്വഹകന്റെ നിയമനം (Appointment of Executor):
-എന്റെ മരണാനന്തരം ഈ വിൽപ്പത്രത്തിലെ വ്യവസ്ഥകൾ കൃത്യമായി നടപ്പിലാക്കുന്നതിനായി [കാര്യനിർവ്വഹകന്റെ പൂർണ്ണമായ പേര്], [മേൽവിലാസം] (ആധാർ നമ്പർ: [XXXX XXXX XXXX]) എന്നയാളെ എന്റെ എക്സിക്യൂട്ടറായി (കാര്യനിർവ്വഹകൻ) ഞാൻ ഇതിനാൽ നിയമിക്കുന്നു. പ്രസ്തുത കാര്യനിർവ്വഹകന് പ്രതിഫലം കൂടാതെ ഉത്തരവാദിത്തം നിർവ്വഹിക്കാനുള്ള അധികാരമുണ്ടായിരിക്കുന്നതാണ്.
+എന്റെ മരണാനന്തരം ഈ വിൽപ്പത്രത്തിലെ വ്യവസ്ഥകൾ കൃത്യമായി നടപ്പിലാക്കുന്നതിനായി [കാര്യനിർവ്വഹകന്റെ പൂർണ്ണമായ പേര്], [മേൽവിലാസം] (ആധാർ നമ്പർ: [XXXX XXXX]) എന്നയാളെ എന്റെ എക്സിക്യൂട്ടറായി (കാര്യനിർവ്വഹകൻ) ഞാൻ ഇതിനാൽ നിയമിക്കുന്നു. പ്രസ്തുത കാര്യനിർവ്വഹകന് പ്രതിഫലം കൂടാതെ ഉത്തരവാദിത്തം നിർവ്വഹിക്കാനുള്ള അധികാരമുണ്ടായിരിക്കുന്നതാണ്.
 
 4. മരണാനന്തര ചിലവുകളും ബാധ്യതകളും (Debts and Funeral Expenses):
 എന്റെ മരണാനന്തര സംസ്കാര കർമ്മങ്ങൾക്കും മറ്റ് ക്രിയാകർമ്മങ്ങൾക്കും വരുന്ന ചിലവുകളും എനിക്കെന്തെങ്കിലും നിയമാനുസൃത കടബാധ്യതകൾ ഉണ്ടെങ്കിൽ അവയും എന്റെ സ്വത്തുക്കളിൽ നിന്നും ആദ്യം തീർപ്പാക്കേണ്ടതാണ്.
@@ -221,7 +221,7 @@ export default function WillFormatMalayalamClient() {
 താഴെ പട്ടികയിൽ (Schedule) വിവരിക്കുന്നതും എന്റെ സ്വയം ആർജ്ജിത സ്വത്തുക്കളും നിയമാനുസൃത വിഭജനത്തിലൂടെ എനിക്ക് ലഭിച്ചിട്ടുള്ളതുമായ എല്ലാ സ്ഥാവര-ജംഗമ സ്വത്തുക്കളുടെയും പൂർണ്ണ ഉടമസ്ഥാവകാശം എന്റെ ജീവിതാവസാനം വരെ എനിക്ക് മാത്രമായിരിക്കും. പ്രസ്തുത സ്വത്തുക്കൾ വിൽക്കുവാനോ കൈമാറ്റം ചെയ്യുവാനോ ഉള്ള പൂർണ്ണ അധികാരം എന്റെ ജീവിതാവസാനം വരെ എനിക്കുണ്ട്. എന്റെ മരണശേഷം താഴെ പറയുന്ന വിധത്തിൽ സ്വത്തുക്കൾ ഗുണഭോക്താക്കൾക്ക് ലഭിക്കേണ്ടതാണ്:
 
 (A) സ്ഥാവര സ്വത്ത് (ഷെഡ്യൂൾ A പ്രകാരം):
-താഴെ എ-പട്ടികയിൽ പറയുന്ന വസ്തുവും അതിലുള്ള വീടും എന്റെ [മകൻ / മകൾ / ഭാര്യ / ഗുണഭോക്താവിന്റെ പേര്] (ആധാർ: [XXXX XXXX XXXX])-ന് എന്റെ മരണശേഷം പൂർണ്ണ ഉടമസ്ഥതയോടും സർവ്വ സ്വതന്ത്ര അവകാശങ്ങളോടും കൂടി സിദ്ധിക്കുന്നതാണ്.
+താഴെ എ-പട്ടികയിൽ പറയുന്ന വസ്തുവും അതിലുള്ള വീടും എന്റെ [മകൻ / മകൾ / ഭാര്യ / ഗുണഭോക്താവിന്റെ പേര്] (ആധാർ: [XXXX XXXX])-ന് എന്റെ മരണശേഷം പൂർണ്ണ ഉടമസ്ഥതയോടും സർവ്വ സ്വതന്ത്ര അവകാശങ്ങളോടും കൂടി സിദ്ധിക്കുന്നതാണ്.
 
 (B) ജംഗമ സ്വത്തുക്കൾ (Movable Properties):
 എന്റെ പേരിൽ വിവിധ ബാങ്കുകളിലുള്ള സ്ഥിരനിക്ഷേപങ്ങൾ (FD), സേവിംഗ്സ് അക്കൗണ്ടുകൾ, സ്വർണ്ണാഭരണങ്ങൾ, വാഹനങ്ങൾ എന്നിവ എന്റെ മരണശേഷം [ഗുണഭോക്താവിന്റെ പേര്]-ന് ലഭിക്കുന്നതാണ്.
@@ -261,14 +261,14 @@ export default function WillFormatMalayalamClient() {
 ഒപ്പ്: ___________________________
 പേര്: [സാക്ഷി 1-ന്റെ പൂർണ്ണമായ പേര്]
 മേൽവിലാസം: [മേൽവിലാസം]
-ആധാർ നമ്പർ: [XXXX XXXX XXXX]
+ആധാർ നമ്പർ: [XXXX XXXX]
 ഫോൺ/ബന്ധപ്പെടാനുള്ള വിവരം: [വിവരങ്ങൾ]
 
 സാക്ഷി 2:
 ഒപ്പ്: ___________________________
 പേര്: [സാക്ഷി 2-ന്റെ പൂർണ്ണമായ പേര്]
 മേൽവിലാസം: [മേൽവിലാസം]
-ആധാർ നമ്പർ: [XXXX XXXX XXXX]
+ആധാർ നമ്പർ: [XXXX XXXX]
 ഫോൺ/ബന്ധപ്പെടാനുള്ള വിവരം: [വിവരങ്ങൾ]`;
 
   const ENGLISH_TRANSLATION_TEXT = `LAST WILL AND TESTAMENT (ENGLISH TRANSLATION)
@@ -476,10 +476,10 @@ Date: [Date]`;
             <div className="bg-white rounded-2xl border border-slate-200/90 shadow-xs p-4 text-xs text-slate-600 space-y-2">
               <div className="flex items-center gap-2 font-bold text-[#172228]">
                 <ShieldCheck className="w-4 h-4 text-[#5F7E75]" />
-                <span>Legal Office</span>
+                <span>Legal Authority</span>
               </div>
               <p className="leading-relaxed text-[11px]">
-                Governed under Indian Succession Act 1925 Section 63, Kerala Filing Rules 1958,
+                Governed under Indian Succession Act 1925 Section 63, Kerala Registration Rules 1958,
                 and Kerala Joint Hindu Family System (Abolition) Act 1975. Valid for Hindus, Christians,
                 and Muslims across Kerala.
               </p>
@@ -492,8 +492,7 @@ Date: [Date]`;
                 <span>Kerala High Court Ruling</span>
               </div>
               <p className="text-[11px] leading-relaxed">
-                <em>Mary Thomas v. Dr. K.E. Thomas</em> (1989 (2) KLT 414): Probate under Section 213 is
-                NOT needed for assets in Kerala. Filed Will directly enables name change.
+                <em>Mary Thomas v. Dr. K.E. Thomas</em> (1989 (2) KLT 414): Probate is NOT compulsory for properties in Kerala. Registered Will directly enables mutation.
               </p>
             </div>
           </aside>
@@ -574,7 +573,7 @@ Date: [Date]`;
                   </div>
                   <div className="bg-white rounded-2xl border border-slate-200 p-4 space-y-2">
                     <div className="text-xs font-bold text-[#C65378] uppercase">സെക്ഷൻ 63(c)</div>
-                    <div className="font-extrabold text-slate-900 text-sm">2 സാക്ഷികൾ (Witness Signing)</div>
+                    <div className="font-extrabold text-slate-900 text-sm">2 സാക്ഷികൾ (Attestation)</div>
                     <p className="text-xs text-slate-600 leading-relaxed">
                       വിൽപത്ര കർത്താവ് ഒപ്പിടുന്നത് നേരിൽ കണ്ട രണ്ട് സാക്ഷികൾ വേണം. അവർ ഗുണഭോക്താക്കൾ
                       ആകാൻ പാടില്ല (സെക്ഷൻ 67).
@@ -781,7 +780,7 @@ Date: [Date]`;
               <div className="space-y-3 text-slate-700 leading-relaxed text-sm md:text-base">
                 <p>
                   കേരളത്തിൽ രജിസ്ട്രേഷൻ നടത്തുമ്പോഴും വില്ലേജ് ഓഫീസിൽ പോക്കുവരവ് (പോക്കുവരവ് / കരമടയ്ക്കൽ)
-                  നടത്തുമ്പോഴും ഏറ്റവും കൂടുതൽ തടസ്സങ്ങൾ ഉണ്ടാകുന്നത് വസ്തു വിവരങ്ങൾ (Schedule of Asset)
+                  നടത്തുമ്പോഴും ഏറ്റവും കൂടുതൽ തടസ്സങ്ങൾ ഉണ്ടാകുന്നത് വസ്തു വിവരങ്ങൾ (Schedule of Property)
                   അപൂർണ്ണമായി എഴുതുന്നത് വഴിയാണ്.
                 </p>
                 <p>
@@ -852,12 +851,10 @@ Date: [Date]`;
                 <div className="rounded-2xl bg-rose-50/60 border border-rose-200 p-5 space-y-3">
                   <div className="font-extrabold text-sm text-[#C65378] flex items-center gap-2">
                     <Scale className="w-4 h-4 text-[#C65378]" />
-                    <span>സെക്ഷൻ 213(2) &amp; സെക്ഷൻ 57 ഇന്ത്യൻ പിന്തുടർച്ചാവകാശ നിയമം</span>
+                    <span>2025 ഡിസംബറിലെ നിയമമാറ്റം</span>
                   </div>
                   <p className="text-xs sm:text-sm text-slate-700 leading-relaxed">
-                    ഇന്ത്യൻ പിന്തുടർച്ചാവകാശ നിയമം സെക്ഷൻ 213(1) പ്രകാരമുള്ള നിർബന്ധിത പ്രൊബേറ്റ് വ്യവസ്ഥ
-                    പഴയ ബ്രിട്ടീഷ് പ്രസിഡൻസി നഗരങ്ങളായ മുംബൈ, കൊൽക്കത്ത, ചെന്നൈ എന്നീ നഗരങ്ങളുടെ പരിധിയിൽ
-                    എഴുതപ്പെട്ടതോ അവിടുത്തെ സ്വത്തുക്കൾ ഉൾപ്പെട്ടതോ ആയ വിൽപത്രങ്ങൾക്ക് മാത്രമാണ് ബാധകം.
+                    മുംബൈ, കൊൽക്കത്ത, ചെന്നൈ എന്നീ നഗരങ്ങളിൽ പ്രൊബേറ്റ് നിർബന്ധമാക്കിയിരുന്ന സെക്ഷൻ 213, Repealing and Amending Act, 2025 വഴി 2025 ഡിസംബറിൽ നീക്കം ചെയ്തു. ഇപ്പോൾ ഇന്ത്യയിൽ എവിടെയും പ്രൊബേറ്റ് നിർബന്ധമല്ല.
                   </p>
                   <p className="text-xs sm:text-sm text-slate-700 leading-relaxed">
                     കേരള ഹൈക്കോടതിയുടെ ഡിവിഷൻ ബെഞ്ച് <em>Mary Thomas v. Dr. K.E. Thomas</em> (1989 (2) KLT 414),
@@ -898,7 +895,7 @@ Date: [Date]`;
                 <span>രജിസ്ട്രേഷൻ ഫീസ് കാൽക്കുലേറ്റർ</span>
               </div>
               <h3 className="text-xl sm:text-2xl md:text-3xl font-extrabold text-slate-900 tracking-tight">
-                7. PEARL Portal Fee Guide &amp; SRO Filing Rules
+                7. PEARL Portal Fee Guide &amp; SRO Registration Rules
               </h3>
               <p className="text-slate-700 leading-relaxed text-sm md:text-base">
                 കേരള രജിസ്ട്രേഷൻ വകുപ്പിന്റെ PEARL പോർട്ടൽ ചട്ടങ്ങൾ അനുസരിച്ചുള്ള ഔദ്യോഗിക സർക്കാർ ഫീസ്
@@ -910,7 +907,7 @@ Date: [Date]`;
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 pb-6 border-b border-slate-100">
                   <div className="space-y-1.5">
                     <label className="text-xs font-bold text-slate-800 uppercase tracking-wider">
-                      രജിസ്ട്രേഷൻ രീതി (Mode of Filing)
+                      രജിസ്ട്രേഷൻ രീതി (Mode of Registration)
                     </label>
                     <div className="grid grid-cols-2 gap-2">
                       <button
@@ -947,7 +944,7 @@ Date: [Date]`;
                       onChange={(e) => setTestatorCount(Number(e.target.value))}
                       className="w-full py-2 px-3 rounded-xl bg-slate-50 border border-slate-200 text-xs font-bold text-slate-800 focus:outline-none focus:ring-2 focus:ring-[#C65378]"
                     >
-                      <option value={1}>1 വ്യക്തി (Single Will)</option>
+                      <option value={1}>1 വ്യക്തി (Individual Will)</option>
                       <option value={2}>2 വ്യക്തികൾ (Joint Will / ദമ്പതികൾ)</option>
                     </select>
                   </div>
@@ -998,12 +995,12 @@ Date: [Date]`;
                 <span>താരതമ്യ പട്ടിക</span>
               </div>
               <h3 className="text-xl sm:text-2xl md:text-3xl font-extrabold text-slate-900 tracking-tight">
-                8. Comparison: Filed Will vs Dhanam vs Ozhivupathram
+                8. Comparison: Registered Will vs Dhanam vs Ozhivupathram
               </h3>
               <div className="space-y-3 text-slate-700 leading-relaxed text-sm md:text-base">
                 <p>
                   കേരളത്തിൽ കുടുംബ സ്വത്തുക്കൾ അടുത്ത തലമുറയിലേക്ക് കൈമാറാൻ വിൽപത്രം കൂടാതെ ധനനിശ്ചയം
-                  (Dhanam), ഒഴിവുമുറി (Release Deed), ഭാഗപത്രം (Split) എന്നിവയും ഉപയോഗിക്കാറുണ്ട്.
+                  (Dhanam), ഒഴിവുമുറി (Release Deed), ഭാഗപത്രം (Partition) എന്നിവയും ഉപയോഗിക്കാറുണ്ട്.
                   അവ തമ്മിലുള്ള പ്രധാന വ്യത്യാസങ്ങൾ:
                 </p>
 
@@ -1061,7 +1058,7 @@ Date: [Date]`;
                 <span>ഘട്ടങ്ങൾ (SOP)</span>
               </div>
               <h3 className="text-xl sm:text-2xl md:text-3xl font-extrabold text-slate-900 tracking-tight">
-                9. Step-by-Step SOP: Drafting to Filing in Kerala
+                9. Step-by-Step SOP: Drafting to Registration in Kerala
               </h3>
               <div className="space-y-4 text-slate-700 leading-relaxed text-sm md:text-base">
                 <p>
@@ -1251,7 +1248,7 @@ Date: [Date]`;
                 <span>രേഖകളും മെഡിക്കൽ സർട്ടിഫിക്കറ്റും</span>
               </div>
               <h3 className="text-xl sm:text-2xl md:text-3xl font-extrabold text-slate-900 tracking-tight">
-                12. SRO Paper Checklist &amp; Doctor Paper
+                12. SRO Document Checklist &amp; Doctor Certificate
               </h3>
 
               {/* SRO Checklist */}
@@ -1288,7 +1285,7 @@ Date: [Date]`;
                 <div className="flex items-center justify-between">
                   <div className="font-extrabold text-sm text-slate-900 flex items-center gap-2">
                     <ShieldCheck className="w-4 h-4 text-[#C65378]" />
-                    <span>ഡോക്ടറുടെ മാനസികാരോഗ്യ സർട്ടിഫിക്കറ്റ് (Doctor Paper)</span>
+                    <span>ഡോക്ടറുടെ മാനസികാരോഗ്യ സർട്ടിഫിക്കറ്റ് (Doctor Certificate)</span>
                   </div>
                   <button
                     onClick={() => copyToClipboard(DOCTOR_CERT_TEXT, "doctor")}
@@ -1302,7 +1299,7 @@ Date: [Date]`;
                     ) : (
                       <>
                         <Copy className="w-3.5 h-3.5" />
-                        <span>Copy Doctor Paper</span>
+                        <span>Copy Doctor Certificate</span>
                       </>
                     )}
                   </button>
@@ -1320,7 +1317,7 @@ Date: [Date]`;
                 <span>ബന്ധപ്പെട്ട കാൽക്കുലേറ്ററുകൾ &amp; ടൂളുകൾ</span>
               </div>
               <h3 className="text-xl sm:text-2xl md:text-3xl font-extrabold text-slate-900 tracking-tight">
-                13. Contextual Estate Tools &amp; Estate Tools
+                13. Contextual Estate Tools &amp; Succession Tools
               </h3>
               <p className="text-slate-700 leading-relaxed text-sm md:text-base">
                 വിൽപത്ര തയ്യാറാക്കലിനും അനന്തരാവകാശ സ്വത്തുക്കളുടെ നികുതി കണക്കാക്കലിനുമുള്ള മറ്റ് ഓൺലൈൻ ടൂളുകൾ:
@@ -1336,7 +1333,7 @@ Date: [Date]`;
                     <ArrowRight className="w-4 h-4 text-slate-400 group-hover:text-[#C65378] transition-transform group-hover:translate-x-1" />
                   </div>
                   <div className="font-extrabold text-slate-900 text-sm">
-                    Inherited Asset Capital Gains Tool
+                    Inherited Property Capital Gains Tool
                   </div>
                   <p className="text-xs text-slate-600 leading-relaxed">
                     പാരമ്പര്യമായി കിട്ടിയ ഭൂമിയോ വീടോ വിൽക്കുമ്പോൾ 12.5% ഫ്ലാറ്റ് ടാക്സും 20% ഇൻഡെക്സേഷനും താരതമ്യം ചെയ്യുക.
@@ -1384,7 +1381,7 @@ Date: [Date]`;
                     <ArrowRight className="w-4 h-4 text-slate-400 group-hover:text-[#C65378] transition-transform group-hover:translate-x-1" />
                   </div>
                   <div className="font-extrabold text-slate-900 text-sm">
-                    Will Filing Help Service
+                    Will Registration Help Service
                   </div>
                   <p className="text-xs text-slate-600 leading-relaxed">
                     കേരളത്തിലെ സബ് രജിസ്ട്രാർ ഓഫീസുകളിലും കമ്മീഷൻ ഹോം രജിസ്ട്രേഷനിലും അഭിഭാഷക സഹായം.
@@ -1400,7 +1397,7 @@ Date: [Date]`;
                 <span>അഭിഭാഷക മേൽനോട്ടം</span>
               </div>
               <h3 className="text-xl sm:text-2xl md:text-3xl font-extrabold text-slate-900 tracking-tight">
-                14. Legal Backing: Senior Counsel Estate Profile
+                14. Legal Backing: Senior Counsel Succession Profile
               </h3>
               <div className="bg-white rounded-3xl border border-slate-200/90 shadow-sm p-6 sm:p-8 space-y-4">
                 <div className="flex flex-col sm:flex-row items-start sm:items-center gap-4">
@@ -1410,7 +1407,7 @@ Date: [Date]`;
                   <div>
                     <div className="font-extrabold text-slate-900 text-lg">Lawyer Anuj Anand Malik</div>
                     <div className="text-xs font-bold text-[#C65378] uppercase tracking-wider">
-                      Senior Estate Counsel • AMA Legal Solutions
+                      Senior Succession Counsel • AMA Legal Solutions
                     </div>
                     <div className="text-xs text-slate-500 mt-0.5">
                       Expert in Indian Succession Act, High Court Probate Jurisprudence &amp; NRI Estate Structuring
@@ -1429,7 +1426,7 @@ Date: [Date]`;
                   </span>
                   <span className="flex items-center gap-1.5 text-slate-700">
                     <Building className="w-4 h-4 text-slate-500" />
-                    <span>Bar Council Filed</span>
+                    <span>Bar Council Registered</span>
                   </span>
                 </div>
               </div>
@@ -1583,7 +1580,7 @@ Date: [Date]`;
                 <div>
                   <div className="font-extrabold text-slate-900 text-sm">Lawyer Anuj Anand Malik</div>
                   <div className="text-[11px] font-bold text-[#C65378] uppercase tracking-wider">
-                    Senior Estate Counsel
+                    Senior Succession Counsel
                   </div>
                 </div>
               </div>
@@ -1638,7 +1635,7 @@ Date: [Date]`;
                 href="/contact"
                 className="w-full inline-flex items-center justify-center gap-2 px-5 py-3 rounded-full bg-slate-900 hover:bg-slate-800 text-white font-extrabold text-xs shadow-md transition-transform hover:-translate-y-0.5"
               >
-                <span>Consult Senior Estate Lawyer</span>
+                <span>Consult Senior Succession Lawyer</span>
                 <ArrowRight className="w-3.5 h-3.5" />
               </Link>
             </div>

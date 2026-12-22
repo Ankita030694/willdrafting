@@ -11,7 +11,7 @@ export const metadata: Metadata = {
     absolute: "Will Drafting in Kozhikode: Online Will & NRI Guide",
   },
   description:
-    "Secure your family assets in Kozhikode. Comprehensive guidance for Gulf NRI property owners, PEARLS portal registration, and lawful estate.",
+    "Secure your family assets in Kozhikode. Full guidance for Gulf NRI property owners, PEARLS portal registration, and lawful estate.",
   keywords: [
     "will drafting in kozhikode",
     "nri will calicut kerala",
@@ -44,7 +44,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Will Drafting in Kozhikode: Online Will & NRI Guide",
     description:
-      "Secure your family assets in Kozhikode. Comprehensive guidance for Gulf NRI property owners, PEARLS portal registration, and lawful estate.",
+      "Secure your family assets in Kozhikode. Full guidance for Gulf NRI property owners, PEARLS portal registration, and lawful estate.",
     url: "https://www.willdrafting.in/locations/kozhikode",
     siteName: "WillDrafting.in",
     locale: "en_IN",
@@ -62,7 +62,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Will Drafting in Kozhikode: Online Will & NRI Guide",
     description:
-      "Secure your family assets in Kozhikode. Comprehensive guidance for Gulf NRI property owners, PEARLS portal registration, and lawful estate.",
+      "Secure your family assets in Kozhikode. Full guidance for Gulf NRI property owners, PEARLS portal registration, and lawful estate.",
     images: ["https://www.willdrafting.in/images/will-drafting-in-kozhikode-og.jpg"],
   },
   robots: {
@@ -77,11 +77,11 @@ export const metadata: Metadata = {
 const KOZHIKODE_FAQS = [
   {
     q: "Is Will registration mandatory in Kozhikode?",
-    a: "No. Under Section 18(e) of the Registration Act, 1908, registering a Will is optional in Kerala. A Will drafted on plain white paper is legally valid if signed before two independent witnesses. However, registering your Will at a Kozhikode Sub-Registrar Office archives it permanently in government Book III records. This prevents future inheritance disputes, nullifies claims of forged codicils, and accelerates land mutation before the Kozhikode Municipal Corporation and Village Revenue Offices.",
+    a: "No. Under Section 18(e) of the Registration Act, 1908, registering a Will is optional in Kerala. A Will drafted on plain white paper is valid if signed before two neutral witnesses. Still, registering your Will at a Kozhikode Sub-Registrar Office archives it permanently in government Book III records. This prevents future inheritance disputes, nullifies claims of forged codicils, and accelerates land mutation before the Kozhikode Municipal Corporation and Village Revenue Offices.",
   },
   {
     q: "Is court probate compulsory for family properties in Kozhikode?",
-    a: "No. Under Section 213 read with Section 57 of the Indian Succession Act, 1925, court probate is compulsory only in the historical presidency towns of Mumbai, Kolkata, and Chennai. Kozhikode is a non-presidency jurisdiction under the Kerala High Court. Probate is strictly optional in Kerala for Hindus, Christians, Sikhs, Jains, and Buddhists. Legal heirs can directly effectuate bank account transfers and land title mutations without undergoing costly court probate petitions.",
+    a: "No. Probate is no longer mandatory anywhere in India. The Repealing and Amending Act, 2025 removed Section 213, the old rule for Mumbai, Kolkata, and Chennai. Probate is strictly optional in Kerala for Hindus, Christians, Sikhs, Jains, and Buddhists. Legal heirs can directly effectuate bank account transfers and land title mutations without undergoing costly court probate petitions.",
   },
   {
     q: "How do Gulf NRIs execute a Will for Kozhikode and UAE properties?",
@@ -89,27 +89,27 @@ const KOZHIKODE_FAQS = [
   },
   {
     q: "How do I book an online Will registration slot on the Kerala PEARLS portal?",
-    a: "Appointments are scheduled online via the Kerala Registration Department PEARLS portal (keralaregistration.gov.in). You log in, enter testator and witness personal details, upload the Will document draft, pay the nominal government fee via e-Treasury challan, and download your e-token slip. On the selected date, you present the token at your designated Kozhikode SRO in Civil Station, Calicut Beach, Chevayur, or Feroke for biometric verification.",
+    a: "Appointments are scheduled online via the Kerala Registration Department PEARLS portal (keralaregistration.gov.in). You log in, enter testator and witness personal details, upload the Will document draft, pay the small government fee via e-Treasury challan, and download your e-token slip. On the selected date, you present the token at your designated Kozhikode SRO in Civil Station, Calicut Beach, Chevayur, or Feroke for biometric verification.",
   },
   {
-    q: "What is the official government fee to register a Will in Kozhikode?",
-    a: "Wills are 100% exempt from stamp duty across Kerala under the Kerala Stamp Act, 1959. You do not pay any percentage-based property duty regardless of the estate's financial value. At Kozhikode Sub-Registrar Offices, you pay only a nominal government registration fee of ₹1,000, along with computer scanning and digital archiving charges of approximately ₹100 to ₹200.",
+    q: "What is the government fee to register a Will in Kozhikode?",
+    a: "Wills are 100% exempt from stamp duty across Kerala under the Kerala Stamp Act, 1959. You do not pay any percentage-based property duty regardless of the estate's financial value. At Kozhikode Sub-Registrar Offices, you pay only a small government registration fee of ₹1,000, along with computer scanning and digital archiving charges of about ₹100 to ₹200.",
   },
   {
     q: "Can elderly or bedridden citizens in Nadakkavu or Mavoor Road register from home?",
-    a: "Yes. Under Section 31 of the Registration Act, 1908, senior citizens, bedridden pensioners, or individuals with mobility challenges in Nadakkavu, Mavoor Road, Chevayur, and surrounding Calicut localities can request a home visit by the Sub-Registrar. A medical fitness certificate from a registered MBBS doctor and the official government commission fee are required for doorstep execution.",
+    a: "Yes. Under Section 31 of the Registration Act, 1908, seniors, bedridden pensioners, or people with mobility challenges in Nadakkavu, Mavoor Road, Chevayur, and surrounding Calicut areas can request a home visit by the Sub-Registrar. A medical fitness certificate from a registered MBBS doctor and the government commission fee are required for doorstep execution.",
   },
   {
     q: "How does a registered Will help in Kozhikode Corporation land mutation (Pokkuvaravu)?",
-    a: "A registered Will provides unquestionable testamentary proof before the Kozhikode Municipal Corporation (KMC) and local Village Revenue Offices. It expedites Pokkuvaravu (revenue title mutation) and transfers the Thandapper account number into the beneficiary's name. This ensures prompt, unhindered payment of land tax (Kandazhuthu) without protracted legal heirship verifications.",
+    a: "A registered Will provides unquestionable testamentary proof before the Kozhikode Municipal Corporation (KMC) and local Village Revenue Offices. It speeds up Pokkuvaravu (revenue title mutation) and transfers the Thandapper account number into the beneficiary's name. This ensures prompt, unhindered payment of land tax (Kandazhuthu) without protracted legal heirship verifications.",
   },
   {
     q: "How are Malabar commercial businesses and joint trading firms bequeathed in a Will?",
-    a: "Kozhikode has a rich heritage of family trading firms, commercial wholesale enterprises on Big Bazaar (Valiyangadi), and partnership ventures. A customized Will specifies the exact transmission of commercial partnership shares, trading capital, business premises, and intellectual goodwill. This prevents dissolution stalemates and safeguards generational family commerce.",
+    a: "Kozhikode has a rich heritage of family trading firms, commercial wholesale enterprises on Big Bazaar (Valiyangadi), and partnership ventures. A custom Will specifies the exact transmission of commercial partnership shares, trading capital, business premises, and intellectual goodwill. This prevents dissolution stalemates and safeguards generational family commerce.",
   },
   {
     q: "Do Kozhikode Sub-Registrars require a doctor's mental fitness certificate for seniors?",
-    a: "While not mandatory for young testators, a medical capacity certificate issued by an MBBS doctor is strongly advised for testators aged 60 and above. The doctor attests that the testator is of sound mind, memory, and understanding. This eliminates future courtroom allegations of testamentary incapacity, dementia, or undue influence by dissatisfied relatives.",
+    a: "While not mandatory for young testators, a medical capacity certificate issued by an MBBS doctor is strongly advised for testators aged 60 and above. The doctor attests that the testator is of sound mind, memory, and understanding. This ends future courtroom allegations of testamentary incapacity, dementia, or undue influence by dissatisfied relatives.",
   },
   {
     q: "What happens if a Calicut resident dies without leaving a valid Will?",
@@ -142,7 +142,7 @@ export default function KozhikodeLocationPage() {
         url: canonicalUrl,
         name: "Will Drafting in Kozhikode: Online Will & NRI Guide",
         description:
-          "Secure your family assets in Kozhikode. Full guidance for Gulf NRI asset owners, PEARLS portal filing, and lawful estate.",
+          "Secure your family assets in Kozhikode. Full guidance for Gulf NRI property owners, PEARLS portal registration, and lawful estate.",
         isPartOf: {
           "@type": "WebSite",
           "@id": "https://www.willdrafting.in/#website",
@@ -189,7 +189,7 @@ export default function KozhikodeLocationPage() {
         "@id": `${canonicalUrl}#legalservice`,
         name: "WillDrafting Kozhikode - Legal Estate Planning & PEARLS Registration",
         description:
-          "Professional Will drafting, lawyer check, Kerala PEARLS filing, Gulf NRI asset planning, and doorstep signing support across.",
+          "Expert Will drafting, lawyer check, Kerala PEARLS registration, Gulf NRI asset planning, and doorstep signing support across.",
         url: canonicalUrl,
         image: imageUrl,
         telephone: "+91-8700343611",
@@ -224,14 +224,14 @@ export default function KozhikodeLocationPage() {
           { "@type": "City", name: "Koyilandy" },
           { "@type": "City", name: "Vadakara" },
         ],
-        priceRange: "₹1,990 - ₹9,990",
+        priceRange: "₹2,490 - ₹9,990",
         hasOfferCatalog: {
           "@type": "OfferCatalog",
           name: "Kozhikode Will Drafting & Registration Services",
           itemListElement: [
             {
               "@type": "Offer",
-              price: "1990",
+              price: "2490",
               priceCurrency: "INR",
               itemOffered: {
                 "@type": "Service",
@@ -264,14 +264,14 @@ export default function KozhikodeLocationPage() {
         "@id": `${canonicalUrl}#howto`,
         name: "How to Draft and Register a Will in Kozhikode",
         description:
-          "Five clear steps to create a legally binding Will and register it through the Kerala PEARLS portal in Kozhikode.",
+          "Five clear steps to create a binding Will and register it through the Kerala PEARLS portal in Kozhikode.",
         totalTime: "P3D",
         step: [
           {
             "@type": "HowToStep",
             position: 1,
             name: "Catalog Assets, Gulf Portfolios & Heirs",
-            text: "List your Kozhikode assets including City Board land, flats, shop trading assets, Gulf NRI bank accounts, and demat holdings. Name heirs and a trusted executor.",
+            text: "List your Kozhikode properties including Corporation land, flats, shop trading assets, Gulf NRI bank accounts, and demat holdings. Name beneficiaries and a trusted executor.",
           },
           {
             "@type": "HowToStep",
@@ -289,7 +289,7 @@ export default function KozhikodeLocationPage() {
             "@type": "HowToStep",
             position: 4,
             name: "Book PEARLS Token Online",
-            text: "Schedule an online filing token on the Kerala Filing PEARLS portal (keralaregistration.gov.in) for your local Kozhikode SRO and pay the nominal ₹1,000 fee via e-Challan.",
+            text: "Schedule an online registration token on the Kerala Registration PEARLS portal (keralaregistration.gov.in) for your local Kozhikode SRO and pay the small ₹1,000 fee via e-Challan.",
           },
           {
             "@type": "HowToStep",

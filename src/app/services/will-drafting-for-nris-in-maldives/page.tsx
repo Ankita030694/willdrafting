@@ -358,7 +358,7 @@ const COMPARISON_ROWS = [
   {
     feature: "Court Probate Requirement",
     maldivesLaw: "Civil Court probate proceedings for assets located in Maldives",
-    indianLaw: "Probate mandatory only in Mumbai, Kolkata, Chennai (Section 57/213)",
+    indianLaw: "Probate is optional across India since December 2025",
     ringFenced: "Parallel settlement in Maldives and India without court conflicts",
   },
 ];
@@ -517,7 +517,7 @@ export default function WillDraftingForNrisInMaldivesPage() {
                   <span className="w-1.5 h-1.5 rounded-full bg-[#C65378] mt-2 shrink-0" />
                   <span>
                     <strong>Ancestral Land Disputes:</strong> Families who own ancestral
-                    homes in Kerala, Tamil Nadu, or Karnataka face partition fights
+                    homes in Kerala, Tamil Nadu, or Karnataka face partition disputes
                     without a clear Indian Will.
                   </span>
                 </li>

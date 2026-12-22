@@ -141,13 +141,13 @@ const INITIAL_CHECKLIST = [
   {
     id: "item-3",
     label: "Two Independent Adult Witnesses with Aadhaar",
-    detail: "Both witnesses must carry original photo IDs and must not be heirs named in the Will.",
+    detail: "Both witnesses must carry original photo IDs and must not be beneficiaries named in the Will.",
     checked: true,
   },
   {
     id: "item-4",
-    label: "Doctor's Mental Fitness Paper (For Seniors)",
-    detail: "Issued by a filed MBBS doctor. Certifies sound sound mind and prevents future fights.",
+    label: "Doctor's Mental Fitness Certificate (For Seniors)",
+    detail: "Issued by a registered MBBS doctor. Certifies sound mind and prevents future disputes.",
     checked: false,
   },
   {
@@ -159,13 +159,13 @@ const INITIAL_CHECKLIST = [
   {
     id: "item-6",
     label: "e-Treasury Fee Payment Challan (₹1,000)",
-    detail: "Official Kerala government filing fee receipt paid online through e-Treasury gateway.",
+    detail: "Official Kerala government registration fee receipt paid online through e-Treasury gateway.",
     checked: false,
   },
   {
     id: "item-7",
     label: "Land Tax Receipt (Thandapper) & Title Deed Copies",
-    detail: "Checked copies showing Kozhikode City City Board asset tax and revenue Thandapper details.",
+    detail: "Checked copies showing Kozhikode Municipal Corporation property tax and revenue Thandapper details.",
     checked: false,
   },
   {
@@ -268,8 +268,8 @@ export default function KozhikodeLocationClient({ faqs }: Props) {
               </h1>
 
               <p className="text-base sm:text-lg text-slate-200 leading-relaxed font-normal max-w-2xl">
-                Draft a legally binding Will for your Kozhikode shop assets, home assets, and Gulf diaspora wealth.
-                Get senior Kerala High Court lawyer vetting, PEARLS portal e-token filing, and Section 31 doorstep signing across Calicut.
+                Draft a binding Will for your Kozhikode commercial assets, home properties, and Gulf diaspora wealth.
+                Get senior Kerala High Court lawyer vetting, PEARLS portal e-token registration, and Section 31 doorstep signing across Calicut.
               </p>
 
               <div className="pt-2 flex flex-col sm:flex-row items-stretch sm:items-center gap-4">
@@ -286,7 +286,7 @@ export default function KozhikodeLocationClient({ faqs }: Props) {
                   className="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-full bg-white/10 text-white font-bold text-sm sm:text-base hover:bg-white/15 transition-all border border-white/20 text-center"
                 >
                   <MapPin className="w-4 h-4 text-rose-300" />
-                  <span>Kozhikode SRO Directory</span>
+                  <span>Kozhikode SRO List</span>
                 </a>
               </div>
 
@@ -356,10 +356,10 @@ export default function KozhikodeLocationClient({ faqs }: Props) {
             {/* Stat 3 */}
             <div className="bg-white/70 sm:bg-transparent rounded-xl sm:rounded-none p-2.5 sm:p-3 border border-[#172228]/10 sm:border-0 md:border-l md:border-[#172228]/10 shadow-2xs sm:shadow-none flex flex-col items-center justify-center">
               <span className="block text-sm min-[390px]:text-base sm:text-xl lg:text-2xl font-extrabold text-[#172228] tracking-tight leading-tight whitespace-nowrap">
-                A Choice Probate
+                Optional Probate
               </span>
               <span className="text-[9px] min-[390px]:text-[10px] sm:text-xs font-bold uppercase tracking-wider text-[#55636D] mt-1 leading-tight">
-                Section 213 Kerala Exemption
+                Probate Now Optional
               </span>
             </div>
 
@@ -494,7 +494,7 @@ export default function KozhikodeLocationClient({ faqs }: Props) {
                   <ArrowRight className="w-3.5 h-3.5" />
                 </a>
                 <p className="text-[10px] text-center text-slate-400 font-mono">
-                  Kerala Filing Act Compliant
+                  Kerala Registration Act Compliant
                 </p>
               </div>
             </div>
@@ -511,19 +511,19 @@ export default function KozhikodeLocationClient({ faqs }: Props) {
                 Section 1 · Overview
               </div>
               <h2 className="text-2xl sm:text-3xl font-extrabold text-[#172228] tracking-tight">
-                1. Legal Will Drafting in Kozhikode: Assets &amp; NRI Estate
+                1. Legal Will Drafting in Kozhikode: Assets &amp; NRI Succession
               </h2>
               <div className="prose prose-slate max-w-none text-slate-700 space-y-4 text-base leading-relaxed">
                 <p>
                   Kozhikode, the historic shop capital of Malabar, is home to a unique economic mix.
-                  Families here manage bustling shop trading firms on Big Bazaar, urban apartments along Mavoor Road,
-                  and substantial NRI remittances earned across Gulf cooperation countries.
+                  Families here manage bustling shop trading firms on Big Bazaar, urban flats along Mavoor Road,
+                  and large NRI remittances earned across Gulf cooperation countries.
                   Protecting these diverse assets demands a tailored estate plan under Indian succession laws.
                 </p>
                 <p>
-                  Without a legally drafted Will, your self-acquired wealth falls into without a Will estate.
+                  Without a legally drafted Will, your self-acquired wealth falls into intestate succession.
                   In Kerala, multi-heir partitions often result in bitter, decades-long civil suits before the District Court.
-                  A customized Will grants you total office to determine exactly who inherits your asset,
+                  A custom Will grants you total office to determine exactly who inherits your property,
                   preventing family fights and guaranteeing financial security for your spouse and children.
                 </p>
               </div>
@@ -544,9 +544,9 @@ export default function KozhikodeLocationClient({ faqs }: Props) {
                   <div className="w-10 h-10 rounded-xl bg-emerald-50 flex items-center justify-center text-emerald-700">
                     <Users className="w-5 h-5" />
                   </div>
-                  <h3 className="text-sm font-bold text-slate-900">Gulf NRI Coordination</h3>
+                  <h3 className="text-sm font-bold text-slate-900">Gulf NRI Support</h3>
                   <p className="text-xs text-slate-600 leading-normal">
-                    Harmonize UAE, Qatar, and Saudi Arabia offshore holdings with your Kozhikode family assets.
+                    Harmonize UAE, Qatar, and Saudi Arabia offshore holdings with your Kozhikode family properties.
                   </p>
                 </div>
 
@@ -554,9 +554,9 @@ export default function KozhikodeLocationClient({ faqs }: Props) {
                   <div className="w-10 h-10 rounded-xl bg-blue-50 flex items-center justify-center text-blue-700">
                     <FileCheck className="w-5 h-5" />
                   </div>
-                  <h3 className="text-sm font-bold text-slate-900">Swift KMC Name Change</h3>
+                  <h3 className="text-sm font-bold text-slate-900">Swift KMC Mutation</h3>
                   <p className="text-xs text-slate-600 leading-normal">
-                    Ensure direct Pokkuvaravu and Thandapper title transfers in local Village and City Board offices.
+                    Ensure direct Pokkuvaravu and Thandapper title transfers in local Village and Corporation offices.
                   </p>
                 </div>
               </div>
@@ -567,14 +567,14 @@ export default function KozhikodeLocationClient({ faqs }: Props) {
                 ------------------------------------------------------------------- */}
             <section id="kozhikode-legal-framework" className="scroll-target space-y-6">
               <div className="inline-flex items-center gap-2 px-3 py-1 rounded-md bg-rose-50 border border-rose-200/60 text-xs font-mono font-semibold text-[#C65378] uppercase">
-                Section 2 · Legal Framework
+                Section 2 · Legal Rules
               </div>
               <h3 className="text-2xl sm:text-3xl font-extrabold text-[#172228] tracking-tight">
-                2. Kerala Estate Law: Governing Legal Acts &amp; Rules
+                2. Kerala Succession Law: Governing Legal Acts &amp; Rules
               </h3>
               <div className="prose prose-slate max-w-none text-slate-700 space-y-4 text-base leading-relaxed">
                 <p>
-                  Every Will paper drafted in Kozhikode operates within central statutes and Kerala state rules.
+                  Every testamentary paper drafted in Kozhikode operates within central statutes and Kerala state rules.
                   Understanding these core enactments guarantees that your Will remains ironclad against courtroom fights:
                 </p>
               </div>
@@ -587,18 +587,18 @@ export default function KozhikodeLocationClient({ faqs }: Props) {
                   </div>
                   <p className="text-xs text-slate-600 leading-relaxed">
                     Section 59 governs sound mind, while Section 63 defines strict signing guidelines.
-                    The Will maker must sign the paper in the direct physical presence of two independent witnesses.
+                    The Will maker must sign the paper in the direct physical presence of two neutral witnesses.
                   </p>
                 </div>
 
                 <div className="p-5 rounded-2xl bg-white border border-slate-200/90 shadow-2xs space-y-2.5">
                   <div className="flex items-center gap-2 font-bold text-sm text-[#172228]">
                     <Stamp className="w-4 h-4 text-[#C65378]" />
-                    <span>Filing Act, 1908</span>
+                    <span>Registration Act, 1908</span>
                   </div>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    Section 18(e) makes Will filing a choice.
-                    Section 31 provides doorstep home filing for elderly or ailing Will makers who cannot visit the SRO.
+                    Section 18(e) makes Will registration optional.
+                    Section 31 provides doorstep home registration for elderly or ailing Will makers who cannot visit the SRO.
                   </p>
                 </div>
 
@@ -608,8 +608,8 @@ export default function KozhikodeLocationClient({ faqs }: Props) {
                     <span>Kerala Stamp Act, 1959</span>
                   </div>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    Wills in Kerala are completely exempt from stamp duty.
-                    You do not need non-judicial stamp paper. Printing your Will on clean white A4 paper is legally valid.
+                    Wills in Kerala are fully exempt from stamp duty.
+                    You do not need non-judicial stamp paper. Printing your Will on clean white A4 paper is valid.
                   </p>
                 </div>
 
@@ -619,8 +619,8 @@ export default function KozhikodeLocationClient({ faqs }: Props) {
                     <span>Kerala Land Tax Act &amp; Pokkuvaravu</span>
                   </div>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    Governs title name change (Pokkuvaravu) and Thandapper account updates in Kozhikode City Board and Village Offices.
-                    A filed Will guarantees straightforward name change without complex court decrees.
+                    Governs title mutation (Pokkuvaravu) and Thandapper account updates in Kozhikode Corporation and Village Offices.
+                    A registered Will guarantees straightforward mutation without complex court decrees.
                   </p>
                 </div>
               </div>
@@ -631,16 +631,16 @@ export default function KozhikodeLocationClient({ faqs }: Props) {
                 ------------------------------------------------------------------- */}
             <section id="mandatory-vs-optional" className="scroll-target space-y-6">
               <div className="inline-flex items-center gap-2 px-3 py-1 rounded-md bg-rose-50 border border-rose-200/60 text-xs font-mono font-semibold text-[#C65378] uppercase">
-                Section 3 · Filing Analysis
+                Section 3 · Registration Analysis
               </div>
               <h3 className="text-2xl sm:text-3xl font-extrabold text-[#172228] tracking-tight">
-                3. Will Filing in Kerala: Needed vs A Choice Rules
+                3. Will Registration in Kerala: Mandatory vs Optional Rules
               </h3>
               <div className="prose prose-slate max-w-none text-slate-700 space-y-4 text-base leading-relaxed">
                 <p>
                   Clients often ask whether they must register their Will at a Kozhikode SRO office.
-                  Under Indian law, an plain Will written on plain paper is legally valid if signed before two adult witnesses.
-                  However, filing creates an authentic government record that protects your estate against future fights.
+                  Under Indian law, an unregistered Will written on plain paper is valid if signed before two adult witnesses.
+                  Still, registration creates an authentic government record that protects your estate against future disputes.
                 </p>
               </div>
 
@@ -650,8 +650,8 @@ export default function KozhikodeLocationClient({ faqs }: Props) {
                   <thead className="bg-slate-50 border-b border-slate-200 text-slate-900 font-bold">
                     <tr>
                       <th className="p-3.5 sm:p-4">Key Legal Feature</th>
-                      <th className="p-3.5 sm:p-4">Plain Will</th>
-                      <th className="p-3.5 sm:p-4 text-[#C65378]">Filed Will (Recommended)</th>
+                      <th className="p-3.5 sm:p-4">Unregistered Will</th>
+                      <th className="p-3.5 sm:p-4 text-[#C65378]">Registered Will (Recommended)</th>
                     </tr>
                   </thead>
                   <tbody className="divide-y divide-slate-100 text-slate-600">
@@ -663,7 +663,7 @@ export default function KozhikodeLocationClient({ faqs }: Props) {
                     <tr>
                       <td className="p-3.5 sm:p-4 font-semibold text-slate-900">Government Archiving</td>
                       <td className="p-3.5 sm:p-4">Kept at home; risk of loss or destruction</td>
-                      <td className="p-3.5 sm:p-4">Archived in Kerala Filing Book III records</td>
+                      <td className="p-3.5 sm:p-4">Archived in Kerala Registration Book III records</td>
                     </tr>
                     <tr>
                       <td className="p-3.5 sm:p-4 font-semibold text-slate-900">Vulnerability to Fight</td>
@@ -671,14 +671,14 @@ export default function KozhikodeLocationClient({ faqs }: Props) {
                       <td className="p-3.5 sm:p-4">Very low; SRO verifies identity directly</td>
                     </tr>
                     <tr>
-                      <td className="p-3.5 sm:p-4 font-semibold text-slate-900">KMC Name Change &amp; Pokkuvaravu</td>
+                      <td className="p-3.5 sm:p-4 font-semibold text-slate-900">KMC Mutation &amp; Pokkuvaravu</td>
                       <td className="p-3.5 sm:p-4">Requires extensive inquiry and heir consent</td>
-                      <td className="p-3.5 sm:p-4 text-emerald-700 font-semibold">Swift processing by Village and City staff</td>
+                      <td className="p-3.5 sm:p-4 text-emerald-700 font-semibold">Swift processing by Village and Municipal staff</td>
                     </tr>
                     <tr>
-                      <td className="p-3.5 sm:p-4 font-semibold text-slate-900">Official Government Fee</td>
+                      <td className="p-3.5 sm:p-4 font-semibold text-slate-900">Government Fee</td>
                       <td className="p-3.5 sm:p-4">₹0</td>
-                      <td className="p-3.5 sm:p-4">₹1,000 nominal fee on Kerala PEARLS portal</td>
+                      <td className="p-3.5 sm:p-4">₹1,000 small fee on Kerala PEARLS portal</td>
                     </tr>
                   </tbody>
                 </table>
@@ -687,9 +687,9 @@ export default function KozhikodeLocationClient({ faqs }: Props) {
               <div className="p-4 rounded-xl bg-rose-50/70 border border-rose-200/60 text-xs sm:text-sm text-slate-800 flex items-start gap-3">
                 <AlertTriangle className="w-5 h-5 text-[#C65378] shrink-0 mt-0.5" />
                 <p className="leading-relaxed">
-                  <strong>Lawyer Insight:</strong> For families with assets in Nadakkavu, Mavoor Road, or Beach Road,
-                  registering your Will at the local Kozhikode SRO eliminates suspicions among siblings.
-                  Official Book III filing proves the paper was signed voluntarily without coercion.
+                  <strong>Lawyer Insight:</strong> For families with properties in Nadakkavu, Mavoor Road, or Beach Road,
+                  registering your Will at the local Kozhikode SRO ends suspicions among siblings.
+                  Official Book III registration proves the paper was signed by choice without coercion.
                 </p>
               </div>
             </section>
@@ -702,18 +702,18 @@ export default function KozhikodeLocationClient({ faqs }: Props) {
                 Section 4 · Probate Guidance
               </div>
               <h3 className="text-2xl sm:text-3xl font-extrabold text-[#172228] tracking-tight">
-                4. Probate Exemption in Kerala: Court Order vs Estate Will
+                4. Probate Exemption in Kerala: Court Order vs Succession Will
               </h3>
               <div className="prose prose-slate max-w-none text-slate-700 space-y-4 text-base leading-relaxed">
                 <p>
-                  A common point of confusion is whether asset owners in Kozhikode must get court probate.
-                  Under Section 213 read with Section 57 of the Indian Succession Act, probate is needed ONLY for Wills signed
-                  within the historical presidency towns of Mumbai, Kolkata, and Chennai, or for assets located in those territories.
+                  A common point of confusion is whether property owners in Kozhikode must get court probate.
+                  Probate is no longer mandatory anywhere in India. The Repealing and Amending Act, 2025 removed Section 213, the old rule for Mumbai, Kolkata, and Chennai.
+
                 </p>
                 <p>
-                  Kozhikode is a non-presidency area under the Kerala High Court.
-                  So, <strong>probate is strictly a choice in Kerala</strong> for Hindus, Christians, Sikhs, Jains, and Buddhists.
-                  Legal heirs do not need to file an expensive Will suit before the High Court or District Court to inherit Calicut assets.
+                  Kozhikode falls under the Kerala High Court.
+                  So, <strong>probate is strictly optional in Kerala</strong> for Hindus, Christians, Sikhs, Jains, and Buddhists.
+                  Legal heirs do not need to file an expensive testamentary suit before the High Court or District Court to inherit Calicut assets.
                 </p>
               </div>
 
@@ -723,7 +723,7 @@ export default function KozhikodeLocationClient({ faqs }: Props) {
                   <ul className="text-xs text-slate-600 space-y-2 leading-relaxed">
                     <li className="flex items-start gap-1.5">
                       <Check className="w-3.5 h-3.5 text-emerald-600 shrink-0 mt-0.5" />
-                      <span>Transferring Calicut City Board home flats and bungalows.</span>
+                      <span>Transferring Calicut Corporation flats and bungalows.</span>
                     </li>
                     <li className="flex items-start gap-1.5">
                       <Check className="w-3.5 h-3.5 text-emerald-600 shrink-0 mt-0.5" />
@@ -745,7 +745,7 @@ export default function KozhikodeLocationClient({ faqs }: Props) {
                     </li>
                     <li className="flex items-start gap-1.5">
                       <ChevronDown className="w-3.5 h-3.5 text-[#C65378] shrink-0 mt-0.5 rotate-[-90deg]" />
-                      <span>Estates holding high-value shop assets in Mumbai or Chennai.</span>
+                      <span>Estates holding high-value commercial properties in Mumbai or Chennai.</span>
                     </li>
                     <li className="flex items-start gap-1.5">
                       <ChevronDown className="w-3.5 h-3.5 text-[#C65378] shrink-0 mt-0.5 rotate-[-90deg]" />
@@ -761,15 +761,15 @@ export default function KozhikodeLocationClient({ faqs }: Props) {
                 ------------------------------------------------------------------- */}
             <section id="kozhikode-sro-directory" className="scroll-target space-y-6">
               <div className="inline-flex items-center gap-2 px-3 py-1 rounded-md bg-rose-50 border border-rose-200/60 text-xs font-mono font-semibold text-[#C65378] uppercase">
-                Section 5 · SRO Directory
+                Section 5 · SRO List
               </div>
               <h3 className="text-2xl sm:text-3xl font-extrabold text-[#172228] tracking-tight">
-                5. Kozhikode SRO Directory: SRO Office Timings
+                5. Kozhikode SRO List: SRO Office Timings
               </h3>
               <div className="prose prose-slate max-w-none text-slate-700 space-y-4 text-base leading-relaxed">
                 <p>
-                  Kozhikode district operates multiple SRO Offices under the Filing Office of Kerala.
-                  Select your home or asset zone below to find the designated office address, local area, and operational hours:
+                  Kozhikode district operates multiple SRO Offices under the Registration Department of Kerala.
+                  Select your home or property zone below to find the designated office address, local jurisdiction, and working hours:
                 </p>
               </div>
 
@@ -858,8 +858,8 @@ export default function KozhikodeLocationClient({ faqs }: Props) {
                   6. Kozhikode Regional Coverage: Calicut Hubs &amp; Suburbs
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Looking for legally checked <strong>Will drafting services in Nadakkavu, Mavoor Road, Beach Road, or Civil Station</strong>? Asset ownership models, shop traditions, and SRO areas vary across Kozhikode.
-                  Whether you own a shop trading enterprise on Big Bazaar, a high-rise apartment on Mavoor Road, an family Tharavadu in Chevayur, or Gulf NRI investments, our Kerala High Court lawyers deliver tailored drafting, filing, and estate advisory:
+                  Looking for legally checked <strong>Will drafting services in Nadakkavu, Mavoor Road, Beach Road, or Civil Station</strong>? Property ownership models, shop traditions, and SRO jurisdictions vary across Kozhikode.
+                  Whether you own a shop trading enterprise on Big Bazaar, a high-rise flat on Mavoor Road, an ancestral Tharavadu in Chevayur, or Gulf NRI investments, our Kerala High Court lawyers deliver tailored drafting, registration, and succession advisory:
                 </p>
               </div>
 
@@ -890,8 +890,8 @@ export default function KozhikodeLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Looking for professional <strong>Will drafting services in Mavoor Road &amp; Nadakkavu</strong>? This prominent shop and home spine houses prime healthcare centers, business establishments, and modern apartments.
-                      Under Kerala asset laws and Kozhikode City City Board guidelines, an lawyer-drafted Will ensures your apartment deeds, shop office leases, and bank accounts pass directly to your nominated heirs without requiring expensive indemnity bonds or family fights.
+                      Looking for expert <strong>Will drafting services in Mavoor Road &amp; Nadakkavu</strong>? This prominent shop and home spine houses prime healthcare centers, business establishments, and modern flats.
+                      Under Kerala property laws and Kozhikode Municipal Corporation guidelines, a lawyer-drafted Will ensures your flat deeds, shop office leases, and bank accounts pass directly to your nominated heirs without requiring expensive indemnity bonds or family fights.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -900,7 +900,7 @@ export default function KozhikodeLocationClient({ faqs }: Props) {
                         <span>SRO Hub: Mini Civil Station Complex, Chevayur</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Help with Kerala PEARLS online e-token booking, Book III filing, and Section 31 home visits for senior residents across Nadakkavu and Mavoor Road.
+                        Help with Kerala PEARLS online e-token booking, Book III registration, and Section 31 home visits for senior residents across Nadakkavu and Mavoor Road.
                       </p>
                     </div>
                   </div>
@@ -945,8 +945,8 @@ export default function KozhikodeLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Get specialized <strong>Will drafting services in Beach Road &amp; Valiyangadi</strong>. Calicut&apos;s historic trading core hosts century-old wholesale merchant firms, family business partnerships, and family heritage assets.
-                      Our High Court lawyers draft full clauses protecting shop trading capital, merchant goodwill, and prime coastal land holdings, coordinating official filing at the Calicut Beach SRO office near the Old Custom House.
+                      Get expert <strong>Will drafting services in Beach Road &amp; Valiyangadi</strong>. Calicut&apos;s historic trading core hosts century-old wholesale merchant firms, family business partnerships, and ancestral heritage properties.
+                      Our High Court lawyers draft full clauses protecting shop trading capital, merchant goodwill, and prime coastal land holdings, coordinating official registration at the Calicut Beach SRO office near the Old Custom House.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -955,13 +955,13 @@ export default function KozhikodeLocationClient({ faqs }: Props) {
                         <span>SRO Hub: Near Old Custom House, Beach Road, Vellayil</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Full lawyer accompanied filing, shop partnership estate structuring, and Book III permanent record archiving.
+                        Full lawyer accompanied registration, shop partnership succession structuring, and Book III permanent record archiving.
                       </p>
                     </div>
                   </div>
 
                   <div className="pt-4 mt-4 border-t border-slate-100 flex items-center justify-between">
-                    <span className="text-xs font-bold text-slate-500">Malabar Trading Estate</span>
+                    <span className="text-xs font-bold text-slate-500">Malabar Trading Succession</span>
                     <a
                       href="/start"
                       onClick={handleStartDraft}
@@ -1000,8 +1000,8 @@ export default function KozhikodeLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Consult experienced estate lawyers for <strong>Will drafting services in Civil Station &amp; Malaparamba</strong>. Home to government officers, legal professionals, and established home layouts along Wayanad Road, estates here often include independent plots, pension accumulations, and demat investments.
-                      We structure airtight bequests for self-acquired bungalows and institutional savings, facilitating seamless title name change before local Village Revenue Offices.
+                      Consult experienced estate lawyers for <strong>Will drafting services in Civil Station &amp; Malaparamba</strong>. Home to government officers, legal professionals, and established housing layouts along Wayanad Road, estates here often include independent plots, pension accumulations, and demat investments.
+                      We structure airtight bequests for self-acquired bungalows and institutional savings, facilitating smooth title mutation before local Village Revenue Offices.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1010,7 +1010,7 @@ export default function KozhikodeLocationClient({ faqs }: Props) {
                         <span>SRO Hub: Civil Station Campus, Wayanad Road, Eranhikkal</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Direct appointment token generation on the Kerala PEARLS portal, biometric thumbprint filing, and Section 31 senior home visits.
+                        Direct appointment token generation on the Kerala PEARLS portal, biometric thumbprint registration, and Section 31 senior home visits.
                       </p>
                     </div>
                   </div>
@@ -1055,8 +1055,8 @@ export default function KozhikodeLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Secure expert <strong>Will drafting services in SM Street &amp; Palayam</strong>. The heart of Kozhikode features iconic retail establishments on Sweet Meat Street, traditional family residences in Chalappuram, and shop assets near Mananchira.
-                      Our legal team safeguards your shop assets through dedicated executor appointments, explicit tenancy bequests, and clean estate strategies that avert multi-heir split court fights.
+                      Secure expert <strong>Will drafting services in SM Street &amp; Palayam</strong>. The heart of Kozhikode features iconic retail establishments on Sweet Meat Street, traditional family homes in Chalappuram, and commercial properties near Mananchira.
+                      Our legal team safeguards your commercial assets through dedicated executor appointments, explicit tenancy bequests, and clean succession strategies that avert multi-heir partition court cases.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1065,7 +1065,7 @@ export default function KozhikodeLocationClient({ faqs }: Props) {
                         <span>SRO Hub: District Registrar Office Campus, Mananchira</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Full legal advisory, witness check, and expedited filing support in the heart of Calicut city.
+                        Full legal advisory, witness check, and faster registration support in the heart of Calicut city.
                       </p>
                     </div>
                   </div>
@@ -1110,8 +1110,8 @@ export default function KozhikodeLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Protect your family assets with <strong>Will drafting services in Feroke &amp; Ramanattukara</strong>. Connecting Kozhikode city to Calicut International Airport, this rapidly expanding corridor features tile and plant hubs alongside new home gated villas.
-                      We draft precise bequests for plant lands, highway shop plots, and family homes, guaranteeing hassle-free Pokkuvaravu and Thandapper title name change in revenue registers.
+                      Protect your family assets with <strong>Will drafting services in Feroke &amp; Ramanattukara</strong>. Connecting Kozhikode city to Calicut International Airport, this rapidly expanding belt features tile and industrial hubs alongside new home gated villas.
+                      We draft precise bequests for plant lands, highway shop plots, and family homes, guaranteeing hassle-free Pokkuvaravu and Thandapper title mutation in revenue registers.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1120,7 +1120,7 @@ export default function KozhikodeLocationClient({ faqs }: Props) {
                         <span>SRO Hub: Chungam Junction, Old Calicut Road, Feroke</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Online filing fee payment through Kerala e-Treasury, biometric check, and lawyer help at SRO Feroke.
+                        Online registration fee payment through Kerala e-Treasury, biometric check, and lawyer help at SRO Feroke.
                       </p>
                     </div>
                   </div>
@@ -1166,7 +1166,7 @@ export default function KozhikodeLocationClient({ faqs }: Props) {
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
                       Avail premier <strong>Will drafting services in Kunnamangalam &amp; Kakkodi</strong>. Home to premier academic institutions (IIM Kozhikode, NIT Calicut) and families with members working across UAE, Qatar, and Saudi Arabia.
-                      Our dual-Will strategy coordinates overseas Gulf bank accounts and foreign assets with domestic Calicut real estate, making sure your children inherit smoothly under Indian and international estate frameworks.
+                      Our dual-Will strategy coordinates overseas Gulf bank accounts and foreign properties with domestic Calicut real estate, ensuring your children inherit smoothly under Indian and international succession rules.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1175,7 +1175,7 @@ export default function KozhikodeLocationClient({ faqs }: Props) {
                         <span>SRO Hub: Main Road, Near Bus Stand, Kunnamangalam</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Gulf NRI cross-border estate coordination, doctor mental fitness certification, and seamless PEARLS filing.
+                        Gulf NRI cross-border estate support, doctor mental fitness certification, and smooth PEARLS registration.
                       </p>
                     </div>
                   </div>
@@ -1201,14 +1201,14 @@ export default function KozhikodeLocationClient({ faqs }: Props) {
                 ------------------------------------------------------------------- */}
             <section id="step-by-step-kozhikode-sop" className="scroll-target space-y-6">
               <div className="inline-flex items-center gap-2 px-3 py-1 rounded-md bg-rose-50 border border-rose-200/60 text-xs font-mono font-semibold text-[#C65378] uppercase">
-                Section 7 · Standard Operating Step
+                Section 7 · Standard Operating Process
               </div>
               <h3 className="text-2xl sm:text-3xl font-extrabold text-[#172228] tracking-tight">
-                7. Five-Step Will Drafting SOP: Kerala PEARLS Filing
+                7. Five-Step Will Drafting SOP: Kerala PEARLS Registration
               </h3>
               <div className="prose prose-slate max-w-none text-slate-700 space-y-4 text-base leading-relaxed">
                 <p>
-                  Drafting and registering your Will in Kozhikode is simple and transparent through our structured step.
+                  Drafting and registering your Will in Kozhikode is simple and clear through our structured process.
                   Follow these five clear steps to secure your family estate:
                 </p>
               </div>
@@ -1221,8 +1221,8 @@ export default function KozhikodeLocationClient({ faqs }: Props) {
                   <div className="space-y-1">
                     <h3 className="text-sm font-bold text-slate-900">Step 1: Inventory Assets, GCC Holdings &amp; Heirs</h3>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      List your Kozhikode shop assets, home flats, demat shares, bank deposits, and Gulf NRI assets.
-                      Identify your primary heirs, alternate heirs, and choose a trustworthy executor.
+                      List your Kozhikode commercial assets, flats, demat shares, bank deposits, and Gulf NRI properties.
+                      Identify your primary beneficiaries, alternate heirs, and choose a trustworthy executor.
                     </p>
                   </div>
                 </div>
@@ -1248,7 +1248,7 @@ export default function KozhikodeLocationClient({ faqs }: Props) {
                     <h3 className="text-sm font-bold text-slate-900">Step 3: Physical Signing Before Two Witnesses</h3>
                     <p className="text-xs text-slate-600 leading-relaxed">
                       Print the Will on clean A4 paper. Sign every page in the simultaneous presence of two independent adult witnesses.
-                      Neither witness can be a heir under the Will to preserve complete legal validity.
+                      Neither witness can be a beneficiary under the Will to preserve complete legal validity.
                     </p>
                   </div>
                 </div>
@@ -1260,8 +1260,8 @@ export default function KozhikodeLocationClient({ faqs }: Props) {
                   <div className="space-y-1">
                     <h3 className="text-sm font-bold text-slate-900">Step 4: Book e-Token on Kerala PEARLS Portal</h3>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Log into the official Kerala Filing portal (keralaregistration.gov.in).
-                      Upload paper details, pay the ₹1,000 nominal fee via e-Treasury challan, and download your SRO appointment token.
+                      Log into the official Kerala Registration portal (keralaregistration.gov.in).
+                      Upload paper details, pay the ₹1,000 small fee via e-Treasury challan, and download your SRO slot token.
                     </p>
                   </div>
                 </div>
@@ -1274,7 +1274,7 @@ export default function KozhikodeLocationClient({ faqs }: Props) {
                     <h3 className="text-sm font-bold text-slate-900">Step 5: Biometric Check at Kozhikode SRO</h3>
                     <p className="text-xs text-slate-600 leading-relaxed">
                       Visit the SRO office in Civil Station, Chevayur, Beach Road, or Feroke with both witnesses.
-                      The SRO captures biometric thumbprints, records digital photographs, and issues Book III filing.
+                      The SRO captures biometric thumbprints, records digital photos, and issues Book III registration.
                     </p>
                   </div>
                 </div>
@@ -1289,25 +1289,25 @@ export default function KozhikodeLocationClient({ faqs }: Props) {
                 Section 8 · Doorstep Signing
               </div>
               <h3 className="text-2xl sm:text-3xl font-extrabold text-[#172228] tracking-tight">
-                8. Section 31 Doorstep Filing: Home Visits for Seniors
+                8. Section 31 Doorstep Registration: Home Visits for Seniors
               </h3>
               <div className="prose prose-slate max-w-none text-slate-700 space-y-4 text-base leading-relaxed">
                 <p>
-                  For many senior citizens, retired teachers, and bedridden residents across Nadakkavu, Mavoor Road,
+                  For many seniors, retired teachers, and bedridden residents across Nadakkavu, Mavoor Road,
                   or Puthiyara, travelling to the SRO office and climbing office stairs can be physically exhausting.
-                  Section 31 of the Filing Act, 1908 mainly accommodates such people through official doorstep commissioner visits.
+                  Section 31 of the Registration Act, 1908 mainly accommodates such people through official doorstep commissioner visits.
                 </p>
                 <p>
                   Under Section 31, the Kozhikode SRO visits the Will maker&apos;s home or hospital bed to verify identity,
-                  record biometric thumbprints, and formalize filing in person.
+                  record biometric thumbprints, and formalize registration in person.
                 </p>
               </div>
 
               <div className="p-6 rounded-2xl bg-white border border-slate-200/90 shadow-2xs space-y-4">
-                <h3 className="text-sm font-bold text-slate-900">Doorstep Filing Rules</h3>
+                <h3 className="text-sm font-bold text-slate-900">Doorstep Registration Rules</h3>
                 <div className="grid grid-cols-1 md:grid-cols-3 gap-3 text-xs">
                   <div className="p-3.5 rounded-xl bg-slate-50 border border-slate-100 space-y-1">
-                    <span className="font-bold text-slate-800 block">Medical Paper</span>
+                    <span className="font-bold text-slate-800 block">Medical Certificate</span>
                     <p className="text-slate-600 leading-normal">
                       An MBBS doctor certifies that the Will maker is mentally alert but physically unable to travel.
                     </p>
@@ -1315,13 +1315,13 @@ export default function KozhikodeLocationClient({ faqs }: Props) {
                   <div className="p-3.5 rounded-xl bg-slate-50 border border-slate-100 space-y-1">
                     <span className="font-bold text-slate-800 block">Government Fee</span>
                     <p className="text-slate-600 leading-normal">
-                      Nominal government commission fee paid through Kerala e-Treasury for the official home visit.
+                      Small government commission fee paid through Kerala e-Treasury for the official home visit.
                     </p>
                   </div>
                   <div className="p-3.5 rounded-xl bg-slate-50 border border-slate-100 space-y-1">
                     <span className="font-bold text-slate-800 block">Lawyer Presence</span>
                     <p className="text-slate-600 leading-normal">
-                      Our lawyer attends the home visit, making sure smooth papers and identity check.
+                      Our lawyer attends the home visit, ensuring smooth papers and identity check.
                     </p>
                   </div>
                 </div>
@@ -1340,7 +1340,7 @@ export default function KozhikodeLocationClient({ faqs }: Props) {
               </h3>
               <div className="prose prose-slate max-w-none text-slate-700 space-y-4 text-base leading-relaxed">
                 <p>
-                  Ensure you have all necessary paperwork prepared before visiting the Kozhikode SRO office.
+                  Ensure you have all needed paperwork prepared before visiting the Kozhikode SRO office.
                   Use our free checklist below to verify your papers:
                 </p>
               </div>
@@ -1349,7 +1349,7 @@ export default function KozhikodeLocationClient({ faqs }: Props) {
               <div className="p-6 rounded-2xl bg-white border border-slate-200 shadow-sm space-y-5">
                 <div className="flex items-center justify-between border-b border-slate-100 pb-4">
                   <div>
-                    <h3 className="text-sm font-bold text-slate-900">SRO Filing Readiness Checklist</h3>
+                    <h3 className="text-sm font-bold text-slate-900">SRO Registration Readiness Checklist</h3>
                     <p className="text-xs text-slate-500 mt-0.5">Click each rule as you assemble your paperwork.</p>
                   </div>
                   <div className="text-right">
@@ -1405,7 +1405,7 @@ export default function KozhikodeLocationClient({ faqs }: Props) {
               </h3>
               <div className="prose prose-slate max-w-none text-slate-700 space-y-4 text-base leading-relaxed">
                 <p>
-                  Kozhikode presents specialized asset patterns that require experienced legal structuring.
+                  Kozhikode presents expert asset patterns that require experienced legal structuring.
                   Whether you manage generational trading companies or overseas UAE portfolios, here is how our Wills handle your estate:
                 </p>
               </div>
@@ -1418,7 +1418,7 @@ export default function KozhikodeLocationClient({ faqs }: Props) {
                   </div>
                   <p className="text-xs text-slate-600 leading-relaxed">
                     Kozhikode’s historic wholesale trade on Big Bazaar relies heavily on partnership deeds and sole proprietorships.
-                    Our Wills define transfer of business capital, leasehold occupancy rights, and shop trademarks to successors,
+                    Our Wills define transmission of business capital, leasehold occupancy rights, and shop trademarks to successors,
                     avoiding dissolution upon a partner&apos;s death.
                   </p>
                 </div>
@@ -1429,21 +1429,21 @@ export default function KozhikodeLocationClient({ faqs }: Props) {
                     <span>Gulf NRI Cross-Border Two-Will Strategy</span>
                   </div>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    Non-Resident Malayalis working in Dubai, Abu Dhabi, Doha, or Riyadh often maintain assets in both areas.
-                    We implement a dual-Will architecture: an Indian Will for Kozhikode family lands, flats, and NRE accounts,
-                    alongside guidance for DIFC or UAE mainland Wills for Gulf assets, making sure seamless multi-country estate.
+                    Non-Resident Malayalis working in Dubai, Abu Dhabi, Doha, or Riyadh often maintain assets in both jurisdictions.
+                    We implement a dual-Will architecture: an Indian Will for Kozhikode ancestral lands, flats, and NRE accounts,
+                    alongside guidance for DIFC or UAE mainland Wills for Gulf properties, ensuring smooth multi-country succession.
                   </p>
                 </div>
 
                 <div className="p-5 rounded-2xl bg-white border border-slate-200 shadow-2xs space-y-2">
                   <div className="flex items-center gap-2 text-sm font-bold text-slate-900">
                     <Home className="w-4 h-4 text-[#C65378]" />
-                    <span>Kozhikode City City Board (KMC) Flats &amp; Tharavadu Plots</span>
+                    <span>Kozhikode Municipal Corporation (KMC) Flats &amp; Tharavadu Plots</span>
                   </div>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    Family Tharavadu split deeds and modern KMC apartment complexes require precise asset descriptions.
-                    Our drafts cross-reference the survey number, re-survey number, village area, and Thandapper account number,
-                    making sure unhindered title name change before local revenue officers.
+                    Ancestral Tharavadu partition deeds and modern KMC flat complexes require precise property descriptions.
+                    Our drafts cross-reference the survey number, re-survey number, village jurisdiction, and Thandapper account number,
+                    ensuring unhindered title mutation before local revenue officers.
                   </p>
                 </div>
               </div>
@@ -1457,13 +1457,13 @@ export default function KozhikodeLocationClient({ faqs }: Props) {
                 Section 11 · Costs &amp; Fees
               </div>
               <h3 className="text-2xl sm:text-3xl font-extrabold text-[#172228] tracking-tight">
-                11. Kerala Filing Fees: Stamp Duty &amp; PEARLS Charges
+                11. Kerala Registration Fees: Stamp Duty &amp; PEARLS Charges
               </h3>
               <div className="prose prose-slate max-w-none text-slate-700 space-y-4 text-base leading-relaxed">
                 <p>
                   A major myth is that registering a Will in Kerala requires high percentage-based stamp duties like a sale deed.
                   In reality, Wills enjoy complete exemption from stamp duty under Kerala state laws.
-                  The official government expenses are purely nominal:
+                  The government expenses are small:
                 </p>
               </div>
 
@@ -1493,15 +1493,15 @@ export default function KozhikodeLocationClient({ faqs }: Props) {
                 ------------------------------------------------------------------- */}
             <section id="service-pricing" className="scroll-target space-y-6">
               <div className="inline-flex items-center gap-2 px-3 py-1 rounded-md bg-rose-50 border border-rose-200/60 text-xs font-mono font-semibold text-[#C65378] uppercase">
-                Section 12 · Transparent Pricing
+                Section 12 · Clear Pricing
               </div>
               <h3 className="text-2xl sm:text-3xl font-extrabold text-[#172228] tracking-tight">
-                12. Transparent Will Drafting Packages: Kozhikode Pricing
+                12. Clear Will Drafting Packages: Kozhikode Pricing
               </h3>
               <div className="prose prose-slate max-w-none text-slate-700 space-y-4 text-base leading-relaxed">
                 <p>
-                  We believe in upfront, transparent legal fees with zero hidden charges.
-                  Choose the plan that suits your family rules, from self-service digital drafting to complete SRO accompaniment:
+                  We believe in upfront, clear legal fees with zero hidden charges.
+                  Choose the plan that suits your family rules, from self-service digital drafting to complete SRO support:
                 </p>
               </div>
 
@@ -1514,7 +1514,7 @@ export default function KozhikodeLocationClient({ faqs }: Props) {
                       STANDARD
                     </span>
                     <div className="space-y-1">
-                      <span className="text-3xl font-extrabold text-slate-900">₹1,990</span>
+                      <span className="text-3xl font-extrabold text-slate-900">₹2,490</span>
                       <p className="text-xs text-slate-500">Digital Lawyer-Drafted Will</p>
                     </div>
                     <ul className="text-xs text-slate-600 space-y-2.5 pt-4 border-t border-slate-100">
@@ -1524,7 +1524,7 @@ export default function KozhikodeLocationClient({ faqs }: Props) {
                       </li>
                       <li className="flex items-center gap-2">
                         <Check className="w-3.5 h-3.5 text-emerald-600 shrink-0" />
-                        <span>Kerala Estate Act compliant</span>
+                        <span>Kerala Succession Act compliant</span>
                       </li>
                       <li className="flex items-center gap-2">
                         <Check className="w-3.5 h-3.5 text-emerald-600 shrink-0" />
@@ -1537,7 +1537,7 @@ export default function KozhikodeLocationClient({ faqs }: Props) {
                     onClick={handleStartDraft}
                     className="w-full py-3 px-4 rounded-xl border border-slate-300 font-bold text-xs text-slate-700 hover:bg-slate-50 text-center transition-all"
                   >
-                    Select ₹1,990 Plan
+                    Select ₹2,490 Plan
                   </a>
                 </div>
 
@@ -1569,7 +1569,7 @@ export default function KozhikodeLocationClient({ faqs }: Props) {
                       </li>
                       <li className="flex items-center gap-2">
                         <Check className="w-3.5 h-3.5 text-emerald-600 shrink-0" />
-                        <span>Doctor paper template included</span>
+                        <span>Doctor certificate template included</span>
                       </li>
                     </ul>
                   </div>
@@ -1603,11 +1603,11 @@ export default function KozhikodeLocationClient({ faqs }: Props) {
                       </li>
                       <li className="flex items-center gap-2">
                         <Check className="w-3.5 h-3.5 text-emerald-600 shrink-0" />
-                        <span>Section 31 doorstep coordination option</span>
+                        <span>Section 31 doorstep support option</span>
                       </li>
                       <li className="flex items-center gap-2">
                         <Check className="w-3.5 h-3.5 text-emerald-600 shrink-0" />
-                        <span>Complete Book III filed copy delivery</span>
+                        <span>Complete Book III registered copy delivery</span>
                       </li>
                     </ul>
                   </div>
@@ -1633,8 +1633,8 @@ export default function KozhikodeLocationClient({ faqs }: Props) {
               </h3>
               <div className="prose prose-slate max-w-none text-slate-700 space-y-4 text-base leading-relaxed">
                 <p>
-                  Clear, authoritative legal answers to common questions regarding Will drafting, Kerala PEARLS filing,
-                  and Gulf NRI estate in Kozhikode:
+                  Clear, trusted legal answers to common questions about Will drafting, Kerala PEARLS registration,
+                  and Gulf NRI succession in Kozhikode:
                 </p>
               </div>
 
@@ -1701,21 +1701,21 @@ export default function KozhikodeLocationClient({ faqs }: Props) {
                 <div className="p-4 bg-white rounded-xl border border-slate-200/80 shadow-2xs space-y-1">
                   <span className="font-bold text-slate-900 block">Section 63, Indian Succession Act, 1925</span>
                   <p className="text-slate-600 leading-normal">
-                    Needed witness signing rule. The Will maker must execute the paper in the presence of two independent adult witnesses.
+                    Mandatory attestation rule. The Will maker must execute the paper in the presence of two independent adult witnesses.
                   </p>
                 </div>
 
                 <div className="p-4 bg-white rounded-xl border border-slate-200/80 shadow-2xs space-y-1">
-                  <span className="font-bold text-slate-900 block">Section 18(e), Filing Act, 1908</span>
+                  <span className="font-bold text-slate-900 block">Section 18(e), Registration Act, 1908</span>
                   <p className="text-slate-600 leading-normal">
-                    Codifies that filing of a Will is a choice, while confirming the legal standing of plain Wills.
+                    Codifies that registration of a Will is optional, while confirming the legal standing of unregistered Wills.
                   </p>
                 </div>
 
                 <div className="p-4 bg-white rounded-xl border border-slate-200/80 shadow-2xs space-y-1">
-                  <span className="font-bold text-slate-900 block">Section 31, Filing Act, 1908</span>
+                  <span className="font-bold text-slate-900 block">Section 31, Registration Act, 1908</span>
                   <p className="text-slate-600 leading-normal">
-                    Grants discretionary power to the SRO to attend private residences for elderly or infirm citizens.
+                    Grants discretionary power to the SRO to attend private homes for elderly or infirm citizens.
                   </p>
                 </div>
               </div>
@@ -1748,13 +1748,13 @@ export default function KozhikodeLocationClient({ faqs }: Props) {
                     href="/services/will-registration"
                     className="px-3 py-1.5 rounded-lg bg-white border border-slate-200 text-slate-700 hover:border-[#C65378] hover:text-[#C65378] transition-all font-medium"
                   >
-                    SRO Will Filing Help
+                    SRO Will Registration Help
                   </Link>
                   <Link
                     href="/blogs/notarized-will-vs-registered-will-india"
                     className="px-3 py-1.5 rounded-lg bg-white border border-slate-200 text-slate-700 hover:border-[#C65378] hover:text-[#C65378] transition-all font-medium"
                   >
-                    Notarized vs Filed Will in India
+                    Notarized vs Registered Will in India
                   </Link>
                 </div>
               </div>

@@ -86,7 +86,7 @@ const FAQS = [
   },
   {
     q: "Is a registered Will sufficient for Dakhil Kharij in Bihar without probate?",
-    a: "Yes. In Bihar (outside Kolkata, Mumbai, and Chennai), probate is not mandatory for Wills executed by Hindus under Section 213 of the Indian Succession Act. A registered Will accompanied by a death certificate and legal heir notice is legally admissible before the Circle Officer for mutation, provided no co-heir files a contentious civil title suit.",
+    a: "Yes. Probate is not mandatory in Bihar. Since December 2025, it is optional across India. A registered Will accompanied by a death certificate and legal heir notice is legally admissible before the Circle Officer for mutation, provided no co-heir files a contentious civil title suit.",
   },
   {
     q: "What is the government fee for online Dakhil Kharij in Bihar?",

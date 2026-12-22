@@ -83,7 +83,7 @@ const RAJKOT_FAQS = [
   },
   {
     q: "Is probate required for properties in Rajkot under Gujarat High Court rules?",
-    a: "No. Under Section 213 read with Section 57 of the Indian Succession Act, 1925, probate is compulsory only for Wills executed in or concerning immovable properties located within the historic presidency towns of Mumbai, Kolkata, and Chennai. Rajkot lies outside the presidency towns. The Gujarat High Court has repeatedly held that probate is optional for Hindu, Jain, Sikh, and Buddhist Wills in Gujarat, permitting direct property mutation.",
+    a: "No. Probate is no longer mandatory anywhere in India. The Repealing and Amending Act, 2025 removed Section 213, the old rule for Mumbai, Kolkata, and Chennai. The Gujarat High Court has repeatedly held that probate is optional for Hindu, Jain, Sikh, and Buddhist Wills in Gujarat, permitting direct property mutation.",
   },
   {
     q: "What is the official government fee to register a Will in Rajkot?",
@@ -144,7 +144,7 @@ export default function RajkotLocationPage() {
         url: canonicalUrl,
         name: "Will Drafting in Rajkot: Legal Online Will Making Help",
         description:
-          "Draft a legally binding Will in Rajkot. Expert lawyer review, Garvi Gujarat filing advice, and seamless family business estate.",
+          "Draft a legally binding Will in Rajkot. Expert lawyer review, Garvi Gujarat registration advice, and seamless family business succession.",
         isPartOf: {
           "@type": "WebSite",
           "@id": "https://www.willdrafting.in/#website",
@@ -191,7 +191,7 @@ export default function RajkotLocationPage() {
         "@id": `${canonicalUrl}#legalservice`,
         name: "WillDrafting Rajkot - Estate Planning & SRO Registration",
         description:
-          "Professional Will drafting, lawyer talk, Garvi Gujarat portal appointment booking, and doorstep signing support across Rajkot.",
+          "Professional Will drafting, lawyer consultation, Garvi Gujarat portal appointment booking, and doorstep signing support across Rajkot.",
         url: canonicalUrl,
         image: imageUrl,
         email: "hello@willdrafting.in",
@@ -220,14 +220,14 @@ export default function RajkotLocationPage() {
           { "@type": "City", name: "Madhapar" },
           { "@type": "City", name: "Kothariya" },
         ],
-        priceRange: "₹1,990 - ₹9,990",
+        priceRange: "₹2,490 - ₹9,990",
         hasOfferCatalog: {
           "@type": "OfferCatalog",
           name: "Rajkot Will Drafting & Registration Services",
           itemListElement: [
             {
               "@type": "Offer",
-              price: "1990",
+              price: "2490",
               priceCurrency: "INR",
               itemOffered: {
                 "@type": "Service",
@@ -267,31 +267,31 @@ export default function RajkotLocationPage() {
             "@type": "HowToStep",
             position: 1,
             name: "Compile Asset Inventory and Successors",
-            text: "List your Rajkot assets including RUDA home plots, RMC apartments, GIDC plant units, gold bullion, and bank accounts. Designate heirs and an executor.",
+            text: "List your Rajkot assets including RUDA housing plots, RMC apartments, GIDC industrial units, gold bullion, and bank accounts. Designate beneficiaries and an executor.",
           },
           {
             "@type": "HowToStep",
             position: 2,
             name: "Draft Customized Legal Clauses",
-            text: "Draft your Will using checked legal clauses for clear asset split, business continuity, minor child care, and revocation of prior wills.",
+            text: "Draft your Will using checked legal clauses for clear asset distribution, business continuity, minor guardianship, and revocation of prior wills.",
           },
           {
             "@type": "HowToStep",
             position: 3,
             name: "Execute Before Two Independent Witnesses",
-            text: "Print the paper on standard A4 paper and sign each page in the physical presence of two adult witnesses who hold no beneficial interest under the Will.",
+            text: "Print the document on standard A4 paper and sign each page in the physical presence of two adult witnesses who hold no beneficial interest under the Will.",
           },
           {
             "@type": "HowToStep",
             position: 4,
             name: "Book Garvi Gujarat Appointment Slot",
-            text: "Schedule your filing appointment on the Garvi Gujarat portal for your relevant Rajkot SRO and pay the flat ₹100 filing fee via Cyber Treasury.",
+            text: "Schedule your registration appointment on the Garvi Gujarat portal for your relevant Rajkot SRO and pay the flat ₹100 registration fee via Cyber Treasury.",
           },
           {
             "@type": "HowToStep",
             position: 5,
             name: "Complete Biometrics at Rajkot SRO",
-            text: "Visit the SRO office with both witnesses for identity check, digital photograph capture, and biometric thumbprinting to complete Book III filing.",
+            text: "Visit the SRO office with both witnesses for identity check, digital photograph capture, and biometric thumbprinting to complete Book III registration.",
           },
         ],
       },

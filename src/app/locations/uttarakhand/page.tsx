@@ -78,11 +78,11 @@ export const metadata: Metadata = {
 const UTTARAKHAND_FAQS = [
   {
     q: "Is Will registration required by law in Uttarakhand?",
-    a: "No. Under Section 18(e) of the Registration Act, 1908, recording a Will at the SRO is optional in Uttarakhand. A Will written on plain white paper is valid if you sign it in front of two witnesses. Still, filing your Will at an SRO through the e-Prerna portal stores it in safe Book III records. This stops family fights and speeds up title transfers with MDDA, Nagar Nigam, and local Tehsil offices.",
+    a: "No. Under Section 18(e) of the Registration Act, 1908, recording a Will at the SRO is optional in Uttarakhand. A Will written on plain white paper is valid if you sign it in front of two witnesses. Still, registering your Will at an SRO through the e-Prerna portal stores it in safe Book III records. This stops family challenges and speeds up title transfers with MDDA, Nagar Nigam, and local Tehsil offices.",
   },
   {
-    q: "Is court probate needed for properties in Uttarakhand?",
-    a: "No. Under Section 213 and Section 57 of the Indian Succession Act, 1925, court probate is needed only in Mumbai, Kolkata, and Chennai. The High Court at Nainital rules that probate is not required for Hindu, Sikh, Jain, Buddhist, or Muslim Wills in Uttarakhand. Heirs can update land records directly with a registered Will and a death certificate.",
+    q: "Is court probate compulsory for properties in Uttarakhand?",
+    a: "No. Probate is no longer mandatory anywhere in India. The Repealing and Amending Act, 2025 removed Section 213, the old rule for Mumbai, Kolkata, and Chennai. The High Court at Nainital rules that probate is not required for Hindu, Sikh, Jain, Buddhist, or Muslim Wills in Uttarakhand. Heirs can update land records directly with a registered Will and a death certificate.",
   },
   {
     q: "How does the Section 154 land cap affect a Will in Uttarakhand?",
@@ -143,7 +143,7 @@ export default function UttarakhandLocationPage() {
         url: canonicalUrl,
         name: "Will Drafting in Uttarakhand: Online Will & Land Guide",
         description:
-          "Draft a valid Will in Uttarakhand with lawyer review. Complete guidance on Section 154 land ceiling rules, e-Prerna signing, and MDDA.",
+          "Draft a valid Will in Uttarakhand with lawyer review. Complete guidance on Section 154 land ceiling rules, e-Prerna registration, and MDDA.",
         isPartOf: {
           "@type": "WebSite",
           "@id": "https://www.willdrafting.in/#website",
@@ -190,7 +190,7 @@ export default function UttarakhandLocationPage() {
         "@id": `${canonicalUrl}#legalservice`,
         name: "WillDrafting Uttarakhand - Estate Planning & e-Prerna SRO Registration",
         description:
-          "Professional Will drafting, lawyer check, e-Prerna signing help, and Section 31 doorstep signing support across.",
+          "Professional Will drafting, lawyer check, e-Prerna registration help, and Section 31 doorstep signing support across.",
         url: canonicalUrl,
         image: imageUrl,
         email: "hello@willdrafting.in",
@@ -216,14 +216,14 @@ export default function UttarakhandLocationPage() {
           { "@type": "City", name: "Vikas Nagar" },
           { "@type": "City", name: "Kotdwar" },
         ],
-        priceRange: "₹1,990 - ₹9,990",
+        priceRange: "₹2,490 - ₹9,990",
         hasOfferCatalog: {
           "@type": "OfferCatalog",
           name: "Uttarakhand Will Drafting & Registration Services",
           itemListElement: [
             {
               "@type": "Offer",
-              price: "1990",
+              price: "2490",
               priceCurrency: "INR",
               itemOffered: {
                 "@type": "Service",
@@ -263,31 +263,31 @@ export default function UttarakhandLocationPage() {
             "@type": "HowToStep",
             position: 1,
             name: "Compile Uttarakhand Asset Inventory and Successors",
-            text: "List your Uttarakhand real estate including MDDA home plots, Nagar Nigam flats, rural land holdings, bank accounts, and defense pension portfolios. Designate heirs and an executor.",
+            text: "List your Uttarakhand real estate including MDDA housing plots, Nagar Nigam flats, rural land holdings, bank accounts, and defense pension portfolios. Designate beneficiaries and an executor.",
           },
           {
             "@type": "HowToStep",
             position: 2,
             name: "Draft Section 154 Compliant Legal Clauses",
-            text: "Draft your Will using checked legal clauses for clear asset split, Section 154 UPZA&LR land ceiling compliance, guardian appointments for minors, and revocation of prior wills.",
+            text: "Draft your Will using checked legal clauses for clear asset distribution, Section 154 UPZA&LR land ceiling compliance, guardian appointments for minors, and revocation of prior wills.",
           },
           {
             "@type": "HowToStep",
             position: 3,
             name: "Execute Before Two Independent Witnesses",
-            text: "Print the paper on standard A4 plain paper and sign each page in the presence of two adult witnesses who hold no beneficial interest under the Will.",
+            text: "Print the document on standard A4 plain paper and sign each page in the presence of two adult witnesses who hold no beneficial interest under the Will.",
           },
           {
             "@type": "HowToStep",
             position: 4,
             name: "Book Uttarakhand e-Prerna Portal Slot",
-            text: "Schedule your signing appointment on the e-Prerna portal (signing.uk.gov.in) for your relevant Uttarakhand SRO and remit the nominal ₹100 signing fee online.",
+            text: "Schedule your registration appointment on the e-Prerna portal (registration.uk.gov.in) for your relevant Uttarakhand SRO and remit the nominal ₹100 registration fee online.",
           },
           {
             "@type": "HowToStep",
             position: 5,
             name: "Complete Biometrics at Uttarakhand SRO",
-            text: "Visit the SRO office with both witnesses for identity check, digital photography, and biometric thumbprinting to complete Book III government signing.",
+            text: "Visit the SRO office with both witnesses for identity check, digital photography, and biometric thumbprinting to complete Book III government registration.",
           },
         ],
       },

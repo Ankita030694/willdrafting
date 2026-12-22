@@ -359,7 +359,7 @@ const COMPARISON_ROWS = [
   {
     feature: "Court Probate Requirement",
     germanyLaw: "Nachlassgericht probate needed for German bank accounts and real estate",
-    indianLaw: "Probate mandatory only in Mumbai, Kolkata, Chennai (Section 57/213)",
+    indianLaw: "Probate is optional across India since December 2025",
     ringFenced: "Parallel settlement in Germany and India without reciprocal roadblocks",
   },
 ];

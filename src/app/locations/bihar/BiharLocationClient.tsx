@@ -126,7 +126,7 @@ const BIHAR_SRO_HUBS = [
 const INITIAL_CHECKLIST = [
   {
     id: "item-1",
-    label: "Two Printed Copies of the Will Paper",
+    label: "Two Printed Copies of the Will Document",
     detail: "Print on plain A4 sheets. Under Bihar rules, stamp paper is not needed.",
     checked: true,
   },
@@ -144,7 +144,7 @@ const INITIAL_CHECKLIST = [
   },
   {
     id: "item-4",
-    label: "Doctor Sound Mind Note (MBBS / MD)",
+    label: "Doctor Mental Fitness Certificate (MBBS / MD)",
     detail: "Recommended for elders aged 60+. Confirms sound mind and clear thinking.",
     checked: false,
   },
@@ -163,7 +163,7 @@ const INITIAL_CHECKLIST = [
   {
     id: "item-7",
     label: "Parivarik Bantwara / Batwaranama / Vanshavali Details",
-    detail: "Family lineage tree or recorded split deed that clarifies your separate share.",
+    detail: "Family lineage tree or recorded partition deed that clarifies your separate share.",
     checked: false,
   },
 ];
@@ -256,11 +256,11 @@ export default function BiharLocationClient({ faqs }: Props) {
 
               {/* Strictly 1 H1 Tag: Length 54 characters */}
               <h1 className="text-3xl sm:text-4xl md:text-5xl font-extrabold tracking-tight leading-tight text-white drop-shadow-xs">
-                Will Drafting Services in Bihar: Land Estate Guide
+                Will Drafting Services in Bihar: Land Succession Guide
               </h1>
 
               <p className="text-base sm:text-lg text-slate-200 leading-relaxed font-normal max-w-2xl">
-                Draft a legally valid Will for your flats, shops, and family farmland in Bihar. Get lawyer drafting, Bihar e-Nibandhan portal appointment booking, and full Bihar Bhumi Dakhil Kharij protection.
+                Draft a legally valid Will for your flats, shops, and ancestral farmland in Bihar. Get lawyer drafting, Bihar e-Nibandhan portal appointment booking, and full Bihar Bhumi Dakhil Kharij protection.
               </p>
 
               <div className="pt-2 flex flex-col sm:flex-row items-stretch sm:items-center gap-4">
@@ -316,7 +316,7 @@ export default function BiharLocationClient({ faqs }: Props) {
               <div className="mt-3 flex items-center justify-between px-2 text-xs text-slate-300">
                 <span className="flex items-center gap-1.5 font-medium text-slate-300">
                   <Sparkles className="w-3.5 h-3.5 text-[#C65378]" />
-                  Bihar Urban &amp; Land Estate Blueprint
+                  Bihar Urban &amp; Land Succession Blueprint
                 </span>
                 <button
                   onClick={() => setShowHighResModal(true)}
@@ -433,10 +433,10 @@ export default function BiharLocationClient({ faqs }: Props) {
                   Checked Legal Service
                 </span>
                 <div className="font-extrabold text-sm text-white leading-snug">
-                  Protect Your Bihar Family Land &amp; Asset
+                  Protect Your Bihar Ancestral Land &amp; Property
                 </div>
                 <p className="text-xs text-slate-300 leading-relaxed">
-                  Draft a clear Will online in 15 minutes. Avoid painful court fights and delayed Dakhil Kharij.
+                  Draft a clear Will online in 15 minutes. Avoid painful court disputes and delayed Dakhil Kharij.
                 </p>
                 <a
                   href="/start"
@@ -460,26 +460,26 @@ export default function BiharLocationClient({ faqs }: Props) {
                   <span>BIHAR ESTATE SUCCESSION BRIEF</span>
                 </div>
                 <h2 className="text-xl md:text-2xl font-extrabold text-slate-900 tracking-tight leading-snug mb-6">
-                  Key Highlights: Will Making &amp; Filing in Bihar
+                  Key Highlights: Will Making &amp; Registration in Bihar
                 </h2>
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                   <div className="p-4 rounded-2xl bg-slate-50/70 border border-slate-100 space-y-1.5">
                     <div className="flex items-center gap-2 font-bold text-sm text-slate-900">
                       <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0" />
-                      <span>A Choice Filing</span>
+                      <span>Optional Registration</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Will filing is a choice under Section 18(e) of the Filing Act, 1908. A plain paper Will signed before two witnesses is valid. Registering your Will in Book III gives permanent proof against family fights.
+                      Will registration is optional under Section 18(e) of the Registration Act, 1908. A plain paper Will signed before two witnesses is valid. Registering your Will in Book III gives permanent proof against family disputes.
                     </p>
                   </div>
 
                   <div className="p-4 rounded-2xl bg-slate-50/70 border border-slate-100 space-y-1.5">
                     <div className="flex items-center gap-2 font-bold text-sm text-slate-900">
                       <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0" />
-                      <span>Probate Non-Needed</span>
+                      <span>Probate Non-Compulsory</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Bihar is not a presidency town. Under Section 213 of the Indian Succession Act, court probate is a choice in Bihar. You can transfer asset directly with a filed Will.
+                      Court probate is optional in Bihar. You can transfer property directly with a registered Will.
                     </p>
                   </div>
 
@@ -489,7 +489,7 @@ export default function BiharLocationClient({ faqs }: Props) {
                       <span>Zero Bihar Stamp Duty</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Wills are 100% exempt from stamp duty across Bihar. You pay only a small ₹100 filing fee plus scanning charges at your SRO office.
+                      Wills are 100% exempt from stamp duty across Bihar. You pay only a small ₹100 registration fee plus scanning charges at your SRO office.
                     </p>
                   </div>
 
@@ -499,7 +499,7 @@ export default function BiharLocationClient({ faqs }: Props) {
                       <span>Bihar Bhumi Dakhil Kharij</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      A filed Will helps you get fast land name change on the Bihar Bhumi portal. Circle Officers use filed Wills to update Jamabandi records without civil court cases.
+                      A registered Will helps you get fast land mutation on the Bihar Bhumi portal. Circle Officers use registered Wills to update Jamabandi records without civil court cases.
                     </p>
                   </div>
                 </div>
@@ -514,10 +514,10 @@ export default function BiharLocationClient({ faqs }: Props) {
                   <span>INDIAN SUCCESSION ACT &amp; BIHAR LAWS</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  1. Will Drafting &amp; Land Estate in Bihar
+                  1. Will Drafting &amp; Land Succession in Bihar
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Making a Will in Bihar protects both city homes and family farm plots. Will estate follows the Indian Succession Act, 1925 and the Bihar Land Name Change Act, 2011. Here are three key legal rules you must know:
+                  Making a Will in Bihar protects both city homes and ancestral farm plots. Testamentary succession follows the Indian Succession Act, 1925 and the Bihar Land Mutation Act, 2011. Here are three key legal rules you must know:
                 </p>
               </div>
 
@@ -527,10 +527,10 @@ export default function BiharLocationClient({ faqs }: Props) {
                     <FileText className="w-5 h-5" />
                   </div>
                   <h3 className="font-extrabold text-base text-slate-900">
-                    Section 59: Will Capacity
+                    Section 59: Testamentary Capacity
                   </h3>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    Any adult of sound mind can make a Will in Bihar. This includes senior citizens with family land or city flats. A doctor fitness paper proves clear mental health and stops false claims.
+                    Any adult of sound mind can make a Will in Bihar. This includes senior citizens with ancestral land or city flats. A doctor fitness certificate proves clear mental health and stops false claims.
                   </p>
                 </div>
 
@@ -542,7 +542,7 @@ export default function BiharLocationClient({ faqs }: Props) {
                     Section 63: Two Witnesses Rule
                   </h3>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    You must sign your Will before two adult witnesses. The witnesses must watch you sign. Witnesses must not receive any land, money, or asset in the Will.
+                    You must sign your Will before two adult witnesses. The witnesses must watch you sign. Witnesses must not receive any land, money, or property in the Will.
                   </p>
                 </div>
 
@@ -551,7 +551,7 @@ export default function BiharLocationClient({ faqs }: Props) {
                     <Building className="w-5 h-5" />
                   </div>
                   <h3 className="font-extrabold text-base text-slate-900">
-                    Bihar Bhumi Name Change Alignment
+                    Bihar Bhumi Mutation Alignment
                   </h3>
                   <p className="text-xs text-slate-600 leading-relaxed">
                     A good Bihar Will clearly lists your Thana number, Khata, Khesra (Plot), and Jamabandi details. This helps the Circle Officer approve online Dakhil Kharij quickly.
@@ -568,10 +568,10 @@ export default function BiharLocationClient({ faqs }: Props) {
                   <span>REGISTRATION ACT 1908 ANALYSIS</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  2. Is Will Filing Needed in Bihar?
+                  2. Is Will Registration Mandatory in Bihar?
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Section 18(e) of the Filing Act, 1908 makes Will filing a choice in Bihar. A Will on plain paper with two witness signatures is legally valid. However, an plain Will often faces objections during land name change before the Circle Officer. Registering your Will gives permanent safety.
+                  Section 18(e) of the Registration Act, 1908 makes Will registration optional in Bihar. A Will on plain paper with two witness signatures is legally valid. However, an unregistered Will often faces objections during land mutation before the Circle Officer. Registering your Will gives permanent safety.
                 </p>
               </div>
 
@@ -580,9 +580,9 @@ export default function BiharLocationClient({ faqs }: Props) {
                 <table className="w-full text-left text-xs sm:text-sm">
                   <thead className="bg-slate-50 border-b border-slate-200 text-slate-700">
                     <tr>
-                      <th className="p-4 font-extrabold">Estate Parameter</th>
-                      <th className="p-4 font-extrabold text-slate-500">Plain Will</th>
-                      <th className="p-4 font-extrabold text-[#C65378]">Filed Will (Book III)</th>
+                      <th className="p-4 font-extrabold">Succession Parameter</th>
+                      <th className="p-4 font-extrabold text-slate-500">Unregistered Will</th>
+                      <th className="p-4 font-extrabold text-[#C65378]">Registered Will (Book III)</th>
                     </tr>
                   </thead>
                   <tbody className="divide-y divide-slate-100 text-slate-600">
@@ -594,7 +594,7 @@ export default function BiharLocationClient({ faqs }: Props) {
                     <tr>
                       <td className="p-4 font-bold text-slate-900">Bihar Bhumi Dakhil Kharij</td>
                       <td className="p-4">Frequent objections by Circle Officers and co-heirs</td>
-                      <td className="p-4 font-bold text-emerald-700">Direct name change under Bihar Land Name Change Act</td>
+                      <td className="p-4 font-bold text-emerald-700">Direct mutation under Bihar Land Mutation Act</td>
                     </tr>
                     <tr>
                       <td className="p-4 font-bold text-slate-900">Tampering &amp; Loss Risk</td>
@@ -602,9 +602,9 @@ export default function BiharLocationClient({ faqs }: Props) {
                       <td className="p-4 font-bold text-emerald-700">Safe in government Book III custody</td>
                     </tr>
                     <tr>
-                      <td className="p-4 font-bold text-slate-900">Patna City City Board</td>
-                      <td className="p-4">Requires court estate papers</td>
-                      <td className="p-4 font-bold text-emerald-700">Quick name change on asset tax records</td>
+                      <td className="p-4 font-bold text-slate-900">Patna Municipal Corporation</td>
+                      <td className="p-4">Requires court succession certificates</td>
+                      <td className="p-4 font-bold text-emerald-700">Quick name change on property tax records</td>
                     </tr>
                     <tr>
                       <td className="p-4 font-bold text-slate-900">Official Govt Fee</td>
@@ -624,10 +624,10 @@ export default function BiharLocationClient({ faqs }: Props) {
                   <span>PATNA HIGH COURT JURISPRUDENCE</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  3. Bihar Probate Law: A Choice Under Patna High Court
+                  3. Bihar Probate Law: Optional Under Patna High Court
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Probate means getting a court order to confirm a Will. Many asset owners in Bihar think probate is required before land transfer. This is not true. Here is how probate works in Bihar:
+                  Probate means getting a court order to confirm a Will. Many property owners in Bihar think probate is required before land transfer. This is not true. Here is how probate works in Bihar:
                 </p>
               </div>
 
@@ -635,17 +635,17 @@ export default function BiharLocationClient({ faqs }: Props) {
                 <div className="p-6 rounded-3xl bg-white border border-slate-200/90 shadow-xs space-y-3">
                   <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-emerald-50 text-emerald-700 border border-emerald-100">
                     <CheckCircle2 className="w-3.5 h-3.5" />
-                    Section 213 ISA: Non-Presidency Exemption
+                    Probate Now Optional
                   </span>
                   <h3 className="font-bold text-base text-slate-900">
-                    Why Court Probate is A Choice in Bihar
+                    Why Court Probate is Optional in Bihar
                   </h3>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                    Section 213 of the Indian Succession Act requires probate only in Mumbai, Kolkata, and Chennai. Bihar is outside these areas. The Patna High Court has confirmed that probate is a choice in Bihar. You can transfer asset directly with a filed Will.
+                    Probate is no longer mandatory anywhere in India. The Repealing and Amending Act, 2025 removed Section 213, the old rule for Mumbai, Kolkata, and Chennai. The Patna High Court has confirmed that probate is optional in Bihar. You can transfer property directly with a registered Will.
                   </p>
                   <div className="pt-2 text-xs text-slate-500 flex items-center gap-1.5">
                     <Check className="w-3.5 h-3.5 text-emerald-600" />
-                    <span>Direct name change possible without High Court probate</span>
+                    <span>Direct mutation possible without High Court probate</span>
                   </div>
                 </div>
 
@@ -658,11 +658,11 @@ export default function BiharLocationClient({ faqs }: Props) {
                     When is Probate Filed in Bihar Civil Courts?
                   </h3>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                    An executor files for probate only if family members file a court case or fight the Will. A court probate order settles all claims for good.
+                    An executor files for probate only if family members file a court case or challenge the Will. A court probate order settles all claims for good.
                   </p>
                   <div className="pt-2 text-xs text-slate-500 flex items-center gap-1.5">
                     <AlertTriangle className="w-3.5 h-3.5 text-[#C65378]" />
-                    <span>Court order stops all third-party asset fights</span>
+                    <span>Court order stops all third-party property disputes</span>
                   </div>
                 </div>
               </div>
@@ -676,10 +676,10 @@ export default function BiharLocationClient({ faqs }: Props) {
                   <span>SRO JURISDICTION DIRECTORY</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  4. Bihar SRO Offices: SRO Area Directory
+                  4. Bihar SRO Offices: SRO Jurisdiction Directory
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Bihar runs SRO Offices under the Filing Office. Under Section 32 of the Filing Act, you can register your Will where you live or where your asset is located.
+                  Bihar runs SRO Offices under the Registration Department. Under Section 32 of the Registration Act, you can register your Will where you live or where your property is located.
                 </p>
               </div>
 
@@ -723,7 +723,7 @@ export default function BiharLocationClient({ faqs }: Props) {
                   <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pb-3 border-b border-slate-200">
                     <div>
                       <span className="text-[11px] font-bold uppercase tracking-wider text-[#C65378]">
-                        Selected Filing Office
+                        Selected Registration Authority
                       </span>
                       <h3 className="font-extrabold text-base text-slate-900">
                         {activeHubData.sro}
@@ -782,7 +782,7 @@ export default function BiharLocationClient({ faqs }: Props) {
                   5. Regional Cities: City-Wise Will Drafting in Bihar
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Estate assets in Bihar include city flats along Bailey Road in Patna, family homes in Gaya, textile shops in Muzaffarpur, silk units in Bhagalpur, family Mithila havelis in Darbhanga, and fertile farms across Seemanchal and Shahabad. Our estate lawyers provide expert legal drafting and SRO accompaniment across all key regional hubs:
+                  Estate assets in Bihar include city flats along Bailey Road in Patna, family homes in Gaya, textile shops in Muzaffarpur, silk units in Bhagalpur, ancestral Mithila havelis in Darbhanga, and fertile farms across Seemanchal and Shahabad. Our estate lawyers provide expert legal drafting and SRO accompaniment across all key regional hubs:
                 </p>
               </div>
 
@@ -814,7 +814,7 @@ export default function BiharLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Specialized <strong>Will drafting services in Patna</strong> and Danapur for city apartments, PRDA home plots, shop shops, and bank lockers. We handle Patna City City Board (PMC) asset tax name change, parking allocations, and demat account transfers to keep family peace.
+                      Specialized <strong>Will drafting services in Patna</strong> and Danapur for city apartments, PRDA housing plots, commercial shops, and bank lockers. We handle Patna Municipal Corporation (PMC) property tax mutation, parking allocations, and demat account transfers to keep family peace.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -829,7 +829,7 @@ export default function BiharLocationClient({ faqs }: Props) {
                   </div>
 
                   <div className="pt-4 mt-4 border-t border-slate-100 flex items-center justify-between">
-                    <span className="text-xs font-bold text-slate-500">PMC Flats &amp; Shop Assets</span>
+                    <span className="text-xs font-bold text-slate-500">PMC Flats &amp; Commercial Assets</span>
                     <Link
                       href="/start"
                       onClick={handleStartDraft}
@@ -869,7 +869,7 @@ export default function BiharLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Custom <strong>Will drafting services in Gaya</strong> and Bodh Gaya for family homes, hotels, and family farmland. We add clear protections for surviving spouses, divide shares cleanly between children, and make sure fast name change on the Bihar Bhumi portal.
+                      Custom <strong>Will drafting services in Gaya</strong> and Bodh Gaya for family homes, hotels, and ancestral farmland. We add clear protections for surviving spouses, divide shares cleanly between children, and ensure fast mutation on the Bihar Bhumi portal.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -878,7 +878,7 @@ export default function BiharLocationClient({ faqs }: Props) {
                         <span>SRO Hub: Collectorate Parisar, Civil Lines</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Family estate planning, asset mapping, and fast Book III filing at Gaya Sadar SRO.
+                        Family estate planning, asset mapping, and fast Book III registration at Gaya Sadar SRO.
                       </p>
                     </div>
                   </div>
@@ -903,7 +903,7 @@ export default function BiharLocationClient({ faqs }: Props) {
                     <div className="flex items-center justify-between gap-2">
                       <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-rose-50 text-[#C65378] border border-rose-100">
                         <MapPin className="w-3.5 h-3.5" />
-                        North Bihar Shop Capital
+                        North Bihar Commercial Capital
                       </span>
                       <span className="text-[11px] font-semibold text-slate-500 bg-slate-100 px-2.5 py-1 rounded-lg">
                         SRO Muzaffarpur Sadar
@@ -924,7 +924,7 @@ export default function BiharLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Complete <strong>Will drafting services in Muzaffarpur</strong> for Sutapatti textile wholesale shops, city houses under Nagar Nigam, and lychee orchards. We help business families pass assets to the next generation without messy split suits.
+                      Complete <strong>Will drafting services in Muzaffarpur</strong> for Sutapatti textile wholesale shops, city houses under Nagar Nigam, and lychee orchards. We help business families pass assets to the next generation without messy partition suits.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -933,7 +933,7 @@ export default function BiharLocationClient({ faqs }: Props) {
                         <span>SRO Hub: Company Bagh Road, Muzaffarpur</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Business estate planning, lychee land check, and e-Nibandhan filing.
+                        Business estate planning, lychee land check, and e-Nibandhan registration.
                       </p>
                     </div>
                   </div>
@@ -979,7 +979,7 @@ export default function BiharLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Reliable <strong>Will drafting services in Bhagalpur</strong> for Nathnagar silk weaving units, riverside homes, and fertile farms in Sabour. We help you draft clear bequests that avoid fights among legal heirs in Khatiyan land.
+                      Reliable <strong>Will drafting services in Bhagalpur</strong> for Nathnagar silk weaving units, riverside homes, and fertile farms in Sabour. We help you draft clear bequests that avoid disputes among legal heirs in Khatiyan land.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1034,7 +1034,7 @@ export default function BiharLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Custom <strong>Will drafting services in Darbhanga</strong> for Mithila family havelis, townhouses, medical clinics, and makhana pond farms. We record your family lineage tree (Vanshavali) and stop informal split fights.
+                      Custom <strong>Will drafting services in Darbhanga</strong> for Mithila ancestral havelis, townhouses, medical clinics, and makhana pond farms. We record your family lineage tree (Vanshavali) and stop informal partition disputes.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1049,7 +1049,7 @@ export default function BiharLocationClient({ faqs }: Props) {
                   </div>
 
                   <div className="pt-4 mt-4 border-t border-slate-100 flex items-center justify-between">
-                    <span className="text-xs font-bold text-slate-500">Family Haveli &amp; Farmland</span>
+                    <span className="text-xs font-bold text-slate-500">Ancestral Haveli &amp; Farmland</span>
                     <Link
                       href="/start"
                       onClick={handleStartDraft}
@@ -1089,7 +1089,7 @@ export default function BiharLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Specialized <strong>Will drafting services in Purnia</strong> for Gulabbagh grain trading firms, Line Bazar shop clinics, and maize farmlands across Seemanchal. We make Bihar Bhumi land name change fast and hassle-free.
+                      Specialized <strong>Will drafting services in Purnia</strong> for Gulabbagh grain trading firms, Line Bazar commercial clinics, and maize farmlands across Seemanchal. We make Bihar Bhumi land mutation fast and hassle-free.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1123,7 +1123,7 @@ export default function BiharLocationClient({ faqs }: Props) {
                     <div className="flex items-center justify-between gap-2">
                       <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-rose-50 text-[#C65378] border border-rose-100">
                         <MapPin className="w-3.5 h-3.5" />
-                        Plant Capital of Bihar
+                        Industrial Capital of Bihar
                       </span>
                       <span className="text-[11px] font-semibold text-slate-500 bg-slate-100 px-2.5 py-1 rounded-lg">
                         SRO Begusarai Sadar
@@ -1144,7 +1144,7 @@ export default function BiharLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Focused <strong>Will drafting services in Begusarai</strong> and Barauni for plant units, home plots, BIADA plant lease land, and farmland. We set clear rules for company shares, factory equipment, and homes.
+                      Focused <strong>Will drafting services in Begusarai</strong> and Barauni for industrial units, housing plots, BIADA industrial lease land, and farmland. We set clear rules for company shares, factory equipment, and homes.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1153,13 +1153,13 @@ export default function BiharLocationClient({ faqs }: Props) {
                         <span>SRO Hub: Near Pokhariya Overbridge</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        BIADA lease transfer clauses, plant equity planning, and SRO signing.
+                        BIADA lease transfer clauses, industrial equity planning, and SRO signing.
                       </p>
                     </div>
                   </div>
 
                   <div className="pt-4 mt-4 border-t border-slate-100 flex items-center justify-between">
-                    <span className="text-xs font-bold text-slate-500">Plant Units &amp; Real Estate</span>
+                    <span className="text-xs font-bold text-slate-500">Industrial Units &amp; Real Estate</span>
                     <Link
                       href="/start"
                       onClick={handleStartDraft}
@@ -1199,7 +1199,7 @@ export default function BiharLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Solid <strong>Will drafting services in Ara</strong> and Bhojpur for canal-irrigated farmland, family havelis, and market plots. We record clear family split terms, protect daughters&apos; rights, and help you get fast Circle Office name change.
+                      Solid <strong>Will drafting services in Ara</strong> and Bhojpur for canal-irrigated farmland, family havelis, and market plots. We record clear family partition terms, protect daughters&apos; rights, and help you get fast Circle Office mutation.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1208,7 +1208,7 @@ export default function BiharLocationClient({ faqs }: Props) {
                         <span>SRO Hub: Collectorate Compound, Bhojpur</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Canal farm record checks, family deal terms, and e-Nibandhan filing.
+                        Canal farm record checks, family settlement terms, and e-Nibandhan registration.
                       </p>
                     </div>
                   </div>
@@ -1240,7 +1240,7 @@ export default function BiharLocationClient({ faqs }: Props) {
                   6. Step-by-Step SOP: Drafting to e-Nibandhan in Bihar
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Making a valid Will in Bihar follows 5 simple steps. Each step protects your assets under the Indian Succession Act and Bihar Land Name Change Act:
+                  Making a valid Will in Bihar follows 5 simple steps. Each step protects your assets under the Indian Succession Act and Bihar Land Mutation Act:
                 </p>
               </div>
 
@@ -1255,7 +1255,7 @@ export default function BiharLocationClient({ faqs }: Props) {
                       Asset Mapping &amp; Khatiyan / Jamabandi Check
                     </h3>
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Make a list of all your assets. For farmland, write down the Revenue Thana, Khata, Khesra, and Jamabandi numbers. For city flats, list the sale deed, city holding, and bank accounts.
+                      Make a list of all your assets. For farmland, write down the Revenue Thana, Khata, Khesra, and Jamabandi numbers. For city flats, list the sale deed, municipal holding, and bank accounts.
                     </p>
                   </div>
                 </div>
@@ -1282,10 +1282,10 @@ export default function BiharLocationClient({ faqs }: Props) {
                   </div>
                   <div className="space-y-1.5 flex-1">
                     <h3 className="font-extrabold text-base text-slate-900">
-                      Physical Witness Signing Before Two Independent Witnesses
+                      Physical Attestation Before Two Independent Witnesses
                     </h3>
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Print your Will on plain A4 sheets. Sign each page in front of two adult witnesses. Witnesses sign right after you. Attach a doctor paper for seniors.
+                      Print your Will on plain A4 sheets. Sign each page in front of two adult witnesses. Witnesses sign right after you. Attach a doctor certificate for seniors.
                     </p>
                   </div>
                 </div>
@@ -1312,7 +1312,7 @@ export default function BiharLocationClient({ faqs }: Props) {
                   </div>
                   <div className="space-y-1.5 flex-1">
                     <h3 className="font-extrabold text-base text-slate-900">
-                      SRO Attendance &amp; Book III Permanent Filing
+                      SRO Attendance &amp; Book III Permanent Registration
                     </h3>
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
                       Visit the SRO office with your two witnesses. Our lawyer helps you finish ID checks, photo capture, and thumbprints for Book III custody.
@@ -1330,10 +1330,10 @@ export default function BiharLocationClient({ faqs }: Props) {
                   <span>DOORSTEP REGISTRATION IN BIHAR</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  7. Section 31 Doorstep SRO Filing in Bihar
+                  7. Section 31 Doorstep SRO Registration in Bihar
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Under Section 31 of the Filing Act, 1908, elderly or unwell citizens can register a Will from home or hospital in Bihar.
+                  Under Section 31 of the Registration Act, 1908, elderly or unwell citizens can register a Will from home or hospital in Bihar.
                 </p>
               </div>
 
@@ -1344,16 +1344,16 @@ export default function BiharLocationClient({ faqs }: Props) {
                       Eligibility &amp; Medical Prerequisites
                     </span>
                     <h3 className="font-extrabold text-base text-slate-900">
-                      Doctor&apos;s Fitness &amp; Inability Paper
+                      Doctor&apos;s Fitness &amp; Inability Certificate
                     </h3>
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      An MBBS doctor issues a paper stating the person cannot travel but has a sound mind. This protects the Will against false claims.
+                      An MBBS doctor issues a certificate stating the person cannot travel but has a sound mind. This protects the Will against false claims.
                     </p>
                   </div>
 
                   <div className="space-y-3">
                     <span className="text-xs font-bold uppercase tracking-wider text-[#C65378]">
-                      Official Commission Step
+                      Official Commission Process
                     </span>
                     <h3 className="font-extrabold text-base text-slate-900">
                       SRO Residence Visit
@@ -1370,7 +1370,7 @@ export default function BiharLocationClient({ faqs }: Props) {
                     <span className="font-bold text-slate-900 block mb-0.5">
                       AMA Legal Solutions Doorstep Coordination
                     </span>
-                    Our legal team drafts the commission petition, liaises with the District Registrar, files the medical dossier, and coordinates the official SRO visit to make sure complete comfort for your elderly family members.
+                    Our legal team drafts the commission petition, liaises with the District Registrar, files the medical dossier, and coordinates the official SRO visit to ensure complete comfort for your elderly family members.
                   </div>
                 </div>
               </div>
@@ -1384,7 +1384,7 @@ export default function BiharLocationClient({ faqs }: Props) {
                   <span>INTERACTIVE DOCUMENT AUDIT</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  8. Paper Checklist for Bihar SRO Offices
+                  8. Document Checklist for Bihar SRO Offices
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
                   Before going to the SRO office, make sure you have all required papers. Use this simple checklist to get ready:
@@ -1394,7 +1394,7 @@ export default function BiharLocationClient({ faqs }: Props) {
               <div className="bg-white rounded-3xl border border-slate-200/90 p-5 sm:p-7 shadow-xs space-y-5">
                 <div className="flex items-center justify-between pb-3 border-b border-slate-100">
                   <span className="font-extrabold text-sm text-slate-900">
-                    Will Dossier Checklist
+                    Testamentary Dossier Checklist
                   </span>
                   <span className="text-xs font-bold text-[#C65378] bg-rose-50 px-3 py-1 rounded-full border border-rose-100">
                     {checkedCount} of {checklist.length} Completed
@@ -1449,10 +1449,10 @@ export default function BiharLocationClient({ faqs }: Props) {
                   <span>ASSET CLASSIFICATIONS IN BIHAR</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  9. Bihar Asset Types: Land, Houses &amp; BIADA Plots
+                  9. Bihar Property Types: Land, Houses &amp; BIADA Plots
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  A strong Will in Bihar lists every asset type according to its land record and revenue rules:
+                  A strong Will in Bihar lists every property type according to its land record and revenue rules:
                 </p>
               </div>
 
@@ -1460,17 +1460,17 @@ export default function BiharLocationClient({ faqs }: Props) {
                 <div className="p-5 rounded-3xl bg-white border border-slate-200/90 shadow-xs space-y-2.5">
                   <div className="flex items-center gap-2 font-extrabold text-sm text-slate-900">
                     <Home className="w-4 h-4 text-[#C65378]" />
-                    <span>Urban Apartments &amp; City Houses</span>
+                    <span>Urban Apartments &amp; Municipal Houses</span>
                   </div>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    Flats and houses in Patna, Gaya, Muzaffarpur, and Bhagalpur. We list sale deeds, tax numbers, and parking slots so your heirs get easy name change.
+                    Flats and houses in Patna, Gaya, Muzaffarpur, and Bhagalpur. We list sale deeds, tax numbers, and parking slots so your heirs get easy mutation.
                   </p>
                 </div>
 
                 <div className="p-5 rounded-3xl bg-white border border-slate-200/90 shadow-xs space-y-2.5">
                   <div className="flex items-center gap-2 font-extrabold text-sm text-slate-900">
                     <Wheat className="w-4 h-4 text-[#C65378]" />
-                    <span>Family Khatiyani &amp; Raiyati Farmland</span>
+                    <span>Ancestral Khatiyani &amp; Raiyati Farmland</span>
                   </div>
                   <p className="text-xs text-slate-600 leading-relaxed">
                     Farm land recorded under Khatiyan surveys. A Will transfers your partitioned share with Khata, Khesra, and Jamabandi details for quick Dakhil Kharij.
@@ -1480,7 +1480,7 @@ export default function BiharLocationClient({ faqs }: Props) {
                 <div className="p-5 rounded-3xl bg-white border border-slate-200/90 shadow-xs space-y-2.5">
                   <div className="flex items-center gap-2 font-extrabold text-sm text-slate-900">
                     <Factory className="w-4 h-4 text-[#C65378]" />
-                    <span>BIADA Plant Plots &amp; Shop Shops</span>
+                    <span>BIADA Industrial Plots &amp; Commercial Shops</span>
                   </div>
                   <p className="text-xs text-slate-600 leading-relaxed">
                     Retail shops in wholesale markets and factory lease land from BIADA. We add clauses that follow lease terms and company rules.
@@ -1507,10 +1507,10 @@ export default function BiharLocationClient({ faqs }: Props) {
                   <span>STATUTORY FEE BREAKDOWN</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  10. Official Bihar e-Nibandhan Filing Fees
+                  10. Official Bihar e-Nibandhan Registration Fees
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Unlike sale deeds or gift deeds, Will Wills enjoy complete stamp duty exemption in Bihar:
+                  Unlike sale deeds or gift deeds, testamentary Wills enjoy complete stamp duty exemption in Bihar:
                 </p>
               </div>
 
@@ -1520,7 +1520,7 @@ export default function BiharLocationClient({ faqs }: Props) {
                     <tr>
                       <th className="p-4 font-extrabold">Fee Component</th>
                       <th className="p-4 font-extrabold">Applicable Legal Rate</th>
-                      <th className="p-4 font-extrabold text-[#C65378]">Bihar Practical Form</th>
+                      <th className="p-4 font-extrabold text-[#C65378]">Bihar Practical Application</th>
                     </tr>
                   </thead>
                   <tbody className="divide-y divide-slate-100 text-slate-600">
@@ -1530,9 +1530,9 @@ export default function BiharLocationClient({ faqs }: Props) {
                       <td className="p-4">Wills can be signed on plain white A4 paper</td>
                     </tr>
                     <tr>
-                      <td className="p-4 font-bold text-slate-900">SRO Filing Fee</td>
+                      <td className="p-4 font-bold text-slate-900">SRO Registration Fee</td>
                       <td className="p-4">Nominal Flat Fee (Approx ₹100)</td>
-                      <td className="p-4">Standard Book III filing charge under Bihar rules</td>
+                      <td className="p-4">Standard Book III registration charge under Bihar rules</td>
                     </tr>
                     <tr>
                       <td className="p-4 font-bold text-slate-900">Computer Scanning Charges</td>
@@ -1540,7 +1540,7 @@ export default function BiharLocationClient({ faqs }: Props) {
                       <td className="p-4">Digital scanning and permanent Book III electronic custody</td>
                     </tr>
                     <tr>
-                      <td className="p-4 font-bold text-slate-900">Asset Price Check Charges</td>
+                      <td className="p-4 font-bold text-slate-900">Property Valuation Charges</td>
                       <td className="p-4">Nil (0%)</td>
                       <td className="p-4">No percentage fee based on circle rates or market value</td>
                     </tr>
@@ -1560,7 +1560,7 @@ export default function BiharLocationClient({ faqs }: Props) {
                   11. Transparent Will Packages &amp; Fees in Bihar
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Choose the legal help package tailored to your family&apos;s estate planning and asset portfolio in Bihar:
+                  Choose the legal help package tailored to your family&apos;s estate planning and property portfolio in Bihar:
                 </p>
               </div>
 
@@ -1575,10 +1575,10 @@ export default function BiharLocationClient({ faqs }: Props) {
                       Online Will Drafting
                     </h3>
                     <div className="text-3xl font-black text-slate-900">
-                      ₹1,990
+                      ₹2,490
                     </div>
                     <p className="text-xs text-slate-600">
-                      Ideal for single homeowners with urban flats, bank savings, and demat investments.
+                      Ideal for individual homeowners with urban flats, bank savings, and demat investments.
                     </p>
                     <ul className="space-y-2.5 text-xs text-slate-700 pt-3 border-t border-slate-100">
                       <li className="flex items-center gap-2">
@@ -1614,13 +1614,13 @@ export default function BiharLocationClient({ faqs }: Props) {
                       Full
                     </span>
                     <h3 className="font-extrabold text-xl text-slate-900">
-                      Lawyer Talk
+                      Lawyer Consultation
                     </h3>
                     <div className="text-3xl font-black text-slate-900">
                       ₹4,990
                     </div>
                     <p className="text-xs text-slate-600">
-                      Senior estate lawyer review for family Khatiyani land, multiple heirs, and urban apartments.
+                      Senior estate lawyer review for ancestral Khatiyani land, multiple heirs, and urban apartments.
                     </p>
                     <ul className="space-y-2.5 text-xs text-slate-700 pt-3 border-t border-slate-100">
                       <li className="flex items-center gap-2">
@@ -1656,13 +1656,13 @@ export default function BiharLocationClient({ faqs }: Props) {
                       Doorstep SRO
                     </span>
                     <h3 className="font-extrabold text-xl text-slate-900">
-                      Complete SRO Filing
+                      Complete SRO Registration
                     </h3>
                     <div className="text-3xl font-black text-slate-900">
                       ₹9,990
                     </div>
                     <p className="text-xs text-slate-600">
-                      End-to-end filing coordination across any Bihar SRO office or home visit.
+                      End-to-end registration coordination across any Bihar SRO office or home visit.
                     </p>
                     <ul className="space-y-2.5 text-xs text-slate-700 pt-3 border-t border-slate-100">
                       <li className="flex items-center gap-2">
@@ -1704,7 +1704,7 @@ export default function BiharLocationClient({ faqs }: Props) {
                   12. Frequently Asked Questions: Will Drafting in Bihar
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Essential legal answers regarding Will drafting, e-Nibandhan portal filing, probate exemptions, and land estate across Bihar:
+                  Essential legal answers regarding Will drafting, e-Nibandhan portal registration, probate exemptions, and land succession across Bihar:
                 </p>
               </div>
 
@@ -1746,7 +1746,7 @@ export default function BiharLocationClient({ faqs }: Props) {
                   13. Legal Citations &amp; Bihar Legal Portals
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Our drafting protocols comply strictly with codified Indian statutes and Bihar state filing systems:
+                  Our drafting protocols comply strictly with codified Indian statutes and Bihar state registration systems:
                 </p>
               </div>
 
@@ -1756,25 +1756,25 @@ export default function BiharLocationClient({ faqs }: Props) {
                     Indian Succession Act 1925
                   </span>
                   <p className="text-xs text-slate-600">
-                    Sections 59, 61, 63, and Section 213 (Non-Presidency Town Probate Exemption in Bihar).
+                    Sections 59, 61, and 63. Section 213, the old probate rule, was removed in December 2025.
                   </p>
                 </div>
 
                 <div className="bg-white rounded-2xl border border-slate-200/80 p-5 space-y-1.5 shadow-xs">
                   <span className="font-bold text-xs text-slate-900 block">
-                    Filing Act 1908
+                    Registration Act 1908
                   </span>
                   <p className="text-xs text-slate-600">
-                    Section 18(e) (A Choice Filing) and Section 31 (Special Commission Home Visit).
+                    Section 18(e) (Optional Registration) and Section 31 (Special Commission Home Visit).
                   </p>
                 </div>
 
                 <div className="bg-white rounded-2xl border border-slate-200/80 p-5 space-y-1.5 shadow-xs">
                   <span className="font-bold text-xs text-slate-900 block">
-                    Bihar Land Name Change Act 2011
+                    Bihar Land Mutation Act 2011
                   </span>
                   <p className="text-xs text-slate-600">
-                    Sections 3, 5, and 6 (Online Dakhil Kharij name change step via Bihar Bhumi).
+                    Sections 3, 5, and 6 (Online Dakhil Kharij mutation process via Bihar Bhumi).
                   </p>
                 </div>
 
@@ -1792,10 +1792,10 @@ export default function BiharLocationClient({ faqs }: Props) {
             {/* BOTTOM CONVERSION CTA BANNER */}
             <section className="rounded-3xl bg-gradient-to-br from-[#172228] to-[#212F35] text-white p-8 sm:p-12 text-center space-y-5 shadow-xl">
               <h3 className="text-2xl sm:text-3xl md:text-4xl font-extrabold text-white">
-                Protect Your Bihar Assets &amp; Family Legacy
+                Protect Your Bihar Properties &amp; Family Legacy
               </h3>
               <p className="text-sm sm:text-base text-slate-200 max-w-2xl mx-auto leading-relaxed">
-                Do not leave your hard-earned Bihar flats, family farmlands, or family businesses to lengthy split suits and name change gridlock. Draft a legally binding Will online today or consult our senior Patna High Court lawyers.
+                Do not leave your hard-earned Bihar flats, ancestral farmlands, or family businesses to lengthy partition suits and mutation gridlock. Draft a legally binding Will online today or consult our senior Patna High Court lawyers.
               </p>
               <div className="pt-3 flex flex-col sm:flex-row items-center justify-center gap-4">
                 <a
@@ -1809,7 +1809,7 @@ export default function BiharLocationClient({ faqs }: Props) {
                   href="/contact"
                   className="w-full sm:w-auto px-6 py-3.5 rounded-full bg-white/10 text-white font-bold text-sm sm:text-base hover:bg-white/20 transition-all border border-white/20"
                 >
-                  Book Lawyer Talk
+                  Book Lawyer Consultation
                 </a>
               </div>
             </section>
@@ -1855,7 +1855,7 @@ export default function BiharLocationClient({ faqs }: Props) {
           >
             <div className="flex items-center justify-between pb-3 border-b border-slate-200">
               <span className="font-bold text-sm text-slate-900">
-                Visual Blueprint: Will Drafting &amp; Land Estate in Bihar
+                Visual Blueprint: Will Drafting &amp; Land Succession in Bihar
               </span>
               <button
                 onClick={() => setShowHighResModal(false)}
@@ -1874,7 +1874,7 @@ export default function BiharLocationClient({ faqs }: Props) {
               />
             </div>
             <div className="pt-3 flex items-center justify-between text-xs text-slate-500">
-              <span>Bihar e-Nibandhan Filed &amp; Bihar Bhumi Name Change Compliant</span>
+              <span>Bihar e-Nibandhan Registered &amp; Bihar Bhumi Mutation Compliant</span>
               <a
                 href="/start"
                 onClick={handleStartDraft}

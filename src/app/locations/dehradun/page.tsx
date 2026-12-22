@@ -77,7 +77,7 @@ export const metadata: Metadata = {
 const DEHRADUN_FAQS = [
   {
     q: "Is court probate mandatory for a Will in Dehradun?",
-    a: "No. Under Section 213 read with Section 57 of the Indian Succession Act, 1925, probate is mandatory only within the historical presidential territories of Mumbai, Kolkata, and Chennai. Dehradun is governed under the High Court of Uttarakhand at Nainital. The Supreme Court of India in Clarence Pais v. Union of India confirmed that probate is strictly optional for Hindu, Sikh, Jain, Buddhist, and Christian Wills outside presidency limits. A registered Will provides complete legal validity for direct asset transfer before MDDA, Nagar Nigam Dehradun, and revenue tehsils without expensive court litigation.",
+    a: "No. Probate is no longer mandatory anywhere in India. The Repealing and Amending Act, 2025 removed Section 213, the old rule for Mumbai, Kolkata, and Chennai. Dehradun is governed under the High Court of Uttarakhand at Nainital. The Supreme Court of India in Clarence Pais v. Union of India confirmed that probate is strictly optional for Hindu, Sikh, Jain, Buddhist, and Christian Wills. A registered Will provides complete legal validity for direct asset transfer before MDDA, Nagar Nigam Dehradun, and revenue tehsils without expensive court litigation.",
   },
   {
     q: "Is Will registration compulsory under Uttarakhand registration rules?",
@@ -181,7 +181,7 @@ export default function DehradunLocationPage() {
         "@id": `${canonicalUrl}#legalservice`,
         name: "WillDrafting Dehradun - Estate Planning, Defense Pensioners & Uttarakhand IGR Registration",
         description:
-          "Professional Will drafting, defense veteran estate advisory, MDDA asset estate, and Uttarakhand e-Prerna SRO.",
+          "Professional Will drafting, defense veteran succession advisory, MDDA property inheritance, and Uttarakhand e-Prerna SRO.",
         url: canonicalUrl,
         image: imageUrl,
         telephone: "+91-8700343611",
@@ -214,14 +214,14 @@ export default function DehradunLocationPage() {
           { "@type": "City", name: "Herbertpur" },
           { "@type": "City", name: "Selaqui" },
         ],
-        priceRange: "₹1,990 - ₹9,990",
+        priceRange: "₹2,490 - ₹9,990",
         hasOfferCatalog: {
           "@type": "OfferCatalog",
           name: "Dehradun Will Drafting, Defense Succession & Registration Services",
           itemListElement: [
             {
               "@type": "Offer",
-              price: "1990",
+              price: "2490",
               priceCurrency: "INR",
               itemOffered: {
                 "@type": "Service",
@@ -261,31 +261,31 @@ export default function DehradunLocationPage() {
             "@type": "HowToStep",
             position: 1,
             name: "List Your Properties, Pension Assets, and Beneficiaries",
-            text: "Compile your Dehradun home homes, MDDA plots, defense housing units, bank savings, and orchard holdings. Appoint your heirs and an executor.",
+            text: "Compile your Dehradun homes, MDDA plots, defense housing units, bank savings, and orchard holdings. Appoint your beneficiaries and an executor.",
           },
           {
             "@type": "HowToStep",
             position: 2,
             name: "Draft Will with Exact Legal Succession Clauses",
-            text: "Draft your Will using our legally checked platform or with an lawyer to include non-presidency probate clarity, specific bequests, and executor powers.",
+            text: "Draft your Will using our legally checked platform or with a lawyer to include probate clarity, specific bequests, and executor powers.",
           },
           {
             "@type": "HowToStep",
             position: 3,
             name: "Execute Before Two Independent Witnesses",
-            text: "Print the Will on plain A4 paper and sign each page in the presence of two independent adult witnesses who are not heirs under the paper.",
+            text: "Print the Will on plain A4 paper and sign each page in the presence of two independent adult witnesses who are not beneficiaries under the document.",
           },
           {
             "@type": "HowToStep",
             position: 4,
             name: "Book Dehradun SRO Slot on Uttarakhand e-Prerna",
-            text: "Schedule an appointment token on filing.uk.gov.in for your local Dehradun SRO and pay the nominal ₹100 filing fee online.",
+            text: "Schedule an appointment token on registration.uk.gov.in for your jurisdictional Dehradun SRO and pay the nominal ₹100 registration fee online.",
           },
           {
             "@type": "HowToStep",
             position: 5,
             name: "Complete Biometric Verification at Sub-Registrar Office",
-            text: "Visit the SRO office with your two witnesses, original Aadhaar cards, and photographs for biometric thumbprinting, digital photography, and Book III filing.",
+            text: "Visit the SRO office with your two witnesses, original Aadhaar cards, and photographs for biometric thumbprinting, digital photography, and Book III registration.",
           },
         ],
       },

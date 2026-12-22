@@ -139,19 +139,19 @@ const INITIAL_CHECKLIST = [
   {
     id: "item-3",
     label: "Two Independent Adult Witnesses with Valid Photo IDs",
-    detail: "Must carry original government ID cards and must not be heirs receiving any assets under the Will.",
+    detail: "Must carry original government ID cards and must not be beneficiaries receiving any assets under the Will.",
     checked: true,
   },
   {
     id: "item-4",
-    label: "Doctor Sound Mind Note (MBBS / MD)",
+    label: "Doctor Mental Fitness Certificate (MBBS / MD)",
     detail: "Advised for Will makers aged 60+. Issued by SNM Hospital Leh, District Hospital Kargil, or a licensed practitioner.",
     checked: false,
   },
   {
     id: "item-5",
     label: "Revenue Land Records (Jamabandi & Khasra Girdawari)",
-    detail: "Computerized revenue extracts confirming ownership of farm plots, orchards, or town holdings in Leh and Kargil.",
+    detail: "Digital revenue extracts confirming ownership of farm plots, orchards, or town holdings in Leh and Kargil.",
     checked: false,
   },
   {
@@ -162,8 +162,8 @@ const INITIAL_CHECKLIST = [
   },
   {
     id: "item-7",
-    label: "Hotel & Homestay Tourism Filing Licenses",
-    detail: "Tourism office filing copies, partnership deeds, and shop bank account details for hospitality units.",
+    label: "Hotel & Homestay Tourism Registration Licenses",
+    detail: "Tourism office registration copies, partnership deeds, and commercial bank account details for hospitality units.",
     checked: false,
   },
 ];
@@ -256,11 +256,11 @@ export default function LadakhLocationClient({ faqs }: Props) {
 
               {/* Strictly 1 H1 Tag: Length 53 characters */}
               <h1 className="text-3xl sm:text-4xl md:text-5xl font-extrabold tracking-tight leading-tight text-white drop-shadow-xs">
-                Will Drafting Services in Ladakh: Asset Estate
+                Will Drafting Services in Ladakh: Property Succession
               </h1>
 
               <p className="text-base sm:text-lg text-slate-200 leading-relaxed font-normal max-w-2xl">
-                Draft an enforceable Will for your family farmlands, apricot orchards, shop hotels, homestays, and bank deposits in Leh and Kargil. Benefit from lawyer drafting compliant with LAHDC regulations, revenue record rules, and Section 31 doorstep signing.
+                Draft an enforceable Will for your ancestral farmlands, apricot orchards, commercial hotels, homestays, and bank deposits in Leh and Kargil. Benefit from lawyer drafting compliant with LAHDC regulations, revenue record rules, and Section 31 doorstep signing.
               </p>
 
               <div className="pt-2 flex flex-col sm:flex-row items-stretch sm:items-center gap-4">
@@ -277,7 +277,7 @@ export default function LadakhLocationClient({ faqs }: Props) {
                   className="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-full bg-white/10 text-white font-bold text-sm sm:text-base hover:bg-white/15 transition-all border border-white/20 text-center"
                 >
                   <MapPin className="w-4 h-4 text-rose-300" />
-                  <span>Ladakh SRO Directory</span>
+                  <span>Ladakh SRO List</span>
                 </a>
               </div>
 
@@ -316,7 +316,7 @@ export default function LadakhLocationClient({ faqs }: Props) {
               <div className="mt-3 flex items-center justify-between px-2 text-xs text-slate-300">
                 <span className="flex items-center gap-1.5 font-medium text-slate-300">
                   <Sparkles className="w-3.5 h-3.5 text-[#C65378]" />
-                  Ladakh Estate &amp; Revenue Blueprint
+                  Ladakh Succession &amp; Revenue Blueprint
                 </span>
                 <button
                   onClick={() => setShowHighResModal(true)}
@@ -361,7 +361,7 @@ export default function LadakhLocationClient({ faqs }: Props) {
             {/* Stat 3 */}
             <div className="bg-white/70 sm:bg-transparent rounded-xl sm:rounded-none p-2.5 sm:p-3 border border-[#172228]/10 sm:border-0 md:border-l md:border-[#172228]/10 shadow-2xs sm:shadow-none flex flex-col items-center justify-center">
               <span className="block text-sm min-[390px]:text-base sm:text-xl lg:text-2xl font-extrabold text-[#172228] tracking-tight leading-tight whitespace-nowrap">
-                A Choice Probate
+                Optional Probate
               </span>
               <span className="text-[9px] min-[390px]:text-[10px] sm:text-xs font-bold uppercase tracking-wider text-[#55636D] mt-1 leading-tight">
                 High Court Jurisprudence
@@ -497,26 +497,26 @@ export default function LadakhLocationClient({ faqs }: Props) {
                   <span>LADAKH ESTATE SUCCESSION BRIEF</span>
                 </div>
                 <h2 className="text-xl md:text-2xl font-extrabold text-slate-900 tracking-tight leading-snug mb-6">
-                  Key Highlights: Will Making &amp; Filing in Ladakh
+                  Key Highlights: Will Making &amp; Registration in Ladakh
                 </h2>
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                   <div className="p-4 rounded-2xl bg-slate-50/70 border border-slate-100 space-y-1.5">
                     <div className="flex items-center gap-2 font-bold text-sm text-slate-900">
                       <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0" />
-                      <span>A Choice Filing</span>
+                      <span>Optional Registration</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Will filing is a choice under Section 18(e) of the Filing Act, 1908. While an plain Will signed before two witnesses is valid, official Book III filing before the SRO establishes indisputable authenticity against family fights.
+                      Will registration is optional under Section 18(e) of the Registration Act, 1908. While an unregistered Will signed before two witnesses is valid, official Book III registration before the SRO establishes indisputable authenticity against family fights.
                     </p>
                   </div>
 
                   <div className="p-4 rounded-2xl bg-slate-50/70 border border-slate-100 space-y-1.5">
                     <div className="flex items-center gap-2 font-bold text-sm text-slate-900">
                       <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0" />
-                      <span>Probate Non-Needed</span>
+                      <span>Probate Non-Compulsory</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Ladakh lies outside presidency towns. Under Section 213 of the Indian Succession Act, court probate is non-needed in Ladakh. Revenue offices and banks can transfer titles directly upon presentation of a filed Will.
+                      Court probate is non-mandatory in Ladakh. Revenue offices and banks can transfer titles directly upon presentation of a registered Will.
                     </p>
                   </div>
 
@@ -526,17 +526,17 @@ export default function LadakhLocationClient({ faqs }: Props) {
                       <span>Zero Stamp Duty on Wills</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Will Wills do not attract ad valorem stamp duty across Ladakh. You only pay nominal filing and computerized paper scanning fees at the designated SRO or Tehsildar offices.
+                      Wills do not attract ad valorem stamp duty across Ladakh. You only pay small registration and digital paper scanning fees at the designated SRO or Tehsildar offices.
                     </p>
                   </div>
 
                   <div className="p-4 rounded-2xl bg-slate-50/70 border border-slate-100 space-y-1.5">
                     <div className="flex items-center gap-2 font-bold text-sm text-slate-900">
                       <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0" />
-                      <span>LAHDC &amp; Land Revenue Name Change</span>
+                      <span>LAHDC &amp; Land Revenue Mutation</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      A filed Will expedites revenue name change (Intiqal) with the local Tehsildar and Patwari, updating Jamabandi and Khasra Girdawari records for farm lands, orchards, and town plots in Leh and Kargil.
+                      A registered Will speeds up revenue mutation (Intiqal) with the local Tehsildar and Patwari, updating Jamabandi and Khasra Girdawari records for farm lands, orchards, and town plots in Leh and Kargil.
                     </p>
                   </div>
                 </div>
@@ -554,10 +554,10 @@ export default function LadakhLocationClient({ faqs }: Props) {
                   1. Will Drafting &amp; Legal Framework in Ladakh
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Estate planning across the Union Territory of Ladakh is governed by the <strong>Indian Succession Act, 1925</strong>, the central <strong>Filing Act, 1908</strong>, and local revenue regulations under the <strong>Ladakh Autonomous Hill Development Council Acts</strong>. Any adult of sound mind can legally bequeath self-acquired assets, shop hotels, homestays, and farm holdings.
+                  Succession planning across the Union Territory of Ladakh is governed by the <strong>Indian Succession Act, 1925</strong>, the central <strong>Registration Act, 1908</strong>, and local revenue regulations under the <strong>Ladakh Autonomous Hill Development Council Acts</strong>. Any adult of sound mind can legally bequeath self-acquired properties, commercial hotels, homestays, and farm holdings.
                 </p>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Ladakh presents unique land governance dynamics. Families often own shop guest houses in Leh town, terraced barley fields and apricot orchards along the Indus or Suru rivers, and livestock or family homesteads in high-altitude valleys. A clear, customized Will prevents multi-year revenue stalemates, protects tribal land rights, and guarantees peace of mind for future generations.
+                  Ladakh presents unique land governance dynamics. Families often own commercial guest houses in Leh town, terraced barley fields and apricot orchards along the Indus or Suru rivers, and livestock or ancestral homesteads in high-altitude valleys. A clear, custom Will prevents multi-year revenue stalemates, protects tribal land rights, and guarantees peace of mind for future generations.
                 </p>
               </div>
 
@@ -578,7 +578,7 @@ export default function LadakhLocationClient({ faqs }: Props) {
                   </span>
                   <h3 className="font-bold text-sm text-slate-900">Free Consent</h3>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    Signed voluntarily without undue influence, fraudulent misrepresentation, or family coercion (Section 61).
+                    Signed by choice without undue influence, fraudulent misrepresentation, or family coercion (Section 61).
                   </p>
                 </div>
 
@@ -596,7 +596,7 @@ export default function LadakhLocationClient({ faqs }: Props) {
                   <span className="w-8 h-8 rounded-xl bg-rose-50 text-[#C65378] flex items-center justify-center font-bold text-sm">
                     <ShieldCheck className="w-4 h-4" />
                   </span>
-                  <h3 className="font-bold text-sm text-slate-900">Non-Heir</h3>
+                  <h3 className="font-bold text-sm text-slate-900">Non-Beneficiary</h3>
                   <p className="text-xs text-slate-600 leading-relaxed">
                     Witnesses and their spouses must not receive any legacy or asset under the Will (Section 67).
                   </p>
@@ -612,13 +612,13 @@ export default function LadakhLocationClient({ faqs }: Props) {
                   <span>REGISTRATION STATUS</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  2. Is Will Filing Needed in Ladakh?
+                  2. Is Will Registration Mandatory in Ladakh?
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Under Section 18(e) of the Filing Act, 1908, the filing of a Will Will is strictly <strong>a choice</strong>. An plain Will signed on standard white paper before two independent witnesses is legally valid and admissible in court.
+                  Under Section 18(e) of the Registration Act, 1908, the registration of a Will is strictly <strong>optional</strong>. An unregistered Will signed on standard white paper before two neutral witnesses is valid and admissible in court.
                 </p>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  However, with rising shop real estate values across Leh town, Choglamsar, and tourist centers in Nubra, senior lawyers strongly advise official filing. Storing your Will in Book III government custody at the SRO office prevents fraudulent substitution and guarantees smooth revenue name change.
+                  Still, with rising commercial real estate values across Leh town, Choglamsar, and tourist centers in Nubra, senior lawyers strongly advise official registration. Storing your Will in Book III government custody at the SRO office prevents fraudulent substitution and guarantees smooth revenue mutation.
                 </p>
               </div>
 
@@ -627,9 +627,9 @@ export default function LadakhLocationClient({ faqs }: Props) {
                 <table className="w-full text-left border-collapse text-xs sm:text-sm">
                   <thead>
                     <tr className="bg-slate-100/80 border-b border-slate-200 text-slate-800">
-                      <th className="p-4 font-bold">Estate Parameter</th>
-                      <th className="p-4 font-bold text-rose-900 bg-rose-50/60">Filed Will (Ladakh SRO)</th>
-                      <th className="p-4 font-bold text-slate-800 bg-slate-50/60">Plain Will (Plain Paper)</th>
+                      <th className="p-4 font-bold">Succession Parameter</th>
+                      <th className="p-4 font-bold text-rose-900 bg-rose-50/60">Registered Will (Ladakh SRO)</th>
+                      <th className="p-4 font-bold text-slate-800 bg-slate-50/60">Unregistered Will (Plain Paper)</th>
                     </tr>
                   </thead>
                   <tbody className="divide-y divide-slate-100 text-slate-700">
@@ -644,14 +644,14 @@ export default function LadakhLocationClient({ faqs }: Props) {
                       <td className="p-4 bg-slate-50/20">Vulnerable to allegations of forgery or undue influence</td>
                     </tr>
                     <tr>
-                      <td className="p-4 font-semibold">Revenue Name Change (Intiqal)</td>
+                      <td className="p-4 font-semibold">Revenue Mutation (Intiqal)</td>
                       <td className="p-4 bg-rose-50/20">Accepted directly by Tehsildar &amp; Patwari</td>
                       <td className="p-4 bg-slate-50/20">Revenue officials routinely demand indemnity bonds or court orders</td>
                     </tr>
                     <tr>
                       <td className="p-4 font-semibold">LAHDC Plot Transfer</td>
                       <td className="p-4 bg-rose-50/20">Streamlined check against council records</td>
-                      <td className="p-4 bg-slate-50/20">Heirs often directed to civil courts for estate papers</td>
+                      <td className="p-4 bg-slate-50/20">Heirs often directed to civil courts for succession certificates</td>
                     </tr>
                     <tr>
                       <td className="p-4 font-semibold">Hotel / Homestay Licenses</td>
@@ -659,8 +659,8 @@ export default function LadakhLocationClient({ faqs }: Props) {
                       <td className="p-4 bg-slate-50/20">Submissions delayed by office objections from co-heirs</td>
                     </tr>
                     <tr>
-                      <td className="p-4 font-semibold">Government Filing Cost</td>
-                      <td className="p-4 bg-rose-50/20 font-bold text-[#C65378]">Nominal fee (₹100 to ₹300)</td>
+                      <td className="p-4 font-semibold">Government Registration Cost</td>
+                      <td className="p-4 bg-rose-50/20 font-bold text-[#C65378]">Small fee (₹100 to ₹300)</td>
                       <td className="p-4 bg-slate-50/20 font-bold text-slate-700">₹0 cost</td>
                     </tr>
                   </tbody>
@@ -679,43 +679,43 @@ export default function LadakhLocationClient({ faqs }: Props) {
                   3. Ladakh Probate Law: Exemption Under High Court Rules
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  A common question among asset owners in Leh and Kargil is whether court probate from the High Court is needed before heirs can take possession of inherited real estate. The established legal answer is <strong>no</strong>.
+                  A common question among property owners in Leh and Kargil is whether court probate from the High Court is mandatory before heirs can take possession of inherited real estate. The established legal answer is <strong>no</strong>.
                 </p>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Under Section 213 read with Section 57 of the Indian Succession Act, 1925, probate is needed only for Wills signed within or assets situated inside the historical presidency towns of Mumbai, Kolkata, and Chennai. The territorial area of Ladakh is a non-presidency region. The High Court of Jammu &amp; Kashmir and Ladakh has confirmed that probate is strictly non-needed in Ladakh.
+                  Probate is no longer mandatory anywhere in India. The Repealing and Amending Act, 2025 removed Section 213, the old rule for Mumbai, Kolkata, and Chennai. The High Court of Jammu &amp; Kashmir and Ladakh has confirmed that probate is strictly non-compulsory in Ladakh.
                 </p>
               </div>
 
               <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                 <div className="bg-white rounded-3xl border border-slate-200/90 p-6 shadow-xs space-y-3">
                   <span className="px-3 py-1 rounded-full bg-emerald-100 text-emerald-800 text-xs font-extrabold uppercase">
-                    Settled Law: Non-Needed
+                    Settled Law: Non-Compulsory
                   </span>
                   <h3 className="font-bold text-base text-slate-900">
                     High Court of J&amp;K and Ladakh Rulings
                   </h3>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                    Judicial precedents governing the Union Territory hold that probate is a choice for Buddhist, Hindu, Sikh, Jain, and Christian Will makers in Ladakh. A filed Will acts as definitive Will proof for revenue name change, bank account claims, and shop tourism license transfers.
+                    Judicial precedents governing the Union Territory hold that probate is optional for Buddhist, Hindu, Sikh, Jain, and Christian Will makers in Ladakh. A registered Will acts as definitive Will proof for revenue mutation, bank account claims, and commercial tourism license transfers.
                   </p>
                   <div className="pt-2 text-xs text-slate-500 flex items-center gap-1.5">
                     <Check className="w-3.5 h-3.5 text-emerald-600" />
-                    <span>Enables immediate asset transfer without high court probate delays</span>
+                    <span>Enables immediate asset transmission without high court probate delays</span>
                   </div>
                 </div>
 
                 <div className="bg-white rounded-3xl border border-rose-200 p-6 shadow-xs space-y-3 bg-rose-50/30">
                   <span className="px-3 py-1 rounded-full bg-rose-100 text-[#C65378] text-xs font-extrabold uppercase">
-                    Voluntary Filings: High-Value Fights
+                    Voluntary Filings: High-Value Disputes
                   </span>
                   <h3 className="font-bold text-base text-slate-900">
                     When is Probate Filed in Ladakh District Courts?
                   </h3>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                    An executor may voluntarily file for probate or letters of management before the Principal District Court in Leh or Kargil only if rival claimants contest the Will maker&apos;s mental capacity or file title split suits. A court probate order grants an unquestionable judgment <em>in rem</em>.
+                    An executor may voluntarily file for probate or letters of administration before the Principal District Court in Leh or Kargil only if rival claimants contest the Will maker&apos;s mental capacity or file title partition suits. A court probate order grants an unquestionable judgment <em>in rem</em>.
                   </p>
                   <div className="pt-2 text-xs text-slate-500 flex items-center gap-1.5">
                     <AlertTriangle className="w-3.5 h-3.5 text-[#C65378]" />
-                    <span>Strong judicial decree against any collateral estate fights</span>
+                    <span>Strong judicial decree against any collateral inheritance disputes</span>
                   </div>
                 </div>
               </div>
@@ -726,13 +726,13 @@ export default function LadakhLocationClient({ faqs }: Props) {
               <div className="space-y-2">
                 <div className="flex items-center gap-2 text-xs font-black uppercase tracking-wider text-[#C65378]">
                   <MapPin className="w-4 h-4 text-[#C65378]" />
-                  <span>SRO JURISDICTION DIRECTORY</span>
+                  <span>SRO JURISDICTION LIST</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
                   4. Ladakh SRO Offices: Leh &amp; Kargil Directory
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Paper filing across the Union Territory of Ladakh is conducted under the Filing Act, 1908 by the designated Sub-Registrars and Tehsildars under the Revenue Office. Under Section 32 of the Act, your Will can be filed at the SRO office having area over your residence or where any portion of your land and flats is situated:
+                  Paper registration across the Union Territory of Ladakh is conducted under the Registration Act, 1908 by the designated Sub-Registrars and Tehsildars under the Revenue Department. Under Section 32 of the Act, your Will can be registered at the SRO office having jurisdiction over your home or where any portion of your immovable property is situated:
                 </p>
               </div>
 
@@ -781,7 +781,7 @@ export default function LadakhLocationClient({ faqs }: Props) {
                   <div className="flex flex-wrap items-center justify-between gap-3 pb-3 border-b border-slate-200">
                     <div>
                       <span className="text-xs font-bold uppercase tracking-wider text-[#C65378] block">
-                        Ladakh Filing District
+                        Ladakh Registration District
                       </span>
                       <h3 className="text-lg font-extrabold text-slate-900">
                         {activeHubData.sro}
@@ -802,14 +802,14 @@ export default function LadakhLocationClient({ faqs }: Props) {
                       <p className="text-slate-600">{activeHubData.timings}</p>
                     </div>
                     <div className="md:col-span-2 space-y-1">
-                      <span className="font-bold text-slate-900 block">Key Localities in Area:</span>
+                      <span className="font-bold text-slate-900 block">Key Areas in Jurisdiction:</span>
                       <p className="text-slate-600 leading-relaxed">{activeHubData.areas}</p>
                     </div>
                   </div>
 
                   <div className="pt-3 flex flex-wrap gap-4 items-center justify-between border-t border-slate-200/70 text-xs">
                     <span className="text-slate-500">
-                      Office Office: <strong>Revenue Office, UT Care of Ladakh</strong>
+                      Office Authority: <strong>Revenue Department, UT Administration of Ladakh</strong>
                     </span>
                     <a
                       href="/contact"
@@ -834,7 +834,7 @@ export default function LadakhLocationClient({ faqs }: Props) {
                   5. Regional Cities: District-Wise Will Drafting in Ladakh
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Estate assets across Ladakh span shop hotels, guest houses, and home plots in Leh town and Choglamsar, office assets in Kargil and Baroo, tourism homestays in Nubra Valley, high-altitude family land in Zanskar, and fruit orchards in Sham and Suru valleys. Our estate lawyers deliver customized legal drafting and SRO accompaniment across all regional hubs:
+                  Estate assets across Ladakh span commercial hotels, guest houses, and housing plots in Leh town and Choglamsar, office properties in Kargil and Baroo, tourism homestays in Nubra Valley, high-altitude ancestral land in Zanskar, and fruit orchards in Sham and Suru valleys. Our estate lawyers deliver custom legal drafting and SRO support across all regional hubs:
                 </p>
               </div>
 
@@ -864,7 +864,7 @@ export default function LadakhLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Specialized <strong>Will drafting services in Leh</strong> and Choglamsar for premium hotels, boutique heritage resorts, shop market complexes, and home plots. Formulates explicit business estate protocols, minor child care, and LAHDC city tax name change instructions.
+                      Expert <strong>Will drafting services in Leh</strong> and Choglamsar for premium hotels, boutique heritage resorts, commercial market complexes, and housing plots. Formulates explicit business succession steps, minor guardianship, and LAHDC city tax mutation instructions.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -873,13 +873,13 @@ export default function LadakhLocationClient({ faqs }: Props) {
                         <span>SRO Hub: DC Office Complex, Polo Ground, Leh</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Lawyer physical attendance, Book III filing, and Section 31 doorstep signing for elderly Will makers.
+                        Lawyer physical attendance, Book III registration, and Section 31 doorstep signing for elderly Will makers.
                       </p>
                     </div>
                   </div>
 
                   <div className="pt-4 mt-4 border-t border-slate-100 flex items-center justify-between">
-                    <span className="text-xs font-bold text-slate-500">₹0 Stamp Duty · Nominal Govt Fee</span>
+                    <span className="text-xs font-bold text-slate-500">₹0 Stamp Duty · Small Govt Fee</span>
                     <Link
                       href="/start"
                       onClick={handleStartDraft}
@@ -917,7 +917,7 @@ export default function LadakhLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Customized <strong>Will drafting services in Kargil</strong> and Baroo addressing shop shops, home complexes, and riverbank assets. Structures Will allocations in strict harmony with Muslim Personal Law (Shariat) and LAHDC Kargil revenue steps.
+                      Custom <strong>Will drafting services in Kargil</strong> and Baroo addressing commercial shops, housing complexes, and riverbank properties. Structures Will allocations in strict harmony with Muslim Personal Law (Shariat) and LAHDC Kargil revenue processes.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -926,7 +926,7 @@ export default function LadakhLocationClient({ faqs }: Props) {
                         <span>SRO Hub: Baroo Office Complex, Kargil</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Filing scheduling with Tehsildar Kargil, witness check, and Intiqal name change papers.
+                        Registration booking with Tehsildar Kargil, witness check, and Intiqal mutation papers.
                       </p>
                     </div>
                   </div>
@@ -970,7 +970,7 @@ export default function LadakhLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Full <strong>Will drafting in Nubra Valley</strong> covering sand dune luxury campsites, homestays, guest houses, and sea buckthorn and apricot orchards. Guarantees smooth operational continuity and protects family tourism holdings from probate fights.
+                      Full <strong>Will drafting in Nubra Valley</strong> covering sand dune luxury campsites, homestays, guest houses, and sea buckthorn and apricot orchards. Guarantees smooth operational continuity and protects family tourism holdings from probate disputes.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -979,7 +979,7 @@ export default function LadakhLocationClient({ faqs }: Props) {
                         <span>SRO Hub: SDM Complex, Diskit, Nubra</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Sub-divisional filing coordination, tourism permit transfer planning, and local revenue record protection.
+                        Sub-divisional registration support, tourism permit transfer planning, and local revenue record protection.
                       </p>
                     </div>
                   </div>
@@ -1023,7 +1023,7 @@ export default function LadakhLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Expert <strong>Will drafting in Drass</strong> for high-altitude home assets, farm parcels along National Highway 1, shop highway lodgings, and transport assets. Formulates clear bequest terms avoiding boundary friction.
+                      Expert <strong>Will drafting in Drass</strong> for high-altitude home properties, farm parcels along National Highway 1, commercial highway lodgings, and transport assets. Formulates clear bequest terms avoiding boundary friction.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1032,7 +1032,7 @@ export default function LadakhLocationClient({ faqs }: Props) {
                         <span>SRO Hub: Tehsil Office Complex, Drass</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Tehsildar witness signing support, Shariat estate compliance, and village revenue record alignment.
+                        Tehsildar attestation support, Shariat succession compliance, and village revenue record alignment.
                       </p>
                     </div>
                   </div>
@@ -1076,7 +1076,7 @@ export default function LadakhLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Authoritative <strong>Will drafting in Zanskar</strong> protecting family terraced lands, multi-generational family homes, and local eco-tourism guest houses. Formalizes customary estate arrangements into codified, legally enforceable instruments.
+                      Trusted <strong>Will drafting in Zanskar</strong> protecting ancestral terraced lands, multi-generational family homes, and local eco-tourism guest houses. Formalizes customary succession arrangements into codified, valid instruments.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1085,13 +1085,13 @@ export default function LadakhLocationClient({ faqs }: Props) {
                         <span>SRO Hub: SDM Complex, Padum, Zanskar</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Sub-divisional filing, remote village coordination, and customary law harmonization.
+                        Sub-divisional registration, remote village support, and customary law harmonization.
                       </p>
                     </div>
                   </div>
 
                   <div className="pt-4 mt-4 border-t border-slate-100 flex items-center justify-between">
-                    <span className="text-xs font-bold text-slate-500">Family Lands &amp; Terraces</span>
+                    <span className="text-xs font-bold text-slate-500">Ancestral Lands &amp; Terraces</span>
                     <Link
                       href="/start"
                       onClick={handleStartDraft}
@@ -1129,7 +1129,7 @@ export default function LadakhLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Detailed <strong>Will drafting in Suru Valley</strong> for irrigated farmland, willow plantations, home compounds, and retail establishments. Prevents land fragmentation fights and facilitates rapid Intiqal name change with the Sankoo Tehsil office.
+                      Detailed <strong>Will drafting in Suru Valley</strong> for irrigated farmland, willow plantations, home compounds, and retail establishments. Prevents land fragmentation fights and facilitates rapid Intiqal mutation with the Sankoo Tehsil office.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1138,7 +1138,7 @@ export default function LadakhLocationClient({ faqs }: Props) {
                         <span>SRO Hub: Tehsil Office Complex, Sankoo</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Jamabandi check, Tehsildar Book III filing, and family consensus papers.
+                        Jamabandi check, Tehsildar Book III registration, and family consensus papers.
                       </p>
                     </div>
                   </div>
@@ -1182,7 +1182,7 @@ export default function LadakhLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Customized <strong>Will drafting in Lower Ladakh</strong> and Sham Valley for lucrative organic apricot, apple, and walnut orchards, heritage village homes, and cultural homestays near historic monasteries like Alchi and Likir.
+                      Custom <strong>Will drafting in Lower Ladakh</strong> and Sham Valley for lucrative organic apricot, apple, and walnut orchards, heritage village homes, and cultural homestays near historic monasteries like Alchi and Likir.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1191,7 +1191,7 @@ export default function LadakhLocationClient({ faqs }: Props) {
                         <span>SRO Hub: SDM Complex, Khaltsi</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Orchard asset audit, SRO appointment scheduling, and doorstep witness signing for seniors.
+                        Orchard asset audit, SRO slot booking, and doorstep attestation for seniors.
                       </p>
                     </div>
                   </div>
@@ -1235,7 +1235,7 @@ export default function LadakhLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Specialized <strong>Will drafting in Changthang</strong> for highland pasture settlements, Pangong Tso tourist resorts and camps, astronomical homestays in Hanle, and livestock holdings. Codifies tribal community asset estate in full compliance with LAHDC regulations.
+                      Expert <strong>Will drafting in Changthang</strong> for highland pasture settlements, Pangong Tso tourist resorts and camps, astronomical homestays in Hanle, and livestock holdings. Codifies tribal community asset succession in full compliance with LAHDC regulations.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1244,7 +1244,7 @@ export default function LadakhLocationClient({ faqs }: Props) {
                         <span>SRO Hub: Sub-Divisional Complex, Nyoma &amp; Tangtse</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Tribal land estate safeguards, SRO signing, and tourism leasehold protection.
+                        Tribal land succession safeguards, SRO signing, and tourism leasehold protection.
                       </p>
                     </div>
                   </div>
@@ -1273,10 +1273,10 @@ export default function LadakhLocationClient({ faqs }: Props) {
                   <span>PROCEDURAL ROADMAP</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  6. Step-by-Step SOP: Drafting to Filing in Ladakh
+                  6. Step-by-Step SOP: Drafting to Registration in Ladakh
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Follow this checked 5-stage legal operating step to create, execute, and register your Will before the SRO in Ladakh:
+                  Follow this checked 5-stage legal operating process to create, execute, and register your Will before the SRO in Ladakh:
                 </p>
               </div>
 
@@ -1304,7 +1304,7 @@ export default function LadakhLocationClient({ faqs }: Props) {
                       Lawyer Drafting
                     </h3>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Draft customized legal clauses covering revocation of past wills, survivorship, executor powers, and minor guardianships.
+                      Draft custom legal clauses covering revocation of past wills, survivorship, executor powers, and minor guardianships.
                     </p>
                   </div>
                 </div>
@@ -1315,10 +1315,10 @@ export default function LadakhLocationClient({ faqs }: Props) {
                       3
                     </span>
                     <h3 className="font-bold text-sm text-slate-900">
-                      Valid Witness Signing
+                      Valid Attestation
                     </h3>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Print on durable A4 paper and sign each page in the physical presence of two independent non-heir witnesses.
+                      Print on durable A4 paper and sign each page in the physical presence of two independent non-beneficiary witnesses.
                     </p>
                   </div>
                 </div>
@@ -1329,10 +1329,10 @@ export default function LadakhLocationClient({ faqs }: Props) {
                       4
                     </span>
                     <h3 className="font-bold text-sm text-slate-900">
-                      SRO Scheduling
+                      SRO Booking
                     </h3>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Schedule your filing appearance with the local SRO in Leh, Kargil, Nubra, or Zanskar.
+                      Schedule your registration appearance with the jurisdictional SRO in Leh, Kargil, Nubra, or Zanskar.
                     </p>
                   </div>
                 </div>
@@ -1346,7 +1346,7 @@ export default function LadakhLocationClient({ faqs }: Props) {
                       Biometrics &amp; Seal
                     </h3>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Visit the SRO office with witnesses for verbal witness signing, photo capture, and official Book III entry.
+                      Visit the SRO office with witnesses for verbal attestation, photo capture, and official Book III entry.
                     </p>
                   </div>
                 </div>
@@ -1361,23 +1361,23 @@ export default function LadakhLocationClient({ faqs }: Props) {
                   <span>DOORSTEP REGISTRATION FOR SENIORS</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  7. Section 31 Doorstep SRO Filing for Senior Citizens
+                  7. Section 31 Doorstep SRO Registration for Seniors
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  For elderly, ailing, or bedridden citizens residing in Leh, Choglamsar, Kargil, or remote valley villages, traveling to the SRO office in severe winter or difficult terrain can be challenging. Under <strong>Section 31 of the Filing Act, 1908</strong>, the SRO holds legal power to attend a private residence or hospital to register a Will.
+                  For elderly, ailing, or bedridden citizens residing in Leh, Choglamsar, Kargil, or remote valley villages, traveling to the SRO office in severe winter or difficult terrain can be challenging. Under <strong>Section 31 of the Registration Act, 1908</strong>, the SRO holds legal power to attend a private home or hospital to register a Will.
                 </p>
               </div>
 
               <div className="bg-white rounded-3xl border border-slate-200/90 p-6 md:p-8 shadow-xs space-y-4">
                 <h3 className="font-bold text-base text-slate-900">
-                  How Doorstep SRO Filing Operates Across Ladakh:
+                  How Doorstep SRO Registration Operates Across Ladakh:
                 </h3>
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs sm:text-sm text-slate-700">
                   <div className="flex items-start gap-3 p-4 rounded-2xl bg-slate-50 border border-slate-100">
                     <CheckCircle2 className="w-5 h-5 text-emerald-600 shrink-0 mt-0.5" />
                     <div>
-                      <strong className="text-slate-900 block">Doctor Medical Paper</strong>
-                      <span className="text-slate-600">A filed MBBS or MD doctor certifies that the senior citizen is of sound mind but medically advised against traveling in high-altitude conditions.</span>
+                      <strong className="text-slate-900 block">Doctor Medical Certificate</strong>
+                      <span className="text-slate-600">A registered MBBS or MD doctor certifies that the senior citizen is of sound mind but medically advised against traveling in high-altitude conditions.</span>
                     </div>
                   </div>
 
@@ -1385,7 +1385,7 @@ export default function LadakhLocationClient({ faqs }: Props) {
                     <CheckCircle2 className="w-5 h-5 text-emerald-600 shrink-0 mt-0.5" />
                     <div>
                       <strong className="text-slate-900 block">Commission Petition</strong>
-                      <span className="text-slate-600">Our legal team prepares and submits the formal Section 31 special commission form before the local SRO or Tehsildar.</span>
+                      <span className="text-slate-600">Our legal team prepares and submits the formal Section 31 special commission application before the jurisdictional SRO or Tehsildar.</span>
                     </div>
                   </div>
 
@@ -1393,7 +1393,7 @@ export default function LadakhLocationClient({ faqs }: Props) {
                     <CheckCircle2 className="w-5 h-5 text-emerald-600 shrink-0 mt-0.5" />
                     <div>
                       <strong className="text-slate-900 block">Legal Commission Fee</strong>
-                      <span className="text-slate-600">A nominal government commission fee is remitted to schedule the official officer home or hospital visit.</span>
+                      <span className="text-slate-600">A small government commission fee is remitted to schedule the official officer home or hospital visit.</span>
                     </div>
                   </div>
 
@@ -1401,7 +1401,7 @@ export default function LadakhLocationClient({ faqs }: Props) {
                     <CheckCircle2 className="w-5 h-5 text-emerald-600 shrink-0 mt-0.5" />
                     <div>
                       <strong className="text-slate-900 block">Portable Biometric Check</strong>
-                      <span className="text-slate-600">The SRO attends your residence with portable biometric check equipment and records the filed Will on site.</span>
+                      <span className="text-slate-600">The SRO attends your home with portable biometric check equipment and records the registered Will on site.</span>
                     </div>
                   </div>
                 </div>
@@ -1416,7 +1416,7 @@ export default function LadakhLocationClient({ faqs }: Props) {
                   <span>INTERACTIVE CHECKLIST</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  8. Paper Checklist for Ladakh Filing Offices
+                  8. Paper Checklist for Ladakh Registration Offices
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
                   Prepare your papers before appearing before the SRO. You have organized <strong>{checkedCount} of {checklist.length}</strong> required papers:
@@ -1464,10 +1464,10 @@ export default function LadakhLocationClient({ faqs }: Props) {
                   <span>PROPERTY DYNAMICS</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  9. Ladakh Asset Types: Family Land &amp; Shop Units
+                  9. Ladakh Property Types: Ancestral Land &amp; Commercial Units
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Estate steps in Ladakh vary depending on the asset classification and regulatory office:
+                  Succession processes in Ladakh vary depending on the asset classification and regulatory authority:
                 </p>
               </div>
 
@@ -1480,7 +1480,7 @@ export default function LadakhLocationClient({ faqs }: Props) {
                     Hotels, Resorts &amp; Homestays
                   </h3>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                    Shop tourism enterprises in Leh and Nubra involve land titles, building structures, tourism office filing permits, and operational bank accounts. The Will articulates operational management rights and ownership shares among successors.
+                    Commercial tourism enterprises in Leh and Nubra involve land titles, building structures, tourism office registration permits, and operational bank accounts. The Will articulates operational management rights and ownership shares among successors.
                   </p>
                 </div>
 
@@ -1492,7 +1492,7 @@ export default function LadakhLocationClient({ faqs }: Props) {
                     Barley Terraces &amp; Orchards
                   </h3>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                    Farm land and fruit orchards in Sham and Suru valleys require careful drafting referencing Khasra and Jamabandi numbers. Heirs present certified copies of the filed Will to the Patwari for smooth Intiqal name change.
+                    Farm land and fruit orchards in Sham and Suru valleys require careful drafting referencing Khasra and Jamabandi numbers. Beneficiaries present certified copies of the registered Will to the Patwari for smooth Intiqal mutation.
                   </p>
                 </div>
 
@@ -1504,7 +1504,7 @@ export default function LadakhLocationClient({ faqs }: Props) {
                     Town Home Holdings
                   </h3>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                    For urban dwellings and council-allotted plots in Leh Housing Colony or Baroo Kargil, a filed Will ensures clean substitution on city assessment registers and cooperative records without costly civil court court fights.
+                    For urban dwellings and council-allotted plots in Leh Housing Colony or Baroo Kargil, a registered Will ensures clean substitution on city assessment registers and cooperative records without costly civil court cases.
                   </p>
                 </div>
               </div>
@@ -1518,10 +1518,10 @@ export default function LadakhLocationClient({ faqs }: Props) {
                   <span>STATUTORY CHARGES</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  10. Official Ladakh SRO Filing Fees &amp; Stamp Duty
+                  10. Official Ladakh SRO Registration Fees &amp; Stamp Duty
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Unlike shop sale conveyances or gift deeds that attract percentage-based stamp duties, Will Wills are exempt from stamp duty. Official filing charges across Ladakh are purely nominal:
+                  Unlike commercial sale conveyances or gift deeds that attract percentage-based stamp duties, Wills are exempt from stamp duty. Official registration charges across Ladakh are small:
                 </p>
               </div>
 
@@ -1531,18 +1531,18 @@ export default function LadakhLocationClient({ faqs }: Props) {
                     <tr className="bg-slate-100/80 border-b border-slate-200 text-slate-800">
                       <th className="p-4 font-bold">Fee Component</th>
                       <th className="p-4 font-bold">Legal Amount</th>
-                      <th className="p-4 font-bold">Remittance Office</th>
+                      <th className="p-4 font-bold">Remittance Authority</th>
                     </tr>
                   </thead>
                   <tbody className="divide-y divide-slate-100 text-slate-700">
                     <tr>
                       <td className="p-4 font-semibold">UT Ladakh Stamp Duty on Will</td>
-                      <td className="p-4 text-emerald-700 font-bold">₹0 (Completely Exempt)</td>
-                      <td className="p-4">UT Care of Ladakh</td>
+                      <td className="p-4 text-emerald-700 font-bold">₹0 (Fully Exempt)</td>
+                      <td className="p-4">UT Administration of Ladakh</td>
                     </tr>
                     <tr>
-                      <td className="p-4 font-semibold">SRO Book III Filing Fee</td>
-                      <td className="p-4 font-bold text-[#C65378]">Nominal fee (₹100 to ₹200)</td>
+                      <td className="p-4 font-semibold">SRO Book III Registration Fee</td>
+                      <td className="p-4 font-bold text-[#C65378]">Small fee (₹100 to ₹200)</td>
                       <td className="p-4">SRO / Tehsildar Treasury</td>
                     </tr>
                     <tr>
@@ -1565,13 +1565,13 @@ export default function LadakhLocationClient({ faqs }: Props) {
               <div className="space-y-2">
                 <div className="flex items-center gap-2 text-xs font-black uppercase tracking-wider text-[#C65378]">
                   <Award className="w-4 h-4 text-[#C65378]" />
-                  <span>TRANSPARENT PLANS</span>
+                  <span>CLEAR PLANS</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
                   11. Transparent Will Packages &amp; Legal Fees in Ladakh
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Choose the legal help package tailored to your family&apos;s estate planning and asset portfolio in Ladakh:
+                  Choose the legal help package tailored to your family&apos;s estate planning and property portfolio in Ladakh:
                 </p>
               </div>
 
@@ -1586,10 +1586,10 @@ export default function LadakhLocationClient({ faqs }: Props) {
                       Online Will Drafting
                     </h3>
                     <div className="text-3xl font-black text-slate-900">
-                      ₹1,990
+                      ₹2,490
                     </div>
                     <p className="text-xs text-slate-600">
-                      Ideal for single homeowners with town dwellings, bank accounts, and cash assets.
+                      Ideal for individual homeowners with town dwellings, bank accounts, and movable assets.
                     </p>
                     <ul className="space-y-2.5 text-xs text-slate-700 pt-3 border-t border-slate-100">
                       <li className="flex items-center gap-2">
@@ -1625,7 +1625,7 @@ export default function LadakhLocationClient({ faqs }: Props) {
                       Full
                     </span>
                     <h3 className="font-extrabold text-xl text-slate-900">
-                      Lawyer Talk
+                      Lawyer Consultation
                     </h3>
                     <div className="text-3xl font-black text-slate-900">
                       ₹4,990
@@ -1636,7 +1636,7 @@ export default function LadakhLocationClient({ faqs }: Props) {
                     <ul className="space-y-2.5 text-xs text-slate-700 pt-3 border-t border-slate-100">
                       <li className="flex items-center gap-2">
                         <Check className="w-4 h-4 text-emerald-600 shrink-0" />
-                        <span>Everything in Standard</span>
+                        <span>All of it in Standard</span>
                       </li>
                       <li className="flex items-center gap-2">
                         <Check className="w-4 h-4 text-emerald-600 shrink-0" />
@@ -1667,18 +1667,18 @@ export default function LadakhLocationClient({ faqs }: Props) {
                       Doorstep SRO
                     </span>
                     <h3 className="font-extrabold text-xl text-slate-900">
-                      Complete SRO Filing
+                      Complete SRO Registration
                     </h3>
                     <div className="text-3xl font-black text-slate-900">
                       ₹9,990
                     </div>
                     <p className="text-xs text-slate-600">
-                      End-to-end filing coordination across any Ladakh SRO office or home visit.
+                      End-to-end registration support across any Ladakh SRO office or home visit.
                     </p>
                     <ul className="space-y-2.5 text-xs text-slate-700 pt-3 border-t border-slate-100">
                       <li className="flex items-center gap-2">
                         <Check className="w-4 h-4 text-emerald-600 shrink-0" />
-                        <span>SRO appointment scheduling</span>
+                        <span>SRO slot booking</span>
                       </li>
                       <li className="flex items-center gap-2">
                         <Check className="w-4 h-4 text-emerald-600 shrink-0" />
@@ -1686,7 +1686,7 @@ export default function LadakhLocationClient({ faqs }: Props) {
                       </li>
                       <li className="flex items-center gap-2">
                         <Check className="w-4 h-4 text-emerald-600 shrink-0" />
-                        <span>Section 31 doorstep visit coordination</span>
+                        <span>Section 31 doorstep visit support</span>
                       </li>
                       <li className="flex items-center gap-2">
                         <Check className="w-4 h-4 text-emerald-600 shrink-0" />
@@ -1709,13 +1709,13 @@ export default function LadakhLocationClient({ faqs }: Props) {
               <div className="space-y-2">
                 <div className="flex items-center gap-2 text-xs font-black uppercase tracking-wider text-[#C65378]">
                   <HelpCircle className="w-4 h-4 text-[#C65378]" />
-                  <span>FREQUENTLY ASKED QUESTIONS</span>
+                  <span>OFTEN ASKED QUESTIONS</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
                   12. Frequently Asked Questions: Will Drafting in Ladakh
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Clear, authoritative answers to common legal questions regarding Will drafting and asset filing in Ladakh:
+                  Clear, trusted answers to common legal questions about Will drafting and property registration in Ladakh:
                 </p>
               </div>
 
@@ -1756,10 +1756,10 @@ export default function LadakhLocationClient({ faqs }: Props) {
                   <span>STATUTORY CITATIONS</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  13. Legal Citations &amp; Ladakh Legal Offices
+                  13. Legal Citations &amp; Ladakh Legal Authorities
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Our drafting protocols comply strictly with codified Indian statutes and Ladakh office guidelines:
+                  Our drafting steps comply strictly with codified Indian statutes and Ladakh office guidelines:
                 </p>
               </div>
 
@@ -1769,16 +1769,16 @@ export default function LadakhLocationClient({ faqs }: Props) {
                     Indian Succession Act 1925
                   </span>
                   <p className="text-xs text-slate-600">
-                    Sections 59, 61, 63, and Section 213 (Non-Presidency Town Probate Exemption).
+                    Sections 59, 61, and 63. Section 213, the old probate rule, was removed in December 2025.
                   </p>
                 </div>
 
                 <div className="bg-white rounded-2xl border border-slate-200/80 p-5 space-y-1.5 shadow-xs">
                   <span className="font-bold text-xs text-slate-900 block">
-                    Filing Act 1908
+                    Registration Act 1908
                   </span>
                   <p className="text-xs text-slate-600">
-                    Section 18(e) (A Choice Filing) and Section 31 (Special Commission Home Visit).
+                    Section 18(e) (Optional Registration) and Section 31 (Special Commission Home Visit).
                   </p>
                 </div>
 
@@ -1796,7 +1796,7 @@ export default function LadakhLocationClient({ faqs }: Props) {
                     LAHDC Acts &amp; Revenue Manual
                   </span>
                   <p className="text-xs text-slate-600">
-                    Autonomous Hill Development Councils land records, Jamabandi, and Intiqal name change.
+                    Autonomous Hill Development Councils land records, Jamabandi, and Intiqal mutation.
                   </p>
                 </div>
               </div>
@@ -1805,10 +1805,10 @@ export default function LadakhLocationClient({ faqs }: Props) {
             {/* BOTTOM CONVERSION CTA BANNER */}
             <section className="rounded-3xl bg-gradient-to-br from-[#172228] to-[#212F35] text-white p-8 sm:p-12 text-center space-y-5 shadow-xl">
               <h3 className="text-2xl sm:text-3xl md:text-4xl font-extrabold text-white">
-                Protect Your Ladakh Assets &amp; Family Legacy
+                Protect Your Ladakh Properties &amp; Family Legacy
               </h3>
               <p className="text-sm sm:text-base text-slate-200 max-w-2xl mx-auto leading-relaxed">
-                Do not leave your hard-earned hotels, farmlands, or family homes to office uncertainty. Draft an airtight, legally valid Will online today or consult our senior estate lawyers.
+                Do not leave your hard-earned hotels, farmlands, or family homes to office uncertainty. Draft an airtight, valid Will online today or consult our senior estate lawyers.
               </p>
               <div className="pt-3 flex flex-col sm:flex-row items-center justify-center gap-4">
                 <a
@@ -1822,7 +1822,7 @@ export default function LadakhLocationClient({ faqs }: Props) {
                   href="/contact"
                   className="w-full sm:w-auto px-6 py-3.5 rounded-full bg-white/10 text-white font-bold text-sm sm:text-base hover:bg-white/20 transition-all border border-white/20"
                 >
-                  Book Lawyer Talk
+                  Book Lawyer Consultation
                 </a>
               </div>
             </section>
@@ -1868,7 +1868,7 @@ export default function LadakhLocationClient({ faqs }: Props) {
           >
             <div className="flex items-center justify-between pb-3 border-b border-slate-200">
               <span className="font-bold text-sm text-slate-900">
-                Visual Blueprint: Ladakh Will Drafting &amp; Asset Estate Framework
+                Visual Blueprint: Ladakh Will Drafting &amp; Property Succession Framework
               </span>
               <button
                 onClick={() => setShowHighResModal(false)}
@@ -1887,7 +1887,7 @@ export default function LadakhLocationClient({ faqs }: Props) {
               />
             </div>
             <div className="pt-3 flex items-center justify-between text-xs text-slate-500">
-              <span>Ladakh SRO Filed &amp; LAHDC Revenue Records Compliant</span>
+              <span>Ladakh SRO Registered &amp; LAHDC Revenue Records Compliant</span>
               <a
                 href="/start"
                 onClick={(e) => {

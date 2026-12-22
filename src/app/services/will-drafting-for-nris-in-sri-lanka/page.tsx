@@ -353,8 +353,8 @@ const COMPARISON_ROWS = [
   {
     feature: "Probate Requirement",
     slLaw: "Compulsory in Sri Lankan District Court for large estates",
-    indianLaw: "Only mandatory in Chennai, Mumbai & Kolkata presidential towns",
-    crossBorderImpact: "Indian assets outside presidential cities transfer without probate",
+    indianLaw: "Probate is optional across India since December 2025",
+    crossBorderImpact: "Indian assets can transfer without probate",
   },
   {
     feature: "Asset Transmission Speed",

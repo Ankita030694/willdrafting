@@ -88,43 +88,43 @@ export const metadata: Metadata = {
 const VADODARA_FAQS = [
   {
     q: "Is Will registration mandatory in Vadodara, Gujarat?",
-    a: "No. Under Section 18(e) of the Registration Act, 1908, registering a Will is optional in Vadodara and across Gujarat. A Will executed on plain white A4 paper and signed in the physical presence of two independent adult witnesses is legally valid. However, registering the Will before the Sub-Registrar via the Garvi Gujarat portal creates an official public record in Book III, providing conclusive proof of execution and preventing post-demise family inheritance disputes.",
+    a: "No. Under Section 18(e) of the Registration Act, 1908, registering a Will is optional in Vadodara and across Gujarat. A Will executed on plain white A4 paper and signed in front of two neutral adult witnesses is valid. Still, registering the Will before the SRO via the Garvi Gujarat portal creates an official public record in Book III, providing conclusive proof of execution and preventing post-demise family inheritance disputes.",
   },
   {
     q: "Is probate compulsory for Wills executed in Vadodara?",
-    a: "No. Under Section 213 read with Section 57 of the Indian Succession Act, 1925, probate is mandatory only within the historical presidential jurisdictions of Mumbai, Kolkata, and Chennai. Vadodara is a non-presidency jurisdiction under the Gujarat High Court. The Gujarat High Court in Minaxiben Shashikantbhai Patel v. Anand Patel and subsequent rulings has settled that probate is not mandatory for Hindu, Sikh, Jain, or Buddhist Wills in Gujarat.",
+    a: "No. Probate is no longer mandatory anywhere in India. The Repealing and Amending Act, 2025 removed Section 213, the old rule for Mumbai, Kolkata, and Chennai. The Gujarat High Court in Minaxiben Shashikantbhai Patel v. Anand Patel and subsequent rulings has settled that probate is not mandatory for Hindu, Sikh, Jain, or Buddhist Wills in Gujarat.",
   },
   {
-    q: "What is the official government fee to register a Will in Vadodara?",
-    a: "Under the Gujarat Stamp Act, 1958, Wills are completely exempt from stamp duty (Article 64 exemption). You do not need expensive non-judicial stamp paper. At any Vadodara Sub-Registrar Office (Kothi Compound, Akota, Manjalpur, Gorwa, Sayajigunj), you only pay a nominal government registration fee of ₹100 under the Gujarat Table of Registration Fees, alongside standard biometric scanning and computer service charges of ₹100 to ₹200.",
+    q: "What is the state fee to register a Will in Vadodara?",
+    a: "Under the Gujarat Stamp Act, 1958, Wills are fully exempt from stamp duty (Article 64 exemption). You do not need expensive non-judicial stamp paper. At any Vadodara Sub-Registrar Office (Kothi Compound, Akota, Manjalpur, Gorwa, Sayajigunj), you only pay a small government registration fee of ₹100 under the Gujarat Table of Registration Fees, alongside standard biometric scanning and computer service charges of ₹100 to ₹200.",
   },
   {
     q: "How do I book an e-appointment on the Garvi Gujarat portal for Baroda SROs?",
     a: "Appointments are scheduled digitally through the Inspector General of Registration Gujarat portal (Garvi Gujarat at garvi.gujarat.gov.in). You log in, select the relevant Vadodara Taluka and SRO (such as Vadodara 1 Kothi or Vadodara 2 Akota), enter testator and witness KYC details, generate an e-Challan through Cyber Treasury Gujarat, and download the appointment receipt with your allotted time slot.",
   },
   {
-    q: "Can a Vadodara Sub-Registrar visit a senior citizen at home for registration?",
-    a: "Yes. Under Section 31 of the Registration Act, 1908, elderly, bedridden, or medically infirm testators residing in Vadodara (e.g., in Alkapuri, Karelibaug, Gotri, or Old Padra Road) can request an official home visit by the Sub-Registrar. A medical fitness certificate from a registered MBBS doctor and the requisite government commission fee must be submitted. Our Vadodara legal team coordinates the entire process.",
+    q: "Can a Vadodara SRO visit a senior citizen at home for registration?",
+    a: "Yes. Under Section 31 of the Registration Act, 1908, older, bedridden, or medically infirm testators residing in Vadodara (e.g., in Alkapuri, Karelibaug, Gotri, or Old Padra Road) can request an official home visit by the SRO. A fitness certificate from a registered MBBS doctor and the requisite government commission fee must be submitted. Our Vadodara legal team coordinates the entire process.",
   },
   {
     q: "How does a registered Will simplify property mutation with VMC and VUDA?",
     a: "Upon the testator's demise, beneficiaries must apply to the Vadodara Municipal Corporation (VMC) for property tax assessment updates and to the Vadodara Urban Development Authority (VUDA) for Town Planning (TP) scheme leasehold or freehold title mutation. A registered Will, accompanied by the death certificate and an affidavit, enables mutation without requiring an expensive court succession certificate or probate.",
   },
   {
-    q: "How should MSME chemical and pharmaceutical business assets in Vadodara be bequeathed?",
-    a: "Vadodara is a leading hub for chemicals, pharmaceuticals, and engineering MSMEs located in Makarpura GIDC, Nandesari GIDC, and Savli GIDC. A legally structured Will should explicitly delineate equity shareholdings, partnership capital balances, director loan accounts, intellectual property patents, and factory real estate leases to ensure uninterrupted corporate succession and prevent frozen operational accounts.",
+    q: "How should MSME chemical and pharmaceutical business assets in Vadodara be left?",
+    a: "Vadodara is a leading hub for chemicals, pharmaceuticals, and engineering MSMEs located in Makarpura GIDC, Nandesari GIDC, and Savli GIDC. A legally structured Will should clearly delineate equity shareholdings, partnership capital balances, director loan accounts, intellectual property patents, and factory real estate leases to ensure smooth corporate succession and prevent frozen working accounts.",
   },
   {
     q: "Can Non-Resident Indians (NRIs) make a Will for Vadodara properties?",
-    a: "Yes. Many Baroda families have members residing in the USA, Canada, UK, Australia, and the Gulf. NRIs owning flats, bungalows, or plots in Alkapuri, Gotri, Vasna-Bhayli, or Sevasi can draft their Will online. They can execute it abroad before two independent witnesses, attest it at the Indian Embassy or Consulate, or complete biometric registration before the Vadodara Sub-Registrar during their visit to India.",
+    a: "Yes. Many Baroda families have members residing in the USA, Canada, UK, Australia, and the Gulf. NRIs owning flats, bungalows, or plots in Alkapuri, Gotri, Vasna-Bhayli, or Sevasi can draft their Will online. They can execute it abroad before two neutral witnesses, attest it at the Indian Embassy or Consulate, or complete biometric registration before the Vadodara SRO during their visit to India.",
   },
   {
-    q: "Can I bequeath my share in an HUF property in Vadodara?",
-    a: "Under Section 30 of the Hindu Succession Act, 1956 (as amended in 2005), a Hindu testator can bequeath their individual undivided coparcenary interest in an HUF (Hindu Undivided Family) property through a Will. However, you cannot bequeath the entire HUF estate or assets belonging to other coparceners. Our estate advocates ensure specific clause drafting to prevent probate objections.",
+    q: "Can I leave my share in an HUF property in Vadodara?",
+    a: "Under Section 30 of the Hindu Succession Act, 1956 (as amended in 2005), a Hindu testator can leave their individual undivided coparcenary interest in an HUF (Hindu Undivided Family) property through a Will. Still, you cannot leave the entire HUF estate or assets belonging to other coparceners. Our estate advocates ensure specific clause drafting to prevent probate objections.",
   },
   {
-    q: "Who can act as witnesses for Will registration at Vadodara Sub-Registrar offices?",
-    a: "A Will requires at least two independent adult witnesses (aged 18 or above) of sound mind with valid Aadhaar cards and PAN cards. Under Section 67 of the Indian Succession Act, 1925, a beneficiary or their spouse must NEVER sign as an attesting witness, as any bequest made to an attesting witness becomes void. Trusted family friends, neighbours, doctors, or colleagues can serve as witnesses.",
+    q: "Who can act as witnesses for Will registration at Vadodara SRO offices?",
+    a: "A Will requires at least two neutral adult witnesses (aged 18 or above) of sound mind with valid Aadhaar cards and PAN cards. Under Section 67 of the Indian Succession Act, 1925, a beneficiary or their spouse must NEVER sign as an attesting witness, as any bequest made to an attesting witness becomes void. Trusted family friends, neighbours, doctors, or colleagues can serve as witnesses.",
   },
 ];
 
@@ -153,7 +153,7 @@ export default function VadodaraLocationPage() {
         url: canonicalUrl,
         name: "Will Drafting in Vadodara: Legal Online Will Making Help",
         description:
-          "Draft a legally compliant Will in Vadodara. Expert lawyer help, Garvi Gujarat filing advice, and family business estate.",
+          "Draft a legally compliant Will in Vadodara. Expert lawyer help, Garvi Gujarat filing advice, and family business succession.",
         isPartOf: {
           "@type": "WebSite",
           "@id": "https://www.willdrafting.in/#website",
@@ -200,7 +200,7 @@ export default function VadodaraLocationPage() {
         "@id": `${canonicalUrl}#legalservice`,
         name: "WillDrafting Vadodara - Estate Planning & SRO Registration",
         description:
-          "Professional Will drafting, lawyer check, and SRO office e-filing support across all revenue divisions of Vadodara.",
+          "Expert Will drafting, lawyer check, and SRO office e-filing support across all revenue divisions of Vadodara.",
         url: canonicalUrl,
         image: imageUrl,
         telephone: "+91-8700343611",
@@ -232,14 +232,14 @@ export default function VadodaraLocationPage() {
           { "@type": "AdministrativeArea", name: "Sevasi" },
           { "@type": "AdministrativeArea", name: "Sun Pharma Road" },
         ],
-        priceRange: "₹1,990 - ₹9,990",
+        priceRange: "₹2,490 - ₹9,990",
         hasOfferCatalog: {
           "@type": "OfferCatalog",
           name: "Vadodara Will Drafting & Registration Services",
           itemListElement: [
             {
               "@type": "Offer",
-              price: "1990",
+              price: "2490",
               priceCurrency: "INR",
               itemOffered: {
                 "@type": "Service",
@@ -261,7 +261,7 @@ export default function VadodaraLocationPage() {
               priceCurrency: "INR",
               itemOffered: {
                 "@type": "Service",
-                name: "Complete Vadodara Sub-Registrar Registration & Doorstep Visit",
+                name: "Complete Vadodara SRO Registration & Doorstep Visit",
               },
             },
           ],
@@ -272,26 +272,26 @@ export default function VadodaraLocationPage() {
         "@id": `${canonicalUrl}#howto`,
         name: "How to Draft and Register a Will in Vadodara, Gujarat",
         description:
-          "Five clear steps to create a legally binding Will and register it before the Vadodara SRO via the Garvi Gujarat portal.",
+          "Five clear steps to create a binding Will and register it before the Vadodara SRO via the Garvi Gujarat portal.",
         totalTime: "P3D",
         step: [
           {
             "@type": "HowToStep",
             position: 1,
             name: "Inventory Assets & Designate Beneficiaries",
-            text: "List your Vadodara land assets (VMC home units, VUDA plots, shop shops) and movables (bank fixed deposits, demat shares, GIDC enterprise equity). Designate primary and contingent heirs and an executor.",
+            text: "List your Vadodara immovable assets (VMC home units, VUDA plots, commercial shops) and movables (bank fixed deposits, demat shares, GIDC firm equity). Designate primary and contingent beneficiaries and an executor.",
           },
           {
             "@type": "HowToStep",
             position: 2,
             name: "Draft Will with Custom Legal Clauses",
-            text: "Draft your Will using our online legal platform or with our senior estate lawyers, inserting specific survivorship, revocation, debt indemnification, and business estate clauses.",
+            text: "Draft your Will using our online legal platform or with our senior estate lawyers, inserting specific survivorship, revocation, debt indemnification, and business succession clauses.",
           },
           {
             "@type": "HowToStep",
             position: 3,
             name: "Execute Before Two Independent Witnesses",
-            text: "Print the Will on plain A4 paper and sign each page in the simultaneous presence of two independent adult witnesses who are not heirs under the Will.",
+            text: "Print the Will on plain A4 paper and sign each page in front of two neutral adult witnesses who are not beneficiaries under the Will.",
           },
           {
             "@type": "HowToStep",
@@ -303,7 +303,7 @@ export default function VadodaraLocationPage() {
             "@type": "HowToStep",
             position: 5,
             name: "Biometric Verification at Vadodara Sub-Registrar Office",
-            text: "Visit the Vadodara SRO office with two witnesses and original Aadhaar cards for biometric thumbprint scanning, live photograph capture, and Book III filing paper issuance.",
+            text: "Visit the Vadodara SRO office with two witnesses and Aadhaar cards for biometric thumbprint scanning, live photo capture, and Book III filing certificate issuance.",
           },
         ],
       },

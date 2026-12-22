@@ -365,7 +365,7 @@ const COMPARISON_ROWS = [
   {
     feature: "Court Probate Requirement",
     drcLaw: "Tribunal de Grande Instance probate or family council approval",
-    indianLaw: "Probate mandatory only in Mumbai, Kolkata, Chennai (Section 57/213)",
+    indianLaw: "Probate is optional across India since December 2025",
     ringFenced: "Parallel settlement in DRC and India without reciprocal court delays",
   },
 ];

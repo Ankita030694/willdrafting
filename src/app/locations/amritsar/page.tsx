@@ -77,19 +77,19 @@ export const metadata: Metadata = {
 const AMRITSAR_FAQS = [
   {
     q: "Is Will registration mandatory in Amritsar and across Punjab?",
-    a: "No. Under Section 18(e) of the Registration Act, 1908, registering a Will is optional in Amritsar and across Punjab. An unregistered Will executed on plain paper before two independent witnesses is legally valid. However, registering your Will on the NGDRS Punjab portal places it into permanent Book III government custody, preventing fraudulent property disputes and streamlining property transfer with the Amritsar Development Authority (ADA) and Municipal Corporation Amritsar (MCA).",
+    a: "No. Under Section 18(e) of the Registration Act, 1908, registering a Will is optional in Amritsar and across Punjab. An unregistered Will executed on plain paper before two neutral witnesses is valid. Still, registering your Will on the NGDRS Punjab portal places it into permanent Book III government custody, preventing fraudulent property disputes and streamlining property transfer with the Amritsar Development Authority (ADA) and Municipal Corporation Amritsar (MCA).",
   },
   {
     q: "Is probate required for a Will in Amritsar under Punjab & Haryana High Court rules?",
-    a: "No. Under Section 213 read with Section 57 of the Indian Succession Act, 1925, probate is compulsory only within the historical presidency towns of Mumbai, Kolkata, and Chennai. Amritsar is a non-presidency town. Landmark rulings of the Punjab & Haryana High Court, including Ram Chand v. Sardara Singh, affirm that probate is strictly optional in Punjab for Hindu, Sikh, Jain, and Buddhist estates.",
+    a: "No. Probate is no longer mandatory anywhere in India. The Repealing and Amending Act, 2025 removed Section 213, the old rule for Mumbai, Kolkata, and Chennai. Landmark rulings of the Punjab & Haryana High Court, including Ram Chand v. Sardara Singh, affirm that probate is strictly optional in Punjab for Hindu, Sikh, Jain, and Buddhist estates.",
   },
   {
     q: "How do Non-Resident Indians (NRIs) make a Will for properties in Amritsar?",
-    a: "NRIs residing in Canada, the UK, the USA, Australia, or elsewhere can draft a custom Punjab Will online covering ADA plots, ancestral farmlands, and commercial properties. NRIs can execute the Will before two independent witnesses abroad and have it notarized and apostilled or authenticated by the Indian Consulate, or complete formal Book III biometric registration before an Amritsar Sub-Registrar during their visit to India.",
+    a: "NRIs residing in Canada, the UK, the USA, Australia, or elsewhere can draft a custom Punjab Will online covering ADA plots, ancestral farmlands, and commercial properties. NRIs can execute the Will before two neutral witnesses abroad and have it notarized and apostilled or authenticated by the Indian Consulate, or complete formal Book III biometric registration before an Amritsar Sub-Registrar during their visit to India.",
   },
   {
-    q: "What is the official government fee to register a Will on NGDRS Punjab in Amritsar?",
-    a: "Wills are 100% exempt from ad valorem stamp duty across Punjab under the Indian Stamp Act, 1899. At Amritsar Sub-Registrar offices, testators pay only a flat statutory registration fee of ₹500 plus modest computer processing and scanning charges of approximately ₹100 to ₹200. There are no percentage-based property market value charges.",
+    q: "What is the government fee to register a Will on NGDRS Punjab in Amritsar?",
+    a: "Wills are 100% exempt from ad valorem stamp duty across Punjab under the Indian Stamp Act, 1899. At Amritsar Sub-Registrar offices, testators pay only a flat statutory registration fee of ₹500 plus modest computer processing and scanning charges of about ₹100 to ₹200. There are no percentage-based property market value charges.",
   },
   {
     q: "How is agricultural farmland transferred via Will under the Punjab Land Revenue Act?",
@@ -97,22 +97,22 @@ const AMRITSAR_FAQS = [
   },
   {
     q: "How does a registered Will help in transferring ADA plots and MCA property records?",
-    a: "The Amritsar Development Authority (ADA) and Municipal Corporation Amritsar (MCA) require conclusive documentary proof of succession before substituting ownership on allotment letters and municipal property tax records. A registered Will provides irrefutable proof of testamentary intent, eliminating the need for expensive civil court succession certificates or contentious legal heir affidavits.",
+    a: "The Amritsar Development Authority (ADA) and Municipal Corporation Amritsar (MCA) require conclusive documentary proof of succession before substituting ownership on allotment letters and municipal property tax records. A registered Will provides irrefutable proof of testamentary intent, ending the need for expensive civil court succession certificates or contentious legal heir affidavits.",
   },
   {
     q: "How do I book an appointment on the NGDRS Punjab portal (igr.punjab.gov.in)?",
     a: "Appointments are booked online through the National Generic Document Registration System (NGDRS Punjab) at igr.punjab.gov.in. You register on the portal, select Amritsar district and your jurisdictional Sub-Registrar Office, enter testator and witness KYC details, pay the statutory fee via Cyber Treasury, and select a confirmed appointment slot for biometric execution.",
   },
   {
-    q: "Can senior citizens in Amritsar register a Will from home under Section 31?",
-    a: "Yes. Under Section 31 of the Registration Act, 1908, senior citizens, bedridden individuals, or persons with medical mobility restrictions can request a doorstep visit. An MBBS medical practitioner certifies physical inability to travel alongside testamentary capacity. The Sub-Registrar visits the residence in Ranjit Avenue, Civil Lines, or Mall Road with portable biometric devices.",
+    q: "Can seniors in Amritsar register a Will from home under Section 31?",
+    a: "Yes. Under Section 31 of the Registration Act, 1908, seniors, bedridden people, or persons with medical mobility restrictions can request a doorstep visit. An MBBS medical practitioner certifies physical inability to travel alongside testamentary capacity. The Sub-Registrar visits the home in Ranjit Avenue, Civil Lines, or Mall Road with portable biometric devices.",
   },
   {
     q: "Who can serve as valid attesting witnesses at Amritsar Sub-Registrar offices?",
-    a: "Any two adult individuals of sound mind holding valid Aadhaar cards or government photo IDs can act as witnesses. Under Section 67 of the Indian Succession Act, witnesses must not be beneficiaries receiving any asset or bequest under the Will. Family doctors, trusted neighbors, or independent professionals are ideal choices.",
+    a: "Any two adult people of sound mind holding valid Aadhaar cards or government photo IDs can act as witnesses. Under Section 67 of the Indian Succession Act, witnesses must not be beneficiaries receiving any asset or bequest under the Will. Family doctors, trusted neighbors, or independent professionals are ideal choices.",
   },
   {
-    q: "How are commercial havelis and shops in the Golden Temple corridor willed?",
+    q: "How are commercial havelis and shops in the Golden Temple belt willed?",
     a: "Commercial shops and ancestral havelis around Katra Ahluwalia, Hall Bazaar, and Heritage Street often involve multi-generational coparcenary interests and tenancy rights. A carefully drafted Will specifies individual partitioned shares, business goodwill, and trade inventory, protecting family firms from protracted partition litigation.",
   },
 ];
@@ -142,7 +142,7 @@ export default function AmritsarLocationPage() {
         url: canonicalUrl,
         name: "Will Drafting in Amritsar: Online Will & NRI Guide",
         description:
-          "Protect family asset in Amritsar. Expert online Will drafting, NGDRS Punjab filing help, and fight-free estate for NRI.",
+          "Protect family property in Amritsar. Expert online Will drafting, NGDRS Punjab registration help, and dispute-free estate for NRI.",
         isPartOf: {
           "@type": "WebSite",
           "@id": "https://www.willdrafting.in/#website",
@@ -189,7 +189,7 @@ export default function AmritsarLocationPage() {
         "@id": `${canonicalUrl}#legalservice`,
         name: "WillDrafting Amritsar - Estate Planning & SRO Registration",
         description:
-          "Professional Will drafting, lawyer check, NGDRS Punjab filing help, and Section 31 doorstep signing support across.",
+          "Expert Will drafting, lawyer check, NGDRS Punjab registration help, and Section 31 doorstep signing support across.",
         url: canonicalUrl,
         image: imageUrl,
         email: "hello@willdrafting.in",
@@ -217,14 +217,14 @@ export default function AmritsarLocationPage() {
           { "@type": "City", name: "Attari" },
           { "@type": "City", name: "Verka" },
         ],
-        priceRange: "₹1,990 - ₹9,990",
+        priceRange: "₹2,490 - ₹9,990",
         hasOfferCatalog: {
           "@type": "OfferCatalog",
           name: "Amritsar Will Drafting & Registration Services",
           itemListElement: [
             {
               "@type": "Offer",
-              price: "1990",
+              price: "2490",
               priceCurrency: "INR",
               itemOffered: {
                 "@type": "Service",
@@ -264,13 +264,13 @@ export default function AmritsarLocationPage() {
             "@type": "HowToStep",
             position: 1,
             name: "Compile Amritsar & NRI Asset Inventory",
-            text: "List your Amritsar real estate including ADA home plots, MCA houses, shop shops in Hall Bazaar, farm land in Ajnala or Majitha, and bank accounts.",
+            text: "List your Amritsar real estate including ADA housing plots, MCA houses, commercial shops in Hall Bazaar, farm land in Ajnala or Majitha, and bank accounts.",
           },
           {
             "@type": "HowToStep",
             position: 2,
             name: "Draft Customized Legal Clauses",
-            text: "Draft your Will using checked legal clauses for clear asset split, NRI cross-border protections, executor appointment, and revocation of prior wills.",
+            text: "Draft your Will using checked legal clauses for clear asset split, NRI cross-border safeguards, executor appointment, and revocation of prior wills.",
           },
           {
             "@type": "HowToStep",
@@ -282,13 +282,13 @@ export default function AmritsarLocationPage() {
             "@type": "HowToStep",
             position: 4,
             name: "Book NGDRS Punjab Appointment Slot",
-            text: "Schedule your filing appointment on the NGDRS Punjab portal (igr.punjab.gov.in) for your relevant Amritsar SRO and pay the flat ₹500 fee via Cyber Treasury.",
+            text: "Book your registration appointment on the NGDRS Punjab portal (igr.punjab.gov.in) for your relevant Amritsar SRO and pay the flat ₹500 fee via Cyber Treasury.",
           },
           {
             "@type": "HowToStep",
             position: 5,
             name: "Complete Biometrics at Amritsar SRO",
-            text: "Visit the SRO office with both witnesses for verbal witness signing, photo capture, and biometric thumbprinting to complete Book III filing.",
+            text: "Visit the SRO office with both witnesses for verbal witness signing, photo capture, and biometric thumbprinting to complete Book III registration.",
           },
         ],
       },

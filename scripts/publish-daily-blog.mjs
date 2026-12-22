@@ -302,6 +302,7 @@ async function run() {
 
   try {
     if (mode === "--status") {
+      const todayIST = getIstDateString();
       const existing = await blogsCol
         .find({}, { projection: { slug: 1, status: 1, date: 1, title: 1 } })
         .toArray();
@@ -310,32 +311,42 @@ async function run() {
       );
 
       console.log("================================================================================");
-      console.log(" WILLDRAFTING.IN - 30-DAY #1 RANKING BLOG AUTOMATION STATUS");
+      console.log(` WILLDRAFTING.IN - DAILY #1 RANKING BLOG AUTOMATION STATUS (${todayIST} IST)`);
       console.log("================================================================================");
       console.log(`Total Published Blogs in MongoDB: ${publishedMap.size}`);
       let completedInPlan = 0;
-      let nextDay = null;
+      let duePendingCount = 0;
+      let nextDueDay = null;
+      let nextFutureDay = null;
       for (const day of planDays) {
         const pub = publishedMap.get(day.slug);
+        const sched = day.scheduledDate || "unscheduled";
         if (pub) {
           completedInPlan++;
           console.log(`Day ${String(day.day).padStart(2, "0")}: [PUBLISHED ${pub.date}] ${day.slug}`);
+        } else if (!day.scheduledDate || day.scheduledDate <= todayIST) {
+          duePendingCount++;
+          if (!nextDueDay) nextDueDay = day;
+          console.log(`Day ${String(day.day).padStart(2, "0")}: [DUE ${sched}]       ${day.slug} (${day.primaryKeyword})`);
         } else {
-          if (!nextDay) nextDay = day;
-          console.log(`Day ${String(day.day).padStart(2, "0")}: [PENDING]            ${day.slug} (${day.primaryKeyword})`);
+          if (!nextFutureDay) nextFutureDay = day;
+          console.log(`Day ${String(day.day).padStart(2, "0")}: [SCHEDULED ${sched}] ${day.slug}`);
         }
       }
       console.log("--------------------------------------------------------------------------------");
-      console.log(`30-Day Plan Progress: ${completedInPlan} / ${planDays.length} Published`);
-      if (nextDay) {
-        console.log(`Next Scheduled Topic: Day ${nextDay.day} -> "${nextDay.title}" (${nextDay.slug})`);
+      console.log(`Plan Progress: ${completedInPlan} / ${planDays.length} Published | Due <= ${todayIST}: ${duePendingCount}`);
+      if (nextDueDay) {
+        console.log(`Next Due Topic: Day ${nextDueDay.day} (${nextDueDay.scheduledDate || todayIST}) -> "${nextDueDay.title}" (${nextDueDay.slug})`);
+      } else if (nextFutureDay) {
+        console.log(`All scheduled blogs up through ${todayIST} are published! Next upcoming: Day ${nextFutureDay.day} on ${nextFutureDay.scheduledDate} -> "${nextFutureDay.title}"`);
       } else {
-        console.log("All 30 days in the current plan have been published!");
+        console.log(`All ${planDays.length} days in the current plan have been published!`);
       }
       return;
     }
 
     if (mode === "--next") {
+      const todayIST = getIstDateString();
       const existing = await blogsCol
         .find({ status: "PUBLISHED" }, { projection: { slug: 1, title: 1, category: 1 } })
         .sort({ date: -1 })
@@ -346,12 +357,35 @@ async function run() {
         requestedDayArgIdx !== -1 && args[requestedDayArgIdx + 1]
           ? Number(args[requestedDayArgIdx + 1])
           : null;
-      const nextDay = requestedDayNum
-        ? planDays.find((d) => d.day === requestedDayNum && !publishedSlugs.has(d.slug))
-        : planDays.find((d) => !publishedSlugs.has(d.slug));
+
+      let nextDay = null;
+      if (requestedDayNum) {
+        nextDay = planDays.find((d) => d.day === requestedDayNum && !publishedSlugs.has(d.slug));
+      } else {
+        // Strict Future-Date Guard: only select unpublished entries whose scheduledDate <= todayIST
+        nextDay = planDays.find(
+          (d) => !publishedSlugs.has(d.slug) && (!d.scheduledDate || d.scheduledDate <= todayIST)
+        );
+      }
 
       if (!nextDay) {
-        console.log(JSON.stringify({ status: "ALL_30_DAYS_COMPLETE", totalPublished: existing.length }, null, 2));
+        const nextFuture = planDays.find(
+          (d) => !publishedSlugs.has(d.slug) && d.scheduledDate && d.scheduledDate > todayIST
+        );
+        console.log(
+          JSON.stringify(
+            {
+              status: nextFuture ? "ALL_DUE_DAYS_COMPLETE" : "ALL_30_DAYS_COMPLETE",
+              istDate: todayIST,
+              totalPublished: existing.length,
+              nextScheduledDay: nextFuture
+                ? { day: nextFuture.day, scheduledDate: nextFuture.scheduledDate, slug: nextFuture.slug, title: nextFuture.title }
+                : null,
+            },
+            null,
+            2
+          )
+        );
         return;
       }
 
@@ -613,11 +647,9 @@ async function run() {
       console.log(`[Sitemap] Static sitemapData.ts updated: ${sitemapUpdated}`);
       console.log(`[Success] Live URL: https://www.willdrafting.in/blogs/${slug}`);
 
-      // Automatic Catch-Up Chaining Engine (Day 1 started on 2026-10-23)
+      // Automatic Catch-Up Chaining Engine (scheduledDate-aware; strictly respects IST date guard)
       if (process.env.SKIP_CATCHUP_SPAWN !== "1") {
-        const campaignStartMs = Date.UTC(2026, 9, 23, 0, 0, 0, 0); // 2026-10-23
-        const [y, m, d] = getIstDateString().split("-").map(Number);
-        const todayUtcMs = Date.UTC(y, m - 1, d, 0, 0, 0, 0);
+        const todayIST = getIstDateString();
         const istHour = Number(
           new Intl.DateTimeFormat("en-US", {
             timeZone: "Asia/Kolkata",
@@ -625,25 +657,22 @@ async function run() {
             hour12: false,
           }).format(new Date())
         );
-        // Before 14:00 IST, catch up through yesterday's expected day; at/after 14:00 IST, catch up through today's expected day
-        const daysSinceStart = Math.floor((todayUtcMs - campaignStartMs) / 86400000) + 1;
-        const targetMaxDay = Math.min(
-          planDays.length,
-          istHour >= 14 ? daysSinceStart : Math.max(0, daysSinceStart - 1)
-        );
 
         const publishedAfter = await blogsCol
           .find({ status: "PUBLISHED" }, { projection: { slug: 1 } })
           .toArray();
         const publishedSlugsAfter = new Set(publishedAfter.map((b) => b.slug));
-        const overduePending = planDays.filter(
-          (item) => item.day <= targetMaxDay && !publishedSlugsAfter.has(item.slug)
-        );
+        // Before 14:00 IST, only catch up strictly past missed days (< todayIST); at/after 14:00 IST, include todayIST
+        const overduePending = planDays.filter((item) => {
+          if (publishedSlugsAfter.has(item.slug)) return false;
+          if (!item.scheduledDate) return false;
+          return istHour >= 14 ? item.scheduledDate <= todayIST : item.scheduledDate < todayIST;
+        });
 
         if (overduePending.length > 0) {
           const nextCatchup = overduePending[0];
           console.log(
-            `\n[Catch-Up Engine] Detected ${overduePending.length} remaining missed day(s) <= Day ${targetMaxDay} (Next: Day ${nextCatchup.day} - "${nextCatchup.title}").`
+            `\n[Catch-Up Engine] Detected ${overduePending.length} remaining missed/due day(s) for <= ${todayIST} (Next: Day ${nextCatchup.day} [${nextCatchup.scheduledDate}] - "${nextCatchup.title}").`
           );
           const sidecarPath =
             "/Users/amalegalsolutions/.gemini/config/sidecars/daily-seo-blog-publisher/sidecar.json";
@@ -685,7 +714,7 @@ async function run() {
           }
         } else {
           console.log(
-            `[Catch-Up Engine] All scheduled WillDrafting blogs up through Day ${targetMaxDay} are 100% caught up!`
+            `[Catch-Up Engine] All scheduled WillDrafting blogs up through ${todayIST} are 100% caught up!`
           );
         }
       }

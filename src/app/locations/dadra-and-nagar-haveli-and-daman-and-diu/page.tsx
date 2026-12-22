@@ -81,43 +81,43 @@ export const metadata: Metadata = {
 const DNH_DD_FAQS = [
   {
     q: "Is Will registration mandatory in Dadra and Nagar Haveli and Daman and Diu?",
-    a: "No. Under Section 18(e) of the Registration Act, 1908, registering a Will is optional throughout the Union Territory. A Will executed on plain white paper signed by the testator in the presence of two independent witnesses is legally valid. However, formal registration before the Sub-Registrar in Silvassa, Daman, or Diu places the document into permanent Book III government custody, eliminating allegations of tampering and ensuring swift mutation of industrial units, agricultural land, and municipal properties.",
+    a: "No. Under Section 18(e) of the Registration Act, 1908, registering a Will is optional throughout the Union Territory. A Will executed on plain white paper signed by the testator in the presence of two neutral witnesses is valid. Still, formal registration before the Sub-Registrar in Silvassa, Daman, or Diu places the document into permanent Book III government custody, ending allegations of tampering and ensuring swift mutation of industrial units, agricultural land, and municipal properties.",
   },
   {
     q: "Is probate compulsory under Bombay High Court rules for properties in DNH and Daman & Diu?",
-    a: "No. Under Section 213 read with Section 57 of the Indian Succession Act, 1925, probate is compulsory only for Wills executed within or concerning immovable properties located in the historical presidency towns of Mumbai, Kolkata, and Chennai. Although the Bombay High Court holds appellate jurisdiction over Dadra and Nagar Haveli and Daman and Diu, the UT lies outside the presidency town of Mumbai. Probate is non-mandatory here for Hindu, Sikh, Jain, and Buddhist Wills, enabling direct asset transfer with a registered Will.",
+    a: "No. Probate is no longer mandatory anywhere in India. The Repealing and Amending Act, 2025 removed Section 213, the old rule for Mumbai, Kolkata, and Chennai. Although the Bombay High Court holds appellate jurisdiction over Dadra and Nagar Haveli and Daman and Diu, probate is non-mandatory here for Hindu, Sikh, Jain, and Buddhist Wills, enabling direct asset transfer with a registered Will.",
   },
   {
     q: "How does Portuguese Civil Code heritage affect Will drafting in Daman and Diu?",
     a: "In Daman and Diu, native families historically fell under the Portuguese Civil Code of 1867, which recognizes the regime of communion of assets (communio bonorum) between married spouses and rules on reserved legal portions (legitima). Modern estate planning requires clearly segregating the testator's personal half-share of marital assets and self-acquired properties, ensuring the testamentary bequest conforms to statutory succession standards without infringing on protected legal heir entitlements.",
   },
   {
-    q: "How are industrial factories and MSME manufacturing units transferred via a Will in Silvassa?",
-    a: "Silvassa hosts major industrial estates in Piparia, Masat, Amli, and Khadoli. A Will must specifically address company shares, partnership stakes, proprietary licenses, DIC registrations, and leasehold plot rights granted by the Administration. Bequeathing industrial assets via a registered Will ensures uninterrupted banking facilities, seamless factory license transfer, and statutory corporate succession without commercial disruption.",
+    q: "How are industrial factories and MSME factory units transferred via a Will in Silvassa?",
+    a: "Silvassa hosts major industrial estates in Piparia, Masat, Amli, and Khadoli. A Will must specifically address company shares, partnership stakes, proprietary licenses, DIC registrations, and leasehold plot rights granted by the Administration. Leaving industrial assets via a registered Will ensures uninterrupted banking facilities, smooth factory license transfer, and statutory corporate succession without commercial disruption.",
   },
   {
     q: "What are the registration fees and stamp duty charges for a Will in the Union Territory?",
-    a: "Wills are exempt from ad valorem stamp duty across Dadra and Nagar Haveli and Daman and Diu. You only pay nominal official registration fees (typically ₹100 to ₹500) plus nominal document scanning and computer service charges at the Sub-Registrar Office in Silvassa, Daman, or Diu. No percentage levy is charged on the market valuation of your factories, residential houses, or lands.",
+    a: "Wills are exempt from ad valorem stamp duty across Dadra and Nagar Haveli and Daman and Diu. You only pay small official registration fees (often ₹100 to ₹500) plus small document scanning and computer service charges at the Sub-Registrar Office in Silvassa, Daman, or Diu. No percentage levy is charged on the market valuation of your factories, residential houses, or lands.",
   },
   {
     q: "How are agricultural and tribal lands in Dadra and Nagar Haveli passed to legal heirs?",
-    a: "Agricultural holdings in DNH are governed by the Dadra and Nagar Haveli Land Reforms Regulation, 1971. Under Section 8 of this regulation, occupancy lands belonging to members of Scheduled Tribes (such as Varli, Dhodia, or Kokna communities) cannot be transferred or bequeathed to non-tribals. A Will concerning tribal land must designate tribal successors. Following the testator's demise, the registered Will and death certificate are submitted to the Talathi/Mamlatdar for revenue record mutation.",
+    a: "Agricultural holdings in DNH are governed by the Dadra and Nagar Haveli Land Reforms Regulation, 1971. Under Section 8 of this regulation, occupancy lands belonging to members of Scheduled Tribes (such as Varli, Dhodia, or Kokna communities) cannot be transferred or left to non-tribals. A Will concerning tribal land must designate tribal successors. Following the testator's demise, the registered Will and death certificate are submitted to the Talathi/Mamlatdar for revenue record mutation.",
   },
   {
-    q: "Can senior citizens in Silvassa, Daman, or Diu register a Will from home under Section 31?",
-    a: "Yes. Under Section 31 of the Registration Act, 1908, elderly, bedridden, or mobility-impaired testators can request a home or hospital commission visit. Upon submitting a fitness certificate issued by an MBBS doctor certifying testamentary soundness, the Sub-Registrar visits the residence in Silvassa, Daman, or Diu with portable biometric equipment to complete Book III registration.",
+    q: "Can seniors in Silvassa, Daman, or Diu register a Will from home under Section 31?",
+    a: "Yes. Under Section 31 of the Registration Act, 1908, older, bedridden, or mobility-impaired testators can request a home or hospital commission visit. Upon submitting a fitness certificate issued by an MBBS doctor certifying testamentary soundness, the Sub-Registrar visits the home in Silvassa, Daman, or Diu with portable biometric equipment to complete Book III registration.",
   },
   {
-    q: "How does a registered Will expedite property mutation with Daman, Diu, and Silvassa Municipal Councils?",
-    a: "The Daman Municipal Council (DMC), Diu Municipal Council, and Silvassa Municipal Council (SMC) require authoritative proof of legal succession before transferring property tax assessment records (Varasdar Nond). A registered Will provides conclusive testamentary evidence, eliminating the need for expensive civil court succession certificates or disputed legal heir affidavits.",
+    q: "How does a registered Will speed up property mutation with Daman, Diu, and Silvassa Municipal Councils?",
+    a: "The Daman Municipal Council (DMC), Diu Municipal Council, and Silvassa Municipal Council (SMC) require trusted proof of legal succession before transferring property tax assessment records (Varasdar Nond). A registered Will provides conclusive testamentary evidence, ending the need for expensive civil court succession certificates or disputed legal heir affidavits.",
   },
   {
     q: "Who can serve as valid attesting witnesses at UT Sub-Registrar offices?",
-    a: "Any two adult individuals of sound mind carrying valid Aadhaar cards or government photo IDs can act as attesting witnesses. In accordance with Section 67 of the Indian Succession Act, witnesses must not be beneficiaries receiving any property, legacy, or benefit under the Will, nor should they be spouses of beneficiaries. Family doctors, trusted accountants, or independent friends are recommended.",
+    a: "Any two adult people of sound mind carrying valid Aadhaar cards or government photo IDs can act as attesting witnesses. Under Section 67 of the Indian Succession Act, witnesses must not be beneficiaries receiving any property, legacy, or benefit under the Will, nor should they be spouses of beneficiaries. Family doctors, trusted accountants, or independent friends are recommended.",
   },
   {
     q: "Can Non-Resident Indians (NRIs) make a Will for properties located in Daman or Diu?",
-    a: "Yes. Many individuals from Daman and Diu reside in the UK, Portugal, Mozambique, the Gulf, and North America while retaining ancestral properties, beachfront parcels, or commercial shops in the UT. An NRI can draft an Indian law-compliant Will online, execute it before two witnesses abroad with Indian consular attestation or Hague Apostille certification, or register it before the local Sub-Registrar during their visit to India.",
+    a: "Yes. Many people from Daman and Diu reside in the UK, Portugal, Mozambique, the Gulf, and North America while retaining ancestral properties, beachfront parcels, or commercial shops in the UT. An NRI can draft an Indian law-compliant Will online, execute it before two witnesses abroad with Indian consular attestation or Hague Apostille certification, or register it before the local Sub-Registrar during their visit to India.",
   },
 ];
 
@@ -148,7 +148,7 @@ export default function DnhDdLocationPage() {
         url: canonicalUrl,
         name: "Will Drafting in Daman, Diu & Dadra: Online Will Guide",
         description:
-          "Draft a valid Will in Daman, Diu & Dadra Nagar Haveli. Guidance on Civil Law estate heritage, plant estate transfer, and SRO.",
+          "Draft a valid Will in Daman, Diu & Dadra Nagar Haveli. Guidance on Civil Law succession heritage, industrial estate transfer, and SRO.",
         isPartOf: {
           "@type": "WebSite",
           "@id": "https://www.willdrafting.in/#website",
@@ -196,7 +196,7 @@ export default function DnhDdLocationPage() {
         "@id": `${canonicalUrl}#legalservice`,
         name: "WillDrafting Dadra and Nagar Haveli and Daman and Diu - Estate Planning & SRO Registration",
         description:
-          "Professional Will drafting, lawyer check, SRO filing, and doorstep signing support across Silvassa, Daman, Diu, and.",
+          "Expert Will drafting, lawyer check, SRO registration, and doorstep signing support across Silvassa, Daman, Diu, and.",
         url: canonicalUrl,
         image: imageUrl,
         email: "hello@willdrafting.in",
@@ -224,14 +224,14 @@ export default function DnhDdLocationPage() {
           { "@type": "City", name: "Dabhel" },
           { "@type": "City", name: "Somnath" },
         ],
-        priceRange: "₹1,990 - ₹9,990",
+        priceRange: "₹2,490 - ₹9,990",
         hasOfferCatalog: {
           "@type": "OfferCatalog",
           name: "Dadra and Nagar Haveli and Daman and Diu Will Drafting & Registration Services",
           itemListElement: [
             {
               "@type": "Offer",
-              price: "1990",
+              price: "2490",
               priceCurrency: "INR",
               itemOffered: {
                 "@type": "Service",
@@ -271,25 +271,25 @@ export default function DnhDdLocationPage() {
             "@type": "HowToStep",
             position: 1,
             name: "Compile Asset Inventory and Successors",
-            text: "List your plant manufacturing units in Silvassa, Portuguese-era bungalows in Daman, coastal assets in Diu, farm farmlands, and bank accounts. Appoint heirs and a dependable executor.",
+            text: "List your factory units in Silvassa, Portuguese-era bungalows in Daman, coastal assets in Diu, farmlands, and bank accounts. Appoint beneficiaries and a dependable executor.",
           },
           {
             "@type": "HowToStep",
             position: 2,
             name: "Draft Customized Legal Clauses",
-            text: "Draft your Will using legally vetted clauses harmonizing Portuguese Civil Code aspects where applicable, providing clear asset bequests, minor child care, and debt exoneration.",
+            text: "Draft your Will using legally vetted clauses harmonizing Portuguese Civil Code aspects where applicable, providing clear asset bequests, minor guardianship, and debt exoneration.",
           },
           {
             "@type": "HowToStep",
             position: 3,
             name: "Execute Before Two Independent Witnesses",
-            text: "Print the paper on standard A4 paper and sign each page in the physical presence of two adult witnesses who hold no beneficial interest under the Will.",
+            text: "Print the paper on standard A4 paper and sign each page in front of two adult witnesses who hold no beneficial interest under the Will.",
           },
           {
             "@type": "HowToStep",
             position: 4,
             name: "Schedule Sub-Registrar Appointment",
-            text: "Book your filing slot at the SRO office in Silvassa, Daman, or Diu and remit nominal legal government fees.",
+            text: "Book your filing slot at the SRO office in Silvassa, Daman, or Diu and remit small legal government fees.",
           },
           {
             "@type": "HowToStep",

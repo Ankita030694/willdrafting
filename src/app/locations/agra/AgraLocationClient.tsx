@@ -140,13 +140,13 @@ const INITIAL_CHECKLIST = [
   {
     id: "item-3",
     label: "Two Independent Adult Witnesses with Aadhaar",
-    detail: "Both witnesses must carry original photo IDs and must not be heirs receiving assets under the Will.",
+    detail: "Both witnesses must carry original photo IDs and must not be beneficiaries receiving assets under the Will.",
     checked: true,
   },
   {
     id: "item-4",
-    label: "Doctor's Mental Capacity Paper (For Seniors)",
-    detail: "Issued by a filed MBBS practitioner certifying sound sound mind to eliminate incapacity claims.",
+    label: "Doctor's Mental Capacity Certificate (For Seniors)",
+    detail: "Issued by a registered MBBS practitioner certifying sound mind to eliminate incapacity claims.",
     checked: false,
   },
   {
@@ -157,8 +157,8 @@ const INITIAL_CHECKLIST = [
   },
   {
     id: "item-6",
-    label: "Asset Chain Papers (ADA Allotment / Sale Deed)",
-    detail: "Copies of filed sale deeds, ADA allotment letters, or latest Agra Nagar Nigam house tax receipts.",
+    label: "Property Chain Papers (ADA Allotment / Sale Deed)",
+    detail: "Copies of registered sale deeds, ADA allotment letters, or latest Agra Nagar Nigam house tax receipts.",
     checked: false,
   },
   {
@@ -260,8 +260,8 @@ export default function AgraLocationClient({ faqs }: Props) {
               </h1>
 
               <p className="text-base sm:text-lg text-slate-200 leading-relaxed font-normal max-w-2xl">
-                Draft a legally binding Will for your ADA home plots, independent houses, footwear enterprises, and family savings.
-                Get lawyer drafting, UP IGRSUP portal filing help, and doorstep signing for senior citizens across Agra.
+                Draft a legally binding Will for your ADA housing plots, independent houses, footwear enterprises, and family savings.
+                Get lawyer drafting, UP IGRSUP portal registration help, and doorstep signing for senior citizens across Agra.
               </p>
 
               <div className="pt-2 flex flex-col sm:flex-row items-stretch sm:items-center gap-4">
@@ -348,10 +348,10 @@ export default function AgraLocationClient({ faqs }: Props) {
             {/* Stat 3 */}
             <div className="bg-white/70 sm:bg-transparent rounded-xl sm:rounded-none p-2.5 sm:p-3 border border-[#172228]/10 sm:border-0 md:border-l md:border-[#172228]/10 shadow-2xs sm:shadow-none flex flex-col items-center justify-center">
               <span className="block text-sm min-[390px]:text-base sm:text-xl lg:text-2xl font-extrabold text-[#172228] tracking-tight leading-tight whitespace-nowrap">
-                Non-Needed
+                Non-Compulsory
               </span>
               <span className="text-[9px] min-[390px]:text-[10px] sm:text-xs font-bold uppercase tracking-wider text-[#55636D] mt-1 leading-tight">
-                Probate Outside Presidency
+                Probate Now Optional
               </span>
             </div>
 
@@ -491,26 +491,26 @@ export default function AgraLocationClient({ faqs }: Props) {
                   <span>AGRA &amp; WESTERN UP SUCCESSION BRIEF</span>
                 </div>
                 <h2 className="text-xl md:text-2xl font-extrabold text-slate-900 tracking-tight leading-snug mb-6">
-                  Key Highlights: Will Making &amp; Filing in Agra
+                  Key Highlights: Will Making &amp; Registration in Agra
                 </h2>
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                   <div className="p-4 rounded-2xl bg-slate-50/70 border border-slate-100 space-y-1.5">
                     <div className="flex items-center gap-2 font-bold text-sm text-slate-900">
                       <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0" />
-                      <span>A Choice SRO Filing</span>
+                      <span>Optional SRO Registration</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Registering a Will is a choice under Section 18(e) of the Filing Act, 1908. A handwritten or typed Will on plain paper is legally valid if signed before two independent witnesses.
+                      Registering a Will is optional under Section 18(e) of the Registration Act, 1908. A handwritten or typed Will on plain paper is legally valid if signed before two independent witnesses.
                     </p>
                   </div>
 
                   <div className="p-4 rounded-2xl bg-slate-50/70 border border-slate-100 space-y-1.5">
                     <div className="flex items-center gap-2 font-bold text-sm text-slate-900">
                       <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0" />
-                      <span>Probate Non-Needed</span>
+                      <span>Probate Non-Compulsory</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Unlike Mumbai, Chennai, and Kolkata, court probate is strictly a choice in Agra under Section 213 of the Indian Succession Act. Heirs inherit without needed High Court petitions.
+                      Court probate is strictly optional in Agra. Beneficiaries inherit without mandatory High Court petitions.
                     </p>
                   </div>
 
@@ -527,10 +527,10 @@ export default function AgraLocationClient({ faqs }: Props) {
                   <div className="p-4 rounded-2xl bg-slate-50/70 border border-slate-100 space-y-1.5">
                     <div className="flex items-center gap-2 font-bold text-sm text-slate-900">
                       <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0" />
-                      <span>Fast ADA &amp; City Name Change</span>
+                      <span>Fast ADA &amp; City Mutation</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      A filed Will expedites asset name change across Agra Development Office (ADA) home schemes, Agra Nagar Nigam records, and UP Revenue Code farm Khatauni updates.
+                      A registered Will expedites property mutation across Agra Development Authority (ADA) home schemes, Agra Nagar Nigam records, and UP Revenue Code farm Khatauni updates.
                     </p>
                   </div>
                 </div>
@@ -545,15 +545,15 @@ export default function AgraLocationClient({ faqs }: Props) {
                   <span>STATUTORY PROVISIONS</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  1. Will Drafting &amp; Estate Laws in Agra
+                  1. Will Drafting &amp; Succession Laws in Agra
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Writing a Will in Agra is governed by the <strong>Indian Succession Act, 1925</strong>, the <strong>Filing Act, 1908</strong>, and the <strong>Uttar Pradesh Revenue Code, 2006</strong>.
-                  Any adult of sound mind who is at least 18 years old can make a Will to transfer self-acquired real estate, business equity, bank accounts, and family shares.
+                  Writing a Will in Agra is governed by the <strong>Indian Succession Act, 1925</strong>, the <strong>Registration Act, 1908</strong>, and the <strong>Uttar Pradesh Revenue Code, 2006</strong>.
+                  Any adult of sound mind who is at least 18 years old can make a Will to transfer self-acquired real estate, business equity, bank accounts, and ancestral shares.
                 </p>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Agra features a unique multi-tier asset landscape.
-                  Families hold family Havelis in the old city, ADA plots in Dayalbagh and Shastri Puram, footwear manufacturing units in Sikandra and Nunhai, hotels on Fatehabad Road, and farmland across Fatehabad and Kirawali.
+                  Agra features a unique multi-tier property landscape.
+                  Families hold ancestral Havelis in the old city, ADA plots in Dayalbagh and Shastri Puram, footwear manufacturing units in Sikandra and Nunhai, hotels on Fatehabad Road, and farmland across Fatehabad and Kirawali.
                   A professionally drafted Will ensures your life work transfers securely without protracted courtroom fights.
                 </p>
               </div>
@@ -595,7 +595,7 @@ export default function AgraLocationClient({ faqs }: Props) {
                   </span>
                   <h3 className="font-bold text-sm text-slate-900">Independent</h3>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    Witnesses must not be heirs receiving any asset under the Will (Section 67).
+                    Witnesses must not be beneficiaries receiving any property under the Will (Section 67).
                   </p>
                 </div>
               </div>
@@ -609,14 +609,14 @@ export default function AgraLocationClient({ faqs }: Props) {
                   <span>REGISTRATION STATUS</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  2. Will Filing in Agra: Rules &amp; Legal Value
+                  2. Will Registration in Agra: Rules &amp; Legal Value
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Under Section 18(e) of the Filing Act, 1908, registering a Will is <strong>a choice</strong>.
+                  Under Section 18(e) of the Registration Act, 1908, registering a Will is <strong>optional</strong>.
                   A Will written on plain A4 paper is fully valid in Indian courts if properly signed and attested by two witnesses.
                 </p>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  However, registering your Will at an Agra SRO office provides decisive proof weight.
+                  However, registering your Will at an Agra SRO office provides decisive legal weight.
                   The paper is preserved in government Book III registers, which stops false claims of forgery or tampering:
                 </p>
               </div>
@@ -626,15 +626,15 @@ export default function AgraLocationClient({ faqs }: Props) {
                 <table className="w-full text-left border-collapse text-xs sm:text-sm">
                   <thead>
                     <tr className="bg-slate-100/80 border-b border-slate-200 text-slate-800">
-                      <th className="p-4 font-bold">Estate Factor</th>
-                      <th className="p-4 font-bold text-rose-900 bg-rose-50/60">Filed Will (Agra SRO)</th>
-                      <th className="p-4 font-bold text-slate-800 bg-slate-50/60">Plain Will (Plain Paper)</th>
+                      <th className="p-4 font-bold">Succession Factor</th>
+                      <th className="p-4 font-bold text-rose-900 bg-rose-50/60">Registered Will (Agra SRO)</th>
+                      <th className="p-4 font-bold text-slate-800 bg-slate-50/60">Unregistered Will (Plain Paper)</th>
                     </tr>
                   </thead>
                   <tbody className="divide-y divide-slate-100 text-slate-700">
                     <tr>
                       <td className="p-4 font-semibold">Government Archival</td>
-                      <td className="p-4 bg-rose-50/20">Stored permanently in Book III archives of UP Filing Office (IGRSUP)</td>
+                      <td className="p-4 bg-rose-50/20">Stored permanently in Book III archives of UP Registration Department (IGRSUP)</td>
                       <td className="p-4 bg-slate-50/20">Held in private custody; vulnerable to misplacement, water damage, or suppression</td>
                     </tr>
                     <tr>
@@ -643,18 +643,18 @@ export default function AgraLocationClient({ faqs }: Props) {
                       <td className="p-4 bg-slate-50/20">Lower. Disgruntled legal heirs often claim signature fabrication or suspicious circumstances</td>
                     </tr>
                     <tr>
-                      <td className="p-4 font-semibold">ADA Asset Name Change</td>
-                      <td className="p-4 bg-rose-50/20">Accepted directly by Agra Development Office without needed newspaper advertisements</td>
-                      <td className="p-4 bg-slate-50/20">ADA demands 30-day public notice in two newspapers, sworn notes, and heavy indemnity bonds</td>
+                      <td className="p-4 font-semibold">ADA Property Mutation</td>
+                      <td className="p-4 bg-rose-50/20">Accepted directly by Agra Development Authority without mandatory newspaper advertisements</td>
+                      <td className="p-4 bg-slate-50/20">ADA demands 30-day public notice in two newspapers, affidavits, and heavy indemnity bonds</td>
                     </tr>
                     <tr>
                       <td className="p-4 font-semibold">Agra Nagar Nigam Transfer</td>
                       <td className="p-4 bg-rose-50/20">Streamlines house tax record updates (Dakhil Kharij) across city zones</td>
-                      <td className="p-4 bg-slate-50/20">City assessors may delay name change until all legal heirs provide certified consent</td>
+                      <td className="p-4 bg-slate-50/20">City assessors may delay mutation until all legal heirs provide certified consent</td>
                     </tr>
                     <tr>
                       <td className="p-4 font-semibold">Legal Government Fee</td>
-                      <td className="p-4 bg-rose-50/20 font-bold text-[#C65378]">Flat ₹100 filing fee plus nominal scanning</td>
+                      <td className="p-4 bg-rose-50/20 font-bold text-[#C65378]">Flat ₹100 registration fee plus nominal scanning</td>
                       <td className="p-4 bg-slate-50/20 font-bold text-slate-700">₹0 government fee</td>
                     </tr>
                   </tbody>
@@ -670,15 +670,15 @@ export default function AgraLocationClient({ faqs }: Props) {
                   <span>JURISDICTION RULES</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  3. Is Probate Needed for Assets in Agra?
+                  3. Is Probate Mandatory for Properties in Agra?
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Probate is a court decree certifying the legal authenticity of a Will, granted by a court of competent area.
+                  Probate is a court decree certifying the legal authenticity of a Will, granted by a court of competent jurisdiction.
                   It confers legal office upon the executor to distribute the deceased Will maker&apos;s assets.
                 </p>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Under <strong>Section 213(2) read with Section 57(a) and (b) of the Indian Succession Act, 1925</strong>, probate is needed only for Wills made within the historical presidency towns of Mumbai, Kolkata, and Chennai, or where land and flats is situated within those presidency limits.
-                  <strong> Agra is not a presidency town.</strong>
+                  Probate is no longer mandatory anywhere in India. The Repealing and Amending Act, 2025 removed Section 213, the old rule for Mumbai, Kolkata, and Chennai.
+                  <strong> Heirs in Agra do not need it to use a valid Will.</strong>
                 </p>
               </div>
 
@@ -688,14 +688,14 @@ export default function AgraLocationClient({ faqs }: Props) {
                     UP Legal Exemption
                   </span>
                   <h3 className="font-bold text-base text-slate-900">
-                    Probate Non-Needed in Agra
+                    Probate Non-Compulsory in Agra
                   </h3>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                    The Allahabad High Court has consistently held that for Hindu, Sikh, Jain, and Buddhist Wills signed in Agra and Uttar Pradesh, getting court probate is not needed to set up title over local land or cash assets.
+                    The Allahabad High Court has consistently held that for Hindu, Sikh, Jain, and Buddhist Wills signed in Agra and Uttar Pradesh, getting court probate is not mandatory to establish title over local immovable or movable assets.
                   </p>
                   <div className="pt-2 text-xs text-slate-500 flex items-center gap-1.5">
                     <Check className="w-3.5 h-3.5 text-emerald-600" />
-                    <span>Saves years of civil court court fights and heavy court fees</span>
+                    <span>Saves years of civil court cases and heavy court fees</span>
                   </div>
                 </div>
 
@@ -704,14 +704,14 @@ export default function AgraLocationClient({ faqs }: Props) {
                     When Court Intervention Arises
                   </span>
                   <h3 className="font-bold text-base text-slate-900">
-                    When is Probate or Estate Advice Needed?
+                    When is Probate or Succession Advice Needed?
                   </h3>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                    While probate is a choice in Agra, families may still apply for Letters of Care or a Estate Paper if a contentious legal heir fights the Will in the Agra District Court, or if nationalized banks demand judicial sanction.
+                    While probate is optional in Agra, families may still apply for Letters of Administration or a Succession Certificate if a contentious legal heir fights the Will in the Agra District Court, or if nationalized banks demand judicial sanction.
                   </p>
                   <div className="pt-2 text-xs text-slate-500 flex items-center gap-1.5">
                     <AlertTriangle className="w-3.5 h-3.5 text-[#C65378]" />
-                    <span>A filed Will drastically minimizes any fight risks</span>
+                    <span>A registered Will drastically minimizes any fight risks</span>
                   </div>
                 </div>
               </div>
@@ -720,17 +720,17 @@ export default function AgraLocationClient({ faqs }: Props) {
               <div className="p-5 rounded-2xl bg-white border border-slate-200/90 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 shadow-xs">
                 <div>
                   <h4 className="font-bold text-sm text-slate-900">
-                    Do you also own real estate or family asset in Mumbai or Kolkata?
+                    Do you also own real estate or ancestral property in Mumbai or Kolkata?
                   </h4>
                   <p className="text-xs text-slate-600 mt-1">
-                    If your Agra Will encompasses assets located within Greater Mumbai, Kolkata, or Chennai, presidency town probate rules may apply to those specific assets.
+                    Probate is now optional in those cities too. A bank, housing society, or buyer there may still ask for it on high-value assets.
                   </p>
                 </div>
                 <Link
                   href="/tools/succession-calculator"
                   className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-slate-900 text-white text-xs font-bold hover:bg-slate-800 transition-colors shrink-0"
                 >
-                  <span>Check Estate Rights</span>
+                  <span>Check Succession Rights</span>
                   <ArrowRight className="w-3.5 h-3.5" />
                 </Link>
               </div>
@@ -747,8 +747,8 @@ export default function AgraLocationClient({ faqs }: Props) {
                   4. Agra SRO Offices &amp; SRO Directory
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Will filing across Agra district is administered by the Stamps and Filing Office of Uttar Pradesh (IGRSUP).
-                  Under Section 32 of the Filing Act, you can present your Will at the SRO office having area over your residence.
+                  Will registration across Agra district is administered by the Stamps and Registration Department of Uttar Pradesh (IGRSUP).
+                  Under Section 32 of the Registration Act, you can present your Will at the SRO office having jurisdiction over your residence.
                 </p>
               </div>
 
@@ -830,7 +830,7 @@ export default function AgraLocationClient({ faqs }: Props) {
                   <div className="flex items-center gap-2">
                     <ExternalLink className="w-4 h-4 text-amber-700 shrink-0" />
                     <span>
-                      Filing appointment slots must be pre-booked online via the UP IGRSUP portal (igrsup.gov.in) before visiting the SRO.
+                      Registration appointment slots must be pre-booked online via the UP IGRSUP portal (igrsup.gov.in) before visiting the SRO.
                     </span>
                   </div>
                   <a
@@ -856,7 +856,7 @@ export default function AgraLocationClient({ faqs }: Props) {
                   5. Area-Wise Will Drafting Services Across Agra Localities
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Looking for legally checked <strong>Will drafting services in Dayalbagh, Kamla Nagar, Civil Lines, or Sanjay Place</strong>? Our senior estate planning lawyers provide full legal drafting, UP IGRSUP portal slot booking, and SRO accompaniment tailored to the specific asset dynamics of Agra:
+                  Looking for legally checked <strong>Will drafting services in Dayalbagh, Kamla Nagar, Civil Lines, or Sanjay Place</strong>? Our senior estate planning lawyers provide full legal drafting, UP IGRSUP portal slot booking, and SRO accompaniment tailored to the specific property dynamics of Agra:
                 </p>
               </div>
 
@@ -887,7 +887,7 @@ export default function AgraLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Specialized <strong>Will drafting services in Dayalbagh</strong> and Swami Bagh for peaceful home bungalows, retired educationists, family savings, and independent plots, making sure seamless estate without inter-family contention.
+                      Specialized <strong>Will drafting services in Dayalbagh</strong> and Swami Bagh for peaceful bungalows, retired educationists, family savings, and independent plots, ensuring seamless inheritance without inter-family contention.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -921,7 +921,7 @@ export default function AgraLocationClient({ faqs }: Props) {
                     <div className="flex items-center justify-between gap-2">
                       <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-rose-50 text-[#C65378] border border-rose-100">
                         <MapPin className="w-3.5 h-3.5" />
-                        North-East Shop &amp; Homes
+                        North-East Commercial &amp; Homes
                       </span>
                       <span className="text-[11px] font-semibold text-slate-500 bg-slate-100 px-2.5 py-1 rounded-lg">
                         SRO Agra III (Khandari)
@@ -941,7 +941,7 @@ export default function AgraLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Leading <strong>Will drafting services in Kamla Nagar</strong> and Balkeshwar for multi-generational business families, trading house owners, shop storefronts, and mutual fund investment portfolios.
+                      Leading <strong>Will drafting services in Kamla Nagar</strong> and Balkeshwar for multi-generational business families, trading house owners, commercial storefronts, and mutual fund investment portfolios.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -950,7 +950,7 @@ export default function AgraLocationClient({ faqs }: Props) {
                         <span>SRO Hub: Transport Nagar / Khandari Office Annex</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Rapid e-token generation on igrsup.gov.in, lawyer review, and Book III filing for Kamla Nagar residents.
+                        Rapid e-token generation on igrsup.gov.in, lawyer review, and Book III registration for Kamla Nagar residents.
                       </p>
                     </div>
                   </div>
@@ -975,7 +975,7 @@ export default function AgraLocationClient({ faqs }: Props) {
                     <div className="flex items-center justify-between gap-2">
                       <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-rose-50 text-[#C65378] border border-rose-100">
                         <MapPin className="w-3.5 h-3.5" />
-                        Shop &amp; Financial Heart
+                        Commercial &amp; Financial Heart
                       </span>
                       <span className="text-[11px] font-semibold text-slate-500 bg-slate-100 px-2.5 py-1 rounded-lg">
                         SRO Agra I (Civil Lines)
@@ -989,13 +989,13 @@ export default function AgraLocationClient({ faqs }: Props) {
                     <div className="flex flex-wrap gap-1.5 text-[11px] text-slate-600">
                       <span className="px-2 py-0.5 rounded-md bg-slate-100 font-medium">Sanjay Place Complex</span>
                       <span className="px-2 py-0.5 rounded-md bg-slate-100 font-medium">Hariparwat Crossing</span>
-                      <span className="px-2 py-0.5 rounded-md bg-slate-100 font-medium">MG Road Shop</span>
+                      <span className="px-2 py-0.5 rounded-md bg-slate-100 font-medium">MG Road Commercial</span>
                       <span className="px-2 py-0.5 rounded-md bg-slate-100 font-medium">Raja Ki Mandi</span>
                       <span className="px-2 py-0.5 rounded-md bg-slate-100 font-medium">Professors Colony</span>
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      High-net-worth <strong>Will drafting services in Civil Lines</strong> and Sanjay Place for corporate office spaces, shop complexes, doctor clinics, equity portfolios, and Will trust formations.
+                      High-net-worth <strong>Will drafting services in Civil Lines</strong> and Sanjay Place for corporate office spaces, commercial complexes, doctor clinics, equity portfolios, and testamentary trust formations.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1058,7 +1058,7 @@ export default function AgraLocationClient({ faqs }: Props) {
                         <span>SRO Hub: Tehsil Sadar Compound, Near Agra Cantt</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Hospitality asset ring-fencing, partnership share estate, and dedicated lawyer guidance at SRO Sadar.
+                        Hospitality asset ring-fencing, partnership share succession, and dedicated lawyer guidance at SRO Sadar.
                       </p>
                     </div>
                   </div>
@@ -1103,7 +1103,7 @@ export default function AgraLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Structured <strong>Will drafting services in Shastri Puram</strong> and Sikandra for Agra Development Office (ADA) home plots, duplex villas, and MSME footwear workshop premises.
+                      Structured <strong>Will drafting services in Shastri Puram</strong> and Sikandra for Agra Development Authority (ADA) housing plots, duplex villas, and MSME footwear workshop premises.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1112,7 +1112,7 @@ export default function AgraLocationClient({ faqs }: Props) {
                         <span>SRO Hub: Transport Nagar Sub-Registry Wing</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        ADA allotment paper review, fast name change advice, and prompt IGRSUP e-appointment booking.
+                        ADA allotment paper review, fast mutation advice, and prompt IGRSUP e-appointment booking.
                       </p>
                     </div>
                   </div>
@@ -1157,7 +1157,7 @@ export default function AgraLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Reliable <strong>Will drafting services in Sadar Bazar</strong> and Agra Cantt for retail store owners, shop premises, cantonment boundary residences, and family family jewellery bequests.
+                      Reliable <strong>Will drafting services in Sadar Bazar</strong> and Agra Cantt for retail store owners, commercial premises, cantonment boundary residences, and ancestral family jewellery bequests.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1166,7 +1166,7 @@ export default function AgraLocationClient({ faqs }: Props) {
                         <span>SRO Hub: Tehsil Sadar Office Annex</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Complete support for cantonment board asset check and SRO filing signing.
+                        Complete support for cantonment board property check and SRO registration signing.
                       </p>
                     </div>
                   </div>
@@ -1191,7 +1191,7 @@ export default function AgraLocationClient({ faqs }: Props) {
                     <div className="flex items-center justify-between gap-2">
                       <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-rose-50 text-[#C65378] border border-rose-100">
                         <MapPin className="w-3.5 h-3.5" />
-                        Plant &amp; Leather Manufacturing
+                        Industrial &amp; Leather Manufacturing
                       </span>
                       <span className="text-[11px] font-semibold text-slate-500 bg-slate-100 px-2.5 py-1 rounded-lg">
                         SRO Agra III (Khandari)
@@ -1203,15 +1203,15 @@ export default function AgraLocationClient({ faqs }: Props) {
                     </h3>
 
                     <div className="flex flex-wrap gap-1.5 text-[11px] text-slate-600">
-                      <span className="px-2 py-0.5 rounded-md bg-slate-100 font-medium">Nunhai Plant Estate</span>
+                      <span className="px-2 py-0.5 rounded-md bg-slate-100 font-medium">Nunhai Industrial Estate</span>
                       <span className="px-2 py-0.5 rounded-md bg-slate-100 font-medium">Foundry Nagar</span>
-                      <span className="px-2 py-0.5 rounded-md bg-slate-100 font-medium">Rambagh Plant Wing</span>
+                      <span className="px-2 py-0.5 rounded-md bg-slate-100 font-medium">Rambagh Industrial Wing</span>
                       <span className="px-2 py-0.5 rounded-md bg-slate-100 font-medium">Shahdara Link Road</span>
                       <span className="px-2 py-0.5 rounded-md bg-slate-100 font-medium">Trans-Yamuna Phase 1</span>
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Enterprise <strong>Will drafting services in Nunhai</strong> and Foundry Nagar for shoe factory land, cast-iron foundries, machinery assets, export receivables, and partnership business estate.
+                      Enterprise <strong>Will drafting services in Nunhai</strong> and Foundry Nagar for shoe factory land, cast-iron foundries, machinery assets, export receivables, and partnership business succession.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1220,7 +1220,7 @@ export default function AgraLocationClient({ faqs }: Props) {
                         <span>SRO Hub: Trans-Yamuna Office Wing</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Corporate asset ring-fencing, factory deed reviews, and expedited Book III filing for plant promoters.
+                        Corporate asset ring-fencing, factory deed reviews, and expedited Book III registration for industrial promoters.
                       </p>
                     </div>
                   </div>
@@ -1265,7 +1265,7 @@ export default function AgraLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Farm <strong>Will drafting services in Fatehabad</strong> and Shamsabad under Section 107 of the UP Revenue Code, 2006 for farm holdings, cold storages, and family rural assets.
+                      Farm <strong>Will drafting services in Fatehabad</strong> and Shamsabad under Section 107 of the UP Revenue Code, 2006 for farm holdings, cold storages, and ancestral rural properties.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1274,7 +1274,7 @@ export default function AgraLocationClient({ faqs }: Props) {
                         <span>SRO Hub: Tehsil Fatehabad Office Campus</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Khatauni check, UP Bhulekh name change alignment, and physical lawyer support at SRO Fatehabad.
+                        Khatauni check, UP Bhulekh mutation alignment, and physical lawyer support at SRO Fatehabad.
                       </p>
                     </div>
                   </div>
@@ -1303,10 +1303,10 @@ export default function AgraLocationClient({ faqs }: Props) {
                   <span>STEP-BY-STEP SOP</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  6. Step-by-Step SOP: Will Drafting to Filing
+                  6. Step-by-Step SOP: Will Drafting to Registration
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Follow this checked standard operating step to prepare, execute, and optionally register your Will in Agra:
+                  Follow this checked standard operating process to prepare, execute, and optionally register your Will in Agra:
                 </p>
               </div>
 
@@ -1318,10 +1318,10 @@ export default function AgraLocationClient({ faqs }: Props) {
                   </span>
                   <div className="space-y-1">
                     <h3 className="font-bold text-sm sm:text-base text-slate-900">
-                      Inventory Assets &amp; Identify Heirs
+                      Inventory Assets &amp; Identify Beneficiaries
                     </h3>
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Compile a complete list of your assets in Agra and beyond. Include ADA allotment numbers, filed sale deeds, Nagar Nigam house tax assessments, factory assets, bank folios, and farm Khatauni details. Appoint a trustworthy executor.
+                      Compile a complete list of your properties in Agra and beyond. Include ADA allotment numbers, registered sale deeds, Nagar Nigam house tax assessments, factory assets, bank folios, and farm Khatauni details. Appoint a trustworthy executor.
                     </p>
                   </div>
                 </div>
@@ -1333,10 +1333,10 @@ export default function AgraLocationClient({ faqs }: Props) {
                   </span>
                   <div className="space-y-1">
                     <h3 className="font-bold text-sm sm:text-base text-slate-900">
-                      Draft Legal Will with Estate Lawyer
+                      Draft Legal Will with Succession Lawyer
                     </h3>
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Work with our specialized estate lawyers to structure custom clauses. Include clear revocation of prior Wills, specific bequests, survivorship terms, and a residual clause to cover any future acquisitions.
+                      Work with our specialized succession lawyers to structure custom clauses. Include clear revocation of prior Wills, specific bequests, survivorship terms, and a residual clause to cover any future acquisitions.
                     </p>
                   </div>
                 </div>
@@ -1366,7 +1366,7 @@ export default function AgraLocationClient({ faqs }: Props) {
                       Book UP IGRSUP Appointment Online
                     </h3>
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Log in to the Stamps and Filing portal (igrsup.gov.in) and enter the Paper Filing portal. Select your local Agra SRO office, upload party information, pay the ₹100 filing fee online, and download the e-appointment token.
+                      Log in to the Stamps and Registration portal (igrsup.gov.in) and enter the Paper Registration portal. Select your local Agra SRO office, upload party information, pay the ₹100 registration fee online, and download the e-appointment token.
                     </p>
                   </div>
                 </div>
@@ -1381,7 +1381,7 @@ export default function AgraLocationClient({ faqs }: Props) {
                       Complete Biometric Check at Agra SRO
                     </h3>
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Visit the SRO office during your scheduled slot with both witnesses, original Aadhaar cards, and passport photos. The officer records biometric fingerprints, takes live webcam photos, files the Will into Book III records, and issues your filed paper.
+                      Visit the SRO office during your scheduled slot with both witnesses, original Aadhaar cards, and passport photos. The officer records biometric fingerprints, takes live webcam photos, files the Will into Book III records, and issues your registered paper.
                     </p>
                   </div>
                 </div>
@@ -1396,17 +1396,17 @@ export default function AgraLocationClient({ faqs }: Props) {
                   <span>DOORSTEP CONVENIENCE</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  7. Section 31 Doorstep SRO Filing in Agra
+                  7. Section 31 Doorstep SRO Registration in Agra
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
                   Visiting crowded government registry offices in Civil Lines or Sadar can be demanding for elderly citizens, bedridden Will makers, or hospital patients.
-                  <strong> Section 31 of the Filing Act, 1908</strong> allows the SRO to visit the Will maker&apos;s residence or hospital room under exceptional circumstances.
+                  <strong> Section 31 of the Registration Act, 1908</strong> allows the SRO to visit the Will maker&apos;s residence or hospital room under exceptional circumstances.
                 </p>
               </div>
 
               <div className="rounded-3xl bg-white border border-slate-200/90 p-6 md:p-8 shadow-xs space-y-5">
                 <h3 className="text-lg font-bold text-slate-900">
-                  How Home Filing Works Across Agra:
+                  How Home Registration Works Across Agra:
                 </h3>
 
                 <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
@@ -1414,9 +1414,9 @@ export default function AgraLocationClient({ faqs }: Props) {
                     <span className="w-7 h-7 rounded-lg bg-rose-100 text-[#C65378] flex items-center justify-center font-bold text-xs">
                       1
                     </span>
-                    <h4 className="font-bold text-sm text-slate-900">Doctor Fitness Paper</h4>
+                    <h4 className="font-bold text-sm text-slate-900">Doctor Fitness Certificate</h4>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      A filed MBBS practitioner examines the Will maker and certifies sound mental capacity while noting physical inability to travel to the SRO.
+                      A registered MBBS practitioner examines the Will maker and certifies sound mental capacity while noting physical inability to travel to the SRO.
                     </p>
                   </div>
 
@@ -1424,9 +1424,9 @@ export default function AgraLocationClient({ faqs }: Props) {
                     <span className="w-7 h-7 rounded-lg bg-rose-100 text-[#C65378] flex items-center justify-center font-bold text-xs">
                       2
                     </span>
-                    <h4 className="font-bold text-sm text-slate-900">SRO Commission Form</h4>
+                    <h4 className="font-bold text-sm text-slate-900">SRO Commission Application</h4>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Our legal team files a formal Section 31 petition before the concerned Agra SRO along with the doctor&apos;s paper and pays the official commission visit fee.
+                      Our legal team files a formal Section 31 petition before the concerned Agra SRO along with the doctor&apos;s certificate and pays the official commission visit fee.
                     </p>
                   </div>
 
@@ -1458,7 +1458,7 @@ export default function AgraLocationClient({ faqs }: Props) {
                   <span>PREPARATION CHECKLIST</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  8. Needed Paper Checklist for Agra Wills
+                  8. Mandatory Paper Checklist for Agra Wills
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
                   Keep these checked records ready before signing and registering your Will in Agra:
@@ -1525,20 +1525,20 @@ export default function AgraLocationClient({ faqs }: Props) {
                 {/* ASSET 1 */}
                 <div className="bg-white rounded-2xl border border-slate-200/90 p-5 shadow-xs space-y-2">
                   <h3 className="font-bold text-sm sm:text-base text-slate-900">
-                    Agra Development Office (ADA) Home Plots &amp; Flats
+                    Agra Development Authority (ADA) Home Plots &amp; Flats
                   </h3>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                    ADA administers home schemes across Shastri Puram, Sikandra, and Dayalbagh. For filed Wills, ADA updates leasehold and freehold records smoothly. Plain Wills trigger costly newspaper publication notices and lengthy indemnity rules.
+                    ADA administers home schemes across Shastri Puram, Sikandra, and Dayalbagh. For registered Wills, ADA updates leasehold and freehold records smoothly. Unregistered Wills trigger costly newspaper publication notices and lengthy indemnity rules.
                   </p>
                 </div>
 
                 {/* ASSET 2 */}
                 <div className="bg-white rounded-2xl border border-slate-200/90 p-5 shadow-xs space-y-2">
                   <h3 className="font-bold text-sm sm:text-base text-slate-900">
-                    Agra Nagar Nigam Asset Tax Name Change (Dakhil Kharij)
+                    Agra Nagar Nigam Property Tax Mutation (Dakhil Kharij)
                   </h3>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                    City records (*Bhavan Kar*) for houses in Kamla Nagar, Civil Lines, or family Havelis in the old city require formal name substitution upon the owner&apos;s death. A filed Will accompanied by death papers avoids prolonged city delays.
+                    City records (*Bhavan Kar*) for houses in Kamla Nagar, Civil Lines, or ancestral Havelis in the old city require formal name substitution upon the owner&apos;s death. A registered Will accompanied by death certificates avoids prolonged city delays.
                   </p>
                 </div>
 
@@ -1555,10 +1555,10 @@ export default function AgraLocationClient({ faqs }: Props) {
                 {/* ASSET 4 */}
                 <div className="bg-white rounded-2xl border border-slate-200/90 p-5 shadow-xs space-y-2">
                   <h3 className="font-bold text-sm sm:text-base text-slate-900">
-                    Tourist Hospitality Assets &amp; Hotels on Fatehabad Road
+                    Tourist Hospitality Properties &amp; Hotels on Fatehabad Road
                   </h3>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                    Hotels, guest houses, and handicraft showrooms along the Tajganj and Fatehabad Road corridor need tailored estate structures. Defining management rights, leasehold interests, and dividend distributions prevents bitter partnership fights.
+                    Hotels, guest houses, and handicraft showrooms along the Tajganj and Fatehabad Road corridor need tailored succession structures. Defining management rights, leasehold interests, and dividend distributions prevents bitter partnership fights.
                   </p>
                 </div>
 
@@ -1582,10 +1582,10 @@ export default function AgraLocationClient({ faqs }: Props) {
                   <span>STATUTORY CHARGES</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  10. Filing Charges &amp; Zero Stamp Duty in UP
+                  10. Registration Charges &amp; Zero Stamp Duty in UP
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Unlike real estate sale deeds that attract 7% stamp duty in Uttar Pradesh, Will filing is heavily subsidized by the UP State Government:
+                  Unlike real estate sale deeds that attract 7% stamp duty in Uttar Pradesh, Will registration is heavily subsidized by the UP State Government:
                 </p>
               </div>
 
@@ -1598,8 +1598,8 @@ export default function AgraLocationClient({ faqs }: Props) {
 
                 <div className="bg-white rounded-2xl border border-slate-200/90 p-5 shadow-xs text-center space-y-1">
                   <span className="text-2xl font-black text-slate-900">₹100</span>
-                  <h4 className="font-bold text-xs uppercase tracking-wider text-slate-800">SRO Filing Fee</h4>
-                  <p className="text-[11px] text-slate-500">Fixed legal government filing fee across Agra</p>
+                  <h4 className="font-bold text-xs uppercase tracking-wider text-slate-800">SRO Registration Fee</h4>
+                  <p className="text-[11px] text-slate-500">Fixed legal government registration fee across Agra</p>
                 </div>
 
                 <div className="bg-white rounded-2xl border border-slate-200/90 p-5 shadow-xs text-center space-y-1">
@@ -1631,7 +1631,7 @@ export default function AgraLocationClient({ faqs }: Props) {
                   <div className="space-y-4">
                     <span className="text-xs font-bold uppercase tracking-wider text-slate-500">Standard</span>
                     <h3 className="font-extrabold text-xl text-slate-900">Online Will Drafting</h3>
-                    <div className="text-3xl font-black text-slate-900">₹1,990</div>
+                    <div className="text-3xl font-black text-slate-900">₹2,490</div>
                     <p className="text-xs text-slate-600 leading-relaxed">
                       Ideal for people with straightforward assets like an ADA plot or house, bank deposits, and mutual funds.
                     </p>
@@ -1650,7 +1650,7 @@ export default function AgraLocationClient({ faqs }: Props) {
                       </li>
                       <li className="flex items-center gap-2">
                         <Check className="w-3.5 h-3.5 text-emerald-600 shrink-0" />
-                        <span>Signing &amp; witness signing guide</span>
+                        <span>Signing &amp; attestation guide</span>
                       </li>
                     </ul>
                   </div>
@@ -1670,15 +1670,15 @@ export default function AgraLocationClient({ faqs }: Props) {
                   </span>
                   <div className="space-y-4">
                     <span className="text-xs font-bold uppercase tracking-wider text-[#C65378]">Professional</span>
-                    <h3 className="font-extrabold text-xl text-slate-900">Lawyer Talk &amp; Review</h3>
+                    <h3 className="font-extrabold text-xl text-slate-900">Lawyer Consultation &amp; Review</h3>
                     <div className="text-3xl font-black text-slate-900">₹4,990</div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Recommended for Agra families owning multiple assets, footwear businesses, or farmland.
+                      Recommended for Agra families owning multiple properties, footwear businesses, or farmland.
                     </p>
                     <ul className="text-xs text-slate-600 space-y-2 pt-2 border-t border-slate-100">
                       <li className="flex items-center gap-2">
                         <Check className="w-3.5 h-3.5 text-emerald-600 shrink-0" />
-                        <span>1-on-1 Senior Lawyer Talk</span>
+                        <span>1-on-1 Senior Lawyer Consultation</span>
                       </li>
                       <li className="flex items-center gap-2">
                         <Check className="w-3.5 h-3.5 text-emerald-600 shrink-0" />
@@ -1686,7 +1686,7 @@ export default function AgraLocationClient({ faqs }: Props) {
                       </li>
                       <li className="flex items-center gap-2">
                         <Check className="w-3.5 h-3.5 text-emerald-600 shrink-0" />
-                        <span>Doctor paper format included</span>
+                        <span>Doctor certificate format included</span>
                       </li>
                       <li className="flex items-center gap-2">
                         <Check className="w-3.5 h-3.5 text-emerald-600 shrink-0" />
@@ -1706,7 +1706,7 @@ export default function AgraLocationClient({ faqs }: Props) {
                 <div className="rounded-3xl bg-white border border-slate-200/90 p-6 shadow-xs flex flex-col justify-between">
                   <div className="space-y-4">
                     <span className="text-xs font-bold uppercase tracking-wider text-slate-500">Full</span>
-                    <h3 className="font-extrabold text-xl text-slate-900">Complete SRO Filing</h3>
+                    <h3 className="font-extrabold text-xl text-slate-900">Complete SRO Registration</h3>
                     <div className="text-3xl font-black text-slate-900">₹9,990</div>
                     <p className="text-xs text-slate-600 leading-relaxed">
                       Full turnkey service including UP IGRSUP booking and physical SRO or doorstep accompaniment.
@@ -1734,7 +1734,7 @@ export default function AgraLocationClient({ faqs }: Props) {
                     href="/contact"
                     className="mt-6 w-full py-2.5 rounded-xl bg-slate-900 text-white text-xs font-bold hover:bg-slate-800 transition-colors text-center cursor-pointer"
                   >
-                    Request Filing
+                    Request Registration
                   </a>
                 </div>
               </div>
@@ -1751,7 +1751,7 @@ export default function AgraLocationClient({ faqs }: Props) {
                   Frequently Asked Questions: Will Drafting in Agra
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Clear answers to key estate, filing, and asset transfer questions for Agra residents:
+                  Clear answers to key succession, registration, and property transfer questions for Agra residents:
                 </p>
               </div>
 
@@ -1808,19 +1808,19 @@ export default function AgraLocationClient({ faqs }: Props) {
               <div className="bg-white rounded-3xl border border-slate-200/90 p-6 shadow-xs space-y-4 text-xs sm:text-sm text-slate-700">
                 <div className="space-y-1">
                   <span className="font-bold text-slate-900 block">
-                    Indian Succession Act, 1925 (Sections 59, 61, 63, 67, 213):
+                    Indian Succession Act, 1925 (Sections 59, 61, 63, 67):
                   </span>
                   <p className="text-slate-600 leading-relaxed">
-                    Governs sound Will mind, voluntary consent, two-witness signing, and specifies that court probate is non-needed outside historical presidency limits.
+                    Governs sound Will mind, voluntary consent, two-witness signing, and signing rules. Section 213, the old probate rule, was removed in December 2025.
                   </p>
                 </div>
 
                 <div className="space-y-1 pt-2 border-t border-slate-100">
                   <span className="font-bold text-slate-900 block">
-                    Filing Act, 1908 (Sections 18(e), 31, 32, 51):
+                    Registration Act, 1908 (Sections 18(e), 31, 32, 51):
                   </span>
                   <p className="text-slate-600 leading-relaxed">
-                    Establishes that Will filing is a choice, authorizes Section 31 home visits for infirm or elderly Will makers, and mandates permanent custody in Book III archives.
+                    Establishes that Will registration is optional, authorizes Section 31 home visits for infirm or elderly Will makers, and mandates permanent custody in Book III archives.
                   </p>
                 </div>
 
@@ -1829,7 +1829,7 @@ export default function AgraLocationClient({ faqs }: Props) {
                     Indian Stamp Act, 1899 (Schedule I-B, Article 64 as applicable to UP):
                   </span>
                   <p className="text-slate-600 leading-relaxed">
-                    Grants complete exemption from ad-valorem stamp duty for Wills signed and presented for filing anywhere in the State of Uttar Pradesh.
+                    Grants complete exemption from ad-valorem stamp duty for Wills signed and presented for registration anywhere in the State of Uttar Pradesh.
                   </p>
                 </div>
 
@@ -1838,16 +1838,16 @@ export default function AgraLocationClient({ faqs }: Props) {
                     Uttar Pradesh Revenue Code, 2006 (Sections 107 &amp; 108):
                   </span>
                   <p className="text-slate-600 leading-relaxed">
-                    Governs Will estate of farm land held by Bhumidhars with transferable rights, subject to legal land ceiling limits and dependent welfare safeguards.
+                    Governs testamentary succession of farm land held by Bhumidhars with transferable rights, subject to legal land ceiling limits and dependent welfare safeguards.
                   </p>
                 </div>
 
                 <div className="space-y-1 pt-2 border-t border-slate-100">
                   <span className="font-bold text-slate-900 block">
-                    Allahabad High Court Precedents on Non-Presidency Probate:
+                    Allahabad High Court Precedents on Probate:
                   </span>
                   <p className="text-slate-600 leading-relaxed">
-                    Multiple Allahabad High Court decisions affirm that for assets in Agra and throughout Uttar Pradesh, an executor or legatee can set up rights without getting formal probate decrees.
+                    Multiple Allahabad High Court decisions affirm that for properties in Agra and throughout Uttar Pradesh, an executor or legatee can establish rights without getting formal probate decrees.
                   </p>
                 </div>
               </div>
@@ -1892,7 +1892,7 @@ export default function AgraLocationClient({ faqs }: Props) {
           >
             <div className="flex items-center justify-between pb-3 border-b border-slate-200">
               <span className="font-bold text-sm text-slate-900">
-                Visual Blueprint: Agra Will Drafting &amp; SRO Filing Architecture
+                Visual Blueprint: Agra Will Drafting &amp; SRO Registration Architecture
               </span>
               <button
                 type="button"

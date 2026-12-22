@@ -210,7 +210,7 @@ export default function KarnatakaPouthiKhataClient() {
     feeBreakdown = "2% of Stamp Duty (deed) or Notified Municipal Fee";
     legalProvision = "BBMP Act 2020 / Karnataka Municipalities Rules";
     legalRationale =
-      "Bhoomi Pahani (RTC) applies only to agricultural and revenue survey land. Urban city sites and flats inside BBMP or municipal limits do not use Pouthi Khata on Bhoomi. You must apply for urban Khata Transfer through e-Aasthi or Sakala.";
+      "Bhoomi Pahani (RTC) applies only to agricultural and revenue survey land. City sites and flats inside BBMP or municipal limits do not use Pouthi Khata on Bhoomi. You must apply for urban Khata Transfer through e-Aasthi or Sakala.";
     actionPlan =
       "Keep the parent title deed, Death Certificate, Family Tree, latest tax paid receipt, and EC ready. Apply online on the municipal e-Aasthi or Sakala portal.";
   } else if (landType === "gram_panchayat_eswathu") {
@@ -587,7 +587,7 @@ Deponent Signature: _______________  Date: [DD/MM/YYYY]`;
                 <p>
                   Pouthi Khata follows Sections 128 and 129 of the Karnataka Land Revenue Act,
                   1964. Remember one core legal rule: a Pahani entry tracks land tax and possession.
-                  It does not create final civil title if a title fight goes to court.
+                  It does not create final civil title if a title dispute goes to court.
                 </p>
               </div>
             </section>
@@ -680,7 +680,7 @@ Deponent Signature: _______________  Date: [DD/MM/YYYY]`;
                         {
                           id: "unregistered_will",
                           label: "Unregistered Will",
-                          desc: "Signed Will on plain paper without SRO filing",
+                          desc: "Signed Will on plain paper without SRO registration",
                         },
                         {
                           id: "court_decree",

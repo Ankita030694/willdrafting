@@ -119,38 +119,38 @@ const INITIAL_CHECKLIST = [
   },
   {
     id: "item-2",
-    label: "Original Aadhaar Card & PAN of the Will maker",
-    detail: "Required for biometric thumbprint scanning and live webcam photograph capture on the IGR Maharashtra SARITA / e-Stepin system.",
+    label: "Aadhaar Card & PAN of the Will maker",
+    detail: "Required for biometric thumbprint scanning and live webcam photo capture on the IGR Maharashtra SARITA / e-Stepin system.",
     checked: true,
   },
   {
     id: "item-3",
-    label: "Two Independent Adult Witnesses with Aadhaar",
-    detail: "Both witnesses must carry original government photo IDs and must not be heirs receiving any asset under the Will.",
+    label: "Two Neutral Adult Witnesses with Aadhaar",
+    detail: "Both witnesses must carry original government photo IDs and must not be beneficiaries receiving any asset under the Will.",
     checked: true,
   },
   {
     id: "item-4",
-    label: "Doctor Sound Mind Note (For Seniors)",
-    detail: "Issued by a filed MBBS medical practitioner certifying sound mind, memory, and understanding to eliminate sound mind fights.",
+    label: "Doctor Mental Fitness Certificate (For Seniors)",
+    detail: "Issued by a registered MBBS medical practitioner certifying sound mind, memory, and understanding to end sound mind fights.",
     checked: true,
   },
   {
     id: "item-5",
-    label: "Cooperative Housing Society Share Papers & Index II",
-    detail: "Clear title records showing flat number, society filing details, and filed conveyance/sale deeds across Maharashtra.",
+    label: "Cooperative Housing Society Share Certificates & Index II",
+    detail: "Clear title records showing flat number, society filing details, and registered conveyance/sale deeds across Maharashtra.",
     checked: true,
   },
   {
     id: "item-6",
     label: "Farm Land 7/12 & 8A Extracts (For Rural Lands)",
-    detail: "Recent computerized Satbara Utara showing exact gut numbers, taluka, and name change entry numbers (Ferfar).",
+    detail: "Recent digital Satbara Utara showing exact gut numbers, taluka, and mutation entry numbers (Ferfar).",
     checked: false,
   },
   {
     id: "item-7",
     label: "IGR Maharashtra e-Stepin Token & Fee Challan",
-    detail: "Appointment slot receipt downloaded from igrmaharashtra.gov.in confirming payment of nominal ₹100 filing fee.",
+    detail: "Appointment slot receipt downloaded from igrmaharashtra.gov.in confirming payment of small ₹100 filing fee.",
     checked: true,
   },
 ];
@@ -248,7 +248,7 @@ export default function MaharashtraLocationClient({ faqs }: Props) {
               </h1>
 
               <p className="text-base sm:text-lg text-slate-200 leading-relaxed font-normal max-w-2xl">
-                Protect your Mumbai, Pune, Nagpur, and statewide assets with legally sound Will planning.
+                Protect your Mumbai, Pune, Nagpur, and statewide assets with sound Will planning.
                 Navigate Bombay High Court probate rules, IGR Maharashtra e-Stepin filing, and cooperative housing society nominations with certified estate lawyers.
               </p>
 
@@ -266,7 +266,7 @@ export default function MaharashtraLocationClient({ faqs }: Props) {
                   className="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-full bg-white/10 text-white font-bold text-sm sm:text-base hover:bg-white/15 transition-all border border-white/20 text-center"
                 >
                   <MapPin className="w-4 h-4 text-rose-300" />
-                  <span>Maharashtra SRO Directory</span>
+                  <span>Maharashtra SRO List</span>
                 </a>
               </div>
 
@@ -337,7 +337,7 @@ export default function MaharashtraLocationClient({ faqs }: Props) {
             {/* Stat 3 */}
             <div className="bg-white/70 sm:bg-transparent rounded-xl sm:rounded-none p-2.5 sm:p-3 border border-[#172228]/10 sm:border-0 md:border-l md:border-[#172228]/10 shadow-2xs sm:shadow-none flex flex-col items-center justify-center">
               <span className="block text-sm min-[390px]:text-base sm:text-xl lg:text-2xl font-extrabold text-[#172228] tracking-tight leading-tight whitespace-nowrap">
-                Section 213 Rule
+                Probate Now Optional
               </span>
               <span className="text-[9px] min-[390px]:text-[10px] sm:text-xs font-bold uppercase tracking-wider text-[#55636D] mt-1 leading-tight">
                 Mumbai vs Rest of State
@@ -475,10 +475,10 @@ export default function MaharashtraLocationClient({ faqs }: Props) {
 
               <div className="prose prose-slate max-w-none text-slate-700 text-sm sm:text-base leading-relaxed space-y-4">
                 <p>
-                  Maharashtra stands as India&apos;s shop capital and highest-value real estate landscape. From multi-crore cooperative housing society apartments in South Mumbai, Bandra, and Pune, to sprawling IT corridor condominiums in Hinjewadi, Kharadi, and Thane, estate split in Maharashtra carries unique legal complexities.
+                  Maharashtra stands as India&apos;s commercial capital and highest-value real estate landscape. From multi-crore cooperative housing society apartments in South Mumbai, Bandra, and Pune, to sprawling IT corridor condominiums in Hinjewadi, Kharadi, and Thane, estate split in Maharashtra carries unique legal complexities.
                 </p>
                 <p>
-                  Estate planning across Maharashtra requires meticulous alignment with three distinct legal pillars: the territorial probate rules under <strong>Section 213 of the Indian Succession Act, 1925</strong> (which differentiates Mumbai presidency limits from the rest of Maharashtra), the <strong>Maharashtra Co-operative Societies Act, 1960</strong> regarding nominal society memberships, and the <strong>Maharashtra Stamp Act</strong> making sure complete stamp duty exemption for Will papers.
+                  Succession planning across Maharashtra requires meticulous alignment with three distinct legal pillars: the <strong>Repealing and Amending Act, 2025</strong> (which made probate optional in Mumbai, as it already was in the rest of Maharashtra), the <strong>Maharashtra Co-operative Societies Act, 1960</strong> about small society memberships, and the <strong>Maharashtra Stamp Act</strong> ensuring complete stamp duty exemption for Will papers.
                 </p>
               </div>
 
@@ -491,7 +491,7 @@ export default function MaharashtraLocationClient({ faqs }: Props) {
                   <div>
                     <h3 className="font-extrabold text-slate-900 text-sm mb-1">₹0 Stamp Duty on Maharashtra Wills</h3>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Under Article 64 of Schedule I of the Maharashtra Stamp Act, Wills are entirely exempt from stamp duty. Costly stamp paper is completely unnecessary.
+                      Under Article 64 of Schedule I of the Maharashtra Stamp Act, Wills are entirely exempt from stamp duty. Costly stamp paper is fully unnecessary.
                     </p>
                   </div>
                 </div>
@@ -501,9 +501,9 @@ export default function MaharashtraLocationClient({ faqs }: Props) {
                     <Scale className="w-5 h-5" />
                   </div>
                   <div>
-                    <h3 className="font-extrabold text-slate-900 text-sm mb-1">Section 213 Dual Territorial Rule</h3>
+                    <h3 className="font-extrabold text-slate-900 text-sm mb-1">One Probate Rule for the Whole State</h3>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Probate is needed for Mumbai presidency assets, but legally a choice for Pune, Nagpur, Nashik, and all non-presidency Maharashtra districts.
+                      Since December 2025, probate is a choice in Mumbai, just as it is in Pune, Nagpur, Nashik, and every other district.
                     </p>
                   </div>
                 </div>
@@ -515,7 +515,7 @@ export default function MaharashtraLocationClient({ faqs }: Props) {
                   <div>
                     <h3 className="font-extrabold text-slate-900 text-sm mb-1">CHS Nominee vs Beneficial Legal Heir</h3>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Under Section 30 of the MCS Act, a society nominee acts strictly as a trustee. A filed Will guarantees undisputed title transfer to intended heirs.
+                      Under Section 30 of the MCS Act, a society nominee acts strictly as a trustee. A registered Will guarantees undisputed title transfer to intended beneficiaries.
                     </p>
                   </div>
                 </div>
@@ -525,9 +525,9 @@ export default function MaharashtraLocationClient({ faqs }: Props) {
                     <Home className="w-5 h-5" />
                   </div>
                   <div>
-                    <h3 className="font-extrabold text-slate-900 text-sm mb-1">Section 31 Doorstep SRO Filing</h3>
+                    <h3 className="font-extrabold text-slate-900 text-sm mb-1">Section 31 Doorstep SRO Registration</h3>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Senior citizens and bedridden Will makers can request official SRO home visits with mobile biometric kits upon doctor certification.
+                      Seniors and bedridden Will makers can request SRO home visits with mobile biometric kits upon doctor certification.
                     </p>
                   </div>
                 </div>
@@ -543,7 +543,7 @@ export default function MaharashtraLocationClient({ faqs }: Props) {
                   STATUTORY GOVERNANCE
                 </span>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  1. Will Drafting &amp; Estate Laws in Maharashtra
+                  1. Will Drafting &amp; Succession Laws in Maharashtra
                 </h3>
               </div>
 
@@ -572,7 +572,7 @@ export default function MaharashtraLocationClient({ faqs }: Props) {
                         Will maker must possess sound mind (sound mind, memory, and age of majority).
                       </td>
                       <td className="py-4 px-4 sm:px-6 text-slate-600">
-                        Senior citizens benefit from attaching an MBBS medical paper to preempt incapacity fights.
+                        Seniors benefit from attaching an MBBS medical certificate to preempt incapacity fights.
                       </td>
                     </tr>
                     <tr className="hover:bg-slate-50 transition-colors">
@@ -580,10 +580,10 @@ export default function MaharashtraLocationClient({ faqs }: Props) {
                         Section 63, Indian Succession Act, 1925
                       </td>
                       <td className="py-4 px-4 sm:px-6">
-                        Witness Signing by at least two independent adult witnesses who saw the Will maker sign.
+                        Witness Signing by at least two neutral adult witnesses who saw the Will maker sign.
                       </td>
                       <td className="py-4 px-4 sm:px-6 text-slate-600">
-                        Heirs or their spouses should NEVER sign as witnesses to protect bequest validity.
+                        Beneficiaries or their spouses should NEVER sign as witnesses to protect bequest validity.
                       </td>
                     </tr>
                     <tr className="hover:bg-slate-50 transition-colors">
@@ -599,13 +599,13 @@ export default function MaharashtraLocationClient({ faqs }: Props) {
                     </tr>
                     <tr className="hover:bg-slate-50 transition-colors">
                       <td className="py-4 px-4 sm:px-6 font-bold text-slate-900">
-                        Section 18(e), Filing Act, 1908
+                        Section 18(e), Registration Act, 1908
                       </td>
                       <td className="py-4 px-4 sm:px-6">
-                        Filing of Wills remains legally a choice before Maharashtra Sub-Registrars.
+                        Registration of Wills remains legally optional before Maharashtra Sub-Registrars.
                       </td>
                       <td className="py-4 px-4 sm:px-6 text-slate-600">
-                        Filing under Book III creates an unassailable government record that accelerates city name change.
+                        Filing under Book III creates an unassailable government record that accelerates city mutation.
                       </td>
                     </tr>
                     <tr className="hover:bg-slate-50 transition-colors">
@@ -616,7 +616,7 @@ export default function MaharashtraLocationClient({ faqs }: Props) {
                         Nomination in housing societies transfers membership as a fiduciary, not beneficial title.
                       </td>
                       <td className="py-4 px-4 sm:px-6 text-slate-600">
-                        A valid Will is essential to make sure intended family heirs receive unencumbered title to CHS flats.
+                        A valid Will is key to ensure intended family heirs receive unencumbered title to CHS flats.
                       </td>
                     </tr>
                   </tbody>
@@ -625,7 +625,7 @@ export default function MaharashtraLocationClient({ faqs }: Props) {
             </section>
 
             {/* -----------------------------------------------------------------
-                SECTION 3: BOMBAY HIGH COURT PROBATE RULES (SECTION 213 ISA)
+                SECTION 3: BOMBAY HIGH COURT PROBATE RULES
                 ----------------------------------------------------------------- */}
             <section id="probate-area-rules" className="scroll-mt-24 space-y-6">
               <div className="border-b border-slate-200/80 pb-4">
@@ -633,42 +633,42 @@ export default function MaharashtraLocationClient({ faqs }: Props) {
                   JUDICIAL JURISDICTION
                 </span>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  2. Bombay High Court Probate Rules: Section 213 ISA
+                  2. Bombay High Court Probate Rules: Now Optional Across India
                 </h3>
               </div>
 
               <div className="prose prose-slate max-w-none text-slate-700 text-sm sm:text-base leading-relaxed space-y-4">
                 <p>
-                  The most widely misunderstood legal issue in Maharashtra estate law is the rule for court probate. Under Section 213(1) read with Section 57(a) &amp; (b) of the Indian Succession Act, 1925, Maharashtra has a distinct territorial division established during the British Presidency management:
+                  Many families still believe a Mumbai Will is useless without probate. That was the rule until December 2025. The Repealing and Amending Act, 2025 then removed Section 213 of the Indian Succession Act, so one rule now covers the whole state:
                 </p>
               </div>
 
               {/* DUAL JURISDICTION COMPARISON CARDS */}
               <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-                {/* Mumbai Presidency Limits */}
+                {/* Mumbai */}
                 <div className="rounded-3xl bg-white border-2 border-rose-200 p-6 shadow-sm space-y-4">
                   <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-rose-100 text-[#C65378] text-xs font-bold">
                     <AlertTriangle className="w-3.5 h-3.5" />
-                    <span>MUMBAI PRESIDENCY JURISDICTION</span>
+                    <span>MUMBAI</span>
                   </div>
                   <h3 className="font-extrabold text-lg text-slate-900">
-                    Probate is Statutorily Needed
+                    Probate is Now Optional
                   </h3>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                    If a Will is made by a Hindu, Buddhist, Sikh, or Jain within the Ordinary Original Civil Area of the High Court of Bombay (the historic island city of Mumbai and designated presidency limits), or if land and flats bequeathed under the Will are situated inside Mumbai presidency limits, <strong>Section 213 mandates court probate</strong>.
+                    Heirs in Mumbai can rely on a valid Will without probate. You may still apply to the Bombay High Court by choice, and it can help with a dispute or a high-value asset. <strong>If the person died before 20 December 2025, ask a lawyer first, as the old rule may still matter.</strong>
                   </p>
                   <ul className="text-xs text-slate-600 space-y-2 pt-2 border-t border-slate-100">
                     <li className="flex items-center gap-2">
                       <Check className="w-3.5 h-3.5 text-[#C65378] shrink-0" />
-                      <span>Cooperative societies in Mumbai routinely demand probate for title transfer.</span>
+                      <span>Some housing societies in Mumbai may still ask for probate before a transfer.</span>
                     </li>
                     <li className="flex items-center gap-2">
                       <Check className="w-3.5 h-3.5 text-[#C65378] shrink-0" />
-                      <span>Banks and mutual fund depositories require probate for high-value claims.</span>
+                      <span>Some banks may ask for a court order on high-value claims.</span>
                     </li>
                     <li className="flex items-center gap-2">
                       <Check className="w-3.5 h-3.5 text-[#C65378] shrink-0" />
-                      <span>Petition filed before the Will &amp; Without a Will Division of Bombay High Court.</span>
+                      <span>A probate petition, if you choose it, goes to the Will &amp; Without a Will Division of Bombay High Court.</span>
                     </li>
                   </ul>
                   <div className="pt-2">
@@ -689,23 +689,23 @@ export default function MaharashtraLocationClient({ faqs }: Props) {
                     <span>REST OF MAHARASHTRA JURISDICTION</span>
                   </div>
                   <h3 className="font-extrabold text-lg text-slate-900">
-                    Probate is Legally A Choice
+                    Probate Was Always a Choice
                   </h3>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                    For all other cities and districts in Maharashtra—including Pune, Pimpri-Chinchwad, Nagpur, Nashik, Chhatrapati Sambhajinagar, Thane, Navi Mumbai, Kolhapur, and Solapur—<strong>probate is strictly non-needed</strong> under settled Supreme Court precedents (<em>Clarence Pais v. Union of India</em>) and Bombay High Court rulings.
+                    For all other cities and districts in Maharashtra—including Pune, Pimpri-Chinchwad, Nagpur, Nashik, Chhatrapati Sambhajinagar, Thane, Navi Mumbai, Kolhapur, and Solapur—<strong>probate is strictly non-compulsory</strong> under settled Supreme Court precedents (<em>Clarence Pais v. Union of India</em>) and Bombay High Court rulings.
                   </p>
                   <ul className="text-xs text-slate-600 space-y-2 pt-2 border-t border-slate-100">
                     <li className="flex items-center gap-2">
                       <Check className="w-3.5 h-3.5 text-emerald-600 shrink-0" />
-                      <span>City corporations (PMC, PCMC, NMC) mutate asset without probate.</span>
+                      <span>City corporations (PMC, PCMC, NMC) mutate property without probate.</span>
                     </li>
                     <li className="flex items-center gap-2">
                       <Check className="w-3.5 h-3.5 text-emerald-600 shrink-0" />
-                      <span>Filed Will serves as authoritative proof before housing societies.</span>
+                      <span>Registered Will serves as trusted proof before housing societies.</span>
                     </li>
                     <li className="flex items-center gap-2">
                       <Check className="w-3.5 h-3.5 text-emerald-600 shrink-0" />
-                      <span>Court intervention is needed only if a disappointed heir files a civil fight.</span>
+                      <span>Court intervention is needed only if a disappointed heir files a civil dispute.</span>
                     </li>
                   </ul>
                   <div className="pt-2">
@@ -713,7 +713,7 @@ export default function MaharashtraLocationClient({ faqs }: Props) {
                       href="/tools/probate-checker"
                       className="text-xs font-bold text-slate-800 hover:text-slate-950 inline-flex items-center gap-1.5"
                     >
-                      <span>Check Your Asset with the Free Probate Checker</span>
+                      <span>Check Your Property with the Free Probate Checker</span>
                       <ArrowRight className="w-3.5 h-3.5" />
                     </Link>
                   </div>
@@ -739,7 +739,7 @@ export default function MaharashtraLocationClient({ faqs }: Props) {
                   Over 100,000 Cooperative Housing Societies (CHS) exist in Maharashtra. Thousands of families mistakenly assume that submitting a society nomination form (Form 14 under Model Bye-Laws) makes the nominee the absolute owner of the flat upon the owner&apos;s death.
                 </p>
                 <p>
-                  This assumption is completely incorrect under Indian succession jurisprudence and has led to protracted court fights in the Bombay High Court and Maharashtra Co-operative Appellate Courts:
+                  This assumption is fully incorrect under Indian succession jurisprudence and has led to protracted court fights in the Bombay High Court and Maharashtra Co-operative Appellate Courts:
                 </p>
               </div>
 
@@ -752,7 +752,7 @@ export default function MaharashtraLocationClient({ faqs }: Props) {
                   In the landmark judgment of <em>Indrani Wahi v. Registrar of Co-operative Societies (2016)</em>, followed consistently by the Bombay High Court in <em>Ramdas Shivram Sattur v. Rameshchandra</em>, the courts unequivocally held:
                 </p>
                 <div className="p-4 rounded-2xl bg-slate-50 border-l-4 border-[#C65378] text-xs sm:text-sm text-slate-800 font-medium italic">
-                  &ldquo;A nominee of a flat in a cooperative housing society does not become the absolute owner of the asset. The nominee is merely an agent or trustee holding the membership and shares in trust on behalf of the legal heirs entitled under Will estate (a valid Will) or without a Will estate law.&rdquo;
+                  &ldquo;A nominee of a flat in a cooperative housing society does not become the absolute owner of the property. The nominee is merely an agent or trustee holding the membership and shares in trust on behalf of the legal heirs entitled under testamentary succession (a valid Will) or intestate succession law.&rdquo;
                 </div>
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
                   <div className="p-4 rounded-xl bg-amber-50/70 border border-amber-200/80">
@@ -762,7 +762,7 @@ export default function MaharashtraLocationClient({ faqs }: Props) {
                     </p>
                   </div>
                   <div className="p-4 rounded-xl bg-emerald-50/70 border border-emerald-200/80">
-                    <span className="font-bold text-emerald-900 text-xs block mb-1">Will Heir&apos;s True Title</span>
+                    <span className="font-bold text-emerald-900 text-xs block mb-1">Will Beneficiary&apos;s True Title</span>
                     <p className="text-xs text-emerald-800 leading-relaxed">
                       Holds 100% legal and equitable ownership, including the right to sell the flat, lease it, or transfer proceeds to their own children.
                     </p>
@@ -780,16 +780,16 @@ export default function MaharashtraLocationClient({ faqs }: Props) {
                   REGISTRATION RULES
                 </span>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  4. Will Filing: Needed vs A Choice Status
+                  4. Will Registration: Mandatory vs Optional Status
                 </h3>
               </div>
 
               <div className="prose prose-slate max-w-none text-slate-700 text-sm sm:text-base leading-relaxed space-y-4">
                 <p>
-                  Under Section 18(e) of the Filing Act, 1908, the filing of a Will is legally a choice throughout Maharashtra. An plain Will drafted on plain A4 bond paper and attested by two competent adult witnesses is entirely valid in the eyes of law.
+                  Under Section 18(e) of the Registration Act, 1908, the registration of a Will is legally optional throughout Maharashtra. An unregistered Will drafted on plain A4 bond paper and attested by two competent adult witnesses is entirely valid in the eyes of law.
                 </p>
                 <p>
-                  However, in high-stakes metropolitan markets across Maharashtra, relying on an plain Will exposes your heirs to severe office delays and hostile fights:
+                  Still, in high-stakes metropolitan markets across Maharashtra, relying on an unregistered Will exposes your beneficiaries to severe office delays and hostile fights:
                 </p>
               </div>
 
@@ -799,8 +799,8 @@ export default function MaharashtraLocationClient({ faqs }: Props) {
                   <thead className="bg-[#172228] text-white uppercase text-[11px] font-mono tracking-wider">
                     <tr>
                       <th className="py-3.5 px-4 sm:px-6">Check Factor</th>
-                      <th className="py-3.5 px-4 sm:px-6">Plain Will</th>
-                      <th className="py-3.5 px-4 sm:px-6">IGR Maharashtra Filed Will</th>
+                      <th className="py-3.5 px-4 sm:px-6">Unregistered Will</th>
+                      <th className="py-3.5 px-4 sm:px-6">IGR Maharashtra Registered Will</th>
                     </tr>
                   </thead>
                   <tbody className="divide-y divide-slate-100 text-slate-700">
@@ -817,12 +817,12 @@ export default function MaharashtraLocationClient({ faqs }: Props) {
                     <tr className="hover:bg-slate-50 transition-colors">
                       <td className="py-4 px-4 sm:px-6 font-bold text-slate-900">Housing Society Flat Transfer</td>
                       <td className="py-4 px-4 sm:px-6 text-slate-600">Societies demand indemnity bonds, NOCs from all heirs, or court probate.</td>
-                      <td className="py-4 px-4 sm:px-6 text-emerald-700 font-semibold">Direct transfer of society share paper under Bye-Law 35 steps.</td>
+                      <td className="py-4 px-4 sm:px-6 text-emerald-700 font-semibold">Direct transfer of society share certificate under Bye-Law 35 processes.</td>
                     </tr>
                     <tr className="hover:bg-slate-50 transition-colors">
-                      <td className="py-4 px-4 sm:px-6 font-bold text-slate-900">City &amp; 7/12 Land Name Change</td>
+                      <td className="py-4 px-4 sm:px-6 font-bold text-slate-900">City &amp; 7/12 Land Mutation</td>
                       <td className="py-4 px-4 sm:px-6 text-slate-600">Talathis and ward offices often conduct protracted hearings with all relatives.</td>
-                      <td className="py-4 px-4 sm:px-6 text-emerald-700 font-semibold">Swift Form 6 Ferfar name change and computerized Satbara name entry.</td>
+                      <td className="py-4 px-4 sm:px-6 text-emerald-700 font-semibold">Swift Form 6 Ferfar mutation and digital Satbara name entry.</td>
                     </tr>
                   </tbody>
                 </table>
@@ -835,7 +835,7 @@ export default function MaharashtraLocationClient({ faqs }: Props) {
             <section id="maharashtra-sro-directory" className="scroll-mt-24 space-y-6">
               <div className="border-b border-slate-200/80 pb-4">
                 <span className="text-xs font-mono font-bold tracking-widest uppercase text-[#C65378] block mb-1">
-                  OFFICIAL DIRECTORY
+                  OFFICIAL LIST
                 </span>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
                   5. Maharashtra SRO Directory: City &amp; District Registry
@@ -843,7 +843,7 @@ export default function MaharashtraLocationClient({ faqs }: Props) {
               </div>
 
               <p className="text-sm md:text-base text-slate-700 leading-relaxed">
-                The Inspector General of Filing (IGR) Maharashtra oversees hundreds of SRO Offices organized across 6 major office revenue divisions. Use our directory to locate your designated registry office:
+                The Inspector General of Registration (IGR) Maharashtra oversees hundreds of SRO Offices organized across 6 major office revenue divisions. Use our list to locate your named registry office:
               </p>
 
               {/* SEARCH FILTER */}
@@ -940,10 +940,10 @@ export default function MaharashtraLocationClient({ faqs }: Props) {
                   <div className="space-y-2.5">
                     <h3 className="font-extrabold text-base text-slate-900 flex items-start justify-between gap-2">
                       <span>Will Drafting Services in Mumbai</span>
-                      <span className="text-[10px] font-mono text-[#C65378] uppercase font-bold shrink-0">Presidency</span>
+                      <span className="text-[10px] font-mono text-[#C65378] uppercase font-bold shrink-0">Mumbai</span>
                     </h3>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Specialized drafting for high-value CHS apartments, MHADA redevelopment flats, and Section 213 Bombay High Court probate compliance.
+                      Expert drafting for high-value CHS flats, MHADA redevelopment flats, and Bombay High Court probate advice when you need it.
                     </p>
                   </div>
                   <div className="pt-4 border-t border-slate-100 mt-4">
@@ -962,10 +962,10 @@ export default function MaharashtraLocationClient({ faqs }: Props) {
                   <div className="space-y-2.5">
                     <h3 className="font-extrabold text-base text-slate-900 flex items-start justify-between gap-2">
                       <span>Will Drafting Services in Pune</span>
-                      <span className="text-[10px] font-mono text-emerald-700 uppercase font-bold shrink-0">Non-Presidency</span>
+                      <span className="text-[10px] font-mono text-emerald-700 uppercase font-bold shrink-0">Pune</span>
                     </h3>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Custom estate drafting covering Hinjewadi/Kharadi IT tech equities, PMC and PCMC apartments, and probate exemption guidance.
+                      Custom estate drafting covering Hinjewadi/Kharadi IT tech equities, PMC and PCMC flats, and probate guidance.
                     </p>
                   </div>
                   <div className="pt-4 border-t border-slate-100 mt-4">
@@ -987,7 +987,7 @@ export default function MaharashtraLocationClient({ faqs }: Props) {
                       <span className="text-[10px] font-mono text-emerald-700 uppercase font-bold shrink-0">High Court Bench</span>
                     </h3>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Full estate planning across Nagpur City, MIHAN plant assets, NMC city plots, and family farm lands.
+                      Full estate planning across Nagpur City, MIHAN industrial assets, NMC city plots, and ancestral farm lands.
                     </p>
                   </div>
                   <div className="pt-4 border-t border-slate-100 mt-4">
@@ -1006,10 +1006,10 @@ export default function MaharashtraLocationClient({ faqs }: Props) {
                   <div className="space-y-2.5">
                     <h3 className="font-extrabold text-base text-slate-900 flex items-start justify-between gap-2">
                       <span>Will Drafting Services in Nashik</span>
-                      <span className="text-[10px] font-mono text-emerald-700 uppercase font-bold shrink-0">Plant &amp; Agro</span>
+                      <span className="text-[10px] font-mono text-emerald-700 uppercase font-bold shrink-0">Industrial &amp; Agro</span>
                     </h3>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Tailored estate planning for vineyard estates, MIDC plant units in Satpur/Ambad, and home assets across Canada Corner.
+                      Tailored succession planning for vineyard estates, MIDC industrial units in Satpur/Ambad, and home properties across Canada Corner.
                     </p>
                   </div>
                   <div className="pt-4 border-t border-slate-100 mt-4">
@@ -1031,7 +1031,7 @@ export default function MaharashtraLocationClient({ faqs }: Props) {
                       <span className="text-[10px] font-mono text-blue-700 uppercase font-bold shrink-0">CIDCO / TMC</span>
                     </h3>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Estate solutions for CIDCO 99-year leasehold apartments, TMC home complexes, and Vashi/Belapur shop office suites.
+                      Succession solutions for CIDCO 99-year leasehold flats, TMC housing complexes, and Vashi/Belapur commercial office suites.
                     </p>
                   </div>
                   <div className="pt-4 border-t border-slate-100 mt-4">
@@ -1086,10 +1086,10 @@ export default function MaharashtraLocationClient({ faqs }: Props) {
                   </div>
                   <div className="space-y-1.5">
                     <h3 className="font-extrabold text-base text-slate-900">
-                      Compile Asset Portfolio &amp; Heir Split
+                      Compile Asset Portfolio &amp; Beneficiary Split
                     </h3>
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Paper every asset held across Maharashtra: cooperative flat share papers, CIDCO leasehold papers, farm 7/12 extracts, demat portfolios (NSDL/CDSL), bank accounts, and business equity. Designate primary heirs and contingent alternates.
+                      Paper every asset held across Maharashtra: cooperative flat share certificates, CIDCO leasehold papers, farm 7/12 extracts, demat holdings (NSDL/CDSL), bank accounts, and business equity. Designate primary beneficiaries and contingent alternates.
                     </p>
                   </div>
                 </div>
@@ -1104,7 +1104,7 @@ export default function MaharashtraLocationClient({ faqs }: Props) {
                       Draft Will with Bombay High Court Legal Clauses
                     </h3>
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Draft your Will incorporating crucial clauses: revocation of prior wills, appointment of an independent executor, specific asset bequests, and residuary clauses. Consult certified estate lawyers to make sure strict compliance with Section 63 of the Indian Succession Act.
+                      Draft your Will incorporating crucial clauses: revocation of prior wills, appointment of an independent executor, specific asset bequests, and residuary clauses. Consult certified estate lawyers to ensure strict compliance with Section 63 of the Indian Succession Act.
                     </p>
                   </div>
                 </div>
@@ -1116,10 +1116,10 @@ export default function MaharashtraLocationClient({ faqs }: Props) {
                   </div>
                   <div className="space-y-1.5">
                     <h3 className="font-extrabold text-base text-slate-900">
-                      Signing &amp; Two-Witness Witness Signing on Plain Paper
+                      Signing &amp; Two-Witness Signing on Plain Paper
                     </h3>
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Print the drafted Will on plain white A4 bond paper (₹0 stamp duty under Article 64). The Will maker signs each page in the presence of two independent adult witnesses. For seniors, attach an MBBS doctor mental fitness paper issued on the same day.
+                      Print the drafted Will on plain white A4 bond paper (₹0 stamp duty under Article 64). The Will maker signs each page in the presence of two neutral adult witnesses. For seniors, attach an MBBS doctor mental fitness certificate issued on the same day.
                     </p>
                   </div>
                 </div>
@@ -1134,7 +1134,7 @@ export default function MaharashtraLocationClient({ faqs }: Props) {
                       Schedule Appointment on IGR Maharashtra e-Stepin
                     </h3>
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Visit the official Inspector General of Filing Maharashtra portal (igrmaharashtra.gov.in). Use the SARITA e-Stepin module to select your district SRO office, fill in party information, pay the nominal ₹100 filing fee online, and generate your appointment token.
+                      Visit the official Inspector General of Registration Maharashtra portal (igrmaharashtra.gov.in). Use the SARITA e-Stepin module to select your district SRO office, fill in party information, pay the small ₹100 filing fee online, and generate your appointment token.
                     </p>
                   </div>
                 </div>
@@ -1149,7 +1149,7 @@ export default function MaharashtraLocationClient({ faqs }: Props) {
                       Biometric Scanning &amp; Book III Archival at SRO
                     </h3>
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      On the appointed day, the Will maker and both witnesses visit the SRO office with original Aadhaar cards. The SRO official verifies identities, records live webcam photos, captures biometric thumbprints, and issues the filed Book III filing paper.
+                      On the appointed day, the Will maker and both witnesses visit the SRO office with Aadhaar cards. The SRO official verifies identities, records live webcam photos, captures biometric thumbprints, and issues the registered Book III filing certificate.
                     </p>
                   </div>
                 </div>
@@ -1165,13 +1165,13 @@ export default function MaharashtraLocationClient({ faqs }: Props) {
                   SENIOR CITIZEN CONVENIENCE
                 </span>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  8. Section 31 Doorstep SRO Filing in Maharashtra
+                  8. Section 31 Doorstep SRO Registration in Maharashtra
                 </h3>
               </div>
 
               <div className="prose prose-slate max-w-none text-slate-700 text-sm sm:text-base leading-relaxed space-y-4">
                 <p>
-                  Senior citizens, ailing people, or bedridden hospital patients often find traveling to crowded SRO offices physically daunting. Under <strong>Section 31 of the Filing Act, 1908</strong>, Maharashtra law provides an official doorstep filing step:
+                  Seniors, ailing people, or bedridden hospital patients often find traveling to crowded SRO offices physically daunting. Under <strong>Section 31 of the Registration Act, 1908</strong>, Maharashtra law provides an official doorstep filing process:
                 </p>
               </div>
 
@@ -1190,19 +1190,19 @@ export default function MaharashtraLocationClient({ faqs }: Props) {
                   <div className="p-4 rounded-2xl bg-slate-50 border border-slate-100 space-y-2">
                     <span className="text-xs font-bold text-slate-900 block">1. Medical Travel Inability</span>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      A filed MBBS medical practitioner certifies that the Will maker is medically infirm or bedridden and unable to visit the SRO.
+                      A registered MBBS medical practitioner certifies that the Will maker is medically infirm or bedridden and unable to visit the SRO.
                     </p>
                   </div>
                   <div className="p-4 rounded-2xl bg-slate-50 border border-slate-100 space-y-2">
                     <span className="text-xs font-bold text-slate-900 block">2. SRO Formal Deputation</span>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      The SRO reviews the form, collects nominal government conveyance fees, and schedules a home visit commission.
+                      The SRO reviews the application, collects small government conveyance fees, and schedules a home visit commission.
                     </p>
                   </div>
                   <div className="p-4 rounded-2xl bg-slate-50 border border-slate-100 space-y-2">
                     <span className="text-xs font-bold text-slate-900 block">3. Mobile Biometric Setup</span>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      The official officer visits the residence with a portable biometric thumb scanner and live webcam to complete filing in privacy.
+                      The official officer visits the home with a portable biometric thumb scanner and live webcam to complete filing in privacy.
                     </p>
                   </div>
                 </div>
@@ -1220,7 +1220,7 @@ export default function MaharashtraLocationClient({ faqs }: Props) {
                       VERIFICATION READINESS
                     </span>
                     <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                      9. Needed Paper Checklist for Maharashtra Wills
+                      9. Mandatory Paper Checklist for Maharashtra Wills
                     </h3>
                   </div>
                   <div className="px-3.5 py-1.5 rounded-full bg-emerald-50 border border-emerald-200 text-emerald-800 text-xs font-bold self-start sm:self-auto">
@@ -1230,7 +1230,7 @@ export default function MaharashtraLocationClient({ faqs }: Props) {
               </div>
 
               <p className="text-sm md:text-base text-slate-700 leading-relaxed">
-                Check off each item to make sure your Maharashtra Will signing and SRO filing proceed without legal objections or clerical rejections:
+                Check off each item to ensure your Maharashtra Will signing and SRO registration proceed without legal objections or clerical rejections:
               </p>
 
               <div className="space-y-3">
@@ -1275,13 +1275,13 @@ export default function MaharashtraLocationClient({ faqs }: Props) {
                   ASSET DIVERSIFICATION
                 </span>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  10. Asset Estate: CHS Flats, 7/12 Land &amp; Demat
+                  10. Property Succession: CHS Flats, 7/12 Land &amp; Demat
                 </h3>
               </div>
 
               <div className="prose prose-slate max-w-none text-slate-700 text-sm sm:text-base leading-relaxed space-y-4">
                 <p>
-                  Maharashtra estates comprise diverse asset categories, each governed by specific legal transfer regulations:
+                  Maharashtra estates comprise diverse property categories, each governed by specific legal transfer regulations:
                 </p>
               </div>
 
@@ -1293,7 +1293,7 @@ export default function MaharashtraLocationClient({ faqs }: Props) {
                     <span>Cooperative Society Flats (CHS)</span>
                   </div>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    Governed by the MCS Act, 1960. Precision drafting must cite the exact society filing number, share paper numbers, flat number, and distinctive share numbers to enable seamless title transfer under Bye-Law 35.
+                    Governed by the MCS Act, 1960. Precision drafting must cite the exact society filing number, share certificate numbers, flat number, and distinctive share numbers to enable smooth title transfer under Bye-Law 35.
                   </p>
                 </div>
 
@@ -1312,10 +1312,10 @@ export default function MaharashtraLocationClient({ faqs }: Props) {
                 <div className="rounded-2xl bg-white border border-slate-200/90 p-5 shadow-xs space-y-2.5">
                   <div className="flex items-center gap-2 text-emerald-700 font-bold text-sm">
                     <Landmark className="w-4 h-4" />
-                    <span>7/12 Farm &amp; Family Lands</span>
+                    <span>7/12 Farm &amp; Ancestral Lands</span>
                   </div>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    Under Section 63 of the Maharashtra Tenancy and Farm Lands Act, non-agriculturists face restrictions. Precision Will drafting guarantees that family and self-acquired farmland passes smoothly via revenue Form 6 Ferfar name change.
+                    Under Section 63 of the Maharashtra Tenancy and Farm Lands Act, non-agriculturists face restrictions. Precision Will drafting guarantees that ancestral and self-acquired farmland passes smoothly via revenue Form 6 Ferfar mutation.
                   </p>
                 </div>
 
@@ -1357,19 +1357,19 @@ export default function MaharashtraLocationClient({ faqs }: Props) {
                     <tr>
                       <th className="py-3.5 px-4 sm:px-6">Government Fee Head</th>
                       <th className="py-3.5 px-4 sm:px-6">Prescribed Official Charge</th>
-                      <th className="py-3.5 px-4 sm:px-6">Governing Legal Office</th>
+                      <th className="py-3.5 px-4 sm:px-6">Governing Legal Authority</th>
                     </tr>
                   </thead>
                   <tbody className="divide-y divide-slate-100 text-slate-700">
                     <tr className="hover:bg-slate-50 transition-colors">
                       <td className="py-4 px-4 sm:px-6 font-bold text-slate-900">Maharashtra Stamp Duty</td>
-                      <td className="py-4 px-4 sm:px-6 text-emerald-700 font-extrabold">₹0 (Completely Exempt)</td>
+                      <td className="py-4 px-4 sm:px-6 text-emerald-700 font-extrabold">₹0 (Fully Exempt)</td>
                       <td className="py-4 px-4 sm:px-6 text-slate-600">Article 64, Schedule I, Maharashtra Stamp Act</td>
                     </tr>
                     <tr className="hover:bg-slate-50 transition-colors">
-                      <td className="py-4 px-4 sm:px-6 font-bold text-slate-900">SRO Filing Fee</td>
-                      <td className="py-4 px-4 sm:px-6 font-semibold">₹100 (Flat nominal fee)</td>
-                      <td className="py-4 px-4 sm:px-6 text-slate-600">Table of Fees, Maharashtra Filing Rules (Book III)</td>
+                      <td className="py-4 px-4 sm:px-6 font-bold text-slate-900">SRO Registration Fee</td>
+                      <td className="py-4 px-4 sm:px-6 font-semibold">₹100 (Flat small fee)</td>
+                      <td className="py-4 px-4 sm:px-6 text-slate-600">Table of Fees, Maharashtra Registration Rules (Book III)</td>
                     </tr>
                     <tr className="hover:bg-slate-50 transition-colors">
                       <td className="py-4 px-4 sm:px-6 font-bold text-slate-900">SARITA Portal Scanning &amp; Indexing</td>
@@ -1378,8 +1378,8 @@ export default function MaharashtraLocationClient({ faqs }: Props) {
                     </tr>
                     <tr className="hover:bg-slate-50 transition-colors">
                       <td className="py-4 px-4 sm:px-6 font-bold text-slate-900">Section 31 Home Visit Commission</td>
-                      <td className="py-4 px-4 sm:px-6 font-semibold">Official travel allowance + nominal fee</td>
-                      <td className="py-4 px-4 sm:px-6 text-slate-600">Section 31 &amp; 38, Filing Act, 1908</td>
+                      <td className="py-4 px-4 sm:px-6 font-semibold">Official travel allowance + small fee</td>
+                      <td className="py-4 px-4 sm:px-6 text-slate-600">Section 31 &amp; 38, Registration Act, 1908</td>
                     </tr>
                   </tbody>
                 </table>
@@ -1392,10 +1392,10 @@ export default function MaharashtraLocationClient({ faqs }: Props) {
             <section id="service-pricing" className="scroll-mt-24 space-y-6">
               <div className="border-b border-slate-200/80 pb-4">
                 <span className="text-xs font-mono font-bold tracking-widest uppercase text-[#C65378] block mb-1">
-                  TRANSPARENT VALUE
+                  CLEAR VALUE
                 </span>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  12. Transparent Pricing: Maharashtra Will Packages
+                  12. Clear Pricing: Maharashtra Will Packages
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl mt-2">
                   Select the level of legal help best suited to your family&apos;s assets across Maharashtra:
@@ -1408,7 +1408,7 @@ export default function MaharashtraLocationClient({ faqs }: Props) {
                   <div className="space-y-4">
                     <span className="text-xs font-bold uppercase tracking-wider text-slate-500">Standard</span>
                     <h3 className="font-extrabold text-xl text-slate-900">Online Will Drafting</h3>
-                    <div className="text-3xl font-black text-slate-900">₹1,990</div>
+                    <div className="text-3xl font-black text-slate-900">₹2,490</div>
                     <p className="text-xs text-slate-600 leading-relaxed">
                       Ideal for people with straightforward assets such as a single flat, bank deposits, and mutual funds.
                     </p>
@@ -1446,16 +1446,16 @@ export default function MaharashtraLocationClient({ faqs }: Props) {
                     MOST POPULAR
                   </span>
                   <div className="space-y-4">
-                    <span className="text-xs font-bold uppercase tracking-wider text-[#C65378]">Professional</span>
-                    <h3 className="font-extrabold text-xl text-slate-900">Lawyer Talk &amp; Review</h3>
+                    <span className="text-xs font-bold uppercase tracking-wider text-[#C65378]">Expert</span>
+                    <h3 className="font-extrabold text-xl text-slate-900">Lawyer Consultation &amp; Review</h3>
                     <div className="text-3xl font-black text-slate-900">₹4,990</div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Recommended for families owning multiple flats, tech RSUs, or family assets across Maharashtra.
+                      Recommended for families owning multiple flats, tech RSUs, or ancestral properties across Maharashtra.
                     </p>
                     <ul className="text-xs text-slate-600 space-y-2 pt-2 border-t border-slate-100">
                       <li className="flex items-center gap-2">
                         <Check className="w-3.5 h-3.5 text-emerald-600 shrink-0" />
-                        <span>1-on-1 Senior High Court Lawyer Talk</span>
+                        <span>1-on-1 Senior High Court Lawyer Consultation</span>
                       </li>
                       <li className="flex items-center gap-2">
                         <Check className="w-3.5 h-3.5 text-emerald-600 shrink-0" />
@@ -1463,11 +1463,11 @@ export default function MaharashtraLocationClient({ faqs }: Props) {
                       </li>
                       <li className="flex items-center gap-2">
                         <Check className="w-3.5 h-3.5 text-emerald-600 shrink-0" />
-                        <span>Section 213 Bombay HC probate advice</span>
+                        <span>Bombay HC probate advice</span>
                       </li>
                       <li className="flex items-center gap-2">
                         <Check className="w-3.5 h-3.5 text-emerald-600 shrink-0" />
-                        <span>Doctor fitness paper format included</span>
+                        <span>Doctor fitness certificate format included</span>
                       </li>
                       <li className="flex items-center gap-2">
                         <Check className="w-3.5 h-3.5 text-emerald-600 shrink-0" />
@@ -1480,7 +1480,7 @@ export default function MaharashtraLocationClient({ faqs }: Props) {
                     onClick={handleStartDraft}
                     className="mt-6 w-full py-2.5 rounded-xl bg-[#C65378] text-white text-xs font-extrabold hover:bg-[#a13c5d] transition-colors text-center cursor-pointer shadow-md shadow-[#C65378]/25"
                   >
-                    Book Lawyer Talk
+                    Book Lawyer Consultation
                   </a>
                 </div>
 
@@ -1488,10 +1488,10 @@ export default function MaharashtraLocationClient({ faqs }: Props) {
                 <div className="rounded-3xl bg-white border border-slate-200/90 p-6 shadow-xs flex flex-col justify-between">
                   <div className="space-y-4">
                     <span className="text-xs font-bold uppercase tracking-wider text-slate-500">Full</span>
-                    <h3 className="font-extrabold text-xl text-slate-900">Complete SRO Filing</h3>
+                    <h3 className="font-extrabold text-xl text-slate-900">Complete SRO Registration</h3>
                     <div className="text-3xl font-black text-slate-900">₹9,990</div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Turnkey end-to-end support including IGR slot booking, lawyer accompaniment, or Section 31 doorstep signing.
+                      Turnkey end-to-end support including IGR slot booking, lawyer support, or Section 31 doorstep signing.
                     </p>
                     <ul className="text-xs text-slate-600 space-y-2 pt-2 border-t border-slate-100">
                       <li className="flex items-center gap-2">
@@ -1500,19 +1500,19 @@ export default function MaharashtraLocationClient({ faqs }: Props) {
                       </li>
                       <li className="flex items-center gap-2">
                         <Check className="w-3.5 h-3.5 text-emerald-600 shrink-0" />
-                        <span>IGR Maharashtra e-Stepin slot scheduling</span>
+                        <span>IGR Maharashtra e-Stepin slot booking</span>
                       </li>
                       <li className="flex items-center gap-2">
                         <Check className="w-3.5 h-3.5 text-emerald-600 shrink-0" />
-                        <span>Lawyer coordination at your local SRO</span>
+                        <span>Lawyer support at your local SRO</span>
                       </li>
                       <li className="flex items-center gap-2">
                         <Check className="w-3.5 h-3.5 text-emerald-600 shrink-0" />
-                        <span>Section 31 home visit coordination for seniors</span>
+                        <span>Section 31 home visit support for seniors</span>
                       </li>
                       <li className="flex items-center gap-2">
                         <Check className="w-3.5 h-3.5 text-emerald-600 shrink-0" />
-                        <span>Collection of filed Book III deed</span>
+                        <span>Collection of registered Book III deed</span>
                       </li>
                     </ul>
                   </div>
@@ -1578,7 +1578,7 @@ export default function MaharashtraLocationClient({ faqs }: Props) {
             <section id="statutory-citations" className="scroll-mt-24 space-y-6">
               <div className="border-b border-slate-200/80 pb-4">
                 <span className="text-xs font-mono font-bold tracking-widest uppercase text-[#C65378] block mb-1">
-                  AUTHORITATIVE SOURCES
+                  TRUSTED SOURCES
                 </span>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
                   13. Legal Citations &amp; High Court Precedents
@@ -1592,7 +1592,7 @@ export default function MaharashtraLocationClient({ faqs }: Props) {
                     <div>
                       <strong className="text-slate-900">Indian Succession Act, 1925 (Act No. 39 of 1925):</strong>
                       <span className="text-slate-600 ml-1">
-                        Sections 57, 59, 63, 213, 214, and 273 establishing signing rules and territorial probate area.
+                        Sections 57, 59, 63, 214, and 273 on signing rules and court powers. Section 213, the old probate rule, was removed in December 2025.
                       </span>
                     </div>
                   </div>
@@ -1610,7 +1610,7 @@ export default function MaharashtraLocationClient({ faqs }: Props) {
                   <div className="flex items-start gap-2.5">
                     <Scale className="w-4 h-4 text-[#C65378] shrink-0 mt-0.5" />
                     <div>
-                      <strong className="text-slate-900">Filing Act, 1908 (Act No. 16 of 1908):</strong>
+                      <strong className="text-slate-900">Registration Act, 1908 (Act No. 16 of 1908):</strong>
                       <span className="text-slate-600 ml-1">
                         Sections 18(e), 31, and 51 governing Book III filing and special commissions for home visits.
                       </span>
@@ -1654,7 +1654,7 @@ export default function MaharashtraLocationClient({ faqs }: Props) {
                     Secure Your Maharashtra Estate with Certified Lawyers
                   </h3>
                   <p className="text-xs sm:text-sm text-slate-300 leading-relaxed">
-                    Avoid probate delays, housing society fights, and estate confusion. Create your legally checked Will today with complete support.
+                    Avoid probate delays, housing society fights, and inheritance confusion. Create your legally checked Will today with complete support.
                   </p>
                 </div>
                 <a
@@ -1707,7 +1707,7 @@ export default function MaharashtraLocationClient({ faqs }: Props) {
           >
             <div className="flex items-center justify-between text-white pb-2 border-b border-white/10">
               <span className="text-xs font-mono font-bold text-rose-300 uppercase">
-                Visual Blueprint • Maharashtra Will Drafting &amp; SRO Filing
+                Visual Blueprint • Maharashtra Will Drafting &amp; SRO Registration
               </span>
               <button
                 type="button"

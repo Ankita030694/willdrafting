@@ -131,31 +131,31 @@ const INITIAL_CHECKLIST = [
   {
     id: "item-3",
     label: "Two Independent Adult Witnesses with Photo IDs",
-    detail: "Must carry original photo IDs and must not be heirs receiving any asset under the Will.",
+    detail: "Must carry original photo IDs and must not be beneficiaries receiving any asset under the Will.",
     checked: true,
   },
   {
     id: "item-4",
-    label: "Doctor Sound Mind Note (MBBS / MD)",
-    detail: "Strongly advised for senior citizens aged 60+. Certifies Will mental soundness and lucidity.",
+    label: "Doctor Mental Fitness Certificate (MBBS / MD)",
+    detail: "Strongly advised for seniors aged 60+. Certifies Will mental soundness and lucidity.",
     checked: false,
   },
   {
     id: "item-5",
-    label: "Sikkim Paper of ID (COI) / Home Proof",
-    detail: "Local home check or Paper of ID confirming legal status and community lineage.",
+    label: "Sikkim Certificate of ID (COI) / Home Proof",
+    detail: "Local home check or Certificate of ID confirming legal status and community lineage.",
     checked: false,
   },
   {
     id: "item-6",
     label: "Land Parcha / GMC City Tax Receipts",
-    detail: "Official record of rights (Parcha / Khasra) or Gangtok City City Board asset tax assessment receipts.",
+    detail: "Official record of rights (Parcha / Khasra) or Gangtok Municipal Corporation property tax assessment receipts.",
     checked: false,
   },
   {
     id: "item-7",
     label: "Revenue Order No. 1 Compliance Check",
-    detail: "Check that bequests of Bhutia-Lepcha family lands strictly respect legal community protections.",
+    detail: "Check that bequests of Bhutia-Lepcha ancestral lands strictly respect legal community protections.",
     checked: false,
   },
 ];
@@ -252,7 +252,7 @@ export default function SikkimLocationClient({ faqs }: Props) {
               </h1>
 
               <p className="text-base sm:text-lg text-slate-200 leading-relaxed font-normal max-w-2xl">
-                Draft a legally watertight Will for your Gangtok apartments, shop buildings, cardamom plantations, and family businesses. Full legal guidance on Article 371F, Revenue Order No. 1 compliance, and SRO filing.
+                Draft a legally watertight Will for your Gangtok apartments, commercial buildings, cardamom plantations, and family businesses. Full legal guidance on Article 371F, Revenue Order No. 1 compliance, and SRO registration.
               </p>
 
               <div className="pt-2 flex flex-col sm:flex-row items-stretch sm:items-center gap-4">
@@ -346,17 +346,17 @@ export default function SikkimLocationClient({ faqs }: Props) {
                 ₹0 Stamp Duty
               </span>
               <span className="text-[9px] min-[390px]:text-[10px] sm:text-xs font-bold uppercase tracking-wider text-[#55636D] mt-1 leading-tight">
-                Will Will Exemption
+                Will Exemption
               </span>
             </div>
 
             {/* Stat 3 */}
             <div className="bg-white/70 sm:bg-transparent rounded-xl sm:rounded-none p-2.5 sm:p-3 border border-[#172228]/10 sm:border-0 md:border-l md:border-[#172228]/10 shadow-2xs sm:shadow-none flex flex-col items-center justify-center">
               <span className="block text-sm min-[390px]:text-base sm:text-xl lg:text-2xl font-extrabold text-[#172228] tracking-tight leading-tight whitespace-nowrap">
-                Non-Needed Probate
+                Non-Mandatory Probate
               </span>
               <span className="text-[9px] min-[390px]:text-[10px] sm:text-xs font-bold uppercase tracking-wider text-[#55636D] mt-1 leading-tight">
-                Direct Land &amp; GMC Name Change
+                Direct Land &amp; GMC Mutation
               </span>
             </div>
 
@@ -366,7 +366,7 @@ export default function SikkimLocationClient({ faqs }: Props) {
                 Section 31
               </span>
               <span className="text-[9px] min-[390px]:text-[10px] sm:text-xs font-bold uppercase tracking-wider text-[#55636D] mt-1 leading-tight">
-                Doorstep SRO Filing
+                Doorstep SRO Registration
               </span>
             </div>
           </div>
@@ -500,10 +500,10 @@ export default function SikkimLocationClient({ faqs }: Props) {
                   <div className="p-4 rounded-2xl bg-slate-50/70 border border-slate-100 space-y-1.5">
                     <div className="flex items-center gap-2 font-bold text-sm text-slate-900">
                       <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0" />
-                      <span>A Choice Filing</span>
+                      <span>Optional Filing</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Will filing is a choice under Section 18(e) of the Filing Act, 1908. A handwritten or printed Will signed before two witnesses is valid. Official Book III filing at District Collectorate SROs provides strong protection against asset fights.
+                      Will registration is optional under Section 18(e) of the Registration Act, 1908. A handwritten or printed Will signed before two witnesses is valid. Official Book III filing at District Collectorate SROs provides strong protection against property disputes.
                     </p>
                   </div>
 
@@ -513,17 +513,17 @@ export default function SikkimLocationClient({ faqs }: Props) {
                       <span>Revenue Order No. 1 Compliance</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Sikkim land laws strictly prohibit the transfer of Bhutia-Lepcha family and farm land to non-Bhutia-Lepcha people. Will gifts cannot circumvent Revenue Order No. 1 protections preserved under Article 371F.
+                      Sikkim land laws strictly prohibit the transfer of Bhutia-Lepcha ancestral and farm land to non-Bhutia-Lepcha people. Will gifts cannot circumvent Revenue Order No. 1 protections preserved under Article 371F.
                     </p>
                   </div>
 
                   <div className="p-4 rounded-2xl bg-slate-50/70 border border-slate-100 space-y-1.5">
                     <div className="flex items-center gap-2 font-bold text-sm text-slate-900">
                       <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0" />
-                      <span>Probate Non-Needed</span>
+                      <span>Probate Non-Compulsory</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Sikkim lies outside historical presidency towns. Under Section 213 of the Indian Succession Act, court probate is strictly non-needed in Sikkim, enabling direct land name change and city transfer with a filed Will.
+                      Court probate is strictly non-compulsory in Sikkim, enabling direct land mutation and city transfer with a registered Will.
                     </p>
                   </div>
 
@@ -551,10 +551,10 @@ export default function SikkimLocationClient({ faqs }: Props) {
                   1. Will Drafting &amp; Legal Framework in Sikkim
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Estate planning and Will in Sikkim operate under a unique constitutional and legal framework. While the <strong>Indian Succession Act, 1925</strong> provides core procedural principles for signing a Will, estate in Sikkim is strongly anchored in <strong>Article 371F of the Constitution of India</strong>, the <strong>Filing Act, 1908</strong>, and historic land protection regulations.
+                  Succession planning and Will in Sikkim operate under a unique constitutional and legal framework. While the <strong>Indian Succession Act, 1925</strong> provides core procedural principles for signing a Will, succession in Sikkim is strongly anchored in <strong>Article 371F of the Constitution of India</strong>, the <strong>Registration Act, 1908</strong>, and historic land protection regulations.
                 </p>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Under Article 371F(k), all laws in force in Sikkim prior to its 1975 accession continue to apply until modified by the state legislature. This constitutional protection safeguards local customary estate norms and ensures that family holdings remain governed by indigenous tenancy statutes.
+                  Under Article 371F(k), all laws in force in Sikkim before its 1975 accession continue to apply until modified by the state legislature. This constitutional protection safeguards local customary succession norms and ensures that ancestral holdings remain governed by indigenous tenancy statutes.
                 </p>
               </div>
 
@@ -565,12 +565,12 @@ export default function SikkimLocationClient({ faqs }: Props) {
                     <span>Article 371F Constitutional Shield</span>
                   </div>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                    Article 371F preserves Sikkim&apos;s pre-accession laws, customary estate practices, and land ownership safeguards. Any Will signed in Sikkim must respect community-specific customary estate and home land tenure rules to withstand scrutiny before the High Court of Sikkim.
+                    Article 371F preserves Sikkim&apos;s pre-accession laws, customary inheritance practices, and land ownership safeguards. Any Will signed in Sikkim must respect community-specific customary succession and home land tenure rules to withstand scrutiny before the High Court of Sikkim.
                   </p>
                   <ul className="space-y-1.5 text-xs text-slate-600 pt-2 border-t border-slate-100">
                     <li className="flex items-center gap-2">
                       <Check className="w-3.5 h-3.5 text-emerald-600" />
-                      <span>Preserves community customary estate rights</span>
+                      <span>Preserves community customary inheritance rights</span>
                     </li>
                     <li className="flex items-center gap-2">
                       <Check className="w-3.5 h-3.5 text-emerald-600" />
@@ -585,7 +585,7 @@ export default function SikkimLocationClient({ faqs }: Props) {
                     <span>Revenue Order No. 1 of 1917</span>
                   </div>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                    Revenue Order No. 1 strictly protects land owned by Bhutia and Lepcha communities. A Bhutia or Lepcha Will maker cannot transfer or bequeath farm or family land to a non-Bhutia-Lepcha single through a Will. Any Will clause violating this legal prohibition is void ab initio.
+                    Revenue Order No. 1 strictly protects land owned by Bhutia and Lepcha communities. A Bhutia or Lepcha Will maker cannot transfer or bequeath farm or ancestral land to a non-Bhutia-Lepcha individual through a Will. Any Will clause violating this legal prohibition is void ab initio.
                   </p>
                   <ul className="space-y-1.5 text-xs text-slate-600 pt-2 border-t border-slate-100">
                     <li className="flex items-center gap-2">
@@ -609,13 +609,13 @@ export default function SikkimLocationClient({ faqs }: Props) {
                   <span>REGISTRATION DISCLOSURE</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  2. Is Will Filing Needed in Sikkim?
+                  2. Is Will Registration Mandatory in Sikkim?
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Under Section 18(e) of the Indian Registration Act, 1908, the filing of a Will is strictly <strong>a choice</strong> throughout Sikkim. An plain Will signed on plain white A4 paper before two competent witnesses carries full legal validity upon the Will maker&apos;s death.
+                  Under Section 18(e) of the Indian Registration Act, 1908, the registration of a Will is strictly <strong>optional</strong> throughout Sikkim. An unregistered Will signed on plain white A4 paper before two competent witnesses carries full legal validity upon the Will maker&apos;s death.
                 </p>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  However, filing before the SRO at the District Office Centre in Gangtok, Namchi, Gyalshing, or Mangan provides decisive legal proof advantages:
+                  However, filing before the SRO at the District Office Centre in Gangtok, Namchi, Gyalshing, or Mangan provides decisive legal legal advantages:
                 </p>
               </div>
 
@@ -624,15 +624,15 @@ export default function SikkimLocationClient({ faqs }: Props) {
                 <table className="w-full text-left text-xs sm:text-sm">
                   <thead className="bg-[#172228] text-white">
                     <tr>
-                      <th className="p-4 font-bold">Estate Parameter</th>
-                      <th className="p-4 font-bold text-rose-200">Filed Will (Book III)</th>
-                      <th className="p-4 font-bold text-slate-300">Plain Will</th>
+                      <th className="p-4 font-bold">Succession Parameter</th>
+                      <th className="p-4 font-bold text-rose-200">Registered Will (Book III)</th>
+                      <th className="p-4 font-bold text-slate-300">Unregistered Will</th>
                     </tr>
                   </thead>
                   <tbody className="divide-y divide-slate-100 text-slate-700">
                     <tr>
                       <td className="p-4 font-semibold">Legal Validity</td>
-                      <td className="p-4 bg-rose-50/20 font-bold text-emerald-700">Valid under Filing Act 1908</td>
+                      <td className="p-4 bg-rose-50/20 font-bold text-emerald-700">Valid under Registration Act 1908</td>
                       <td className="p-4 bg-slate-50/20">Valid if attested by two witnesses</td>
                     </tr>
                     <tr>
@@ -641,12 +641,12 @@ export default function SikkimLocationClient({ faqs }: Props) {
                       <td className="p-4 bg-slate-50/20">Higher risk to forgery allegations</td>
                     </tr>
                     <tr>
-                      <td className="p-4 font-semibold">Gangtok City (GMC) Name Change</td>
-                      <td className="p-4 bg-rose-50/20 font-bold text-emerald-700">Fast name change on city asset tax register</td>
-                      <td className="p-4 bg-slate-50/20">Requires legal heir NOCs and sworn notes</td>
+                      <td className="p-4 font-semibold">Gangtok City (GMC) Mutation</td>
+                      <td className="p-4 bg-rose-50/20 font-bold text-emerald-700">Fast mutation on city property tax register</td>
+                      <td className="p-4 bg-slate-50/20">Requires legal heir NOCs and affidavits</td>
                     </tr>
                     <tr>
-                      <td className="p-4 font-semibold">Land Revenue Office Parcha Transfer</td>
+                      <td className="p-4 font-semibold">Land Revenue Department Parcha Transfer</td>
                       <td className="p-4 bg-rose-50/20">Accepted by Revenue Inspector for smooth record update</td>
                       <td className="p-4 bg-slate-50/20">Prone to delays and objections by collateral heirs</td>
                     </tr>
@@ -668,42 +668,42 @@ export default function SikkimLocationClient({ faqs }: Props) {
                   <span>JUDICIAL PRECEDENTS</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  3. Sikkim Probate Law: Exemption Outside Presidency Towns
+                  3. Sikkim Probate Law: Now Optional Across India
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  A common question among asset owners in Sikkim is whether probate from the High Court of Sikkim or District Court is needed before asset transfer. The established legal answer is <strong>no</strong>.
+                  A common question among property owners in Sikkim is whether probate from the High Court of Sikkim or District Court is compulsory before property transmission. The established legal answer is <strong>no</strong>.
                 </p>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Under Section 213 read with Section 57(a) and 57(b) of the Indian Succession Act, 1925, court probate is needed solely for Wills signed within or concerning assets located inside the historical presidency towns of Mumbai, Kolkata, and Chennai. Sikkim lies completely outside these presidency town boundaries.
+                  Probate is no longer mandatory anywhere in India. The Repealing and Amending Act, 2025 removed Section 213, the old rule for Mumbai, Kolkata, and Chennai.
                 </p>
               </div>
 
               <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                 <div className="bg-white rounded-3xl border border-slate-200/90 p-6 shadow-xs space-y-3">
                   <span className="px-3 py-1 rounded-full bg-emerald-100 text-emerald-800 text-xs font-extrabold uppercase">
-                    Settled Law: Non-Needed
+                    Settled Law: Non-Compulsory
                   </span>
                   <h3 className="font-bold text-base text-slate-900">
                     High Court of Sikkim Jurisprudence
                   </h3>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                    The High Court of Sikkim has consistently held that getting court probate is a choice for residents in Sikkim. Heirs can directly present a filed Will along with the Will maker&apos;s death paper to the Land Revenue Office and Gangtok City City Board for immediate name change.
+                    The High Court of Sikkim has consistently held that getting court probate is optional for residents in Sikkim. Beneficiaries can directly present a registered Will along with the Will maker&apos;s death certificate to the Land Revenue Department and Gangtok Municipal Corporation for immediate mutation.
                   </p>
                   <div className="pt-2 text-xs text-slate-500 flex items-center gap-1.5">
                     <Check className="w-3.5 h-3.5 text-emerald-600" />
-                    <span>Enables immediate asset transfer without High Court delays</span>
+                    <span>Enables immediate asset transmission without High Court delays</span>
                   </div>
                 </div>
 
                 <div className="bg-white rounded-3xl border border-rose-200 p-6 shadow-xs space-y-3 bg-rose-50/30">
                   <span className="px-3 py-1 rounded-full bg-rose-100 text-[#C65378] text-xs font-extrabold uppercase">
-                    Voluntary Filings: High-Value Fights
+                    Voluntary Filings: High-Value Disputes
                   </span>
                   <h3 className="font-bold text-base text-slate-900">
                     When is Probate Filed in Sikkim Courts?
                   </h3>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                    An executor may voluntarily file for probate or letters of management before the District Court in Gangtok or Namchi if disgruntled legal heirs fight the Will maker&apos;s sound mind or allege coercion. A grant of probate provides an undisputed judgment <em>in rem</em> that conclusively settles ownership.
+                    An executor may voluntarily file for probate or letters of administration before the District Court in Gangtok or Namchi if disgruntled legal heirs fight the Will maker&apos;s sound mind or allege coercion. A grant of probate provides an undisputed judgment <em>in rem</em> that clearly settles ownership.
                   </p>
                   <div className="pt-2 text-xs text-slate-500 flex items-center gap-1.5">
                     <AlertTriangle className="w-3.5 h-3.5 text-[#C65378]" />
@@ -724,7 +724,7 @@ export default function SikkimLocationClient({ faqs }: Props) {
                   4. Sikkim SRO Offices: District SRO Directory
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Filing of papers in Sikkim is administered by the Land Revenue and Disaster Management Office through SRO Offices located within District Office Centres (DAC) and Sub-Divisional Magistrate (SDM) complexes. Under Section 32 of the Filing Act, your Will can be filed at the SRO having area over your permanent residence or where your asset is situated.
+                  Filing of papers in Sikkim is administered by the Land Revenue and Disaster Management Department through SRO Offices located within District Office Centres (DAC) and Sub-Divisional Magistrate (SDM) complexes. Under Section 32 of the Registration Act, your Will can be registered at the SRO having jurisdiction over your permanent home or where your property is situated.
                 </p>
               </div>
 
@@ -768,7 +768,7 @@ export default function SikkimLocationClient({ faqs }: Props) {
                   <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-slate-200/80 pb-3">
                     <div>
                       <span className="text-[11px] font-bold uppercase tracking-wider text-[#C65378]">
-                        Designated Filing Office
+                        Designated Filing Authority
                       </span>
                       <h3 className="font-extrabold text-base sm:text-lg text-slate-900">
                         {activeHubData.sro}
@@ -801,7 +801,7 @@ export default function SikkimLocationClient({ faqs }: Props) {
 
                   <div className="space-y-1 pt-2 border-t border-slate-200/80 text-xs">
                     <span className="font-bold text-slate-500 uppercase tracking-wider text-[10px] block">
-                      Local Local Coverage
+                      Local Coverage
                     </span>
                     <p className="text-slate-700 leading-relaxed">
                       {activeHubData.areas}
@@ -822,7 +822,7 @@ export default function SikkimLocationClient({ faqs }: Props) {
                   5. Regional Cities: District-Wise Will Drafting in Sikkim
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Estate assets in Sikkim span high-value urban home flats in Gangtok, shop hotels in Pelling and Ravangla, pharmaceutical facilities along the Rangpo corridor, and protected farm holdings in Mangan and Namchi. Our estate lawyers deliver customized legal drafting, Revenue Order No. 1 compliance check, and SRO accompaniment across all key regional cities:
+                  Estate assets in Sikkim span high-value urban flats in Gangtok, commercial hotels in Pelling and Ravangla, pharmaceutical facilities along the Rangpo corridor, and protected farm holdings in Mangan and Namchi. Our estate lawyers deliver custom legal drafting, Revenue Order No. 1 compliance check, and SRO support across all key regional cities:
                 </p>
               </div>
 
@@ -852,7 +852,7 @@ export default function SikkimLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Specialized <strong>Will drafting services in Gangtok</strong> and Sichey for multi-storey home buildings, shop shops along MG Marg, and modern apartments. Codifies smooth name change on Gangtok City City Board (GMC) tax registers, mutual fund portfolios, and bank locker bequests to prevent future family fights.
+                      Expert <strong>Will drafting services in Gangtok</strong> and Sichey for multi-storey housing buildings, commercial shops along MG Marg, and modern apartments. Codifies smooth mutation on Gangtok Municipal Corporation (GMC) tax registers, mutual fund portfolios, and bank locker bequests to prevent future family fights.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -861,7 +861,7 @@ export default function SikkimLocationClient({ faqs }: Props) {
                         <span>SRO Hub: District Office Centre, Sichey</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Slot booking at Gangtok SRO, lawyer physical attendance, and Section 31 doorstep signing for senior citizens.
+                        Slot booking at Gangtok SRO, lawyer physical attendance, and Section 31 doorstep signing for seniors.
                       </p>
                     </div>
                   </div>
@@ -886,7 +886,7 @@ export default function SikkimLocationClient({ faqs }: Props) {
                     <div className="flex items-center justify-between gap-2">
                       <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-rose-50 text-[#C65378] border border-rose-100">
                         <MapPin className="w-3.5 h-3.5" />
-                        South Sikkim Shop Hub
+                        South Sikkim Commercial Hub
                       </span>
                       <span className="text-[11px] font-semibold text-slate-500 bg-slate-100 px-2.5 py-1 rounded-lg">
                         DAC SRO Namchi
@@ -905,7 +905,7 @@ export default function SikkimLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Customized <strong>Will drafting services in Namchi</strong> and Jorethang for wholesale businesses, shop warehousing, and home homes. Includes clear rules for family business estate, doctor mental capacity papers, and life-interest protection for surviving spouses.
+                      Custom <strong>Will drafting services in Namchi</strong> and Jorethang for wholesale businesses, commercial warehousing, and homes. Includes clear rules for family business succession, doctor mental capacity certificates, and life-interest protection for surviving spouses.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -914,13 +914,13 @@ export default function SikkimLocationClient({ faqs }: Props) {
                         <span>SRO Hub: District Office Centre, Namchi</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        South Sikkim estate structuring, private asset mapping, and expedited Book III filing.
+                        South Sikkim estate structuring, private asset mapping, and faster Book III filing.
                       </p>
                     </div>
                   </div>
 
                   <div className="pt-4 mt-4 border-t border-slate-100 flex items-center justify-between">
-                    <span className="text-xs font-bold text-slate-500">Shop &amp; Home</span>
+                    <span className="text-xs font-bold text-slate-500">Commercial &amp; Home</span>
                     <Link
                       href="/start"
                       onClick={handleStartDraft}
@@ -958,7 +958,7 @@ export default function SikkimLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Full <strong>Will drafting services in Gyalshing</strong> and Pelling for boutique resorts, tourist homestays, and terraced orchards. Formulates clear share allocations among legal heirs, tenancy leasehold estate, and smooth Land Revenue Parcha record updates.
+                      Full <strong>Will drafting services in Gyalshing</strong> and Pelling for boutique resorts, tourist homestays, and terraced orchards. Formulates clear share allocations among legal heirs, tenancy leasehold succession, and smooth Land Revenue Parcha record updates.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -967,7 +967,7 @@ export default function SikkimLocationClient({ faqs }: Props) {
                         <span>SRO Hub: District Office Centre, Kyongsa</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Tourism asset estate, independent witness witness signing, and doorstep check for seniors.
+                        Tourism asset succession, independent witness attestation, and doorstep check for seniors.
                       </p>
                     </div>
                   </div>
@@ -1011,7 +1011,7 @@ export default function SikkimLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Rigorous <strong>Will drafting services in Mangan</strong> and the Dzongu reserve for indigenous Bhutia-Lepcha families. Guarantees 100% compliance with Revenue Order No. 1 of 1917, protecting cardamom estates, traditional family lands, and community estate protocols from legal contestation.
+                      Rigorous <strong>Will drafting services in Mangan</strong> and the Dzongu reserve for indigenous Bhutia-Lepcha families. Guarantees 100% compliance with Revenue Order No. 1 of 1917, protecting cardamom estates, traditional ancestral lands, and community succession steps from legal contestation.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1064,7 +1064,7 @@ export default function SikkimLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Professional <strong>Will drafting services in Pakyong</strong> and Ranipool for airport-adjacent home estates, educational campus housing, and shop assets. Structures clear bequests for bank fixed deposits, vehicle fleets, and self-acquired freehold plots.
+                      Expert <strong>Will drafting services in Pakyong</strong> and Ranipool for airport-adjacent housing estates, educational campus housing, and commercial properties. Structures clear bequests for bank fixed deposits, vehicle fleets, and self-acquired freehold plots.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1073,7 +1073,7 @@ export default function SikkimLocationClient({ faqs }: Props) {
                         <span>SRO Hub: District Office Centre, Pakyong</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        High-growth plotted estate planning, digital inventory structuring, and local SRO accompaniment.
+                        High-growth plotted estate planning, digital inventory structuring, and local SRO support.
                       </p>
                     </div>
                   </div>
@@ -1098,7 +1098,7 @@ export default function SikkimLocationClient({ faqs }: Props) {
                     <div className="flex items-center justify-between gap-2">
                       <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-rose-50 text-[#C65378] border border-rose-100">
                         <MapPin className="w-3.5 h-3.5" />
-                        Plant &amp; Border Gateway
+                        Industrial &amp; Border Gateway
                       </span>
                       <span className="text-[11px] font-semibold text-slate-500 bg-slate-100 px-2.5 py-1 rounded-lg">
                         SDM SRO Rangpo
@@ -1117,7 +1117,7 @@ export default function SikkimLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Strategic <strong>Will drafting services in Rangpo</strong> and Singtam for plant logistics hubs, pharmaceutical warehousing, and highway retail businesses. Drafts partnership share transfers, corporate estate clauses, and bank guarantee releases upon probate exemption.
+                      Strategic <strong>Will drafting services in Rangpo</strong> and Singtam for industrial logistics hubs, pharmaceutical warehousing, and highway retail businesses. Drafts partnership share transfers, corporate succession clauses, and bank guarantee releases upon probate exemption.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1126,13 +1126,13 @@ export default function SikkimLocationClient({ faqs }: Props) {
                         <span>SRO Hub: SDM Office Complex, National Highway 10</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Pharma enterprise asset planning, shop asset bequests, and seamless local filing.
+                        Pharma enterprise asset planning, commercial property bequests, and smooth local filing.
                       </p>
                     </div>
                   </div>
 
                   <div className="pt-4 mt-4 border-t border-slate-100 flex items-center justify-between">
-                    <span className="text-xs font-bold text-slate-500">Shop &amp; Pharma</span>
+                    <span className="text-xs font-bold text-slate-500">Commercial &amp; Pharma</span>
                     <Link
                       href="/start"
                       onClick={handleStartDraft}
@@ -1170,7 +1170,7 @@ export default function SikkimLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Dedicated <strong>Will drafting services in Soreng</strong> and Nayabazar for horticultural farmland, ginger estates, and terraced farm assets. Coordinates clear boundary demarcations, family split settlements, and Land Revenue Office name change entries.
+                      Dedicated <strong>Will drafting services in Soreng</strong> and Nayabazar for horticultural farmland, ginger estates, and terraced farm properties. Coordinates clear boundary demarcations, ancestral partition settlements, and Land Revenue Department mutation entries.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1223,7 +1223,7 @@ export default function SikkimLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Specialized <strong>Will drafting services in Ravangla</strong> and the Temi tea garden belt for eco-cottages, mountain view assets, and family-owned tea estates. Formulates precise guardian nominations for minor children and ensures fair split among heirs.
+                      Expert <strong>Will drafting services in Ravangla</strong> and the Temi tea garden belt for eco-cottages, mountain view properties, and family-owned tea estates. Formulates precise guardian nominations for minor children and ensures fair split among heirs.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1232,7 +1232,7 @@ export default function SikkimLocationClient({ faqs }: Props) {
                         <span>SRO Hub: District Office Centre, Namchi</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Eco-tourism asset split, mental capacity validation, and SRO filing support.
+                        Eco-tourism property split, mental capacity validation, and SRO registration support.
                       </p>
                     </div>
                   </div>
@@ -1262,10 +1262,10 @@ export default function SikkimLocationClient({ faqs }: Props) {
                   <span>STEP-BY-STEP WORKFLOW</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  6. Step-by-Step SOP: Drafting to SRO Filing in Sikkim
+                  6. Step-by-Step SOP: Drafting to SRO Registration in Sikkim
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Drafting and signing a legally enforceable Will in Sikkim follows five structured stages designed to make sure complete adherence to both central estate acts and local land protection regulations:
+                  Drafting and signing a legally enforceable Will in Sikkim follows five structured stages designed to ensure complete adherence to both central succession acts and local land protection regulations:
                 </p>
               </div>
 
@@ -1280,7 +1280,7 @@ export default function SikkimLocationClient({ faqs }: Props) {
                       Compile Asset Inventory &amp; Revenue Order No. 1 Checks
                     </h3>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      List all land and flats in Gangtok, Namchi, or rural areas, together with bank accounts, mutual funds, and vehicles. Crucially, verify whether any land falls under Bhutia-Lepcha protections under Revenue Order No. 1 to avoid unlawful bequests.
+                      List all immovable properties in Gangtok, Namchi, or rural areas, together with bank accounts, mutual funds, and vehicles. Crucially, verify whether any land falls under Bhutia-Lepcha protections under Revenue Order No. 1 to avoid unlawful bequests.
                     </p>
                   </div>
                 </div>
@@ -1292,10 +1292,10 @@ export default function SikkimLocationClient({ faqs }: Props) {
                   </div>
                   <div className="space-y-1">
                     <h3 className="font-bold text-sm text-slate-900">
-                      Draft Customized Legal Clauses with Estate Lawyers
+                      Draft Custom Legal Clauses with Estate Lawyers
                     </h3>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Incorporate essential legal clauses including clear heir ID, survivorship rights, guardian appointments for minors, executor designations, and an explicit revocation of all prior wills.
+                      Incorporate key legal clauses including clear beneficiary ID, survivorship rights, guardian appointments for minors, executor designations, and an explicit revocation of all prior wills.
                     </p>
                   </div>
                 </div>
@@ -1307,7 +1307,7 @@ export default function SikkimLocationClient({ faqs }: Props) {
                   </div>
                   <div className="space-y-1">
                     <h3 className="font-bold text-sm text-slate-900">
-                      Physical Witness Signing Before Two Independent Witnesses
+                      Physical Attestation Before Two Independent Witnesses
                     </h3>
                     <p className="text-xs text-slate-600 leading-relaxed">
                       Print the Will on standard white A4 sheets. The Will maker signs or affixes thumb impressions at the bottom of each page in the continuous visual presence of two adult witnesses who have no beneficial interest under the Will.
@@ -1337,10 +1337,10 @@ export default function SikkimLocationClient({ faqs }: Props) {
                   </div>
                   <div className="space-y-1">
                     <h3 className="font-bold text-sm text-slate-900">
-                      Biometric Appearance &amp; Book III SRO Filing
+                      Biometric Appearance &amp; Book III SRO Registration
                     </h3>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Visit the SRO office at the District Collectorate in Gangtok, Namchi, Gyalshing, or Mangan. Complete biometric thumb scans and digital photography. The filed Will is officially entered into permanent government Book III records.
+                      Visit the SRO office at the District Collectorate in Gangtok, Namchi, Gyalshing, or Mangan. Complete biometric thumb scans and digital photography. The registered Will is officially entered into permanent government Book III records.
                     </p>
                   </div>
                 </div>
@@ -1355,10 +1355,10 @@ export default function SikkimLocationClient({ faqs }: Props) {
                   <span>DOORSTEP SRO REGISTRATION</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  7. Section 31 Doorstep SRO Filing for Senior Citizens
+                  7. Section 31 Doorstep SRO Registration for Seniors
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Navigating Sikkim&apos;s steep Himalayan topography and traveling to District Office Centres can pose severe physical fights for elderly or bedridden citizens. <strong>Section 31 of the Filing Act, 1908</strong> provides a legal solution through home commission visits.
+                  Navigating Sikkim&apos;s steep Himalayan topography and traveling to District Office Centres can pose severe physical fights for elderly or bedridden citizens. <strong>Section 31 of the Registration Act, 1908</strong> provides a legal solution through home commission visits.
                 </p>
               </div>
 
@@ -1372,7 +1372,7 @@ export default function SikkimLocationClient({ faqs }: Props) {
                       Doorstep SRO Commission Process in Sikkim
                     </h3>
                     <p className="text-xs text-slate-500">
-                      Legal home signing facility under Section 31 of the Filing Act, 1908
+                      Legal home signing facility under Section 31 of the Registration Act, 1908
                     </p>
                   </div>
                 </div>
@@ -1380,10 +1380,10 @@ export default function SikkimLocationClient({ faqs }: Props) {
                 <div className="grid grid-cols-1 md:grid-cols-3 gap-4 pt-2">
                   <div className="p-4 rounded-2xl bg-slate-50 border border-slate-100 space-y-1.5">
                     <span className="font-bold text-xs text-slate-900 block">
-                      1. Medical Paper
+                      1. Medical Certificate
                     </span>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Obtain a medical paper from a filed physician (MBBS / MD) certifying physical inability to travel and mental fitness to execute the Will.
+                      Obtain a medical certificate from a registered physician (MBBS / MD) certifying physical inability to travel and mental fitness to execute the Will.
                     </p>
                   </div>
 
@@ -1392,7 +1392,7 @@ export default function SikkimLocationClient({ faqs }: Props) {
                       2. Formal Requisition
                     </span>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Submit an form under Section 31 to the District SRO along with the medical paper and standard travel commission fee.
+                      Submit an application under Section 31 to the District SRO along with the medical certificate and standard travel commission fee.
                     </p>
                   </div>
 
@@ -1401,7 +1401,7 @@ export default function SikkimLocationClient({ faqs }: Props) {
                       3. Home Officer Attendance
                     </span>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      The SRO attends your residence with portable biometric devices, validates ID, and registers the Will in Book III.
+                      The SRO attends your home with portable biometric devices, validates ID, and registers the Will in Book III.
                     </p>
                   </div>
                 </div>
@@ -1419,7 +1419,7 @@ export default function SikkimLocationClient({ faqs }: Props) {
                   8. Paper Checklist for Sikkim SRO Offices
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Ensure all legal identity, asset, and community lineage records are organized prior to your SRO appointment. Check off items below:
+                  Ensure all legal identity, property, and community lineage records are organized before your SRO appointment. Check off items below:
                 </p>
               </div>
 
@@ -1468,10 +1468,10 @@ export default function SikkimLocationClient({ faqs }: Props) {
                   <span>ASSET CLASSIFICATION</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  9. Sikkim Asset Types: Gangtok Flats &amp; Family Land
+                  9. Sikkim Property Types: Gangtok Flats &amp; Ancestral Land
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Asset bequeathals in Sikkim require tailored clauses depending on whether the asset consists of self-acquired urban real estate, protected farm land, or financial investments:
+                  Asset bequeathals in Sikkim require tailored clauses depending on whether the property consists of self-acquired urban real estate, protected farm land, or financial investments:
                 </p>
               </div>
 
@@ -1484,7 +1484,7 @@ export default function SikkimLocationClient({ faqs }: Props) {
                     Urban Gangtok Flats &amp; Shops
                   </h3>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    Self-acquired home apartments, multi-storey buildings in Sichey and Tadong, and retail shops along MG Marg. 100% Will freedom allows bequests to children, spouse, or non-relatives with clear GMC name change directives.
+                    Self-acquired apartments, multi-storey buildings in Sichey and Tadong, and retail shops along MG Marg. 100% Will freedom allows bequests to children, spouse, or non-relatives with clear GMC mutation directives.
                   </p>
                 </div>
 
@@ -1496,7 +1496,7 @@ export default function SikkimLocationClient({ faqs }: Props) {
                     Cardamom Estates &amp; Farmland
                   </h3>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    Farm parcels, large cardamom plantations, and terraced farmlands. If owned by Bhutia or Lepcha Will makers, bequests must strictly comply with Revenue Order No. 1 and pass exclusively to eligible community members.
+                    Farm parcels, large cardamom plantations, and terraced farmlands. If owned by Bhutia or Lepcha Will makers, bequests must strictly comply with Revenue Order No. 1 and pass only to eligible community members.
                   </p>
                 </div>
 
@@ -1508,7 +1508,7 @@ export default function SikkimLocationClient({ faqs }: Props) {
                     Hotels, Homestays &amp; Deposits
                   </h3>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    Leasehold or freehold resorts in Pelling, shop homestays, pharma supply firms in Rangpo, bank fixed deposits, and mutual funds. Detailed bequest schedules prevent freezing of shop bank accounts upon demise.
+                    Leasehold or freehold resorts in Pelling, commercial homestays, pharma supply firms in Rangpo, bank fixed deposits, and mutual funds. Detailed bequest schedules prevent freezing of commercial bank accounts upon demise.
                   </p>
                 </div>
               </div>
@@ -1525,7 +1525,7 @@ export default function SikkimLocationClient({ faqs }: Props) {
                   10. Official Sikkim Filing Fees &amp; Stamp Duty Charges
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Unlike asset gift deeds or conveyance deeds that attract percentage-based state stamp duty, Will Wills in Sikkim enjoy full legal exemptions from ad-valorem stamp duty:
+                  Unlike property gift deeds or conveyance deeds that attract percentage-based state stamp duty, Wills in Sikkim enjoy full legal exemptions from ad-valorem stamp duty:
                 </p>
               </div>
 
@@ -1545,7 +1545,7 @@ export default function SikkimLocationClient({ faqs }: Props) {
                       <td className="p-4 bg-slate-50/20">Will exemption</td>
                     </tr>
                     <tr>
-                      <td className="p-4 font-semibold">SRO Filing Fee</td>
+                      <td className="p-4 font-semibold">SRO Registration Fee</td>
                       <td className="p-4 bg-rose-50/20 font-bold text-[#C65378]">Flat ₹100 - ₹200</td>
                       <td className="p-4 bg-slate-50/20">Sikkim Filing Tariff (Book III)</td>
                     </tr>
@@ -1569,13 +1569,13 @@ export default function SikkimLocationClient({ faqs }: Props) {
               <div className="space-y-2">
                 <div className="flex items-center gap-2 text-xs font-black uppercase tracking-wider text-[#C65378]">
                   <Award className="w-4 h-4 text-[#C65378]" />
-                  <span>TRANSPARENT SERVICE PLANS</span>
+                  <span>CLEAR SERVICE PLANS</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
                   11. Transparent Will Packages &amp; Legal Fees in Sikkim
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Choose from our structured estate planning packages tailored mainly for Sikkim residents, families, and asset owners:
+                  Choose from our structured estate planning packages tailored mainly for Sikkim residents, families, and property owners:
                 </p>
               </div>
 
@@ -1590,15 +1590,15 @@ export default function SikkimLocationClient({ faqs }: Props) {
                       Standard Lawyer-Drafted Will
                     </h3>
                     <div className="text-3xl font-black text-slate-900">
-                      ₹1,990
+                      ₹2,490
                     </div>
                     <p className="text-xs text-slate-600">
-                      Ideal for people with straightforward home flats, bank accounts, and personal savings in Sikkim.
+                      Ideal for people with straightforward flats, bank accounts, and personal savings in Sikkim.
                     </p>
                     <ul className="space-y-2.5 text-xs text-slate-700 pt-3 border-t border-slate-100">
                       <li className="flex items-center gap-2">
                         <Check className="w-4 h-4 text-emerald-600 shrink-0" />
-                        <span>Custom clauses for Sikkim cash assets</span>
+                        <span>Custom clauses for Sikkim movable assets</span>
                       </li>
                       <li className="flex items-center gap-2">
                         <Check className="w-4 h-4 text-emerald-600 shrink-0" />
@@ -1610,7 +1610,7 @@ export default function SikkimLocationClient({ faqs }: Props) {
                       </li>
                       <li className="flex items-center gap-2">
                         <Check className="w-4 h-4 text-emerald-600 shrink-0" />
-                        <span>Signing &amp; witness signing instructions</span>
+                        <span>Signing &amp; attestation instructions</span>
                       </li>
                     </ul>
                   </div>
@@ -1633,13 +1633,13 @@ export default function SikkimLocationClient({ faqs }: Props) {
                       Full Talk
                     </span>
                     <h3 className="font-extrabold text-xl text-slate-900">
-                      Senior Lawyer Estate Review
+                      Senior Lawyer Succession Review
                     </h3>
                     <div className="text-3xl font-black text-slate-900">
                       ₹4,990
                     </div>
                     <p className="text-xs text-slate-600">
-                      Designed for estates with multiple assets, Revenue Order No. 1 land checks, and family business estate.
+                      Designed for estates with multiple properties, Revenue Order No. 1 land checks, and family business succession.
                     </p>
                     <ul className="space-y-2.5 text-xs text-slate-700 pt-3 border-t border-slate-100">
                       <li className="flex items-center gap-2">
@@ -1652,7 +1652,7 @@ export default function SikkimLocationClient({ faqs }: Props) {
                       </li>
                       <li className="flex items-center gap-2">
                         <Check className="w-4 h-4 text-emerald-600 shrink-0" />
-                        <span>Bhutia-Lepcha customary estate checks</span>
+                        <span>Bhutia-Lepcha customary succession checks</span>
                       </li>
                       <li className="flex items-center gap-2">
                         <Check className="w-4 h-4 text-emerald-600 shrink-0" />
@@ -1664,7 +1664,7 @@ export default function SikkimLocationClient({ faqs }: Props) {
                     href="/contact"
                     className="mt-6 w-full py-3 rounded-xl bg-[#C65378] text-white text-xs font-bold text-center hover:bg-[#a13c5d] transition-colors cursor-pointer shadow-md shadow-[#C65378]/25"
                   >
-                    Book Lawyer Talk
+                    Book Lawyer Consultation
                   </a>
                 </div>
 
@@ -1675,13 +1675,13 @@ export default function SikkimLocationClient({ faqs }: Props) {
                       Doorstep SRO
                     </span>
                     <h3 className="font-extrabold text-xl text-slate-900">
-                      Complete SRO Filing
+                      Complete SRO Registration
                     </h3>
                     <div className="text-3xl font-black text-slate-900">
                       ₹9,990
                     </div>
                     <p className="text-xs text-slate-600">
-                      End-to-end filing coordination across any Sikkim SRO office or doorstep home visit.
+                      End-to-end filing support across any Sikkim SRO office or doorstep home visit.
                     </p>
                     <ul className="space-y-2.5 text-xs text-slate-700 pt-3 border-t border-slate-100">
                       <li className="flex items-center gap-2">
@@ -1694,7 +1694,7 @@ export default function SikkimLocationClient({ faqs }: Props) {
                       </li>
                       <li className="flex items-center gap-2">
                         <Check className="w-4 h-4 text-emerald-600 shrink-0" />
-                        <span>Section 31 doorstep visit coordination</span>
+                        <span>Section 31 doorstep visit support</span>
                       </li>
                       <li className="flex items-center gap-2">
                         <Check className="w-4 h-4 text-emerald-600 shrink-0" />
@@ -1723,7 +1723,7 @@ export default function SikkimLocationClient({ faqs }: Props) {
                   12. Frequently Asked Questions: Will Drafting in Sikkim
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Essential legal and practical answers regarding will drafting, land protections, and filing in Sikkim:
+                  Essential legal and practical answers about will drafting, land protections, and filing in Sikkim:
                 </p>
               </div>
 
@@ -1772,7 +1772,7 @@ export default function SikkimLocationClient({ faqs }: Props) {
                   13. Legal Citations &amp; Sikkim Legal Portals
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Our drafting protocols comply strictly with codified Indian statutes and Sikkim state office frameworks:
+                  Our drafting steps comply strictly with codified Indian statutes and Sikkim state office frameworks:
                 </p>
               </div>
 
@@ -1782,7 +1782,7 @@ export default function SikkimLocationClient({ faqs }: Props) {
                     Article 371F of Constitution
                   </span>
                   <p className="text-xs text-slate-600">
-                    Clause (k) preserves Sikkim&apos;s pre-accession laws and indigenous customary estate rules.
+                    Clause (k) preserves Sikkim&apos;s pre-accession laws and indigenous customary succession rules.
                   </p>
                 </div>
 
@@ -1791,16 +1791,16 @@ export default function SikkimLocationClient({ faqs }: Props) {
                     Revenue Order No. 1 of 1917
                   </span>
                   <p className="text-xs text-slate-600">
-                    Legal protection barring transfer of Bhutia-Lepcha family land to non-BL people.
+                    Legal protection barring transfer of Bhutia-Lepcha ancestral land to non-BL people.
                   </p>
                 </div>
 
                 <div className="bg-white rounded-2xl border border-slate-200/80 p-5 space-y-1.5 shadow-xs">
                   <span className="font-bold text-xs text-slate-900 block">
-                    Filing Act 1908
+                    Registration Act 1908
                   </span>
                   <p className="text-xs text-slate-600">
-                    Section 18(e) (A Choice Filing) and Section 31 (Special Commission Home Visit).
+                    Section 18(e) (Optional Filing) and Section 31 (Special Commission Home Visit).
                   </p>
                 </div>
 
@@ -1809,7 +1809,7 @@ export default function SikkimLocationClient({ faqs }: Props) {
                     Indian Succession Act 1925
                   </span>
                   <p className="text-xs text-slate-600">
-                    Section 59 (Will Capacity), Section 63 (Witness Signing), and Section 213 (Probate Rules).
+                    Section 59 (Will Capacity), Section 63 (Attestation). Section 213, the old probate rule, was removed in December 2025.
                   </p>
                 </div>
               </div>
@@ -1818,7 +1818,7 @@ export default function SikkimLocationClient({ faqs }: Props) {
             {/* BOTTOM CONVERSION CTA BANNER */}
             <section className="rounded-3xl bg-gradient-to-br from-[#172228] to-[#212F35] text-white p-8 sm:p-12 text-center space-y-5 shadow-xl">
               <h3 className="text-2xl sm:text-3xl md:text-4xl font-extrabold text-white">
-                Protect Your Sikkim Assets &amp; Family Legacy
+                Protect Your Sikkim Properties &amp; Family Legacy
               </h3>
               <p className="text-sm sm:text-base text-slate-200 max-w-2xl mx-auto leading-relaxed">
                 Do not leave your hard-earned Gangtok homes, family estates, or bank savings to office gridlock. Draft a legally binding Will online today or consult our senior Himalayan estate lawyers.
@@ -1835,7 +1835,7 @@ export default function SikkimLocationClient({ faqs }: Props) {
                   href="/contact"
                   className="w-full sm:w-auto px-6 py-3.5 rounded-full bg-white/10 text-white font-bold text-sm sm:text-base hover:bg-white/20 transition-all border border-white/20"
                 >
-                  Book Lawyer Talk
+                  Book Lawyer Consultation
                 </a>
               </div>
             </section>
@@ -1881,7 +1881,7 @@ export default function SikkimLocationClient({ faqs }: Props) {
           >
             <div className="flex items-center justify-between pb-3 border-b border-slate-200">
               <span className="font-bold text-sm text-slate-900">
-                Visual Blueprint: Sikkim Will Drafting &amp; Asset Estate Framework
+                Visual Blueprint: Sikkim Will Drafting &amp; Property Succession Framework
               </span>
               <button
                 onClick={() => setShowHighResModal(false)}
@@ -1900,7 +1900,7 @@ export default function SikkimLocationClient({ faqs }: Props) {
               />
             </div>
             <div className="pt-3 flex items-center justify-between text-xs text-slate-500">
-              <span>Sikkim SRO Filed &amp; Revenue Order No. 1 Compliant</span>
+              <span>Sikkim SRO Registered &amp; Revenue Order No. 1 Compliant</span>
               <a
                 href="/start"
                 onClick={(e) => {

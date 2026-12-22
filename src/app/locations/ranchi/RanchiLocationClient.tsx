@@ -114,12 +114,12 @@ const CHECKLIST_ITEMS = [
   {
     id: "item-2",
     title: "Khatiyan & Registered Land Title Deeds (CS/RS)",
-    desc: "Cadastral Survey (CS) or Revisional Survey (RS) Khatiyan extract, filed sale deed, or split deed showing undisputed raiyati ownership.",
+    desc: "Cadastral Survey (CS) or Revisional Survey (RS) Khatiyan extract, registered sale deed, or partition deed showing undisputed raiyati ownership.",
   },
   {
     id: "item-3",
     title: "RRDA Allotment Letters & RMC Holding Tax Receipts",
-    desc: "Ranchi Regional Development Office (RRDA) layout approval, RMC city asset tax receipt with holding number, or housing board allotment.",
+    desc: "Ranchi Regional Development Authority (RRDA) layout approval, RMC city property tax receipt with holding number, or housing board allotment.",
   },
   {
     id: "item-4",
@@ -129,12 +129,12 @@ const CHECKLIST_ITEMS = [
   {
     id: "item-5",
     title: "Details of Two Non-Beneficiary Adult Witnesses",
-    desc: "Names, permanent addresses, phone numbers, and Aadhaar cards of two independent adult witnesses who will not receive any asset under the Will.",
+    desc: "Names, permanent addresses, phone numbers, and Aadhaar cards of two independent adult witnesses who will not receive any property under the Will.",
   },
   {
     id: "item-6",
     title: "MBBS Doctor Fitness Certificate (For Seniors)",
-    desc: "Medical paper from a filed physician verifying mental soundness and lucid Will disposing capacity of the Will maker.",
+    desc: "Medical certificate from a registered physician verifying mental soundness and lucid Will disposing capacity of the Will maker.",
   },
 ];
 
@@ -236,7 +236,7 @@ export default function RanchiLocationClient({ faqs }: Props) {
               </h1>
 
               <p className="text-base sm:text-lg text-slate-200 leading-relaxed font-normal max-w-2xl">
-                Protect family home assets, RRDA plots, Chota Nagpur raiyati lands, and shop business assets across Ranchi.
+                Protect family home properties, RRDA plots, Chota Nagpur raiyati lands, and commercial business assets across Ranchi.
                 Get experienced lawyer drafting, NGDRS Jharkhand slot booking, and Section 31 doorstep home visits for senior Will makers.
               </p>
 
@@ -270,7 +270,7 @@ export default function RanchiLocationClient({ faqs }: Props) {
                 </div>
                 <div className="flex items-center gap-2">
                   <Check className="w-4 h-4 text-emerald-400 shrink-0" />
-                  <span>A Choice Probate</span>
+                  <span>Optional Probate</span>
                 </div>
               </div>
             </div>
@@ -325,10 +325,10 @@ export default function RanchiLocationClient({ faqs }: Props) {
             {/* Stat 3 */}
             <div className="bg-white/70 sm:bg-transparent rounded-xl sm:rounded-none p-2.5 sm:p-3 border border-[#172228]/10 sm:border-0 md:border-l md:border-[#172228]/10 shadow-2xs sm:shadow-none flex flex-col items-center justify-center">
               <span className="block text-sm min-[390px]:text-base sm:text-xl lg:text-2xl font-extrabold text-[#172228] tracking-tight leading-tight whitespace-nowrap">
-                A Choice Probate
+                Optional Probate
               </span>
               <span className="text-[9px] min-[390px]:text-[10px] sm:text-xs font-bold uppercase tracking-wider text-[#55636D] mt-1 leading-tight">
-                Section 213 ISA Exemption
+                Probate Now Optional
               </span>
             </div>
 
@@ -459,16 +459,16 @@ export default function RanchiLocationClient({ faqs }: Props) {
                 </div>
                 {/* H2: Exactly 52 characters (<= 70) */}
                 <h2 className="text-xl md:text-2xl font-extrabold text-slate-900 tracking-tight leading-snug mb-6">
-                  Key Highlights: Will Making &amp; Filing in Ranchi
+                  Key Highlights: Will Making &amp; Registration in Ranchi
                 </h2>
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                   <div className="p-4 rounded-2xl bg-slate-50/70 border border-slate-100 space-y-1.5">
                     <div className="flex items-center gap-2 font-bold text-sm text-slate-900">
                       <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0" />
-                      <span>Probate Not Needed in Jharkhand</span>
+                      <span>Probate Not Mandatory in Jharkhand</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Ranchi is a non-presidency capital under the High Court of Jharkhand. Under Section 213 of the Indian Succession Act, court probate is strictly a choice for Hindu, Jain, Sikh, and Buddhist Wills.
+                      Court probate is strictly optional for Hindu, Jain, Sikh, and Buddhist Wills.
                     </p>
                   </div>
 
@@ -478,17 +478,17 @@ export default function RanchiLocationClient({ faqs }: Props) {
                       <span>Zero Stamp Duty across State</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Wills in Jharkhand are completely exempt from stamp duty. Sub-Registrars charge only a flat nominal filing fee of about ₹1,000 for official Book III archival.
+                      Wills in Jharkhand are fully exempt from stamp duty. Sub-Registrars charge only a flat nominal registration fee of about ₹1,000 for official Book III archival.
                     </p>
                   </div>
 
                   <div className="p-4 rounded-2xl bg-slate-50/70 border border-slate-100 space-y-1.5">
                     <div className="flex items-center gap-2 font-bold text-sm text-slate-900">
                       <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0" />
-                      <span>RMC &amp; RRDA Direct Name Change</span>
+                      <span>RMC &amp; RRDA Direct Mutation</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      A filed Will enables swift city holding tax name change in Ranchi City City Board (RMC) and hassle-free plot transmissions with RRDA without court delays.
+                      A registered Will enables swift city holding tax mutation in Ranchi Municipal Corporation (RMC) and hassle-free plot transmissions with RRDA without court delays.
                     </p>
                   </div>
 
@@ -498,7 +498,7 @@ export default function RanchiLocationClient({ faqs }: Props) {
                       <span>Section 31 Doorstep Facility</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Elderly or bedridden citizens in Ashok Nagar, Morabadi, and Kanke Road can request the SRO to visit their home or hospital with an MBBS doctor fitness paper.
+                      Elderly or bedridden citizens in Ashok Nagar, Morabadi, and Kanke Road can request the SRO to visit their home or hospital with an MBBS doctor fitness certificate.
                     </p>
                   </div>
                 </div>
@@ -517,8 +517,8 @@ export default function RanchiLocationClient({ faqs }: Props) {
                   1. Legal Framework for Will Drafting in Ranchi
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Will estate in Ranchi and across Jharkhand is governed by the <strong>Indian Succession Act, 1925</strong>, the <strong>Filing Act, 1908</strong>, and state-specific land legislations including the <strong>Chota Nagpur Tenancy Act, 1908 (CNT Act)</strong>.
-                  Whether you are planning estate for family home bungalows in Ashok Nagar, modern apartments along Kanke Road, shop shops in Upper Bazar, or farm lands in Namkum and Ormanjhi, your Will must satisfy precise legal standards.
+                  Testamentary succession in Ranchi and across Jharkhand is governed by the <strong>Indian Succession Act, 1925</strong>, the <strong>Registration Act, 1908</strong>, and state-specific land legislations including the <strong>Chota Nagpur Tenancy Act, 1908 (CNT Act)</strong>.
+                  Whether you are planning succession for family bungalows in Ashok Nagar, modern apartments along Kanke Road, commercial shops in Upper Bazar, or farm lands in Namkum and Ormanjhi, your Will must satisfy precise legal standards.
                 </p>
               </div>
 
@@ -529,7 +529,7 @@ export default function RanchiLocationClient({ faqs }: Props) {
                     <span>Will maker Capacity</span>
                   </div>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    Under Section 59 of the Indian Succession Act, every person of sound mind who has attained majority can make a Will. Senior citizens with physical ailments can validly execute provided they possess Will disposing clarity.
+                    Under Section 59 of the Indian Succession Act, every person of sound mind who has attained majority can make a Will. Seniors with physical ailments can validly execute provided they possess Will disposing clarity.
                   </p>
                 </div>
 
@@ -539,7 +539,7 @@ export default function RanchiLocationClient({ faqs }: Props) {
                     <span>Witness Signing by Two Witnesses</span>
                   </div>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    Under Section 63, the Will must be signed by the Will maker in the presence of at least two independent adult witnesses. Under Section 67, witnesses must never be heirs receiving any bequest under the paper.
+                    Under Section 63, the Will must be signed by the Will maker in the presence of at least two independent adult witnesses. Under Section 67, witnesses must never be beneficiaries receiving any bequest under the paper.
                   </p>
                 </div>
 
@@ -549,7 +549,7 @@ export default function RanchiLocationClient({ faqs }: Props) {
                     <span>RRDA &amp; Raiyati Scope</span>
                   </div>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    A Will can bequeath self-acquired assets, RRDA allocated home plots, general raiyati land holdings, shop partnership equities, bank accounts, and demat shares without encumbrance.
+                    A Will can bequeath self-acquired properties, RRDA allocated housing plots, general raiyati land holdings, commercial partnership equities, bank accounts, and demat shares without encumbrance.
                   </p>
                 </div>
               </div>
@@ -559,7 +559,7 @@ export default function RanchiLocationClient({ faqs }: Props) {
                 <div className="space-y-1">
                   <span className="font-bold text-[#C65378]">Crucial Chota Nagpur Tenancy Act (CNT Act) Nuance:</span>
                   <p className="text-slate-700 leading-relaxed">
-                    Under Section 46 of the CNT Act, family lands belonging to Scheduled Tribes cannot be alienated, transferred, or bequeathed to non-tribals or contrary to customary tribal estate. Our Ranchi legal team meticulously verifies Khatiyan entries, Jamabandi records, and land categories to make sure your Will is 100% compliant with local tenancy jurisprudence.
+                    Under Section 46 of the CNT Act, ancestral lands belonging to Scheduled Tribes cannot be alienated, transferred, or bequeathed to non-tribals or contrary to customary tribal succession. Our Ranchi legal team with care verifies Khatiyan entries, Jamabandi records, and land categories to ensure your Will is 100% compliant with local tenancy jurisprudence.
                   </p>
                 </div>
               </div>
@@ -574,12 +574,12 @@ export default function RanchiLocationClient({ faqs }: Props) {
                 </div>
                 {/* H2: Exactly 45 characters (<= 70) */}
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  2. Is Will Filing Needed in Ranchi?
+                  2. Is Will Registration Compulsory in Ranchi?
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Under <strong>Section 18(e) of the Filing Act, 1908</strong>, registering a Will is legally a choice throughout Jharkhand.
-                  An plain Will drafted on plain A4 paper and signed before two witnesses has lawful standing.
-                  However, registering your Will before the SRO provides critical legal protection against land grabbers, fraudulent split claims, and asset fights.
+                  Under <strong>Section 18(e) of the Registration Act, 1908</strong>, registering a Will is legally optional throughout Jharkhand.
+                  An unregistered Will drafted on plain A4 paper and signed before two witnesses has lawful standing.
+                  However, registering your Will before the SRO provides critical legal protection against land grabbers, fraudulent partition claims, and property fights.
                 </p>
               </div>
 
@@ -589,15 +589,15 @@ export default function RanchiLocationClient({ faqs }: Props) {
                   <thead>
                     <tr className="bg-slate-100/80 text-slate-800 border-b border-slate-200">
                       <th className="p-3 sm:p-4 font-bold">Feature</th>
-                      <th className="p-3 sm:p-4 font-bold text-slate-600">Plain Will</th>
-                      <th className="p-3 sm:p-4 font-bold text-[#C65378]">Filed Will (NGDRS Jharkhand)</th>
+                      <th className="p-3 sm:p-4 font-bold text-slate-600">Unregistered Will</th>
+                      <th className="p-3 sm:p-4 font-bold text-[#C65378]">Registered Will (NGDRS Jharkhand)</th>
                     </tr>
                   </thead>
                   <tbody className="divide-y divide-slate-100 text-slate-700">
                     <tr>
                       <td className="p-3 sm:p-4 font-semibold">Legal Validity</td>
                       <td className="p-3 sm:p-4">Valid under Section 63 ISA</td>
-                      <td className="p-3 sm:p-4 font-semibold text-slate-900">Valid under Section 63 ISA &amp; Filing Act</td>
+                      <td className="p-3 sm:p-4 font-semibold text-slate-900">Valid under Section 63 ISA &amp; Registration Act</td>
                     </tr>
                     <tr className="bg-slate-50/50">
                       <td className="p-3 sm:p-4 font-semibold">Official Record</td>
@@ -605,14 +605,14 @@ export default function RanchiLocationClient({ faqs }: Props) {
                       <td className="p-3 sm:p-4 font-semibold text-emerald-700">Archived in Book III at Ranchi SRO</td>
                     </tr>
                     <tr>
-                      <td className="p-3 sm:p-4 font-semibold">RMC Holding Tax Name Change</td>
-                      <td className="p-3 sm:p-4">Requires extensive legal heir sworn notes &amp; notices</td>
+                      <td className="p-3 sm:p-4 font-semibold">RMC Holding Tax Mutation</td>
+                      <td className="p-3 sm:p-4">Requires extensive legal heir affidavits &amp; notices</td>
                       <td className="p-3 sm:p-4 font-semibold text-emerald-700">Swift processing by RMC revenue inspectors</td>
                     </tr>
                     <tr className="bg-slate-50/50">
-                      <td className="p-3 sm:p-4 font-semibold">RRDA &amp; Circle Office Name Change</td>
+                      <td className="p-3 sm:p-4 font-semibold">RRDA &amp; Circle Office Mutation</td>
                       <td className="p-3 sm:p-4">High scrutiny; vulnerable to third-party objections</td>
-                      <td className="p-3 sm:p-4 font-semibold text-emerald-700">Direct transfer in Jharbhoomi Jamabandi</td>
+                      <td className="p-3 sm:p-4 font-semibold text-emerald-700">Direct transmission in Jharbhoomi Jamabandi</td>
                     </tr>
                     <tr>
                       <td className="p-3 sm:p-4 font-semibold">Risk of Loss or Destruction</td>
@@ -638,24 +638,24 @@ export default function RanchiLocationClient({ faqs }: Props) {
                 </div>
                 {/* H2: Exactly 49 characters (<= 70) */}
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  3. Jharkhand Probate Rules: Section 213 Exemption
+                  3. Jharkhand Probate Rules: Now Optional Across India
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  A common question among asset owners in Ranchi is whether a Will must receive court probate before heirs can take possession.
-                  Under Indian succession law, this is completely a choice for assets located in Jharkhand.
+                  A common question among property owners in Ranchi is whether a Will must receive court probate before heirs can take possession.
+                  Under Indian succession law, this is fully optional for properties located in Jharkhand.
                 </p>
               </div>
 
               <div className="rounded-3xl bg-white border border-slate-200/90 p-6 md:p-8 shadow-xs space-y-4">
                 <h3 className="text-lg font-extrabold text-slate-900">
-                  The Non-Presidency Territory Rule under Section 213
+                  Probate Is Optional Since the 2025 Law Change
                 </h3>
                 <p className="text-xs sm:text-sm text-slate-700 leading-relaxed">
-                  Under <strong>Section 213 read with Section 57(a) and 57(b) of the Indian Succession Act, 1925</strong>, getting probate or letters of management is needed only for Wills signed inside the historical presidency towns of Bombay (Mumbai), Calcutta (Kolkata), and Madras (Chennai), or for assets situated within those territories.
+                  Probate is no longer mandatory anywhere in India. The Repealing and Amending Act, 2025 removed Section 213, the old rule for Mumbai, Kolkata, and Chennai.
                 </p>
                 <p className="text-xs sm:text-sm text-slate-700 leading-relaxed">
-                  Ranchi is a non-presidency capital under the area of the <strong>High Court of Jharkhand</strong>.
-                  The Supreme Court of India in the landmark decision of <em>Clarence Pais &amp; Ors. v. Union of India (AIR 2001 SC 1151)</em> and repeated rulings by the Jharkhand High Court confirm that probate is non-needed for Hindu, Jain, Sikh, and Buddhist Will makers outside historical presidency areas.
+                  Ranchi falls under the <strong>High Court of Jharkhand</strong>.
+                  The Supreme Court of India in the landmark decision of <em>Clarence Pais &amp; Ors. v. Union of India (AIR 2001 SC 1151)</em> and repeated rulings by the Jharkhand High Court confirm that probate is non-mandatory for Hindu, Jain, Sikh, and Buddhist Will makers.
                 </p>
 
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-4 pt-3">
@@ -664,15 +664,15 @@ export default function RanchiLocationClient({ faqs }: Props) {
                       Practical Consequence
                     </span>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Heirs in Ranchi do not need to spend years and lakhs of rupees in civil court to probate an uncontested Will before claiming bank accounts or mutating land title.
+                      Beneficiaries in Ranchi do not need to spend years and lakhs of rupees in civil court to probate an uncontested Will before claiming bank accounts or mutating land title.
                     </p>
                   </div>
                   <div className="p-4 rounded-xl bg-slate-50 border border-slate-100 space-y-1">
                     <span className="font-bold text-xs uppercase tracking-wider text-[#C65378] block">
-                      Why Filing is Vital
+                      Why Registration is Vital
                     </span>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Since court probate is not needed, registering your Will at the Ranchi SRO office serves as the gold standard of authenticity before RMC, banks, and revenue circle officers.
+                      Since court probate is not mandatory, registering your Will at the Ranchi SRO office serves as the gold standard of authenticity before RMC, banks, and revenue circle officers.
                     </p>
                   </div>
                 </div>
@@ -688,11 +688,11 @@ export default function RanchiLocationClient({ faqs }: Props) {
                 </div>
                 {/* H2: Exactly 46 characters (<= 70) */}
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  4. Ranchi SRO office Directory &amp; SROs
+                  4. Ranchi SRO Directory &amp; SROs
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Will filing across Ranchi is administered by the Office of Filing, Government of Jharkhand through the <strong>National Generic Paper Filing System (NGDRS Jharkhand)</strong>.
-                  Under Section 32 of the Filing Act, you can register your Will before the SRO within whose sub-district you reside or where your asset is situated.
+                  Will registration across Ranchi is administered by the Office of Registration, Government of Jharkhand through the <strong>National Generic Paper Registration System (NGDRS Jharkhand)</strong>.
+                  Under Section 32 of the Registration Act, you can register your Will before the SRO within whose sub-district you reside or where your property is situated.
                 </p>
               </div>
 
@@ -796,8 +796,8 @@ export default function RanchiLocationClient({ faqs }: Props) {
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
                   Seeking lawyer-supervised <strong>Will drafting services in Ashok Nagar, Morabadi, Bariatu, Kanke Road, Doranda, or Lalpur</strong>?
-                  Ranchi encompasses distinct asset ownership frameworks, RRDA housing board covenants, RMC city bylaws, and Chota Nagpur Tenancy Act classifications.
-                  Whether you own an family bungalow in Morabadi, an RRDA plot in Ashok Nagar, or shop units on Main Road, our estate lawyers provide tailored legal solutions:
+                  Ranchi encompasses distinct property ownership frameworks, RRDA housing board covenants, RMC city bylaws, and Chota Nagpur Tenancy Act classifications.
+                  Whether you own an ancestral bungalow in Morabadi, an RRDA plot in Ashok Nagar, or commercial units on Main Road, our estate lawyers provide tailored legal solutions:
                 </p>
               </div>
 
@@ -833,7 +833,7 @@ export default function RanchiLocationClient({ faqs }: Props) {
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
                       <div className="font-bold text-slate-900">Key Legal Considerations:</div>
                       <p className="text-slate-600">
-                        Clear RMC holding numbers, RRDA plot allotment clauses, and life-interest protections prevent painful split fights among children.
+                        Clear RMC holding numbers, RRDA plot allotment clauses, and life-interest protections prevent painful partition fights among children.
                       </p>
                     </div>
                   </div>
@@ -877,7 +877,7 @@ export default function RanchiLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Eminent for historical residences, expansive estates, educational leaders, and intellectuals. We formulate custom estate distributions for family bungalows, high-rise luxury flats, and valuable family heirloom art or book collections.
+                      Eminent for historical homes, expansive estates, educational leaders, and intellectuals. We formulate custom estate distributions for ancestral bungalows, high-rise luxury flats, and valuable family heirloom art or book collections.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -927,13 +927,13 @@ export default function RanchiLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Home to senior doctors, RIMS professors, medical clinics, and modern home townships. We assist medical professionals with clinical asset transfer, diagnostic equipment bequests, and mutual Wills for doctor spouses.
+                      Home to senior doctors, RIMS professors, medical clinics, and modern housing townships. We assist medical professionals with clinical asset transmission, diagnostic equipment bequests, and mutual Wills for doctor spouses.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
                       <div className="font-bold text-slate-900">Key Legal Considerations:</div>
                       <p className="text-slate-600">
-                        Separation of shop clinic leases from personal home assets guarantees smooth estate without institutional roadblocks.
+                        Separation of commercial clinic leases from personal home assets guarantees smooth inheritance without institutional roadblocks.
                       </p>
                     </div>
                   </div>
@@ -977,7 +977,7 @@ export default function RanchiLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Fastest-growing upscale corridor with premium lakeside apartments, expansive farmhouses, and plotted colonies. We handle complex multi-asset portfolios, NRI cross-border bequests, and lakeside asset estate.
+                      Fastest-growing upscale corridor with premium lakeside apartments, expansive farmhouses, and plotted colonies. We handle complex multi-asset portfolios, NRI cross-border bequests, and lakeside property succession.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1023,11 +1023,11 @@ export default function RanchiLocationClient({ faqs }: Props) {
                       <span className="px-2 py-0.5 rounded-md bg-slate-100 font-medium">Nepal House Secretariat Belt</span>
                       <span className="px-2 py-0.5 rounded-md bg-slate-100 font-medium">Birsa Munda Airport Environs</span>
                       <span className="px-2 py-0.5 rounded-md bg-slate-100 font-medium">Doranda High Court Old Campus</span>
-                      <span className="px-2 py-0.5 rounded-md bg-slate-100 font-medium">Hinoo Chowk Shop</span>
+                      <span className="px-2 py-0.5 rounded-md bg-slate-100 font-medium">Hinoo Chowk Commercial</span>
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Historic office hub housing government secretariats, defense cantonment officers, and well-settled family households. We assist senior government pensioners and defense families with seamless Will planning.
+                      Historic administrative hub housing government secretariats, defense cantonment officers, and well-settled family households. We assist senior government pensioners and defense families with smooth Will planning.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1058,7 +1058,7 @@ export default function RanchiLocationClient({ faqs }: Props) {
                     <div className="flex items-center justify-between gap-2">
                       <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-rose-50 text-[#C65378] border border-rose-100">
                         <MapPin className="w-3.5 h-3.5" />
-                        Shop &amp; Wholesale Center
+                        Commercial &amp; Wholesale Center
                       </span>
                       <span className="text-[11px] font-semibold text-slate-500 bg-slate-100 px-2.5 py-1 rounded-lg">
                         SRO Ranchi Sadar
@@ -1072,12 +1072,12 @@ export default function RanchiLocationClient({ faqs }: Props) {
                     <div className="flex flex-wrap gap-1.5 text-[11px] text-slate-600">
                       <span className="px-2 py-0.5 rounded-md bg-slate-100 font-medium">Upper Bazar Wholesale Mandi</span>
                       <span className="px-2 py-0.5 rounded-md bg-slate-100 font-medium">Lalpur Retail Hub</span>
-                      <span className="px-2 py-0.5 rounded-md bg-slate-100 font-medium">Circular Road Shop</span>
+                      <span className="px-2 py-0.5 rounded-md bg-slate-100 font-medium">Circular Road Commercial</span>
                       <span className="px-2 py-0.5 rounded-md bg-slate-100 font-medium">Main Road Showroom Strip</span>
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Ranchi&apos;s business epicenter with wholesale traders, jewellers, textile merchants, and shop complex owners. We formulate robust business estate plans protecting shop freeholds, partnership shares, and warehouse leases.
+                      Ranchi&apos;s business epicenter with wholesale traders, jewellers, textile merchants, and commercial complex owners. We formulate robust business succession plans protecting commercial freeholds, partnership shares, and warehouse leases.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1096,7 +1096,7 @@ export default function RanchiLocationClient({ faqs }: Props) {
                       aria-label="Will Drafting Services in Lalpur Circular Road Upper Bazar"
                       className="inline-flex items-center gap-1.5 text-xs font-bold text-[#C65378] hover:text-[#a13c5d] group-hover:translate-x-0.5 transition-all"
                     >
-                      <span>Draft Shop Will</span>
+                      <span>Draft Commercial Will</span>
                       <ArrowRight className="w-3.5 h-3.5" />
                     </Link>
                   </div>
@@ -1113,11 +1113,11 @@ export default function RanchiLocationClient({ faqs }: Props) {
                 </div>
                 {/* H2: Exactly 46 characters (<= 70) */}
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  6. Step-by-Step Will Filing in Jharkhand
+                  6. Step-by-Step Will Registration in Jharkhand
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Registering a Will in Ranchi is conducted through the <strong>Office of Filing, Government of Jharkhand (NGDRS Jharkhand)</strong>.
-                  Our senior lawyers guide you seamlessly through each legal phase:
+                  Registering a Will in Ranchi is conducted through the <strong>Office of Registration, Government of Jharkhand (NGDRS Jharkhand)</strong>.
+                  Our senior lawyers guide you smoothly through each legal phase:
                 </p>
               </div>
 
@@ -1132,7 +1132,7 @@ export default function RanchiLocationClient({ faqs }: Props) {
                       Asset Inventory &amp; CNT Act Check
                     </h3>
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Compile complete ownership papers of your Ranchi assets, including RMC city holding tax receipts, RRDA plot allotment letters, bank account details, demat portfolios, and Khatiyan survey land records. Verify that lands are non-tribal general raiyati assets under CNT Act parameters.
+                      Compile complete ownership papers of your Ranchi properties, including RMC city holding tax receipts, RRDA plot allotment letters, bank account details, demat portfolios, and Khatiyan survey land records. Verify that lands are non-tribal general raiyati assets under CNT Act parameters.
                     </p>
                   </div>
                 </div>
@@ -1162,7 +1162,7 @@ export default function RanchiLocationClient({ faqs }: Props) {
                       Signing &amp; Witness Signing by Two Witnesses
                     </h3>
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Print the drafted Will on durable bond or standard executive paper. The Will maker signs or affixes their thumb impression at the bottom of each page in the concurrent presence of two independent adult witnesses who sign as attestors. If the Will maker is elderly, an MBBS doctor mental fitness paper is appended.
+                      Print the drafted Will on durable bond or standard executive paper. The Will maker signs or affixes their thumb impression at the bottom of each page in the concurrent presence of two independent adult witnesses who sign as attestors. If the Will maker is elderly, an MBBS doctor mental fitness certificate is appended.
                     </p>
                   </div>
                 </div>
@@ -1192,7 +1192,7 @@ export default function RanchiLocationClient({ faqs }: Props) {
                       SRO Attendance, Biometrics &amp; Book III Archival
                     </h3>
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      The Will maker and both witnesses visit the SRO office with original Aadhaar cards and appointment slips. The SRO captures digital photographs, verifies biometric fingerprints, records the entry into Book III, and hands over the certified filed Will copy with official endorsement stamps.
+                      The Will maker and both witnesses visit the SRO office with original Aadhaar cards and appointment slips. The SRO captures digital photos, verifies biometric fingerprints, records the entry into Book III, and hands over the certified registered Will copy with official endorsement stamps.
                     </p>
                   </div>
                 </div>
@@ -1208,7 +1208,7 @@ export default function RanchiLocationClient({ faqs }: Props) {
                 </div>
                 {/* H2: Exactly 49 characters (<= 70) */}
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  7. Doorstep Will Filing for Senior Citizens
+                  7. Doorstep Will Registration for Seniors
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
                   For elderly, infirm, or hospitalized Will makers residing in Ashok Nagar, Morabadi, Bariatu, or anywhere in Ranchi district, travelling to an SRO may be physically impossible.
@@ -1232,14 +1232,14 @@ export default function RanchiLocationClient({ faqs }: Props) {
                 </div>
 
                 <p className="text-xs sm:text-sm text-slate-700 leading-relaxed">
-                  Under <strong>Section 31 of the Filing Act, 1908</strong>, the SRO has discretionary office to attend the private residence or hospital bedside of a Will maker who cannot travel to the filing office due to age or medical infirmity.
+                  Under <strong>Section 31 of the Registration Act, 1908</strong>, the SRO has discretionary office to attend the private home or hospital bedside of a Will maker who cannot travel to the registration office due to age or medical infirmity.
                 </p>
 
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                   <div className="p-4 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
-                    <span className="font-bold text-slate-900 block">Medical Paper Mandate:</span>
+                    <span className="font-bold text-slate-900 block">Medical Certificate Mandate:</span>
                     <p className="text-slate-600">
-                      A filed medical practitioner (MBBS doctor) must issue a written paper confirming that the Will maker is mentally lucid and in sound Will disposing state of mind.
+                      A registered medical practitioner (MBBS doctor) must issue a written certificate confirming that the Will maker is mentally lucid and in sound Will disposing state of mind.
                     </p>
                   </div>
 
@@ -1256,7 +1256,7 @@ export default function RanchiLocationClient({ faqs }: Props) {
                     href="/contact"
                     className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-[#172228] text-white text-xs sm:text-sm font-bold hover:bg-slate-800 transition-all"
                   >
-                    <span>Request Doorstep Will Filing in Ranchi</span>
+                    <span>Request Doorstep Will Registration in Ranchi</span>
                     <ArrowRight className="w-4 h-4 text-rose-300" />
                   </Link>
                 </div>
@@ -1275,7 +1275,7 @@ export default function RanchiLocationClient({ faqs }: Props) {
                   8. Papers Checklist for Ranchi Will Making
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Before visiting the SRO office in Ranchi or finalizing your paper online, verify that you have gathered all necessary proofs. Use our free checklist to track your readiness:
+                  Before visiting the SRO office in Ranchi or finalizing your paper online, verify that you have gathered all needed proofs. Use our free checklist to track your readiness:
                 </p>
               </div>
 
@@ -1337,7 +1337,7 @@ export default function RanchiLocationClient({ faqs }: Props) {
                   9. Ranchi Real Estate: RRDA Plots &amp; CNT Act Rules
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Asset bequeathal in Ranchi involves distinct city, urban development, and Chota Nagpur Tenancy Act rules. Here is how our legal drafts make sure title clarity across local asset categories:
+                  Asset bequeathal in Ranchi involves distinct city, urban development, and Chota Nagpur Tenancy Act rules. Here is how our legal drafts ensure title clarity across local asset categories:
                 </p>
               </div>
 
@@ -1349,7 +1349,7 @@ export default function RanchiLocationClient({ faqs }: Props) {
                     <span>RRDA Approved Home Plots</span>
                   </div>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    Thousands of families in Ranchi own home and shop plots developed under Ranchi Regional Development Office (RRDA) schemes. Our drafts record exact RRDA layout sanction numbers, plot measurements, and name change rights to make sure smooth title transfer.
+                    Thousands of families in Ranchi own home and commercial plots developed under Ranchi Regional Development Authority (RRDA) schemes. Our drafts record exact RRDA layout sanction numbers, plot measurements, and mutation rights to ensure smooth title transmission.
                   </p>
                 </div>
 
@@ -1360,7 +1360,7 @@ export default function RanchiLocationClient({ faqs }: Props) {
                     <span>RMC Freehold Apartments &amp; Houses</span>
                   </div>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    Assets within Ranchi City City Board (RMC) limits require specific holding numbers, ward entries, and filed deed citations. A filed Will allows the heir to achieve name name change directly through the RMC citizen portal without bureaucratic delays.
+                    Properties within Ranchi Municipal Corporation (RMC) limits require specific holding numbers, ward entries, and registered deed citations. A registered Will allows the beneficiary to achieve name mutation directly through the RMC citizen portal without bureaucratic delays.
                   </p>
                 </div>
 
@@ -1379,10 +1379,10 @@ export default function RanchiLocationClient({ faqs }: Props) {
                 <div className="p-5 sm:p-6 rounded-2xl bg-white border border-slate-200/90 shadow-xs space-y-2.5">
                   <div className="flex items-center gap-2 text-sm font-bold text-slate-900">
                     <Sparkles className="w-4 h-4 text-[#C65378]" />
-                    <span>Shop Showrooms &amp; Small Enterprises</span>
+                    <span>Commercial Showrooms &amp; Small Enterprises</span>
                   </div>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    Shop assets in Upper Bazar, Lalpur, Main Road, or Tupudana plant park require distinct clauses for business leases, GST transitions, partnership interests, and creditor liabilities to make sure uninterrupted business continuity.
+                    Commercial assets in Upper Bazar, Lalpur, Main Road, or Tupudana industrial park require distinct clauses for business leases, GST transitions, partnership interests, and creditor liabilities to ensure uninterrupted business continuity.
                   </p>
                 </div>
               </div>
@@ -1393,14 +1393,14 @@ export default function RanchiLocationClient({ faqs }: Props) {
               <div className="space-y-2">
                 <div className="flex items-center gap-2 text-xs font-black uppercase tracking-wider text-[#C65378]">
                   <Stamp className="w-4 h-4 text-[#C65378]" />
-                  <span>TRANSPARENT STATUTORY COSTS</span>
+                  <span>CLEAR STATUTORY COSTS</span>
                 </div>
                 {/* H2: Exactly 51 characters (<= 70) */}
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  10. Official Stamp Duty &amp; Filing Fees: Ranchi
+                  10. Official Stamp Duty &amp; Registration Fees: Ranchi
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Unlike sale deeds or gift deeds that attract 4% stamp duty plus 3% filing fee in Jharkhand, registering a Will is exceptionally economical under state law:
+                  Unlike sale deeds or gift deeds that attract 4% stamp duty plus 3% registration fee in Jharkhand, registering a Will is exceptionally economical under state law:
                 </p>
               </div>
 
@@ -1420,7 +1420,7 @@ export default function RanchiLocationClient({ faqs }: Props) {
                       <td className="p-3 sm:p-4">100% exempt under Indian Stamp Act, 1899</td>
                     </tr>
                     <tr className="bg-slate-50/50">
-                      <td className="p-3 sm:p-4 font-semibold">Book III Filing Fee</td>
+                      <td className="p-3 sm:p-4 font-semibold">Book III Registration Fee</td>
                       <td className="p-3 sm:p-4 font-bold text-slate-900">₹1,000</td>
                       <td className="p-3 sm:p-4">Flat legal fee payable via e-Gras online challan</td>
                     </tr>
@@ -1435,9 +1435,9 @@ export default function RanchiLocationClient({ faqs }: Props) {
                       <td className="p-3 sm:p-4">Official government commission for SRO home visit</td>
                     </tr>
                     <tr>
-                      <td className="p-3 sm:p-4 font-semibold">Certified Copy of Filed Will</td>
-                      <td className="p-3 sm:p-4 font-bold text-slate-900">Nominal Form Fee</td>
-                      <td className="p-3 sm:p-4">Available from SRO archives after filing</td>
+                      <td className="p-3 sm:p-4 font-semibold">Certified Copy of Registered Will</td>
+                      <td className="p-3 sm:p-4 font-bold text-slate-900">Nominal Application Fee</td>
+                      <td className="p-3 sm:p-4">Available from SRO archives after registration</td>
                     </tr>
                   </tbody>
                 </table>
@@ -1449,7 +1449,7 @@ export default function RanchiLocationClient({ faqs }: Props) {
               <div className="space-y-2">
                 <div className="flex items-center gap-2 text-xs font-black uppercase tracking-wider text-[#C65378]">
                   <Award className="w-4 h-4 text-[#C65378]" />
-                  <span>TRANSPARENT LEGAL PRICING</span>
+                  <span>CLEAR LEGAL PRICING</span>
                 </div>
                 {/* H2: Exactly 42 characters (<= 70) */}
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
@@ -1468,11 +1468,11 @@ export default function RanchiLocationClient({ faqs }: Props) {
                       Self-Directed Online
                     </span>
                     <div className="flex items-baseline gap-1">
-                      <span className="text-3xl font-black text-slate-900">₹1,990</span>
+                      <span className="text-3xl font-black text-slate-900">₹2,490</span>
                       <span className="text-xs text-slate-500">/ one-time</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Ideal for nuclear families with straightforward home apartments and bank accounts in Ranchi.
+                      Ideal for nuclear families with straightforward apartments and bank accounts in Ranchi.
                     </p>
 
                     <ul className="space-y-2 text-xs text-slate-700 pt-2 border-t border-slate-100">
@@ -1512,7 +1512,7 @@ export default function RanchiLocationClient({ faqs }: Props) {
 
                   <div className="space-y-4">
                     <span className="text-xs font-bold uppercase tracking-wider text-[#C65378] block">
-                      Lawyer Talk &amp; Custom Draft
+                      Lawyer Consult &amp; Custom Draft
                     </span>
                     <div className="flex items-baseline gap-1">
                       <span className="text-3xl font-black text-slate-900">₹4,990</span>
@@ -1525,7 +1525,7 @@ export default function RanchiLocationClient({ faqs }: Props) {
                     <ul className="space-y-2 text-xs text-slate-700 pt-2 border-t border-slate-100">
                       <li className="flex items-center gap-2">
                         <Check className="w-3.5 h-3.5 text-emerald-600 shrink-0" />
-                        <span>Senior Lawyer Talk</span>
+                        <span>Senior Lawyer Consult</span>
                       </li>
                       <li className="flex items-center gap-2">
                         <Check className="w-3.5 h-3.5 text-emerald-600 shrink-0" />
@@ -1533,7 +1533,7 @@ export default function RanchiLocationClient({ faqs }: Props) {
                       </li>
                       <li className="flex items-center gap-2">
                         <Check className="w-3.5 h-3.5 text-emerald-600 shrink-0" />
-                        <span>Custom Estate Planning</span>
+                        <span>Custom Succession Planning</span>
                       </li>
                       <li className="flex items-center gap-2">
                         <Check className="w-3.5 h-3.5 text-emerald-600 shrink-0" />
@@ -1555,14 +1555,14 @@ export default function RanchiLocationClient({ faqs }: Props) {
                 <div className="rounded-3xl bg-white border border-slate-200/90 p-6 shadow-xs flex flex-col justify-between hover:shadow-md transition-all">
                   <div className="space-y-4">
                     <span className="text-xs font-bold uppercase tracking-wider text-slate-500 block">
-                      Full SRO Filing &amp; Doorstep
+                      Full SRO Registration &amp; Doorstep
                     </span>
                     <div className="flex items-baseline gap-1">
                       <span className="text-3xl font-black text-slate-900">₹9,990</span>
                       <span className="text-xs text-slate-500">/ one-time</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Complete end-to-end service including NGDRS Jharkhand slot booking, e-Gras challan, and physical SRO accompaniment.
+                      Complete end-to-end service including NGDRS Jharkhand slot booking, e-Gras challan, and physical SRO support.
                     </p>
 
                     <ul className="space-y-2 text-xs text-slate-700 pt-2 border-t border-slate-100">
@@ -1576,11 +1576,11 @@ export default function RanchiLocationClient({ faqs }: Props) {
                       </li>
                       <li className="flex items-center gap-2">
                         <Check className="w-3.5 h-3.5 text-emerald-600 shrink-0" />
-                        <span>Lawyer Accompaniment at SRO</span>
+                        <span>Lawyer Support at SRO</span>
                       </li>
                       <li className="flex items-center gap-2">
                         <Check className="w-3.5 h-3.5 text-emerald-600 shrink-0" />
-                        <span>Section 31 Doorstep Coordination</span>
+                        <span>Section 31 Doorstep Support</span>
                       </li>
                     </ul>
                   </div>
@@ -1589,7 +1589,7 @@ export default function RanchiLocationClient({ faqs }: Props) {
                     href="/contact"
                     className="mt-6 w-full py-2.5 rounded-full bg-slate-900 text-white font-bold text-xs hover:bg-slate-800 transition-all text-center block"
                   >
-                    Book Full Filing
+                    Book Full Registration
                   </Link>
                 </div>
               </div>
@@ -1607,7 +1607,7 @@ export default function RanchiLocationClient({ faqs }: Props) {
                   12. Frequently Asked Questions: Ranchi Wills
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Essential legal answers regarding Will drafting, NGDRS Jharkhand filing, and probate exemption in Ranchi:
+                  Essential legal answers about Will drafting, NGDRS Jharkhand registration, and probate exemption in Ranchi:
                 </p>
               </div>
 
@@ -1667,37 +1667,37 @@ export default function RanchiLocationClient({ faqs }: Props) {
                     Will Capacity &amp; Witness Signing
                   </h3>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    Mandates sound disposing mind and signature before two independent witnesses who are not heirs.
+                    Mandates sound disposing mind and signature before two independent witnesses who are not beneficiaries.
                   </p>
                 </div>
 
                 <div className="p-4 rounded-2xl bg-white border border-slate-200/90 shadow-xs space-y-1.5">
                   <span className="text-xs font-mono font-bold text-[#C65378] block">
-                    ISA Section 213 &amp; 57
+                    Probate Now Optional
                   </span>
                   <h3 className="font-extrabold text-sm text-slate-900">
-                    Non-Presidency Probate Exemption
+                    Probate Now Optional
                   </h3>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    Exempts Hindu, Sikh, Jain, and Buddhist Will makers in Jharkhand from needed court probate proceedings.
+                    Exempts Hindu, Sikh, Jain, and Buddhist Will makers in Jharkhand from mandatory court probate proceedings.
                   </p>
                 </div>
 
                 <div className="p-4 rounded-2xl bg-white border border-slate-200/90 shadow-xs space-y-1.5">
                   <span className="text-xs font-mono font-bold text-[#C65378] block">
-                    Filing Act Section 18(e) &amp; 51
+                    Registration Act Section 18(e) &amp; 51
                   </span>
                   <h3 className="font-extrabold text-sm text-slate-900">
-                    A Choice Filing &amp; Book III
+                    Optional Registration &amp; Book III
                   </h3>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    Will filing is a choice, but once filed, it is permanently preserved in official government Book III records.
+                    Will registration is optional, but once registered, it is permanently preserved in official government Book III records.
                   </p>
                 </div>
 
                 <div className="p-4 rounded-2xl bg-white border border-slate-200/90 shadow-xs space-y-1.5">
                   <span className="text-xs font-mono font-bold text-[#C65378] block">
-                    Filing Act Section 31
+                    Registration Act Section 31
                   </span>
                   <h3 className="font-extrabold text-sm text-slate-900">
                     SRO Doorstep Attendance
@@ -1715,7 +1715,7 @@ export default function RanchiLocationClient({ faqs }: Props) {
                     Chota Nagpur Tenancy Compliance
                   </h3>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    Safeguards tribal land from unlawful alienation and clarifies raiyati non-tribal urban estate rights.
+                    Safeguards tribal land from unlawful alienation and clarifies raiyati non-tribal urban succession rights.
                   </p>
                 </div>
 
@@ -1724,7 +1724,7 @@ export default function RanchiLocationClient({ faqs }: Props) {
                     RRDA &amp; RMC City Regulations
                   </span>
                   <h3 className="font-extrabold text-sm text-slate-900">
-                    City &amp; Urban Land Name Change
+                    City &amp; Urban Land Mutation
                   </h3>
                   <p className="text-xs text-slate-600 leading-relaxed">
                     Framework for transferring approved RRDA layouts and city holding tax records through Circle Offices and RMC.
@@ -1781,7 +1781,7 @@ export default function RanchiLocationClient({ faqs }: Props) {
             </div>
             <div className="p-4 bg-slate-900 text-white flex items-center justify-between">
               <span className="text-xs font-medium">
-                Online Will Drafting &amp; Filing Guidance in Ranchi (Ranchi District, Jharkhand)
+                Online Will Drafting &amp; Registration Guidance in Ranchi (Ranchi District, Jharkhand)
               </span>
               <button
                 type="button"

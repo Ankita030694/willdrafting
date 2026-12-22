@@ -1862,7 +1862,7 @@ I, [Full Name of Applicant], S/o or D/o or W/o [Parent/Spouse Name], residing at
               <div className="p-4 rounded-xl bg-white/80 border border-slate-200">
                 <p className="text-xs font-bold text-slate-900 mb-1">Keep Your Family Papers Ready</p>
                 <p className="text-xs text-slate-600 leading-relaxed">
-                  Keep the Death paper, Varisu paper, old Patta, and land deed in one clean file.
+                  Keep the Death certificate, Varisu paper, old Patta, and land deed in one clean file.
                   Match each name with Aadhaar cards before you file on e-Sevai.
                 </p>
               </div>
@@ -1945,7 +1945,7 @@ I, [Full Name of Applicant], S/o or D/o or W/o [Parent/Spouse Name], residing at
                 </h3>
                 <p className="text-xs text-white/80 leading-relaxed">
                   Listing your exact Patta, Chitta, TSLR, and survey details in a registered Will
-                  helps your family avoid land fights and Taluk office delays.
+                  helps your family avoid land disputes and Taluk office delays.
                 </p>
                 <button
                   onClick={handleStartDraft}

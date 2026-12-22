@@ -11,7 +11,7 @@ export const metadata: Metadata = {
     absolute: "Will Drafting in Raipur: Online Will & Estate Planning",
   },
   description:
-    "Secure family wealth in Raipur. Professional Will drafting, Chhattisgarh NGDRS registration advice, and seamless RDA property succession.",
+    "Secure family wealth in Raipur. Expert Will drafting, Chhattisgarh NGDRS registration advice, and smooth RDA property succession.",
   keywords: [
     "will drafting in raipur",
     "will registration chhattisgarh ngdrs",
@@ -45,7 +45,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Will Drafting in Raipur: Online Will & Estate Planning",
     description:
-      "Secure family wealth in Raipur. Professional Will drafting, Chhattisgarh NGDRS registration advice, and seamless RDA property succession.",
+      "Secure family wealth in Raipur. Expert Will drafting, Chhattisgarh NGDRS registration advice, and smooth RDA property succession.",
     url: "https://www.willdrafting.in/locations/raipur",
     siteName: "WillDrafting.in",
     locale: "en_IN",
@@ -63,7 +63,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Will Drafting in Raipur: Online Will & Estate Planning",
     description:
-      "Secure family wealth in Raipur. Professional Will drafting, Chhattisgarh NGDRS registration advice, and seamless RDA property succession.",
+      "Secure family wealth in Raipur. Expert Will drafting, Chhattisgarh NGDRS registration advice, and smooth RDA property succession.",
     images: ["https://www.willdrafting.in/images/will-drafting-in-raipur-og.jpg"],
   },
   robots: {
@@ -78,11 +78,11 @@ export const metadata: Metadata = {
 const RAIPUR_FAQS = [
   {
     q: "Is Will registration mandatory in Raipur, Chhattisgarh?",
-    a: "No. Under Section 18(e) of the Registration Act, 1908, registering a Will is optional in Raipur and across Chhattisgarh. A Will written on plain white A4 paper and signed before two independent witnesses is legally valid. However, formal registration at the Sub-Registrar Office via the Chhattisgarh NGDRS portal creates irrefutable evidentiary proof under Section 60 and ensures swift mutation before the Raipur Development Authority (RDA) and Raipur Municipal Corporation.",
+    a: "No. Under Section 18(e) of the Registration Act, 1908, registering a Will is optional in Raipur and across Chhattisgarh. A Will written on plain white A4 paper and signed before two neutral witnesses is valid. Still, formal registration at the Sub-Registrar Office via the Chhattisgarh NGDRS portal creates irrefutable evidentiary proof under Section 60 and ensures swift mutation before the Raipur Development Authority (RDA) and Raipur Municipal Corporation.",
   },
   {
     q: "Is court probate required for a Will in Raipur?",
-    a: "No. Under Section 213 read with Section 57 of the Indian Succession Act, 1925, probate is mandatory only in the historical presidency towns of Mumbai, Kolkata, and Chennai. Raipur and the state of Chhattisgarh are non-presidency jurisdictions governed by Chhattisgarh High Court precedents. Beneficiaries can execute property transfers, bank claim settlements, and demat transmission directly with a certified copy of the registered Will.",
+    a: "No. Probate is no longer mandatory anywhere in India. The Repealing and Amending Act, 2025 removed Section 213, the old rule for Mumbai, Kolkata, and Chennai. Beneficiaries can execute property transfers, bank claim settlements, and demat transmission straight with a certified copy of the registered Will.",
   },
   {
     q: "How does a registered Will help in transferring an RDA plot or flat in Raipur?",
@@ -90,31 +90,31 @@ const RAIPUR_FAQS = [
   },
   {
     q: "What is the procedure for Nava Raipur Atal Nagar plot succession under a Will?",
-    a: "Nava Raipur Atal Nagar Vikas Pradhikaran (NRANVP, formerly NRDA) administers plots and commercial developments on long-term leasehold and freehold bases. To effect succession, the designated beneficiary submits an application to the NRANVP Estate Department enclosing the registered Will, death certificate, allotment letter, and public notice verification. A registered Will prevents administrative objections and ensures smooth lease mutation.",
+    a: "Nava Raipur Atal Nagar Vikas Pradhikaran (NRANVP, formerly NRDA) administers plots and commercial developments on long-term leasehold and freehold bases. To effect succession, the named beneficiary submits an application to the NRANVP Estate Department enclosing the registered Will, death certificate, allotment letter, and public notice verification. A registered Will prevents administrative objections and ensures smooth lease mutation.",
   },
   {
     q: "What is the government fee to register a Will in Chhattisgarh?",
-    a: "Wills are 100% exempt from ad-valorem stamp duty across India under the Indian Stamp Act, 1899. At Chhattisgarh Sub-Registrar offices under the Commercial Tax (Registration) Department, testators pay a nominal government registration fee of approximately ₹100 to ₹500, along with standard NGDRS portal user and scanning charges. There are no percentage-based property charges.",
+    a: "Wills are 100% exempt from ad-valorem stamp duty across India under the Indian Stamp Act, 1899. At Chhattisgarh Sub-Registrar offices under the Commercial Tax (Registration) Department, testators pay a small government registration fee of about ₹100 to ₹500, along with standard NGDRS portal user and scanning charges. There are no percentage-based property charges.",
   },
   {
     q: "How do I book an online appointment for Will registration in Raipur?",
-    a: "Appointments are booked through the National Generic Document Registration System (NGDRS Chhattisgarh) portal at ngdrs.cg.gov.in (cg-e-panjiyan). After entering citizen data, uploading draft details, and scheduling a time slot at your designated SRO (Civil Lines, Pandri, or Nava Raipur), you receive an official e-appointment slip for biometric verification.",
+    a: "Appointments are booked through the National Generic Document Registration System (NGDRS Chhattisgarh) portal at ngdrs.cg.gov.in (cg-e-panjiyan). After entering citizen data, uploading draft details, and booking a time slot at your named SRO (Civil Lines, Pandri, or Nava Raipur), you receive an official e-appointment slip for biometric verification.",
   },
   {
     q: "Can a Raipur Sub-Registrar visit a senior citizen at home for registration?",
-    a: "Yes. Under Section 31 of the Registration Act, 1908, elderly, bedridden, or medically compromised testators can request a home visit by the Sub-Registrar. You must submit a doctor's mental fitness certificate from an MBBS practitioner and pay the prescribed government commission and conveyance fee. Our Raipur legal team assists in coordinating doorstep execution across Shankar Nagar, Civil Lines, and VIP Road.",
+    a: "Yes. Under Section 31 of the Registration Act, 1908, older, bedridden, or medically compromised testators can request a home visit by the Sub-Registrar. You must submit a doctor's mental fitness certificate from an MBBS practitioner and pay the prescribed government commission and conveyance fee. Our Raipur legal team assists in coordinating doorstep execution across Shankar Nagar, Civil Lines, and VIP Road.",
   },
   {
-    q: "How can I bequeath business shares in a Raipur steel, sponge iron, or trading firm?",
-    a: "Raipur is a major industrial hub for steel, sponge iron, and mineral trading. Your Will should clearly delineate partnership firm shareholdings, private limited equity, director loan accounts, and trade assets. Incorporating specific succession clauses ensures seamless transfer of company shares under Section 56 of the Companies Act, 2013 and avoids operational freeze across your business entities.",
+    q: "How can I leave business shares in a Raipur steel, sponge iron, or trading firm?",
+    a: "Raipur is a major industrial hub for steel, sponge iron, and mineral trading. Your Will should clearly delineate partnership firm shareholdings, private limited equity, director loan accounts, and trade assets. Incorporating specific succession clauses ensures smooth transfer of company shares under Section 56 of the Companies Act, 2013 and avoids operational freeze across your business entities.",
   },
   {
     q: "Do I need a doctor's fitness certificate to execute a Will in Raipur?",
-    a: "While not compulsory for young testators, obtaining a medical fitness certificate from a registered MBBS practitioner is strongly recommended for senior citizens aged 60 and above. The doctor certifies that the testator possesses testamentary capacity and sound disposing mind, effectively insulating the Will from false future challenges of dementia or undue influence.",
+    a: "While not compulsory for young testators, obtaining a medical fitness certificate from a registered MBBS practitioner is strongly recommended for seniors aged 60 and above. The doctor certifies that the testator possesses testamentary capacity and sound disposing mind, effectively insulating the Will from false future challenges of dementia or undue influence.",
   },
   {
     q: "Can Non-Resident Indians (NRIs) make a Will for properties in Raipur and Bhilai?",
-    a: "Yes. NRIs owning residential bungalows, commercial shops in Pandri, or agricultural land across Raipur and the Durg-Bhilai corridor can execute an enforceable Will. They can draft their Will online with our team, execute it abroad before two independent witnesses and an Indian Consular Officer, or complete NGDRS registration during an India visit.",
+    a: "Yes. NRIs owning residential bungalows, commercial shops in Pandri, or agricultural land across Raipur and the Durg-Bhilai belt can execute an enforceable Will. They can draft their Will online with our team, execute it abroad before two neutral witnesses and an Indian Consular Officer, or complete NGDRS registration during an India visit.",
   },
 ];
 
@@ -143,7 +143,7 @@ export default function RaipurLocationPage() {
         url: canonicalUrl,
         name: "Will Drafting in Raipur: Online Will & Estate Planning",
         description:
-          "Secure family wealth in Raipur. Professional Will drafting, Chhattisgarh NGDRS filing advice, and seamless RDA asset estate.",
+          "Secure family wealth in Raipur. Expert Will drafting, Chhattisgarh NGDRS registration advice, and smooth RDA property succession.",
         isPartOf: {
           "@type": "WebSite",
           "@id": "https://www.willdrafting.in/#website",
@@ -190,7 +190,7 @@ export default function RaipurLocationPage() {
         "@id": `${canonicalUrl}#legalservice`,
         name: "WillDrafting Raipur - Estate Planning & SRO Registration",
         description:
-          "Professional Will drafting, lawyer check, and SRO office e-filing support across Raipur, Nava Raipur Atal Nagar, and.",
+          "Expert Will drafting, lawyer check, and SRO office e-filing support across Raipur, Nava Raipur Atal Nagar, and.",
         url: canonicalUrl,
         image: imageUrl,
         telephone: "+91-8700343611",
@@ -221,14 +221,14 @@ export default function RaipurLocationPage() {
           { "@type": "City", name: "Bhilai" },
           { "@type": "City", name: "Durg" },
         ],
-        priceRange: "₹1,990 - ₹9,990",
+        priceRange: "₹2,490 - ₹9,990",
         hasOfferCatalog: {
           "@type": "OfferCatalog",
           name: "Raipur Will Drafting & Registration Services",
           itemListElement: [
             {
               "@type": "Offer",
-              price: "1990",
+              price: "2490",
               priceCurrency: "INR",
               itemOffered: {
                 "@type": "Service",
@@ -261,14 +261,14 @@ export default function RaipurLocationPage() {
         "@id": `${canonicalUrl}#howto`,
         name: "How to Draft and Register a Will in Raipur Chhattisgarh",
         description:
-          "Five clear steps to create a legally binding Will and register it before the SRO in Raipur.",
+          "Five clear steps to create a binding Will and register it before the SRO in Raipur.",
         totalTime: "P3D",
         step: [
           {
             "@type": "HowToStep",
             position: 1,
             name: "Compile Inventory of Raipur Assets & Beneficiaries",
-            text: "List your RDA plots, Nava Raipur assets, steel and trading business equity, bank accounts, and family jewelry. Appoint heirs and a dependable executor.",
+            text: "List your RDA plots, Nava Raipur properties, steel and trading business equity, bank accounts, and family jewelry. Appoint beneficiaries and a dependable executor.",
           },
           {
             "@type": "HowToStep",
@@ -280,19 +280,19 @@ export default function RaipurLocationPage() {
             "@type": "HowToStep",
             position: 3,
             name: "Sign and Execute Before Two Witnesses",
-            text: "Print the Will on plain white A4 paper. Sign every page in the presence of two independent adult witnesses who are not heirs under the Will.",
+            text: "Print the Will on plain white A4 paper. Sign every page in the presence of two neutral adult witnesses who are not beneficiaries under the Will.",
           },
           {
             "@type": "HowToStep",
             position: 4,
             name: "Book Chhattisgarh NGDRS Slot Online",
-            text: "Complete citizen data entry on the Chhattisgarh NGDRS portal (ngdrs.cg.gov.in), pay government fees, and generate your SRO appointment slip.",
+            text: "Complete citizen data entry on the Chhattisgarh NGDRS portal (ngdrs.cg.gov.in), pay government fees, and generate your SRO slot slip.",
           },
           {
             "@type": "HowToStep",
             position: 5,
             name: "Complete Biometric Verification at Raipur SRO",
-            text: "Visit the designated SRO office (Civil Lines, Pandri, or Nava Raipur) with your two witnesses for digital photography, thumb impressions, and Book III filing.",
+            text: "Visit the named SRO office (Civil Lines, Pandri, or Nava Raipur) with your two witnesses for digital photography, thumb impressions, and Book III registration.",
           },
         ],
       },

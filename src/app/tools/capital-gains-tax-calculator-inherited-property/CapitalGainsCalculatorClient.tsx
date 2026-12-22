@@ -78,7 +78,7 @@ const CII_TABLE: Record<string, number> = {
 };
 
 const TOC_ITEMS = [
-  { id: "statutory-foundation", label: "1. What is Inherited Asset Tax?" },
+  { id: "statutory-foundation", label: "1. What is Inherited Property Tax?" },
   { id: "interactive-calculator", label: "2. Free Capital Gains Tool" },
   { id: "budget-2024-amendment", label: "3. Budget 2024: 12.5% Flat vs 20% Indexation" },
   { id: "section-49-cost-holding", label: "4. Section 49(1) Cost & Bombay HC Precedent" },
@@ -86,7 +86,7 @@ const TOC_ITEMS = [
   { id: "section-54-multi-heir", label: "6. Multi-Heir Exemption Multiplier (Sec 54EC)" },
   { id: "nri-tds-section-195", label: "7. NRI Sellers: Sec 195 TDS & Form 13" },
   { id: "comparison-table-regimes", label: "8. Regime Comparison: Old vs New vs Grandfathered" },
-  { id: "step-by-step-sale-sop", label: "9. Step-by-Step SOP: Inherited Asset Sale" },
+  { id: "step-by-step-sale-sop", label: "9. Step-by-Step SOP: Inherited Property Sale" },
   { id: "practical-case-studies", label: "10. Real Case Studies: Delhi, Pune, Mumbai" },
   { id: "legal-clause-templates", label: "11. Section 49(1) Recital & Form 13 Checklist" },
   { id: "institutional-profile", label: "12. Legal Backing & Lawyer Profile" },
@@ -96,36 +96,36 @@ const TOC_ITEMS = [
 
 const FAQS = [
   {
-    q: "Do I have to pay tax when I inherit a asset in India?",
-    a: "No. Under Section 47(iii) of the Income Tax Act, 1961, receiving asset through a Will, gift, or no-Will estate is strictly excluded from the definition of transfer. There is no estate tax or gift tax when the title transfers into your name. Tax liability arises only when you then sell that inherited asset.",
+    q: "Do I have to pay tax when I inherit a property in India?",
+    a: "No. Under Section 47(iii) of the Income Tax Act, 1961, receiving property through a Will, gift, or intestate succession is strictly excluded from the definition of transfer. There is no inheritance tax or gift tax when the title transfers into your name. Tax liability arises only when you then sell that inherited property.",
   },
   {
-    q: "How do I calculate the cost of acquisition for inherited asset?",
-    a: "Under Section 49(1) of the Income Tax Act, the cost of acquisition is deemed to be the cost for which the previous owner purchased the asset. If the previous owner also inherited it, you trace back to the last owner who bought it with cash. If bought before April 1, 2001, you can adopt the Fair Market Value (FMV) as of April 1, 2001, capped at the Stamp Duty circle rate as per Section 55(2)(b)(ii).",
+    q: "How do I calculate the cost of acquisition for inherited property?",
+    a: "Under Section 49(1) of the Income Tax Act, the cost of acquisition is deemed to be the cost for which the previous owner purchased the property. If the previous owner also inherited it, you trace back to the last owner who bought it with cash. If bought before April 1, 2001, you can adopt the Fair Market Value (FMV) as of April 1, 2001, capped at the Stamp Duty circle rate as per Section 55(2)(b)(ii).",
   },
   {
     q: "Does indexation start from my father's purchase year or the year he passed away?",
-    a: "Under the landmark Bombay High Court decision in CIT v. Manjula J. Shah (2013) 355 ITR 474 (affirmed by the Supreme Court and followed by Delhi, Karnataka, and Gujarat High Courts), the Cost Inflation Index (CII) benefit applies from the year in which the PREVIOUS owner purchased the asset (or 2001-02 if purchased earlier), not from the date of estate or probate. This saves significant tax for heirs.",
+    a: "Under the landmark Bombay High Court decision in CIT v. Manjula J. Shah (2013) 355 ITR 474 (affirmed by the Supreme Court and followed by Delhi, Karnataka, and Gujarat High Courts), the Cost Inflation Index (CII) benefit applies from the year in which the PREVIOUS owner purchased the asset (or 2001-02 if purchased earlier), not from the date of inheritance or probate. This saves significant tax for heirs.",
   },
   {
-    q: "What is the Budget 2024 grandfathering option for assets bought before July 23, 2024?",
-    a: "In the Finance (No. 2) Act, 2024, the Central Government inserted a grandfathering proviso into Section 112. For land asset acquired before July 23, 2024 by Resident People or HUFs, taxpayers can compute capital gains under both options: (1) 20% with indexation, or (2) 12.5% flat without indexation, and pay whichever calculates to lower tax.",
+    q: "What is the Budget 2024 grandfathering option for properties bought before July 23, 2024?",
+    a: "In the Finance (No. 2) Act, 2024, the Central Government inserted a grandfathering proviso into Section 112. For immovable property acquired before July 23, 2024 by Resident People or HUFs, taxpayers can compute capital gains under both options: (1) 20% with indexation, or (2) 12.5% flat without indexation, and pay whichever calculates to lower tax.",
   },
   {
-    q: "Can multiple legal heirs selling one asset each claim ₹50 Lakh in Section 54EC bonds?",
+    q: "Can multiple legal heirs selling one property each claim ₹50 Lakh in Section 54EC bonds?",
     a: "Yes! Co-heirs who inherit a house as tenants-in-common are separate independent taxpayers under Section 26 of the Income Tax Act. Each co-owner is taxed only on their proportionate share of the capital gain, and each co-owner can independently invest up to ₹50 Lakhs in Section 54EC capital gains bonds (REC, NHAI, PFC, IRFC). For example, three siblings can legally shelter ₹1.5 Crore in capital gains across the family.",
   },
   {
     q: "How can an NRI seller avoid 20% to 23.9% TDS on gross consideration under Section 195?",
-    a: "When an NRI sells asset in India, the buyer is legally obligated to deduct TDS under Section 195. If no lower deduction paper is presented, the buyer deducts TDS on the FULL sale price at 12.5% or 20% plus surcharge and cess. To avoid locking up tens of lakhs in cash, the NRI seller must apply online on TRACES for a Lower Deduction Paper under Section 197 (Form 13) before signing the sale deed.",
+    a: "When an NRI sells property in India, the buyer is legally obligated to deduct TDS under Section 195. If no lower deduction certificate is presented, the buyer deducts TDS on the FULL sale price at 12.5% or 20% plus surcharge and cess. To avoid locking up tens of lakhs in cash, the NRI seller must apply online on TRACES for a Lower Deduction Certificate under Section 197 (Form 13) before signing the sale deed.",
   },
   {
-    q: "How does Section 54 exemption apply to inherited home house sale?",
-    a: "Under Section 54, if the inherited asset sold was a home house held for more than 24 months (including previous owner's holding tenure), you can claim 100% exemption on the long-term capital gain by purchasing another home house in India within 1 year before or 2 years after the sale, or constructing within 3 years. The maximum exemption limit is capped at ₹10 Crore.",
+    q: "How does Section 54 exemption apply to inherited house sale?",
+    a: "Under Section 54, if the inherited property sold was a house held for more than 24 months (including previous owner's holding tenure), you can claim 100% exemption on the long-term capital gain by purchasing another house in India within 1 year before or 2 years after the sale, or constructing within 3 years. The maximum exemption limit is capped at ₹10 Crore.",
   },
   {
-    q: "What papers are required to prove cost of acquisition to the Income Tax Office?",
-    a: "You need: (1) The filed sale deed or conveyance deed of the previous owner, (2) Name Change extract or asset card showing your name as heir, (3) Probate copy or filed Will or Legal Heir Paper, (4) For pre-2001 assets, a certified price check report from a Government Filed Valuer showing April 1, 2001 FMV alongside the circle rate paper from the SRO office, and (5) Bank statements or receipts of transfer expenses.",
+    q: "What documents are required to prove cost of acquisition to the Income Tax Department?",
+    a: "You need: (1) The registered sale deed or conveyance deed of the previous owner, (2) Mutation extract or property card showing your name as heir, (3) Probate copy or registered Will or Legal Heir Certificate, (4) For pre-2001 properties, a certified valuation report from a Government Registered Valuer showing April 1, 2001 FMV alongside the circle rate certificate from the SRO office, and (5) Bank statements or receipts of transfer expenses.",
   },
 ];
 
@@ -383,7 +383,7 @@ AND WHEREAS by virtue of the said testamentary bequest / intestate inheritance a
 
           {/* Strict H1 Tag (Length 30-65 chars, 0 em-dashes) */}
           <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-extrabold tracking-tight leading-tight text-white mb-6">
-            Capital Gains Tax on Inherited Asset Tool India
+            Capital Gains Tax on Inherited Property Tool India
           </h1>
 
           {/* Subtitle Paragraph */}
@@ -400,7 +400,7 @@ AND WHEREAS by virtue of the said testamentary bequest / intestate inheritance a
               className="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-8 py-3.5 rounded-full bg-[#C65378] hover:bg-[#a33b5c] text-white font-extrabold text-sm sm:text-base shadow-lg transition-transform hover:-translate-y-0.5"
             >
               <Calculator className="w-4 h-4" />
-              <span>Calculate Inherited Asset Tax</span>
+              <span>Calculate Inherited Property Tax</span>
               <ArrowRight className="w-4 h-4" />
             </a>
             <button
@@ -408,7 +408,7 @@ AND WHEREAS by virtue of the said testamentary bequest / intestate inheritance a
               className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-full bg-white text-[#172228] hover:bg-slate-100 font-extrabold text-sm sm:text-base transition-transform hover:-translate-y-0.5 shadow-md"
             >
               <Sparkles className="w-4 h-4 text-[#C65378]" />
-              <span>Draft Fight-Proof Will</span>
+              <span>Draft Challenge-Proof Will</span>
             </button>
           </div>
         </div>
@@ -486,7 +486,7 @@ AND WHEREAS by virtue of the said testamentary bequest / intestate inheritance a
             <div className="bg-white rounded-2xl border border-slate-200/90 shadow-xs p-4 text-xs text-slate-600 space-y-2">
               <div className="flex items-center gap-2 font-bold text-[#172228]">
                 <ShieldCheck className="w-4 h-4 text-[#5F7E75]" />
-                <span>Legal Office</span>
+                <span>Legal Authority</span>
               </div>
               <p className="leading-relaxed text-[11px]">
                 Governed under Sections 2(42A), 45, 47(iii), 48, 49(1), 50C, 54, 54EC, 55(2)(b),
@@ -510,8 +510,8 @@ AND WHEREAS by virtue of the said testamentary bequest / intestate inheritance a
                 <li className="flex items-start gap-2">
                   <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
                   <span>
-                    <strong>Zero Tax on Estate:</strong> Under Section 47(iii), receiving asset
-                    through a filed Will or no-Will legal heir estate attracts 0% capital gains
+                    <strong>Zero Tax on Inheritance:</strong> Under Section 47(iii), receiving property
+                    through a registered Will or intestate legal heir succession attracts 0% capital gains
                     or income tax. Tax is triggered only when the heir sells.
                   </span>
                 </li>
@@ -526,8 +526,8 @@ AND WHEREAS by virtue of the said testamentary bequest / intestate inheritance a
                 <li className="flex items-start gap-2">
                   <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
                   <span>
-                    <strong>Budget 2024 Grandfathering:</strong> If your parent acquired the land
-                    asset before July 23, 2024, resident taxpayers can compute tax under both 20% with
+                    <strong>Budget 2024 Grandfathering:</strong> If your parent acquired the immovable
+                    property before July 23, 2024, resident taxpayers can compute tax under both 20% with
                     indexation and 12.5% flat without indexation and pay whichever is lower.
                   </span>
                 </li>
@@ -549,18 +549,18 @@ AND WHEREAS by virtue of the said testamentary bequest / intestate inheritance a
                 <span>STATUTORY FOUNDATION</span>
               </div>
               <h2 className="text-xl sm:text-2xl md:text-3xl font-extrabold text-slate-900 tracking-tight">
-                1. Legal Rules: Tax on Inherited Asset in India
+                1. Legal Rules: Tax on Inherited Property in India
               </h2>
               <div className="space-y-3 text-slate-700 leading-relaxed text-sm md:text-base">
                 <p>
-                  A common misconception among asset owners in India is that inheriting real estate
+                  A common misconception among property owners in India is that inheriting real estate
                   triggers estate tax or gift tax. Following the complete abolition of the Estate Duty Act
-                  in 1985, India levies <strong>zero estate tax</strong>. Under Section 47(iii) of the
+                  in 1985, India levies <strong>zero inheritance tax</strong>. Under Section 47(iii) of the
                   Income Tax Act, 1961, any transfer of a capital asset under a gift, Will, or irrevocable
                   trust is expressly excluded from capital gains taxation.
                 </p>
                 <p>
-                  However, when the legal heir or legatee then enters into a filed pact
+                  However, when the legal heir or legatee then enters into a registered agreement
                   to sell that inherited real estate, Section 45 of the Act charges capital gains tax.
                   Because the heir acquired the asset without paying consideration, the Income Tax Act
                   invokes special legal mechanics under <strong>Section 49(1)</strong>, treating the
@@ -569,9 +569,9 @@ AND WHEREAS by virtue of the said testamentary bequest / intestate inheritance a
                 </p>
                 <p>
                   Also, Section 2(42A) Explanation 1(i)(b) mandates that the period for which the
-                  previous owner held the asset must be aggregated with the heir&rsquo;s holding period.
+                  previous owner held the property must be aggregated with the heir&rsquo;s holding period.
                   Because Indian family real estate is typically held for decades, virtually all inherited
-                  asset sales qualify as Long-Term Capital Assets (holding period exceeding 24 months).
+                  property sales qualify as Long-Term Capital Assets (holding period exceeding 24 months).
                 </p>
               </div>
             </section>
@@ -586,7 +586,7 @@ AND WHEREAS by virtue of the said testamentary bequest / intestate inheritance a
                 2. Free Capital Gains Tax &amp; Grandfathering Tool
               </h3>
               <p className="text-slate-700 leading-relaxed text-sm md:text-base">
-                Enter your asset details below to compare the 12.5% Flat Tax Regime against the 20%
+                Enter your property details below to compare the 12.5% Flat Tax Regime against the 20%
                 Indexation Regime under the Finance (No. 2) Act 2024 grandfathering clause.
               </p>
 
@@ -630,7 +630,7 @@ AND WHEREAS by virtue of the said testamentary bequest / intestate inheritance a
                   <div className="space-y-1.5">
                     <label className="text-xs font-bold text-slate-800 uppercase tracking-wider flex items-center gap-1.5">
                       <Building2 className="w-3.5 h-3.5 text-[#C65378]" />
-                      <span>Asset Category</span>
+                      <span>Property Category</span>
                     </label>
                     <div className="grid grid-cols-2 gap-2">
                       <button
@@ -653,7 +653,7 @@ AND WHEREAS by virtue of the said testamentary bequest / intestate inheritance a
                             : "bg-slate-100 text-slate-700 hover:bg-slate-200"
                         }`}
                       >
-                        Plot / Shop
+                        Plot / Commercial
                       </button>
                     </div>
                   </div>
@@ -690,7 +690,7 @@ AND WHEREAS by virtue of the said testamentary bequest / intestate inheritance a
                 <div className="space-y-2">
                   <label className="text-xs font-bold text-slate-800 uppercase tracking-wider flex items-center gap-1.5">
                     <Clock className="w-3.5 h-3.5 text-[#C65378]" />
-                    <span>When Did Previous Owner / Parent Acquire The Asset?</span>
+                    <span>When Did Previous Owner / Parent Acquire The Property?</span>
                   </label>
                   <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
                     <button
@@ -828,7 +828,7 @@ AND WHEREAS by virtue of the said testamentary bequest / intestate inheritance a
                           onChange={(e) => setFmv2001(Number(e.target.value))}
                           className="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm font-semibold focus:outline-none focus:ring-2 focus:ring-[#C65378] bg-slate-50"
                         />
-                        <p className="text-[10px] text-slate-500">Certified by Filed Valuer.</p>
+                        <p className="text-[10px] text-slate-500">Certified by Registered Valuer.</p>
                       </div>
 
                       {/* SDV Circle Rate as on April 1, 2001 */}
@@ -886,7 +886,7 @@ AND WHEREAS by virtue of the said testamentary bequest / intestate inheritance a
                           onChange={(e) => setOriginalPurchaseCost(Number(e.target.value))}
                           className="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm font-semibold focus:outline-none focus:ring-2 focus:ring-[#C65378] bg-slate-50"
                         />
-                        <p className="text-[10px] text-slate-500">From parent&rsquo;s filed sale deed.</p>
+                        <p className="text-[10px] text-slate-500">From parent&rsquo;s registered sale deed.</p>
                       </div>
 
                       {/* Sale Year */}
@@ -1038,8 +1038,8 @@ AND WHEREAS by virtue of the said testamentary bequest / intestate inheritance a
                         </>
                       ) : (
                         <>
-                          Because the seller is an NRI or the asset was acquired after July 23, 2024,
-                          the grandfathering indexation option is unavailable by statute. The asset is
+                          Because the seller is an NRI or the property was acquired after July 23, 2024,
+                          the grandfathering indexation option is unavailable by statute. The property is
                           taxed at the flat 12.5% rate under amended Section 112.
                         </>
                       )}
@@ -1186,7 +1186,7 @@ AND WHEREAS by virtue of the said testamentary bequest / intestate inheritance a
                           </div>
                         </div>
                         <div className="p-3 bg-white rounded-xl border border-emerald-100">
-                          <div className="text-slate-500 font-semibold">Single Tax Liability</div>
+                          <div className="text-slate-500 font-semibold">Individual Tax Liability</div>
                           <div className="font-black text-[#C65378] text-sm mt-0.5">
                             {formatINR(taxPerHeir)}
                           </div>
@@ -1208,7 +1208,7 @@ AND WHEREAS by virtue of the said testamentary bequest / intestate inheritance a
                         </span>
                       </div>
                       <p className="text-xs text-amber-900 leading-relaxed">
-                        Without a Lower Deduction Paper under Section 197 (Form 13), Indian property
+                        Without a Lower Deduction Certificate under Section 197 (Form 13), Indian property
                         buyers are legally required to deduct TDS on the <strong>gross sale price</strong>{" "}
                         at 14.3% to 23.9%, locking up your funds until income tax refund processing.
                       </p>
@@ -1234,13 +1234,13 @@ AND WHEREAS by virtue of the said testamentary bequest / intestate inheritance a
                       </div>
                       <div className="pt-1 flex items-center justify-between">
                         <span className="text-[11px] text-amber-800">
-                          Need Form 13 filed on TRACES before filing?
+                          Need Form 13 filed on TRACES before registration?
                         </span>
                         <Link
                           href="/services/nri-will-india"
                           className="inline-flex items-center gap-1 text-xs font-bold text-[#C65378] hover:underline"
                         >
-                          <span>Explore NRI Asset Sending Cash Home Service</span>
+                          <span>Explore NRI Property Repatriation Service</span>
                           <ArrowRight className="w-3.5 h-3.5" />
                         </Link>
                       </div>
@@ -1282,9 +1282,9 @@ AND WHEREAS by virtue of the said testamentary bequest / intestate inheritance a
               <div className="space-y-3 text-slate-700 leading-relaxed text-sm md:text-base">
                 <p>
                   On July 23, 2024, the Union Budget initially proposed eliminating indexation benefits
-                  for land asset and slashing the Long-Term Capital Gains (LTCG) tax rate from 20%
+                  for immovable property and slashing the Long-Term Capital Gains (LTCG) tax rate from 20%
                   to 12.5%. This sparked widespread outrage among middle-class homeowners and inherited
-                  asset legatees, as assets held over 15 to 30 years face massive inflation gains
+                  property legatees, as assets held over 15 to 30 years face massive inflation gains
                   without corresponding real financial appreciation.
                 </p>
                 <p>
@@ -1308,8 +1308,8 @@ AND WHEREAS by virtue of the said testamentary bequest / intestate inheritance a
                   </li>
                 </ul>
                 <p>
-                  In the case of inherited asset, the date of acquisition for grandfathering is governed
-                  by the date the <strong>previous owner</strong> bought the asset. Thus, if your father
+                  In the case of inherited property, the date of acquisition for grandfathering is governed
+                  by the date the <strong>previous owner</strong> bought the property. Thus, if your father
                   purchased a home in 1998 and passed away in 2025, you retain the grandfathering option to
                   choose 20% with indexation!
                 </p>
@@ -1328,12 +1328,12 @@ AND WHEREAS by virtue of the said testamentary bequest / intestate inheritance a
               <div className="space-y-3 text-slate-700 leading-relaxed text-sm md:text-base">
                 <p>
                   Section 49(1) of the Income Tax Act provides that where an assessee acquires an asset
-                  under a gift, Will, estate, estate, or split on split of a Hindu
+                  under a gift, Will, succession, inheritance, or distribution on partition of a Hindu
                   Undivided Family (HUF), the cost of acquisition is deemed to be the cost for which the
                   previous owner acquired it.
                 </p>
                 <p>
-                  For years, the Income Tax Office argued that while the cost is deemed from the
+                  For years, the Income Tax Department argued that while the cost is deemed from the
                   previous owner, the Cost Inflation Index (CII) could only be applied from the year the
                   heir actually became the owner. This bureaucratic interpretation caused immense tax
                   hardship.
@@ -1347,7 +1347,7 @@ AND WHEREAS by virtue of the said testamentary bequest / intestate inheritance a
                     The Bombay High Court conclusively held that when computing indexed cost of acquisition
                     under Section 48 read with Section 49(1) and Section 2(42A), the indexation multiplier
                     must be calculated with reference to the financial year in which the{" "}
-                    <strong>previous owner acquired the asset</strong>. This ruling was then
+                    <strong>previous owner acquired the property</strong>. This ruling was then
                     upheld by the Delhi High Court (Arun Shungloo Trust), Gujarat High Court, and Karnataka
                     High Court, becoming settled law across India.
                   </p>
@@ -1385,7 +1385,7 @@ AND WHEREAS by virtue of the said testamentary bequest / intestate inheritance a
                   </p>
                   <ol className="list-decimal pl-5 space-y-1">
                     <li>
-                      A formal Price Check Report from an IBBI or Income Tax Office Filed Valuer.
+                      A formal Valuation Report from an IBBI or Income Tax Department Registered Valuer.
                     </li>
                     <li>
                       A certified extract of the April 1, 2001 Circle Rate from the local SRO
@@ -1408,10 +1408,10 @@ AND WHEREAS by virtue of the said testamentary bequest / intestate inheritance a
               <div className="space-y-3 text-slate-700 leading-relaxed text-sm md:text-base">
                 <p>
                   One of the most powerful tax-saving opportunities in Indian real estate occurs when
-                  multiple siblings or legal heirs inherit a asset together as tenants-in-common.
+                  multiple siblings or legal heirs inherit a property together as tenants-in-common.
                 </p>
                 <p>
-                  Under Section 26 of the Income Tax Act, where asset is owned by two or more persons
+                  Under Section 26 of the Income Tax Act, where property is owned by two or more persons
                   having definite and ascertainable shares, they are assessed not as an Association of
                   Persons (AOP), but <strong>individually as independent assessees</strong>.
                 </p>
@@ -1437,7 +1437,7 @@ AND WHEREAS by virtue of the said testamentary bequest / intestate inheritance a
                       Each co-heir can independently decide how to reinvest their share. One sibling can
                       purchase a new home apartment under Section 54, while another invests in
                       Section 54EC bonds, and a third pays the 12.5% tax. Each heir files their own
-                      single ITR.
+                      individual ITR.
                     </p>
                   </div>
                 </div>
@@ -1468,14 +1468,14 @@ AND WHEREAS by virtue of the said testamentary bequest / intestate inheritance a
                 <div className="p-5 rounded-2xl bg-white border border-slate-200/90 space-y-3 shadow-xs">
                   <div className="font-extrabold text-slate-900 text-sm flex items-center gap-2">
                     <ShieldCheck className="w-4 h-4 text-emerald-600" />
-                    <span>The Solution: Section 197 Lower Deduction Paper (Form 13)</span>
+                    <span>The Solution: Section 197 Lower Deduction Certificate (Form 13)</span>
                   </div>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    To prevent 20%+ of your gross asset value being locked with the Indian Tax
-                    Office for over 12 to 18 months, the NRI seller must submit an online form
+                    To prevent 20%+ of your gross property value being locked with the Indian Tax
+                    Office for over 12 to 18 months, the NRI seller must submit an online application
                     in <strong>Form 13 on the TRACES portal</strong> before signing the sale deed. The
                     Assessing Officer examines the Section 49(1) purchase deeds and Section 54/54EC
-                    reinvestments, issuing a legal paper directing the buyer to deduct TDS only on
+                    reinvestments, issuing a legal certificate directing the buyer to deduct TDS only on
                     the actual net capital gain, or at NIL rate.
                   </p>
                   <div className="pt-1">
@@ -1483,7 +1483,7 @@ AND WHEREAS by virtue of the said testamentary bequest / intestate inheritance a
                       href="/services/nri-will-india"
                       className="inline-flex items-center gap-1.5 text-xs font-bold text-[#C65378] hover:text-[#a33b5c]"
                     >
-                      <span>Learn about AMA Legal Solutions NRI Asset Sale &amp; Sending Cash Home Desk</span>
+                      <span>Learn about AMA Legal Solutions NRI Property Sale &amp; Repatriation Desk</span>
                       <ArrowRight className="w-3.5 h-3.5" />
                     </Link>
                   </div>
@@ -1502,7 +1502,7 @@ AND WHEREAS by virtue of the said testamentary bequest / intestate inheritance a
               </h3>
               <p className="text-slate-700 leading-relaxed text-sm md:text-base">
                 Key differences between the pre-Budget 2024 regime, the flat 12.5% amendment, and the
-                grandfathered relaxation for inherited asset:
+                grandfathered relaxation for inherited property:
               </p>
 
               {/* Table Container */}
@@ -1530,7 +1530,7 @@ AND WHEREAS by virtue of the said testamentary bequest / intestate inheritance a
                       <td className="py-3 px-4">Available under 20% option</td>
                     </tr>
                     <tr>
-                      <td className="py-3 px-4 font-bold text-slate-900">Estate Cost Base</td>
+                      <td className="py-3 px-4 font-bold text-slate-900">Inheritance Cost Base</td>
                       <td className="py-3 px-4">Section 49(1) Parent&rsquo;s Cost</td>
                       <td className="py-3 px-4">Section 49(1) Parent&rsquo;s Cost</td>
                       <td className="py-3 px-4">Section 49(1) Parent&rsquo;s Cost</td>
@@ -1565,39 +1565,39 @@ AND WHEREAS by virtue of the said testamentary bequest / intestate inheritance a
                 <span>PROCEDURAL PROTOCOL</span>
               </div>
               <h3 className="text-xl sm:text-2xl md:text-3xl font-extrabold text-slate-900 tracking-tight">
-                9. Step-by-Step SOP: Inherited Asset Sale Checklist
+                9. Step-by-Step SOP: Inherited Property Sale Checklist
               </h3>
               <div className="space-y-4">
                 {[
                   {
                     step: 1,
                     title: "Establish Undisputed Title & Revenue Mutation",
-                    desc: "Before advertising or negotiating with buyers, ensure the city name change, Khata transfer, or asset card reflects all legal heirs. Obtain probate (if in Mumbai, Chennai, or Kolkata) or Letters of Care, or filed Surviving Member Paper.",
+                    desc: "Before advertising or negotiating with buyers, ensure the municipal mutation, Khata transfer, or property card reflects all legal heirs. Obtain probate (if in Mumbai, Chennai, or Kolkata) or Letters of Administration, or registered Surviving Member Certificate.",
                   },
                   {
                     step: 2,
                     title: "Obtain Ancestor Title Deeds & Cost Records",
-                    desc: "Locate the filed deed under which the previous owner acquired the asset. If lost, apply for certified copies from the SRO office under Section 57 of the Filing Act, 1908.",
+                    desc: "Locate the registered deed under which the previous owner acquired the property. If lost, apply for certified copies from the SRO office under Section 57 of the Registration Act, 1908.",
                   },
                   {
                     step: 3,
                     title: "Commission Registered Valuation for Pre-2001 Assets",
-                    desc: "If acquired before April 1, 2001, commission a filed valuer for an April 1, 2001 FMV report. Concurrently obtain a written circle rate paper as of April 1, 2001 from the SRO.",
+                    desc: "If acquired before April 1, 2001, commission a registered valuer for an April 1, 2001 FMV report. Concurrently obtain a written circle rate certificate as of April 1, 2001 from the SRO.",
                   },
                   {
                     step: 4,
                     title: "Execute Multi-Heir Partition or Family Settlement Deed",
-                    desc: "If multiple heirs hold shares, signing a filed Family Deal Deed or Release Deed clarifies single percentage entitlements for Section 26 independent assessment.",
+                    desc: "If multiple heirs hold shares, signing a registered Family Settlement Deed or Relinquishment Deed clarifies individual percentage entitlements for Section 26 independent assessment.",
                   },
                   {
                     step: 5,
                     title: "Draft Clear Section 49(1) Sale Deed Recitals",
-                    desc: "Ensure the draft sale deed recites the exact chain of title, Will bequest, and indemnity, protecting the buyer from unknown claims and verifying cost records for your ITR.",
+                    desc: "Ensure the draft sale deed recites the exact chain of title, testamentary bequest, and indemnity, protecting the buyer from unknown claims and verifying cost records for your ITR.",
                   },
                   {
                     step: 6,
                     title: "File Form 13 (If NRI) & Invest in Section 54/54EC",
-                    desc: "NRI sellers must submit Form 13 on TRACES 4 to 6 weeks before filing. Upon receipt of sale proceeds, execute Section 54 home purchase within 2 years or Section 54EC bond deposit within 6 months.",
+                    desc: "NRI sellers must submit Form 13 on TRACES 4 to 6 weeks before registration. Upon receipt of sale proceeds, execute Section 54 home purchase within 2 years or Section 54EC bond deposit within 6 months.",
                   },
                 ].map((item) => (
                   <div
@@ -1623,7 +1623,7 @@ AND WHEREAS by virtue of the said testamentary bequest / intestate inheritance a
                 <span>REAL-WORLD APPLICATION</span>
               </div>
               <h3 className="text-xl sm:text-2xl md:text-3xl font-extrabold text-slate-900 tracking-tight">
-                10. Practical Case Studies: Real Estate Tax Scenarios
+                10. Practical Case Studies: Real Inheritance Tax Scenarios
               </h3>
 
               <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
@@ -1631,7 +1631,7 @@ AND WHEREAS by virtue of the said testamentary bequest / intestate inheritance a
                 <div className="p-5 rounded-2xl bg-white border border-slate-200/90 shadow-xs space-y-3">
                   <div className="flex items-center justify-between pb-2 border-b border-slate-100">
                     <span className="font-extrabold text-sm text-slate-900">
-                      Scenario A: Family Delhi House (Bought 1996)
+                      Scenario A: Ancestral Delhi House (Bought 1996)
                     </span>
                     <span className="text-[10px] font-bold px-2 py-0.5 rounded-full bg-blue-100 text-blue-800">
                       Delhi NCR
@@ -1675,7 +1675,7 @@ AND WHEREAS by virtue of the said testamentary bequest / intestate inheritance a
                   </p>
                   <div className="p-3 bg-slate-50 rounded-xl text-xs space-y-1">
                     <div className="flex justify-between">
-                      <span className="text-slate-600">Single Gain Each:</span>
+                      <span className="text-slate-600">Individual Gain Each:</span>
                       <span className="font-bold text-slate-900">₹38,70,000</span>
                     </div>
                     <div className="flex justify-between">
@@ -1705,7 +1705,7 @@ AND WHEREAS by virtue of the said testamentary bequest / intestate inheritance a
               <div className="rounded-2xl border border-slate-200/90 bg-white p-5 space-y-3 shadow-xs">
                 <div className="flex items-center justify-between">
                   <div className="font-extrabold text-sm text-slate-900">
-                    Section 49(1) Sale Deed Recital Clause for Inherited Asset
+                    Section 49(1) Sale Deed Recital Clause for Inherited Property
                   </div>
                   <button
                     type="button"
@@ -1738,7 +1738,7 @@ AND WHEREAS by virtue of the said testamentary bequest / intestate inheritance a
               <div className="rounded-2xl border border-slate-200/90 bg-white p-5 space-y-3 shadow-xs">
                 <div className="flex items-center justify-between">
                   <div className="font-extrabold text-sm text-slate-900">
-                    NRI Form 13 TRACES Form Checklist (Section 197)
+                    NRI Form 13 TRACES Application Checklist (Section 197)
                   </div>
                   <button
                     type="button"
@@ -1761,19 +1761,19 @@ AND WHEREAS by virtue of the said testamentary bequest / intestate inheritance a
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs text-slate-700">
                   <div className="flex items-start gap-2 p-2 bg-slate-50 rounded-lg">
                     <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
-                    <span>Pact to Sell / MOU with the buyer</span>
+                    <span>Agreement to Sell / MOU with the buyer</span>
                   </div>
                   <div className="flex items-start gap-2 p-2 bg-slate-50 rounded-lg">
                     <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
-                    <span>Parent purchase deed &amp; filed Will/Probate</span>
+                    <span>Parent purchase deed &amp; registered Will/Probate</span>
                   </div>
                   <div className="flex items-start gap-2 p-2 bg-slate-50 rounded-lg">
                     <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
-                    <span>April 1, 2001 Price Check report &amp; SRO Circle rate</span>
+                    <span>April 1, 2001 Valuation report &amp; SRO Circle rate</span>
                   </div>
                   <div className="flex items-start gap-2 p-2 bg-slate-50 rounded-lg">
                     <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
-                    <span>Section 54/54EC reinvestment proof papers</span>
+                    <span>Section 54/54EC reinvestment proof documents</span>
                   </div>
                 </div>
               </div>
@@ -1800,17 +1800,17 @@ AND WHEREAS by virtue of the said testamentary bequest / intestate inheritance a
                   </div>
                   <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-emerald-50 border border-emerald-200 text-emerald-800 text-xs font-bold">
                     <ShieldCheck className="w-4 h-4 text-emerald-600" />
-                    <span>Bar Council Checked Will Bench</span>
+                    <span>Bar Council Checked Testamentary Bench</span>
                   </div>
                 </div>
 
                 <p className="text-xs sm:text-sm text-slate-700 leading-relaxed">
-                  WillDrafting.in is India&rsquo;s premier estate technology and estate planning
+                  WillDrafting.in is India&rsquo;s premier succession technology and estate planning
                   platform, powered by AMA Legal Solutions. Our multidisciplinary bench includes senior
-                  High Court Will litigators, chartered asset price check experts, and cross-border
-                  tax lawyers. We have structured over 15,000 fight-proof Wills and assisted hundreds
-                  of resident families and NRIs in seamless estate transfer, Form 13 TDS
-                  clearances, and fight-free asset liquidations.
+                  High Court testamentary litigators, chartered property valuation experts, and cross-border
+                  tax lawyers. We have structured over 15,000 dispute-proof Wills and assisted hundreds
+                  of resident families and NRIs in seamless inheritance transmission, Form 13 TDS
+                  clearances, and dispute-free asset liquidations.
                 </p>
 
                 {/* Service Grid Chips */}
@@ -1819,7 +1819,7 @@ AND WHEREAS by virtue of the said testamentary bequest / intestate inheritance a
                     href="/services/nri-will-india"
                     className="p-3 rounded-xl bg-slate-50 hover:bg-rose-50 border border-slate-200 hover:border-rose-200 transition-colors flex items-center justify-between"
                   >
-                    <span>NRI Inherited Asset Desk</span>
+                    <span>NRI Inherited Property Desk</span>
                     <ArrowRight className="w-3.5 h-3.5 text-[#C65378]" />
                   </Link>
                   <Link
@@ -1847,11 +1847,11 @@ AND WHEREAS by virtue of the said testamentary bequest / intestate inheritance a
                 <span>DIRECT ANSWERS</span>
               </div>
               <h3 className="text-xl sm:text-2xl md:text-3xl font-extrabold text-slate-900 tracking-tight">
-                13. Frequently Asked Questions: Inherited Asset Tax
+                13. Frequently Asked Questions: Inherited Property Tax
               </h3>
               <p className="text-slate-700 leading-relaxed text-sm md:text-base">
                 Plain-English answers to common questions about capital gains tax, grandfathering, indexation,
-                and NRI sale steps in India:
+                and NRI sale processes in India:
               </p>
 
               {/* Accordion Stack */}
@@ -1907,11 +1907,11 @@ AND WHEREAS by virtue of the said testamentary bequest / intestate inheritance a
                     </li>
                     <li>
                       <strong>Section 47(iii):</strong> Express exclusion of transfers under Will or
-                      estate from capital gains tax.
+                      inheritance from capital gains tax.
                     </li>
                     <li>
-                      <strong>Section 49(1):</strong> Deemed cost of acquisition for asset acquired
-                      under estate, estate, or Will.
+                      <strong>Section 49(1):</strong> Deemed cost of acquisition for property acquired
+                      under succession, inheritance, or Will.
                     </li>
                     <li>
                       <strong>Section 55(2)(b):</strong> Substitution of April 1, 2001 Fair Market Value
@@ -1923,7 +1923,7 @@ AND WHEREAS by virtue of the said testamentary bequest / intestate inheritance a
                     </li>
                     <li>
                       <strong>Section 195 &amp; 197:</strong> Withholding tax on Non-Resident Indian
-                      asset transfers and Form 13 Lower Deduction Paper.
+                      property transfers and Form 13 Lower Deduction Certificate.
                     </li>
                   </ul>
                 </div>
@@ -1935,7 +1935,7 @@ AND WHEREAS by virtue of the said testamentary bequest / intestate inheritance a
                     rel="noopener noreferrer"
                     className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-blue-50 text-blue-800 hover:bg-blue-100 font-semibold"
                   >
-                    <span>Income Tax Office Portal</span>
+                    <span>Income Tax Department Portal</span>
                     <ExternalLink className="w-3 h-3" />
                   </a>
                   <a
@@ -1960,7 +1960,7 @@ AND WHEREAS by virtue of the said testamentary bequest / intestate inheritance a
 
                 <div className="pt-3 border-t border-slate-100 space-y-2">
                   <div className="font-bold text-slate-900 uppercase tracking-wider text-[11px]">
-                    Related WillDrafting Guides &amp; Estate Tools
+                    Related WillDrafting Guides &amp; Succession Tools
                   </div>
                   <div className="flex flex-wrap gap-2">
                     <Link
@@ -1979,7 +1979,7 @@ AND WHEREAS by virtue of the said testamentary bequest / intestate inheritance a
                       href="/tools/will-checklist"
                       className="px-3 py-1.5 rounded-lg bg-slate-100 text-slate-800 hover:bg-rose-50 hover:text-rose-800 font-bold"
                     >
-                      Will Drafting Paper Checklist
+                      Will Drafting Document Checklist
                     </Link>
                     <Link
                       href="/templates/will-format-india"
@@ -1991,7 +1991,7 @@ AND WHEREAS by virtue of the said testamentary bequest / intestate inheritance a
                       href="/services/nri-will-india"
                       className="px-3 py-1.5 rounded-lg bg-slate-100 text-slate-800 hover:bg-rose-50 hover:text-rose-800 font-bold"
                     >
-                      NRI Asset Sale Sending Cash Home Desk
+                      NRI Property Sale Repatriation Desk
                     </Link>
                   </div>
                 </div>
@@ -2034,13 +2034,13 @@ AND WHEREAS by virtue of the said testamentary bequest / intestate inheritance a
                 <div>
                   <div className="font-extrabold text-slate-900 text-sm">Lawyer Anuj Anand Malik</div>
                   <div className="text-[11px] font-bold text-[#C65378] uppercase tracking-wider">
-                    Senior Estate Counsel
+                    Senior Succession Counsel
                   </div>
                 </div>
               </div>
               <p className="text-xs text-slate-600 leading-relaxed">
                 Expert in Indian testamentary jurisprudence, High Court probate petitions, Section
-                49(1) estate fight defense, and cross-border NRI estate structuring.
+                49(1) inheritance dispute defense, and cross-border NRI estate structuring.
               </p>
               <div className="pt-2 border-t border-slate-100 flex items-center justify-between text-[11px] font-bold text-slate-700">
                 <span>AMA Legal Solutions</span>
@@ -2060,10 +2060,10 @@ AND WHEREAS by virtue of the said testamentary bequest / intestate inheritance a
                   <span>PREVENT FUTURE CAPITAL GAINS DISPUTES</span>
                 </div>
                 <h3 className="text-lg sm:text-xl font-extrabold text-white leading-snug">
-                  Protect Your Children from Co-Heir Split Lawsuits
+                  Protect Your Children from Co-Heir Partition Lawsuits
                 </h3>
                 <p className="text-xs text-white/80 leading-relaxed">
-                  A clearly drafted, legally filed Will establishes precise ownership shares,
+                  A clearly drafted, legally registered Will establishes precise ownership shares,
                   enabling your children to each claim independent ₹50 Lakh Section 54EC exemptions.
                 </p>
                 <button
@@ -2086,18 +2086,18 @@ AND WHEREAS by virtue of the said testamentary bequest / intestate inheritance a
                   <span>TAX SCRUTINY &amp; FORM 13 DESK</span>
                 </div>
                 <h4 className="font-black text-slate-900 text-sm leading-snug">
-                  Selling High-Value Inherited Asset or NRI Asset?
+                  Selling High-Value Inherited Property or NRI Asset?
                 </h4>
                 <p className="text-xs text-slate-600 leading-relaxed">
                   Our tax litigators handle Section 197 Form 13 Lower TDS petitions, Section 50C circle rate
-                  fights, and family title check pan-India.
+                  challenges, and ancestral title check pan-India.
                 </p>
                 <Link
                   href="/contact"
                   className="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-full bg-slate-900 hover:bg-slate-800 text-white font-bold text-xs transition-colors"
                 >
                   <PhoneCall className="w-3.5 h-3.5" />
-                  <span>Schedule Lawyer Talk</span>
+                  <span>Schedule Lawyer Consultation</span>
                 </Link>
               </div>
 

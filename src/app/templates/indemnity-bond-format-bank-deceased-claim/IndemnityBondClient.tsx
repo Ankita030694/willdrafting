@@ -49,12 +49,12 @@ const TOC_ITEMS = [
   { id: "bank-account-indemnity-template", label: "4. Format 1: Bank Deceased Account Claim Indemnity Bond" },
   { id: "bank-locker-indemnity-template", label: "5. Format 2: Bank Locker Claim Indemnity Bond Template" },
   { id: "two-surety-guarantee-clause", label: "6. Two-Surety Guarantee & Solvent Undertaking Clause" },
-  { id: "noc-disclaimer-affidavit", label: "7. Format 3: Legal Heir NOC & Sworn Note of Disclaimer" },
+  { id: "noc-disclaimer-affidavit", label: "7. Format 3: Legal Heir NOC & Affidavit of Disclaimer" },
   { id: "state-stamp-paper-table", label: "8. State Stamp Duty Denominations for Indemnity Bonds" },
   { id: "step-by-step-settlement-sop", label: "9. Step-by-Step SOP: Settling Bank Deceased Balances" },
   { id: "rbi-thresholds-bank-matrix", label: "10. Bank-Wise Threshold Limits for Deceased Claims" },
   { id: "common-rejection-mistakes", label: "11. Common Reasons Banks Reject Deceased Claim Bonds" },
-  { id: "practical-case-scenarios", label: "12. Real Deal Case Studies: SBI, HDFC & PNB" },
+  { id: "practical-case-scenarios", label: "12. Real Settlement Case Studies: SBI, HDFC & PNB" },
   { id: "institutional-profile", label: "13. Legal Review & Lawyer Backing by AMA Solutions" },
   { id: "frequently-asked-questions", label: "14. Frequently Asked Questions: Bank Deceased Claims" },
   { id: "statutory-citations", label: "15. Legal Citations & Official Banking Circulars" },
@@ -63,11 +63,11 @@ const TOC_ITEMS = [
 const FAQS = [
   {
     q: "What is an Indemnity Bond for a deceased bank account claim?",
-    a: "An Indemnity Bond is a legally binding contract signed under Section 124 of the Indian Contract Act, 1872. The claiming legal heirs promise to protect and compensate the bank against any financial loss, damages, or legal expenses if another heir or third party later fights the payout.",
+    a: "An Indemnity Bond is a legally binding contract signed under Section 124 of the Indian Contract Act, 1872. The claiming legal heirs promise to protect and compensate the bank against any financial loss, damages, or legal expenses if another heir or third party later disputes the payout.",
   },
   {
-    q: "When does an Indian bank require an Indemnity Bond instead of a Estate Paper?",
-    a: "When a depositor dies without a filed nominee or survivor clause, shop banks allow claims on an Indemnity Bond with two solvent sureties up to board-approved threshold limits (typically ₹1 Lakh to ₹5 Lakhs). If the balance exceeds this limit or rival claims exist, banks require a court-issued Estate Paper.",
+    q: "When does an Indian bank require an Indemnity Bond instead of a Succession Certificate?",
+    a: "When a depositor dies without a registered nominee or survivor clause, commercial banks allow claims on an Indemnity Bond with two solvent sureties up to board-approved threshold limits (typically ₹1 Lakh to ₹5 Lakhs). If the balance exceeds this limit or rival claims exist, banks require a court-issued Succession Certificate.",
   },
   {
     q: "Who is eligible to act as a surety on a deceased depositor indemnity bond?",
@@ -75,31 +75,31 @@ const FAQS = [
   },
   {
     q: "What is the non-judicial stamp paper value required for an indemnity bond?",
-    a: "Stamp duty is governed by state stamp legislation. In Maharashtra, it is ₹500 under Article 35 of the Maharashtra Stamp Act. In Delhi, Uttar Pradesh, Tamil Nadu, and West Bengal, it is typically ₹100 under Article 34 of the Indian Stamp Act. In Karnataka, it is ₹200. The paper must be signed on non-judicial stamp paper and notarized.",
+    a: "Stamp duty is governed by state stamp legislation. In Maharashtra, it is ₹500 under Article 35 of the Maharashtra Stamp Act. In Delhi, Uttar Pradesh, Tamil Nadu, and West Bengal, it is typically ₹100 under Article 34 of the Indian Stamp Act. In Karnataka, it is ₹200. The document must be signed on non-judicial stamp paper and notarized.",
   },
   {
     q: "Does a nominee need to submit an indemnity bond to withdraw deceased funds?",
-    a: "No. Under Section 45ZA of the Banking Regulation Act, 1949 and RBI directives, payment to a valid filed nominee gives the bank a complete legal discharge. Banks cannot legally demand an indemnity bond, surety, or estate paper from a filed nominee unless a civil court has issued an injunction.",
+    a: "No. Under Section 45ZA of the Banking Regulation Act, 1949 and RBI directives, payment to a valid registered nominee gives the bank a complete legal discharge. Banks cannot legally demand an indemnity bond, surety, or succession certificate from a registered nominee unless a civil court has issued an injunction.",
   },
   {
     q: "Can one legal heir claim the entire bank balance if other heirs sign an NOC?",
-    a: "Yes. When multiple legal heirs survive, they can execute a notarized Sworn Note of Disclaimer or No Objection Paper (NOC) relinquishing their claim in favor of one designated claimant heir. The claimant heir then submits the Indemnity Bond and receives the full payout on behalf of the family.",
+    a: "Yes. When multiple legal heirs survive, they can execute a notarized Affidavit of Disclaimer or No Objection Certificate (NOC) relinquishing their claim in favor of one designated claimant heir. The claimant heir then submits the Indemnity Bond and receives the full payout on behalf of the family.",
   },
   {
-    q: "What is the difference between an Indemnity Bond and a court Estate Paper?",
-    a: "An Indemnity Bond is an out-of-court contractual deal signed within days on non-judicial stamp paper with sureties. A Estate Paper is a formal court decree issued by a civil judge under Section 372 of the Indian Succession Act, 1925, requiring 6 to 18 months, newspaper citations, and 2% to 4% ad valorem court fees.",
+    q: "What is the difference between an Indemnity Bond and a court Succession Certificate?",
+    a: "An Indemnity Bond is an out-of-court contractual settlement signed within days on non-judicial stamp paper with sureties. A Succession Certificate is a formal court decree issued by a civil judge under Section 372 of the Indian Succession Act, 1925, requiring 6 to 18 months, newspaper citations, and 2% to 4% ad valorem court fees.",
   },
   {
     q: "Is an indemnity bond required for claiming contents of a deceased bank locker?",
-    a: "Yes. When a safe deposit locker has no filed nomination, banks require an Indemnity Bond with two sureties along with a formal inventory undertaking before opening the locker in the presence of legal heirs, bank officials, and independent witnesses.",
+    a: "Yes. When a safe deposit locker has no registered nomination, banks require an Indemnity Bond with two sureties along with a formal inventory undertaking before opening the locker in the presence of legal heirs, bank officials, and independent witnesses.",
   },
   {
     q: "What happens if an undisclosed legal heir later files a claim with the bank?",
-    a: "Under Sections 124 and 128 of the Indian Contract Act, 1872, the signing legal heirs and their sureties are jointly and severally liable. The bank can legally recover all disputed amounts, court fights expenses, and interest directly from the indemnifiers and sureties.",
+    a: "Under Sections 124 and 128 of the Indian Contract Act, 1872, the signing legal heirs and their sureties are jointly and severally liable. The bank can legally recover all disputed amounts, litigation expenses, and interest directly from the indemnifiers and sureties.",
   },
   {
     q: "How long do banks take to settle deceased claims after receiving the indemnity bond?",
-    a: "Under Reserve Bank of India circular instructions, shop banks must settle deceased depositor claims within 15 calendar days from the date of submission of complete claim papers, including the duly stamped indemnity bond, surety sworn notes, and legal heir proofs.",
+    a: "Under Reserve Bank of India circular instructions, commercial banks must settle deceased depositor claims within 15 calendar days from the date of submission of complete claim documents, including the duly stamped indemnity bond, surety affidavits, and legal heir proofs.",
   },
 ];
 
@@ -468,8 +468,8 @@ Verified at [PLACE] on this _____ day of _______________ 20___ that the contents
           {/* Subtitle Paragraph */}
           <p className="text-sm sm:text-base md:text-lg text-white/90 leading-relaxed max-w-3xl mx-auto mb-8">
             Download lawyer-vetted indemnity bond templates for settling deceased depositor bank balances and
-            lockers without a Estate Paper. Includes two-surety guarantee clauses, legal heir NOC
-            sworn notes, and state stamp paper denominations.
+            lockers without a Succession Certificate. Includes two-surety guarantee clauses, legal heir NOC
+            affidavits, and state stamp paper denominations.
           </p>
 
           {/* Action CTAs in Hero */}
@@ -487,7 +487,7 @@ Verified at [PLACE] on this _____ day of _______________ 20___ that the contents
               className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-full bg-white text-[#172228] hover:bg-slate-100 font-extrabold text-sm sm:text-base transition-transform hover:-translate-y-0.5 shadow-md"
             >
               <Sparkles className="w-4 h-4 text-[#C65378]" />
-              <span>Draft a Fight-Proof Will</span>
+              <span>Draft a Challenge-Proof Will</span>
             </button>
           </div>
         </div>
@@ -565,7 +565,7 @@ Verified at [PLACE] on this _____ day of _______________ 20___ that the contents
             <div className="bg-white rounded-2xl border border-slate-200/90 shadow-xs p-4 text-xs text-slate-600 space-y-2">
               <div className="flex items-center gap-2 font-bold text-[#172228]">
                 <ShieldCheck className="w-4 h-4 text-[#5F7E75]" />
-                <span>Legal Office</span>
+                <span>Legal Authority</span>
               </div>
               <p className="leading-relaxed text-[11px]">
                 Governed by Section 124 (Contract of Indemnity), Section 126 (Guarantee), and Section 128
@@ -589,9 +589,9 @@ Verified at [PLACE] on this _____ day of _______________ 20___ that the contents
                 <li className="flex items-start gap-2">
                   <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
                   <span>
-                    <strong>Out-of-Court Deal:</strong> If a deceased family member had no nominee on
+                    <strong>Out-of-Court Settlement:</strong> If a deceased family member had no nominee on
                     their bank account, an Indemnity Bond with two sureties allows legal heirs to claim funds
-                    without spending months and thousands of rupees on a civil court Estate Paper.
+                    without spending months and thousands of rupees on a civil court Succession Certificate.
                   </span>
                 </li>
                 <li className="flex items-start gap-2">
@@ -613,9 +613,9 @@ Verified at [PLACE] on this _____ day of _______________ 20___ that the contents
                 <li className="flex items-start gap-2">
                   <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
                   <span>
-                    <strong>RBI 15-Day SLA:</strong> Shop banks are legally mandated under RBI guidelines
+                    <strong>RBI 15-Day SLA:</strong> Commercial banks are legally mandated under RBI guidelines
                     to settle complete deceased claims within 15 calendar days of receiving the stamped bond and
-                    supporting heir papers.
+                    supporting heir documents.
                   </span>
                 </li>
               </ul>
@@ -657,19 +657,19 @@ Verified at [PLACE] on this _____ day of _______________ 20___ that the contents
                   When an account holder dies without registering a nominee, their bank account is frozen.
                   Banks face a dilemma: paying money to one family member could expose the branch to lawsuits
                   if another legal heir surfaces later. To resolve this without forcing families into prolonged
-                  probate court fights, Indian banking law relies on <strong>Section 124 of the Indian Contract
+                  probate litigation, Indian banking law relies on <strong>Section 124 of the Indian Contract
                   Act, 1872</strong>.
                 </p>
                 <p>
-                  Section 124 defines a contract of indemnity as an pact where one party promises to save
+                  Section 124 defines a contract of indemnity as an agreement where one party promises to save
                   another from loss caused by the promisor or any other person. When you sign an Indemnity Bond
                   for a deceased account claim, you make an enforceable promise to reimburse the bank for any
-                  damages or legal expenses if another heir fights the payout.
+                  damages or legal expenses if another heir challenges the payout.
                 </p>
                 <p>
                   Under <strong>RBI Master Circular DBOD.No.Leg.BC.21/09.07.006/2014-15</strong>, banks must
-                  establish simplified operational steps. The Reserve Bank directs shop lenders not
-                  to insist on probate or estate papers for claims up to internal board thresholds.
+                  establish simplified operational processes. The Reserve Bank directs commercial lenders not
+                  to insist on probate or succession certificates for claims up to internal board thresholds.
                   Instead, banks accept an Indemnity Bond with two independent solvent sureties to ensure fast
                   financial relief for surviving families.
                 </p>
@@ -686,7 +686,7 @@ Verified at [PLACE] on this _____ day of _______________ 20___ that the contents
                 2. Claim Pathways: Nominee vs Indemnity Bond vs Probate
               </h3>
               <p className="text-slate-700 leading-relaxed text-sm md:text-base">
-                Review how different deceased claim steps compare in terms of court intervention, costs,
+                Review how different deceased claim processes compare in terms of court intervention, costs,
                 timelines, and legal risks.
               </p>
 
@@ -696,11 +696,11 @@ Verified at [PLACE] on this _____ day of _______________ 20___ that the contents
                   <thead className="bg-[#172228] text-white">
                     <tr>
                       <th className="py-3.5 px-4 font-bold">Feature</th>
-                      <th className="py-3.5 px-4 font-bold">1. Valid Nomination Filed</th>
+                      <th className="py-3.5 px-4 font-bold">1. Valid Nomination Registered</th>
                       <th className="py-3.5 px-4 font-bold bg-[#C65378] text-white">
                         2. No Nominee: Indemnity Bond
                       </th>
-                      <th className="py-3.5 px-4 font-bold">3. Estate Paper</th>
+                      <th className="py-3.5 px-4 font-bold">3. Succession Certificate</th>
                     </tr>
                   </thead>
                   <tbody className="divide-y divide-slate-100 text-slate-700">
@@ -718,15 +718,15 @@ Verified at [PLACE] on this _____ day of _______________ 20___ that the contents
                       <td className="py-3 px-4 text-emerald-700 font-semibold bg-rose-50/30">
                         Not Required (Out of Court)
                       </td>
-                      <td className="py-3 px-4 text-rose-700 font-semibold">Needed Civil Court Petition</td>
+                      <td className="py-3 px-4 text-rose-700 font-semibold">Mandatory Civil Court Petition</td>
                     </tr>
                     <tr className="hover:bg-slate-50/70">
                       <td className="py-3 px-4 font-bold text-slate-900">Indemnity Bond &amp; Sureties</td>
                       <td className="py-3 px-4">Strictly Prohibited by RBI</td>
                       <td className="py-3 px-4 font-semibold text-slate-900 bg-rose-50/30">
-                        Needed Bond + 2 Sureties
+                        Mandatory Bond + 2 Sureties
                       </td>
-                      <td className="py-3 px-4">A Choice / Court Security Bond</td>
+                      <td className="py-3 px-4">Optional / Court Security Bond</td>
                     </tr>
                     <tr className="hover:bg-slate-50/70">
                       <td className="py-3 px-4 font-bold text-slate-900">Processing Time</td>
@@ -962,7 +962,7 @@ Verified at [PLACE] on this _____ day of _______________ 20___ that the contents
               </h3>
               <p className="text-slate-700 leading-relaxed text-sm md:text-base">
                 This full format includes the Section 124 indemnity covenant, Section 128 joint and
-                several surety guarantee, court cost reimbursement clause, and notary public witness signing block.
+                several surety guarantee, court cost reimbursement clause, and notary public attestation block.
               </p>
 
               {/* Template Display Box */}
@@ -1026,7 +1026,7 @@ Verified at [PLACE] on this _____ day of _______________ 20___ that the contents
                   valuer.
                 </p>
                 <p>
-                  This template contains the needed <strong>Inventory Undertaking</strong> and indemnifies
+                  This template contains the mandatory <strong>Inventory Undertaking</strong> and indemnifies
                   the bank if a missing key requires drilling or breaking open the lock.
                 </p>
               </div>
@@ -1115,7 +1115,7 @@ Verified at [PLACE] on this _____ day of _______________ 20___ that the contents
                 <span>FORMAT 3: HEIR DISCLAIMER &amp; NOC</span>
               </div>
               <h3 className="text-xl sm:text-2xl md:text-3xl font-extrabold text-slate-900 tracking-tight">
-                7. Format 3: Legal Heir NOC &amp; Sworn Note of Disclaimer
+                7. Format 3: Legal Heir NOC &amp; Affidavit of Disclaimer
               </h3>
               <div className="space-y-3 text-slate-700 leading-relaxed text-sm md:text-base">
                 <p>
@@ -1124,7 +1124,7 @@ Verified at [PLACE] on this _____ day of _______________ 20___ that the contents
                   Act, 1956. However, having four people jointly receive and operate a bank transfer is cumbersome.
                 </p>
                 <p>
-                  Instead, family members can execute this <strong>Sworn Note-cum-No Objection Paper (NOC)</strong>.
+                  Instead, family members can execute this <strong>Affidavit-cum-No Objection Certificate (NOC)</strong>.
                   By signing before a Notary Public, the other heirs formally relinquish their right to receive
                   the payment directly and authorize the bank to disburse the entire sum to one primary claimant.
                 </p>
@@ -1135,7 +1135,7 @@ Verified at [PLACE] on this _____ day of _______________ 20___ that the contents
                 <div className="bg-slate-900 text-white p-3.5 px-4 flex flex-wrap items-center justify-between gap-3 text-xs">
                   <div className="flex items-center gap-2 font-bold">
                     <FileCheck className="w-4 h-4 text-emerald-400" />
-                    <span>Legal Heir Sworn Note-cum-NOC / Letter of Disclaimer</span>
+                    <span>Legal Heir Affidavit-cum-NOC / Letter of Disclaimer</span>
                   </div>
                   <button
                     type="button"
@@ -1230,9 +1230,9 @@ Verified at [PLACE] on this _____ day of _______________ 20___ that the contents
                     1
                   </div>
                   <div className="space-y-1 text-xs sm:text-sm">
-                    <div className="font-extrabold text-slate-900">Step 1: Obtain Official Death Paper</div>
+                    <div className="font-extrabold text-slate-900">Step 1: Obtain Official Death Certificate</div>
                     <p className="text-slate-600 leading-relaxed">
-                      Collect the digitized Death Paper issued by the City City Board or Registrar of
+                      Collect the digitized Death Certificate issued by the Municipal Corporation or Registrar of
                       Births and Deaths. Banks verify the QR code online before initiating deceased claim files.
                     </p>
                   </div>
@@ -1245,7 +1245,7 @@ Verified at [PLACE] on this _____ day of _______________ 20___ that the contents
                   <div className="space-y-1 text-xs sm:text-sm">
                     <div className="font-extrabold text-slate-900">Step 2: Collect Bank Deceased Claim Kit</div>
                     <p className="text-slate-600 leading-relaxed">
-                      Visit the home branch and obtain the standard Deceased Claim Form (Annexure-A). Ask
+                      Visit the home branch and obtain the standard Deceased Claim Application (Annexure-A). Ask
                       the branch manager for the maximum threshold balance allowed under their board policy.
                     </p>
                   </div>
@@ -1302,8 +1302,8 @@ Verified at [PLACE] on this _____ day of _______________ 20___ that the contents
                 10. Bank-Wise Threshold Limits for Deceased Claims
               </h3>
               <p className="text-slate-700 leading-relaxed text-sm md:text-base">
-                Under RBI rules, each shop bank fixes its own threshold limit for settling claims without
-                a Estate Paper. Balances below these limits are settled solely on an Indemnity Bond.
+                Under RBI rules, each commercial bank fixes its own threshold limit for settling claims without
+                a Succession Certificate. Balances below these limits are settled solely on an Indemnity Bond.
               </p>
 
               {/* Bank Thresholds Table */}
@@ -1342,12 +1342,12 @@ Verified at [PLACE] on this _____ day of _______________ 20___ that the contents
                 <div className="p-4 rounded-2xl bg-white border border-slate-200 shadow-xs space-y-1.5">
                   <div className="font-extrabold text-rose-700 flex items-center gap-1.5">
                     <AlertTriangle className="w-4 h-4" />
-                    <span>Name Mismatch on Death Paper</span>
+                    <span>Name Mismatch on Death Certificate</span>
                   </div>
                   <p className="text-slate-600 leading-relaxed">
-                    If the name on the passbook is &ldquo;Satish K. Sharma&rdquo; but the city death
-                    paper reads &ldquo;Satish Kumar Sharma&rdquo;, the bank will reject the claim unless an
-                    alias sworn note is enclosed.
+                    If the name on the passbook is &ldquo;Satish K. Sharma&rdquo; but the municipal death
+                    certificate reads &ldquo;Satish Kumar Sharma&rdquo;, the bank will reject the claim unless an
+                    alias affidavit is enclosed.
                   </p>
                 </div>
 
@@ -1358,7 +1358,7 @@ Verified at [PLACE] on this _____ day of _______________ 20___ that the contents
                   </div>
                   <p className="text-slate-600 leading-relaxed">
                     Claimants often have their brother or sister sign as a surety. Banks right away reject this
-                    because a co-heir cannot indemnify their own estate under Section 126.
+                    because a co-heir cannot indemnify their own inheritance under Section 126.
                   </p>
                 </div>
 
@@ -1369,7 +1369,7 @@ Verified at [PLACE] on this _____ day of _______________ 20___ that the contents
                   </div>
                   <p className="text-slate-600 leading-relaxed">
                     Printing a bond on a ₹100 stamp in Maharashtra or Rajasthan (where the law mandates ₹500)
-                    renders the paper legally inadmissible under state stamp acts.
+                    renders the document legally inadmissible under state stamp acts.
                   </p>
                 </div>
 
@@ -1379,7 +1379,7 @@ Verified at [PLACE] on this _____ day of _______________ 20___ that the contents
                     <span>Missing Second Party on e-Stamp</span>
                   </div>
                   <p className="text-slate-600 leading-relaxed">
-                    When purchasing e-stamp papers, buyers often leave the second party blank. Bank legal
+                    When purchasing e-stamp certificates, buyers often leave the second party blank. Bank legal
                     cells require the second party to explicitly name the bank and branch.
                   </p>
                 </div>
@@ -1393,7 +1393,7 @@ Verified at [PLACE] on this _____ day of _______________ 20___ that the contents
                 <span>PRACTICAL CASE STUDIES</span>
               </div>
               <h3 className="text-xl sm:text-2xl md:text-3xl font-extrabold text-slate-900 tracking-tight">
-                12. Real Deal Case Studies: SBI, HDFC &amp; PNB
+                12. Real Settlement Case Studies: SBI, HDFC &amp; PNB
               </h3>
               <div className="space-y-4 text-xs sm:text-sm">
                 <div className="p-5 bg-white rounded-2xl border border-slate-200 shadow-xs space-y-2">
@@ -1404,10 +1404,10 @@ Verified at [PLACE] on this _____ day of _______________ 20___ that the contents
                     </span>
                   </div>
                   <p className="text-slate-600 leading-relaxed">
-                    A father passed away no-Will in Delhi leaving ₹4.20 Lakhs in an SBI savings account with no
-                    nominee. The bank initially asked the son for a estate paper. The family cited the
+                    A father passed away intestate in Delhi leaving ₹4.20 Lakhs in an SBI savings account with no
+                    nominee. The bank initially asked the son for a succession certificate. The family cited the
                     RBI Master Circular and submitted our Two-Surety Indemnity Bond on ₹100 e-stamp paper with NOC
-                    sworn notes from the mother and sister. SBI approved and disbursed the funds within 12 days.
+                    affidavits from the mother and sister. SBI approved and disbursed the funds within 12 days.
                   </p>
                 </div>
 
@@ -1430,13 +1430,13 @@ Verified at [PLACE] on this _____ day of _______________ 20___ that the contents
                   <div className="flex items-center justify-between">
                     <div className="font-extrabold text-slate-900">Case Study 3: PNB Balances Exceeding ₹5 Lakhs</div>
                     <span className="text-[10px] px-2 py-0.5 rounded-full bg-amber-100 text-amber-800 font-bold">
-                      Estate Petition
+                      Succession Petition
                     </span>
                   </div>
                   <p className="text-slate-600 leading-relaxed">
                     When a depositor left ₹18 Lakhs across multiple fixed deposits in PNB Lucknow, the balance
                     exceeded the bank&apos;s ₹5 Lakh board threshold. While the indemnity bond could not be accepted
-                    due to the high amount, AMA Legal Solutions filed an expedited Section 372 Estate Paper
+                    due to the high amount, AMA Legal Solutions filed an expedited Section 372 Succession Certificate
                     petition before the District Judge, securing release within 6 months.
                   </p>
                 </div>
@@ -1453,9 +1453,9 @@ Verified at [PLACE] on this _____ day of _______________ 20___ that the contents
                 Track Post-Death Timelines or Trace Unclaimed Family Deposits
               </h3>
               <p className="text-xs sm:text-sm text-white/80 leading-relaxed max-w-2xl">
-                Settling bank accounts is only the first step. Use our free free tools to track needed
+                Settling bank accounts is only the first step. Use our free tools to track mandatory
                 30-day legal compliances, search the RBI UDGAM portal for unclaimed deposits, or calculate capital
-                gains tax on inherited asset.
+                gains tax on inherited property.
               </p>
               <div className="flex flex-wrap gap-3 pt-2">
                 <Link
@@ -1477,7 +1477,7 @@ Verified at [PLACE] on this _____ day of _______________ 20___ that the contents
                   className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-white/15 text-white hover:bg-white/20 text-xs font-bold transition-colors"
                 >
                   <Coins className="w-3.5 h-3.5 text-amber-300" />
-                  <span>Inherited Asset Tax Tool</span>
+                  <span>Inherited Property Tax Tool</span>
                 </Link>
               </div>
             </div>
@@ -1498,7 +1498,7 @@ Verified at [PLACE] on this _____ day of _______________ 20___ that the contents
                   </div>
                   <div>
                     <div className="font-extrabold text-slate-900 text-base sm:text-lg">
-                      Vetted by AMA Legal Solutions Estate Desk
+                      Vetted by AMA Legal Solutions Succession Desk
                     </div>
                     <div className="text-xs font-bold text-[#C65378] uppercase tracking-wider">
                       Supreme Court &amp; High Court Estate Litigators
@@ -1506,9 +1506,9 @@ Verified at [PLACE] on this _____ day of _______________ 20___ that the contents
                   </div>
                 </div>
                 <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                  Every template and legal rule on this page has been reviewed by senior estate
+                  Every template and legal rule on this page has been reviewed by senior succession
                   lawyers at AMA Legal Solutions. We represent families across India in contested bank account
-                  fights, court Estate Paper petitions, and high-value locker releases.
+                  disputes, court Succession Certificate petitions, and high-value locker releases.
                 </p>
                 <div className="pt-2 border-t border-slate-100 flex flex-wrap items-center justify-between gap-3 text-xs">
                   <span className="font-bold text-slate-700">Checked Legal Standards • 100% Legal Adherence</span>
@@ -1516,7 +1516,7 @@ Verified at [PLACE] on this _____ day of _______________ 20___ that the contents
                     href="/contact"
                     className="inline-flex items-center gap-1 font-bold text-[#C65378] hover:underline"
                   >
-                    <span>Schedule Legal Talk</span>
+                    <span>Schedule Legal Consultation</span>
                     <ArrowRight className="w-3.5 h-3.5" />
                   </Link>
                 </div>
@@ -1595,8 +1595,8 @@ Verified at [PLACE] on this _____ day of _______________ 20___ that the contents
                   </li>
                   <li>
                     <strong>Reserve Bank of India Master Circular:</strong> DBOD.No.Leg.BC.21/09.07.006/2014-15
-                    dated July 1, 2014 on &ldquo;Deal of Claims in respect of Deceased Depositors — Simplified
-                    Step&rdquo;.
+                    dated July 1, 2014 on &ldquo;Settlement of Claims in respect of Deceased Depositors — Simplified
+                    Process&rdquo;.
                   </li>
                   <li>
                     <strong>Indian Stamp Act, 1899 &amp; State Stamp Acts:</strong> Article 34 / 35 (Stamp duty
@@ -1614,11 +1614,11 @@ Verified at [PLACE] on this _____ day of _______________ 20___ that the contents
                     <ArrowRight className="w-3.5 h-3.5" />
                   </Link>
                   <Link href="/services/succession-certificate" className="hover:underline flex items-center gap-1">
-                    <span>Estate Paper Services</span>
+                    <span>Succession Certificate Services</span>
                     <ArrowRight className="w-3.5 h-3.5" />
                   </Link>
                   <Link href="/services/will-registration" className="hover:underline flex items-center gap-1">
-                    <span>Will Filing in India</span>
+                    <span>Will Registration in India</span>
                     <ArrowRight className="w-3.5 h-3.5" />
                   </Link>
                 </div>
@@ -1661,13 +1661,13 @@ Verified at [PLACE] on this _____ day of _______________ 20___ that the contents
                 <div>
                   <div className="font-extrabold text-slate-900 text-sm">Lawyer Anuj Anand Malik</div>
                   <div className="text-[11px] font-bold text-[#C65378] uppercase tracking-wider">
-                    Senior Estate Counsel
+                    Senior Succession Counsel
                   </div>
                 </div>
               </div>
               <p className="text-xs text-slate-600 leading-relaxed">
-                Expert in Indian testamentary law, bank deceased depositor claim fights, High Court
-                estate paper petitions, and estate transfer.
+                Expert in Indian testamentary law, bank deceased depositor claim disputes, High Court
+                succession certificate petitions, and estate transmission.
               </p>
               <div className="pt-2 border-t border-slate-100 flex items-center justify-between text-[11px] font-bold text-slate-700">
                 <span>AMA Legal Solutions</span>
@@ -1690,7 +1690,7 @@ Verified at [PLACE] on this _____ day of _______________ 20___ that the contents
                   Never Leave Your Family Trapped in Bank Formalities
                 </h3>
                 <p className="text-xs text-white/80 leading-relaxed">
-                  A filed Will and up-to-date bank nominations ensure your family can instantly access
+                  A registered Will and up-to-date bank nominations ensure your family can instantly access
                   your savings, fixed deposits, and lockers without needing court petitions or indemnity bonds.
                 </p>
                 <button
@@ -1716,14 +1716,14 @@ Verified at [PLACE] on this _____ day of _______________ 20___ that the contents
                   Facing Delays or High-Balance Bank Claims?
                 </h4>
                 <p className="text-xs text-slate-600 leading-relaxed">
-                  If the bank refuses your indemnity bond or balances exceed the threshold limit, our estate
-                  lawyers assist with expedited Estate Papers and legal notices pan-India.
+                  If the bank refuses your indemnity bond or balances exceed the threshold limit, our succession
+                  lawyers assist with expedited Succession Certificates and legal notices pan-India.
                 </p>
                 <Link
                   href="/contact"
                   className="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-full bg-slate-900 hover:bg-slate-800 text-white font-bold text-xs transition-colors"
                 >
-                  <span>Schedule Lawyer Talk</span>
+                  <span>Schedule Lawyer Consultation</span>
                   <ArrowRight className="w-3.5 h-3.5" />
                 </Link>
               </div>
@@ -1751,7 +1751,7 @@ Verified at [PLACE] on this _____ day of _______________ 20___ that the contents
                     <Check className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
                     <span>
                       <strong>Zero Hidden Phone Calls:</strong> Direct online access to lawyer-vetted formats and
-                      expert talk.
+                      expert consultation.
                     </span>
                   </li>
                 </ul>

@@ -76,7 +76,7 @@ export const metadata: Metadata = {
 const HARYANA_FAQS = [
   {
     q: "Is probate mandatory for a Will in Haryana?",
-    a: "No. Under Section 213 read with Section 57 of the Indian Succession Act, 1925, probate is mandatory only in the historic presidency towns of Mumbai, Kolkata, and Chennai. Haryana is a non-presidency territory under the jurisdiction of the Punjab and Haryana High Court. The High Court has consistently held that court probate is strictly optional for Hindu, Sikh, Jain, and Buddhist Wills in Haryana. A registered Will serves as conclusive testamentary proof for property transfer without requiring a court probate order.",
+    a: "No. Probate is no longer mandatory anywhere in India. The Repealing and Amending Act, 2025 removed Section 213, the old rule for Mumbai, Kolkata, and Chennai. The High Court has consistently held that court probate is strictly optional for Hindu, Sikh, Jain, and Buddhist Wills in Haryana. A registered Will serves as conclusive testamentary proof for property transfer without requiring a court probate order.",
   },
   {
     q: "How does HSVP transfer a plot or builder floor based on a Will?",
@@ -133,7 +133,7 @@ export default function HaryanaLocationPage() {
         url: canonicalUrl,
         name: "Will Drafting in Haryana: Online Will Registration Guide",
         description:
-          "Draft a legally valid Will in Haryana. Complete Jamabandi portal token booking, HSVP plot estate rules, and fight-free family estate.",
+          "Draft a legally valid Will in Haryana. Complete Jamabandi portal token booking, HSVP plot succession rules, and dispute-free family estate.",
         isPartOf: {
           "@type": "WebSite",
           "@id": "https://www.willdrafting.in/#website",
@@ -180,7 +180,7 @@ export default function HaryanaLocationPage() {
         "@id": `${canonicalUrl}#legalservice`,
         name: "WillDrafting Haryana - Legal Estate Planning & Jamabandi Registration",
         description:
-          "Professional Will drafting, lawyer check, Jamabandi Haryana e-token filing, and Section 31 doorstep signing support across.",
+          "Professional Will drafting, lawyer check, Jamabandi Haryana e-token registration, and Section 31 doorstep signing support across.",
         url: canonicalUrl,
         image: imageUrl,
         telephone: "+91-8700343611",
@@ -216,14 +216,14 @@ export default function HaryanaLocationPage() {
           { "@type": "City", name: "Fatehabad" },
           { "@type": "City", name: "Charkhi Dadri" },
         ],
-        priceRange: "₹1,990 - ₹9,990",
+        priceRange: "₹2,490 - ₹9,990",
         hasOfferCatalog: {
           "@type": "OfferCatalog",
           name: "Haryana Will Drafting & Registration Services",
           itemListElement: [
             {
               "@type": "Offer",
-              price: "1990",
+              price: "2490",
               priceCurrency: "INR",
               itemOffered: {
                 "@type": "Service",
@@ -263,7 +263,7 @@ export default function HaryanaLocationPage() {
             "@type": "HowToStep",
             position: 1,
             name: "Compile Assets and Designate Beneficiaries",
-            text: "List your Haryana assets including HSVP plots, builder floors, condominium flats, farm Jamabandi land, bank deposits, and shares. Designate primary heirs and an alternate executor.",
+            text: "List your Haryana assets including HSVP plots, builder floors, condominium flats, farm Jamabandi land, bank deposits, and shares. Designate primary beneficiaries and an alternate executor.",
           },
           {
             "@type": "HowToStep",
@@ -275,7 +275,7 @@ export default function HaryanaLocationPage() {
             "@type": "HowToStep",
             position: 3,
             name: "Execute Before Two Independent Witnesses",
-            text: "Print the Will on plain A4 paper and sign each page in the presence of two independent adult witnesses who are not heirs under the paper.",
+            text: "Print the Will on plain A4 paper and sign each page in the presence of two independent adult witnesses who are not beneficiaries under the paper.",
           },
           {
             "@type": "HowToStep",
@@ -287,7 +287,7 @@ export default function HaryanaLocationPage() {
             "@type": "HowToStep",
             position: 5,
             name: "Complete Biometric Verification at Tehsil",
-            text: "Visit the Tehsil SRO office with your two witnesses and original Aadhaar cards for biometric thumbprint scanning, photograph capture, and Book III filing.",
+            text: "Visit the Tehsil SRO office with your two witnesses and original Aadhaar cards for biometric thumbprint scanning, photograph capture, and Book III registration.",
           },
         ],
       },

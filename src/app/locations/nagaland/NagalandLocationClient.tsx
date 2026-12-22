@@ -119,24 +119,24 @@ const INITIAL_CHECKLIST = [
   {
     id: "item-1",
     label: "Two Printed Copies of the Will Paper",
-    detail: "Printed clearly on standard white A4 sheets. Non-judicial stamp paper is not required under Indian and Nagaland estate law.",
+    detail: "Printed clearly on standard white A4 sheets. Non-judicial stamp paper is not required under Indian and Nagaland succession law.",
     checked: true,
   },
   {
     id: "item-2",
-    label: "Original Aadhaar Card / Voter ID of Will maker",
+    label: "Aadhaar Card / Voter ID of Will maker",
     detail: "Needed for verifying identity and recording official signatures before the Deputy Commissioner or SRO.",
     checked: true,
   },
   {
     id: "item-3",
-    label: "Two Independent Adult Signing Witnesses",
-    detail: "Must possess valid photo identity cards and must not be heirs receiving any bequest or asset under the Will.",
+    label: "Two Neutral Adult Signing Witnesses",
+    detail: "Must possess valid photo identity cards and must not be beneficiaries receiving any bequest or asset under the Will.",
     checked: true,
   },
   {
     id: "item-4",
-    label: "Doctor Sound Mind Note (MBBS / MD)",
+    label: "Doctor Mental Fitness Certificate (MBBS / MD)",
     detail: "Highly recommended for senior Will makers aged 60 and above to certify complete Will mental capacity and lucidity.",
     checked: false,
   },
@@ -148,8 +148,8 @@ const INITIAL_CHECKLIST = [
   },
   {
     id: "item-6",
-    label: "Article 371A & Tribal Local Compliance Review",
-    detail: "Check by legal counsel that family land clauses comply with local tribal norms and the 1978 land regulation.",
+    label: "Article 371A & Tribal Customary Compliance Review",
+    detail: "Check by legal counsel that ancestral land clauses comply with customary tribal norms and the 1978 land regulation.",
     checked: true,
   },
 ];
@@ -237,7 +237,7 @@ export default function NagalandLocationClient({ faqs }: Props) {
               </h1>
 
               <p className="text-base sm:text-lg text-slate-200 leading-relaxed font-normal max-w-2xl">
-                Draft a legally enforceable Will safeguarding your family assets in Nagaland. Protect urban home houses in Kohima, shop assets in Dimapur, bank deposits, and family businesses while respecting Article 371A local safeguards and the 1978 Land Regulation.
+                Draft a valid Will safeguarding your family assets in Nagaland. Protect urban houses in Kohima, shop assets in Dimapur, bank deposits, and family businesses while respecting Article 371A customary safeguards and the 1978 Land Regulation.
               </p>
 
               <div className="pt-2 flex flex-col sm:flex-row items-stretch sm:items-center gap-4">
@@ -283,7 +283,7 @@ export default function NagalandLocationClient({ faqs }: Props) {
               >
                 <Image
                   src="/images/will-drafting-in-nagaland.jpg"
-                  alt="Legal Will Drafting and Asset Estate in Nagaland"
+                  alt="Legal Will Drafting and Asset Succession in Nagaland"
                   width={1200} height={675}
                   className="absolute inset-0 w-full h-full object-contain group-hover:scale-102 transition-transform duration-500"
                   priority
@@ -293,7 +293,7 @@ export default function NagalandLocationClient({ faqs }: Props) {
               <div className="mt-3 flex items-center justify-between px-2 text-xs text-slate-300">
                 <span className="flex items-center gap-1.5 font-medium text-slate-300">
                   <Sparkles className="w-3.5 h-3.5 text-[#C65378]" />
-                  Nagaland Local &amp; Urban Estate Blueprint
+                  Nagaland Customary &amp; Urban Estate Blueprint
                 </span>
                 <button
                   onClick={() => setShowHighResModal(true)}
@@ -457,17 +457,17 @@ export default function NagalandLocationClient({ faqs }: Props) {
                 </div>
                 {/* H2 <= 70 chars: 55 chars */}
                 <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  1. Nagaland Estate: Article 371A &amp; Asset Safety
+                  1. Nagaland Succession: Article 371A &amp; Asset Safety
                 </h2>
                 <div className="mt-4 space-y-4 text-sm sm:text-base text-slate-700 leading-relaxed">
                   <p>
-                    Estate planning in Nagaland presents a unique law landscape in India. Under <strong>Article 371A of the Constitution of India</strong>, local tribal laws and practices regarding ownership, transfer of land, and civil estate are granted special autonomy against general central statutes. So, estate over family clan land, community terraced fields, and old village village sites is governed by clear Naga tribal traditions (such as Angami, Ao, Sumi, Lotha, and Konyak customs).
+                    Estate planning in Nagaland presents a unique law landscape in India. Under <strong>Article 371A of the Constitution of India</strong>, customary tribal laws and practices about ownership, transfer of land, and civil succession are granted special autonomy against general central statutes. So, succession over ancestral clan land, community terraced fields, and old village sites is governed by clear Naga tribal traditions (such as Angami, Ao, Sumi, Lotha, and Konyak customs).
                   </p>
                   <p>
-                    However, the rapid economic expansion of shop centers like <strong>Dimapur, Kohima, and Chumoukedima</strong> has created substantial modern wealth. Urban RCC residences, shop markets, transport fleets, corporate shares, insurance policies, and large bank fixed deposits represent <strong>self-acquired assets</strong>. Under the Indian Succession Act, 1925, an person possesses uninhibited Will power to bequeath these self-acquired assets to chosen heirs, including daughters, surviving spouses, and minor children.
+                    Still, the rapid economic expansion of shop centers like <strong>Dimapur, Kohima, and Chumoukedima</strong> has created large modern wealth. Urban RCC homes, shop markets, transport fleets, company shares, insurance policies, and large bank fixed deposits represent <strong>self-acquired assets</strong>. Under the Indian Succession Act, 1925, a person possesses uninhibited Will power to leave these self-acquired assets to chosen beneficiaries, including daughters, surviving spouses, and minor children.
                   </p>
                   <p>
-                    Without an lawyer-drafted Will, families often face protracted passing assets fights between old village elders and urban successors. Our specialized legal platform bridges Naga local traditions with legal precision to make sure your hard-earned wealth is securely transferred without ambiguity.
+                    Without a lawyer-drafted Will, families often face protracted passing assets fights between old village elders and urban successors. Our expert legal platform bridges Naga customary traditions with legal precision to ensure your hard-earned wealth is securely transferred without ambiguity.
                   </p>
                 </div>
                 <div className="mt-6 grid grid-cols-1 sm:grid-cols-3 gap-4 border-t border-slate-100 pt-6">
@@ -502,10 +502,10 @@ export default function NagalandLocationClient({ faqs }: Props) {
                 </div>
                 {/* H2 <= 70 chars: 58 chars */}
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  2. Legal Framework: Local Law vs Indian Succession Act
+                  2. Legal Rules: Customary Law vs Indian Succession Act
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Estate devolution in Nagaland operates under two concurrent legal mechanisms: law protections safeguarding tribal local heritage, and legal rules ruling self-acquired asset and cash assets.
+                  Estate devolution in Nagaland operates under two concurrent legal mechanisms: law safeguards safeguarding tribal customary heritage, and legal rules ruling self-acquired assets and movable assets.
                 </p>
               </div>
 
@@ -513,26 +513,26 @@ export default function NagalandLocationClient({ faqs }: Props) {
                 <div className="rounded-3xl bg-white border border-slate-200/90 p-6 shadow-xs space-y-4">
                   <div className="flex items-center gap-2 text-[#C65378] font-bold text-sm">
                     <ShieldCheck className="w-4 h-4" />
-                    <span>Article 371A &amp; Family Land</span>
+                    <span>Article 371A &amp; Ancestral Land</span>
                   </div>
                   <h3 className="font-extrabold text-base text-slate-900">
-                    Family Clan &amp; Village Landholdings
+                    Ancestral Clan &amp; Village Landholdings
                   </h3>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                    Family land held within old village boundaries is governed by tribal local law administered through Dobashi (DB) Courts and Village Councils under the Nagaland Village and Tribal Councils Act. Such lands generally follow patrilineal estate within clan lineage. A Will cannot unlawfully alienate local clan land outside tribal lineage, preventing village council intervention.
+                    Ancestral land held within old village boundaries is governed by tribal customary law run through Dobashi (DB) Courts and Village Councils under the Nagaland Village and Tribal Councils Act. Such lands mostly follow patrilineal succession within clan lineage. A Will cannot unlawfully alienate customary clan land outside tribal lineage, preventing village council intervention.
                   </p>
                 </div>
 
                 <div className="rounded-3xl bg-white border border-slate-200/90 p-6 shadow-xs space-y-4">
                   <div className="flex items-center gap-2 text-[#5F7E75] font-bold text-sm">
                     <FileCheck className="w-4 h-4" />
-                    <span>Self-Acquired &amp; Cash Wealth</span>
+                    <span>Self-Acquired &amp; Movable Wealth</span>
                   </div>
                   <h3 className="font-extrabold text-base text-slate-900">
                     Urban Real Estate &amp; Financial Portfolios
                   </h3>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                    Under Section 59 of the Indian Succession Act, 1925, any adult of sound mind has full Will freedom to bequeath self-acquired assets. Shop showrooms in Dimapur, town bungalows in Kohima, bank savings, and businesses can be bequeathed freely to daughters, wives, sons, or trusts without local restrictions.
+                    Under Section 59 of the Indian Succession Act, 1925, any adult of sound mind has full Will freedom to leave self-acquired assets. Shop showrooms in Dimapur, town bungalows in Kohima, bank savings, and businesses can be left freely to daughters, wives, sons, or trusts without customary restrictions.
                   </p>
                 </div>
               </div>
@@ -554,10 +554,10 @@ export default function NagalandLocationClient({ faqs }: Props) {
                 </div>
                 {/* H2 <= 70 chars: 54 chars */}
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  3. Will Filing in Nagaland: DC Office &amp; Book III
+                  3. Will Registration in Nagaland: DC Office &amp; Book III
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Under Section 18(e) of the Filing Act, 1908, registering a Will is a choice in Nagaland. An unwritten or plain Will signed before two witnesses is legally valid. However, formal signing before the Deputy Commissioner provides decisive legal advantages.
+                  Under Section 18(e) of the Registration Act, 1908, registering a Will is optional in Nagaland. An unwritten or unregistered Will signed before two witnesses is valid. Still, formal signing before the Deputy Commissioner provides decisive legal advantages.
                 </p>
               </div>
 
@@ -570,7 +570,7 @@ export default function NagalandLocationClient({ faqs }: Props) {
                     Book III Government Custody
                   </h3>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    Filing enters your Will into permanent Book III government records at the Deputy Commissioner registry. This permanently eliminates risks of physical tampering, theft, or deliberate destruction by disinherited parties.
+                    Filing enters your Will into permanent Book III state records at the Deputy Commissioner registry. This permanently ends risks of physical tampering, theft, or deliberate destruction by disinherited parties.
                   </p>
                 </div>
 
@@ -582,7 +582,7 @@ export default function NagalandLocationClient({ faqs }: Props) {
                     Presumption of Genuineness
                   </h3>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    Indian courts and local Dobashi benches place a strong legal presumption of sound mind on filed instruments because the registering officer personally verifies the Will maker&apos;s identity and sound mind.
+                    Indian courts and customary Dobashi benches place a strong legal presumption of sound mind on registered instruments because the registering officer personally verifies the Will maker&apos;s identity and sound mind.
                   </p>
                 </div>
 
@@ -594,7 +594,7 @@ export default function NagalandLocationClient({ faqs }: Props) {
                     Swift City Name Change
                   </h3>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    The Kohima City Council (KMC) and Dimapur City Council (DMC) recognize filed Wills for immediate asset tax name change, share paper substitution, and water connection transfer without expensive court declarations.
+                    The Kohima City Council (KMC) and Dimapur City Council (DMC) recognize registered Wills for immediate property tax name change, share certificate substitution, and water connection transfer without expensive court declarations.
                   </p>
                 </div>
               </div>
@@ -612,7 +612,7 @@ export default function NagalandLocationClient({ faqs }: Props) {
                   4. Gauhati High Court: Probate Rules for Nagaland Wills
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  One of the most frequent misconceptions among asset owners in Nagaland is whether an executor must secure court probate before signing a Will. The legal position under Gauhati High Court jurisprudence is unequivocal:
+                  One of the most frequent myths among property owners in Nagaland is whether an executor must secure court probate before signing a Will. The legal position under Gauhati High Court jurisprudence is unequivocal:
                 </p>
               </div>
 
@@ -626,17 +626,17 @@ export default function NagalandLocationClient({ faqs }: Props) {
                       Court Probate Is Not Needed in Nagaland
                     </h3>
                     <p className="text-xs sm:text-sm text-slate-700 leading-relaxed">
-                      Under Section 213 read with Section 57(a) and 57(b) of the Indian Succession Act, 1925, probate is needed only for Wills signed within or involving assets situated in the historical presidency towns of Mumbai, Kolkata, and Chennai. Because Nagaland falls outside these presidency areas, <strong>probate is strictly non-needed</strong>.
+                      Probate is no longer mandatory anywhere in India. The Repealing and Amending Act, 2025 removed Section 213, the old rule for Mumbai, Kolkata, and Chennai. <strong>Probate is strictly non-compulsory</strong>.
                     </p>
                     <p className="text-xs sm:text-sm text-slate-700 leading-relaxed">
-                      The Gauhati High Court (Kohima Bench) has consistently held that heirs and executors can set up title and effectuate asset transfers directly on the strength of a validly signed and filed Will without geting court probate.
+                      The Gauhati High Court (Kohima Bench) has consistently held that beneficiaries and executors can establish title and effectuate asset transfers straight on the strength of a validly signed and registered Will without getting court probate.
                     </p>
                   </div>
                 </div>
 
                 <div className="pt-4 border-t border-slate-100 flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-3 text-xs">
                   <span className="text-slate-500 font-medium">
-                    Saves heirs ₹50,000 to ₹2,50,000 in civil court probate stamp duty and 2+ years of court fights.
+                    Saves beneficiaries ₹50,000 to ₹2,50,000 in civil court probate stamp duty and 2+ years of court fights.
                   </span>
                   <Link
                     href="/start"
@@ -662,7 +662,7 @@ export default function NagalandLocationClient({ faqs }: Props) {
                   5. District Directory: Nagaland SRO &amp; DC Legal Registry
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  In Nagaland, the Deputy Commissioner (DC), Additional Deputy Commissioner (ADC), or Sub-Divisional Officer (Civil) functions as the District Registrar and SRO under the Filing Act, 1908. Select your district hub below to view office registry details:
+                  In Nagaland, the Deputy Commissioner (DC), Additional Deputy Commissioner (ADC), or Sub-Divisional Officer (Civil) functions as the District Registrar and SRO under the Registration Act, 1908. Select your district hub below to view office registry details:
                 </p>
               </div>
 
@@ -724,7 +724,7 @@ export default function NagalandLocationClient({ faqs }: Props) {
                     </div>
 
                     <div className="md:col-span-2 space-y-1">
-                      <span className="font-bold text-slate-700 block">Coverage Localities:</span>
+                      <span className="font-bold text-slate-700 block">Coverage Areas:</span>
                       <p className="text-slate-600 leading-relaxed">{activeHubData.areas}</p>
                     </div>
                   </div>
@@ -757,7 +757,7 @@ export default function NagalandLocationClient({ faqs }: Props) {
                   6. Regional Cities: Area-Wise Will Drafting in Nagaland
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Asset portfolios in Nagaland vary widely from high-value shop assets in Dimapur and office family estates in Kohima to educational infrastructure in Chumoukedima and cultural town holdings in Mokokchung. Our estate lawyers provide customized legal drafting, Article 371A safeguards, and Deputy Commissioner registry accompaniment across all key regional cities:
+                  Asset holdings in Nagaland vary widely from high-value shop assets in Dimapur and office family estates in Kohima to educational infrastructure in Chumoukedima and cultural town holdings in Mokokchung. Our estate lawyers provide custom legal drafting, Article 371A safeguards, and Deputy Commissioner registry support across all key regional cities:
                 </p>
               </div>
 
@@ -787,7 +787,7 @@ export default function NagalandLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Specialized <strong>Will drafting services in Dimapur</strong> for high-value shop complexes, transport enterprises, wholesale warehouses, and urban home plots. Formulates legally compliant bequests under the 1978 Land Regulation, shielding shop income streams and lease contracts from estate fights.
+                      Expert <strong>Will drafting services in Dimapur</strong> for high-value shop complexes, transport firms, wholesale warehouses, and urban housing plots. Formulates legally compliant bequests under the 1978 Land Regulation, shielding shop income streams and lease contracts from succession fights.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -796,13 +796,13 @@ export default function NagalandLocationClient({ faqs }: Props) {
                         <span>SRO Hub: DC Office Complex, Circular Road</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Deputy Commissioner registry booking, lawyer physical attendance, and Section 31 doorstep signing for senior citizens.
+                        Deputy Commissioner registry booking, lawyer physical attendance, and Section 31 doorstep signing for seniors.
                       </p>
                     </div>
                   </div>
 
                   <div className="pt-4 mt-4 border-t border-slate-100 flex items-center justify-between">
-                    <span className="text-xs font-bold text-slate-500">₹0 Stamp Duty · Nominal DC Fee</span>
+                    <span className="text-xs font-bold text-slate-500">₹0 Stamp Duty · Small DC Fee</span>
                     <Link
                       href="/start"
                       onClick={handleStartDraft}
@@ -840,7 +840,7 @@ export default function NagalandLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Customized <strong>Will drafting services in Kohima</strong> for government officials, business proprietors, and set uped families. Balances Angami local land norms with the Indian Succession Act for multi-storey town houses, KMC city assets, and bank savings to guarantee seamless name change.
+                      Custom <strong>Will drafting services in Kohima</strong> for government officials, business proprietors, and established families. Balances Angami customary land norms with the Indian Succession Act for multi-storey town houses, KMC city assets, and bank savings to guarantee smooth name change.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -893,7 +893,7 @@ export default function NagalandLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Estate planning for rapidly expanding plotted developments along National Highway 29, private institutional assets, sports academies, and farm plots in Niuland. Includes clear estate structures for educational and business ventures.
+                      Estate planning for fast expanding plotted developments along National Highway 29, private institutional assets, sports academies, and farm plots in Niuland. Includes clear succession structures for educational and business ventures.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -902,7 +902,7 @@ export default function NagalandLocationClient({ faqs }: Props) {
                         <span>SRO Hub: DC Complex, NH-29, Chumoukedima</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Filing help at newly set uped district registries with door-to-door legal help.
+                        Filing help at newly established district registries with door-to-door legal help.
                       </p>
                     </div>
                   </div>
@@ -946,7 +946,7 @@ export default function NagalandLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Authoritative Will drafting across Mokokchung town and surrounding Ao regions. Structured to address Ao local land passing assets principles, plant assets in Tuli, and self-acquired town home complexes without family conflict.
+                      Trusted Will drafting across Mokokchung town and surrounding Ao regions. Structured to address Ao customary land passing assets principles, industrial assets in Tuli, and self-acquired town housing complexes without family conflict.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -955,7 +955,7 @@ export default function NagalandLocationClient({ faqs }: Props) {
                         <span>SRO Hub: DC Office Complex, Mokokchung Town</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Full local clause drafting and Book III signing before the Mokokchung registry.
+                        Full customary clause drafting and Book III signing before the Mokokchung registry.
                       </p>
                     </div>
                   </div>
@@ -999,7 +999,7 @@ export default function NagalandLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Customized legal solutions for oil palm plantations, agro-forestry estates, fishery farms along the Doyang River, and shop asset holdings in Wokha town. Incorporates clear child care and life-interest protections for farm heirs.
+                      Custom legal solutions for oil palm plantations, agro-forestry estates, fishery farms along the Doyang River, and shop asset holdings in Wokha town. Incorporates clear guardianship and life-interest safeguards for farm heirs.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1008,13 +1008,13 @@ export default function NagalandLocationClient({ faqs }: Props) {
                         <span>SRO Hub: DC Office Complex, Tiyi Hall Road, Wokha</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Help for plantation estates and town registry filings before Wokha management.
+                        Help for plantation estates and town registry filings before Wokha administration.
                       </p>
                     </div>
                   </div>
 
                   <div className="pt-4 mt-4 border-t border-slate-100 flex items-center justify-between">
-                    <span className="text-xs font-bold text-slate-500">Agro-Plantations &amp; Town Homes</span>
+                    <span className="text-xs font-bold text-slate-500">Agro-Industrialations &amp; Town Homes</span>
                     <Link
                       href="/start"
                       onClick={handleStartDraft}
@@ -1052,7 +1052,7 @@ export default function NagalandLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Estate planning for multi-tribal communities in Eastern Nagaland (Chang, Khiamniungan, Sangtam, Yimkhiung). Drafts watertight wills for shop shop rights, timber businesses, town buildings, and transport networks.
+                      Succession planning for multi-tribal communities in Eastern Nagaland (Chang, Khiamniungan, Sangtam, Yimkhiung). Drafts watertight wills for commercial shop rights, timber businesses, town buildings, and transport networks.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1061,7 +1061,7 @@ export default function NagalandLocationClient({ faqs }: Props) {
                         <span>SRO Hub: DC Complex, Tower Clock Area, Tuensang</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Local lawyer coordination, custom clause formatting, and official signing help.
+                        Local lawyer support, custom clause formatting, and official signing help.
                       </p>
                     </div>
                   </div>
@@ -1086,7 +1086,7 @@ export default function NagalandLocationClient({ faqs }: Props) {
                     <div className="flex items-center justify-between gap-2">
                       <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-rose-50 text-[#C65378] border border-rose-100">
                         <MapPin className="w-3.5 h-3.5" />
-                        Konyak Belt &amp; Plant Border
+                        Konyak Belt &amp; Industrial Border
                       </span>
                       <span className="text-[11px] font-semibold text-slate-500 bg-slate-100 px-2.5 py-1 rounded-lg">
                         DC Mon SRO
@@ -1099,13 +1099,13 @@ export default function NagalandLocationClient({ faqs }: Props) {
 
                     <div className="flex flex-wrap gap-1.5 text-[11px] text-slate-600">
                       <span className="px-2 py-0.5 rounded-md bg-slate-100 font-medium">Mon Town</span>
-                      <span className="px-2 py-0.5 rounded-md bg-slate-100 font-medium">Tizit Plant Belt</span>
+                      <span className="px-2 py-0.5 rounded-md bg-slate-100 font-medium">Tizit Industrial Belt</span>
                       <span className="px-2 py-0.5 rounded-md bg-slate-100 font-medium">Aboi Sub-Division</span>
                       <span className="px-2 py-0.5 rounded-md bg-slate-100 font-medium">Naginimora</span>
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Legal Will drafting tailored to Konyak old governance and shop enterprises along the Assam border. Encompasses tea plantation interests, coal-mining leasing rights, shop logistics fleets, and private residences in Mon town.
+                      Legal Will drafting tailored to Konyak old governance and shop firms along the Assam border. Encompasses tea plantation interests, coal-mining leasing rights, shop logistics fleets, and private homes in Mon town.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1114,13 +1114,13 @@ export default function NagalandLocationClient({ faqs }: Props) {
                         <span>SRO Hub: DC Office Complex, Mon Headquarters</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Plant asset mapping, trade lease estate, and DC office signing accompaniment.
+                        Industrial asset mapping, trade lease succession, and DC office signing support.
                       </p>
                     </div>
                   </div>
 
                   <div className="pt-4 mt-4 border-t border-slate-100 flex items-center justify-between">
-                    <span className="text-xs font-bold text-slate-500">Plant &amp; Tea Plantations</span>
+                    <span className="text-xs font-bold text-slate-500">Industrial &amp; Tea Plantations</span>
                     <Link
                       href="/start"
                       onClick={handleStartDraft}
@@ -1158,7 +1158,7 @@ export default function NagalandLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Customized Will drafting for families in Pfutsero, Phek, and Zunheboto. Protects terraced organic horticulture farms, shop retail centers, timber operations, and bank financial assets, providing smooth estate for surviving heirs.
+                      Custom Will drafting for families in Pfutsero, Phek, and Zunheboto. Protects terraced organic horticulture farms, shop retail centers, timber operations, and bank financial assets, providing smooth succession for surviving heirs.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1167,7 +1167,7 @@ export default function NagalandLocationClient({ faqs }: Props) {
                         <span>SRO Hub: DC Office Complexes, Phek &amp; Zunheboto</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Terraced farm asset codification, local council harmonization, and Book III signing.
+                        Terraced farm asset codification, customary council harmonization, and Book III signing.
                       </p>
                     </div>
                   </div>
@@ -1200,7 +1200,7 @@ export default function NagalandLocationClient({ faqs }: Props) {
                   7. 5-Step Process: Legal Will Drafting in Nagaland
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Signing a legally binding Will in Nagaland requires strict adherence to law safeguards, legal witness signing, and district signing protocols:
+                  Signing a binding Will in Nagaland requires strict adherence to law safeguards, legal witness signing, and district signing steps:
                 </p>
               </div>
 
@@ -1215,7 +1215,7 @@ export default function NagalandLocationClient({ faqs }: Props) {
                       Step 1: Inventory &amp; Categorize Estate Assets
                     </h3>
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Prepare a complete catalog of all assets. Clearly separate tribal family clan holdings (subject to local lineage rules) from self-acquired urban real estate in Dimapur or Kohima, bank accounts, mutual funds, insurance policies, and family businesses.
+                      Prepare a complete catalog of all assets. Clearly separate tribal ancestral clan holdings (subject to customary lineage rules) from self-acquired urban real estate in Dimapur or Kohima, bank accounts, mutual funds, insurance policies, and family businesses.
                     </p>
                   </div>
                 </div>
@@ -1227,10 +1227,10 @@ export default function NagalandLocationClient({ faqs }: Props) {
                   </div>
                   <div className="space-y-1.5">
                     <h3 className="font-extrabold text-base text-slate-900">
-                      Step 2: Custom Legal Drafting &amp; Local Alignment
+                      Step 2: Custom Legal Drafting &amp; Customary Alignment
                     </h3>
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Our senior estate lawyers draft customized clauses making sure complete compliance with Article 371A and the Nagaland Land and Revenue Regulation (Amendment) Act, 1978. Clear executor designations and minor child care rules are codified.
+                      Our senior estate lawyers draft custom clauses ensuring complete compliance with Article 371A and the Nagaland Land and Revenue Regulation (Amendment) Act, 1978. Clear executor designations and minor guardianship rules are codified.
                     </p>
                   </div>
                 </div>
@@ -1242,10 +1242,10 @@ export default function NagalandLocationClient({ faqs }: Props) {
                   </div>
                   <div className="space-y-1.5">
                     <h3 className="font-extrabold text-base text-slate-900">
-                      Step 3: Signing Before Two Independent Witnesses
+                      Step 3: Signing Before Two Neutral Witnesses
                     </h3>
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Print the Will on standard A4 paper. Under Section 63 of the Indian Succession Act, you must sign or affix your thumb impression on every page in the simultaneous presence of two independent adult witnesses who hold no beneficial interest under the instrument.
+                      Print the Will on standard A4 paper. Under Section 63 of the Indian Succession Act, you must sign or affix your thumb impression on every page in front of two neutral adult witnesses who hold no beneficial interest under the instrument.
                     </p>
                   </div>
                 </div>
@@ -1260,7 +1260,7 @@ export default function NagalandLocationClient({ faqs }: Props) {
                       Step 4: Presentation at Deputy Commissioner Registry
                     </h3>
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Present the signed Will at the Office of the Deputy Commissioner or SDO (Civil) in your district center. Remit the nominal legal fee (₹200 to ₹500) and submit Will maker and witness KYC papers.
+                      Present the signed Will at the Office of the Deputy Commissioner or SDO (Civil) in your district center. Remit the small legal fee (₹200 to ₹500) and submit Will maker and witness KYC papers.
                     </p>
                   </div>
                 </div>
@@ -1275,7 +1275,7 @@ export default function NagalandLocationClient({ faqs }: Props) {
                       Step 5: Identity Check &amp; Book III Endorsement
                     </h3>
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      The registering officer verifies Will soundness and confirms signatures with both witnesses. The official seal and signing number are affixed, and the Will is safely archived in permanent Book III custody.
+                      The registering officer verifies Will soundness and confirms signatures with both witnesses. The seal and signing number are affixed, and the Will is safely archived in permanent Book III custody.
                     </p>
                   </div>
                 </div>
@@ -1294,7 +1294,7 @@ export default function NagalandLocationClient({ faqs }: Props) {
                   8. Doorstep Signing: Section 31 Home Filing
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  For elderly Will makers, bedridden people, or persons with mobility restrictions in Kohima, Dimapur, or district hill areas, visiting government offices can be challenging. Under <strong>Section 31 of the Filing Act, 1908</strong>, signing can take place directly at your residence.
+                  For older Will makers, bedridden people, or persons with mobility restrictions in Kohima, Dimapur, or district hill areas, visiting state offices can be challenging. Under <strong>Section 31 of the Registration Act, 1908</strong>, signing can take place straight at your home.
                 </p>
               </div>
 
@@ -1303,8 +1303,8 @@ export default function NagalandLocationClient({ faqs }: Props) {
                   <div className="flex items-start gap-3 p-4 rounded-2xl bg-slate-50 border border-slate-100">
                     <CheckCircle2 className="w-5 h-5 text-emerald-600 shrink-0 mt-0.5" />
                     <div>
-                      <strong className="text-slate-900 block text-xs sm:text-sm">Doctor Medical Paper</strong>
-                      <span className="text-slate-600 text-xs">A filed MBBS or MD doctor certifies that the senior citizen is of sound mind but medically advised against traveling.</span>
+                      <strong className="text-slate-900 block text-xs sm:text-sm">Doctor Medical Certificate</strong>
+                      <span className="text-slate-600 text-xs">A registered MBBS or MD doctor certifies that the senior citizen is of sound mind but medically advised against traveling.</span>
                     </div>
                   </div>
 
@@ -1312,7 +1312,7 @@ export default function NagalandLocationClient({ faqs }: Props) {
                     <CheckCircle2 className="w-5 h-5 text-emerald-600 shrink-0 mt-0.5" />
                     <div>
                       <strong className="text-slate-900 block text-xs sm:text-sm">DC Commission Requisition</strong>
-                      <span className="text-slate-600 text-xs">Our legal team files an form before the Deputy Commissioner detailing medical necessity and scheduling the visit.</span>
+                      <span className="text-slate-600 text-xs">Our legal team files an application before the Deputy Commissioner detailing medical necessity and booking the visit.</span>
                     </div>
                   </div>
 
@@ -1320,7 +1320,7 @@ export default function NagalandLocationClient({ faqs }: Props) {
                     <CheckCircle2 className="w-5 h-5 text-emerald-600 shrink-0 mt-0.5" />
                     <div>
                       <strong className="text-slate-900 block text-xs sm:text-sm">Doorstep Biometric Capture</strong>
-                      <span className="text-slate-600 text-xs">The registering officer attends the residence to examine the Will maker, record signatures, and complete official Book III witness signing.</span>
+                      <span className="text-slate-600 text-xs">The registering officer attends the home to examine the Will maker, record signatures, and complete official Book III witness signing.</span>
                     </div>
                   </div>
 
@@ -1328,7 +1328,7 @@ export default function NagalandLocationClient({ faqs }: Props) {
                     <CheckCircle2 className="w-5 h-5 text-emerald-600 shrink-0 mt-0.5" />
                     <div>
                       <strong className="text-slate-900 block text-xs sm:text-sm">100% Equal Legal Validity</strong>
-                      <span className="text-slate-600 text-xs">A Will filed at home under Section 31 enjoys identical legal force as one signed at the district office headquarters.</span>
+                      <span className="text-slate-600 text-xs">A Will registered at home under Section 31 enjoys identical legal force as one signed at the district administrative headquarters.</span>
                     </div>
                   </div>
                 </div>
@@ -1338,7 +1338,7 @@ export default function NagalandLocationClient({ faqs }: Props) {
                     href="/contact"
                     className="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-xl bg-slate-900 text-white text-xs font-bold hover:bg-slate-800 transition-colors"
                   >
-                    <span>Request Section 31 Home Visit Coordination</span>
+                    <span>Request Section 31 Home Visit Support</span>
                     <ArrowRight className="w-3.5 h-3.5" />
                   </a>
                 </div>
@@ -1354,7 +1354,7 @@ export default function NagalandLocationClient({ faqs }: Props) {
                 </div>
                 {/* H2 <= 70 chars: 52 chars */}
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  9. Essential Papers for Nagaland Will Filing
+                  9. Essential Papers for Nagaland Will Registration
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
                   Free checklist for registering your Will in Nagaland. Click each paper as you assemble your paperwork:
@@ -1414,10 +1414,10 @@ export default function NagalandLocationClient({ faqs }: Props) {
                 </div>
                 {/* H2 <= 70 chars: 58 chars */}
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  10. Asset Categories: Family vs Self-Acquired Assets
+                  10. Asset Categories: Ancestral vs Self-Acquired Assets
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Estate planning in Nagaland requires precise demarcation across four distinct asset classes to make sure complete enforceability:
+                  Estate planning in Nagaland requires precise demarcation across four distinct asset classes to ensure complete enforceability:
                 </p>
               </div>
 
@@ -1431,7 +1431,7 @@ export default function NagalandLocationClient({ faqs }: Props) {
                     Town Houses, Flats &amp; RCC Buildings
                   </h3>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                    Houses and home plots in Kohima, Dimapur, and Chumoukedima buyd through personal savings are 100% self-acquired. Wills specify city survey numbers, tax assessment IDs, and exact share partitions for surviving spouses and children.
+                    Houses and housing plots in Kohima, Dimapur, and Chumoukedima bought through personal savings are 100% self-acquired. Wills specify city survey numbers, tax assessment IDs, and exact share partitions for surviving spouses and children.
                   </p>
                 </div>
 
@@ -1444,7 +1444,7 @@ export default function NagalandLocationClient({ faqs }: Props) {
                     Bank Accounts, FDs &amp; Shop Shares
                   </h3>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                    Financial assets fall entirely under the Indian Succession Act. Your Will overrides bank nominations under Supreme Court precedent, making sure that bank deposits, mutual fund units, vehicles, and jewelry are distributed precisely according to your wishes.
+                    Financial assets fall entirely under the Indian Succession Act. Your Will overrides bank nominations under Supreme Court precedent, ensuring that bank deposits, mutual fund units, vehicles, and jewelry are distributed precisely according to your wishes.
                   </p>
                 </div>
 
@@ -1457,20 +1457,20 @@ export default function NagalandLocationClient({ faqs }: Props) {
                     Market Tenancies &amp; Business Incomes
                   </h3>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                    Shop shops, godowns, logistics agencies, and wholesale businesses across Dimapur and Kohima markets can be bequeathed along with tenancy goodwill, operating licenses, and partnership equity to guarantee continuous business operation.
+                    Commercial shops, godowns, logistics agencies, and wholesale businesses across Dimapur and Kohima markets can be left along with tenancy goodwill, operating licenses, and partnership equity to guarantee continuous business operation.
                   </p>
                 </div>
 
                 <div className="rounded-3xl bg-white border border-slate-200/90 p-5 sm:p-6 shadow-xs space-y-3">
                   <div className="flex items-center gap-2 text-amber-700 font-bold text-xs uppercase tracking-wider">
                     <Scroll className="w-4 h-4" />
-                    <span>Family Village &amp; Clan Lands</span>
+                    <span>Ancestral Village &amp; Clan Lands</span>
                   </div>
                   <h3 className="font-extrabold text-base text-slate-900">
-                    Article 371A Local Alignments
+                    Article 371A Customary Alignments
                   </h3>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                    Village lands and hereditary clan terraced fields must respect tribal local rules. Our lawyers draft express Will declarations recording family clan lineage, preventing illegal alienation and avoiding village council fights.
+                    Village lands and hereditary clan terraced fields must respect tribal customary rules. Our lawyers draft express Will declarations recording ancestral clan lineage, preventing illegal alienation and avoiding village council fights.
                   </p>
                 </div>
               </div>
@@ -1488,7 +1488,7 @@ export default function NagalandLocationClient({ faqs }: Props) {
                   11. Filing Fees &amp; Stamp Duty Schedule in Nagaland
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Unlike asset gifts or sale deeds which attract heavy ad-valorem stamp duty and signing fees, Wills are Will instruments and enjoy substantial legal exemptions across Nagaland:
+                  Unlike asset gifts or sale deeds which attract heavy ad-valorem stamp duty and signing fees, Wills are Will instruments and enjoy large legal exemptions across Nagaland:
                 </p>
               </div>
 
@@ -1506,13 +1506,13 @@ export default function NagalandLocationClient({ faqs }: Props) {
                     <tbody className="divide-y divide-slate-100 text-slate-700">
                       <tr className="bg-rose-50/30">
                         <td className="py-3.5 px-4 sm:px-6 font-bold text-slate-900">
-                          Filed Will (Recommended)
+                          Registered Will (Recommended)
                         </td>
                         <td className="py-3.5 px-4 sm:px-6 text-emerald-700 font-bold">
                           ₹0 (Exempt)
                         </td>
                         <td className="py-3.5 px-4 sm:px-6 font-semibold">
-                          ₹200 to ₹500 (Nominal)
+                          ₹200 to ₹500 (Small)
                         </td>
                         <td className="py-3.5 px-4 sm:px-6 text-emerald-700 font-medium">
                           High (Book III archive)
@@ -1530,7 +1530,7 @@ export default function NagalandLocationClient({ faqs }: Props) {
                       </tr>
                       <tr>
                         <td className="py-3.5 px-4 sm:px-6 font-medium text-slate-900">
-                          Without a Will Estate Paper
+                          Succession Certificate
                         </td>
                         <td className="py-3.5 px-4 sm:px-6 text-rose-700 font-semibold">
                           2% to 3% Court Fees
@@ -1551,11 +1551,11 @@ export default function NagalandLocationClient({ faqs }: Props) {
               <div className="space-y-2">
                 <div className="flex items-center gap-2 text-xs font-black uppercase tracking-wider text-[#C65378]">
                   <Award className="w-4 h-4 text-[#C65378]" />
-                  <span>TRANSPARENT FIXED FEES</span>
+                  <span>CLEAR FIXED FEES</span>
                 </div>
                 {/* H2 <= 70 chars: 50 chars */}
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  12. Professional Will Drafting Packages in Nagaland
+                  12. Expert Will Drafting Packages in Nagaland
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
                   Fixed pricing packages with zero hidden fees. All options include legally vetted clauses, Article 371A safeguards, and complete Will safety:
@@ -1571,8 +1571,8 @@ export default function NagalandLocationClient({ faqs }: Props) {
                     </span>
                     <h3 className="font-extrabold text-lg text-slate-900">Standard Legal Will</h3>
                     <div className="text-3xl font-black text-slate-900">
-                      ₹1,990
-                      <span className="text-xs font-medium text-slate-500 block mt-1">One-time transparent fee</span>
+                      ₹2,490
+                      <span className="text-xs font-medium text-slate-500 block mt-1">One-time clear fee</span>
                     </div>
                     <ul className="space-y-2.5 text-xs text-slate-600 pt-3 border-t border-slate-100">
                       <li className="flex items-center gap-2">
@@ -1607,7 +1607,7 @@ export default function NagalandLocationClient({ faqs }: Props) {
                     <span className="text-[11px] font-bold uppercase tracking-wider text-[#C65378] bg-rose-50 px-3 py-1 rounded-full">
                       Full
                     </span>
-                    <h3 className="font-extrabold text-lg text-slate-900">Local Review &amp; Talk</h3>
+                    <h3 className="font-extrabold text-lg text-slate-900">Customary Review &amp; Talk</h3>
                     <div className="text-3xl font-black text-[#C65378]">
                       ₹4,990
                       <span className="text-xs font-medium text-slate-500 block mt-1">Full lawyer advisory</span>
@@ -1635,7 +1635,7 @@ export default function NagalandLocationClient({ faqs }: Props) {
                     href="/contact"
                     className="mt-6 w-full py-3 rounded-xl bg-[#C65378] text-white text-xs font-bold text-center hover:bg-[#a13c5d] transition-colors cursor-pointer"
                   >
-                    Book Lawyer Talk
+                    Book Lawyer Consult
                   </a>
                 </div>
 
@@ -1657,11 +1657,11 @@ export default function NagalandLocationClient({ faqs }: Props) {
                       </li>
                       <li className="flex items-center gap-2">
                         <Check className="w-4 h-4 text-emerald-600 shrink-0" />
-                        <span>Physical lawyer accompaniment at DC Registry</span>
+                        <span>Physical lawyer support at DC Registry</span>
                       </li>
                       <li className="flex items-center gap-2">
                         <Check className="w-4 h-4 text-emerald-600 shrink-0" />
-                        <span>Section 31 doorstep visit coordination for seniors</span>
+                        <span>Section 31 doorstep visit support for seniors</span>
                       </li>
                       <li className="flex items-center gap-2">
                         <Check className="w-4 h-4 text-emerald-600 shrink-0" />
@@ -1691,7 +1691,7 @@ export default function NagalandLocationClient({ faqs }: Props) {
                   Frequently Asked Questions: Nagaland Will Drafting
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Clear answers to key legal questions about making a Will in Nagaland, Article 371A safeguards, and asset estate:
+                  Clear answers to key legal questions about making a Will in Nagaland, Article 371A safeguards, and asset succession:
                 </p>
               </div>
 
@@ -1732,10 +1732,10 @@ export default function NagalandLocationClient({ faqs }: Props) {
                 </div>
                 {/* H2 <= 70 chars: 57 chars */}
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  Legal References: Nagaland Estate &amp; Asset Laws
+                  Legal References: Nagaland Succession &amp; Property Laws
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Key law and legal statutes ruling estate planning, local protections, and signing in Nagaland:
+                  Key law and legal statutes ruling estate planning, customary safeguards, and signing in Nagaland:
                 </p>
               </div>
 
@@ -1745,7 +1745,7 @@ export default function NagalandLocationClient({ faqs }: Props) {
                     Article 371A, Constitution of India
                   </div>
                   <p className="text-slate-600 leading-relaxed text-xs">
-                    Provides special law immunity for Naga local law, step, and ownership and transfer of land against central parliamentary legislation.
+                    Provides special law immunity for Naga customary law, process, and ownership and transfer of land against central parliamentary legislation.
                   </p>
                 </div>
 
@@ -1754,16 +1754,16 @@ export default function NagalandLocationClient({ faqs }: Props) {
                     Indian Succession Act, 1925 (Sections 59 &amp; 63)
                   </div>
                   <p className="text-slate-600 leading-relaxed text-xs">
-                    Codifies sound mind to dispose of self-acquired asset, defining the rules of sound mind, writing, and witness signing by two witnesses.
+                    Codifies sound mind to dispose of self-acquired assets, defining the rules of sound mind, writing, and witness signing by two witnesses.
                   </p>
                 </div>
 
                 <div className="p-4 rounded-2xl bg-white border border-slate-200/90 shadow-xs space-y-1.5">
                   <div className="font-extrabold text-slate-900">
-                    Filing Act, 1908 (Sections 18(e) &amp; 31)
+                    Registration Act, 1908 (Sections 18(e) &amp; 31)
                   </div>
                   <p className="text-slate-600 leading-relaxed text-xs">
-                    Governs the a choice signing of Wills in permanent Book III custody and authorizes doorstep commission visits for infirm or elderly Will makers.
+                    Governs the optional signing of Wills in permanent Book III custody and authorizes doorstep commission visits for infirm or older Will makers.
                   </p>
                 </div>
 
@@ -1778,10 +1778,10 @@ export default function NagalandLocationClient({ faqs }: Props) {
 
                 <div className="p-4 rounded-2xl bg-white border border-slate-200/90 shadow-xs space-y-1.5">
                   <div className="font-extrabold text-slate-900">
-                    Rules for Care of Justice &amp; Police in Nagaland
+                    Rules for Administration of Justice &amp; Police in Nagaland
                   </div>
                   <p className="text-slate-600 leading-relaxed text-xs">
-                    Empowers Deputy Commissioners, ADCs, and Dobashi (DB) Courts to administer justice according to local steps while respecting written legal instruments.
+                    Empowers Deputy Commissioners, ADCs, and Dobashi (DB) Courts to administer justice according to customary processes while respecting written legal instruments.
                   </p>
                 </div>
 
@@ -1790,7 +1790,7 @@ export default function NagalandLocationClient({ faqs }: Props) {
                     Nagaland Village and Tribal Councils Act, 1978
                   </div>
                   <p className="text-slate-600 leading-relaxed text-xs">
-                    Recognizes the office of Village Councils in local matters, boundary delineations, and old fights over village community lands.
+                    Recognizes the office of Village Councils in customary matters, boundary delineations, and old fights over village community lands.
                   </p>
                 </div>
               </div>
@@ -1802,7 +1802,7 @@ export default function NagalandLocationClient({ faqs }: Props) {
                 Protect Your Nagaland Assets &amp; Family Legacy
               </h3>
               <p className="text-slate-300 text-xs sm:text-base max-w-2xl mx-auto leading-relaxed">
-                Whether you own shop complexes in Dimapur, town bungalows in Kohima, or financial investments across Nagaland, make sure your life&apos;s work passes smoothly to the people you love.
+                Whether you own shop complexes in Dimapur, town bungalows in Kohima, or financial investments across Nagaland, ensure your life&apos;s work passes smoothly to the people you love.
               </p>
               <div className="pt-2 flex flex-col sm:flex-row items-center justify-center gap-4">
                 <a
@@ -1816,7 +1816,7 @@ export default function NagalandLocationClient({ faqs }: Props) {
                   href="/contact"
                   className="w-full sm:w-auto px-6 py-3.5 rounded-full bg-white/10 text-white font-bold text-sm sm:text-base hover:bg-white/20 transition-all border border-white/20 text-center"
                 >
-                  Book Lawyer Talk
+                  Book Lawyer Consult
                 </a>
               </div>
             </section>
@@ -1860,14 +1860,14 @@ export default function NagalandLocationClient({ faqs }: Props) {
             <div className="relative aspect-[16/9] w-full">
               <Image
                 src="/images/will-drafting-in-nagaland.jpg"
-                alt="Legal Will Drafting and Asset Estate in Nagaland"
+                alt="Legal Will Drafting and Asset Succession in Nagaland"
                 width={1200} height={675}
                 className="absolute inset-0 w-full h-full object-contain"
               />
             </div>
             <div className="p-4 flex items-center justify-between text-xs text-slate-300">
               <span className="font-bold text-white">
-                Will Drafting in Nagaland: Local Estate &amp; Asset Safety
+                Will Drafting in Nagaland: Customary Succession &amp; Asset Safety
               </span>
               <button
                 onClick={() => setShowHighResModal(false)}

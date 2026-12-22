@@ -78,11 +78,11 @@ export const metadata: Metadata = {
 const GUJARAT_FAQS = [
   {
     q: "Is Will registration mandatory in Gujarat?",
-    a: "No. Under Section 18(e) of the Registration Act, 1908, filing a Will is optional in Gujarat. A Will on plain paper signed before two witnesses is valid. Still, filing it at the local SRO via the Garvi Gujarat portal saves it in Book III custody. This gives strong proof and stops family fights during town or AnyRoR land updates.",
+    a: "No. Under Section 18(e) of the Registration Act, 1908, registering a Will is optional in Gujarat. A Will on plain paper signed before two witnesses is valid. Still, filing it at the local SRO via the Garvi Gujarat portal saves it in Book III custody. This gives strong proof and stops family fights during town or AnyRoR land updates.",
   },
   {
     q: "Is court probate required for a Will in Gujarat under High Court rules?",
-    a: "No. Under Section 213 and Section 57 of the Indian Succession Act, 1925, probate is needed only in Mumbai, Kolkata, and Chennai. Gujarat is outside those zones. The Gujarat High Court ruled in Minaxiben Shashikant Patel v. Dave Sundarlal Chunilal (AIR 2002 Guj 122) that court probate is not needed to claim rights under a Will in Gujarat.",
+    a: "No. Probate is no longer mandatory anywhere in India. The Repealing and Amending Act, 2025 removed Section 213, the old rule for Mumbai, Kolkata, and Chennai. Gujarat is outside those zones. The Gujarat High Court ruled in Minaxiben Shashikant Patel v. Dave Sundarlal Chunilal (AIR 2002 Guj 122) that court probate is not needed to claim rights under a Will in Gujarat.",
   },
   {
     q: "How does a Will handle HUF business succession and trading firms in Gujarat?",
@@ -143,7 +143,7 @@ export default function GujaratLocationPage() {
         url: canonicalUrl,
         name: "Will Drafting in Gujarat: Legal Online Will Making Help",
         description:
-          "Draft a legally compliant Will in Gujarat. Expert lawyer help, Garvi Gujarat signing advice, and family business estate.",
+          "Draft a legally compliant Will in Gujarat. Expert lawyer help, Garvi Gujarat registration advice, and family business succession.",
         isPartOf: {
           "@type": "WebSite",
           "@id": "https://www.willdrafting.in/#website",
@@ -190,7 +190,7 @@ export default function GujaratLocationPage() {
         "@id": `${canonicalUrl}#legalservice`,
         name: "WillDrafting Gujarat - Business Succession & SRO Registration",
         description:
-          "Professional Will drafting, lawyer check, Garvi Gujarat SRO signing, and business estate planning across Ahmedabad, Surat.",
+          "Professional Will drafting, lawyer check, Garvi Gujarat SRO registration, and business succession planning across Ahmedabad, Surat.",
         url: canonicalUrl,
         image: imageUrl,
         email: "hello@willdrafting.in",
@@ -218,14 +218,14 @@ export default function GujaratLocationPage() {
           { "@type": "City", name: "Mehsana" },
           { "@type": "City", name: "Morbi" },
         ],
-        priceRange: "₹1,990 - ₹9,990",
+        priceRange: "₹2,490 - ₹9,990",
         hasOfferCatalog: {
           "@type": "OfferCatalog",
           name: "Gujarat Will Drafting & Business Succession Services",
           itemListElement: [
             {
               "@type": "Offer",
-              price: "1990",
+              price: "2490",
               priceCurrency: "INR",
               itemOffered: {
                 "@type": "Service",
@@ -265,31 +265,31 @@ export default function GujaratLocationPage() {
             "@type": "HowToStep",
             position: 1,
             name: "Compile Asset Inventory and Business Holdings",
-            text: "List home flats, shop assets, HUF shares, GIDC leasehold units, AnyRoR farm survey numbers, and financial assets.",
+            text: "List flats, commercial properties, HUF shares, GIDC leasehold units, AnyRoR farm survey numbers, and financial assets.",
           },
           {
             "@type": "HowToStep",
             position: 2,
             name: "Draft Customized Legal Clauses",
-            text: "Draft your Will using legally vetted clauses for business estate, non-lapse splits, survivorship, and executor office.",
+            text: "Draft your Will using legally vetted clauses for business succession, non-lapse splits, survivorship, and executor powers.",
           },
           {
             "@type": "HowToStep",
             position: 3,
             name: "Execute Before Two Independent Witnesses",
-            text: "Print the paper on standard A4 paper and sign each page in the physical presence of two independent non-heir witnesses.",
+            text: "Print the paper on standard A4 paper and sign each page in the physical presence of two independent non-beneficiary witnesses.",
           },
           {
             "@type": "HowToStep",
             position: 4,
             name: "Book Slot on Garvi Gujarat Portal",
-            text: "Schedule your signing appointment on the Garvi Gujarat portal (garvi.gujarat.gov.in) and pay the ₹100 signing fee via Cyber Treasury.",
+            text: "Schedule your registration appointment on the Garvi Gujarat portal (garvi.gujarat.gov.in) and pay the ₹100 registration fee via Cyber Treasury.",
           },
           {
             "@type": "HowToStep",
             position: 5,
             name: "Complete Biometrics at Gujarat SRO",
-            text: "Visit the local SRO office with both witnesses for identity check, photo capture, and biometric thumbprinting to complete Book III signing.",
+            text: "Visit the local SRO office with both witnesses for identity check, photo capture, and biometric thumbprinting to complete Book III registration.",
           },
         ],
       },

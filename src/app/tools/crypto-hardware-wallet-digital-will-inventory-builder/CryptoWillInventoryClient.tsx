@@ -335,7 +335,7 @@ export default function CryptoWillInventoryClient() {
               className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-full bg-white text-[#172228] hover:bg-slate-100 font-extrabold text-sm sm:text-base transition-transform hover:-translate-y-0.5 shadow-md"
             >
               <Sparkles className="w-4 h-4 text-[#C65378]" />
-              <span>Draft Fight-Proof Will</span>
+              <span>Draft Dispute-Proof Will</span>
             </button>
           </div>
         </div>
@@ -875,7 +875,7 @@ export default function CryptoWillInventoryClient() {
                       {
                         id: "intestate",
                         title: "Intestate Inheritance (No Will)",
-                        desc: "100% Tax-Free under Clause (III), but requires court legal heir papers",
+                        desc: "100% Tax-Free under Clause (III), but requires a court succession certificate",
                       },
                       {
                         id: "gift_non_relative",
@@ -1121,8 +1121,7 @@ export default function CryptoWillInventoryClient() {
                       <span>Probate Court Filings</span>
                     </div>
                     <p className="text-slate-600 text-[11px] leading-snug">
-                      In Mumbai, Kolkata, Chennai, and Delhi, probate proceedings are open judicial
-                      records under Section 213. Citations are published in newspapers, and court
+                      In Mumbai, Kolkata, Chennai, and Delhi, probate proceedings are open judicial records. Citations are published in newspapers, and court
                       clerks inspect the original Will.
                     </p>
                   </div>
@@ -1906,7 +1905,7 @@ My Digital Asset Executor shall have full fiduciary authority to:
               </div>
               <p className="text-xs text-slate-600 leading-relaxed">
                 Expert in cryptocurrency estate planning, cold storage hardware wallet succession,
-                Section 115BBH VDA tax structuring, and fight-proof Wills.
+                Section 115BBH VDA tax structuring, and dispute-proof Wills.
               </p>
               <div className="pt-2 border-t border-slate-100 flex items-center justify-between text-[11px] font-bold text-slate-700">
                 <span>AMA Legal Solutions</span>

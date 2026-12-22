@@ -124,7 +124,7 @@ export default function IpRoyaltiesClient() {
   } else if (ipCategory === "music_streaming") {
     statutoryPeriod = "60 years post-mortem for songs and 60 years for audio tracks.";
     governingLaw = "Copyright Act, 1957 Sections 22, 26, and 27.";
-    requiredForm = "IPRS or PPL Transfer Form + Copy of Will and Death Paper.";
+    requiredForm = "IPRS or PPL Transfer Form + Copy of Will and Death Certificate.";
     recommendedStrategy = "List both label deals and music society royalties in your Will.";
   } else if (ipCategory === "trademark_brand") {
     statutoryPeriod = "10 years per term, renewable forever.";
@@ -308,7 +308,7 @@ Executor to the Estate of Late [Author Name]       Legatee & Legal Successor`;
               className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-full bg-white text-[#172228] hover:bg-slate-100 font-extrabold text-sm sm:text-base transition-transform hover:-translate-y-0.5 shadow-md"
             >
               <Sparkles className="w-4 h-4 text-[#C65378]" />
-              <span>Draft Fight-Proof Will</span>
+              <span>Draft Dispute-Proof Will</span>
             </button>
           </div>
         </div>
@@ -857,7 +857,7 @@ Executor to the Estate of Late [Author Name]       Legatee & Legal Successor`}
                     </div>
                     <p className="text-xs text-slate-600">
                       When a brand owner dies, the heir must write to the Registrar under Section 45. File Form TM-M with
-                      the Will, Death Paper, and proof of claim.
+                      the Will, Death Certificate, and proof of claim.
                     </p>
                     <div className="text-[11px] font-bold text-[#C65378]">
                       Tip: Pass the brand mark with business goodwill.
@@ -977,7 +977,7 @@ Executor to the Estate of Late [Author Name]       Legatee & Legal Successor`}
                     papers.
                   </li>
                   <li>
-                    <strong>Get Death Papers:</strong> Obtain five to ten certified copies of the Death Certificate.
+                    <strong>Get Death Certificates:</strong> Obtain five to ten certified copies of the Death Certificate.
                   </li>
                   <li>
                     <strong>Send the Payout Notice:</strong> Your executor signs the notice and adds the Will, KYC, and
@@ -1217,7 +1217,7 @@ Executor to the Estate of Late [Author Name]       Legatee & Legal Successor`}
                       href="/templates/attesting-witness-affidavit-probate-format"
                       className="px-3 py-1.5 rounded-lg bg-slate-100 text-slate-800 hover:bg-rose-50 hover:text-rose-800 font-bold"
                     >
-                      Attesting Witness Sworn Note
+                      Attesting Witness Affidavit
                     </Link>
                     <Link
                       href="/templates"
@@ -1294,7 +1294,7 @@ Executor to the Estate of Late [Author Name]       Legatee & Legal Successor`}
                   <span>SECURE YOUR CREATIVE ROYALTIES</span>
                 </div>
                 <h3 className="text-lg sm:text-xl font-extrabold text-white leading-snug">
-                  Draft a Fight-Proof Will for Your IP
+                  Draft a Dispute-Proof Will for Your IP
                 </h3>
                 <p className="text-xs text-white/80 leading-relaxed">
                   Protect your books, songs, brand marks, and patents. Keep payouts flowing to your spouse and heirs

@@ -11,7 +11,7 @@ export const metadata: Metadata = {
     absolute: "Will Drafting in Maharashtra: Probate & Registration Guide",
   },
   description:
-    "Draft and register your Will in Maharashtra. Clear guidance on Section 213 Bombay HC probate rules, IGR Maharashtra e-Stepin, and housing.",
+    "Draft and register your Will in Maharashtra. Clear help with the new probate rules, IGR e-Stepin booking, and housing society flats.",
   keywords: [
     "will drafting in maharashtra",
     "will registration igr maharashtra",
@@ -30,7 +30,7 @@ export const metadata: Metadata = {
     "7 12 land will bequest maharashtra",
     "doctor fitness certificate will maharashtra",
     "ama legal solutions maharashtra will drafting",
-    "probate mandatory mumbai presidency",
+    "is probate mandatory in mumbai",
     "probate optional pune nagpur",
   ],
   alternates: {
@@ -43,7 +43,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Will Drafting in Maharashtra: Probate & Registration Guide",
     description:
-      "Draft and register your Will in Maharashtra. Clear guidance on Section 213 Bombay HC probate rules, IGR Maharashtra e-Stepin, and housing.",
+      "Draft and register your Will in Maharashtra. Clear help with the new probate rules, IGR e-Stepin booking, and housing society flats.",
     url: "https://www.willdrafting.in/locations/maharashtra",
     siteName: "WillDrafting.in",
     locale: "en_IN",
@@ -61,7 +61,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Will Drafting in Maharashtra: Probate & Registration Guide",
     description:
-      "Draft and register your Will in Maharashtra. Clear guidance on Section 213 Bombay HC probate rules, IGR Maharashtra e-Stepin, and housing.",
+      "Draft and register your Will in Maharashtra. Clear help with the new probate rules, IGR e-Stepin booking, and housing society flats.",
     images: ["https://www.willdrafting.in/images/will-drafting-in-maharashtra.jpg"],
   },
   robots: {
@@ -76,7 +76,7 @@ export const metadata: Metadata = {
 const MAHARASHTRA_FAQS = [
   {
     q: "Is probate compulsory for a Will in Maharashtra?",
-    a: "Under Section 213 read with Section 57 of the Indian Succession Act, 1925, probate is mandatory only within the historic presidency town limits of Mumbai (Ordinary Original Civil Jurisdiction of the Bombay High Court). For properties and testators in all other parts of Maharashtra including Pune, Nagpur, Nashik, Thane, and Chhatrapati Sambhajinagar, probate is legally optional. A registered Will is self-authenticating for municipal and revenue mutation.",
+    a: "No, not since December 2025. The Repealing and Amending Act, 2025 removed Section 213 of the Indian Succession Act, which had made probate compulsory for most Wills in Mumbai. In Pune, Nagpur, Nashik, Thane, and the rest of the state, probate was already optional. You may still apply for probate by choice, for example if heirs dispute the Will or a bank or buyer asks for a court order. If the person died before 20 December 2025, ask a lawyer first, as the old rule may still matter.",
   },
   {
     q: "Does a nominee become the owner of a Maharashtra cooperative society flat?",
@@ -84,27 +84,27 @@ const MAHARASHTRA_FAQS = [
   },
   {
     q: "What is the official stamp duty and registration fee for a Will in Maharashtra?",
-    a: "Wills are 100% exempt from stamp duty across Maharashtra under Article 64 of Schedule I of the Maharashtra Stamp Act. You can execute your Will on plain white A4 paper. At Sub-Registrar Offices (SROs), the registration fee under Book III is a nominal flat ₹100, plus government scanning charges of ₹100 to ₹300. There are no ad-valorem or percentage property duties.",
+    a: "Wills are 100% exempt from stamp duty across Maharashtra under Article 64 of Schedule I of the Maharashtra Stamp Act. You can execute your Will on plain white A4 paper. At Sub-Registrar Offices (SROs), the registration fee under Book III is a small flat ₹100, plus government scanning charges of ₹100 to ₹300. There are no ad-valorem or percentage property duties.",
   },
   {
     q: "How do I book an online appointment for Will registration in Maharashtra?",
-    a: "Will registration appointments are scheduled through the Inspector General of Registration (IGR) Maharashtra portal at igrmaharashtra.gov.in using the e-Stepin module under the SARITA framework. Citizens select their administrative district and local SRO, enter testator and witness credentials, pay the nominal fee online, and download the designated time slot token.",
+    a: "Will registration appointments are scheduled through the Inspector General of Registration (IGR) Maharashtra portal at igrmaharashtra.gov.in using the e-Stepin module under the SARITA rules. Citizens select their administrative district and local SRO, enter testator and witness credentials, pay the small fee online, and download the named time slot token.",
   },
   {
-    q: "Can senior citizens in Maharashtra register a Will from home or hospital?",
-    a: "Yes. Under Section 31 of the Registration Act, 1908, elderly, bedridden, or medically unwell testators can request a home or hospital visit by a Sub-Registrar commissioner. A certificate from a registered MBBS doctor stating medical inability to travel is submitted along with the appointment application, and the official records biometrics on-site.",
+    q: "Can seniors in Maharashtra register a Will from home or hospital?",
+    a: "Yes. Under Section 31 of the Registration Act, 1908, older, bedridden, or medically unwell testators can request a home or hospital visit by a Sub-Registrar commissioner. A certificate from a registered MBBS doctor stating medical inability to travel is submitted along with the appointment application, and the official records biometrics on-site.",
   },
   {
-    q: "How can agricultural land (7/12 extract) be bequeathed in Maharashtra?",
-    a: "Agricultural land recorded in the 7/12 extract (Satbara Utara) and 8A extract can be bequeathed via a Will. However, under Section 63 of the Maharashtra Tenancy and Agricultural Lands Act, a non-agriculturist cannot inherit agricultural land through a Will if it circumvents statutory ceilings or restrictions. Precision drafting ensures agricultural bequests conform to state revenue laws.",
+    q: "How can agricultural land (7/12 extract) be left in Maharashtra?",
+    a: "Agricultural land recorded in the 7/12 extract (Satbara Utara) and 8A extract can be left via a Will. Still, under Section 63 of the Maharashtra Tenancy and Agricultural Lands Act, a non-agriculturist cannot inherit agricultural land through a Will if it circumvents statutory ceilings or restrictions. Precision drafting ensures agricultural bequests conform to state revenue laws.",
   },
   {
-    q: "Why is a doctor medical fitness certificate essential for senior citizens?",
-    a: "While not statutory for the Will to be legally executed, a fitness certificate issued on the same day by a registered MBBS doctor certifies sound mind, memory, and testamentary capacity. This eliminates future legal challenges from aggrieved relatives alleging dementia, senility, coercion, or undue influence during probate or civil litigation.",
+    q: "Why is a doctor medical fitness certificate key for seniors?",
+    a: "While not statutory for the Will to be legally executed, a fitness certificate issued on the same day by a registered MBBS doctor certifies sound mind, memory, and testamentary capacity. This ends future legal challenges from aggrieved relatives alleging dementia, senility, coercion, or undue influence during probate or civil litigation.",
   },
   {
     q: "Can NRIs owning properties in Maharashtra execute an Indian Will?",
-    a: "Yes. Non-Resident Indians (NRIs) owning apartments, ancestral property, or demat portfolios across Maharashtra can draft an India-specific Will online. NRIs can execute the document before two witnesses abroad and get it notarized or apostilled through the Indian consulate, or register it before an SRO during a visit to Maharashtra.",
+    a: "Yes. Non-Resident Indians (NRIs) owning flats, ancestral property, or demat holdings across Maharashtra can draft an India-specific Will online. NRIs can execute the document before two witnesses abroad and get it notarized or apostilled through the Indian consulate, or register it before an SRO during a visit to Maharashtra.",
   },
 ];
 
@@ -133,7 +133,7 @@ export default function MaharashtraLocationPage() {
         url: canonicalUrl,
         name: "Will Drafting in Maharashtra: Probate & Registration Guide",
         description:
-          "Draft and register your Will in Maharashtra. Clear guidance on Section 213 Bombay HC probate rules, IGR Maharashtra e-Stepin, and housing.",
+          "Draft and register your Will in Maharashtra. Clear help with the new probate rules, IGR e-Stepin booking, and housing society flats.",
         isPartOf: {
           "@type": "WebSite",
           "@id": "https://www.willdrafting.in/#website",
@@ -180,7 +180,7 @@ export default function MaharashtraLocationPage() {
         "@id": `${canonicalUrl}#legalservice`,
         name: "WillDrafting Maharashtra - Legal Estate Planning & SRO Registration",
         description:
-          "Professional Will drafting, lawyer check, IGR Maharashtra e-Stepin filing, and Section 31 doorstep signing support across.",
+          "Expert Will drafting, lawyer check, IGR Maharashtra e-Stepin filing, and Section 31 doorstep signing support across.",
         url: canonicalUrl,
         image: imageUrl,
         telephone: "+91-8700343611",
@@ -223,14 +223,14 @@ export default function MaharashtraLocationPage() {
           { "@type": "City", name: "Jalna" },
           { "@type": "City", name: "Satara" },
         ],
-        priceRange: "₹1,990 - ₹9,990",
+        priceRange: "₹2,490 - ₹9,990",
         hasOfferCatalog: {
           "@type": "OfferCatalog",
           name: "Maharashtra Will Drafting & Registration Services",
           itemListElement: [
             {
               "@type": "Offer",
-              price: "1990",
+              price: "2490",
               priceCurrency: "INR",
               itemOffered: {
                 "@type": "Service",
@@ -263,14 +263,14 @@ export default function MaharashtraLocationPage() {
         "@id": `${canonicalUrl}#howto`,
         name: "How to Draft and Register a Will in Maharashtra",
         description:
-          "Five clear steps to create a legally binding Will and register it before the SRO in Maharashtra.",
+          "Five clear steps to create a binding Will and register it before the SRO in Maharashtra.",
         totalTime: "P3D",
         step: [
           {
             "@type": "HowToStep",
             position: 1,
             name: "Compile Assets and Designate Beneficiaries",
-            text: "List your Maharashtra assets including CHS apartments, CIDCO/MHADA units, farm 7/12 plots, bank FDs, mutual funds, and demat portfolios. Nominate primary heirs and an alternate executor.",
+            text: "List your Maharashtra assets including CHS flats, CIDCO/MHADA units, farm 7/12 plots, bank FDs, mutual funds, and demat holdings. Nominate primary beneficiaries and an alternate executor.",
           },
           {
             "@type": "HowToStep",
@@ -282,19 +282,19 @@ export default function MaharashtraLocationPage() {
             "@type": "HowToStep",
             position: 3,
             name: "Execute Before Two Independent Witnesses",
-            text: "Print the Will on plain A4 paper and sign each page in the presence of two independent adult witnesses who are not heirs under the Will.",
+            text: "Print the Will on plain A4 paper and sign each page in the presence of two neutral adult witnesses who are not beneficiaries under the Will.",
           },
           {
             "@type": "HowToStep",
             position: 4,
             name: "Book SRO Slot on IGR Maharashtra e-Stepin Portal",
-            text: "Book an appointment on the IGR Maharashtra e-Stepin portal (igrmaharashtra.gov.in) for your local SRO office and pay the nominal ₹100 filing fee.",
+            text: "Book a slot on the IGR Maharashtra e-Stepin portal (igrmaharashtra.gov.in) for your local SRO office and pay the small ₹100 filing fee.",
           },
           {
             "@type": "HowToStep",
             position: 5,
             name: "Complete Biometric Verification at SRO",
-            text: "Visit the SRO office with your two witnesses and original Aadhaar cards for biometric thumbprint scanning, live webcam photo capture, and official Book III filing.",
+            text: "Visit the SRO office with your two witnesses and Aadhaar cards for biometric thumbprint scanning, live webcam photo capture, and official Book III filing.",
           },
         ],
       },

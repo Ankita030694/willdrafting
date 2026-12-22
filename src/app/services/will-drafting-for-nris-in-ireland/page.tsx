@@ -359,7 +359,7 @@ const COMPARISON_ROWS = [
   {
     feature: "Cross-Border Court Probate",
     irelandLaw: "High Court of Ireland probate required for Irish assets",
-    indianLaw: "Probate mandatory only in Mumbai, Kolkata, Chennai (Section 57/213)",
+    indianLaw: "Probate is optional across India since December 2025",
     ringFenced: "Parallel administration in Ireland and India without mutual court delays",
   },
 ];

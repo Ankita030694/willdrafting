@@ -137,31 +137,31 @@ const INITIAL_CHECKLIST = [
   {
     id: "item-3",
     label: "Two Independent Adult Witnesses with Photo IDs",
-    detail: "Must carry original government photo IDs and must not be heirs receiving any asset under the Will.",
+    detail: "Must carry original government photo IDs and must not be beneficiaries receiving any asset under the Will.",
     checked: true,
   },
   {
     id: "item-4",
-    label: "Doctor Sound Mind Note (MBBS / MD)",
+    label: "Doctor Mental Fitness Certificate (MBBS / MD)",
     detail: "Strongly recommended for senior citizens aged 60+. Certifies Will mental capacity, soundness, and lucidity.",
     checked: false,
   },
   {
     id: "item-5",
-    label: "Land Deal Paper (LSC) / Pass Copies",
-    detail: "Certified copies of Land Deal Papers (LSC) or Periodic Pattas issued by Land Revenue & Deal.",
+    label: "Land Settlement Certificate (LSC) / Pass Copies",
+    detail: "Certified copies of Land Settlement Certificates (LSC) or Periodic Pattas issued by Land Revenue & Settlement.",
     checked: false,
   },
   {
     id: "item-6",
-    label: "SRO Filing Fee Receipt / Challan",
-    detail: "Official challan receipt for the nominal legal filing fee paid at the District Treasury counter.",
+    label: "SRO Registration Fee Receipt / Challan",
+    detail: "Official challan receipt for the nominal legal registration fee paid at the District Treasury counter.",
     checked: false,
   },
   {
     id: "item-7",
     label: "Autonomous District Council (ADC) Revenue Passes",
-    detail: "For assets in Lawngtlai or Siaha, land deal passes issued by LADC, MADC, or CADC revenue branches.",
+    detail: "For properties in Lawngtlai or Siaha, land settlement passes issued by LADC, MADC, or CADC revenue branches.",
     checked: false,
   },
 ];
@@ -254,11 +254,11 @@ export default function MizoramLocationClient({ faqs }: Props) {
 
               {/* Strictly 1 H1 Tag: Exactly 60 characters */}
               <h1 className="text-3xl sm:text-4xl md:text-5xl font-extrabold tracking-tight leading-tight text-white drop-shadow-xs">
-                Will Drafting Services in Mizoram: Asset Estate Guide
+                Will Drafting Services in Mizoram: Property Succession Guide
               </h1>
 
               <p className="text-base sm:text-lg text-slate-200 leading-relaxed font-normal max-w-2xl">
-                Draft a legally watertight Will in Mizoram. Clear legal guidance on Mizo customary estate, The Mizo Marriage, Divorce and Estate of Asset Act 2014, Land Deal Papers (LSC), and Gauhati High Court rules.
+                Draft a legally watertight Will in Mizoram. Clear legal guidance on Mizo customary inheritance, The Mizo Marriage, Divorce and Inheritance of Property Act 2014, Land Settlement Certificates (LSC), and Gauhati High Court rules.
               </p>
 
               <div className="pt-2 flex flex-col sm:flex-row items-stretch sm:items-center gap-4">
@@ -314,7 +314,7 @@ export default function MizoramLocationClient({ faqs }: Props) {
               <div className="mt-3 flex items-center justify-between px-2 text-xs text-slate-300">
                 <span className="flex items-center gap-1.5 font-medium text-slate-300">
                   <Sparkles className="w-3.5 h-3.5 text-[#C65378]" />
-                  Mizoram Land &amp; Estate Blueprint
+                  Mizoram Land &amp; Succession Blueprint
                 </span>
                 <button
                   onClick={() => setShowHighResModal(true)}
@@ -352,14 +352,14 @@ export default function MizoramLocationClient({ faqs }: Props) {
                 ₹0 Stamp Duty
               </span>
               <span className="text-[9px] min-[390px]:text-[10px] sm:text-xs font-bold uppercase tracking-wider text-[#55636D] mt-1 leading-tight">
-                Exempt on Will Wills
+                Exempt on Wills
               </span>
             </div>
 
             {/* Stat 3 */}
             <div className="bg-white/70 sm:bg-transparent rounded-xl sm:rounded-none p-2.5 sm:p-3 border border-[#172228]/10 sm:border-0 md:border-l md:border-[#172228]/10 shadow-2xs sm:shadow-none flex flex-col items-center justify-center">
               <span className="block text-sm min-[390px]:text-base sm:text-xl lg:text-2xl font-extrabold text-[#172228] tracking-tight leading-tight whitespace-nowrap">
-                A Choice Probate
+                Optional Probate
               </span>
               <span className="text-[9px] min-[390px]:text-[10px] sm:text-xs font-bold uppercase tracking-wider text-[#55636D] mt-1 leading-tight">
                 Gauhati High Court Precedent
@@ -500,33 +500,33 @@ export default function MizoramLocationClient({ faqs }: Props) {
                   <span>MIZORAM ESTATE SUCCESSION BRIEF</span>
                 </div>
                 <h2 className="text-xl md:text-2xl font-extrabold text-slate-900 tracking-tight leading-snug mb-6">
-                  Key Highlights: Will Making &amp; Estate in Mizoram
+                  Key Highlights: Will Making &amp; Succession in Mizoram
                 </h2>
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                   <div className="p-4 rounded-2xl bg-slate-50/70 border border-slate-100 space-y-1.5">
                     <div className="flex items-center gap-2 font-bold text-sm text-slate-900">
                       <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0" />
-                      <span>A Choice SRO Filing</span>
+                      <span>Optional SRO Registration</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Filing under Section 18(e) is a choice, but Book III filing at District Registry counters prevents post-demise fights and accelerates revenue name change.
+                      Registration under Section 18(e) is optional, but Book III registration at District Registry counters prevents post-demise challenges and accelerates revenue mutation.
                     </p>
                   </div>
 
                   <div className="p-4 rounded-2xl bg-slate-50/70 border border-slate-100 space-y-1.5">
                     <div className="flex items-center gap-2 font-bold text-sm text-slate-900">
                       <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0" />
-                      <span>Mizo Estate Act 2014</span>
+                      <span>Mizo Inheritance Act 2014</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Enables Will makers of sound mind to dispose of self-acquired asset freely by Will (Thurochhiah), empowering daughters and widows alongside sons.
+                      Enables Will makers of sound mind to dispose of self-acquired property freely by Will (Thurochhiah), empowering daughters and widows alongside sons.
                     </p>
                   </div>
 
                   <div className="p-4 rounded-2xl bg-slate-50/70 border border-slate-100 space-y-1.5">
                     <div className="flex items-center gap-2 font-bold text-sm text-slate-900">
                       <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0" />
-                      <span>Land Deal Papers (LSC)</span>
+                      <span>Land Settlement Certificates (LSC)</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
                       Urban and rural LSC holdings are protected under Mizoram land laws. A checked Will guarantees seamless ownership name transfer (Hming Thlak) in state revenue rolls.
@@ -539,7 +539,7 @@ export default function MizoramLocationClient({ faqs }: Props) {
                       <span>Probate Exemption in Mizoram</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Gauhati High Court Aizawl Bench precedents confirm court probate is not needed for assets in Mizoram, avoiding lengthy court trials.
+                      Gauhati High Court Aizawl Bench precedents confirm court probate is not mandatory for properties in Mizoram, avoiding lengthy court trials.
                     </p>
                   </div>
                 </div>
@@ -554,30 +554,30 @@ export default function MizoramLocationClient({ faqs }: Props) {
                   <span>CUSTOMARY &amp; STATUTORY COEXISTENCE</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  1. Legal Framework: Mizo Customary Law &amp; Estate
+                  1. Legal Framework: Mizo Customary Law &amp; Succession
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Estate in Mizoram is an intricate blend of indigenous customary traditions, constitutional protections under Article 371G, and progressive state statutes.
+                  Succession in Mizoram is an intricate blend of indigenous customary traditions, constitutional protections under Article 371G, and progressive state statutes.
                 </p>
               </div>
 
               <div className="bg-white rounded-3xl border border-slate-200/90 p-6 md:p-8 shadow-xs space-y-5">
                 <div className="space-y-3 text-xs sm:text-sm text-slate-700 leading-relaxed">
                   <p>
-                    Traditional Mizo custom followed patrilineal estate and ultimogeniture. Under this tradition, the youngest son (<em>naupang ber</em>) inherited the family home and main estate. Elder brothers set up separate homes upon marriage. Under ancient customs, daughters and surviving widows had few independent claims to family asset.
+                    Traditional Mizo custom followed patrilineal inheritance and ultimogeniture. Under this tradition, the youngest son (<em>naupang ber</em>) inherited the family home and main estate. Elder brothers set up separate homes upon marriage. Under ancient customs, daughters and surviving widows had few independent claims to ancestral property.
                   </p>
                   <p>
-                    The Mizoram Legislative Assembly modernized these rules by passing <strong>The Mizo Marriage, Divorce and Estate of Asset Act, 2014</strong>. Under Sections 43 to 45, every adult of sound mind has the legal right to make a Will (known as <em>Thurochhiah</em> or <em>Thuthlung</em>). You can freely bequeath your self-acquired asset as you choose.
+                    The Mizoram Legislative Assembly modernized these rules by passing <strong>The Mizo Marriage, Divorce and Inheritance of Property Act, 2014</strong>. Under Sections 43 to 45, every adult of sound mind has the legal right to make a Will (known as <em>Thurochhiah</em> or <em>Thuthlung</em>). You can freely bequeath your self-acquired property as you choose.
                   </p>
                   <p>
-                    A clear Will bridges old traditions and modern family needs. It lets parents provide equally for daughters, elder sons, and surviving spouses. It also prevents painful fights before Village Councils or Civil Courts.
+                    A clear Will bridges old traditions and modern family needs. It lets parents provide equally for daughters, elder sons, and surviving spouses. It also prevents painful disputes before Village Councils or Civil Courts.
                   </p>
                 </div>
 
                 <div className="p-4 rounded-2xl bg-amber-50/80 border border-amber-200/80 flex items-start gap-3">
                   <AlertTriangle className="w-5 h-5 text-amber-700 shrink-0 mt-0.5" />
                   <div className="text-xs sm:text-sm text-amber-900 leading-relaxed">
-                    <strong>Article 371G &amp; Tribal Land Protection:</strong> Under Article 371G of the Constitution and state revenue laws, tribal land cannot go to non-tribals. This rule protects Land Deal Papers (LSC). Any Will clause leaving tribal land to a non-tribal is void under the law.
+                    <strong>Article 371G &amp; Tribal Land Protection:</strong> Under Article 371G of the Constitution and state revenue laws, tribal land cannot go to non-tribals. This rule protects Land Settlement Certificates (LSC). Any Will clause leaving tribal land to a non-tribal is void under the law.
                   </div>
                 </div>
               </div>
@@ -591,10 +591,10 @@ export default function MizoramLocationClient({ faqs }: Props) {
                   <span>REGISTRATION PROVISIONS</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  2. Filing Status: Needed vs A Choice Rules
+                  2. Registration Status: Mandatory vs Optional Rules
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Understanding whether a Will must be filed before the SRO in Mizoram is critical for every asset owner:
+                  Understanding whether a Will must be registered before the SRO in Mizoram is critical for every property owner:
                 </p>
               </div>
 
@@ -602,13 +602,13 @@ export default function MizoramLocationClient({ faqs }: Props) {
                 <div className="rounded-3xl bg-white border border-slate-200/90 p-6 shadow-xs space-y-3 flex flex-col justify-between">
                   <div className="space-y-3">
                     <span className="inline-flex px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-slate-100 text-slate-800">
-                      Section 18(e) Filing Act
+                      Section 18(e) Registration Act
                     </span>
                     <h3 className="font-extrabold text-lg text-slate-900">
-                      Plain Will (White Paper)
+                      Unregistered Will (White Paper)
                     </h3>
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      A Will drafted on plain white paper and signed before two independent adult witnesses is legally valid under Section 63 of the Indian Succession Act. Filing is not strictly needed by statute.
+                      A Will drafted on plain white paper and signed before two independent adult witnesses is legally valid under Section 63 of the Indian Succession Act. Registration is not strictly compulsory by statute.
                     </p>
                     <ul className="space-y-2 text-xs text-slate-600 pt-2 border-t border-slate-100">
                       <li className="flex items-center gap-2">
@@ -621,12 +621,12 @@ export default function MizoramLocationClient({ faqs }: Props) {
                       </li>
                       <li className="flex items-center gap-2">
                         <AlertTriangle className="w-4 h-4 text-amber-600 shrink-0" />
-                        <span>Slower name change in Land Revenue rolls</span>
+                        <span>Slower mutation in Land Revenue rolls</span>
                       </li>
                     </ul>
                   </div>
                   <div className="text-[11px] text-slate-500 bg-slate-50 p-3 rounded-xl border border-slate-100 mt-3">
-                    Legal validity exists, but lacks the unassailable proof weight of official government filing.
+                    Legal validity exists, but lacks the unassailable legal weight of official government registration.
                   </div>
                 </div>
 
@@ -636,10 +636,10 @@ export default function MizoramLocationClient({ faqs }: Props) {
                       SRO Book III Registry
                     </span>
                     <h3 className="font-extrabold text-lg text-slate-900">
-                      Filed Will (Recommended)
+                      Registered Will (Recommended)
                     </h3>
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Filed before the SRO at the DC Office Complex in Aizawl, Lunglei, or other districts. The paper enters permanent Book III government custody with biometric thumbprints.
+                      Registered before the SRO at the DC Office Complex in Aizawl, Lunglei, or other districts. The paper enters permanent Book III government custody with biometric thumbprints.
                     </p>
                     <ul className="space-y-2 text-xs text-slate-600 pt-2 border-t border-slate-100">
                       <li className="flex items-center gap-2">
@@ -648,7 +648,7 @@ export default function MizoramLocationClient({ faqs }: Props) {
                       </li>
                       <li className="flex items-center gap-2">
                         <Check className="w-4 h-4 text-emerald-600 shrink-0" />
-                        <span>Fast LSC name change in Revenue Office</span>
+                        <span>Fast LSC mutation in Revenue Department</span>
                       </li>
                       <li className="flex items-center gap-2">
                         <Check className="w-4 h-4 text-emerald-600 shrink-0" />
@@ -657,7 +657,7 @@ export default function MizoramLocationClient({ faqs }: Props) {
                     </ul>
                   </div>
                   <div className="text-[11px] text-rose-800 bg-rose-50/70 p-3 rounded-xl border border-rose-100 mt-3 font-medium">
-                    Strongly recommended for all Land Deal Paper (LSC) holders, multi-story buildings, and businesses.
+                    Strongly recommended for all Land Settlement Certificate (LSC) holders, multi-story buildings, and businesses.
                   </div>
                 </div>
               </div>
@@ -674,31 +674,31 @@ export default function MizoramLocationClient({ faqs }: Props) {
                   3. Probate in Mizoram: Gauhati High Court Legal Rules
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Is court probate needed to transfer asset under a Will in Mizoram? The legal position is crystal clear:
+                  Is court probate mandatory to transfer property under a Will in Mizoram? The legal position is crystal clear:
                 </p>
               </div>
 
               <div className="bg-white rounded-3xl border border-slate-200/90 p-6 md:p-8 shadow-xs space-y-4">
                 <div className="space-y-3 text-xs sm:text-sm text-slate-700 leading-relaxed">
                   <p>
-                    Under Section 213 read with Section 57 of the <strong>Indian Succession Act, 1925</strong>, getting probate (court certification of a Will) is needed strictly within the historical presidency towns of Mumbai, Kolkata, and Chennai.
+                    Probate is no longer mandatory anywhere in India. The Repealing and Amending Act, 2025 removed Section 213, the old rule for Mumbai, Kolkata, and Chennai.
                   </p>
                   <p>
-                    Mizoram falls under the area of the <strong>Gauhati High Court</strong>, through its permanent <strong>Aizawl Bench</strong>. Rulings of the High Court confirm that probate is <strong>strictly a choice</strong> in Mizoram. This applies to tribals, Christians, Hindus, and all local residents.
+                    Mizoram falls under the jurisdiction of the <strong>Gauhati High Court</strong>, through its permanent <strong>Aizawl Bench</strong>. Rulings of the High Court confirm that probate is <strong>strictly optional</strong> in Mizoram. This applies to tribals, Christians, Hindus, and all local residents.
                   </p>
                   <p>
-                    Heirs in Aizawl, Lunglei, or Champhai do not need costly probate orders. You can transfer Land Deal Papers (LSC) directly with a filed Will. Revenue officers, banks, and city bodies accept the Will alongside a death paper.
+                    Heirs in Aizawl, Lunglei, or Champhai do not need costly probate orders. You can transfer Land Settlement Certificates (LSC) directly with a registered Will. Revenue officers, banks, and municipal bodies accept the Will alongside a death certificate.
                   </p>
                 </div>
 
                 <div className="pt-2 grid grid-cols-1 sm:grid-cols-3 gap-3 text-center">
                   <div className="p-3 rounded-2xl bg-slate-50 border border-slate-100">
-                    <span className="block font-bold text-slate-900 text-sm">No Needed Probate</span>
-                    <span className="text-[11px] text-slate-500">Non-presidency town area</span>
+                    <span className="block font-bold text-slate-900 text-sm">No Compulsory Probate</span>
+                    <span className="text-[11px] text-slate-500">Optional across India</span>
                   </div>
                   <div className="p-3 rounded-2xl bg-slate-50 border border-slate-100">
-                    <span className="block font-bold text-slate-900 text-sm">Direct LSC Name Change</span>
-                    <span className="text-[11px] text-slate-500">Revenue Directorate accepts filed Will</span>
+                    <span className="block font-bold text-slate-900 text-sm">Direct LSC Mutation</span>
+                    <span className="text-[11px] text-slate-500">Revenue Directorate accepts registered Will</span>
                   </div>
                   <div className="p-3 rounded-2xl bg-slate-50 border border-slate-100">
                     <span className="block font-bold text-slate-900 text-sm">Fast Bank Claims</span>
@@ -719,7 +719,7 @@ export default function MizoramLocationClient({ faqs }: Props) {
                   4. SRO Directory: SRO Offices in Mizoram
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Locate your district SRO office under the Directorate of Land Revenue &amp; Deal and Deputy Commissioner offices:
+                  Locate your district SRO office under the Directorate of Land Revenue &amp; Settlement and Deputy Commissioner offices:
                 </p>
               </div>
 
@@ -789,7 +789,7 @@ export default function MizoramLocationClient({ faqs }: Props) {
                     </div>
 
                     <div>
-                      <strong className="block text-slate-900 font-bold mb-1">Primary Area &amp; Localities:</strong>
+                      <strong className="block text-slate-900 font-bold mb-1">Primary Jurisdiction &amp; Localities:</strong>
                       <span className="text-slate-600">{activeHubData.areas}</span>
                     </div>
 
@@ -824,7 +824,7 @@ export default function MizoramLocationClient({ faqs }: Props) {
                   5. Regional Cities: City-Wise Will Drafting in Mizoram
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Asset assets in Mizoram span multi-story home buildings in Aizawl, shop retail complexes in Lunglei, border trade godowns in Champhai, and farm plantations across the hill districts. Our lawyers provide customized legal drafting and SRO accompaniment across all key regional cities:
+                  Property assets in Mizoram span multi-story housing buildings in Aizawl, commercial retail complexes in Lunglei, border trade godowns in Champhai, and farm plantations across the hill districts. Our lawyers provide customized legal drafting and SRO accompaniment across all key regional cities:
                 </p>
               </div>
 
@@ -843,7 +843,7 @@ export default function MizoramLocationClient({ faqs }: Props) {
                     </div>
 
                     <h3 className="font-extrabold text-lg text-slate-900 group-hover:text-[#C65378] transition-colors">
-                      Will Drafting Services in Aizawl &amp; City Areas
+                      Will Drafting Services in Aizawl &amp; Municipal Areas
                     </h3>
 
                     <div className="flex flex-wrap gap-1.5 text-[11px] text-slate-600">
@@ -856,7 +856,7 @@ export default function MizoramLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Specialized <strong>Will drafting services in Aizawl</strong> for multi-story homes, Land Deal Papers (LSC), and shop shops. We also cover Bara Bazar assets, mutual funds, and church bequests under the 2014 Mizo Estate Act.
+                      Specialized <strong>Will drafting services in Aizawl</strong> for multi-story homes, Land Settlement Certificates (LSC), and commercial shops. We also cover Bara Bazar properties, mutual funds, and church bequests under the 2014 Mizo Inheritance Act.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -865,7 +865,7 @@ export default function MizoramLocationClient({ faqs }: Props) {
                         <span>SRO Hub: Treasury Square, Tuikual South</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        DC Office filing booking, Gauhati High Court Aizawl Bench lawyer review, and Section 31 doorstep signing.
+                        DC Office registration booking, Gauhati High Court Aizawl Bench lawyer review, and Section 31 doorstep signing.
                       </p>
                     </div>
                   </div>
@@ -910,7 +910,7 @@ export default function MizoramLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Tailored <strong>Will drafting services in Lunglei</strong> for Main Bazar shops, homesteads, and plantations. We balance customary rules with the 2014 Act to make sure a clean asset division without family conflict.
+                      Tailored <strong>Will drafting services in Lunglei</strong> for Main Bazar shops, homesteads, and plantations. We balance customary rules with the 2014 Act to ensure a clean property division without family conflict.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -919,13 +919,13 @@ export default function MizoramLocationClient({ faqs }: Props) {
                         <span>SRO Hub: Venglai DC Complex, Lunglei</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        DC Office filing support, lawyer paper vetting, and independent witness witness signing.
+                        DC Office registration support, lawyer paper vetting, and independent witness attestation.
                       </p>
                     </div>
                   </div>
 
                   <div className="pt-4 mt-4 border-t border-slate-100 flex items-center justify-between">
-                    <span className="text-xs font-bold text-slate-500">Shop &amp; Homestead LSCs</span>
+                    <span className="text-xs font-bold text-slate-500">Commercial &amp; Homestead LSCs</span>
                     <Link
                       href="/start"
                       onClick={handleStartDraft}
@@ -964,7 +964,7 @@ export default function MizoramLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Full <strong>Will drafting services in Champhai</strong> for valley farms, fruit orchards, and grape vineyards. We also secure shop assets along the Zokhawthar border trade corridor.
+                      Full <strong>Will drafting services in Champhai</strong> for valley farms, fruit orchards, and grape vineyards. We also secure commercial properties along the Zokhawthar border trade corridor.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -973,7 +973,7 @@ export default function MizoramLocationClient({ faqs }: Props) {
                         <span>SRO Hub: DC Office Complex, Keifangtlang</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Revenue pass validation, farm land estate structuring, and Book III filing.
+                        Revenue pass validation, farm land inheritance structuring, and Book III registration.
                       </p>
                     </div>
                   </div>
@@ -1018,7 +1018,7 @@ export default function MizoramLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Customized <strong>Will drafting services in Kolasib</strong> for highway plots along NH-306, logistics godowns, and Bairabi rail-head assets. We make sure smooth transfer of transport firms and town residences.
+                      Customized <strong>Will drafting services in Kolasib</strong> for highway plots along NH-306, logistics godowns, and Bairabi rail-head properties. We ensure smooth transfer of transport firms and town residences.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1027,7 +1027,7 @@ export default function MizoramLocationClient({ faqs }: Props) {
                         <span>SRO Hub: Project Veng DC Office, Kolasib</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Shop highway title audit, legal Will drafting, and SRO accompaniment.
+                        Commercial highway title audit, legal Will drafting, and SRO accompaniment.
                       </p>
                     </div>
                   </div>
@@ -1072,7 +1072,7 @@ export default function MizoramLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Dedicated <strong>Will drafting services in Serchhip and Thenzawl</strong> for handloom cottage units, Mat Valley farms, and homes. We help families protect their workshops, looms, and land papers.
+                      Dedicated <strong>Will drafting services in Serchhip and Thenzawl</strong> for handloom cottage units, Mat Valley farms, and homes. We help families protect their workshops, looms, and land certificates.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1081,7 +1081,7 @@ export default function MizoramLocationClient({ faqs }: Props) {
                         <span>SRO Hub: DC Office Complex, New Serchhip</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Handloom enterprise estate, village revenue pass validation, and Book III filing.
+                        Handloom enterprise succession, village revenue pass validation, and Book III registration.
                       </p>
                     </div>
                   </div>
@@ -1135,7 +1135,7 @@ export default function MizoramLocationClient({ faqs }: Props) {
                         <span>SRO Hub: District DC &amp; Autonomous Council Registries</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        LADC and MADC revenue coordination, village council check, and legal witness signing.
+                        LADC and MADC revenue coordination, village council check, and legal attestation.
                       </p>
                     </div>
                   </div>
@@ -1180,7 +1180,7 @@ export default function MizoramLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Expert <strong>Will drafting services in Mamit</strong> for areca nut groves, orange orchards, and rubber plantations. A clear Will protects your farm holdings and prevents boundary fights.
+                      Expert <strong>Will drafting services in Mamit</strong> for areca nut groves, orange orchards, and rubber plantations. A clear Will protects your farm holdings and prevents boundary disputes.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1189,7 +1189,7 @@ export default function MizoramLocationClient({ faqs }: Props) {
                         <span>SRO Hub: DC Office Complex, Field Veng, Mamit</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Plantation lease check, doctor mental fitness certification, and SRO filing.
+                        Plantation lease check, doctor mental fitness certification, and SRO registration.
                       </p>
                     </div>
                   </div>
@@ -1274,7 +1274,7 @@ export default function MizoramLocationClient({ faqs }: Props) {
                   6. Step-by-Step SOP: 5-Step Will Process in Mizoram
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Follow this checked 5-stage legal operating step to create, execute, and register your Will before the SRO in Mizoram:
+                  Follow this checked 5-stage legal operating process to create, execute, and register your Will before the SRO in Mizoram:
                 </p>
               </div>
 
@@ -1288,7 +1288,7 @@ export default function MizoramLocationClient({ faqs }: Props) {
                       Asset Audit
                     </h3>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Compile Land Deal Papers (LSC), Periodic Pattas, home houses, vehicles, bank accounts, and investments.
+                      Compile Land Settlement Certificates (LSC), Periodic Pattas, houses, vehicles, bank accounts, and investments.
                     </p>
                   </div>
                 </div>
@@ -1302,7 +1302,7 @@ export default function MizoramLocationClient({ faqs }: Props) {
                       Lawyer Drafting
                     </h3>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Draft customized legal clauses under The Mizo Estate Act 2014, detailing survivorship, executor powers, and minor guardianships.
+                      Draft customized legal clauses under The Mizo Inheritance Act 2014, detailing survivorship, executor powers, and minor guardianships.
                     </p>
                   </div>
                 </div>
@@ -1316,7 +1316,7 @@ export default function MizoramLocationClient({ faqs }: Props) {
                       Valid Signing
                     </h3>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Print on A4 paper and sign each page in the physical presence of two independent non-heir adult witnesses.
+                      Print on A4 paper and sign each page in the physical presence of two independent non-beneficiary adult witnesses.
                     </p>
                   </div>
                 </div>
@@ -1330,7 +1330,7 @@ export default function MizoramLocationClient({ faqs }: Props) {
                       SRO Submission
                     </h3>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Present papers at your District SRO office and pay the nominal legal filing fee.
+                      Present papers at your District SRO office and pay the nominal legal registration fee.
                     </p>
                   </div>
                 </div>
@@ -1359,31 +1359,31 @@ export default function MizoramLocationClient({ faqs }: Props) {
                   <span>DOORSTEP REGISTRATION FOR SENIORS</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  7. Section 31 Step: Doorstep Filing at Home
+                  7. Section 31 Process: Doorstep Registration at Home
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Traveling across the steep hills of Aizawl and Lunglei can be difficult for seniors. Under <strong>Section 31 of the Filing Act, 1908</strong>, the SRO can visit your home or hospital. This allows elderly Will makers to complete filing safely.
+                  Traveling across the steep hills of Aizawl and Lunglei can be difficult for seniors. Under <strong>Section 31 of the Registration Act, 1908</strong>, the SRO can visit your home or hospital. This allows elderly Will makers to complete registration safely.
                 </p>
               </div>
 
               <div className="bg-white rounded-3xl border border-slate-200/90 p-6 md:p-8 shadow-xs space-y-4">
                 <h3 className="font-bold text-base text-slate-900">
-                  How Doorstep SRO Filing Operates in Mizoram:
+                  How Doorstep SRO Registration Operates in Mizoram:
                 </h3>
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs sm:text-sm text-slate-700">
                   <div className="flex items-start gap-3 p-4 rounded-2xl bg-slate-50 border border-slate-100">
                     <CheckCircle2 className="w-5 h-5 text-emerald-600 shrink-0 mt-0.5" />
                     <div>
-                      <strong className="text-slate-900 block">Doctor Medical Paper</strong>
-                      <span className="text-slate-600">A filed MBBS or MD doctor certifies that the senior citizen is of sound Will mind but medically advised against travel.</span>
+                      <strong className="text-slate-900 block">Doctor Medical Certificate</strong>
+                      <span className="text-slate-600">A registered MBBS or MD doctor certifies that the senior citizen is of sound Will mind but medically advised against travel.</span>
                     </div>
                   </div>
 
                   <div className="flex items-start gap-3 p-4 rounded-2xl bg-slate-50 border border-slate-100">
                     <CheckCircle2 className="w-5 h-5 text-emerald-600 shrink-0 mt-0.5" />
                     <div>
-                      <strong className="text-slate-900 block">Commission Form</strong>
-                      <span className="text-slate-600">Our legal team drafts and submits the formal Section 31 special commission petition before the local District SRO.</span>
+                      <strong className="text-slate-900 block">Commission Application</strong>
+                      <span className="text-slate-600">Our legal team drafts and submits the formal Section 31 special commission petition before the jurisdictional District SRO.</span>
                     </div>
                   </div>
 
@@ -1464,10 +1464,10 @@ export default function MizoramLocationClient({ faqs }: Props) {
                   <span>PROPERTY TENURE IN MIZORAM</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  9. Mizoram Asset Types: LSC Lands, Leases &amp; Assets
+                  9. Mizoram Property Types: LSC Lands, Leases &amp; Assets
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Estate steps in Mizoram depend strictly on the category of land title and issuing office:
+                  Succession processes in Mizoram depend strictly on the category of land title and issuing office:
                 </p>
               </div>
 
@@ -1477,10 +1477,10 @@ export default function MizoramLocationClient({ faqs }: Props) {
                     Urban Title Instruments
                   </span>
                   <h3 className="font-bold text-base text-slate-900">
-                    Land Deal Papers (LSC)
+                    Land Settlement Certificates (LSC)
                   </h3>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                    Under the Mizoram (Land Revenue) Act 2013, an LSC represents permanent, heritable, and transferable title. A filed Will allows the Directorate of Land Revenue &amp; Deal to update ownership records (Hming Thlak) smoothly.
+                    Under the Mizoram (Land Revenue) Act 2013, an LSC represents permanent, heritable, and transferable title. A registered Will allows the Directorate of Land Revenue &amp; Settlement to update ownership records (Hming Thlak) smoothly.
                   </p>
                 </div>
 
@@ -1504,7 +1504,7 @@ export default function MizoramLocationClient({ faqs }: Props) {
                     Autonomous Council Lands (LADC/MADC)
                   </h3>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                    For assets situated within Lai, Mara, or Chakma Autonomous District Councils, land passes are issued under District Council Land Revenue regulations. Will clauses must align with Council land rules.
+                    For properties situated within Lai, Mara, or Chakma Autonomous District Councils, land passes are issued under District Council Land Revenue regulations. Will clauses must align with Council land rules.
                   </p>
                 </div>
               </div>
@@ -1518,10 +1518,10 @@ export default function MizoramLocationClient({ faqs }: Props) {
                   <span>STATUTORY CHARGES</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  10. Fees &amp; Charges: Government Filing in Mizoram
+                  10. Fees &amp; Charges: Government Registration in Mizoram
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Unlike asset sale deeds that attract percentage-based stamp duties, Will Wills are completely exempt from ad valorem duty in Mizoram. Filing fees are purely nominal:
+                  Unlike property sale deeds that attract percentage-based stamp duties, Wills are completely exempt from ad valorem duty in Mizoram. Registration fees are purely nominal:
                 </p>
               </div>
 
@@ -1531,17 +1531,17 @@ export default function MizoramLocationClient({ faqs }: Props) {
                     <tr className="bg-slate-100/80 border-b border-slate-200 text-slate-800">
                       <th className="p-4 font-bold">Fee Component</th>
                       <th className="p-4 font-bold">Legal Amount</th>
-                      <th className="p-4 font-bold">Remittance Office</th>
+                      <th className="p-4 font-bold">Remittance Authority</th>
                     </tr>
                   </thead>
                   <tbody className="divide-y divide-slate-100 text-slate-700">
                     <tr>
-                      <td className="p-4 font-semibold">Mizoram Stamp Duty on Will Will</td>
+                      <td className="p-4 font-semibold">Mizoram Stamp Duty on Will</td>
                       <td className="p-4 text-emerald-700 font-bold">₹0 (Completely Exempt)</td>
                       <td className="p-4">Government of Mizoram</td>
                     </tr>
                     <tr>
-                      <td className="p-4 font-semibold">SRO Book III Filing Fee</td>
+                      <td className="p-4 font-semibold">SRO Book III Registration Fee</td>
                       <td className="p-4 font-bold text-[#C65378]">₹100 – ₹500 (Flat Legal Fee)</td>
                       <td className="p-4">District SRO / Treasury</td>
                     </tr>
@@ -1586,10 +1586,10 @@ export default function MizoramLocationClient({ faqs }: Props) {
                       Online Will Drafting
                     </h3>
                     <div className="text-3xl font-black text-slate-900">
-                      ₹1,990
+                      ₹2,490
                     </div>
                     <p className="text-xs text-slate-600">
-                      Ideal for single homeowners with LSC residences, bank savings, and simple estate wishes.
+                      Ideal for individual homeowners with LSC residences, bank savings, and simple succession wishes.
                     </p>
                     <ul className="space-y-2.5 text-xs text-slate-700 pt-3 border-t border-slate-100">
                       <li className="flex items-center gap-2">
@@ -1598,7 +1598,7 @@ export default function MizoramLocationClient({ faqs }: Props) {
                       </li>
                       <li className="flex items-center gap-2">
                         <Check className="w-4 h-4 text-emerald-600 shrink-0" />
-                        <span>Mizo Estate Act 2014 compliant</span>
+                        <span>Mizo Inheritance Act 2014 compliant</span>
                       </li>
                       <li className="flex items-center gap-2">
                         <Check className="w-4 h-4 text-emerald-600 shrink-0" />
@@ -1625,7 +1625,7 @@ export default function MizoramLocationClient({ faqs }: Props) {
                       Full
                     </span>
                     <h3 className="font-extrabold text-xl text-slate-900">
-                      Lawyer Talk
+                      Lawyer Consultation
                     </h3>
                     <div className="text-3xl font-black text-slate-900">
                       ₹4,990
@@ -1667,13 +1667,13 @@ export default function MizoramLocationClient({ faqs }: Props) {
                       Doorstep SRO
                     </span>
                     <h3 className="font-extrabold text-xl text-slate-900">
-                      Complete SRO Filing
+                      Complete SRO Registration
                     </h3>
                     <div className="text-3xl font-black text-slate-900">
                       ₹9,990
                     </div>
                     <p className="text-xs text-slate-600">
-                      End-to-end filing coordination across district SRO offices or home visits.
+                      End-to-end registration coordination across district SRO offices or home visits.
                     </p>
                     <ul className="space-y-2.5 text-xs text-slate-700 pt-3 border-t border-slate-100">
                       <li className="flex items-center gap-2">
@@ -1712,10 +1712,10 @@ export default function MizoramLocationClient({ faqs }: Props) {
                   <span>FREQUENTLY ASKED QUESTIONS</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  12. Frequently Asked Questions: Mizoram Estate
+                  12. Frequently Asked Questions: Mizoram Succession
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Clear, authoritative answers to common legal questions regarding Will drafting and asset estate in Mizoram:
+                  Clear, authoritative answers to common legal questions regarding Will drafting and property succession in Mizoram:
                 </p>
               </div>
 
@@ -1770,13 +1770,13 @@ export default function MizoramLocationClient({ faqs }: Props) {
                     Indian Succession Act 1925
                   </span>
                   <p className="text-xs text-slate-600">
-                    Sections 59, 61, 63, and Section 213 (Non-Presidency Town Probate Exemption).
+                    Sections 59, 61, and 63. Section 213, the old probate rule, was removed in December 2025.
                   </p>
                 </div>
 
                 <div className="bg-white rounded-2xl border border-slate-200/80 p-5 space-y-1.5 shadow-xs">
                   <span className="font-bold text-xs text-slate-900 block">
-                    Mizo Estate Act 2014
+                    Mizo Inheritance Act 2014
                   </span>
                   <p className="text-xs text-slate-600">
                     Sections 43 to 45 (Legal Freedom to Dispose Self-Acquired Assets by Will).
@@ -1788,16 +1788,16 @@ export default function MizoramLocationClient({ faqs }: Props) {
                     Mizoram Land Revenue Act 2013
                   </span>
                   <p className="text-xs text-slate-600">
-                    Rules for Land Deal Paper (LSC) issuance, name change, and tribal title protection.
+                    Rules for Land Settlement Certificate (LSC) issuance, mutation, and tribal title protection.
                   </p>
                 </div>
 
                 <div className="bg-white rounded-2xl border border-slate-200/80 p-5 space-y-1.5 shadow-xs">
                   <span className="font-bold text-xs text-slate-900 block">
-                    Filing Act 1908
+                    Registration Act 1908
                   </span>
                   <p className="text-xs text-slate-600">
-                    Section 18(e) (A Choice Filing) and Section 31 (Special Commission Home Visit).
+                    Section 18(e) (Optional Registration) and Section 31 (Special Commission Home Visit).
                   </p>
                 </div>
               </div>
@@ -1806,7 +1806,7 @@ export default function MizoramLocationClient({ faqs }: Props) {
             {/* BOTTOM CONVERSION CTA BANNER */}
             <section className="rounded-3xl bg-gradient-to-br from-[#172228] to-[#212F35] text-white p-8 sm:p-12 text-center space-y-5 shadow-xl">
               <h3 className="text-2xl sm:text-3xl md:text-4xl font-extrabold text-white">
-                Protect Your Mizoram Assets &amp; Family Legacy
+                Protect Your Mizoram Properties &amp; Family Legacy
               </h3>
               <p className="text-sm sm:text-base text-slate-200 max-w-2xl mx-auto leading-relaxed">
                 Do not leave your hard-earned Mizoram LSC holdings, houses, or plantations to customary uncertainty. Draft a legally binding Will online today or consult our senior Gauhati High Court lawyers.
@@ -1823,7 +1823,7 @@ export default function MizoramLocationClient({ faqs }: Props) {
                   href="/contact"
                   className="w-full sm:w-auto px-6 py-3.5 rounded-full bg-white/10 text-white font-bold text-sm sm:text-base hover:bg-white/20 transition-all border border-white/20"
                 >
-                  Book Lawyer Talk
+                  Book Lawyer Consultation
                 </a>
               </div>
             </section>
@@ -1869,7 +1869,7 @@ export default function MizoramLocationClient({ faqs }: Props) {
           >
             <div className="flex items-center justify-between pb-3 border-b border-slate-200">
               <span className="font-bold text-sm text-slate-900">
-                Visual Blueprint: Mizoram Will Drafting &amp; Asset Estate Framework
+                Visual Blueprint: Mizoram Will Drafting &amp; Property Succession Framework
               </span>
               <button
                 onClick={() => setShowHighResModal(false)}
@@ -1888,7 +1888,7 @@ export default function MizoramLocationClient({ faqs }: Props) {
               />
             </div>
             <div className="pt-3 flex items-center justify-between text-xs text-slate-500">
-              <span>Mizoram SRO Filed &amp; LSC Revenue Name Change Compliant</span>
+              <span>Mizoram SRO Registered &amp; LSC Revenue Mutation Compliant</span>
               <Link
                 href="/start"
                 onClick={(e) => {

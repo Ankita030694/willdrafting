@@ -589,6 +589,30 @@ button, input, select, textarea {
   width: 100%;
 }
 
+/* Country code picker: a native select laid over a short "+44" label */
+.dial-code-select {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  flex-shrink: 0;
+  white-space: nowrap;
+  border-radius: 4px;
+}
+
+.dial-code-select:focus-within {
+  outline: 2px solid var(--border-focus);
+  outline-offset: 3px;
+}
+
+.dial-code-select select {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  cursor: pointer;
+}
+
 /* Progress bar */
 .progress-bar-track {
   width: 100%;

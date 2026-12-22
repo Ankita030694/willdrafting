@@ -127,26 +127,26 @@ const INITIAL_CHECKLIST = [
   },
   {
     id: "item-2",
-    label: "KMC Assessee & Asset Records",
-    detail: "Kolkata City City Board asset tax receipt, Assessee Number, Title Deed, or Sale Deed.",
+    label: "KMC Assessee & Property Records",
+    detail: "Kolkata Municipal Corporation property tax receipt, Assessee Number, Title Deed, or Sale Deed.",
     checked: false,
   },
   {
     id: "item-3",
     label: "Salt Lake / Housing Lease Papers",
-    detail: "Urban Development Office 999-year lease deed or WBHIDCO allotment letter for New Town flats.",
+    detail: "Urban Development Department 999-year lease deed or WBHIDCO allotment letter for New Town flats.",
     checked: false,
   },
   {
     id: "item-4",
-    label: "Doctor Sound Mind Note",
-    detail: "Signed by a filed MBBS physician confirming sound sound mind and alert mind.",
+    label: "Doctor Mental Fitness Certificate",
+    detail: "Signed by a registered MBBS physician confirming sound mind and alert mind.",
     checked: false,
   },
   {
     id: "item-5",
     label: "Two Independent Adult Witnesses",
-    detail: "Two adult witnesses with valid photo IDs who are not heirs or legatees in the Will.",
+    detail: "Two adult witnesses with valid photo IDs who are not beneficiaries or legatees in the Will.",
     checked: false,
   },
   {
@@ -158,13 +158,13 @@ const INITIAL_CHECKLIST = [
   {
     id: "item-7",
     label: "Dayabhaga Share Demarcation",
-    detail: "Clear description of family shares, self-acquired flats, and cash bank/demat portfolios.",
+    detail: "Clear description of ancestral shares, self-acquired flats, and movable bank/demat portfolios.",
     checked: false,
   },
   {
     id: "item-8",
     label: "West Bengal e-District Token Slip",
-    detail: "Downloaded appointment confirmation slip from the West Bengal Filing portal (wbregistration.gov.in).",
+    detail: "Downloaded appointment confirmation slip from the West Bengal Registration portal (wbregistration.gov.in).",
     checked: false,
   },
 ];
@@ -262,7 +262,7 @@ export default function KolkataLocationClient({ faqs }: Props) {
               </h1>
 
               <p className="text-base sm:text-lg text-slate-200 leading-relaxed font-normal max-w-2xl">
-                Protect your family and self-acquired assets across Kolkata.
+                Protect your ancestral and self-acquired assets across Kolkata.
                 Get expert lawyer drafting, Calcutta High Court probate guidance, and West Bengal SRO e-appointment support.
               </p>
 
@@ -351,7 +351,7 @@ export default function KolkataLocationClient({ faqs }: Props) {
             {/* Stat 3 */}
             <div className="bg-white/70 sm:bg-transparent rounded-xl sm:rounded-none p-2.5 sm:p-3 border border-[#172228]/10 sm:border-0 md:border-l md:border-[#172228]/10 shadow-2xs sm:shadow-none flex flex-col items-center justify-center">
               <span className="block text-sm min-[390px]:text-base sm:text-xl lg:text-2xl font-extrabold text-[#172228] tracking-tight leading-tight whitespace-nowrap">
-                Section 213
+                Probate Now Optional
               </span>
               <span className="text-[9px] min-[390px]:text-[10px] sm:text-xs font-bold uppercase tracking-wider text-[#55636D] mt-1 leading-tight">
                 Calcutta HC Probate Rules
@@ -505,17 +505,17 @@ export default function KolkataLocationClient({ faqs }: Props) {
                       <span>Dayabhaga Heritage</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      West Bengal follows the Dayabhaga school of Hindu law. Unlike Mitakshara joint family rules, children have no birthright in family asset. The father has full legal office to bequeath all asset freely.
+                      West Bengal follows the Dayabhaga school of Hindu law. Unlike Mitakshara coparcenary rules, children have no birthright in ancestral property. The father has full legal office to bequeath all property freely.
                     </p>
                   </div>
 
                   <div className="p-4 rounded-2xl bg-slate-50/70 border border-slate-100 space-y-1.5">
                     <div className="flex items-center gap-2 font-bold text-sm text-slate-900">
                       <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0" />
-                      <span>Needed Probate in Kolkata</span>
+                      <span>Probate Now Optional in Kolkata</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Under Section 213 of the Indian Succession Act, 1925, probate is needed for Hindu, Buddhist, Sikh, and Jain Wills signed or holding asset within the Calcutta High Court original civil area.
+                      Probate is no longer mandatory in Kolkata. Parliament removed Section 213 in December 2025. Heirs may still seek probate when a Will is disputed, or when a bank, buyer, or KMC asks for it.
                     </p>
                   </div>
 
@@ -525,17 +525,17 @@ export default function KolkataLocationClient({ faqs }: Props) {
                       <span>Zero Stamp Duty</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Wills in West Bengal attract ₹0 stamp duty. At the Registrar of Assurances (ARA) or local District SRO offices, Will makers pay only a flat nominal filing fee of ₹100 to ₹200.
+                      Wills in West Bengal attract ₹0 stamp duty. At the Registrar of Assurances (ARA) or local District SRO offices, Will makers pay only a flat nominal registration fee of ₹100 to ₹200.
                     </p>
                   </div>
 
                   <div className="p-4 rounded-2xl bg-slate-50/70 border border-slate-100 space-y-1.5">
                     <div className="flex items-center gap-2 font-bold text-sm text-slate-900">
                       <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0" />
-                      <span>Smooth KMC Name Change</span>
+                      <span>Smooth KMC Mutation</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      A probated and filed Will enables rapid name substitution before the Kolkata City City Board (KMC) Revenue Office and Urban Development Office for Salt Lake leaseholds.
+                      A probated and registered Will enables rapid name substitution before the Kolkata Municipal Corporation (KMC) Revenue Department and Urban Development Department for Salt Lake leaseholds.
                     </p>
                   </div>
                 </div>
@@ -553,13 +553,13 @@ export default function KolkataLocationClient({ faqs }: Props) {
                   1. Legal Framework: Indian Succession &amp; Dayabhaga Law
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Will drafting in Kolkata is guided by the <strong>Indian Succession Act, 1925</strong>, the <strong>Filing Act, 1908</strong>, and the historical <strong>Dayabhaga school of Hindu succession</strong>.
+                  Will drafting in Kolkata is guided by the <strong>Indian Succession Act, 1925</strong>, the <strong>Registration Act, 1908</strong>, and the historical <strong>Dayabhaga school of Hindu succession</strong>.
                   Any adult of sound mind can write a Will to dispose of real estate, bank deposits, mutual funds, company shares, and jewelry.
                 </p>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Kolkata possesses distinctive estate estate rules.
-                  In West Bengal, the Dayabhaga system ensures the asset owner enjoys complete ownership during their lifetime.
-                  Whether your assets include an family rajbari in North Kolkata, a flat in Ballygunge, or a shop shop on Park Street, drafting a structured Will prevents bitter family split lawsuits.
+                  Kolkata possesses distinctive estate succession rules.
+                  In West Bengal, the Dayabhaga system ensures the property owner enjoys complete ownership during their lifetime.
+                  Whether your assets include an ancestral rajbari in North Kolkata, a flat in Ballygunge, or a commercial shop on Park Street, drafting a structured Will prevents bitter family partition lawsuits.
                 </p>
               </div>
 
@@ -570,7 +570,7 @@ export default function KolkataLocationClient({ faqs }: Props) {
                   </span>
                   <h3 className="font-bold text-sm text-slate-900">Legal Capacity</h3>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    The Will maker must be at least 18 years old and possess sound sound mind (Section 59).
+                    The Will maker must be at least 18 years old and possess sound mind (Section 59).
                   </p>
                 </div>
 
@@ -580,7 +580,7 @@ export default function KolkataLocationClient({ faqs }: Props) {
                   </span>
                   <h3 className="font-bold text-sm text-slate-900">Free Consent</h3>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    The paper must be signed voluntarily without family coercion, undue influence, or fraud (Section 61).
+                    The document must be signed voluntarily without family coercion, undue influence, or fraud (Section 61).
                   </p>
                 </div>
 
@@ -600,7 +600,7 @@ export default function KolkataLocationClient({ faqs }: Props) {
                   </span>
                   <h3 className="font-bold text-sm text-slate-900">Independent</h3>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    Witnesses must not receive any gift, asset, or legacy under the Will (Section 67).
+                    Witnesses must not receive any gift, property, or legacy under the Will (Section 67).
                   </p>
                 </div>
               </div>
@@ -614,15 +614,15 @@ export default function KolkataLocationClient({ faqs }: Props) {
                   <span>REGISTRATION STATUS</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  2. Is Will Filing Needed in West Bengal?
+                  2. Is Will Registration Mandatory in West Bengal?
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Under Section 18(e) of the Filing Act, 1908, registering a Will is strictly <strong>a choice</strong>.
-                  An plain Will signed on plain paper is legally enforceable in Indian courts if properly signed and attested before two witnesses.
+                  Under Section 18(e) of the Registration Act, 1908, registering a Will is strictly <strong>optional</strong>.
+                  An unregistered Will signed on plain paper is legally enforceable in Indian courts if properly signed and attested before two witnesses.
                 </p>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
                   However, in Kolkata, registering your Will at the Registrar of Assurances (ARA) or District SRO (DSR) office is strongly advised by legal counsel.
-                  A filed Will creates vital documentary proof that significantly eases the needed Calcutta High Court probate process:
+                  A registered Will creates vital documentary proof that helps heirs prove the Will, with or without Calcutta High Court probate:
                 </p>
               </div>
 
@@ -631,9 +631,9 @@ export default function KolkataLocationClient({ faqs }: Props) {
                 <table className="w-full text-left border-collapse text-xs sm:text-sm">
                   <thead>
                     <tr className="bg-slate-100/80 border-b border-slate-200 text-slate-800">
-                      <th className="p-4 font-bold">Estate Parameter</th>
-                      <th className="p-4 font-bold text-rose-900 bg-rose-50/60">Filed Will (Kolkata ARA / DSR)</th>
-                      <th className="p-4 font-bold text-slate-800 bg-slate-50/60">Plain Will (Plain Paper)</th>
+                      <th className="p-4 font-bold">Succession Parameter</th>
+                      <th className="p-4 font-bold text-rose-900 bg-rose-50/60">Registered Will (Kolkata ARA / DSR)</th>
+                      <th className="p-4 font-bold text-slate-800 bg-slate-50/60">Unregistered Will (Plain Paper)</th>
                     </tr>
                   </thead>
                   <tbody className="divide-y divide-slate-100 text-slate-700">
@@ -648,9 +648,9 @@ export default function KolkataLocationClient({ faqs }: Props) {
                       <td className="p-4 bg-slate-50/20">Disputing relatives can easily allege forgery or undue influence</td>
                     </tr>
                     <tr>
-                      <td className="p-4 font-semibold">KMC Asset Name Change</td>
-                      <td className="p-4 bg-rose-50/20">Accelerated city approval with certified government copy</td>
-                      <td className="p-4 bg-slate-50/20">City assessors often require sworn notes from all legal heirs</td>
+                      <td className="p-4 font-semibold">KMC Property Mutation</td>
+                      <td className="p-4 bg-rose-50/20">Accelerated municipal approval with certified government copy</td>
+                      <td className="p-4 bg-slate-50/20">Municipal assessors often require affidavits from all legal heirs</td>
                     </tr>
                     <tr>
                       <td className="p-4 font-semibold">Presumption of Genuineness</td>
@@ -672,14 +672,14 @@ export default function KolkataLocationClient({ faqs }: Props) {
               <div className="space-y-2">
                 <div className="flex items-center gap-2 text-xs font-black uppercase tracking-wider text-[#C65378]">
                   <Landmark className="w-4 h-4 text-[#C65378]" />
-                  <span>SECTION 213 COMPLIANCE</span>
+                  <span>Probate Now Optional</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  3. Calcutta High Court Probate Rules: Section 213
+                  3. Calcutta High Court Probate Rules: Now Optional Across India
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Kolkata holds an exceptional position in Indian succession jurisprudence.
-                  As one of the historic British presidency towns alongside Mumbai and Chennai, Kolkata is subject to the needed probate rules of the Indian Succession Act, 1925.
+                  The law on this changed in December 2025.
+                  Until then, Kolkata was one of three cities, with Mumbai and Chennai, where most Wills needed probate.
                 </p>
               </div>
 
@@ -688,13 +688,13 @@ export default function KolkataLocationClient({ faqs }: Props) {
                   <div className="p-4 rounded-2xl bg-amber-50 border border-amber-200 text-amber-900 text-xs leading-relaxed space-y-2 md:w-1/2">
                     <div className="flex items-center gap-2 font-bold text-sm text-amber-900">
                       <AlertTriangle className="w-4 h-4 text-amber-600 shrink-0" />
-                      <span>Section 213: Needed Probate Rule</span>
+                      <span>Section 213 Was Removed in December 2025</span>
                     </div>
                     <p>
-                      Section 213(1) of the Indian Succession Act provides that no right as executor or legatee can be established in any court of justice unless probate or letters of management have been formally granted.
+                      The Repealing and Amending Act, 2025 removed Section 213 of the Indian Succession Act. An heir or executor can now rely on a valid Will without getting probate first.
                     </p>
                     <p>
-                      Under Section 57(a) and 57(b), this legal mandate applies compulsorily to Hindu, Buddhist, Sikh, and Jain Wills signed within the Ordinary Original Civil Area of the Calcutta High Court, or where the Will relates to land and flats situated within those colonial limits.
+                      You can still apply for probate by choice. It helps when heirs disagree, or when a bank or buyer wants a court order. If the person died before 20 December 2025, ask a lawyer first, as the old rule may still matter.
                     </p>
                   </div>
 
@@ -704,17 +704,17 @@ export default function KolkataLocationClient({ faqs }: Props) {
                       <span>Calcutta High Court vs District Courts</span>
                     </div>
                     <p>
-                      For assets situated within the core colonial limits of Kolkata (Original Side), probate petitions are filed before the Calcutta High Court.
+                      If you choose to seek probate for assets within the core colonial limits of Kolkata (Original Side), the petition is filed before the Calcutta High Court.
                     </p>
                     <p>
-                      For assets situated in extended suburban areas (such as Alipore, Behala, Jadavpur, Salt Lake, and Barasat), probate or letters of management petitions are filed before the competent District Judge at Alipore (South 24 Parganas) or Barasat (North 24 Parganas).
+                      For properties situated in extended suburban areas (such as Alipore, Behala, Jadavpur, Salt Lake, and Barasat), probate or letters of administration petitions are filed before the competent District Judge at Alipore (South 24 Parganas) or Barasat (North 24 Parganas).
                     </p>
                   </div>
                 </div>
 
                 <div className="pt-4 border-t border-slate-100 flex flex-col sm:flex-row items-center justify-between gap-4">
                   <p className="text-xs text-slate-600">
-                    Need to draft a Will mainly structured to pass Calcutta High Court probate without delay?
+                    Want a Will that is clear to heirs, and ready for Calcutta High Court probate if anyone disputes it?
                   </p>
                   <div className="flex items-center gap-3">
                     <Link
@@ -740,7 +740,7 @@ export default function KolkataLocationClient({ faqs }: Props) {
                   4. Kolkata SRO Offices: SRO Directory
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  In Kolkata, filing of papers is handled across the historic Registrar of Assurances (ARA) and various District SRO (DSR) offices under the Directorate of Filing and Stamp Revenue, West Bengal.
+                  In Kolkata, registration of documents is handled across the historic Registrar of Assurances (ARA) and various District SRO (DSR) offices under the Directorate of Registration and Stamp Revenue, West Bengal.
                   You can register your Will where you reside or where your real estate is situated:
                 </p>
               </div>
@@ -813,7 +813,7 @@ export default function KolkataLocationClient({ faqs }: Props) {
                       <p className="text-slate-600">{activeDistrictData.timings}</p>
                     </div>
                     <div className="md:col-span-2 space-y-1">
-                      <span className="font-bold text-slate-900 block">Area Localities Covered:</span>
+                      <span className="font-bold text-slate-900 block">Jurisdiction Localities Covered:</span>
                       <p className="text-slate-600 leading-relaxed">{activeDistrictData.areas}</p>
                     </div>
                   </div>
@@ -845,8 +845,8 @@ export default function KolkataLocationClient({ faqs }: Props) {
                   5. Area-Wise Will Drafting Services Across Kolkata Localities
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Looking for legally checked <strong>Will drafting services in Ballygunge, Alipore, Salt Lake, or New Town</strong>? Assets across Kolkata span heritage family rajbaris, modern high-rises in New Town, 999-year leasehold plots in Salt Lake, and luxury condominiums in Ballygunge and Alipore.
-                  Our senior lawyers provide full legal drafting and SRO filing support across all key hubs:
+                  Looking for legally checked <strong>Will drafting services in Ballygunge, Alipore, Salt Lake, or New Town</strong>? Properties across Kolkata span heritage ancestral rajbaris, modern high-rises in New Town, 999-year leasehold plots in Salt Lake, and luxury condominiums in Ballygunge and Alipore.
+                  Our senior lawyers provide full legal drafting and SRO registration support across all key hubs:
                 </p>
               </div>
 
@@ -876,8 +876,8 @@ export default function KolkataLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Looking for professional <strong>Will drafting services in Ballygunge &amp; Alipore</strong>? Ballygunge and Alipore host prestigious home estates, luxury bungalows, and high-value family trusts.
-                      Our lawyers draft customized bequests covering KMC tax mutations, demat securities, and multi-generational real estate allocations to prevent contentious split fights before the District Judge at Alipore.
+                      Looking for professional <strong>Will drafting services in Ballygunge &amp; Alipore</strong>? Ballygunge and Alipore host prestigious housing estates, luxury bungalows, and high-value family trusts.
+                      Our lawyers draft customized bequests covering KMC tax mutations, demat securities, and multi-generational real estate allocations to prevent contentious partition disputes before the District Judge at Alipore.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -886,7 +886,7 @@ export default function KolkataLocationClient({ faqs }: Props) {
                         <span>Registry Hub: Alipore Treasury Complex (DSR I-IV)</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Doorstep filing for senior citizens across Alipore and Ballygunge under Section 31 home commission.
+                        Doorstep registration for senior citizens across Alipore and Ballygunge under Section 31 home commission.
                       </p>
                     </div>
                   </div>
@@ -930,8 +930,8 @@ export default function KolkataLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Get specialized <strong>Will drafting services in Park Street &amp; BBD Bagh</strong>. Central Kolkata encompasses prominent shop assets, tenanted premises under the West Bengal Premises Tenancy Act, and century-old family businesses.
-                      Because assets lie directly within Calcutta High Court original civil area, needed probate clauses and clear executor powers are essential.
+                      Get specialized <strong>Will drafting services in Park Street &amp; BBD Bagh</strong>. Central Kolkata encompasses prominent commercial properties, tenanted premises under the West Bengal Premises Tenancy Act, and century-old family businesses.
+                      Clear executor powers matter here, as high-value assets are more often disputed. They also help if heirs choose to seek Calcutta High Court probate.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -946,7 +946,7 @@ export default function KolkataLocationClient({ faqs }: Props) {
                   </div>
 
                   <div className="pt-4 mt-4 border-t border-slate-100 flex items-center justify-between">
-                    <span className="text-xs font-bold text-slate-500">Section 213 HC Probate Compliant</span>
+                    <span className="text-xs font-bold text-slate-500">Ready for HC Probate if Needed</span>
                     <Link
                       href="/start"
                       onClick={handleStartDraft}
@@ -984,8 +984,8 @@ export default function KolkataLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Opt for premier <strong>Will drafting services in Salt Lake &amp; New Town</strong>. Salt Lake assets feature 999-year leasehold plots allotted by the Urban Development Office, requiring specific Will compliance for Nagarayan Bhavan name change.
-                      In New Town, high-rise apartment bequests demand clear nomination and co-operative society estate clauses.
+                      Opt for premier <strong>Will drafting services in Salt Lake &amp; New Town</strong>. Salt Lake properties feature 999-year leasehold plots allotted by the Urban Development Department, requiring specific Will compliance for Nagarayan Bhavan mutation.
+                      In New Town, high-rise apartment bequests demand clear nomination and co-operative society succession clauses.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -994,7 +994,7 @@ export default function KolkataLocationClient({ faqs }: Props) {
                         <span>Registry Hub: Mayukh Bhavan / Purta Bhavan (Bidhannagar SRO)</span>
                       </div>
                       <p className="text-[11px] text-slate-500">
-                        Seamless e-filing guidance for IT professionals and NRI asset owners.
+                        Seamless e-filing guidance for IT professionals and NRI property owners.
                       </p>
                     </div>
                   </div>
@@ -1038,8 +1038,8 @@ export default function KolkataLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Secure expert <strong>Will drafting services in Shyambazar &amp; Shobhabazar</strong>. North Kolkata holds generations-old family assets, undivided Dayabhaga co-heir estates, and heritage structures.
-                      Under Dayabhaga law, a father holds unrestricted right to dispose of family assets. A structured Will defines precise room or floor distributions, eliminating joint tenancy stalemates.
+                      Secure expert <strong>Will drafting services in Shyambazar &amp; Shobhabazar</strong>. North Kolkata holds generations-old family properties, undivided Dayabhaga co-heir estates, and heritage structures.
+                      Under Dayabhaga law, a father holds unrestricted right to dispose of ancestral assets. A structured Will defines precise room or floor distributions, eliminating joint tenancy stalemates.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1054,7 +1054,7 @@ export default function KolkataLocationClient({ faqs }: Props) {
                   </div>
 
                   <div className="pt-4 mt-4 border-t border-slate-100 flex items-center justify-between">
-                    <span className="text-xs font-bold text-slate-500">Dayabhaga Family Asset Security</span>
+                    <span className="text-xs font-bold text-slate-500">Dayabhaga Ancestral Asset Security</span>
                     <Link
                       href="/start"
                       onClick={handleStartDraft}
@@ -1092,7 +1092,7 @@ export default function KolkataLocationClient({ faqs }: Props) {
                     </div>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Full <strong>Will drafting services in Jadavpur, Kasba &amp; Garia</strong>. This expansive home zone features multi-story cooperative apartments, standalone houses, and hospital hub assets along the EM Bypass.
+                      Full <strong>Will drafting services in Jadavpur, Kasba &amp; Garia</strong>. This expansive home zone features multi-story cooperative apartments, standalone houses, and hospital hub properties along the EM Bypass.
                       Our estate planning ensures swift KMC Assessee Number updates, bank account transmissions, and hassle-free executor guidance.
                     </p>
 
@@ -1108,7 +1108,7 @@ export default function KolkataLocationClient({ faqs }: Props) {
                   </div>
 
                   <div className="pt-4 mt-4 border-t border-slate-100 flex items-center justify-between">
-                    <span className="text-xs font-bold text-slate-500">KMC Tax &amp; Bank Account Transfer</span>
+                    <span className="text-xs font-bold text-slate-500">KMC Tax &amp; Bank Account Transmission</span>
                     <Link
                       href="/start"
                       onClick={handleStartDraft}
@@ -1147,7 +1147,7 @@ export default function KolkataLocationClient({ faqs }: Props) {
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
                       Protect your family assets with <strong>Will drafting services in Behala, Thakurpukur &amp; Joka</strong>. Covering extensive freehold housing societies and developing townships along Diamond Harbour Road.
-                      Our legal team assists in drafting clear bequests for family homes, resolving undivided family shares, and coordinating SRO Behala filing with zero stamp duty.
+                      Our legal team assists in drafting clear bequests for family homes, resolving undivided ancestral shares, and coordinating SRO Behala registration with zero stamp duty.
                     </p>
 
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5 text-xs text-slate-700">
@@ -1185,11 +1185,11 @@ export default function KolkataLocationClient({ faqs }: Props) {
                   <span>5-STEP EXECUTION PROTOCOL</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  6. Step-by-Step Will Filing in Kolkata
+                  6. Step-by-Step Will Registration in Kolkata
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Signing a legally binding Will in Kolkata requires legal compliance with both the Indian Succession Act and West Bengal filing protocols.
-                  Follow our checked five-step step:
+                  Signing a legally binding Will in Kolkata requires legal compliance with both the Indian Succession Act and West Bengal registration protocols.
+                  Follow our checked five-step process:
                 </p>
               </div>
 
@@ -1204,8 +1204,8 @@ export default function KolkataLocationClient({ faqs }: Props) {
                       Catalog Assets and Clarify Dayabhaga Title
                     </h3>
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      List all land and flats in Kolkata with their KMC Assessee Numbers, Salt Lake lease details, or Rajarhat allotment numbers.
-                      Under Dayabhaga law, verify that you hold sole ownership without conflicting co-heir fights. Paper your bank accounts, mutual funds, and demat accounts.
+                      List all immovable properties in Kolkata with their KMC Assessee Numbers, Salt Lake lease details, or Rajarhat allotment numbers.
+                      Under Dayabhaga law, verify that you hold sole ownership without conflicting co-heir disputes. Document your bank accounts, mutual funds, and demat accounts.
                     </p>
                   </div>
                 </div>
@@ -1221,7 +1221,7 @@ export default function KolkataLocationClient({ faqs }: Props) {
                     </h3>
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
                       Draft your Will incorporating specific revocation of prior wills, survivorship clauses, and clear executor appointments.
-                      Since Kolkata assets fall under needed Calcutta High Court probate rules, exact wording prevents future citation fights by distant relatives.
+                      Exact wording prevents future citation challenges by distant relatives.
                     </p>
                   </div>
                 </div>
@@ -1237,8 +1237,8 @@ export default function KolkataLocationClient({ faqs }: Props) {
                     </h3>
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
                       Print the final Will on plain white A4 paper.
-                      Sign the bottom of each page in the physical presence of two adult witnesses who are not heirs or spouses of heirs.
-                      Both witnesses must sign the witness signing clause in your presence (Section 63 compliance).
+                      Sign the bottom of each page in the physical presence of two adult witnesses who are not beneficiaries or spouses of beneficiaries.
+                      Both witnesses must sign the attestation clause in your presence (Section 63 compliance).
                     </p>
                   </div>
                 </div>
@@ -1250,11 +1250,11 @@ export default function KolkataLocationClient({ faqs }: Props) {
                   </div>
                   <div className="space-y-1.5">
                     <h3 className="font-extrabold text-base text-slate-900">
-                      Book West Bengal e-District / Filing Token
+                      Book West Bengal e-District / Registration Token
                     </h3>
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      Log onto the West Bengal Directorate of Filing portal (wbregistration.gov.in) to generate your e-Deed form for Book III.
-                      Select your area SRO (ARA Kolkata, DSR Alipore, SRO Bidhannagar, or SRO Behala), pay the nominal fee, and download the appointment token.
+                      Log onto the West Bengal Directorate of Registration portal (wbregistration.gov.in) to generate your e-Deed application for Book III.
+                      Select your jurisdiction SRO (ARA Kolkata, DSR Alipore, SRO Bidhannagar, or SRO Behala), pay the nominal fee, and download the appointment token.
                     </p>
                   </div>
                 </div>
@@ -1271,7 +1271,7 @@ export default function KolkataLocationClient({ faqs }: Props) {
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
                       Visit the SRO with your two witnesses and original photo IDs.
                       The SRO captures biometric thumbprints and digital photographs of the Will maker and witnesses.
-                      The Will is entered into Book III, and the original endorsed paper is returned or deposited in sealed custody under Section 42.
+                      The Will is entered into Book III, and the original endorsed document is returned or deposited in sealed custody under Section 42.
                     </p>
                   </div>
                 </div>
@@ -1286,10 +1286,10 @@ export default function KolkataLocationClient({ faqs }: Props) {
                   <span>DOORSTEP LEGAL RELIEF</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  7. Section 31 Doorstep Filing for Seniors
+                  7. Section 31 Doorstep Registration for Seniors
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Under Section 31 of the Filing Act, 1908, the SRO has the legal office to visit the private residence, hospital room, or nursing home of a Will maker who is physically unable to travel.
+                  Under Section 31 of the Registration Act, 1908, the SRO has the legal office to visit the private residence, hospital room, or nursing home of a Will maker who is physically unable to travel.
                   This provides critical dignity and protection for elderly citizens across Kolkata:
                 </p>
               </div>
@@ -1297,16 +1297,16 @@ export default function KolkataLocationClient({ faqs }: Props) {
               <div className="rounded-3xl bg-white border border-slate-200/90 p-6 md:p-8 shadow-xs space-y-6">
                 <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
                   <div className="p-4 rounded-2xl bg-slate-50 border border-slate-100 space-y-1.5">
-                    <span className="font-bold text-sm text-slate-900 block">1. Medical Paper</span>
+                    <span className="font-bold text-sm text-slate-900 block">1. Medical Certificate</span>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Obtain an MBBS doctor paper declaring the Will maker is physically unable to visit the registry office but possesses sound mental alertness.
+                      Obtain an MBBS doctor certificate declaring the Will maker is physically unable to visit the registry office but possesses sound mental alertness.
                     </p>
                   </div>
 
                   <div className="p-4 rounded-2xl bg-slate-50 border border-slate-100 space-y-1.5">
                     <span className="font-bold text-sm text-slate-900 block">2. Commission Requisition</span>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Our lawyer files a formal petition before the Registrar of Assurances or District SRO along with the doctor paper and government fee.
+                      Our lawyer files a formal petition before the Registrar of Assurances or District SRO along with the doctor certificate and government fee.
                     </p>
                   </div>
 
@@ -1321,10 +1321,10 @@ export default function KolkataLocationClient({ faqs }: Props) {
                 <div className="p-4 rounded-2xl bg-rose-50/50 border border-rose-100 flex flex-col sm:flex-row items-center justify-between gap-4">
                   <div className="space-y-1">
                     <span className="font-bold text-sm text-[#C65378] block">
-                      Need Doorstep Filing for an Elderly Parent in Kolkata?
+                      Need Doorstep Registration for an Elderly Parent in Kolkata?
                     </span>
                     <p className="text-xs text-slate-600">
-                      Our Kolkata estate team coordinates the doctor paper, SRO petition, and commission scheduling from start to finish.
+                      Our Kolkata estate team coordinates the doctor certificate, SRO petition, and commission scheduling from start to finish.
                     </p>
                   </div>
                   <a
@@ -1346,11 +1346,11 @@ export default function KolkataLocationClient({ faqs }: Props) {
                   <span>INTERACTIVE READINESS TOOL</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  8. Papers Checklist for West Bengal Filing
+                  8. Documents Checklist for West Bengal Registration
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
                   Ensure you have all necessary paperwork assembled before booking your Kolkata registry appointment.
-                  Use this free checklist to verify your paper readiness:
+                  Use this free checklist to verify your document readiness:
                 </p>
               </div>
 
@@ -1411,7 +1411,7 @@ export default function KolkataLocationClient({ faqs }: Props) {
                   <span>ESTATE ARCHITECTURE</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  9. Kolkata Asset Types: Family, KMC &amp; Leases
+                  9. Kolkata Property Types: Ancestral, KMC &amp; Leases
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
                   Real estate in the Kolkata Metropolitan Area presents distinct legal tenures.
@@ -1423,10 +1423,10 @@ export default function KolkataLocationClient({ faqs }: Props) {
                 <div className="p-5 rounded-2xl bg-white border border-slate-200/90 space-y-2 shadow-xs">
                   <h3 className="font-extrabold text-sm text-slate-900 flex items-center gap-2">
                     <Landmark className="w-4 h-4 text-[#C65378]" />
-                    <span>Dayabhaga Family Asset</span>
+                    <span>Dayabhaga Ancestral Property</span>
                   </h3>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    Under Dayabhaga law, family assets do not vest by birth. The patriarch or matriarch holds absolute ownership.
+                    Under Dayabhaga law, ancestral assets do not vest by birth. The patriarch or matriarch holds absolute ownership.
                     The Will should clearly demarcate physical portions or fractional shares to prevent co-heir deadlocks.
                   </p>
                 </div>
@@ -1437,8 +1437,8 @@ export default function KolkataLocationClient({ faqs }: Props) {
                     <span>KMC Freehold Apartments &amp; Houses</span>
                   </h3>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    Freehold assets governed by the Kolkata City City Board require KMC Assessee Number updating.
-                    A probated Will is the gold standard paper for title name change without demanding non-encumbrance indemnities.
+                    Freehold properties governed by the Kolkata Municipal Corporation require KMC Assessee Number updating.
+                    A probated Will is the strongest paper for a title name change, but probate is no longer mandatory.
                   </p>
                 </div>
 
@@ -1448,15 +1448,15 @@ export default function KolkataLocationClient({ faqs }: Props) {
                     <span>Salt Lake 999-Year Leasehold Plots</span>
                   </h3>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    Allotted by the Urban Development Office (UDD), Government of West Bengal.
-                    The Will must incorporate clauses respecting the original lease pact. Following probate, heirs mutate records at Nagarayan Bhavan.
+                    Allotted by the Urban Development Department (UDD), Government of West Bengal.
+                    The Will must incorporate clauses respecting the original lease agreement. After the owner&apos;s death, heirs mutate records at Nagarayan Bhavan.
                   </p>
                 </div>
 
                 <div className="p-5 rounded-2xl bg-white border border-slate-200/90 space-y-2 shadow-xs">
                   <h3 className="font-extrabold text-sm text-slate-900 flex items-center gap-2">
                     <Scale className="w-4 h-4 text-[#C65378]" />
-                    <span>Thika Tenancy &amp; Tenanted Assets</span>
+                    <span>Thika Tenancy &amp; Tenanted Properties</span>
                   </h3>
                   <p className="text-xs text-slate-600 leading-relaxed">
                     Under the West Bengal Thika Tenancy Act, land vests with the State while structures belong to the tenant.
@@ -1474,7 +1474,7 @@ export default function KolkataLocationClient({ faqs }: Props) {
                   <span>TRANSPARENT EXPENSE AUDIT</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  10. West Bengal Filing Fees &amp; Stamp Duty Rules
+                  10. West Bengal Registration Fees &amp; Stamp Duty Rules
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
                   Registering a Will in West Bengal is highly economical.
@@ -1495,12 +1495,12 @@ export default function KolkataLocationClient({ faqs }: Props) {
                     <tr>
                       <td className="p-4 font-semibold">West Bengal Stamp Duty</td>
                       <td className="p-4 font-extrabold text-emerald-600">₹0 (Completely Exempt)</td>
-                      <td className="p-4">Wills do not require non-judicial stamp paper or percentage asset duty.</td>
+                      <td className="p-4">Wills do not require non-judicial stamp paper or percentage property duty.</td>
                     </tr>
                     <tr>
-                      <td className="p-4 font-semibold">SRO Filing Fee</td>
+                      <td className="p-4 font-semibold">SRO Registration Fee</td>
                       <td className="p-4 font-extrabold text-slate-900">₹100 to ₹200</td>
-                      <td className="p-4">Nominal legal filing fee under West Bengal Filing Rules.</td>
+                      <td className="p-4">Nominal legal registration fee under West Bengal Registration Rules.</td>
                     </tr>
                     <tr>
                       <td className="p-4 font-semibold">Scanning &amp; User Charges</td>
@@ -1549,7 +1549,7 @@ export default function KolkataLocationClient({ faqs }: Props) {
                       Lawyer-Drafted Will
                     </h3>
                     <div className="flex items-baseline gap-1">
-                      <span className="text-3xl font-black text-[#172228]">₹1,990</span>
+                      <span className="text-3xl font-black text-[#172228]">₹2,490</span>
                       <span className="text-xs text-slate-500 font-bold">one-time</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
@@ -1601,7 +1601,7 @@ export default function KolkataLocationClient({ faqs }: Props) {
                       <span className="text-xs text-slate-300 font-bold">one-time</span>
                     </div>
                     <p className="text-xs text-slate-300 leading-relaxed">
-                      Recommended for estates involving Dayabhaga family shares, Salt Lake leases, or business assets.
+                      Recommended for estates involving Dayabhaga ancestral shares, Salt Lake leases, or business assets.
                     </p>
                     <ul className="space-y-2.5 text-xs text-slate-200 pt-3 border-t border-white/10">
                       <li className="flex items-center gap-2">
@@ -1610,7 +1610,7 @@ export default function KolkataLocationClient({ faqs }: Props) {
                       </li>
                       <li className="flex items-center gap-2">
                         <Check className="w-4 h-4 text-emerald-400 shrink-0" />
-                        <span>1-on-1 Senior Lawyer Talk</span>
+                        <span>1-on-1 Senior Lawyer Consultation</span>
                       </li>
                       <li className="flex items-center gap-2">
                         <Check className="w-4 h-4 text-emerald-400 shrink-0" />
@@ -1618,7 +1618,7 @@ export default function KolkataLocationClient({ faqs }: Props) {
                       </li>
                       <li className="flex items-center gap-2">
                         <Check className="w-4 h-4 text-emerald-400 shrink-0" />
-                        <span>Custom Family Asset Clauses</span>
+                        <span>Custom Ancestral Asset Clauses</span>
                       </li>
                     </ul>
                   </div>
@@ -1672,7 +1672,7 @@ export default function KolkataLocationClient({ faqs }: Props) {
                     href="/contact"
                     className="w-full py-3 rounded-2xl bg-slate-100 hover:bg-slate-200 text-slate-900 text-xs font-bold text-center transition-colors cursor-pointer"
                   >
-                    Request SRO Filing
+                    Request SRO Registration
                   </a>
                 </div>
               </div>
@@ -1689,7 +1689,7 @@ export default function KolkataLocationClient({ faqs }: Props) {
                   12. Frequently Asked Questions: Kolkata Wills
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Clear answers to key questions regarding Will filing, Calcutta High Court probate, and Dayabhaga asset rights in West Bengal:
+                  Clear answers to key questions regarding Will registration, Calcutta High Court probate, and Dayabhaga property rights in West Bengal:
                 </p>
               </div>
 
@@ -1736,7 +1736,7 @@ export default function KolkataLocationClient({ faqs }: Props) {
                   13. Legal References &amp; West Bengal Legal Portals
                 </h3>
                 <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-                  Key statutes, judicial offices, and official government portals governing estate estate and Will filing across Kolkata:
+                  Key statutes, judicial offices, and official government portals governing estate succession and Will registration across Kolkata:
                 </p>
               </div>
 
@@ -1746,16 +1746,16 @@ export default function KolkataLocationClient({ faqs }: Props) {
                     Indian Succession Act, 1925
                   </span>
                   <p className="text-xs text-slate-600">
-                    Sections 59, 63, 67, and Section 213 read with Section 57 (Presidency Town Needed Probate Rules).
+                    Sections 59, 63, and 67. Section 213, the old probate rule, was removed in December 2025.
                   </p>
                 </div>
 
                 <div className="bg-white rounded-2xl border border-slate-200/80 p-5 space-y-1.5 shadow-xs">
                   <span className="font-bold text-xs text-slate-900 block">
-                    Filing Act, 1908
+                    Registration Act, 1908
                   </span>
                   <p className="text-xs text-slate-600">
-                    Section 18(e) (A Choice Filing), Section 31 (Home Commission), and Section 42 (Sealed Cover Deposit).
+                    Section 18(e) (Optional Registration), Section 31 (Home Commission), and Section 42 (Sealed Cover Deposit).
                   </p>
                 </div>
 
@@ -1770,7 +1770,7 @@ export default function KolkataLocationClient({ faqs }: Props) {
 
                 <div className="bg-white rounded-2xl border border-slate-200/80 p-5 space-y-1.5 shadow-xs">
                   <span className="font-bold text-xs text-slate-900 block">
-                    West Bengal Filing Portal
+                    West Bengal Registration Portal
                   </span>
                   <a
                     href="https://wbregistration.gov.in"
@@ -1803,7 +1803,7 @@ export default function KolkataLocationClient({ faqs }: Props) {
                     Calcutta High Court (Original Side)
                   </span>
                   <p className="text-xs text-slate-600">
-                    High Court of Judicature at Calcutta Will area for grants of probate and letters of management.
+                    High Court of Judicature at Calcutta Will jurisdiction for grants of probate and letters of administration.
                   </p>
                 </div>
               </div>

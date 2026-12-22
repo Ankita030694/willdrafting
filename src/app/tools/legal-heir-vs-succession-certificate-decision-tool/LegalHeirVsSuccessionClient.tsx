@@ -51,53 +51,53 @@ import {
 
 // Table of contents anchors matching strict <= 70 chars H2 headings with 0 em-dashes
 const TOC_ITEMS = [
-  { id: "statutory-foundation", label: "1. Legal Rules: Estate Act vs Revenue Codes" },
-  { id: "decision-wizard", label: "2. Free Decision Tool: Find Required Paper" },
-  { id: "comparison-matrix", label: "3. Detailed Comparison: Five Key Post-Death Papers" },
+  { id: "statutory-foundation", label: "1. Legal Rules: Succession Act vs Revenue Codes" },
+  { id: "decision-wizard", label: "2. Free Decision Tool: Find Required Document" },
+  { id: "comparison-matrix", label: "3. Detailed Comparison: Five Key Post-Death Documents" },
   { id: "bank-claims-rbi", label: "4. Bank Accounts & FDs: RBI Master Circular Thresholds" },
-  { id: "demat-shares-sebi", label: "5. Demat & Mutual Funds: SEBI Simplified Transfer" },
-  { id: "immovable-property", label: "6. Land Asset: Revenue Name Change vs Civil Court" },
-  { id: "court-procedure-sop", label: "7. Step-by-Step SOP: Obtaining Estate Paper" },
+  { id: "demat-shares-sebi", label: "5. Demat & Mutual Funds: SEBI Simplified Transmission" },
+  { id: "immovable-property", label: "6. Immovable Property: Revenue Mutation vs Civil Court" },
+  { id: "court-procedure-sop", label: "7. Step-by-Step SOP: Obtaining Succession Certificate" },
   { id: "court-fee-schedules", label: "8. State-Wise Court Fees & Ad Valorem Stamp Duty Rates" },
   { id: "practical-case-studies", label: "9. Practical Case Studies: Real Post-Death Scenarios" },
-  { id: "legal-templates-formats", label: "10. Copy-Paste Legal Formats & Paper Checklist" },
+  { id: "legal-templates-formats", label: "10. Copy-Paste Legal Formats & Document Checklist" },
   { id: "institutional-profile", label: "11. Institutional Profile: Legal Excellence & Trust" },
-  { id: "frequently-asked-questions", label: "12. Frequently Asked Questions: Estate & Heirship" },
+  { id: "frequently-asked-questions", label: "12. Frequently Asked Questions: Succession & Heirship" },
   { id: "statutory-citations", label: "13. Legal Citations & Official Government Portals" },
 ];
 
 const FAQS = [
   {
-    q: "Do I need a estate paper or a legal heir paper?",
-    a: "The answer depends on what asset you want to claim and its monetary value. A Legal Heir Paper is issued by the local Tehsildar or revenue office for office family ID, pension claims, and asset tax record updates. A Estate Paper is issued only by a competent Civil Court under Section 370 of the Indian Succession Act, 1925 for cash assets (bank balances, fixed deposits, demat shares, mutual funds) where no nominee is filed and the claim exceeds simplified institutional limits.",
+    q: "Do I need a succession certificate or a legal heir certificate?",
+    a: "The answer depends on what asset you want to claim and its monetary value. A Legal Heir Certificate is issued by the local Tehsildar or revenue office for administrative family ID, pension claims, and property tax record updates. A Succession Certificate is issued only by a competent Civil Court under Section 370 of the Indian Succession Act, 1925 for movable assets (bank balances, fixed deposits, demat shares, mutual funds) where no nominee is registered and the claim exceeds simplified institutional limits.",
   },
   {
-    q: "Why did the bank reject my Tehsildar Legal Heir Paper?",
-    a: "Banks reject Tehsildar papers because revenue offices have no power to adjudicate debt ownership. Under Section 381 of the Indian Succession Act, 1925, only a Civil Court Estate Paper provides complete legal indemnity to a debtor bank against future rival claimants. If the balance exceeds the bank's internal indemnity limit (commonly ₹5 Lakhs to ₹15 Lakhs) and no nominee exists, bank legal circulars make a court decree needed.",
+    q: "Why did the bank reject my Tehsildar Legal Heir Certificate?",
+    a: "Banks reject Tehsildar certificates because revenue authorities have no power to adjudicate debt ownership. Under Section 381 of the Indian Succession Act, 1925, only a Civil Court Succession Certificate provides complete legal indemnity to a debtor bank against future rival claimants. If the balance exceeds the bank's internal indemnity limit (commonly ₹5 Lakhs to ₹15 Lakhs) and no nominee exists, bank legal circulars make a court decree mandatory.",
   },
   {
-    q: "Can I get a estate paper for a house, flat, or farm land?",
-    a: "No. Under Section 370(1) of the Indian Succession Act, 1925, a Estate Paper is strictly limited to cash debts and securities. It cannot be granted for land asset such as houses, farm land, or flats. For transferring land asset, legal heirs must apply for revenue name change using a filed Will, Legal Heir Paper, or obtain Letters of Care from a Civil Court.",
+    q: "Can I get a succession certificate for a house, flat, or farm land?",
+    a: "No. Under Section 370(1) of the Indian Succession Act, 1925, a Succession Certificate is strictly limited to movable debts and securities. It cannot be granted for immovable property such as houses, farm land, or flats. For transferring immovable property, legal heirs must apply for revenue mutation using a registered Will, Legal Heir Certificate, or obtain Letters of Administration from a Civil Court.",
   },
   {
     q: "What is the simplified SEBI threshold for transmitting demat shares without court orders?",
-    a: "Under the SEBI Master Circular on Transfer of Securities, if no nominee is filed, legal heirs can transmit demat shares up to a market value of ₹15 Lakhs per account through a simplified non-court process. You submit Form ISR-5, a notarized indemnity bond, and NOCs from all co-heirs. For portfolios exceeding ₹15 Lakhs without nomination, a Civil Court Estate Paper, Probate, or Letters of Care is needed.",
+    a: "Under the SEBI Master Circular on Transmission of Securities, if no nominee is registered, legal heirs can transmit demat shares up to a market value of ₹15 Lakhs per account through a simplified non-court process. You submit Form ISR-5, a notarized indemnity bond, and NOCs from all co-heirs. For portfolios exceeding ₹15 Lakhs without nomination, a Civil Court Succession Certificate, Probate, or Letters of Administration is mandatory.",
   },
   {
-    q: "What is a Surviving Member Paper and where is it used?",
-    a: "A Surviving Member Paper (SMC) is an official paper issued in the National Capital Territory of Delhi by the Revenue Office (SDM/Tehsildar) through the Delhi e-District portal. It lists all surviving family members of the deceased. In Delhi, SRO Offices and civic bodies insist on an SMC rather than a traditional Legal Heir Paper for asset name change and office claims.",
+    q: "What is a Surviving Member Certificate and where is it used?",
+    a: "A Surviving Member Certificate (SMC) is an official document issued in the National Capital Territory of Delhi by the Revenue Department (SDM/Tehsildar) through the Delhi e-District portal. It lists all surviving family members of the deceased. In Delhi, SRO Offices and civic bodies insist on an SMC rather than a traditional Legal Heir Certificate for property mutation and administrative claims.",
   },
   {
-    q: "When is Probate of a Will strictly needed in India?",
-    a: "Under Section 57 and Section 213 of the Indian Succession Act, 1925, Probate is strictly needed for Wills signed by Hindus, Buddhists, Sikhs, or Jains within the historical Presidency Towns of Mumbai, Kolkata, and Chennai, or where the land asset bequeathed under the Will is situated within those territorial limits. In other parts of India, probate is a choice unless demanded by institutional offices or contested in court.",
+    q: "When is Probate of a Will strictly mandatory in India?",
+    a: "Nowhere by law, since December 2025. The Repealing and Amending Act, 2025 removed Section 213 of the Indian Succession Act, which had required probate for most Wills in Mumbai, Kolkata, and Chennai. You may still apply by choice, for example if heirs disagree or a bank or buyer asks for a court order. If the person died before 20 December 2025, ask a lawyer first, as the old rule may still matter.",
   },
   {
-    q: "How much court fee is charged for a estate paper petition?",
-    a: "Court fees for estate papers are levied ad valorem as a percentage of the gross cash debt or security value under State Court Fees Acts. For example, in Maharashtra, the court fee is 2% to 7.5% but strictly capped at a legal maximum of ₹75,000. In Delhi, it is about 4% of the asset value. In Karnataka and Tamil Nadu, state-specific graduated slabs apply.",
+    q: "How much court fee is charged for a succession certificate petition?",
+    a: "Court fees for succession certificates are levied ad valorem as a percentage of the gross movable debt or security value under State Court Fees Acts. For example, in Maharashtra, the court fee is 2% to 7.5% but strictly capped at a legal maximum of ₹75,000. In Delhi, it is about 4% of the asset value. In Karnataka and Tamil Nadu, state-specific graduated slabs apply.",
   },
   {
-    q: "How long does it take to get a Estate Paper from a Civil Court?",
-    a: "Obtaining a Estate Paper typically takes 6 to 9 months in an uncontested civil court proceeding. The timeline is dictated by needed legal steps: filing the checked petition under Section 372, issuing newspaper publication citations in English and vernacular dailies, waiting 30 to 45 days for public objections, recording petitioner evidence, and depositing court fees before the final paper is drawn up.",
+    q: "How long does it take to get a Succession Certificate from a Civil Court?",
+    a: "Obtaining a Succession Certificate typically takes 6 to 9 months in an uncontested civil court proceeding. The timeline is dictated by mandatory legal processes: filing the checked petition under Section 372, issuing newspaper publication citations in English and vernacular dailies, waiting 30 to 45 days for public objections, recording petitioner evidence, and depositing court fees before the final certificate is drawn up.",
   },
 ];
 
@@ -202,10 +202,6 @@ export default function LegalHeirVsSuccessionClient() {
   }
 
   const computeDecision = (): DecisionResult => {
-    const isPresidencyTown =
-      selectedState === "maharashtra" ||
-      selectedState === "westbengal" ||
-      selectedState === "tamilnadu";
     const isDelhi = selectedState === "delhi";
 
     // Scenario 1: Disputes among heirs
@@ -260,25 +256,7 @@ export default function LegalHeirVsSuccessionClient() {
     // Scenario 3: Immovable Property (Real Estate)
     if (assetCategory === "immovable_property") {
       if (nomineeStatus === "registered_will" || nomineeStatus === "unregistered_will") {
-        if (isPresidencyTown && nomineeStatus === "registered_will") {
-          return {
-            documentName: "Probate of Will under Section 276",
-            issuingAuthority: "High Court (Original Testamentary Division) or Principal District Court",
-            governingStatute: "Indian Succession Act, 1925 Sections 57, 213, 276",
-            estimatedTimeline: "6 to 10 Months (Includes official gazette and newspaper citations)",
-            estimatedCourtFee: calculateCourtFee(selectedState, customValue),
-            acceptanceScore: { bank: true, demat: true, sro: true },
-            rejectionRisk: "Low",
-            rejectionReason:
-              "Probate is legally mandatory in Mumbai, Kolkata, and Chennai for properties bequeathed under a Will. SRO and Housing Society will mandate it.",
-            recommendedActions: [
-              "File testamentary petition in the High Court / District Court with original Will and Death Certificate.",
-              "Obtain written consent affidavits from all Class I legal heirs to avoid citations and contest.",
-              "Once probate is granted with the court seal, submit to the Sub-Registrar and Cooperative Housing Society for title transfer.",
-            ],
-            statutoryBadge: "MANDATORY PROBATE JURISDICTION",
-          };
-        } else {
+        {
           return {
             documentName: "Revenue Mutation via Registered Will / Letters of Administration",
             issuingAuthority: "Tehsildar / Taluk Office / Sub-Registrar Office (e-District)",
@@ -288,13 +266,13 @@ export default function LegalHeirVsSuccessionClient() {
             acceptanceScore: { bank: false, demat: false, sro: true },
             rejectionRisk: "Low",
             rejectionReason:
-              "Outside Mumbai, Kolkata, and Chennai, probate is generally not mandatory for Hindu Wills unless challenged.",
+              "Probate is not compulsory anywhere in India since December 2025, but it helps if the Will is challenged.",
             recommendedActions: [
               "Submit registered Will copy, Death Certificate, and legal heir family tree to local revenue authority (e-District).",
               "Execute Registered Release Deed / NOC from other siblings if they are relinquishing their rights.",
               "Update municipal property tax records and land revenue records (Khata / Patta / 7/12 extract).",
             ],
-            statutoryBadge: "NON-PRESIDENCY WILL MUTATION",
+            statutoryBadge: "WILL-BASED MUTATION",
           };
         }
       }
@@ -524,13 +502,13 @@ export default function LegalHeirVsSuccessionClient() {
 
           {/* Strict H1 Tag (Length 30-65 chars, 0 em-dashes) */}
           <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-extrabold tracking-tight leading-tight text-white mb-6">
-            Legal Heir vs Estate Paper Decision Tool India
+            Legal Heir vs Succession Certificate Decision Tool India
           </h1>
 
           {/* Subtitle Paragraph */}
           <p className="text-sm sm:text-base md:text-lg text-white/90 leading-relaxed max-w-3xl mx-auto mb-8">
-            Instantly determine whether your family needs a <strong>Tehsildar Legal Heir Paper,
-            Civil Court Estate Paper, Probate, or Surviving Member Paper</strong>. Check
+            Instantly determine whether your family needs a <strong>Tehsildar Legal Heir Certificate,
+            Civil Court Succession Certificate, Probate, or Surviving Member Certificate</strong>. Check
             RBI bank thresholds, SEBI demat rules, state court fees, and avoid costly bank rejections.
           </p>
 
@@ -549,7 +527,7 @@ export default function LegalHeirVsSuccessionClient() {
               className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-full bg-white text-[#172228] hover:bg-slate-100 font-extrabold text-sm sm:text-base transition-transform hover:-translate-y-0.5 shadow-md"
             >
               <Sparkles className="w-4 h-4 text-[#C65378]" />
-              <span>Draft Fight-Proof Will</span>
+              <span>Draft Challenge-Proof Will</span>
             </button>
           </div>
         </div>
@@ -627,12 +605,12 @@ export default function LegalHeirVsSuccessionClient() {
             <div className="bg-white rounded-2xl border border-slate-200/90 shadow-xs p-4 text-xs text-slate-600 space-y-2">
               <div className="flex items-center gap-2 font-bold text-[#172228]">
                 <ShieldCheck className="w-4 h-4 text-[#5F7E75]" />
-                <span>Legal Office</span>
+                <span>Legal Authority</span>
               </div>
               <p className="leading-relaxed text-[11px]">
                 Governed under Indian Succession Act, 1925 (Part VIII ss. 217-315 &amp; Part X ss.
                 370-390), State Land Revenue Codes, RBI Deceased Depositor Master Directions, and SEBI
-                Master Circular on Securities Transfer.
+                Master Circular on Securities Transmission.
               </p>
             </div>
           </aside>
@@ -652,15 +630,15 @@ export default function LegalHeirVsSuccessionClient() {
                   <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
                   <span>
                     <strong>Quora &amp; Reddit #1 Post-Death Confusion:</strong> Thousands of families spend
-                    2 to 3 months obtaining a Tehsildar Legal Heir Paper, only for SBI, HDFC, or
-                    Zerodha to reject it outright and demand a Civil Court Estate Paper.
+                    2 to 3 months obtaining a Tehsildar Legal Heir Certificate, only for SBI, HDFC, or
+                    Zerodha to reject it outright and demand a Civil Court Succession Certificate.
                   </span>
                 </li>
                 <li className="flex items-start gap-2">
                   <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
                   <span>
-                    <strong>Cash vs Land Legal Divide:</strong> Under Section 370(1), a Civil
-                    Court can issue a Estate Paper ONLY for cash debts and securities (banks,
+                    <strong>Movable vs Immovable Legal Divide:</strong> Under Section 370(1), a Civil
+                    Court can issue a Succession Certificate ONLY for movable debts and securities (banks,
                     shares, FDs). It CANNOT be granted for land, houses, or flats.
                   </span>
                 </li>
@@ -668,16 +646,16 @@ export default function LegalHeirVsSuccessionClient() {
                   <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
                   <span>
                     <strong>Institutional Indemnity Rules:</strong> Banks and brokerages are legally
-                    protected under Section 381 when paying against a Estate Paper. A Tehsildar
-                    paper provides zero legal discharge for large non-nominee balances.
+                    protected under Section 381 when paying against a Succession Certificate. A Tehsildar
+                    certificate provides zero legal discharge for large non-nominee balances.
                   </span>
                 </li>
                 <li className="flex items-start gap-2">
                   <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
                   <span>
-                    <strong>Presidency Town Probate Mandate:</strong> In Mumbai, Kolkata, and Chennai, Wills
-                    bequeathing land asset strictly require High Court Probate under Section 213,
-                    rendering plain Legal Heir Papers invalid for society or SRO transfer.
+                    <strong>Probate Now Optional:</strong> Since December 2025, Wills in Mumbai, Kolkata,
+                    and Chennai no longer need High Court Probate. A housing society may still ask for it
+                    on a high-value flat.
                   </span>
                 </li>
               </ul>
@@ -690,14 +668,14 @@ export default function LegalHeirVsSuccessionClient() {
                 <span>STATUTORY FOUNDATION</span>
               </div>
               <h2 className="text-xl sm:text-2xl md:text-3xl font-extrabold text-slate-900 tracking-tight">
-                1. Legal Rules: Estate Act vs Revenue Codes
+                1. Legal Rules: Succession Act vs Revenue Codes
               </h2>
               <div className="space-y-3 text-slate-700 leading-relaxed text-sm md:text-base">
                 <p>
                   When a family member passes away in India, grief is quickly compounded by bureaucratic
                   hurdles. Financial institutions, government offices, and real estate registrars demand
-                  proof of estate before releasing funds or mutating asset. However, Indian law does
-                  not have a single universal post-death paper.
+                  proof of inheritance before releasing funds or mutating property. However, Indian law does
+                  not have a single universal post-death certificate.
                 </p>
                 <p>
                   Instead, Indian succession is split between two distinct legal regimes:
@@ -705,19 +683,19 @@ export default function LegalHeirVsSuccessionClient() {
                 <ul className="list-disc pl-5 space-y-1 text-sm text-slate-700">
                   <li>
                     <strong>Part X (Sections 370–390) of the Indian Succession Act, 1925:</strong> Empowers
-                    only a Civil Court (District Judge or Senior Civil Judge) to grant a Estate
-                    Paper for cash debts and securities. Under Section 381, this paper is
+                    only a Civil Court (District Judge or Senior Civil Judge) to grant a Succession
+                    Certificate for movable debts and securities. Under Section 381, this certificate is
                     strong against all debtors and indemnifies the bank.
                   </li>
                   <li>
-                    <strong>State Land Revenue Codes &amp; Office Circulars:</strong> Authorize local
+                    <strong>State Land Revenue Codes &amp; Administrative Circulars:</strong> Authorize local
                     executive revenue officers (Tehsildar, Talukdar, or SDM) to issue a Legal Heir
-                    Paper (Varisanu / Varisu) or Surviving Member Paper (SMC). This paper
-                    is purely office and does not establish strong legal ownership.
+                    Certificate (Varisanu / Varisu) or Surviving Member Certificate (SMC). This document
+                    is purely administrative and does not establish strong legal ownership.
                   </li>
                 </ul>
                 <p>
-                  Applying to the wrong office wastes months of valuable time and thousands of rupees in
+                  Applying to the wrong authority wastes months of valuable time and thousands of rupees in
                   fruitless visits. Use the free tool below to get the exact legal path for your
                   specific assets and state.
                 </p>
@@ -731,12 +709,12 @@ export default function LegalHeirVsSuccessionClient() {
                 <span>INTERACTIVE 4-CLICK DECISION TOOL</span>
               </div>
               <h3 className="text-xl sm:text-2xl md:text-3xl font-extrabold text-slate-900 tracking-tight">
-                2. Free Decision Tool: Find Required Paper
+                2. Free Decision Tool: Find Required Document
               </h3>
               <p className="text-slate-700 leading-relaxed text-sm md:text-base">
                 Select your State, Asset Type, Monetary Value, and Nomination status. The diagnostic engine
                 cross-references the Indian Succession Act, RBI Master Directions, and SEBI regulations to
-                display the exact paper needed.
+                display the exact document needed.
               </p>
 
               {/* Wizard Container */}
@@ -748,7 +726,7 @@ export default function LegalHeirVsSuccessionClient() {
                     <label className="text-xs font-black text-slate-900 uppercase tracking-wider flex items-center justify-between">
                       <span className="flex items-center gap-1.5">
                         <MapPin className="w-3.5 h-3.5 text-[#C65378]" />
-                        <span>Step 1: Area &amp; State</span>
+                        <span>Step 1: Jurisdiction &amp; State</span>
                       </span>
                       <span className="text-[11px] text-slate-600 font-normal">
                         Affects Court Fees &amp; Probate Rules
@@ -856,7 +834,7 @@ export default function LegalHeirVsSuccessionClient() {
                         <span>Step 2: Asset Category &amp; Nature</span>
                       </span>
                       <span className="text-[11px] text-slate-600 font-normal">
-                        Cash vs Land Legal Scope
+                        Movable vs Immovable Legal Scope
                       </span>
                     </label>
                     <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-2">
@@ -910,7 +888,7 @@ export default function LegalHeirVsSuccessionClient() {
                           <span>Real Estate</span>
                         </div>
                         <p className="text-[11px] opacity-80">
-                          Apartment, flat, family house, farm plot, shop
+                          Apartment, flat, ancestral house, farm plot, shop
                         </p>
                       </button>
 
@@ -992,7 +970,7 @@ export default function LegalHeirVsSuccessionClient() {
                         }`}
                       >
                         <div className="font-extrabold">₹15L to ₹50 Lakhs</div>
-                        <div className="text-[10px] opacity-80">Court Paper Zone</div>
+                        <div className="text-[10px] opacity-80">Court Certificate Zone</div>
                       </button>
 
                       <button
@@ -1041,7 +1019,7 @@ export default function LegalHeirVsSuccessionClient() {
                         <span>Step 4: Will, Nominee &amp; Heir Concord</span>
                       </span>
                       <span className="text-[11px] text-slate-600 font-normal">
-                        Triggers Court Fights Risk
+                        Triggers Litigation Risk
                       </span>
                     </label>
                     <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2">
@@ -1054,7 +1032,7 @@ export default function LegalHeirVsSuccessionClient() {
                             : "bg-slate-50 text-slate-700 border-slate-200 hover:bg-slate-100"
                         }`}
                       >
-                        <div className="font-extrabold">Filed Nominee Active</div>
+                        <div className="font-extrabold">Registered Nominee Active</div>
                         <div className="text-[10px] opacity-80">Bank/Demat has valid nominee on file</div>
                       </button>
 
@@ -1080,8 +1058,8 @@ export default function LegalHeirVsSuccessionClient() {
                             : "bg-slate-50 text-slate-700 border-slate-200 hover:bg-slate-100"
                         }`}
                       >
-                        <div className="font-extrabold">Filed Will Signed</div>
-                        <div className="text-[10px] opacity-80">Named Executor / Sole Heir</div>
+                        <div className="font-extrabold">Registered Will Signed</div>
+                        <div className="text-[10px] opacity-80">Named Executor / Sole Beneficiary</div>
                       </button>
 
                       <button
@@ -1094,7 +1072,7 @@ export default function LegalHeirVsSuccessionClient() {
                         }`}
                       >
                         <div className="font-extrabold">Plain Paper / Notarized Will</div>
-                        <div className="text-[10px] opacity-80">Plain Will paper</div>
+                        <div className="text-[10px] opacity-80">Unregistered testamentary paper</div>
                       </button>
 
                       <button
@@ -1106,7 +1084,7 @@ export default function LegalHeirVsSuccessionClient() {
                             : "bg-rose-50/60 text-rose-900 border-rose-200 hover:bg-rose-100"
                         }`}
                       >
-                        <div className="font-extrabold">Hostile Siblings / Heir Fight</div>
+                        <div className="font-extrabold">Hostile Siblings / Heir Dispute</div>
                         <div className="text-[10px] opacity-90">
                           One or more legal heirs refuse to sign NOCs or claim unequal shares
                         </div>
@@ -1162,7 +1140,7 @@ export default function LegalHeirVsSuccessionClient() {
                     <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 pt-2 text-xs">
                       <div className="p-3.5 rounded-2xl bg-white/10 backdrop-blur-xs border border-white/10 space-y-1">
                         <div className="text-[10px] font-bold text-white/70 uppercase tracking-wider">
-                          Issuing Office
+                          Issuing Authority
                         </div>
                         <div className="font-extrabold text-white">{decision.issuingAuthority}</div>
                       </div>
@@ -1236,7 +1214,7 @@ export default function LegalHeirVsSuccessionClient() {
                         className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full bg-[#C65378] hover:bg-[#a33b5c] text-white font-extrabold text-xs shadow-md transition-transform hover:-translate-y-0.5"
                       >
                         <PhoneCall className="w-3.5 h-3.5" />
-                        <span>Consult Estate Lawyer</span>
+                        <span>Consult Succession Lawyer</span>
                       </Link>
                       <button
                         onClick={handleStartDraft}
@@ -1279,11 +1257,11 @@ export default function LegalHeirVsSuccessionClient() {
                 <span>STATUTORY COMPARISON MATRIX</span>
               </div>
               <h3 className="text-xl sm:text-2xl md:text-3xl font-extrabold text-slate-900 tracking-tight">
-                3. Detailed Comparison: Five Key Post-Death Papers
+                3. Detailed Comparison: Five Key Post-Death Documents
               </h3>
               <p className="text-slate-700 leading-relaxed text-sm md:text-base">
-                Understanding the legal distinctions between these five papers prevents
-                local errors and institutional rejections.
+                Understanding the legal distinctions between these five certificates prevents
+                jurisdictional errors and institutional rejections.
               </p>
 
               {/* Responsive Table Wrapper */}
@@ -1293,16 +1271,16 @@ export default function LegalHeirVsSuccessionClient() {
                     <tr className="bg-slate-900 text-white divide-x divide-slate-800">
                       <th className="p-3.5 font-bold uppercase tracking-wider w-[18%]">Feature / Parameter</th>
                       <th className="p-3.5 font-bold uppercase tracking-wider w-[20%] text-rose-300">
-                        Legal Heir Paper (LHC)
+                        Legal Heir Certificate (LHC)
                       </th>
                       <th className="p-3.5 font-bold uppercase tracking-wider w-[21%] text-emerald-300">
-                        Estate Paper (SC)
+                        Succession Certificate (SC)
                       </th>
                       <th className="p-3.5 font-bold uppercase tracking-wider w-[21%]">
                         Probate of Will
                       </th>
                       <th className="p-3.5 font-bold uppercase tracking-wider w-[20%]">
-                        Surviving Member Paper
+                        Surviving Member Certificate
                       </th>
                     </tr>
                   </thead>
@@ -1314,49 +1292,49 @@ export default function LegalHeirVsSuccessionClient() {
                         Indian Succession Act, 1925 (Part X s. 370)
                       </td>
                       <td className="p-3.5">Indian Succession Act, 1925 (Part VIII s. 217)</td>
-                      <td className="p-3.5">Delhi Revenue Office e-District Rules</td>
+                      <td className="p-3.5">Delhi Revenue Department e-District Rules</td>
                     </tr>
                     <tr className="hover:bg-slate-50/80 transition-colors">
-                      <td className="p-3.5 font-bold text-slate-900 bg-slate-50/60">Issuing Office</td>
+                      <td className="p-3.5 font-bold text-slate-900 bg-slate-50/60">Issuing Authority</td>
                       <td className="p-3.5">Tehsildar / Talukdar / RDO / e-District</td>
                       <td className="p-3.5 font-semibold text-slate-900 bg-emerald-50/40">
                         Civil Judge / District Judge Court
                       </td>
-                      <td className="p-3.5">High Court / District Court (Will)</td>
+                      <td className="p-3.5">High Court / District Court (Testamentary)</td>
                       <td className="p-3.5">SDM / Tehsildar (Delhi Revenue Dept)</td>
                     </tr>
                     <tr className="hover:bg-slate-50/80 transition-colors">
                       <td className="p-3.5 font-bold text-slate-900 bg-slate-50/60">Asset Scope</td>
-                      <td className="p-3.5">Office &amp; Revenue Record Name Change</td>
+                      <td className="p-3.5">Administrative &amp; Revenue Record Mutation</td>
                       <td className="p-3.5 font-semibold text-rose-700 bg-emerald-50/40">
-                        Strictly Cash (Debts, Banks, Shares, FDs)
+                        Strictly Movable (Debts, Banks, Shares, FDs)
                       </td>
-                      <td className="p-3.5">Both Cash and Land Assets in Will</td>
-                      <td className="p-3.5">Delhi City &amp; SRO Land Name Change</td>
+                      <td className="p-3.5">Both Movable and Immovable Assets in Will</td>
+                      <td className="p-3.5">Delhi Municipal &amp; SRO Land Mutation</td>
                     </tr>
                     <tr className="hover:bg-slate-50/80 transition-colors">
                       <td className="p-3.5 font-bold text-slate-900 bg-slate-50/60">Strong Title Proof</td>
-                      <td className="p-3.5 text-rose-600 font-semibold">No (Fiscal / Office only)</td>
+                      <td className="p-3.5 text-rose-600 font-semibold">No (Fiscal / Administrative only)</td>
                       <td className="p-3.5 text-emerald-700 font-bold bg-emerald-50/40">
                         Yes for Debts (Sec 381 Full Indemnity)
                       </td>
                       <td className="p-3.5 text-emerald-700 font-bold">Yes (Judgment in Rem)</td>
-                      <td className="p-3.5 text-rose-600 font-semibold">No (Office only)</td>
+                      <td className="p-3.5 text-rose-600 font-semibold">No (Administrative only)</td>
                     </tr>
                     <tr className="hover:bg-slate-50/80 transition-colors">
                       <td className="p-3.5 font-bold text-slate-900 bg-slate-50/60">Bank Acceptance</td>
                       <td className="p-3.5">Only for Small Balances (&lt; ₹5L) with Indemnity</td>
                       <td className="p-3.5 font-bold text-slate-900 bg-emerald-50/40">
-                        100% Needed for Large Non-Nominee Balances
+                        100% Mandatory for Large Non-Nominee Balances
                       </td>
-                      <td className="p-3.5 font-bold text-slate-900">100% Needed if Will Bequests Funds</td>
+                      <td className="p-3.5 font-bold text-slate-900">100% Mandatory if Will Bequests Funds</td>
                       <td className="p-3.5">Accepted in Delhi for claims with Indemnity</td>
                     </tr>
                     <tr className="hover:bg-slate-50/80 transition-colors">
                       <td className="p-3.5 font-bold text-slate-900 bg-slate-50/60">SEBI Demat &gt; ₹15L</td>
                       <td className="p-3.5 text-rose-600 font-semibold">Rejected by RTAs (CAMS/KFin)</td>
                       <td className="p-3.5 text-emerald-700 font-bold bg-emerald-50/40">
-                        Needed under SEBI Circular
+                        Mandatory under SEBI Circular
                       </td>
                       <td className="p-3.5 text-emerald-700 font-bold">Accepted under SEBI Circular</td>
                       <td className="p-3.5 text-rose-600 font-semibold">Rejected if &gt; ₹15 Lakhs</td>
@@ -1365,9 +1343,9 @@ export default function LegalHeirVsSuccessionClient() {
                       <td className="p-3.5 font-bold text-slate-900 bg-slate-50/60">Newspaper Citation</td>
                       <td className="p-3.5">Not Required (Local Notice Board)</td>
                       <td className="p-3.5 font-semibold text-slate-900 bg-emerald-50/40">
-                        Needed (English &amp; Vernacular Dailies)
+                        Mandatory (English &amp; Vernacular Dailies)
                       </td>
-                      <td className="p-3.5 font-semibold text-slate-900">Needed (Official Gazette / Dailies)</td>
+                      <td className="p-3.5 font-semibold text-slate-900">Mandatory (Official Gazette / Dailies)</td>
                       <td className="p-3.5">Not Required</td>
                     </tr>
                     <tr className="hover:bg-slate-50/80 transition-colors">
@@ -1411,12 +1389,12 @@ export default function LegalHeirVsSuccessionClient() {
                   <div className="p-4 rounded-2xl bg-white border border-slate-200/90 shadow-xs space-y-2">
                     <div className="font-extrabold text-sm text-slate-900 flex items-center gap-1.5">
                       <CheckCircle2 className="w-4 h-4 text-emerald-600" />
-                      <span>When There IS a Filed Nominee</span>
+                      <span>When There IS a Registered Nominee</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
                       Under Section 45ZA to 45ZF of the Banking Regulation Act, 1949, the bank must settle
                       the claim to the nominee within <strong>15 days</strong> of receiving the death
-                      paper and KYC. The bank CANNOT demand a estate paper, probate, or
+                      certificate and KYC. The bank CANNOT demand a succession certificate, probate, or
                       sureties unless restrained by a civil court injunction.
                     </p>
                   </div>
@@ -1424,22 +1402,22 @@ export default function LegalHeirVsSuccessionClient() {
                   <div className="p-4 rounded-2xl bg-white border border-slate-200/90 shadow-xs space-y-2">
                     <div className="font-extrabold text-sm text-slate-900 flex items-center gap-1.5">
                       <AlertTriangle className="w-4 h-4 text-[#C65378]" />
-                      <span>When There is NO Nominee (No-Will)</span>
+                      <span>When There is NO Nominee (Intestate)</span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
                       For accounts without nomination, RBI mandates each bank to fix a Board-approved
                       threshold (typically ₹5 Lakhs for public banks, up to ₹15 Lakhs for private banks)
                       where claims can be settled on an Indemnity Bond with two sureties. If the balance
-                      exceeds this limit, banks legally insist on a <strong>Estate Paper</strong>.
+                      exceeds this limit, banks legally insist on a <strong>Succession Certificate</strong>.
                     </p>
                   </div>
                 </div>
                 <p>
                   <strong>Why Section 381 Matters to Banks:</strong> Under Section 381 of the Indian
-                  Estate Act, 1925, payment made by a debtor (bank) to the holder of a Estate
-                  Paper affords full indemnity against all claims. If a bank pays based on a Tehsildar
-                  paper and an estranged child or second wife surfaces later, the bank can be sued for
-                  wrongful disbursement. A Estate Paper protects the bank from all future court fights.
+                  Succession Act, 1925, payment made by a debtor (bank) to the holder of a Succession
+                  Certificate affords full indemnity against all claims. If a bank pays based on a Tehsildar
+                  certificate and an estranged child or second wife surfaces later, the bank can be sued for
+                  wrongful disbursement. A Succession Certificate protects the bank from all future litigation.
                 </p>
               </div>
             </section>
@@ -1451,23 +1429,23 @@ export default function LegalHeirVsSuccessionClient() {
                 <span>SEBI CAPITAL MARKET RULES</span>
               </div>
               <h3 className="text-xl sm:text-2xl md:text-3xl font-extrabold text-slate-900 tracking-tight">
-                5. Demat &amp; Mutual Funds: SEBI Simplified Transfer
+                5. Demat &amp; Mutual Funds: SEBI Simplified Transmission
               </h3>
               <div className="space-y-3 text-slate-700 leading-relaxed text-sm md:text-base">
                 <p>
-                  For physical share papers, demat accounts with CDSL or NSDL, and mutual fund units
+                  For physical share certificates, demat accounts with CDSL or NSDL, and mutual fund units
                   serviced by CAMS or KFintech, the Securities and Exchange Board of India (SEBI) has
-                  standardized transfer steps to protect genuine investors.
+                  standardized transmission processes to protect genuine investors.
                 </p>
                 <div className="p-5 rounded-2xl bg-white border border-slate-200/90 shadow-xs space-y-3">
                   <div className="font-extrabold text-sm text-slate-900">
-                    SEBI Two-Tier Transfer Framework (No Nominee Cases)
+                    SEBI Two-Tier Transmission Framework (No Nominee Cases)
                   </div>
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs">
                     <div className="p-3 bg-emerald-50/60 border border-emerald-100 rounded-xl space-y-1">
                       <div className="font-bold text-emerald-900">Portfolio Up to ₹15 Lakhs (Demat)</div>
                       <p className="text-slate-600">
-                        Transfer granted without court order. Requires Form ISR-5, Indemnity Bond
+                        Transmission granted without court order. Requires Form ISR-5, Indemnity Bond
                         (Annexure D) on non-judicial stamp paper with one surety, and NOC from non-claiming
                         heirs (Annexure C).
                       </p>
@@ -1476,17 +1454,17 @@ export default function LegalHeirVsSuccessionClient() {
                     <div className="p-3 bg-rose-50/60 border border-rose-100 rounded-xl space-y-1">
                       <div className="font-bold text-rose-900">Portfolio Exceeding ₹15 Lakhs</div>
                       <p className="text-slate-600">
-                        Court order strictly needed. Depository Participants (DPs) and RTAs must insist
-                        on a <strong>Civil Court Estate Paper</strong>, Probate of Will, or
-                        Letters of Care.
+                        Court order strictly mandatory. Depository Participants (DPs) and RTAs must insist
+                        on a <strong>Civil Court Succession Certificate</strong>, Probate of Will, or
+                        Letters of Administration.
                       </p>
                     </div>
                   </div>
                   <p className="text-xs text-slate-600 pt-1">
-                    *Note: For physical share papers, SEBI has fixed a lower threshold of ₹5 Lakhs per
-                    issuer company. For claiming shares transferred to the <strong>IEPF Office</strong>
-                    (Investor Education and Protection Fund), an unbending Estate Paper or Probate
-                    is mandated regardless of portfolio value if no nominee was filed.
+                    *Note: For physical share certificates, SEBI has fixed a lower threshold of ₹5 Lakhs per
+                    issuer company. For claiming shares transferred to the <strong>IEPF Authority</strong>
+                    (Investor Education and Protection Fund), an unbending Succession Certificate or Probate
+                    is mandated regardless of portfolio value if no nominee was registered.
                   </p>
                 </div>
               </div>
@@ -1499,12 +1477,12 @@ export default function LegalHeirVsSuccessionClient() {
                 <span>REAL ESTATE &amp; LAND RULES</span>
               </div>
               <h3 className="text-xl sm:text-2xl md:text-3xl font-extrabold text-slate-900 tracking-tight">
-                6. Land Asset: Revenue Name Change vs Civil Court
+                6. Immovable Property: Revenue Mutation vs Civil Court
               </h3>
               <div className="space-y-3 text-slate-700 leading-relaxed text-sm md:text-base">
                 <p>
-                  One of the most persistent errors made by asset buyers and heirs in India is applying
-                  for a Estate Paper for land, independent houses, or apartments.
+                  One of the most persistent errors made by property buyers and heirs in India is applying
+                  for a Succession Certificate for land, independent houses, or apartments.
                 </p>
                 <div className="p-4 rounded-2xl bg-amber-50/80 border border-amber-200 text-xs sm:text-sm text-amber-950 space-y-2">
                   <div className="font-extrabold flex items-center gap-2 text-amber-900">
@@ -1512,10 +1490,10 @@ export default function LegalHeirVsSuccessionClient() {
                     <span>Legal Exclusion: Section 370(1) Indian Succession Act</span>
                   </div>
                   <p className="leading-relaxed">
-                    Under Section 370(1), a Estate Paper can be granted ONLY in respect of any
+                    Under Section 370(1), a Succession Certificate can be granted ONLY in respect of any
                     &ldquo;debt or security&rdquo;. The Supreme Court and High Courts have consistently held
-                    that land asset is NOT a debt or security. Civil courts will dismiss any petition
-                    seeking a Estate Paper for farm land or flats.
+                    that immovable property is NOT a debt or security. Civil courts will dismiss any petition
+                    seeking a Succession Certificate for farm land or flats.
                   </p>
                 </div>
                 <div className="space-y-2 pt-2">
@@ -1526,27 +1504,27 @@ export default function LegalHeirVsSuccessionClient() {
                     <li className="flex items-start gap-2">
                       <Check className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
                       <span>
-                        <strong>If Deceased Left a Filed Will in Mumbai, Kolkata, or Chennai:</strong> You
-                        must file for <strong>Probate</strong> before the High Court. Society transfer and
-                        SRO name change cannot be signed without it (Section 213).
+                        <strong>If the Deceased Left a Will:</strong> Give the Will and death certificate to the
+                      society and the revenue office. <strong>Probate</strong> is a choice since December
+                      2025, and it helps if an heir objects.
                       </span>
                     </li>
                     <li className="flex items-start gap-2">
                       <Check className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
                       <span>
-                        <strong>If Deceased Left a Filed Will Outside Presidency Towns:</strong> In Delhi,
-                        UP, Bengaluru, and Pune, you can present the filed Will directly to the
-                        Tehsildar / SRO alongside legal heir death records for revenue name change without
-                        needed probate.
+                        <strong>If Deceased Left a Registered Will Outside Presidency Towns:</strong> In Delhi,
+                        UP, Bengaluru, and Pune, you can present the registered Will directly to the
+                        Tehsildar / SRO alongside legal heir death records for revenue mutation without
+                        mandatory probate.
                       </span>
                     </li>
                     <li className="flex items-start gap-2">
                       <Check className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
                       <span>
-                        <strong>If Deceased Died Without a Will (No-Will):</strong> Heirs obtain a
-                        <strong>Legal Heir Paper</strong> (or Surviving Member Paper in Delhi),
-                        execute a filed Release Deed / Split Deed among themselves, and
-                        apply for Khata / 7/12 / Patta name change.
+                        <strong>If Deceased Died Without a Will (Intestate):</strong> Heirs obtain a
+                        <strong>Legal Heir Certificate</strong> (or Surviving Member Certificate in Delhi),
+                        execute a registered Relinquishment Deed / Partition Deed among themselves, and
+                        apply for Khata / 7/12 / Patta mutation.
                       </span>
                     </li>
                   </ul>
@@ -1561,12 +1539,12 @@ export default function LegalHeirVsSuccessionClient() {
                 <span>LEGAL PROCEDURE GUIDE</span>
               </div>
               <h3 className="text-xl sm:text-2xl md:text-3xl font-extrabold text-slate-900 tracking-tight">
-                7. Step-by-Step SOP: Obtaining Estate Paper
+                7. Step-by-Step SOP: Obtaining Succession Certificate
               </h3>
               <div className="space-y-4">
                 <p className="text-slate-700 text-sm md:text-base leading-relaxed">
-                  When institutional thresholds or bank legal departments mandate a Civil Court Estate
-                  Paper under Section 370, follow this checked 6-step court fights protocol:
+                  When institutional thresholds or bank legal departments mandate a Civil Court Succession
+                  Certificate under Section 370, follow this checked 6-step litigation protocol:
                 </p>
 
                 <div className="space-y-3">
@@ -1576,12 +1554,12 @@ export default function LegalHeirVsSuccessionClient() {
                     </div>
                     <div className="space-y-1">
                       <div className="font-extrabold text-sm text-slate-900">
-                        Territorial Area &amp; Price Check Audit (Section 371)
+                        Territorial Jurisdiction &amp; Valuation Audit (Section 371)
                       </div>
                       <p className="text-xs text-slate-600 leading-relaxed">
-                        Identify the Senior Civil Judge or District Delegate having territorial area
-                        where the deceased ordinarily resided at the time of death, or where the cash
-                        assets are located. Collect bank price check papers, demat statements, and FD
+                        Identify the Senior Civil Judge or District Delegate having territorial jurisdiction
+                        where the deceased ordinarily resided at the time of death, or where the movable
+                        assets are located. Collect bank valuation certificates, demat statements, and FD
                         receipts.
                       </p>
                     </div>
@@ -1609,11 +1587,11 @@ export default function LegalHeirVsSuccessionClient() {
                     </div>
                     <div className="space-y-1">
                       <div className="font-extrabold text-sm text-slate-900">
-                        Notice Issuance &amp; Needed Newspaper Citations (Section 373)
+                        Notice Issuance &amp; Mandatory Newspaper Citations (Section 373)
                       </div>
                       <p className="text-xs text-slate-600 leading-relaxed">
                         The court issues notices to all named respondents and orders publication of citations
-                        in two daily newspapers (one English, one vernacular). A needed 30 to 45-day
+                        in two daily newspapers (one English, one vernacular). A mandatory 30 to 45-day
                         window is allowed for public objections.
                       </p>
                     </div>
@@ -1629,8 +1607,8 @@ export default function LegalHeirVsSuccessionClient() {
                       </div>
                       <p className="text-xs text-slate-600 leading-relaxed">
                         When no objections are received, the petitioner steps into the witness box to tender
-                        their examination-in-chief sworn note and produce original papers: Death
-                        Paper, Aadhaar cards, bank passbooks, and citation publication newspapers.
+                        their examination-in-chief affidavit and produce original documents: Death
+                        Certificate, Aadhaar cards, bank passbooks, and citation publication newspapers.
                       </p>
                     </div>
                   </div>
@@ -1644,7 +1622,7 @@ export default function LegalHeirVsSuccessionClient() {
                         Deposition of Ad Valorem Court Fees (Section 379)
                       </div>
                       <p className="text-xs text-slate-600 leading-relaxed">
-                        The judge pronounces judgment granting the paper. The petitioner deposits the
+                        The judge pronounces judgment granting the certificate. The petitioner deposits the
                         state-specific ad valorem court fee stamp papers or e-court fee receipt into court.
                       </p>
                     </div>
@@ -1656,11 +1634,11 @@ export default function LegalHeirVsSuccessionClient() {
                     </div>
                     <div className="space-y-1">
                       <div className="font-extrabold text-sm text-slate-900">
-                        Sealing &amp; Signing of Final Paper (Section 374)
+                        Sealing &amp; Signing of Final Certificate (Section 374)
                       </div>
                       <p className="text-xs text-slate-600 leading-relaxed">
-                        The court registrar draws up the final Estate Paper bearing the seal of the
-                        Civil Court and signature of the Judge. This paper is served upon banks and
+                        The court registrar draws up the final Succession Certificate bearing the seal of the
+                        Civil Court and signature of the Judge. This document is served upon banks and
                         companies for full disbursement.
                       </p>
                     </div>
@@ -1680,7 +1658,7 @@ export default function LegalHeirVsSuccessionClient() {
               </h3>
               <div className="space-y-3 text-slate-700 leading-relaxed text-sm md:text-base">
                 <p>
-                  Court fee for estate papers is a state subject under Entry 3 of List II of the
+                  Court fee for succession certificates is a state subject under Entry 3 of List II of the
                   Seventh Schedule to the Constitution of India. The fee is charged as an ad valorem
                   percentage of the total estate value specified in the petition schedule.
                 </p>
@@ -1712,7 +1690,7 @@ export default function LegalHeirVsSuccessionClient() {
                         <td className="p-3 font-bold text-slate-900">Karnataka (Bengaluru)</td>
                         <td className="p-3">2.5% to 6% graduated slabs</td>
                         <td className="p-3 text-rose-700 font-semibold">No Upper Cap</td>
-                        <td className="p-3">Karnataka Court Fees &amp; Suits Price Check Act, 1958</td>
+                        <td className="p-3">Karnataka Court Fees &amp; Suits Valuation Act, 1958</td>
                       </tr>
                       <tr className="hover:bg-slate-50">
                         <td className="p-3 font-bold text-slate-900">West Bengal (Kolkata)</td>
@@ -1738,7 +1716,7 @@ export default function LegalHeirVsSuccessionClient() {
 
                 <p className="text-xs text-slate-600">
                   Tip: In high-value demat and bank claims in Maharashtra, the ₹75,000 court fee cap makes
-                  civil court estate papers significantly more cost-effective than other states
+                  civil court succession certificates significantly more cost-effective than other states
                   where 4% to 5% uncapped fees can amount to several lakhs.
                 </p>
               </div>
@@ -1767,7 +1745,7 @@ export default function LegalHeirVsSuccessionClient() {
                   </div>
                   <p className="text-xs text-slate-600 leading-relaxed">
                     A father passed away in Rohini, Delhi leaving ₹28 Lakhs in SBI fixed deposits with no
-                    nominee. The two sons spent 3 months obtaining a Tehsildar Legal Heir Paper. The SBI
+                    nominee. The two sons spent 3 months obtaining a Tehsildar Legal Heir Certificate. The SBI
                     branch manager rejected it, citing internal policy capping non-nominee indemnity claims at
                     ₹5 Lakhs.
                   </p>
@@ -1778,7 +1756,7 @@ export default function LegalHeirVsSuccessionClient() {
                     </div>
                     <div className="flex justify-between">
                       <span className="text-slate-600">Correct Legal Remedy:</span>
-                      <span className="font-bold text-slate-900">Section 370 Estate Paper</span>
+                      <span className="font-bold text-slate-900">Section 370 Succession Certificate</span>
                     </div>
                     <div className="pt-1 text-emerald-700 font-bold flex justify-between border-t border-slate-200">
                       <span>Final Court Order:</span>
@@ -1799,8 +1777,8 @@ export default function LegalHeirVsSuccessionClient() {
                   </div>
                   <p className="text-xs text-slate-600 leading-relaxed">
                     A deceased mother left listed equity shares worth ₹65 Lakhs in a Zerodha demat account
-                    without nomination. The heirs attempted transfer via Form ISR-5 indemnity bond.
-                    Zerodha rejected the form because the portfolio exceeded the ₹15 Lakh SEBI cap.
+                    without nomination. The heirs attempted transmission via Form ISR-5 indemnity bond.
+                    Zerodha rejected the application because the portfolio exceeded the ₹15 Lakh SEBI cap.
                   </p>
                   <div className="p-3 bg-slate-50 rounded-xl text-xs space-y-1">
                     <div className="flex justify-between">
@@ -1813,7 +1791,7 @@ export default function LegalHeirVsSuccessionClient() {
                     </div>
                     <div className="pt-1 text-emerald-700 font-bold flex justify-between border-t border-slate-200">
                       <span>Outcome:</span>
-                      <span>Bombay City Civil Court granted paper; 100% shares transmitted</span>
+                      <span>Bombay City Civil Court granted certificate; 100% shares transmitted</span>
                     </div>
                   </div>
                 </div>
@@ -1827,7 +1805,7 @@ export default function LegalHeirVsSuccessionClient() {
                 <span>COPY-PASTEABLE LEGAL ASSETS</span>
               </div>
               <h3 className="text-xl sm:text-2xl md:text-3xl font-extrabold text-slate-900 tracking-tight">
-                10. Copy-Paste Legal Formats &amp; Paper Checklist
+                10. Copy-Paste Legal Formats &amp; Document Checklist
               </h3>
 
               {/* Template Box 1: Bank Deceased Claim Indemnity Bond */}
@@ -1993,21 +1971,21 @@ Petitioner Signature: __________________`,
                       POWERED BY AMA LEGAL SOLUTIONS
                     </div>
                     <div className="text-xl sm:text-2xl font-black text-slate-900">
-                      WillDrafting.in Estate &amp; Will Bench
+                      WillDrafting.in Succession &amp; Testamentary Bench
                     </div>
                   </div>
                   <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-emerald-50 border border-emerald-200 text-emerald-800 text-xs font-bold">
                     <ShieldCheck className="w-4 h-4 text-emerald-600" />
-                    <span>Bar Council Checked Estate Counsel</span>
+                    <span>Bar Council Checked Succession Counsel</span>
                   </div>
                 </div>
 
                 <p className="text-xs sm:text-sm text-slate-700 leading-relaxed">
-                  WillDrafting.in is India&rsquo;s leading estate planning and estate technology
-                  platform, powered by AMA Legal Solutions. Our multidisciplinary Will bench
+                  WillDrafting.in is India&rsquo;s leading estate planning and succession technology
+                  platform, powered by AMA Legal Solutions. Our multidisciplinary testamentary bench
                   comprises senior lawyers practicing across High Courts, District Courts, and Revenue
-                  Tribunals. We have structured over 15,000 fight-proof Wills and successfully assisted
-                  hundreds of families in securing Estate Papers, uncontested High Court probates,
+                  Tribunals. We have structured over 15,000 dispute-proof Wills and successfully assisted
+                  hundreds of families in securing Succession Certificates, uncontested High Court probates,
                   and expedited bank deceased claim settlements pan-India.
                 </p>
 
@@ -2017,7 +1995,7 @@ Petitioner Signature: __________________`,
                     href="/services/succession-certificate"
                     className="p-3 rounded-xl bg-slate-50 hover:bg-rose-50 border border-slate-200 hover:border-rose-200 transition-colors flex items-center justify-between"
                   >
-                    <span>Estate Paper Petition Desk</span>
+                    <span>Succession Certificate Petition Desk</span>
                     <ArrowRight className="w-3.5 h-3.5 text-[#C65378]" />
                   </Link>
                   <Link
@@ -2045,7 +2023,7 @@ Petitioner Signature: __________________`,
                 <span>DIRECT ANSWERS</span>
               </div>
               <h3 className="text-xl sm:text-2xl md:text-3xl font-extrabold text-slate-900 tracking-tight">
-                12. Frequently Asked Questions: Estate &amp; Heirship
+                12. Frequently Asked Questions: Succession &amp; Heirship
               </h3>
 
               <div className="space-y-3">
@@ -2114,7 +2092,7 @@ Petitioner Signature: __________________`,
                     rel="noopener noreferrer"
                     className="inline-flex items-center gap-1.5 px-3 py-2 rounded-lg bg-slate-100 text-slate-800 hover:bg-slate-200 font-semibold"
                   >
-                    <span>SEBI Transfer of Securities Master Circular</span>
+                    <span>SEBI Transmission of Securities Master Circular</span>
                     <ExternalLink className="w-3 h-3" />
                   </a>
                   <a
@@ -2141,14 +2119,14 @@ Petitioner Signature: __________________`,
                     rel="noopener noreferrer"
                     className="inline-flex items-center gap-1.5 px-3 py-2 rounded-lg bg-slate-100 text-slate-800 hover:bg-slate-200 font-semibold"
                   >
-                    <span>Bombay High Court Will Office</span>
+                    <span>Bombay High Court Testamentary Department</span>
                     <ExternalLink className="w-3 h-3" />
                   </a>
                 </div>
 
                 <div className="pt-3 border-t border-slate-100 space-y-2">
                   <div className="font-bold text-slate-900 uppercase tracking-wider text-[11px]">
-                    Related WillDrafting Tools &amp; Estate Guides
+                    Related WillDrafting Tools &amp; Succession Guides
                   </div>
                   <div className="flex flex-wrap gap-2">
                     <Link
@@ -2173,7 +2151,7 @@ Petitioner Signature: __________________`,
                       href="/tools/capital-gains-tax-calculator-inherited-property"
                       className="px-3 py-1.5 rounded-lg bg-slate-100 text-slate-800 hover:bg-rose-50 hover:text-rose-800 font-bold"
                     >
-                      Inherited Asset Capital Gains Tool
+                      Inherited Property Capital Gains Tool
                     </Link>
                     <Link
                       href="/tools/will-validity-section-63-audit-checker"
@@ -2222,13 +2200,13 @@ Petitioner Signature: __________________`,
                 <div>
                   <div className="font-extrabold text-slate-900 text-sm">Lawyer Anuj Anand Malik</div>
                   <div className="text-[11px] font-bold text-[#C65378] uppercase tracking-wider">
-                    Senior Estate Counsel
+                    Senior Succession Counsel
                   </div>
                 </div>
               </div>
               <p className="text-xs text-slate-600 leading-relaxed">
-                Expert in Indian succession jurisprudence, High Court Will proceedings,
-                Estate Paper petitions under Section 370, and cross-border estate fights.
+                Expert in Indian succession jurisprudence, High Court testamentary proceedings,
+                Succession Certificate petitions under Section 370, and cross-border estate disputes.
               </p>
               <div className="pt-2 border-t border-slate-100 flex items-center justify-between text-[11px] font-bold text-slate-700">
                 <span>AMA Legal Solutions</span>
@@ -2252,8 +2230,8 @@ Petitioner Signature: __________________`,
                 </h3>
                 <p className="text-xs text-white/80 leading-relaxed">
                   Without a Will, your family will spend ₹75,000+ in court fees and endure 9 months of
-                  hearings to claim their own estate. A legally filed Will eliminates estate
-                  papers completely.
+                  hearings to claim their own inheritance. A legally registered Will eliminates succession
+                  certificates completely.
                 </p>
                 <button
                   onClick={handleStartDraft}
@@ -2275,18 +2253,18 @@ Petitioner Signature: __________________`,
                   <span>CIVIL COURT PETITION DESK</span>
                 </div>
                 <h4 className="font-black text-slate-900 text-sm leading-snug">
-                  Facing Bank Rejection or Disputed Estate?
+                  Facing Bank Rejection or Disputed Succession?
                 </h4>
                 <p className="text-xs text-slate-600 leading-relaxed">
-                  Our Will litigators file Section 372 petitions, publish court citations, and
-                  obtain Estate Papers and High Court probates pan-India.
+                  Our testamentary litigators file Section 372 petitions, publish court citations, and
+                  obtain Succession Certificates and High Court probates pan-India.
                 </p>
                 <Link
                   href="/contact"
                   className="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-full bg-slate-900 hover:bg-slate-800 text-white font-bold text-xs transition-colors"
                 >
                   <PhoneCall className="w-3.5 h-3.5" />
-                  <span>Schedule Lawyer Talk</span>
+                  <span>Schedule Lawyer Consultation</span>
                 </Link>
               </div>
 
@@ -2299,7 +2277,7 @@ Petitioner Signature: __________________`,
                   <li className="flex items-start gap-2">
                     <Check className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
                     <span>
-                      <strong>Part X Precision:</strong> Distinguishes cash debts from land land.
+                      <strong>Part X Precision:</strong> Distinguishes movable debts from immovable land.
                     </span>
                   </li>
                   <li className="flex items-start gap-2">

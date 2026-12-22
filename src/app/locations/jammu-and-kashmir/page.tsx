@@ -85,7 +85,7 @@ const JK_FAQS = [
   },
   {
     q: "Is probate compulsory for a Will in Jammu and Kashmir?",
-    a: "No. Under Section 213 read with Section 57 of the Indian Succession Act, 1925, court probate is mandatory only within the historical presidency towns of Mumbai, Kolkata, and Chennai. The High Court of Jammu & Kashmir and Ladakh has held that probate is non-compulsory in J&K for Hindu, Sikh, Jain, Buddhist, and Christian testators, permitting direct property mutation with a registered Will.",
+    a: "No. Probate is no longer mandatory anywhere in India. The Repealing and Amending Act, 2025 removed Section 213, the old rule for Mumbai, Kolkata, and Chennai. The High Court of Jammu & Kashmir and Ladakh has held that probate is non-compulsory in J&K for Hindu, Sikh, Jain, Buddhist, and Christian testators, permitting direct property mutation with a registered Will.",
   },
   {
     q: "How does Muslim Personal Law (Shariat) govern Will making in J&K?",
@@ -142,7 +142,7 @@ export default function JammuAndKashmirLocationPage() {
         url: canonicalUrl,
         name: "Will Drafting in Jammu & Kashmir: Online Will Guide",
         description:
-          "Draft a valid Will in Jammu and Kashmir. Guidance on post-2019 land laws, NGDRS J&K filing, and apple orchard or hotel asset estate.",
+          "Draft a valid Will in Jammu and Kashmir. Guidance on post-2019 land laws, NGDRS J&K registration, and apple orchard or hotel property succession.",
         isPartOf: {
           "@type": "WebSite",
           "@id": "https://www.willdrafting.in/#website",
@@ -189,7 +189,7 @@ export default function JammuAndKashmirLocationPage() {
         "@id": `${canonicalUrl}#legalservice`,
         name: "WillDrafting Jammu & Kashmir - Estate Planning & SRO Registration",
         description:
-          "Professional Will drafting, lawyer check, NGDRS J&K filing scheduling, and doorstep signing support across Srinagar, Jammu.",
+          "Professional Will drafting, lawyer check, NGDRS J&K registration scheduling, and doorstep signing support across Srinagar, Jammu.",
         url: canonicalUrl,
         image: imageUrl,
         email: "hello@willdrafting.in",
@@ -217,14 +217,14 @@ export default function JammuAndKashmirLocationPage() {
           { "@type": "City", name: "Samba" },
           { "@type": "City", name: "Reasi" },
         ],
-        priceRange: "₹1,990 - ₹9,990",
+        priceRange: "₹2,490 - ₹9,990",
         hasOfferCatalog: {
           "@type": "OfferCatalog",
           name: "Jammu & Kashmir Will Drafting & Registration Services",
           itemListElement: [
             {
               "@type": "Offer",
-              price: "1990",
+              price: "2490",
               priceCurrency: "INR",
               itemOffered: {
                 "@type": "Service",
@@ -264,7 +264,7 @@ export default function JammuAndKashmirLocationPage() {
             "@type": "HowToStep",
             position: 1,
             name: "Compile Asset Inventory and Successors",
-            text: "Paper your assets across J&K including home houses, Dal Lake shop hotels or houseboats, apple and walnut orchards, bank accounts, and investments. Nominate your executor and legal heirs.",
+            text: "Paper your assets across J&K including houses, Dal Lake commercial hotels or houseboats, apple and walnut orchards, bank accounts, and investments. Nominate your executor and legal beneficiaries.",
           },
           {
             "@type": "HowToStep",
@@ -282,7 +282,7 @@ export default function JammuAndKashmirLocationPage() {
             "@type": "HowToStep",
             position: 4,
             name: "Book NGDRS J&K Registration Slot",
-            text: "Schedule an online filing appointment on the NGDRS J&K portal (ngdrs.jk.gov.in) for your local SRO office and pay the requisite filing fee via e-Challan.",
+            text: "Schedule an online registration appointment on the NGDRS J&K portal (ngdrs.jk.gov.in) for your local SRO office and pay the requisite registration fee via e-Challan.",
           },
           {
             "@type": "HowToStep",

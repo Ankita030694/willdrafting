@@ -140,7 +140,7 @@ export default function WillFormatTamilPage() {
         name: "உயில் சாசனம் மாதிரி (Will Format in Tamil)",
         url: canonicalUrl,
         description:
-          "Bilingual Tamil and English legal Will draft format compliant with Section 63 of the Indian Succession Act 1925, Tamil Nadu Filing.",
+          "Bilingual Tamil and English legal Will draft format compliant with Section 63 of the Indian Succession Act 1925, Tamil Nadu Registration.",
         fileFormat: "text/html",
         isAccessibleForFree: true,
         image: imageUrl,
@@ -206,7 +206,7 @@ export default function WillFormatTamilPage() {
             name: "சென்னையில் உயிலுக்கு புரோபேட் (Probate) வாங்குவது கட்டாயமா?",
             acceptedAnswer: {
               "@type": "Answer",
-              text: "ஆம். இந்திய வாரிசுரிமை சட்டம் 1925 பிரிவு 213 மற்றும் 57-ன் படி, சென்னை மாநகராட்சி எல்லைக்குட்பட்ட அசையா சொத்துக்கள் தொடர்பாக எழுதப்படும் உயில்களுக்கு அல்லது சென்னை எல்லைக்குள் இயற்றப்படும் உயில்களுக்கு சென்னை உயர் நீதிமன்றத்தில் (Madras High Court Original Side) புரோபேட் அல்லது லெட்டர்ஸ் ஆப் அட்மினிஸ்ட்ரேஷன் பெறுவது கட்டாயமாகும். சென்னை தவிர்த்த பிற தமிழக மாவட்டங்களில் (கோவை, மதுரை, திருச்சி போன்றவை) இது கட்டாயமில்லை.",
+              text: "இல்லை. டிசம்பர் 2025 முதல் இந்தியாவில் எங்கும் புரோபேட் கட்டாயமில்லை. சென்னைக்கும் இது பொருந்தும். Repealing and Amending Act, 2025 சட்டம், இந்திய வாரிசுரிமை சட்டத்தின் பிரிவு 213-ஐ நீக்கியது. வாரிசுகளிடையே தகராறு இருந்தால் அல்லது வங்கி கேட்டால், விருப்பத்தின் பேரில் சென்னை உயர் நீதிமன்றத்தில் புரோபேட் பெறலாம். 20 டிசம்பர் 2025-க்கு முன் இறந்திருந்தால், முதலில் வழக்கறிஞரை அணுகவும்.",
             },
           },
           {
@@ -214,7 +214,7 @@ export default function WillFormatTamilPage() {
             name: "உயிலில் எத்தனை சாட்சிகள் கையெழுத்திட வேண்டும்?",
             acceptedAnswer: {
               "@type": "Answer",
-              text: "சட்டப்பிரிவு 63(c)-ன் படி குறைந்தது 2 சாட்சிகள் (Signing Witnesses) உயில் எழுதுபவர் கையெழுத்திடுவதை நேரில் பார்த்துவிட்டு கையெழுத்திட வேண்டும். சாட்சிகள் உயிலின் மூலம் சொத்து பலன் பெறும் பயனாளிகளாக (Heirs) இருக்கக்கூடாது.",
+              text: "சட்டப்பிரிவு 63(c)-ன் படி குறைந்தது 2 சாட்சிகள் (Attesting Witnesses) உயில் எழுதுபவர் கையெழுத்திடுவதை நேரில் பார்த்துவிட்டு கையெழுத்திட வேண்டும். சாட்சிகள் உயிலின் மூலம் சொத்து பலன் பெறும் பயனாளிகளாக (Beneficiaries) இருக்கக்கூடாது.",
             },
           },
           {
@@ -222,7 +222,7 @@ export default function WillFormatTamilPage() {
             name: "பூர்வீக சொத்தை உயில் மூலம் முழுமையாக எழுதி வைக்க முடியுமா?",
             acceptedAnswer: {
               "@type": "Answer",
-              text: "இல்லை. ஒருவர் தனது சுய சம்பாத்திய சொத்துக்களை (Self-Acquired Asset) மட்டுமே தனது விருப்பப்படி யாருக்கு வேண்டுமானாலும் உயில் மூலம் எழுதி வைக்க முடியும். பூர்வீக கூட்டு குடும்ப சொத்தில் (Family Asset) தனக்கு சட்டப்படி கிடைக்கக்கூடிய பிரிக்கப்படாத பங்குக்கு (Undivided Joint Share) மட்டுமே உயில் எழுத முடியும்.",
+              text: "இல்லை. ஒருவர் தனது சுய சம்பாத்திய சொத்துக்களை (Self-Acquired Property) மட்டுமே தனது விருப்பப்படி யாருக்கு வேண்டுமானாலும் உயில் மூலம் எழுதி வைக்க முடியும். பூர்வீக கூட்டு குடும்ப சொத்தில் (Ancestral Property) தனக்கு சட்டப்படி கிடைக்கக்கூடிய பிரிக்கப்படாத பங்குக்கு (Undivided Coparcenary Share) மட்டுமே உயில் எழுத முடியும்.",
             },
           },
           {

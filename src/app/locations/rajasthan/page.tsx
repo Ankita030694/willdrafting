@@ -77,35 +77,35 @@ export const metadata: Metadata = {
 const RAJASTHAN_FAQS = [
   {
     q: "Is Will registration mandatory in Rajasthan?",
-    a: "No. Under Section 18(e) of the Registration Act, 1908, registering a Will is optional in Rajasthan. A Will written or typed on plain paper and signed before two independent witnesses is legally binding. However, registering your Will at the local Sub-Registrar Office via the ePanjiyan Rajasthan portal enters it into official Book III records. This creates irrefutable government evidence, prevents family disputes, and expedites title mutation across JDA, UIT, and Apna Khata records.",
+    a: "No. Under Section 18(e) of the Registration Act, 1908, registering a Will is optional in Rajasthan. A Will written or typed on plain paper and signed before two neutral witnesses is binding. Still, registering your Will at the local Sub-Registrar Office via the ePanjiyan Rajasthan portal enters it into official Book III records. This creates irrefutable government evidence, prevents family disputes, and speeds up title mutation across JDA, UIT, and Apna Khata records.",
   },
   {
     q: "Is court probate required for a Will in Rajasthan?",
-    a: "No. Under Section 213 read with Section 57 of the Indian Succession Act, 1925, probate is mandatory only in the historical presidency towns of Mumbai, Kolkata, and Chennai. Rajasthan is a non-presidency state. The Rajasthan High Court, through its Principal Seat at Jodhpur and Bench at Jaipur, has consistently held that court probate is non-compulsory for Hindu, Sikh, Jain, and Buddhist Wills to establish testamentary succession.",
+    a: "No. Probate is no longer mandatory anywhere in India. The Repealing and Amending Act, 2025 removed Section 213, the old rule for Mumbai, Kolkata, and Chennai. The Rajasthan High Court, through its Principal Seat at Jodhpur and Bench at Jaipur, has consistently held that court probate is non-compulsory for Hindu, Sikh, Jain, and Buddhist Wills to establish testamentary succession.",
   },
   {
     q: "How does ancestral coparcenary property get handled in a Rajasthan Will?",
-    a: "Under Mitakshara Hindu law applicable across Rajasthan, ancestral property is owned jointly by all coparceners. A testator cannot bequeath the entire ancestral estate or ancestral haveli. However, under Section 30 of the Hindu Succession Act, 1956, a testator can lawfully bequeath their individual undivided coparcenary share alongside their self-acquired properties, protecting the rights of all heirs equally.",
+    a: "Under Mitakshara Hindu law applicable across Rajasthan, ancestral property is owned jointly by all coparceners. A testator cannot leave the entire ancestral estate or ancestral haveli. Still, under Section 30 of the Hindu Succession Act, 1956, a testator can lawfully leave their individual undivided coparcenary share alongside their self-acquired properties, protecting the rights of all heirs equally.",
   },
   {
-    q: "What is the official government fee to register a Will in Rajasthan?",
-    a: "Wills are completely exempt from stamp duty across the State under the Rajasthan Stamp Act, 1998. At Rajasthan Sub-Registrar offices, testators pay only a flat statutory registration fee of one hundred rupees. Nominal CSI and computer scanning charges of ₹100 to ₹200 apply. There is zero percentage-based property tax.",
+    q: "What is the government fee to register a Will in Rajasthan?",
+    a: "Wills are fully exempt from stamp duty across the State under the Rajasthan Stamp Act, 1998. At Rajasthan Sub-Registrar offices, testators pay only a flat statutory registration fee of one hundred rupees. Small CSI and computer scanning charges of ₹100 to ₹200 apply. There is zero percentage-based property tax.",
   },
   {
     q: "How does a registered Will help transfer JDA or UIT leasehold and freehold plots?",
-    a: "The Jaipur Development Authority (JDA) and Urban Improvement Trusts (UITs in Jodhpur, Udaipur, Kota, Ajmer, Bikaner, and Alwar) require genuine testamentary proof to substitute the deceased owner's name on 99-year leases or freehold pattas. A registered Will serves as primary proof before single window portals, eliminating lengthy succession litigation.",
+    a: "The Jaipur Development Authority (JDA) and Urban Improvement Trusts (UITs in Jodhpur, Udaipur, Kota, Ajmer, Bikaner, and Alwar) require genuine testamentary proof to substitute the deceased owner's name on 99-year leases or freehold pattas. A registered Will serves as primary proof before single window portals, ending lengthy succession litigation.",
   },
   {
     q: "How is agricultural land mutated on the Apna Khata portal through a Will?",
     a: "For agricultural farmland or rural revenue land, mutation (Namantran) is updated in the Jamabandi record through the Apna Khata Rajasthan portal (apnakhata.rajasthan.gov.in). The local Patwari and Tehsildar verify the Will and Death Certificate under the Rajasthan Land Revenue Act, 1956, officially entering the beneficiary's name in revenue records.",
   },
   {
-    q: "Can senior citizens in Rajasthan register a Will from home?",
-    a: "Yes. Under Section 31 of the Registration Act, 1908, senior citizens, bedridden persons, or medically unwell testators can request a home visit by the Sub-Registrar. A registered MBBS doctor must certify that the testator is mentally competent but physically unable to travel. The Sub-Registrar conducts doorstep biometric verification.",
+    q: "Can seniors in Rajasthan register a Will from home?",
+    a: "Yes. Under Section 31 of the Registration Act, 1908, seniors, bedridden persons, or medically unwell testators can request a home visit by the Sub-Registrar. A registered MBBS doctor must certify that the testator is mentally competent but physically unable to travel. The Sub-Registrar conducts doorstep biometric verification.",
   },
   {
     q: "Can Non-Resident Indians (NRIs) make a Will for properties in Rajasthan?",
-    a: "Yes. Many NRIs hold ancestral Havelis, heritage properties, or plots in Jaipur, Jodhpur, and Shekhawati. NRIs can draft a legally compliant Will online from overseas. They can execute it before two independent witnesses and have it apostilled, or register it before a Rajasthan Sub-Registrar during an India visit.",
+    a: "Yes. Many NRIs hold ancestral Havelis, heritage properties, or plots in Jaipur, Jodhpur, and Shekhawati. NRIs can draft a legally compliant Will online from overseas. They can execute it before two neutral witnesses and have it apostilled, or register it before a Rajasthan Sub-Registrar during an India visit.",
   },
 ];
 
@@ -134,7 +134,7 @@ export default function RajasthanLocationPage() {
         url: canonicalUrl,
         name: "Will Drafting in Rajasthan: Online Will & Asset Planning",
         description:
-          "Draft a valid Will in Rajasthan. Complete guidance on family asset estate, ePanjiyan portal filing, and Apna Khata revenue.",
+          "Draft a valid Will in Rajasthan. Complete guidance on ancestral property succession, ePanjiyan portal filing, and Apna Khata revenue.",
         isPartOf: {
           "@type": "WebSite",
           "@id": "https://www.willdrafting.in/#website",
@@ -181,7 +181,7 @@ export default function RajasthanLocationPage() {
         "@id": `${canonicalUrl}#legalservice`,
         name: "WillDrafting Rajasthan - Legal Estate Planning & SRO Registration",
         description:
-          "Professional Will drafting, lawyer check, ePanjiyan Rajasthan filing, and doorstep signing support across Jaipur, Jodhpur.",
+          "Expert Will drafting, lawyer check, ePanjiyan Rajasthan filing, and doorstep signing support across Jaipur, Jodhpur.",
         url: canonicalUrl,
         image: imageUrl,
         email: "hello@willdrafting.in",
@@ -208,14 +208,14 @@ export default function RajasthanLocationPage() {
           { "@type": "City", name: "Bhiwadi" },
           { "@type": "City", name: "Barmer" },
         ],
-        priceRange: "₹1,990 - ₹9,990",
+        priceRange: "₹2,490 - ₹9,990",
         hasOfferCatalog: {
           "@type": "OfferCatalog",
           name: "Rajasthan Will Drafting & Registration Services",
           itemListElement: [
             {
               "@type": "Offer",
-              price: "1990",
+              price: "2490",
               priceCurrency: "INR",
               itemOffered: {
                 "@type": "Service",
@@ -248,32 +248,32 @@ export default function RajasthanLocationPage() {
         "@id": `${canonicalUrl}#howto`,
         name: "How to Draft and Register a Will in Rajasthan",
         description:
-          "Five clear steps to create a legally binding Will and register it before the SRO in Rajasthan.",
+          "Five clear steps to create a binding Will and register it before the SRO in Rajasthan.",
         totalTime: "P3D",
         step: [
           {
             "@type": "HowToStep",
             position: 1,
             name: "List Your Assets and Beneficiaries",
-            text: "List your Rajasthan assets including JDA or UIT plots, Apna Khata farm land, bank deposits, mutual funds, and demat shares. Name your heirs and an executor.",
+            text: "List your Rajasthan properties including JDA or UIT plots, Apna Khata farm land, bank deposits, mutual funds, and demat shares. Name your beneficiaries and an executor.",
           },
           {
             "@type": "HowToStep",
             position: 2,
             name: "Draft Will with Legal Clauses",
-            text: "Draft your Will using our online legal platform or with a senior estate lawyer to clearly separate Mitakshara joint interest from self-acquired assets, including survivorship terms.",
+            text: "Draft your Will using our online legal platform or with a senior estate lawyer to clearly separate Mitakshara coparcenary interest from self-acquired assets, including survivorship terms.",
           },
           {
             "@type": "HowToStep",
             position: 3,
             name: "Execute Before Two Witnesses",
-            text: "Print the Will on plain A4 paper and sign each page in the direct physical presence of two independent adult witnesses who are not heirs.",
+            text: "Print the Will on plain A4 paper and sign each page in the direct physical presence of two neutral adult witnesses who are not beneficiaries.",
           },
           {
             "@type": "HowToStep",
             position: 4,
             name: "Book Rajasthan SRO Appointment on ePanjiyan Portal",
-            text: "Book an e-appointment on the ePanjiyan Rajasthan portal (epanjiyan.rajasthan.gov.in) for your local SRO circle and pay the nominal ₹100 filing fee through e-GRAS.",
+            text: "Book an e-appointment on the ePanjiyan Rajasthan portal (epanjiyan.rajasthan.gov.in) for your local SRO circle and pay the small ₹100 filing fee through e-GRAS.",
           },
           {
             "@type": "HowToStep",
