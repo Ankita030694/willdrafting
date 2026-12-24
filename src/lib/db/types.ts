@@ -188,7 +188,15 @@ export interface WillDoc {
   expiresAt?: Date | null;
 }
 
-export type WhatsAppTemplateName = "will_not_started" | "will_left_midway";
+/**
+ * `account_setup_steps` and `draft_progress_saved` are Meta "Utility" templates (one factual message
+ * per real event); `will_not_started` and `will_left_midway` are "Marketing" reminders.
+ */
+export type WhatsAppTemplateName =
+  | "account_setup_steps"
+  | "draft_progress_saved"
+  | "will_not_started"
+  | "will_left_midway";
 
 export type WhatsAppMessageStatus =
   | "sending"

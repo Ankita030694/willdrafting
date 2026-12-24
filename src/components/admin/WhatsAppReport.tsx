@@ -6,7 +6,7 @@ interface ReportRow {
   id: string;
   name: string;
   phone: string;
-  template: "will_not_started" | "will_left_midway";
+  template: "account_setup_steps" | "draft_progress_saved" | "will_not_started" | "will_left_midway";
   step: string | null;
   sentAt: string;
   status: "sending" | "sent" | "delivered" | "read" | "replied" | "failed";
@@ -33,6 +33,8 @@ const CARD: React.CSSProperties = {
 };
 
 const TEMPLATE_LABEL: Record<ReportRow["template"], string> = {
+  account_setup_steps: "Account set up",
+  draft_progress_saved: "Draft saved",
   will_not_started: "Not started",
   will_left_midway: "Left midway",
 };

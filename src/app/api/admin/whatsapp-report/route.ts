@@ -1,6 +1,7 @@
 import { NextResponse } from "next/server";
 import { auth } from "@/auth";
 import { funnelEventsCol, leadsCol, usersCol, whatsappMessagesCol, willsCol } from "@/lib/db/collections";
+import { getStepFromParam, STEP_WORDS } from "@/lib/questionnaireFlow";
 
 export const dynamic = "force-dynamic";
 
@@ -67,7 +68,12 @@ export async function GET() {
         name: account?.name || "Unknown",
         phone: m.phone.replace(/^91/, ""),
         template: m.template,
-        step: m.template === "will_left_midway" ? m.params["2"] ?? null : null,
+        step:
+          m.template === "will_left_midway"
+            ? m.params["2"] ?? null
+            : m.template === "draft_progress_saved"
+              ? STEP_WORDS[getStepFromParam(m.params["5"])] ?? null
+              : null,
         sentAt: sentAt.toISOString(),
         status: m.status,
         failedDetail: m.failedDetail ?? null,

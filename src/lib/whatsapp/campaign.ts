@@ -1,19 +1,27 @@
 import { ObjectId } from "mongodb";
 import { leadsCol, whatsappMessagesCol, willsCol } from "@/lib/db/collections";
 import type { LeadDoc, WhatsAppMessageDoc, WhatsAppTemplateName, WillDoc } from "@/lib/db/types";
-import { STEP_WORDS } from "@/lib/questionnaireFlow";
+import { getUrlForStep, STEP_WORDS } from "@/lib/questionnaireFlow";
 import type { WillDraftingState } from "@/lib/willDraftingStore";
 import { sendWatiTemplate, toWhatsAppNumber } from "@/lib/whatsapp/wati";
 
 /**
  * WhatsApp re-engagement for leads (paying customers live in `users` and are never messaged here).
  *
- *  A — signed up, filled nothing           → will_not_started: A1 1 h after signup, A2 2 days later
- *                                             at the hour they signed up.
- *  B — started the will, then stopped       → will_left_midway: B1 3 h after the last save, B2 3 days
- *                                             later at the hour they were active. Starts over when they
- *                                             save again, but only 7+ days after the last message.
- *  Backfill — one message, once, to leads that existed before consent was collected.
+ *  A — signed up, filled nothing           → A1 1 h after signup: account_setup_steps (Utility).
+ *                                             A2 2 days later at the hour they signed up:
+ *                                             will_not_started (Marketing).
+ *  B — started the will, then stopped       → B1 3 h after the last save: draft_progress_saved (Utility).
+ *                                             B2 3 days later at the hour they were active:
+ *                                             will_left_midway (Marketing). Starts over when they save
+ *                                             again, but only 7+ days after the last message.
+ *  Backfill — one Marketing message, once, to leads that existed before consent was collected.
+ *
+ * The first message of each sequence is a Utility template because Meta caps how many Marketing
+ * templates one person receives from all businesses and drops the rest (error 131049); Utility
+ * templates are not capped. Each Utility template states a fact about the account, once per event
+ * (one signup, one save). Do not reuse one as a timed reminder: Meta re-labels such templates as
+ * Marketing and can restrict every Utility template on the WhatsApp account.
  *
  * Every message needs: a valid Indian mobile, consent (except backfill), no opt-out, no invalid
  * number, no reply since the drop-off, an unverified will, at most 1 message per 24 h and 4 ever.
@@ -109,6 +117,31 @@ function resumeStep(will: WillDoc): number {
   return 8;
 }
 
+const MIDWAY_TEMPLATES = new Set<WhatsAppTemplateName>(["draft_progress_saved", "will_left_midway"]);
+
+/** "2 Nov 2026", in IST. */
+function istDate(d: Date): string {
+  return d.toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric", timeZone: "Asia/Kolkata" });
+}
+
+/** Section names for `draft_progress_saved`. Both lists are never empty: Meta rejects blank variables. */
+function draftSections(state: WillDraftingState | undefined): { filled: string; missing: string } {
+  const t = (state?.testator ?? {}) as unknown as Record<string, unknown>;
+  const sections: Array<[string, boolean]> = [
+    ["About You", ["dob", "address", "city", "pincode"].some((k) => has(t[k]))],
+    ["Family", (state?.familyMembers?.length ?? 0) > 0],
+    ["Assets", (state?.assets?.length ?? 0) > 0],
+    ["Allocations", (state?.allocations?.length ?? 0) > 0 || has(state?.residuaryBeneficiaryName)],
+    ["Executors", has(state?.executorPrimary?.name)],
+  ];
+  const filled = sections.filter(([, done]) => done).map(([name]) => name);
+  const missing = sections.filter(([, done]) => !done).map(([name]) => name);
+  return {
+    filled: filled.length ? filled.join(", ") : "Your first answers",
+    missing: missing.length ? missing.join(", ") : "Review and verification",
+  };
+}
+
 function firstName(name: string | undefined): string {
   const first = (String(name ?? "").trim().split(/\s+/)[0] ?? "").replace(/[^\p{L}\p{M}'-]+$/u, "");
   if (!first) return "there";
@@ -167,10 +200,27 @@ function planFor(
     phoneLast4: whatsappNumber.slice(-4),
     whatsappNumber,
   };
-  const forTemplate = (template: WhatsAppTemplateName): { template: WhatsAppTemplateName; params: Record<string, string> } =>
-    template === "will_left_midway"
-      ? { template, params: { "1": base.name, "2": STEP_WORDS[step] ?? "Details" } }
-      : { template, params: { "1": base.name } };
+  const forTemplate = (template: WhatsAppTemplateName): { template: WhatsAppTemplateName; params: Record<string, string> } => {
+    if (template === "will_left_midway") {
+      return { template, params: { "1": base.name, "2": STEP_WORDS[step] ?? "Details" } };
+    }
+    if (template === "draft_progress_saved") {
+      const sections = draftSections(will?.state);
+      return {
+        template,
+        params: {
+          "1": base.name,
+          "2": istDate(will?.updatedAt ?? now),
+          "3": sections.filled,
+          "4": sections.missing,
+          // The end of the button link: https://www.willdrafting.in/start/{{5}}
+          "5": getUrlForStep(step || 2).replace("/start/", ""),
+        },
+      };
+    }
+    // account_setup_steps and will_not_started take the first name only.
+    return { template, params: { "1": base.name } };
+  };
 
   // A failed attempt that may be retried takes priority over starting anything new.
   const retry = live.find(
@@ -196,7 +246,7 @@ function planFor(
     if (now.getTime() - anchor.getTime() > MAX_AGE) return null;
     if (lead.whatsappLastReplyAt && lead.whatsappLastReplyAt >= anchor) return null;
     const a1 = byKey.get("A1");
-    if (!a1) return { ...base, ...forTemplate("will_not_started"), sequenceKey: "A1", dueAt: new Date(anchor.getTime() + A1_DELAY) };
+    if (!a1) return { ...base, ...forTemplate("account_setup_steps"), sequenceKey: "A1", dueAt: new Date(anchor.getTime() + A1_DELAY) };
     if (!byKey.has("A2") && a1.sentAt && DELIVERED_STATUSES.has(a1.status)) {
       return { ...base, ...forTemplate("will_not_started"), sequenceKey: "A2", dueAt: atActiveHour(new Date(a1.sentAt.getTime() + A2_GAP), anchor) };
     }
@@ -212,7 +262,7 @@ function planFor(
   if (!b1) {
     const earlierB = delivered.some((m) => m.sequenceKey.startsWith("B"));
     if (earlierB && lastSentAt && now.getTime() - lastSentAt.getTime() < B_RESTART_GAP) return null;
-    return { ...base, ...forTemplate("will_left_midway"), sequenceKey: `B1:${anchorKey}`, dueAt: new Date(anchor.getTime() + B1_DELAY) };
+    return { ...base, ...forTemplate("draft_progress_saved"), sequenceKey: `B1:${anchorKey}`, dueAt: new Date(anchor.getTime() + B1_DELAY) };
   }
   if (!byKey.has(`B2:${anchorKey}`) && b1.sentAt && DELIVERED_STATUSES.has(b1.status)) {
     return { ...base, ...forTemplate("will_left_midway"), sequenceKey: `B2:${anchorKey}`, dueAt: atActiveHour(new Date(b1.sentAt.getTime() + B2_GAP), anchor) };
@@ -249,7 +299,7 @@ async function planAll(now: Date, backfill: boolean): Promise<PlannedMessage[]> 
     if (!plan) continue;
     if (!plan.retryOf && messagedNumbers.has(plan.whatsappNumber) && !historyBy.has(String(lead._id))) continue;
     const current = byNumber.get(plan.whatsappNumber);
-    if (!current || (plan.template === "will_left_midway" && current.template !== "will_left_midway")) {
+    if (!current || (MIDWAY_TEMPLATES.has(plan.template) && !MIDWAY_TEMPLATES.has(current.template))) {
       byNumber.set(plan.whatsappNumber, plan);
     }
   }
@@ -422,7 +472,7 @@ export async function runWhatsAppCampaign(options: {
 // Status updates (from the WATI webhook)
 // ---------------------------------------------------------------------------------------------
 
-/** Meta error codes: 131049 = per-user marketing limit (try again tomorrow), 131050 = user stopped marketing. */
+/** Meta error codes: 131049 = per-user marketing limit (try again tomorrow), 131050 = user stopped marketing. Neither applies to Utility templates. */
 const RETRY_TOMORROW_CODES = new Set(["131049"]);
 const OPTED_OUT_CODES = new Set(["131050"]);
 const INVALID_NUMBER_CODES = new Set(["131026", "1013"]);

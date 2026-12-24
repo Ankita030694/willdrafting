@@ -24,6 +24,21 @@ Each template has an English (`en`) and Hindi (`hi`) version. Add both languages
 
 Variables use positional format (`{{1}}`, `{{2}}` …), which every BSP supports. Button variables are numbered separately from body variables.
 
+## What the app sends today (`src/lib/whatsapp/campaign.ts`)
+
+| Situation | First message | Follow-up |
+|---|---|---|
+| Signed up, typed nothing | `account_setup_steps` (Utility), 1 hour after signup | `will_not_started` (Marketing), 2 days later |
+| Started, left midway | `draft_progress_saved` (Utility), 3 hours after the last save | `will_left_midway` (Marketing), 3 days later |
+
+The first message is Utility because Meta caps how many Marketing templates one person gets from all businesses and drops the rest ("Meta has restricted it for higher quality messaging", error 131049). Utility templates are not capped. The follow-up stays Marketing: a Utility template sent again on a timer is a reminder, and Meta re-labels those.
+
+In WATI the button variable shares its number with the body variables, so the approved templates differ from the tables below:
+
+- `account_setup_steps`: `{{1}}` is the first name in the body **and** the end of the button link, so the button opens `/start/<name>`, which shows the dashboard.
+- `draft_progress_saved`: body `{{1}}`–`{{4}}` as below; `{{5}}` is the end of the button link (`03`).
+- `will_left_midway`: `{{2}}` is the step word in the body and the end of the button link (`/start/Assets`).
+
 ## Header images
 
 Templates 2–16 use an **Image** header (Authentication templates can't have one). Each has an English and a Hindi image in `public/images/whatsapp/`, 1200×628 JPG, all under 50 kB:
