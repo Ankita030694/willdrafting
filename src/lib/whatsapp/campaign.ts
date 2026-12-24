@@ -3,7 +3,7 @@ import { leadsCol, whatsappMessagesCol, willsCol } from "@/lib/db/collections";
 import type { LeadDoc, WhatsAppMessageDoc, WhatsAppTemplateName, WillDoc } from "@/lib/db/types";
 import { getUrlForStep, STEP_WORDS } from "@/lib/questionnaireFlow";
 import type { WillDraftingState } from "@/lib/willDraftingStore";
-import { sendWatiTemplate, toWhatsAppNumber } from "@/lib/whatsapp/wati";
+import { getWatiTimeline, sendWatiTemplate, toWhatsAppNumber } from "@/lib/whatsapp/wati";
 
 /**
  * WhatsApp re-engagement for leads (paying customers live in `users` and are never messaged here).
@@ -477,9 +477,16 @@ const RETRY_TOMORROW_CODES = new Set(["131049"]);
 const OPTED_OUT_CODES = new Set(["131050"]);
 const INVALID_NUMBER_CODES = new Set(["131026", "1013"]);
 
-export async function applyMessageFailure(message: WhatsAppMessageDoc, code: string, detail: string, now = new Date()) {
+export async function applyMessageFailure(
+  message: WhatsAppMessageDoc,
+  code: string,
+  detail: string,
+  now = new Date(),
+  /** False for a failure found long after the send, when sending the same message again would be stale. */
+  allowRetry = true
+) {
   const col = await whatsappMessagesCol();
-  const retry = RETRY_TOMORROW_CODES.has(code) && message.attempts < MAX_ATTEMPTS && message.mode === "live";
+  const retry = allowRetry && RETRY_TOMORROW_CODES.has(code) && message.attempts < MAX_ATTEMPTS && message.mode === "live";
   await col.updateOne(
     { _id: message._id },
     {
@@ -499,4 +506,149 @@ export async function applyMessageFailure(message: WhatsAppMessageDoc, code: str
   } else if (INVALID_NUMBER_CODES.has(code)) {
     await leads.updateOne({ _id: message.accountId }, { $set: { whatsappInvalidAt: now, updatedAt: now } });
   }
+}
+
+// ---------------------------------------------------------------------------------------------
+// Replies and status sync
+// ---------------------------------------------------------------------------------------------
+
+const STOP_PATTERN = /^\s*(stop|stop promotions|unsubscribe|opt ?out)\s*$/i;
+
+/**
+ * Someone messaged us on WhatsApp: any reply hands them to a human (no more automatic messages for
+ * that drop-off), and STOP or "Stop promotions" opts them out. `phone10` is the 10-digit number.
+ */
+export async function applyInboundReply(phone10: string, text: string, at: Date, now = new Date()) {
+  const [leads, messages] = await Promise.all([leadsCol(), whatsappMessagesCol()]);
+  await leads.updateMany({ phone: phone10 }, { $max: { whatsappLastReplyAt: at }, $set: { updatedAt: now } });
+  if (STOP_PATTERN.test(text)) {
+    // Only where not already opted out, so the first opt-out time is kept.
+    await leads.updateMany({ phone: phone10, unsubscribedAt: null }, { $set: { unsubscribedAt: now, marketingConsent: false, updatedAt: now } });
+  }
+  await messages.updateOne(
+    { phone: `91${phone10}`, mode: "live", status: { $in: ["sent", "delivered", "read", "replied"] }, sentAt: { $lte: at } },
+    { $set: { status: "replied", repliedAt: at, updatedAt: now } },
+    { sort: { sentAt: -1 } }
+  );
+}
+
+const SYNC_WINDOW = 7 * DAY;
+const SYNC_MAX_MESSAGES = 40;
+const SYNC_MATCH_WINDOW = 15 * 60 * 1000;
+const SYNC_RETRY_WINDOW = 3 * DAY;
+const SYNC_TIME_BUDGET = 90 * 1000;
+const STATUS_RANK: Record<string, number> = { sending: 0, sent: 1, delivered: 2, read: 3, replied: 4 };
+
+/** WATI's timeline gives Meta's failure text, not its code; recover the code the rest of this file works with. */
+function failureCode(detail: string): string {
+  const quoted = detail.match(/#(\d{6})\b/);
+  if (quoted) return quoted[1];
+  if (/restricted it for higher quality/i.test(detail)) return "131049";
+  if (/part of an experiment/i.test(detail)) return "130472";
+  if (/^\s*message undeliverable\.?\s*$/i.test(detail)) return "131026";
+  return "";
+}
+
+export interface StatusSyncSummary {
+  checked: number;
+  delivered: number;
+  read: number;
+  failed: number;
+  replied: number;
+  optedOut: number;
+  unreadable: number;
+}
+
+/**
+ * Reads each recent message's real status from WATI and records it. The WATI webhook does the same
+ * the moment something happens, but only if it is set up in WATI's dashboard; this keeps the caps,
+ * the retry and opt-out rules and the admin report correct either way. `write: false` only counts.
+ */
+export async function syncWatiStatuses(options: { write: boolean; now?: Date }): Promise<StatusSyncSummary> {
+  const now = options.now ?? new Date();
+  const startedAt = Date.now();
+  const summary: StatusSyncSummary = { checked: 0, delivered: 0, read: 0, failed: 0, replied: 0, optedOut: 0, unreadable: 0 };
+  const col = await whatsappMessagesCol();
+  // Recent messages can still change (a reply or STOP can follow a read); older ones are checked
+  // once, to catch up on what was missed.
+  const pending = await col
+    .find({
+      mode: "live",
+      sentAt: { $ne: null },
+      $or: [
+        { status: { $in: ["sent", "delivered", "read", "replied"] }, sentAt: { $gte: new Date(now.getTime() - SYNC_WINDOW) } },
+        { status: { $in: ["sent", "delivered", "read"] }, statusCheckedAt: null },
+      ],
+    })
+    .sort({ statusCheckedAt: 1, sentAt: 1 })
+    .limit(SYNC_MAX_MESSAGES)
+    .toArray();
+
+  const byPhone = new Map<string, WhatsAppMessageDoc[]>();
+  for (const m of pending) byPhone.set(m.phone, [...(byPhone.get(m.phone) ?? []), m]);
+
+  for (const [phone, docs] of byPhone) {
+    if (Date.now() - startedAt > SYNC_TIME_BUDGET) break; // the rest are first in line next run
+    const timeline = await getWatiTimeline(phone);
+    if (!timeline) {
+      summary.unreadable += docs.length;
+      continue;
+    }
+
+    for (const doc of docs) {
+      summary.checked++;
+      const sentAt = doc.sentAt!.getTime();
+      // Our send and WATI's record of it are seconds apart; the template name guards against a
+      // different message to the same number around the same time.
+      const match = timeline
+        .filter(
+          (i) =>
+            i.eventType === "broadcastMessage" &&
+            i.created &&
+            i.eventDescription.includes(`"${doc.template}"`) &&
+            Math.abs(i.created.getTime() - sentAt) <= SYNC_MATCH_WINDOW
+        )
+        .sort((a, b) => Math.abs(a.created!.getTime() - sentAt) - Math.abs(b.created!.getTime() - sentAt))[0];
+
+      if (match?.statusString === "FAILED") {
+        summary.failed++;
+        if (options.write) {
+          const recent = now.getTime() - sentAt <= SYNC_RETRY_WINDOW;
+          await applyMessageFailure(doc, failureCode(match.failedDetail), match.failedDetail || "Failed in WATI.", now, recent);
+        }
+        continue;
+      }
+
+      const status = match?.statusString === "READ" ? "read" : match?.statusString === "DELIVERED" ? "delivered" : null;
+      const advanced = status !== null && STATUS_RANK[status] > STATUS_RANK[doc.status];
+      if (advanced) summary[status]++;
+      if (!options.write) continue;
+      await col.updateOne(
+        { _id: doc._id },
+        {
+          $set: {
+            statusCheckedAt: now,
+            ...(advanced ? { status, updatedAt: now } : {}),
+            ...(advanced && !doc.deliveredAt ? { deliveredAt: now } : {}),
+            ...(advanced && status === "read" ? { readAt: now } : {}),
+          },
+        }
+      );
+    }
+
+    // What the person sent us after our first message here, and that we have not recorded yet.
+    const firstSentAt = Math.min(...docs.map((d) => d.sentAt!.getTime()));
+    const lastRecorded = Math.max(0, ...docs.map((d) => d.repliedAt?.getTime() ?? 0));
+    const newReplies = timeline
+      .filter((i) => i.eventType === "message" && i.owner === false && i.created)
+      .filter((i) => i.created!.getTime() > Math.max(firstSentAt, lastRecorded))
+      .sort((a, b) => a.created!.getTime() - b.created!.getTime());
+    if (newReplies.length) summary.replied++;
+    if (newReplies.some((r) => STOP_PATTERN.test(r.text))) summary.optedOut++;
+    if (options.write) {
+      // Oldest first, so the message ends up marked with the latest reply.
+      for (const r of newReplies) await applyInboundReply(phone.slice(-10), r.text, r.created!, now);
+    }
+  }
+  return summary;
 }

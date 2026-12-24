@@ -43,6 +43,50 @@ function findMessageId(data: unknown): string | null {
   return null;
 }
 
+/** One entry of a contact's WATI timeline: a template we sent, or a message they sent us. */
+export interface WatiTimelineItem {
+  eventType: string;
+  /** For templates: `Broadcast message with using "<template>" template was …`. */
+  eventDescription: string;
+  statusString: string;
+  failedDetail: string;
+  /** False on messages the contact sent us. */
+  owner: boolean | null;
+  text: string;
+  created: Date | null;
+}
+
+/** The latest entries of one contact's WATI timeline, newest first; null when WATI can't be read. */
+export async function getWatiTimeline(whatsappNumber: string, pageSize = 50): Promise<WatiTimelineItem[] | null> {
+  const config = watiConfig();
+  if (!config) return null;
+  try {
+    const res = await fetch(
+      `${config.base}/api/v1/getMessages/${encodeURIComponent(whatsappNumber)}?pageSize=${pageSize}&pageNumber=1`,
+      { headers: { Authorization: `Bearer ${config.token}` }, signal: AbortSignal.timeout(15_000) }
+    );
+    if (!res.ok) return null;
+    const data = (await res.json()) as { messages?: { items?: Array<Record<string, unknown>> } };
+    const items = data.messages?.items;
+    if (!Array.isArray(items)) return null;
+    const text = (v: unknown) => (typeof v === "string" ? v : "");
+    return items.map((i) => {
+      const created = new Date(text(i.created));
+      return {
+        eventType: text(i.eventType),
+        eventDescription: text(i.eventDescription),
+        statusString: text(i.statusString).toUpperCase(),
+        failedDetail: text(i.failedDetail),
+        owner: typeof i.owner === "boolean" ? i.owner : null,
+        text: text(i.text),
+        created: Number.isNaN(created.getTime()) ? null : created,
+      };
+    });
+  } catch {
+    return null;
+  }
+}
+
 export async function sendWatiTemplate(input: {
   whatsappNumber: string;
   template: string;

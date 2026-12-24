@@ -1,6 +1,6 @@
 import { NextRequest, NextResponse } from "next/server";
 import { jsonError } from "@/lib/http";
-import { runWhatsAppCampaign, type CampaignMode } from "@/lib/whatsapp/campaign";
+import { runWhatsAppCampaign, syncWatiStatuses, type CampaignMode } from "@/lib/whatsapp/campaign";
 
 export const dynamic = "force-dynamic";
 export const maxDuration = 300;
@@ -30,11 +30,21 @@ export async function GET(request: NextRequest) {
   const backfill = request.nextUrl.searchParams.get("backfill") === "1";
 
   try {
+    // First bring delivery, read, failed and reply status up to date from WATI, so this run plans
+    // on facts. Only a live run records them; a dry run reports what it would record.
+    let statusSync = null;
+    if (mode === "live" || mode === "dry_run") {
+      try {
+        statusSync = await syncWatiStatuses({ write: mode === "live" });
+      } catch (error) {
+        console.error("[whatsapp] status sync failed:", error);
+      }
+    }
     const summary = await runWhatsAppCampaign({ mode, backfill });
     if (summary.sent || summary.failed.length) {
       console.log(`[whatsapp] mode=${mode} backfill=${backfill} sent=${summary.sent} failed=${summary.failed.length}`);
     }
-    return NextResponse.json(summary);
+    return NextResponse.json({ ...summary, statusSync });
   } catch (error) {
     console.error("[whatsapp] campaign run failed:", error);
     return jsonError("Campaign run failed.", 500);

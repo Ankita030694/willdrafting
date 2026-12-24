@@ -231,6 +231,8 @@ export interface WhatsAppMessageDoc {
   deliveredAt?: Date | null;
   readAt?: Date | null;
   repliedAt?: Date | null;
+  /** When the cron last asked WATI for this message's status (see `syncWatiStatuses`). */
+  statusCheckedAt?: Date | null;
   createdAt: Date;
   updatedAt: Date;
 }

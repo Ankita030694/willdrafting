@@ -1,7 +1,7 @@
 import { NextRequest, NextResponse } from "next/server";
 import { leadsCol, whatsappMessagesCol } from "@/lib/db/collections";
 import { jsonError } from "@/lib/http";
-import { applyMessageFailure } from "@/lib/whatsapp/campaign";
+import { applyInboundReply, applyMessageFailure } from "@/lib/whatsapp/campaign";
 
 export const dynamic = "force-dynamic";
 
@@ -11,9 +11,10 @@ export const dynamic = "force-dynamic";
  *
  * Handles: delivery / read / replied / failed status of our template messages, and inbound
  * messages (any reply hands the person to a human; STOP or "Stop promotions" opts them out).
+ *
+ * This is the fast path. The cron also reads the same facts from WATI (`syncWatiStatuses`), so
+ * nothing is lost if this webhook is not set up in WATI or a call is dropped.
  */
-
-const STOP_PATTERN = /^\s*(stop|stop promotions|unsubscribe|opt ?out)\s*$/i;
 
 type Payload = Record<string, unknown>;
 const str = (v: unknown) => (typeof v === "string" ? v : v == null ? "" : String(v));
@@ -44,15 +45,7 @@ export async function POST(request: NextRequest) {
       const phone = last10(str(body.waId));
       if (!phone) return NextResponse.json({ ok: true });
       const text = str(body.text) || str((body.buttonReply as Payload | undefined)?.text) || str((body.listReply as Payload | undefined)?.title);
-      const leads = await leadsCol();
-      const patch: Record<string, unknown> = { whatsappLastReplyAt: now, updatedAt: now };
-      if (STOP_PATTERN.test(text)) Object.assign(patch, { unsubscribedAt: now, marketingConsent: false });
-      await leads.updateMany({ phone }, { $set: patch });
-      await messages.updateOne(
-        { phone: `91${phone}`, mode: "live" },
-        { $set: { status: "replied", repliedAt: now, updatedAt: now } },
-        { sort: { createdAt: -1 } }
-      );
+      await applyInboundReply(phone, text, now, now);
       return NextResponse.json({ ok: true });
     }
 
