@@ -2,7 +2,7 @@ import { NextRequest, NextResponse } from "next/server";
 import { ObjectId } from "mongodb";
 import { blogsCol } from "@/lib/db/collections";
 import { revalidateBlogPages } from "@/lib/blogCache";
-import type { BlogDoc, BlogFAQItem, BlogReferenceItem, BlogReviewItem } from "@/lib/db/types";
+import type { BlogDoc, BlogFAQItem, BlogReferenceItem } from "@/lib/db/types";
 import { auth } from "@/auth";
 
 // Admin-only API: every handler below refuses anyone who is not a signed-in superadmin.
@@ -93,6 +93,9 @@ function serializeBlog(doc: BlogDoc) {
     imageId: doc.imageId || null,
     infographic: doc.infographic || "",
     infographicId: doc.infographicId || null,
+    imageAlt: doc.imageAlt || "",
+    infographicAlt: doc.infographicAlt || "",
+    aiAssisted: doc.aiAssisted === true,
     description: htmlBody,
     metaTitle: doc.metaTitle || doc.title,
     metaDescription: doc.metaDescription || doc.subtitle || "",
@@ -103,7 +106,6 @@ function serializeBlog(doc: BlogDoc) {
     authorRole: doc.authorRole || "Senior Succession & Trust Counsel, WillDrafting.in",
     status: doc.status || "PUBLISHED",
     faqs: Array.isArray(doc.faqs) ? doc.faqs : [],
-    reviews: Array.isArray(doc.reviews) ? doc.reviews : [],
     references: Array.isArray(doc.references) ? doc.references : [],
     disclaimer:
       doc.disclaimer ||
@@ -175,6 +177,9 @@ export async function POST(req: NextRequest) {
     const imageId = body.imageId ? String(body.imageId).trim() : null;
     const infographic = body.infographic ? String(body.infographic).trim() : null;
     const infographicId = body.infographicId ? String(body.infographicId).trim() : null;
+    const imageAlt = String(body.imageAlt || "").trim();
+    const infographicAlt = String(body.infographicAlt || "").trim();
+    const aiAssisted = body.aiAssisted === true;
     const metaTitle = String(body.metaTitle || title).trim();
     const metaDescription = String(body.metaDescription || subtitle).trim();
     const author = String(body.author || "Advocate Anuj Anand Malik").trim();
@@ -203,17 +208,6 @@ export async function POST(req: NextRequest) {
             answer: String(f?.answer || "").trim(),
           }))
           .filter((f: BlogFAQItem) => f.question && f.answer)
-      : [];
-
-    const reviews: BlogReviewItem[] = Array.isArray(body.reviews)
-      ? body.reviews
-          .map((r: Record<string, unknown>) => ({
-            name: String(r?.name || "").trim(),
-            rating: Math.min(5, Math.max(1, Number(r?.rating) || 5)),
-            review: String(r?.review || r?.text || "").trim(),
-            location: r?.location ? String(r.location).trim() : undefined,
-          }))
-          .filter((r: BlogReviewItem) => r.name && r.review)
       : [];
 
     const references: BlogReferenceItem[] = Array.isArray(body.references)
@@ -252,6 +246,9 @@ export async function POST(req: NextRequest) {
             imageId,
             infographic,
             infographicId,
+            imageAlt,
+            infographicAlt,
+            aiAssisted,
             description,
             metaTitle,
             metaDescription,
@@ -262,7 +259,6 @@ export async function POST(req: NextRequest) {
             authorRole,
             status,
             faqs,
-            reviews,
             references,
             disclaimer,
             updatedAt: now,
@@ -290,6 +286,9 @@ export async function POST(req: NextRequest) {
       imageId,
       infographic,
       infographicId,
+      imageAlt,
+      infographicAlt,
+      aiAssisted,
       description,
       metaTitle,
       metaDescription,
@@ -300,7 +299,6 @@ export async function POST(req: NextRequest) {
       authorRole,
       status,
       faqs,
-      reviews,
       references,
       disclaimer,
       createdAt: now,

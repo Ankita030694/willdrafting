@@ -292,6 +292,10 @@ export interface BlogDoc {
   infographic?: string | null;
   /** Optional MongoDB `blog_images` document ID for the infographic */
   infographicId?: string | null;
+  imageAlt?: string;
+  infographicAlt?: string;
+  /** Drafted with the AI generator, which the post page tells readers */
+  aiAssisted?: boolean;
   /** Full semantic HTML body */
   description: string;
   /** Alternate field alias for full semantic HTML body */
@@ -307,7 +311,8 @@ export interface BlogDoc {
   authorRole?: string;
   status: "PUBLISHED" | "DRAFT";
   faqs: BlogFAQItem[];
-  reviews: BlogReviewItem[];
+  /** Only older posts have these. They are no longer shown or saved. */
+  reviews?: BlogReviewItem[];
   references?: BlogReferenceItem[];
   disclaimer?: string;
   createdAt: Date;

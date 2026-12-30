@@ -2,7 +2,7 @@ import { NextRequest, NextResponse } from "next/server";
 import { ObjectId } from "mongodb";
 import { blogImagesCol, blogsCol } from "@/lib/db/collections";
 import { revalidateBlogPages } from "@/lib/blogCache";
-import type { BlogFAQItem, BlogReferenceItem, BlogReviewItem } from "@/lib/db/types";
+import type { BlogFAQItem, BlogReferenceItem } from "@/lib/db/types";
 import { auth } from "@/auth";
 
 // Admin-only API: every handler below refuses anyone who is not a signed-in superadmin.
@@ -147,6 +147,15 @@ export async function PUT(
     if (body.infographicId !== undefined) {
       updateFields.infographicId = body.infographicId ? String(body.infographicId).trim() : null;
     }
+    if (typeof body.imageAlt === "string") {
+      updateFields.imageAlt = body.imageAlt.trim();
+    }
+    if (typeof body.infographicAlt === "string") {
+      updateFields.infographicAlt = body.infographicAlt.trim();
+    }
+    if (typeof body.aiAssisted === "boolean") {
+      updateFields.aiAssisted = body.aiAssisted;
+    }
     if (typeof body.description === "string") {
       updateFields.description = body.description.replace(
         /https?:\/\/(?:www\.)?indiacode\.nic\.in\/(?:handle\/[^\s"'<>]+|bitstream\/[^\s"'<>]+|show-data[^\s"'<>]*|\?[^\s"'<>]+)/gi,
@@ -188,16 +197,6 @@ export async function PUT(
           answer: String(f?.answer || "").trim(),
         }))
         .filter((f: BlogFAQItem) => f.question && f.answer);
-    }
-    if (Array.isArray(body.reviews)) {
-      updateFields.reviews = body.reviews
-        .map((r: Record<string, unknown>) => ({
-          name: String(r?.name || "").trim(),
-          rating: Math.min(5, Math.max(1, Number(r?.rating) || 5)),
-          review: String(r?.review || r?.text || "").trim(),
-          location: r?.location ? String(r.location).trim() : undefined,
-        }))
-        .filter((r: BlogReviewItem) => r.name && r.review);
     }
     if (Array.isArray(body.references)) {
       updateFields.references = body.references
